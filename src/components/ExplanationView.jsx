@@ -215,7 +215,7 @@ export const ExplanationView = ({
                   <Lightbulb className="w-5 h-5 text-amber-600" />
                   <span>Hướng dẫn giải chi tiết từng bước:</span>
                 </div>
-                <div className="text-sm sm:text-base font-semibold text-slate-700 pl-7 leading-relaxed">
+                <div className="text-sm sm:text-base font-semibold text-slate-700 pl-7 leading-relaxed whitespace-pre-line">
                   <MathRenderer text={q.explanation} />
                 </div>
                 {q.hint && (

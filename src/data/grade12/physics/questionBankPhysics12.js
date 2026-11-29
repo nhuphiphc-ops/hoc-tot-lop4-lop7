@@ -311,7 +311,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Dùng t = T − 273 với T = 0 K.",
-    "explanation": "Từ T = t + 273 suy ra t = T − 273. Với T = 0 K thì t = 0 − 273 = −273 °C.\nPhương án 0 °C là nhiệt độ đóng băng của nước (273 K), không phải 0 K. Phương án 273 °C là nhầm dấu. Phương án −100 °C không có cơ sở. Độ không tuyệt đối là nhiệt độ thấp nhất có thể, tại đó (theo mô hình cổ điển) các phân tử ngừng chuyển động nhiệt."
+    "explanation": "Bước 1: Sử dụng công thức chuyển đổi giữa thang Kelvin và thang Celsius: T = t + 273 ⇒ t = T − 273.\nBước 2: Thay T = 0 K vào công thức: t = 0 − 273 = −273 °C.\nBước 3: Kết luận −273 °C (làm tròn từ −273,15 °C). Lưu ý: 0 °C ứng với 273 K (điểm đóng băng của nước), còn 273 °C là nhầm dấu."
   },
   {
     "id": "phys12_w1_q3",
@@ -387,7 +387,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "So sánh nhiệt dung riêng của nước (4200 J/kg·K) với của cát, đá (khoảng 800).",
-    "explanation": "Với cùng khối lượng và cùng nhiệt lượng thu hoặc toả, độ biến thiên nhiệt độ Δt = Q/(mc) tỉ lệ nghịch với c. Nước có c ≈ 4200 J/(kg·K), gấp khoảng 5 lần đất cát (≈ 800). Nên ban ngày nước ấm lên ít, ban đêm nguội đi ít, làm không khí ven biển mát hơn ban ngày và ấm hơn ban đêm. Sa mạc ngược lại: cát có c nhỏ nên nóng nhanh, nguội nhanh. Hai phương án nhiễu đảo ngược quan hệ giữa c và tốc độ đổi nhiệt độ."
+    "explanation": "Bước 1: Áp dụng công thức nhiệt lượng Q = mcΔt ⇒ độ biến thiên nhiệt độ Δt = Q/(mc) tỉ lệ nghịch với nhiệt dung riêng c.\nBước 2: Nước có nhiệt dung riêng rất lớn (c ≈ 4200 J/(kg·K)), gấp khoảng 5 lần đất cát (c ≈ 800 J/(kg·K)), nên khi nhận hoặc toả cùng nhiệt lượng, nước nóng lên và nguội đi chậm hơn nhiều.\nBước 3: Kết luận vùng ven biển được nước điều hoà nên biên độ nhiệt ngày - đêm nhỏ hơn vùng sa mạc (chọn đáp án đầu tiên)."
   },
   {
     "id": "phys12_w1_q7",
@@ -482,7 +482,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Từ Q = λm suy ra λ = Q/m.",
-    "explanation": "Từ công thức Q = λm ⇒ λ = Q/m, với Q đo bằng J và m đo bằng kg nên λ có đơn vị J/kg. Phương án J/(kg·K) là đơn vị của nhiệt dung riêng c (vì Q = mcΔt). Phương án J là đơn vị của nhiệt lượng. Phương án kg/J là nghịch đảo của đơn vị đúng. Ví dụ: λ của nước đá là 3,34×10⁵ J/kg, nghĩa là 1 kg nước đá ở 0 °C cần 3,34×10⁵ J để tan hoàn toàn."
+    "explanation": "Bước 1: Từ công thức tính nhiệt lượng nóng chảy Q = λm, suy ra nhiệt nóng chảy riêng λ = Q/m.\nBước 2: Trong hệ SI, nhiệt lượng Q đo bằng Joule (J) và khối lượng m đo bằng kilôgam (kg).\nBước 3: Suy ra đơn vị của λ là J/kg (khác với J/(kg·K) là đơn vị của nhiệt dung riêng c)."
   },
   {
     "id": "phys12_w2_q2",
@@ -501,7 +501,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Nhiệt cung cấp lúc này dùng để phá vỡ cấu trúc tinh thể, không làm tăng động năng phân tử.",
-    "explanation": "Trong lúc nóng chảy, nhiệt lượng cung cấp được dùng để phá vỡ liên kết trong mạng tinh thể (tăng thế năng tương tác) nên động năng trung bình của phân tử không đổi, tức nhiệt độ giữ nguyên (0 °C với nước đá ở 1 atm) cho tới khi tan hết. Trên đồ thị nhiệt độ - thời gian, đoạn này nằm ngang. Phương án 'tăng đều' chỉ đúng khi chất ở trạng thái rắn hoặc lỏng thuần nhất; thủy tinh, nhựa là chất vô định hình nên mềm dần chứ không có nhiệt độ nóng chảy xác định."
+    "explanation": "Bước 1: Áp dụng bản chất quá trình chuyển thể của chất kết tinh ở áp suất không đổi.\nBước 2: Trong suốt thời gian nóng chảy, toàn bộ nhiệt lượng cung cấp dùng để phá vỡ liên kết mạng tinh thể (tăng thế năng tương tác), không làm tăng động năng trung bình của phân tử.\nBước 3: Kết luận nhiệt độ của tinh thể không thay đổi trong suốt quá trình nóng chảy (đồ thị T-t là đoạn nằm ngang)."
   },
   {
     "id": "phys12_w2_q3",
@@ -539,7 +539,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Đoạn nằm ngang nghĩa là nhiệt độ không đổi dù vẫn nhận nhiệt: đó là lúc đổi thể.",
-    "explanation": "Quá trình gồm 5 giai đoạn: (1) nước đá nóng từ −10 đến 0 °C; (2) nóng chảy ở 0 °C (nằm ngang); (3) nước nóng từ 0 đến 100 °C; (4) sôi, hoá hơi ở 100 °C (nằm ngang, dài nhất vì L = 2,26×10⁶ J/kg lớn hơn λ = 3,34×10⁵ J/kg); (5) hơi nước nóng lên trên 100 °C. Vậy có 2 đoạn nằm ngang. Ngưng tụ và đông đặc là các quá trình toả nhiệt, không xảy ra khi đang nung nóng."
+    "explanation": "Bước 1: Phân tích các giai đoạn biến đổi của nước đá từ −10 °C lên trên 100 °C ở áp suất 1 atm khi nhận nhiệt liên tục.\nBước 2: Có 5 giai đoạn: (1) đá nóng lên từ −10 °C đến 0 °C; (2) nóng chảy ở 0 °C (nhiệt độ không đổi); (3) nước nóng lên từ 0 °C đến 100 °C; (4) sôi/hoá hơi ở 100 °C (nhiệt độ không đổi); (5) hơi nước nóng lên trên 100 °C.\nBước 3: Kết luận đồ thị có 2 đoạn nằm ngang ứng với nóng chảy ở 0 °C và hoá hơi ở 100 °C."
   },
   {
     "id": "phys12_w2_q5",
@@ -672,7 +672,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Cả Q và A đều dương vì khí nhận nhiệt và nhận công.",
-    "explanation": "Định luật I nhiệt động lực học: ΔU = Q + A, với quy ước Q > 0 khi vật nhận nhiệt, A > 0 khi vật nhận công.\nThay số: ΔU = 100 + 50 = 150 J. Nội năng tăng.\nPhương án 50 J do trừ hai đại lượng (nhầm dấu). Phương án −150 J do đổi dấu cả hai. Phương án 5000 J do nhân thay vì cộng. Công thức này cộng đại số vì Q và A cùng là phần năng lượng truyền vào hệ."
+    "explanation": "Bước 1: Áp dụng định luật I nhiệt động lực học: ΔU = Q + A.\nBước 2: Theo quy ước dấu, hệ nhận nhiệt nên Q = +100 J; hệ nhận công nên A = +50 J. Thay số: ΔU = 100 + 50 = 150 J.\nBước 3: Kết luận độ biến thiên nội năng của khí là ΔU = 150 J (nội năng tăng)."
   },
   {
     "id": "phys12_w3_q2",
@@ -691,7 +691,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Q < 0: vật toả nhiệt. A > 0: vật nhận công (bị nén).",
-    "explanation": "Quy ước: Q > 0 khi hệ nhận nhiệt, Q < 0 khi hệ toả nhiệt; A > 0 khi hệ nhận công (bị nén), A < 0 khi hệ sinh công (giãn nở). Q < 0 và A > 0 tương ứng khí toả nhiệt và bị nén. Phương án 'nhận nhiệt và giãn nở' là Q > 0, A < 0. 'Nhận nhiệt và bị nén' là Q > 0, A > 0. 'Toả nhiệt và giãn nở' là Q < 0, A < 0. Mẹo: dấu dương = năng lượng đi vào khí."
+    "explanation": "Bước 1: Nhắc lại quy ước dấu trong biểu thức ΔU = Q + A của định luật I nhiệt động lực học.\nBước 2: Q > 0 khi hệ nhận nhiệt, Q < 0 khi hệ toả nhiệt; A > 0 khi hệ nhận công (bị nén), A < 0 khi hệ thực hiện công (giãn nở).\nBước 3: Kết luận trường hợp Q < 0 và A > 0 ứng với khí toả nhiệt ra môi trường và bị nén."
   },
   {
     "id": "phys12_w3_q3",
@@ -710,7 +710,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Thể tích không đổi thì khí không thực hiện hay nhận công.",
-    "explanation": "Thể tích không đổi nên A = 0 (công A = −pΔV = 0). Áp dụng ΔU = Q + A = 120 + 0 = 120 J: toàn bộ nhiệt nhận được làm tăng nội năng, biểu hiện bằng nhiệt độ khí tăng.\nPhương án 0 J nhầm với quá trình đẳng nhiệt của khí lí tưởng. Phương án −120 J nhầm dấu. Phương án 240 J do cộng nhầm hai lần Q. Trong quá trình đẳng tích: ΔU = Q."
+    "explanation": "Bước 1: Áp dụng định luật I nhiệt động lực học ΔU = Q + A và công thức công A = −pΔV.\nBước 2: Bình kín có thể tích không đổi (quá trình đẳng tích) nên ΔV = 0 ⇒ A = 0. Khí nhận nhiệt nên Q = +120 J.\nBước 3: Thay số: ΔU = 120 + 0 = 120 J. Toàn bộ nhiệt nhận được làm tăng nội năng của khí."
   },
   {
     "id": "phys12_w3_q4",
@@ -748,7 +748,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Nén nhanh thì khí chưa kịp trao đổi nhiệt với ngoài (Q ≈ 0).",
-    "explanation": "Khi nén nhanh, khí không kịp trao đổi nhiệt với môi trường nên Q ≈ 0. Công nén A > 0 nên ΔU = Q + A ≈ A > 0: nội năng tăng, nhiệt độ khí tăng, truyền sang thân bơm. (Một phần nóng còn do ma sát của pittông.) Phương án 'giãn nở' sai vì pittông bị nén. Phương án 'nội năng không đổi' chỉ đúng với quá trình đẳng nhiệt chậm. Phương án cuối sai vì môi trường không cung cấp nhiều nhiệt trong thời gian ngắn."
+    "explanation": "Bước 1: Áp dụng định luật I nhiệt động lực học ΔU = Q + A cho lượng khí trong ống bơm.\nBước 2: Khi nén nhanh, khí không kịp trao đổi nhiệt với môi trường (Q ≈ 0) và pittông nén khí thực hiện công lên khí (A > 0).\nBước 3: Suy ra ΔU = Q + A ≈ A > 0, nội năng và nhiệt độ khí tăng mạnh làm thân bơm nóng lên."
   },
   {
     "id": "phys12_w3_q6",
@@ -843,7 +843,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Khí giãn vào chân không thì không đẩy vật nào nên không sinh công; bình cách nhiệt thì Q = 0.",
-    "explanation": "Bình cách nhiệt ⇒ Q = 0. Khí giãn vào chân không (áp suất ngoài bằng 0) nên không có lực cản, khí không sinh công ⇒ A = 0. Theo định luật I: ΔU = Q + A = 0. Nội năng khí lí tưởng chỉ phụ thuộc nhiệt độ nên nhiệt độ không đổi (áp suất giảm, thể tích tăng theo pV = const). Phương án 'giảm' sai vì giãn nở sinh công chỉ xảy ra khi đẩy pittông có lực cản. Phương án 'tăng' không có cơ sở năng lượng."
+    "explanation": "Bước 1: Áp dụng định luật I nhiệt động lực học: ΔU = Q + A.\nBước 2: Bình cách nhiệt nên không trao đổi nhiệt (Q = 0). Khí giãn tự do vào chân không (áp suất ngoài bằng 0) nên không sinh công (A = 0).\nBước 3: Suy ra ΔU = 0. Vì nội năng khí lí tưởng chỉ phụ thuộc nhiệt độ nên nhiệt độ cuối cùng của khí không đổi."
   },
   {
     "id": "phys12_w4_q1",
@@ -881,7 +881,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Chu trình Carnot chỉ trao đổi nhiệt với hai nguồn có nhiệt độ cố định, nên có hai đoạn đẳng nhiệt.",
-    "explanation": "Chu trình Carnot gồm 4 giai đoạn: (1) giãn đẳng nhiệt ở T₁ (nhận nhiệt Q₁); (2) giãn đoạn nhiệt (T giảm từ T₁ xuống T₂); (3) nén đẳng nhiệt ở T₂ (toả nhiệt Q₂); (4) nén đoạn nhiệt (T tăng từ T₂ lên T₁). Trao đổi nhiệt chỉ xảy ra ở hai đoạn đẳng nhiệt, nên chu trình thuận nghịch và có hiệu suất cực đại. Chu trình gồm đẳng tích và đẳng áp là chu trình khác (ví dụ chu trình Brayton, Otto có đẳng tích)."
+    "explanation": "Bước 1: Nhắc lại cấu tạo của chu trình Carnot thuận nghịch đối với khí lí tưởng.\nBước 2: Chu trình gồm 4 quá trình xen kẽ: (1) giãn đẳng nhiệt ở T₁; (2) giãn đoạn nhiệt từ T₁ xuống T₂; (3) nén đẳng nhiệt ở T₂; (4) nén đoạn nhiệt từ T₂ lên T₁.\nBước 3: Kết luận chu trình Carnot gồm hai quá trình đẳng nhiệt và hai quá trình đoạn nhiệt xen kẽ."
   },
   {
     "id": "phys12_w4_q3",
@@ -938,7 +938,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Cho 1 − T₂/T₁ = 1, tìm điều kiện của T₂ và T₁.",
-    "explanation": "η = 1 ⇔ T₂/T₁ = 0 ⇔ T₂ = 0 K hoặc T₁ → ∞. Cả hai đều không thực hiện được (không thể đạt độ không tuyệt đối, không có nguồn nhiệt vô hạn). Vì vậy mọi động cơ nhiệt đều có η < 100% và phải toả một phần nhiệt cho nguồn lạnh. Phương án T₁ = T₂ cho η = 0 (không sinh công). Hai phương án còn lại là nhầm 273 K với điều kiện của hiệu suất: 273 K chỉ là điểm đóng băng của nước."
+    "explanation": "Bước 1: Xét công thức hiệu suất cực đại của động cơ Carnot: η = 1 − T₂/T₁.\nBước 2: Để η = 100% = 1 thì tỉ số T₂/T₁ = 0, điều này đòi hỏi T₂ = 0 K hoặc T₁ → ∞.\nBước 3: Vì không thể đạt độ không tuyệt đối (0 K) hay nguồn nóng nhiệt độ vô hạn trong thực tế, hiệu suất 100% là không thể đạt được."
   },
   {
     "id": "phys12_w4_q6",
@@ -976,7 +976,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Chiều kim đồng hồ: công ròng khí sinh ra; ngược chiều: khí nhận công ròng.",
-    "explanation": "Diện tích của chu trình trên đồ thị p-V bằng độ lớn công ròng. Chiều kim đồng hồ: khí sinh công (động cơ nhiệt). Chiều ngược kim đồng hồ: khí nhận công ròng, ΔU = 0 nên Q = −A < 0, nghĩa là khí toả ra nhiều nhiệt hơn nhận, tức là lấy nhiệt từ nguồn lạnh đưa sang nguồn nóng (tủ lạnh, điều hoà). Công không bằng 0 vì diện tích khác 0. Nội năng sau một chu trình không đổi vì trạng thái đầu và cuối trùng nhau."
+    "explanation": "Bước 1: Xác định dấu của công trong chu trình kín trên đồ thị p-V (p trục tung, V trục hoành).\nBước 2: Chu trình theo chiều ngược kim đồng hồ có công giãn nở (dương của khí) nhỏ hơn công nén (âm của khí), tức khí nhận công ròng từ bên ngoài (A > 0).\nBước 3: Sau mỗi chu trình ΔU = 0 ⇒ Q = −A < 0, khí toả nhiệt ròng: hệ lấy nhiệt từ nguồn lạnh truyền sang nguồn nóng như máy lạnh."
   },
   {
     "id": "phys12_w4_q8",
@@ -1052,7 +1052,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Clausius nói về chiều truyền nhiệt tự nhiên giữa hai vật.",
-    "explanation": "Phát biểu Clausius: nhiệt không thể tự động truyền từ vật lạnh sang vật nóng hơn (nếu không có tác động bên ngoài như công của máy nén). Phát biểu 'không có động cơ hiệu suất 100%' là hệ quả/cách nói gần với Kelvin - Planck. Phát biểu 'năng lượng không tự sinh ra hay mất đi' là định luật bảo toàn năng lượng (định luật I). Phương án cuối sai vì nhiệt độ của hệ cô lập tiến tới cân bằng chứ không luôn giảm."
+    "explanation": "Bước 1: Phân biệt các cách phát biểu của định luật II nhiệt động lực học (Clausius và Kelvin - Planck).\nBước 2: Phát biểu Clausius nói về chiều truyền nhiệt tự phát: nhiệt không thể tự truyền từ một vật sang vật nóng hơn.\nBước 3: Kết luận đáp án đúng là 'Nhiệt không thể tự truyền từ vật lạnh sang vật nóng hơn'."
   },
   {
     "id": "phys12_w5_q2",
@@ -1071,7 +1071,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Kelvin - Planck: không thể biến hoàn toàn nhiệt thành công trong chu trình với một nguồn nhiệt duy nhất.",
-    "explanation": "Kelvin - Planck: không thể chế tạo động cơ chạy theo chu trình mà chỉ lấy nhiệt từ một nguồn rồi biến toàn bộ thành công. Muốn có công liên tục phải có thêm nguồn lạnh để toả bớt nhiệt. Các phương án còn lại đều thực hiện được: tủ lạnh dùng công điện để chuyển nhiệt (không vi phạm vì có tiêu tốn công), mọi động cơ thực đều có η < 100%, tua-bin hơi nước là động cơ nhiệt có nguồn nóng (lò hơi) và nguồn lạnh (bình ngưng)."
+    "explanation": "Bước 1: Nhắc lại phát biểu Kelvin - Planck về định luật II nhiệt động lực học.\nBước 2: Không thể chế tạo một động cơ hoạt động tuần hoàn theo chu trình mà chỉ nhận nhiệt từ một nguồn duy nhất và biến hoàn toàn nhiệt đó thành công (tức η = 100%).\nBước 3: Kết luận điều không thể thực hiện là chế tạo động cơ chu trình chỉ nhận nhiệt từ một nguồn và biến hoàn toàn thành công."
   },
   {
     "id": "phys12_w5_q3",
@@ -1090,7 +1090,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Quá trình bất thuận nghịch là quá trình không thể tự diễn ra theo chiều ngược lại.",
-    "explanation": "Nhiệt truyền từ cốc nước nóng ra không khí lạnh hơn xảy ra tự nhiên, nhưng quá trình ngược (nước tự nóng lên bằng cách lấy nhiệt từ không khí lạnh hơn) không bao giờ tự xảy ra: đó là quá trình bất thuận nghịch, phù hợp phát biểu Clausius. Ba phương án còn lại là các mô hình lí tưởng (không ma sát, chuẩn tĩnh, thuận nghịch). Thực tế mọi quá trình tự nhiên đều bất thuận nghịch ở mức độ nào đó, do ma sát, truyền nhiệt, khuếch tán."
+    "explanation": "Bước 1: Phân biệt quá trình thuận nghịch (lí tưởng, có thể tự đảo ngược không để lại biến đổi ở môi trường) và quá trình bất thuận nghịch.\nBước 2: Cốc nước nóng nguội dần đến nhiệt độ phòng là quá trình truyền nhiệt tự nhiên từ nóng sang lạnh; quá trình ngược lại (nước tự nóng lên từ phòng lạnh hơn) không bao giờ tự xảy ra.\nBước 3: Kết luận cốc nước nóng nguội dần đến nhiệt độ phòng là quá trình bất thuận nghịch trong thực tế."
   },
   {
     "id": "phys12_w5_q4",
@@ -1109,7 +1109,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Entropy đo mức độ mất trật tự; hệ cô lập tự nhiên chuyển sang trạng thái mất trật tự hơn.",
-    "explanation": "Định luật II dạng entropy: với hệ cô lập, ΔS ≥ 0; dấu bằng chỉ cho quá trình thuận nghịch lí tưởng, còn mọi quá trình tự nhiên thực đều có ΔS > 0. Vì vậy entropy cho biết chiều diễn biến tự nhiên (như nhiệt chạy từ nóng sang lạnh). Entropy của hệ không thể 'luôn giảm' (sẽ trái định luật II) và không bằng 0 một cách tổng quát. Lưu ý: entropy của một phần hệ có thể giảm (nước đóng băng) nhưng tổng entropy cả hệ và môi trường vẫn tăng."
+    "explanation": "Bước 1: Áp dụng nguyên lí tăng entropy (dạng phát biểu thống kê của định luật II nhiệt động lực học).\nBước 2: Với một hệ cô lập, độ biến thiên entropy thoả mãn ΔS ≥ 0 (dấu '=' chỉ xảy ra ở quá trình thuận nghịch lí tưởng, còn quá trình tự nhiên thực luôn có ΔS > 0).\nBước 3: Kết luận trong quá trình tự nhiên của hệ cô lập, entropy tăng (hoặc tối đa không đổi nếu thuận nghịch lí tưởng)."
   },
   {
     "id": "phys12_w5_q5",
@@ -1147,7 +1147,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Phát biểu Clausius cấm sự truyền nhiệt TỰ ĐỘNG (không có tác động bên ngoài) từ lạnh sang nóng.",
-    "explanation": "Clausius chỉ cấm nhiệt truyền từ vật lạnh sang vật nóng một cách tự phát. Tủ lạnh dùng công điện A của máy nén để cưỡng bức quá trình đó: nhiệt toả ra dàn nóng Q₁ = Q₂ + A, lớn hơn nhiệt lấy từ ngăn lạnh Q₂. Entropy của toàn hệ (tủ, điện, môi trường) vẫn tăng. Phương án 'có vi phạm' bỏ quên vai trò của công. Phương án cuối sai về sự kiện vật lí: dàn nóng luôn có nhiệt độ cao hơn ngăn lạnh."
+    "explanation": "Bước 1: Đối chiếu hoạt động của tủ lạnh với phát biểu Clausius của định luật II nhiệt động lực học.\nBước 2: Clausius chỉ cấm nhiệt TỰ TRUYỀN từ vật lạnh sang vật nóng; tủ lạnh không tự xảy ra quá trình này mà tiêu thụ công điện của máy nén (Q₁ = Q₂ + A).\nBước 3: Kết luận tủ lạnh không vi phạm phát biểu Clausius vì có tiêu thụ công của động cơ điện."
   },
   {
     "id": "phys12_w5_q7",
@@ -1185,7 +1185,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Tính công cực đại theo hiệu suất Carnot η = 1 − T₂/T₁, rồi loại các giá trị vượt quá.",
-    "explanation": "Hiệu suất cực đại: η = 1 − 300/500 = 0,4 nên A_max = 0,4 × 1000 = 400 J. Chỉ A ≤ 400 J mới khả thi; với động cơ thực, A < 400 J. Vậy 300 J (η = 30%) là hợp lí. 450 J và 500 J vượt giới hạn Carnot (η = 45%, 50%) nên vi phạm định luật II. 1000 J ứng với η = 100%, vi phạm phát biểu Kelvin - Planck. Kiểm tra bằng entropy: với A = 300 J, Q₂ = 700 J: ΔS = 700/300 − 1000/500 ≈ +0,33 J/K > 0 (thoả mãn)."
+    "explanation": "Bước 1: Tính hiệu suất cực đại (Carnot) của động cơ nhiệt: η_max = 1 − T₂/T₁.\nBước 2: Thay T₁ = 500 K, T₂ = 300 K: η_max = 1 − 300/500 = 0,4 (40%). Công cực đại có thể sinh ra mỗi chu trình: A_max = η_max·Q₁ = 0,4 × 1000 = 400 J.\nBước 3: Động cơ thực chỉ sinh công A ≤ 400 J, nên trong các phương án chỉ có 300 J là thực hiện được (450 J, 500 J, 1000 J đều vượt giới hạn Carnot)."
   },
   {
     "id": "phys12_w5_q9",
@@ -1204,7 +1204,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Mỗi phân tử ở nửa trái với xác suất 1/2; các phân tử độc lập nên nhân xác suất.",
-    "explanation": "Mỗi phân tử có xác suất 1/2 ở nửa trái, các phân tử độc lập ⇒ P = (1/2)¹⁰ = 1/1024 ≈ 9,8×10⁻⁴.\nPhương án 1/20 và 1/10 là cộng hoặc nhân với 10 thay vì lũy thừa. Phương án 1/512 là (1/2)⁹, thiếu một phân tử. Với số phân tử cỡ 10²³ xác suất này nhỏ đến mức không bao giờ quan sát được: đó là cách giải thích thống kê vì sao khí luôn tự lan ra toàn bình và entropy tăng."
+    "explanation": "Bước 1: Áp dụng quy tắc nhân xác suất cho các phân tử chuyển động độc lập.\nBước 2: Mỗi phân tử có xác suất ở nửa trái là p = 1/2. Với 10 phân tử độc lập, xác suất cả 10 cùng ở nửa trái là P = (1/2)¹⁰.\nBước 3: Tính giá trị: P = 1/1024 ≈ 9,8×10⁻⁴ (chú ý 1/512 là (1/2)⁹, còn 1/10 và 1/20 là nhầm phép nhân)."
   },
   {
     "id": "phys12_w5_q10",
@@ -1223,7 +1223,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Năng lượng nhiệt hút vào đúng bằng công sinh ra thì định luật I vẫn thoả; hãy xét xem có nguồn lạnh hay không.",
-    "explanation": "Động cơ hút Q từ một nguồn duy nhất (nước biển) và biến hoàn toàn thành công A = Q: định luật I (bảo toàn năng lượng) vẫn thoả vì năng lượng không mất đi, nhưng trái phát biểu Kelvin - Planck của định luật II vì không có nguồn lạnh để toả nhiệt (nên η = 100%). Loại động cơ giả tưởng này gọi là động cơ vĩnh cửu loại hai. Phương án Clausius không đúng vì ý tưởng không nói đến truyền nhiệt giữa hai vật. Muốn chạy được phải có chênh lệch nhiệt độ, ví dụ dùng sự chênh nhiệt giữa nước mặt và nước sâu."
+    "explanation": "Bước 1: Kiểm tra sự phù hợp của động cơ đề xuất với định luật I và định luật II nhiệt động lực học.\nBước 2: Động cơ chỉ lấy nhiệt từ một nguồn (nước biển 20 °C) và biến toàn bộ thành công A = Q mà không có nguồn lạnh toả nhiệt (hiệu suất 100%).\nBước 3: Kết luận ý tưởng này vi phạm phát biểu Kelvin - Planck (định luật II) vì chỉ dùng một nguồn nhiệt (động cơ vĩnh cửu loại hai)."
   },
   {
     "id": "phys12_w6_q1",
@@ -1242,7 +1242,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Khí lí tưởng bỏ qua thể tích phân tử và lực tương tác phân tử, trừ lúc va chạm.",
-    "explanation": "Mô hình khí lí tưởng: (1) khí gồm rất nhiều phân tử, kích thước nhỏ không đáng kể so với khoảng cách trung bình giữa chúng; (2) các phân tử chuyển động hỗn loạn không ngừng; (3) bỏ qua tương tác giữa các phân tử trừ lúc va chạm; (4) va chạm giữa các phân tử với nhau và với thành bình là va chạm đàn hồi. Phương án có lực hút đáng kể hoặc phân tử đứng yên thuộc chất lỏng, chất rắn. Phương án cuối vô lí vì phân tử chiếm thể tích nhỏ trong bình."
+    "explanation": "Bước 1: Nhắc lại các giả thiết cơ bản của mô hình khí lí tưởng.\nBước 2: Các phân tử có kích thước rất nhỏ so với khoảng cách trung bình giữa chúng, chuyển động hỗn loạn không ngừng và chỉ tương tác (va chạm đàn hồi) khi va chạm.\nBước 3: Kết luận đặc điểm đúng là 'Kích thước phân tử rất nhỏ so với khoảng cách giữa chúng; chỉ tương tác khi va chạm'."
   },
   {
     "id": "phys12_w6_q2",
@@ -1280,7 +1280,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Hãy nghĩ tới lực trung bình do vô số va chạm nhỏ của các phân tử.",
-    "explanation": "Mỗi phân tử đập vào thành bình bị đổi hướng, động lượng biến thiên, theo định luật II Newton thành bình chịu một lực. Vô số va chạm xảy ra mỗi giây tạo thành lực trung bình ổn định lên mỗi đơn vị diện tích, đó chính là áp suất. Áp suất khí không do trọng lượng của khối khí (tác dụng lên mọi thành như nhau, kể cả thành bên và nắp trên). Lực hút giữa các phân tử bị bỏ qua trong mô hình khí lí tưởng và không tạo ra áp suất lên thành."
+    "explanation": "Bước 1: Giải thích nguồn gốc vi mô của áp suất chất khí theo thuyết động học phân tử.\nBước 2: Các phân tử khí chuyển động hỗn loạn va chạm liên tục vào thành bình, đổi hướng động lượng và truyền xung lượng (lực) lên thành bình.\nBước 3: Tổng hợp vô số va chạm trên mỗi đơn vị diện tích tạo ra áp suất khí tác dụng đều lên mọi thành bình."
   },
   {
     "id": "phys12_w6_q4",
@@ -1337,7 +1337,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "E_đ = (3/2)kT chỉ phụ thuộc T; còn v = √(3kT/m) phụ thuộc cả khối lượng phân tử.",
-    "explanation": "Cùng nhiệt độ thì động năng tịnh tiến trung bình (3/2)kT của mọi phân tử bằng nhau. Vì E = ½mv² nên phân tử nhẹ hơn phải chuyển động nhanh hơn: v_H₂/v_O₂ = √(32/2) = 4. Do đó tốc độ căn quân phương của H₂ gấp khoảng 4 lần O₂. Phương án 'động năng của O₂ lớn hơn vì nặng hơn' nhầm khối lượng với động năng. Phương án 'bằng nhau về tốc độ' bỏ qua khối lượng phân tử."
+    "explanation": "Bước 1: So sánh động năng tịnh tiến trung bình E_đ = (3/2)kT và tốc độ căn quân phương v_rms = √(3kT/m).\nBước 2: Hai khí cùng ở T = 300 K nên động năng tịnh tiến trung bình bằng nhau. Vì khối lượng phân tử H₂ (M = 2 g/mol) nhỏ hơn O₂ (M = 32 g/mol) nên v_rms(H₂) > v_rms(O₂) (gấp √16 = 4 lần).\nBước 3: Kết luận động năng tịnh tiến trung bình bằng nhau; tốc độ căn quân phương của H₂ lớn hơn."
   },
   {
     "id": "phys12_w6_q7",
@@ -1356,7 +1356,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Thể tích giảm một nửa thì mật độ phân tử n thay đổi thế nào? ⟨v²⟩ phụ thuộc T.",
-    "explanation": "Số phân tử N không đổi, V giảm còn V/2 nên mật độ n = N/V tăng gấp đôi. Nhiệt độ không đổi nên ⟨v²⟩ không đổi. Do đó p = (1/3)mn⟨v²⟩ tăng gấp đôi. Đây chính là định luật Boyle - Mariotte pV = const theo cách giải thích vi mô. Phương án 'giảm một nửa' nhầm chiều. Phương án 'tăng gấp bốn' nhầm n tỉ lệ với 1/V². Phương án 'không đổi' bỏ qua sự thay đổi của n."
+    "explanation": "Bước 1: Sử dụng công thức áp suất khí theo thuyết động học phân tử: p = (1/3)mn⟨v²⟩, với mật độ phân tử n = N/V.\nBước 2: Nhiệt độ không đổi nên ⟨v²⟩ không đổi. Thể tích V giảm một nửa (V' = V/2) và số phân tử N giữ nguyên nên mật độ n tăng gấp đôi (n' = 2n).\nBước 3: Suy ra áp suất p tăng gấp đôi (phù hợp định luật Boyle - Mariotte)."
   },
   {
     "id": "phys12_w6_q8",
@@ -1432,7 +1432,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Nhiệt độ cao thì phân tử chuyển động nhanh hơn, tốc độ có xác suất lớn nhất thay đổi thế nào?",
-    "explanation": "Tốc độ có xác suất lớn nhất v_p = √(2kT/m) tăng theo √T nên đỉnh đường cong dịch sang phải. Vì tổng số phân tử không đổi (diện tích dưới đường cong là hằng số) nên khi đường cong trải rộng ra vùng tốc độ lớn thì đỉnh phải thấp đi. Phương án 'dịch sang trái và cao lên' đúng với trường hợp nhiệt độ giảm. Phương án 'giữ nguyên vị trí' sai vì v_p phụ thuộc T. Đường cong không bao giờ thành đường thẳng."
+    "explanation": "Bước 1: Xét hàm phân bố tốc độ Maxwell - Boltzmann theo nhiệt độ T.\nBước 2: Khi T tăng, tốc độ có xác suất lớn nhất v_p = √(2kT/m) tăng nên đỉnh đường cong dịch sang phải. Vì tổng số phân tử (diện tích dưới đường cong) không đổi, đường cong trải rộng hơn và đỉnh hạ thấp xuống.\nBước 3: Kết luận đỉnh dịch sang phải, thấp đi và đường cong rộng hơn; diện tích dưới đường cong không đổi."
   },
   {
     "id": "phys12_w7_q2",
@@ -1451,7 +1451,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "v_rms = √(3kT/m) nên v_rms tỉ lệ với căn bậc hai của T.",
-    "explanation": "Từ v_rms = √(3kT/m) suy ra v₂/v₁ = √(T₂/T₁) = √4 = 2.\nPhương án 4 lần nhầm v tỉ lệ thuận với T (đó là động năng). Phương án 16 lần nhầm v tỉ lệ với T². Phương án 1,41 lần là √2, ứng với trường hợp T tăng gấp đôi. Nhớ: động năng ∝ T, còn tốc độ ∝ √T."
+    "explanation": "Bước 1: Áp dụng công thức tốc độ căn quân phương của phân tử khí: v_rms = √(3kT/m) ⇒ v_rms ∝ √T.\nBước 2: Khi nhiệt độ tuyệt đối tăng 4 lần (T₂ = 4T₁), tỉ số tốc độ là v₂/v₁ = √(T₂/T₁) = √4 = 2.\nBước 3: Kết luận tốc độ căn quân phương tăng lên 2 lần (lưu ý động năng mới tăng 4 lần)."
   },
   {
     "id": "phys12_w7_q3",
@@ -1470,7 +1470,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Tỉ lệ của ba tốc độ là √2 : √(8/π) : √3, tức khoảng 1,41 : 1,60 : 1,73.",
-    "explanation": "Các công thức: v_p = √(2RT/M), v_tb = √(8RT/πM), v_rms = √(3RT/M). So sánh các hệ số dưới căn: 2 < 8/π ≈ 2,55 < 3. Do đó v_p < v_tb < v_rms (tỉ lệ khoảng 1 : 1,13 : 1,22). Ba tốc độ chỉ bằng nhau nếu mọi phân tử có cùng tốc độ, điều không đúng vì tốc độ phân tử phân bố rộng. Đuôi phân bố về phía tốc độ lớn kéo v_rms lên cao nhất."
+    "explanation": "Bước 1: Viết biểu thức ba tốc độ đặc trưng trong phân bố Maxwell - Boltzmann: v_p = √(2RT/M), v_tb = √(8RT/(πM)), v_rms = √(3RT/M).\nBước 2: So sánh các hệ số dưới căn: 2 < 8/π (≈ 2,55) < 3.\nBước 3: Suy ra thứ tự luôn đúng với mọi khí lí tưởng ở cùng nhiệt độ là v_p < v_tb < v_rms."
   },
   {
     "id": "phys12_w7_q4",
@@ -1546,7 +1546,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Hãy nghĩ tới việc tốc độ phân tử khí không đồng nhất mà có phân bố.",
-    "explanation": "Theo phân bố Maxwell - Boltzmann, phân tử khí có đủ mọi tốc độ; tỉ lệ phân tử có tốc độ rất lớn giảm rất nhanh nhưng không bằng 0. Với hydro (nhẹ), tỉ lệ phân tử vượt 11,2 km/s ở tầng khí quyển trên cao, nơi nhiệt độ cao và ít va chạm, đủ để theo thời gian dài mất hết hydro. Với N₂, O₂ nặng hơn nhiều, đuôi này nhỏ đến mức không đáng kể. Phương án 'tất cả phân tử bằng v_rms' mâu thuẫn với phân bố tốc độ."
+    "explanation": "Bước 1: Dựa vào đặc điểm đường cong phân bố tốc độ Maxwell - Boltzmann của các phân tử khí.\nBước 2: Dù v_rms của H₂ (≈ 1,9 km/s) nhỏ hơn tốc độ thoát 11,2 km/s, đường cong phân bố có đuôi kéo dài về phía tốc độ rất lớn nên luôn có một tỉ lệ nhỏ phân tử H₂ đạt tốc độ vượt 11,2 km/s.\nBước 3: Qua hàng tỉ năm ở tầng khí quyển trên cao, các phân tử thuộc phần đuôi này thoát ra vũ trụ làm khí quyển mất dần hydro."
   },
   {
     "id": "phys12_w7_q8",
@@ -1622,7 +1622,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Nhiệt lượng kế có vỏ cách nhiệt (thường là hai lớp, giữa có lớp không khí hoặc xốp).",
-    "explanation": "Cơ sở của phương pháp là phương trình cân bằng nhiệt: nhiệt toả ra bằng nhiệt thu vào, chỉ đúng khi hệ cô lập. Nhiệt lượng kế có vỏ cách nhiệt, có nắp đậy giúp giảm tối đa nhiệt truyền ra ngoài. Nó không làm nước nóng nhanh hơn, không đo khối lượng (việc này dùng cân) và không đo trực tiếp c (c phải tính từ phương trình cân bằng nhiệt). Cũng cần quấy nhẹ nước để nhiệt độ đồng đều trước khi đọc nhiệt kế."
+    "explanation": "Bước 1: Nêu nguyên tắc của phương pháp hỗn hợp đo nhiệt dung riêng: áp dụng phương trình cân bằng nhiệt Q_toả = Q_thu.\nBước 2: Phương trình này chỉ chính xác khi hệ trao đổi nhiệt được cô lập với môi trường ngoài.\nBước 3: Kết luận nhiệt lượng kế có vỏ cách nhiệt và nắp đậy dùng để hạn chế sự trao đổi nhiệt giữa các chất trong bình với môi trường bên ngoài."
   },
   {
     "id": "phys12_w8_q2",
@@ -1641,7 +1641,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Sau một thời gian dài trong nước sôi, vật và nước đạt cân bằng nhiệt.",
-    "explanation": "Khi đặt khối kim loại trong nước sôi đủ lâu, vật đạt cân bằng nhiệt với nước sôi nên có nhiệt độ bằng nhiệt độ sôi của nước (≈ 100 °C, giảm chút ít nếu ở vùng cao). Nhiệt độ phòng hoặc 0 °C là các nhiệt độ không liên quan đến vật vừa lấy ra từ nước sôi. Việc lấy trung bình cộng không có cơ sở vật lí. Cần chuyển vật nhanh sang nhiệt lượng kế để giảm mất nhiệt trên đường đi."
+    "explanation": "Bước 1: Áp dụng nguyên lí cân bằng nhiệt khi ngâm khối kim loại trong nước đang sôi.\nBước 2: Sau khoảng 10 phút đun, khối kim loại đạt cân bằng nhiệt với nước sôi nên nhiệt độ của nó bằng nhiệt độ nước sôi.\nBước 3: Kết luận nhiệt độ ban đầu của khối kim loại lấy bằng nhiệt độ của nước sôi (khoảng 100 °C ở áp suất khí quyển chuẩn)."
   },
   {
     "id": "phys12_w8_q3",
@@ -1660,7 +1660,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Sai số dụng cụ thường lấy bằng nửa độ chia nhỏ nhất.",
-    "explanation": "Quy ước thông thường trong thực hành vật lí: sai số dụng cụ bằng một nửa độ chia nhỏ nhất của thang đo. Với nhiệt kế chia 1 °C, sai số là 0,5 °C. Khi tính hiệu nhiệt độ Δt = t₂ − t₁, sai số cộng lại thành 1 °C. Phương án 1 °C là cả độ chia, 0,1 °C là sai số của nhiệt kế chia 0,2 °C, 2 °C không có cơ sở."
+    "explanation": "Bước 1: Áp dụng quy ước xác định sai số dụng cụ đo có vạch chia trong thực hành Vật lí.\nBước 2: Sai số dụng cụ Δ_dc thường được lấy bằng một nửa độ chia nhỏ nhất (ĐCNN): Δ_dc = (1/2) × 1 °C = 0,5 °C.\nBước 3: Kết luận sai số dụng cụ của nhiệt kế là 0,5 °C."
   },
   {
     "id": "phys12_w8_q4",
@@ -1698,7 +1698,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Khi mất nhiệt ra ngoài, nhiệt độ cân bằng đo được thấp hơn giá trị lí tưởng.",
-    "explanation": "Nếu hao phí nhiệt ra môi trường thì nhiệt độ cân bằng đo được thấp hơn nhiệt độ lí tưởng. Khi đó độ tăng nhiệt độ của nước Δt_nước nhỏ hơn và độ giảm nhiệt độ của khối kim loại lớn hơn so với trường hợp không hao phí. Vì c = Q_thu/(mΔt_kim loại) nên cả hai thay đổi này đều làm giá trị c tính ra nhỏ hơn giá trị thực. Cách giảm sai số: dùng nhiệt lượng kế cách nhiệt tốt, thao tác nhanh, đậy nắp và đo ngay."
+    "explanation": "Bước 1: Xét ảnh hưởng của hao phí nhiệt ra môi trường đến công thức tính nhiệt dung riêng: c = Q_thu/(m·Δt_kim loại).\nBước 2: Khi có toả nhiệt ra môi trường, nhiệt độ cân bằng thực tế thấp hơn lí tưởng ⇒ Δt_nước (và Q_thu tính được) nhỏ hơn, đồng thời Δt_kim loại lớn hơn.\nBước 3: Tử số giảm và mẫu số tăng nên giá trị c đo được thường nhỏ hơn giá trị thực."
   },
   {
     "id": "phys12_w8_q6",
@@ -1717,7 +1717,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Công thức dùng là Q = λm với m là khối lượng phần đá thực sự tan.",
-    "explanation": "Lớp nước ở 0 °C bám bên ngoài viên đá không cần nhiệt nóng chảy nhưng sẽ được cân cùng viên đá, khiến khối lượng m dùng trong Q = λm lớn hơn thực tế, làm λ tính ra nhỏ hơn giá trị đúng. Lau khô không làm đá lạnh hơn 0 °C, không thay đổi λ (là tính chất của chất), và cũng không phải để tan nhanh hơn. Ngoài ra nên dùng đá đang tan (đúng 0 °C) để không cần thêm nhiệt đưa đá từ nhiệt độ thấp lên 0 °C."
+    "explanation": "Bước 1: Xét công thức tính nhiệt nóng chảy riêng từ thí nghiệm: Q = λm ⇒ λ = Q/m.\nBước 2: Lớp nước lỏng ở 0 °C bám ngoài viên đá không cần nhận nhiệt nóng chảy nhưng nếu không lau khô sẽ bị cân chung vào khối lượng m.\nBước 3: Lau khô đá để lớp nước bám ngoài không bị tính nhầm vào khối lượng nước đá cần làm tan (tránh làm λ tính ra bị nhỏ hơn thực tế)."
   },
   {
     "id": "phys12_w8_q7",
@@ -1812,7 +1812,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Dùng hệ thức T(K) = t(°C) + 273.",
-    "explanation": "T = t + 273 = 87 + 273 = 360 K.\nPhương án 186 K do trừ 273 thay vì cộng (87 − 273 = −186). Phương án 87 K là chưa đổi thang. Phương án 273 K chỉ là điểm đóng băng của nước. Đây là kĩ năng nền tảng cho mọi bài toán chất khí và động cơ nhiệt, vì các công thức đều dùng nhiệt độ tuyệt đối."
+    "explanation": "Bước 1: Áp dụng công thức đổi từ thang Celsius sang thang Kelvin: T = t + 273.\nBước 2: Thay t = 87 °C vào công thức: T = 87 + 273 = 360 K.\nBước 3: Kết luận nhiệt độ tương ứng là 360 K (tránh nhầm trừ 273 ra 186 K)."
   },
   {
     "id": "phys12_w9_q2",
@@ -1850,7 +1850,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Dùng công thức η = 1 − T₂/T₁ với T tính bằng K.",
-    "explanation": "η = 1 − T₂/T₁ = 1 − 300/600 = 0,5 = 50%.\nPhương án 200% là T₁/T₂ (hiệu suất không bao giờ vượt 100%). Phương án 100% không thể đạt được vì cần T₂ = 0 K. Phương án 25% không có cơ sở tính toán. Nhớ: nhiệt độ trong công thức phải là nhiệt độ Kelvin."
+    "explanation": "Bước 1: Áp dụng công thức hiệu suất cực đại của động cơ Carnot: η = 1 − T₂/T₁.\nBước 2: Thay T₁ = 600 K (nguồn nóng) và T₂ = 300 K (nguồn lạnh): η = 1 − 300/600 = 0,5.\nBước 3: Đổi sang phần trăm: η = 50%."
   },
   {
     "id": "phys12_w9_q4",
@@ -1926,7 +1926,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Tốc độ căn quân phương tỉ lệ với căn bậc hai của T (v_rms ∝ √T).",
-    "explanation": "v₂/v₁ = √(T₂/T₁) = √(1200/300) = √4 = 2.\nPhương án 4 lần là tỉ số nhiệt độ (và cũng là tỉ số động năng), không phải tỉ số tốc độ. Phương án 16 lần nhầm v ∝ T². Phương án 1,41 lần ứng với nhiệt độ tăng gấp đôi. Chú ý phân biệt: động năng ∝ T, tốc độ ∝ √T."
+    "explanation": "Bước 1: Áp dụng mối liên hệ giữa tốc độ căn quân phương và nhiệt độ tuyệt đối: v_rms = √(3kT/m) ⇒ v ∝ √T.\nBước 2: Thay T₁ = 300 K và T₂ = 1200 K: v₂/v₁ = √(1200/300) = √4 = 2.\nBước 3: Kết luận tốc độ căn quân phương tăng lên 2 lần (còn tỉ số 4 lần là của động năng)."
   },
   {
     "id": "phys12_w9_q8",
@@ -2002,7 +2002,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Hãy kiểm tra đơn vị: Pa·m³ = J; vậy R = pV/(nT) có đơn vị J/(mol·K).",
-    "explanation": "Với p đo bằng Pa, V bằng m³ thì pV có đơn vị J, nên R = pV/(nT) có đơn vị J/(mol·K) và giá trị R ≈ 8,31. Giá trị 0,082 là R khi p tính bằng atm và V bằng lít (đơn vị L·atm/(mol·K)), không phải J/(mol·K). Số 22,4 là thể tích (lít) của 1 mol khí ở điều kiện tiêu chuẩn. Giá trị 1,38×10⁻²³ J/K là hằng số Boltzmann k = R/N_A, dùng cho một phân tử chứ không phải một mol."
+    "explanation": "Bước 1: Xét phương trình trạng thái Clapeyron - Mendeleev: pV = nRT ⇒ R = pV/(nT).\nBước 2: Trong hệ SI: p đo bằng Pa (N/m²), V đo bằng m³ nên tích pV có đơn vị J; n đo bằng mol, T đo bằng K ⇒ R có đơn vị J/(mol·K).\nBước 3: Giá trị chuẩn trong hệ SI là R ≈ 8,31 J/(mol·K) (khác với 0,082 L·atm/(mol·K) hay k = 1,38×10⁻²³ J/K)."
   },
   {
     "id": "phys12_w10_q2",
@@ -2192,7 +2192,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Nén khí lại (V giảm) thì áp suất khí tăng hay giảm?",
-    "explanation": "Với lượng khí xác định, nhiệt độ không đổi (quá trình đẳng nhiệt): p₁V₁ = p₂V₂ hay pV = hằng số, nên p tỉ lệ nghịch với V. Nén khí thì thể tích giảm, mật độ phân tử tăng, số va chạm lên thành bình tăng nên áp suất tăng. Phương án 'tỉ lệ thuận với nhiệt độ tuyệt đối' là định luật Charles (đẳng tích) và 'V tỉ lệ thuận T' là định luật Gay-Lussac (đẳng áp)."
+    "explanation": "Bước 1: Nhắc lại nội dung định luật Boyle - Mariotte cho quá trình đẳng nhiệt của một lượng khí xác định.\nBước 2: Ở nhiệt độ không đổi, tích pV = hằng số (p₁V₁ = p₂V₂), tức áp suất p tỉ lệ nghịch với thể tích V.\nBước 3: Kết luận đáp án đúng là 'Áp suất tỉ lệ nghịch với thể tích (pV = hằng số)'."
   },
   {
     "id": "phys12_w11_q2",
@@ -2211,7 +2211,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "pV = hằng số thì p = hằng số/V, là dạng hàm nghịch biến.",
-    "explanation": "Vì pV = hằng số nên p = C/V, đồ thị trong hệ (V, p) là một nhánh hypebol. Đường thẳng qua gốc toạ độ là đồ thị của quá trình đẳng tích trong hệ (T, p) hoặc đẳng áp trong hệ (T, V). Đường thẳng song song trục V ứng với p không đổi (đẳng áp trong hệ (V, p)). Các đường đẳng nhiệt ở nhiệt độ cao hơn nằm xa gốc toạ độ hơn."
+    "explanation": "Bước 1: Từ định luật Boyle - Mariotte cho quá trình đẳng nhiệt: pV = C (hằng số) ⇒ p = C/V.\nBước 2: Trong hệ toạ độ (V, p), hàm số p = C/V (với V > 0, p > 0) có đồ thị là một đường cong hypebol ở góc phần tư thứ nhất.\nBước 3: Kết luận đường biểu diễn quá trình đẳng nhiệt trên đồ thị (V, p) là một nhánh hypebol."
   },
   {
     "id": "phys12_w11_q3",
@@ -2306,7 +2306,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Các điểm trên cùng đường đẳng nhiệt có tích pV bằng nhau.",
-    "explanation": "Tại A: pV = 3 × 2 = 6 atm·lít. Kiểm tra từng điểm: (3 lít; 2 atm) cho pV = 6 ✓; (4 lít; 2 atm) cho 8 ✗; (1 lít; 4 atm) cho 4 ✗; (6 lít; 2 atm) cho 12 ✗. Vậy chỉ điểm (3 lít; 2 atm) nằm trên cùng đường đẳng nhiệt với A. Mẹo: khi V tăng bao nhiêu lần thì p phải giảm bấy nhiêu lần (2 → 3 là ×1,5 thì 3 → 2 là ÷1,5)."
+    "explanation": "Bước 1: Áp dụng định luật Boyle - Mariotte: các điểm thuộc cùng một đường đẳng nhiệt có tích p·V bằng nhau.\nBước 2: Tại A: p_A·V_A = 3 × 2 = 6 atm·lít. Thử các phương án: (3 lít; 2 atm) cho 2 × 3 = 6; các điểm khác cho 4, 12, 8 (khác 6).\nBước 3: Kết luận điểm (V = 3 lít; p = 2 atm) nằm trên cùng đường đẳng nhiệt với A."
   },
   {
     "id": "phys12_w11_q8",
@@ -2363,7 +2363,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Tính tích pV của mỗi lần đo và so sánh: nếu T không đổi thì các tích gần bằng nhau.",
-    "explanation": "Tích pV từng lần: 30×1,00 = 30; 20×1,50 = 30; 15×2,00 = 30; 12×2,80 = 33,6; 10×3,00 = 30 (đơn vị cm³·atm). Bốn lần đều cho 30, riêng lần 4 cho 33,6 (lệch gần 12%). Vì vậy lần 4 là số liệu bất thường, có thể do đọc sai thể tích (với p = 2,80 atm thì V đúng phải là 30/2,80 ≈ 10,7 cm³, chứ không phải 12 cm³) hoặc do khí nóng lên khi nén quá nhanh làm pV tăng. Các lần 2, 3, 5 phù hợp pV = 30."
+    "explanation": "Bước 1: Kiểm tra tính ổn định của tích pV theo định luật Boyle - Mariotte (với nhiệt độ không đổi, pV = hằng số).\nBước 2: Tính pV từng lần: Lần 1: 30×1,00 = 30; Lần 2: 20×1,50 = 30; Lần 3: 15×2,00 = 30; Lần 4: 12×2,80 = 33,6; Lần 5: 10×3,00 = 30 (cm³·atm).\nBước 3: Lần 4 cho tích 33,6 lệch ~12% so với hằng số 30, nên lần 4 (12 cm³; 2,80 atm) có khả năng sai nhiều nhất."
   },
   {
     "id": "phys12_w12_q1",
@@ -2382,7 +2382,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Khi nung nóng khí trong bình kín thì áp suất tăng, tức p và T cùng chiều.",
-    "explanation": "Với quá trình đẳng tích: p₁/T₁ = p₂/T₂ hay p/T = hằng số, tức áp suất tỉ lệ thuận với nhiệt độ tuyệt đối. Phương án pT = hằng số là tỉ lệ nghịch (sai chiều). Phương án p/V = hằng số không đúng vì V không đổi và p thay đổi theo T. Phương án pT² = hằng số không có cơ sở. Cơ sở vi mô: nhiệt độ tăng thì động năng phân tử tăng, va chạm vào thành bình mạnh hơn nên p tăng."
+    "explanation": "Bước 1: Nhắc lại định luật Charles cho quá trình đẳng tích của một lượng khí xác định.\nBước 2: Khi thể tích V không đổi, áp suất p tỉ lệ thuận với nhiệt độ tuyệt đối T: p₁/T₁ = p₂/T₂.\nBước 3: Kết luận hệ thức đúng là p/T = hằng số."
   },
   {
     "id": "phys12_w12_q2",
@@ -2401,7 +2401,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "p/T = hằng số nghĩa là p = hằng số × T.",
-    "explanation": "Từ p = (hằng số)·T, đồ thị p theo T là đường thẳng đi qua gốc toạ độ (phần đường nét liền ứng với T > 0, đường kéo dài chạm gốc 0 K, vì không thể làm lạnh khí tới 0 K). Hypebol là đồ thị đẳng nhiệt trong hệ (V, p). Đường thẳng song song trục T ứng với p không đổi (đẳng áp). Đường thẳng song song trục p ứng với T không đổi (đẳng nhiệt). Nếu dùng nhiệt độ Celsius, đường thẳng cắt trục t tại −273 °C."
+    "explanation": "Bước 1: Từ định luật đẳng tích p = (hằng số)·T (với T tính bằng Kelvin).\nBước 2: Đây là hàm bậc nhất dạng y = ax không có hệ số tự do, nên đồ thị trong hệ (T, p) là đường thẳng hướng về gốc toạ độ O(0; 0).\nBước 3: Kết luận đồ thị là đường thẳng có đường kéo dài đi qua gốc toạ độ."
   },
   {
     "id": "phys12_w12_q3",
@@ -2496,7 +2496,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Bình kín, cứng, nên đây là quá trình gần đẳng tích.",
-    "explanation": "Bình kín và cứng nên thể tích gần như không đổi, số mol khí không đổi. Theo định luật Charles (đẳng tích) p/T = hằng số, nhiệt độ tăng thì áp suất tăng tỉ lệ thuận. Khi áp suất vượt giới hạn chịu đựng của vỏ bình, bình có thể nổ. Khí không tự biến mất, khối lượng khí không tăng khi nóng lên, và thể tích bình không giảm khi nóng (thậm chí còn nở ra rất ít)."
+    "explanation": "Bước 1: Xác định quá trình biến đổi trạng thái của khí trong bình kín, vỏ cứng khi bị đun nóng.\nBước 2: Thể tích bình hầu như không đổi (đẳng tích) và lượng khí không đổi, nên theo định luật p/T = hằng số, khi T tăng thì áp suất p tăng tỉ lệ thuận.\nBước 3: Áp suất tăng quá giới hạn bền của vỏ bình có thể gây nổ (chọn đáp án thứ hai)."
   },
   {
     "id": "phys12_w12_q8",
@@ -2572,7 +2572,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Khí nóng lên và dãn nở đẩy pittông, V và T biến đổi cùng chiều.",
-    "explanation": "Quá trình đẳng áp (p không đổi): V₁/T₁ = V₂/T₂ hay V/T = hằng số, nghĩa là thể tích tỉ lệ thuận với nhiệt độ tuyệt đối. VT = hằng số là tỉ lệ nghịch, sai chiều. V/p = hằng số không đúng vì p không đổi nhưng V vẫn thay đổi theo T. V·T² = hằng số không có cơ sở. Cơ sở vi mô: nhiệt độ tăng thì phân tử chuyển động nhanh hơn nên phải tăng thể tích để giữ áp suất không đổi."
+    "explanation": "Bước 1: Nhắc lại định luật Gay-Lussac cho quá trình đẳng áp của một lượng khí xác định.\nBước 2: Khi áp suất p không đổi, thể tích V tỉ lệ thuận với nhiệt độ tuyệt đối T: V₁/T₁ = V₂/T₂.\nBước 3: Kết luận hệ thức đúng là V/T = hằng số."
   },
   {
     "id": "phys12_w13_q2",
@@ -2610,7 +2610,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "V/T = hằng số nghĩa là V = hằng số × T.",
-    "explanation": "Từ V = (hằng số)·T, đồ thị V theo T là đường thẳng đi qua gốc toạ độ. Hệ số góc của đường này bằng nR/p, nên áp suất càng nhỏ thì đường càng dốc. Hypebol là đồ thị đẳng nhiệt trong hệ (V, p). Đường thẳng song song với trục T ứng với thể tích không đổi (đẳng tích trong hệ (T, V)). Hệ trục (T, V) không cho đường tròn đối với quá trình nào của khí lí tưởng."
+    "explanation": "Bước 1: Từ hệ thức đẳng áp V = (hằng số)·T (với T là nhiệt độ tuyệt đối Kelvin).\nBước 2: Đồ thị V theo T là hàm tuyến tính đi qua gốc toạ độ (đoạn thực nghiệm nét liền ứng với T > 0, đường kéo dài đi qua 0 K).\nBước 3: Kết luận đồ thị trong hệ (T, V) là đường thẳng có đường kéo dài đi qua gốc toạ độ."
   },
   {
     "id": "phys12_w13_q4",
@@ -2762,7 +2762,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Tìm hệ thức không cần giữ cố định đại lượng nào.",
-    "explanation": "Hệ thức pV/T = hằng số (hay p₁V₁/T₁ = p₂V₂/T₂) áp dụng cho mọi quá trình của một lượng khí xác định. Ba hệ thức còn lại là các trường hợp riêng: p₁V₁ = p₂V₂ khi T không đổi (đẳng nhiệt), p₁/T₁ = p₂/T₂ khi V không đổi (đẳng tích), V₁/T₁ = V₂/T₂ khi p không đổi (đẳng áp). Cả ba có thể suy ra từ hệ thức tổng quát bằng cách đặt T, V hoặc p bằng nhau."
+    "explanation": "Bước 1: Nhắc lại phương trình trạng thái của khí lí tưởng cho một lượng khí xác định.\nBước 2: Khi khối lượng khí không đổi, đại lượng pV/T luôn là hằng số trong mọi quá trình biến đổi trạng thái.\nBước 3: Kết luận biểu thức luôn đúng là p₁V₁/T₁ = p₂V₂/T₂ (ba phương án còn lại chỉ là các trường hợp riêng đẳng nhiệt, đẳng tích, đẳng áp)."
   },
   {
     "id": "phys12_w14_q2",
@@ -2857,7 +2857,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "T tỉ lệ với tích pV (vì pV/T không đổi).",
-    "explanation": "Vì pV/T = hằng số nên T ∝ pV. Tại trạng thái 1: pV = 1 × 2 = 2; tại trạng thái 3: pV = 2 × 4 = 8. Vậy T₃/T₁ = 8/2 = 4. (Quá trình 1→2 đẳng tích làm T tăng 2 lần; quá trình 2→3 đẳng áp làm T tăng thêm 2 lần; tích: 2 × 2 = 4.) Phương án 2 chỉ tính một quá trình, phương án 8 lấy nhầm tích pV của trạng thái 3, phương án 6 do cộng 2 + 4."
+    "explanation": "Bước 1: Áp dụng phương trình trạng thái khí lí tưởng: p₁V₁/T₁ = p₃V₃/T₃ ⇒ T₃/T₁ = (p₃V₃)/(p₁V₁).\nBước 2: Thay số: trạng thái 1 có p₁V₁ = 1 × 2 = 2 atm·lít; trạng thái 3 có p₃V₃ = 2 × 4 = 8 atm·lít.\nBước 3: Tính tỉ số: T₃/T₁ = 8/2 = 4."
   },
   {
     "id": "phys12_w14_q7",
@@ -2914,7 +2914,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "T ∝ pV; thay p = aV để biểu diễn T theo V.",
-    "explanation": "Từ pV/T = hằng số suy ra T ∝ pV. Với p = aV thì pV = aV², nên T ∝ V². Khi V tăng 3 lần thì T tăng 3² = 9 lần. Phương án 3 lần là kết quả của quá trình đẳng áp (T ∝ V). Phương án 6 lần do cộng 3 + 3. Phương án 27 lần do lập phương. Cũng suy ra áp suất tăng 3 lần: p·V tăng 3 × 3 = 9 lần."
+    "explanation": "Bước 1: Kết hợp phương trình trạng thái pV/T = hằng số với quy luật p = aV.\nBước 2: Thay p = aV vào pV/T = const ⇒ (aV)·V/T = const ⇒ T ∝ V².\nBước 3: Khi thể tích V tăng gấp 3 lần, nhiệt độ tuyệt đối T tăng 3² = 9 lần."
   },
   {
     "id": "phys12_w14_q10",
@@ -2952,7 +2952,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Đường song song với trục V nghĩa là p có giá trị không đổi.",
-    "explanation": "Đoạn thẳng song song với trục V có tung độ p không đổi nên là quá trình đẳng áp (V thay đổi, p không đổi). Quá trình đẳng nhiệt là nhánh hypebol; đẳng tích là đoạn thẳng song song với trục p (V không đổi). Quá trình đoạn nhiệt là đường cong dốc hơn đường đẳng nhiệt. Khi quá trình đẳng áp theo chiều V tăng, khí sinh công A' = pΔV bằng diện tích hình chữ nhật dưới đoạn thẳng."
+    "explanation": "Bước 1: Đọc toạ độ của đường biểu diễn trên hệ trục (V, p) (trục hoành V, trục tung p).\nBước 2: Đoạn thẳng song song với trục V có tung độ p không đổi trong khi V thay đổi.\nBước 3: Kết luận đây là quá trình đẳng áp."
   },
   {
     "id": "phys12_w15_q2",
@@ -2971,7 +2971,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số phân tử N = n × N_A (N_A là số Avogadro).",
-    "explanation": "N = n·N_A = 0,5 × 6,02×10²³ = 3,01×10²³ phân tử.\nPhương án 1,20×10²⁴ do chia cho 0,5 (nhân 2). Phương án 6,02×10²³ là số phân tử trong 1 mol. Phương án 1,5×10²² không có cơ sở tính toán. Số Avogadro cho biết số phân tử trong 1 mol bất kì chất nào, nên số phân tử tỉ lệ thuận với số mol."
+    "explanation": "Bước 1: Áp dụng công thức tính số phân tử từ số mol: N = n·N_A.\nBước 2: Thay n = 0,5 mol và N_A = 6,02×10²³ mol⁻¹: N = 0,5 × 6,02×10²³ = 3,01×10²³.\nBước 3: Kết luận có 3,01×10²³ phân tử khí."
   },
   {
     "id": "phys12_w15_q3",
@@ -2990,7 +2990,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Định luật Boyle - Mariotte: p₁V₁ = p₂V₂.",
-    "explanation": "p₂ = p₁V₁/V₂ = 2 × 4/1 = 8 atm.\nPhương án 0,5 atm do đảo tỉ số thể tích. Phương án 2 atm bỏ qua thay đổi. Phương án 6 atm do lấy hiệu (4 − 1) cộng với 2 hoặc nhầm công thức. Thể tích giảm 4 lần nên áp suất tăng 4 lần (2 → 8 atm)."
+    "explanation": "Bước 1: Áp dụng định luật Boyle - Mariotte cho quá trình đẳng nhiệt: p₁V₁ = p₂V₂.\nBước 2: Thay p₁ = 2 atm, V₁ = 4 lít, V₂ = 1 lít: p₂ = (2 × 4)/1 = 8 atm.\nBước 3: Kết luận áp suất khí sau khi nén là 8 atm (thể tích giảm 4 lần nên áp suất tăng 4 lần)."
   },
   {
     "id": "phys12_w15_q4",
@@ -3142,7 +3142,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Độ ẩm tuyệt đối a cho biết lượng hơi nước có trong một đơn vị thể tích không khí.",
-    "explanation": "Độ ẩm tuyệt đối a là khối lượng hơi nước (tính bằng gam) có trong 1 m³ không khí, đơn vị g/m³. Độ ẩm cực đại A là độ ẩm tuyệt đối của không khí khi hơi nước đã bão hoà ở nhiệt độ đó. Độ ẩm tương đối f = a/A × 100% mới là đại lượng phần trăm. Phương án 'nhiệt độ hơi nước bắt đầu sôi' là nhầm lẫn với điểm sôi. Điểm sương mới là nhiệt độ tại đó hơi nước trong không khí đạt bão hoà."
+    "explanation": "Bước 1: Nhắc lại định nghĩa độ ẩm tuyệt đối của không khí.\nBước 2: Độ ẩm tuyệt đối a được đo bằng khối lượng hơi nước (tính bằng gam) có trong 1 m³ không khí, đơn vị g/m³ (phân biệt với độ ẩm tương đối f = a/A × 100%).\nBước 3: Kết luận đáp án đúng là 'Khối lượng hơi nước chứa trong 1 m³ không khí (đơn vị g/m³)'."
   },
   {
     "id": "phys12_w16_q2",
@@ -3180,7 +3180,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Làm lạnh không khí chứa hơi nước từ từ thì đến một nhiệt độ hơi nước đạt a = A.",
-    "explanation": "Làm lạnh không khí ẩm (giữ nguyên lượng hơi nước) thì độ ẩm cực đại A giảm dần. Đến nhiệt độ mà A bằng đúng độ ẩm tuyệt đối a hiện có (f = 100%) thì hơi nước bão hoà; làm lạnh thêm nữa, hơi nước ngưng tụ thành sương (giọt nước). Nhiệt độ đó là điểm sương. Điểm đóng băng của nước là 0 °C, điểm sôi 100 °C ở 1 atm; độ ẩm tương đối bằng 0% nghĩa là không có hơi nước, không liên quan đến điểm sương."
+    "explanation": "Bước 1: Nhắc lại khái niệm điểm sương trong vật lí khí quyển.\nBước 2: Khi làm lạnh đẳng áp không khí ẩm (giữ nguyên độ ẩm tuyệt đối a), độ ẩm cực đại A giảm dần đến lúc A = a (độ ẩm tương đối đạt 100%).\nBước 3: Tại nhiệt độ đó hơi nước trở nên bão hoà và bắt đầu ngưng tụ thành sương, gọi là điểm sương."
   },
   {
     "id": "phys12_w16_q4",
@@ -3218,7 +3218,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Điểm sương là nhiệt độ mà A đúng bằng độ ẩm tuyệt đối hiện có a = 12,8 g/m³.",
-    "explanation": "Khi làm lạnh, lượng hơi nước trong 1 m³ không đổi (a = 12,8 g/m³) cho tới khi A giảm xuống bằng a. Tra bảng: A = 12,8 g/m³ ứng với 15 °C. Vậy điểm sương là 15 °C. Ở 25 °C độ ẩm tương đối là 12,8/23,0 ≈ 55,7%. Phương án 25 °C là nhiệt độ hiện tại (chưa bão hoà). Phương án 20 °C có A = 17,3 > 12,8 (chưa bão hoà). Phương án 10 °C có A = 9,4 < 12,8 (đã ngưng tụ trước đó)."
+    "explanation": "Bước 1: Áp dụng định nghĩa điểm sương: là nhiệt độ mà tại đó độ ẩm cực đại A bằng đúng độ ẩm tuyệt đối a của không khí.\nBước 2: Không khí có a = 12,8 g/m³. Tra bảng số liệu: giá trị A = 12,8 g/m³ ứng với nhiệt độ 15 °C.\nBước 3: Kết luận điểm sương của không khí này là 15 °C."
   },
   {
     "id": "phys12_w16_q6",
@@ -3237,7 +3237,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Tốc độ bay hơi phụ thuộc vào chênh lệch giữa độ ẩm cực đại và độ ẩm hiện có.",
-    "explanation": "Nước bay hơi từ vải khi số phân tử rời khỏi mặt thoáng nhiều hơn số phân tử trở về. Khi độ ẩm tương đối gần 100%, không khí gần bão hoà, số phân tử hơi nước trở về mặt thoáng gần bằng số phân tử bay ra nên tốc độ bay hơi thực rất nhỏ. Không phải do đóng băng (thời tiết nồm tuy lạnh nhưng nhiệt độ vẫn trên 0 °C), không phải do không khí khô, cũng không phải do khối lượng hơi nước đè lên vải."
+    "explanation": "Bước 1: Giải thích tốc độ bay hơi dựa trên sự cân bằng giữa số phân tử nước bay ra và số phân tử hơi nước quay lại bề mặt.\nBước 2: Vào ngày nồm ẩm (độ ẩm tương đối 90–100%), không khí gần như đã bão hoà hơi nước nên tốc độ ngưng tụ trở lại gần bằng tốc độ bay hơi.\nBước 3: Kết luận nước từ quần áo bay hơi rất chậm khiến quần áo rất lâu khô."
   },
   {
     "id": "phys12_w16_q7",
@@ -3332,7 +3332,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Từ F = σl, σ = F/l.",
-    "explanation": "Lực căng mặt ngoài tác dụng lên đoạn đường giới hạn dài l: F = σl, nên σ = F/l có đơn vị N/m. Tương đương J/m² (năng lượng trên đơn vị diện tích). Phương án N·m là đơn vị của mômen lực (hoặc công). N/m² là đơn vị của áp suất. J/kg là đơn vị của nhiệt nóng chảy riêng. Với nước ở 20 °C, σ ≈ 0,073 N/m."
+    "explanation": "Bước 1: Từ công thức tính độ lớn lực căng mặt ngoài: F = σl ⇒ σ = F/l.\nBước 2: Trong hệ SI, lực F có đơn vị Newton (N) và chiều dài đường giới hạn l có đơn vị mét (m).\nBước 3: Suy ra đơn vị của hệ số căng mặt ngoài σ là N/m (khác với N/m² là áp suất hay N·m là công/mômen lực)."
   },
   {
     "id": "phys12_w17_q2",
@@ -3351,7 +3351,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Với thể tích cho trước, hình nào có diện tích bề mặt nhỏ nhất?",
-    "explanation": "Màng bề mặt chất lỏng luôn có xu hướng co lại để diện tích nhỏ nhất (năng lượng bề mặt nhỏ nhất). Với thể tích cho trước, hình cầu có diện tích bề mặt nhỏ nhất, nên các giọt nhỏ tự do thành hình cầu (như giọt sương, giọt thuỷ ngân nhỏ). Áp suất khí quyển tác dụng đều không làm thay đổi dạng; nhiệt dung riêng không liên quan đến hình dạng. Lực hấp dẫn chỉ làm giọt lớn bị bẹt chứ không tạo thành hình cầu."
+    "explanation": "Bước 1: Áp dụng tính chất của lực căng mặt ngoài trên bề mặt chất lỏng.\nBước 2: Lực căng mặt ngoài luôn có xu hướng làm diện tích mặt thoáng co lại đến giá trị nhỏ nhất (ứng với thế năng bề mặt cực tiểu).\nBước 3: Với một thể tích xác định, hình cầu có diện tích bề mặt nhỏ nhất nên giọt nước tự do có dạng hình cầu."
   },
   {
     "id": "phys12_w17_q3",
@@ -3408,7 +3408,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Hãy xem hiện tượng nào do lực đẩy Archimedes chứ không phải lực tác dụng ở lớp bề mặt.",
-    "explanation": "Tàu thép nổi vì tổng trọng lượng nhỏ hơn hoặc bằng lực đẩy Archimedes (thể tích nước bị choán chỗ lớn vì thân tàu rỗng), chứ không phải do lực căng mặt ngoài. Ba hiện tượng còn lại đều do màng bề mặt như màng đàn hồi: giọt sương tròn (diện tích bề mặt nhỏ nhất), kim thép (nặng hơn nước) vẫn nổi nhờ màng bề mặt bị lõm xuống, nhện nước đi trên mặt nước nhờ màng bề mặt chịu lực. Nếu thêm xà phòng giảm σ thì kim sẽ chìm."
+    "explanation": "Bước 1: Phân biệt hiện tượng do lực căng mặt ngoài và hiện tượng do lực đẩy Archimedes.\nBước 2: Nhện nước chạy trên ao, giọt sương tròn, kim khâu nổi nhẹ đều nhờ màng bề mặt chất lỏng chịu lực căng mặt ngoài. Ngược lại, con tàu thép nặng hàng nghìn tấn nổi nhờ khoang rỗng chiếm chỗ thể tích nước lớn tạo lực đẩy Archimedes cân bằng trọng lượng.\nBước 3: Kết luận hiện tượng KHÔNG phải biểu hiện của lực căng mặt ngoài là con tàu bằng thép nổi trên mặt nước."
   },
   {
     "id": "phys12_w17_q6",
@@ -3446,7 +3446,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Độ cao mao dẫn tỉ lệ nghịch với đường kính ống: h ∝ 1/d.",
-    "explanation": "Từ h = 4σ cosθ/(ρgd), với cùng chất lỏng và cùng vật liệu ống thì h ∝ 1/d. Do đó h₁/h₂ = d₂/d₁ = 1,5/0,5 = 3.\nPhương án 1/3 đảo tỉ số. Phương án 9 do bình phương tỉ số (h ∝ 1/d², không đúng). Phương án 1 do cho rằng độ cao không phụ thuộc đường kính. Vì vậy cây có mạch dẫn nhỏ hút nước lên cao hơn."
+    "explanation": "Bước 1: Áp dụng công thức độ cao cột chất lỏng dâng lên trong ống mao dẫn: h = 4σ cosθ / (ρgd).\nBước 2: Cùng chất lỏng (nước) và cùng vật liệu ống (thuỷ tinh) nên σ, θ, ρ, g giống nhau ⇒ h tỉ lệ nghịch với đường kính d: h₁/h₂ = d₂/d₁.\nBước 3: Thay d₁ = 0,5 mm và d₂ = 1,5 mm: h₁/h₂ = 1,5/0,5 = 3."
   },
   {
     "id": "phys12_w17_q8",
@@ -3522,7 +3522,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi lực tương tác giữa phân tử chất lỏng và thành bình rắn mạnh hơn lực liên kết nội tại giữa các phân tử chất lỏng, chất lỏng sẽ lan rộng và dính ướt bề mặt rắn."
+    "explanation": "Bước 1: Xét điều kiện tương tác phân tử tại mặt phân cách giữa chất lỏng và vật rắn.\nBước 2: Nếu lực hút giữa các phân tử chất lỏng và phân tử chất rắn lớn hơn lực hút giữa các phân tử chất lỏng với nhau, chất lỏng sẽ lan rộng trên bề mặt rắn.\nBước 3: Kết luận hiện tượng dính ướt xảy ra khi lực hút lỏng - rắn lớn hơn lực hút lỏng - lỏng (chọn đáp án thứ hai)."
   },
   {
     "id": "phys12_w18_q2",
@@ -3541,7 +3541,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Chất lỏng không dính ướt có góc tiếp xúc tù (90° < θ ≤ 180°), làm giọt chất lỏng co tròn lại trên bề mặt."
+    "explanation": "Bước 1: Nhắc lại khái niệm góc tiếp xúc θ (góc hợp bởi tiếp tuyến mặt thoáng chất lỏng và bề mặt rắn tại điểm tiếp xúc, lấy về phía chất lỏng).\nBước 2: Khi chất lỏng không dính ướt bề mặt rắn, giọt chất lỏng có xu hướng co tròn lại nên góc tiếp xúc θ là góc tù.\nBước 3: Kết luận điều kiện không dính ướt là 90° < θ ≤ 180° (còn dính ướt khi 0° ≤ θ < 90°)."
   },
   {
     "id": "phys12_w18_q3",
@@ -3560,7 +3560,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Thủy ngân không dính ướt thủy tinh nên mặt thoáng của thủy ngân trong ống thủy tinh bị đẩy xuống sát thành ống, tạo thành mặt khum lồi."
+    "explanation": "Bước 1: Xác định tính chất dính ướt giữa thuỷ ngân (Hg) và thuỷ tinh.\nBước 2: Thuỷ ngân không dính ướt thuỷ tinh (góc tiếp xúc θ > 90°), nên phần chất lỏng sát thành ống bị đẩy xuống thấp hơn phần ở giữa.\nBước 3: Kết luận mặt thoáng của thuỷ ngân trong ống thuỷ tinh hẹp có dạng mặt khum lồi lên ở giữa."
   },
   {
     "id": "phys12_w18_q4",
@@ -3579,7 +3579,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Hiệu ứng lá sen tạo góc tiếp xúc θ > 150° (siêu không dính ướt), giúp giọt nước vo tròn và cuốn trôi bụi bẩn."
+    "explanation": "Bước 1: Xét mối liên hệ giữa cấu trúc bề mặt vật rắn và góc tiếp xúc θ của giọt nước.\nBước 2: Bề mặt lá sen có cấu trúc nhấp nhô vi mô phủ lớp sáp kỵ nước làm góc tiếp xúc với nước rất lớn (θ > 150°, siêu không dính ướt).\nBước 3: Do không dính ướt, lực căng mặt ngoài kéo giọt nước vo tròn và lăn đi dễ dàng trên lá sen."
   },
   {
     "id": "phys12_w18_q5",
@@ -3598,7 +3598,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tuyển nổi khai thác sự khác biệt về tính dính ướt giữa các hạt khoáng sản và tạp chất đối với nước và bọt khí."
+    "explanation": "Bước 1: Xác định cơ sở vật lí của phương pháp tuyển nổi khoáng sản.\nBước 2: Sau khi trộn dầu tuyển nổi, hạt quặng khoáng sản trở nên kỵ nước (không dính ướt nước, ưa dầu/khí) nên bám vào bọt khí nổi lên; còn đất đá tạp chất ưa nước (dính ướt nước) nên chìm xuống.\nBước 3: Kết luận phương pháp dựa vào sự khác nhau về tính dính ướt giữa các hạt quặng và tạp chất."
   },
   {
     "id": "phys12_w18_q6",
@@ -3617,7 +3617,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Do nước dính ướt thủy tinh, lực căng mặt ngoài hướng lên trên ở thành ống tạo nên độ dâng mao dẫn h = 4σ/(ρgd)."
+    "explanation": "Bước 1: Phân tích hiện tượng mao dẫn khi nhúng ống thuỷ tinh sạch rất mảnh vào nước.\nBước 2: Nước dính ướt thuỷ tinh nên tạo mặt khum lõm sát thành ống; lực căng mặt ngoài hướng lên kéo cột nước dâng cao đến khi cân bằng với trọng lượng cột nước (h = 4σ cosθ / (ρgd)).\nBước 3: Kết luận mực nước trong ống dâng cao hơn bên ngoài do nước dính ướt thuỷ tinh và lực căng mặt ngoài kéo lên (hiện tượng mao dẫn)."
   },
   {
     "id": "phys12_w18_q7",
@@ -3636,7 +3636,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tẩy sạch dầu mỡ, xử lý plasma bề mặt giúp chất lỏng (sơn, mực in) dính ướt tốt, lan đều và bám chắc."
+    "explanation": "Bước 1: Xác định yêu cầu về tính dính ướt để sơn hoặc mực in bám đều và bền trên kim loại.\nBước 2: Xử lý bề mặt (tẩy sạch dầu mỡ, đánh nhám, xử lý plasma) nhằm tăng lực bám dính lỏng - rắn, giảm góc tiếp xúc xuống θ < 90°.\nBước 3: Kết luận mục đích xử lý bề mặt là làm tăng tính dính ướt giữa sơn/mực và vật liệu."
   },
   {
     "id": "phys12_w18_q8",
@@ -3655,7 +3655,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Các lỗ xốp kỵ nước có kích thước nhỏ ngăn không cho nước lỏng lọt qua do hiệu ứng mao dẫn ngược của bề mặt không dính ướt, trong khi phân tử hơi nước vẫn khuếch tán qua được."
+    "explanation": "Bước 1: Áp dụng hiện tượng mao dẫn ngược đối với bề mặt không dính ướt (kỵ nước).\nBước 2: Lỗ xốp màng Gore-Tex rất nhỏ và có bề mặt kỵ nước (90° < θ ≤ 180°), tạo áp suất mao dẫn đẩy nước lỏng ra ngoài nên giọt mưa không thấm qua được, trong khi phân tử hơi nước vẫn khuếch tán qua khe hở.\nBước 3: Kết luận đáp án đúng là bề mặt lỗ xốp kỵ nước khiến áp suất mao dẫn đẩy giọt nước ra ngoài."
   },
   {
     "id": "phys12_w18_q9",
@@ -3674,7 +3674,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Theo công thức Jurin: h = 4σ cosθ / (ρgd), độ chênh lệch mực chất lỏng h tỉ lệ nghịch với đường kính d của ống."
+    "explanation": "Bước 1: Áp dụng công thức Jurin cho độ dâng (hoặc độ hạ) mao dẫn: h = 4σ cosθ / (ρgd), với d = 2r là đường kính trong của ống.\nBước 2: Với cùng chất lỏng và vật liệu ống, độ lớn |h| tỉ lệ nghịch với đường kính d (và bán kính r).\nBước 3: Kết luận bán kính ống mao dẫn càng nhỏ thì độ dâng (hoặc độ hạ) mực chất lỏng càng lớn."
   },
   {
     "id": "phys12_w18_q10",
@@ -3693,7 +3693,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "h = 4σ / (ρgd) = (4 × 0,072) / (1000 × 10 × 0,4×10⁻³) = 0,288 / 4 = 0,072 m = 7,2 cm."
+    "explanation": "Bước 1: Áp dụng công thức độ dâng mao dẫn: h = 4σ cosθ / (ρgd).\nBước 2: Đổi đơn vị: d = 0,4 mm = 0,4×10⁻³ m; nước dính ướt hoàn toàn nên cosθ = 1. Thay số: h = (4 × 0,072 × 1) / (1000 × 10 × 0,4×10⁻³) = 0,288 / 4 = 0,072 m.\nBước 3: Đổi sang cm: h = 7,2 cm."
   },
   {
     "id": "phys12_w19_q1",
@@ -3712,7 +3712,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Từ trường là môi trường vật chất bao quanh nam châm, dòng điện hoặc điện tích chuyển động; tính chất cơ bản là tác dụng lực từ lên nam châm hay dòng điện đặt trong nó."
+    "explanation": "Bước 1: Nhắc lại khái niệm và tính chất cơ bản của từ trường.\nBước 2: Từ trường là dạng vật chất tồn tại xung quanh nam châm, dòng điện hoặc điện tích chuyển động, biểu hiện qua việc tác dụng lực từ lên nam châm khác hay dòng điện đặt trong nó.\nBước 3: Kết luận tính chất cơ bản của từ trường là gây ra lực từ tác dụng lên nam châm hoặc dòng điện đặt trong nó."
   },
   {
     "id": "phys12_w19_q2",
@@ -3731,7 +3731,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Đơn vị cảm ứng từ B là Tesla (T); Weber là đơn vị từ thông; Henry là đơn vị độ tự cảm."
+    "explanation": "Bước 1: Nhắc lại các đơn vị chuẩn trong hệ SI của các đại lượng từ học.\nBước 2: Cảm ứng từ B đo bằng Tesla (T); cường độ dòng điện I đo bằng Ampere (A); từ thông Φ đo bằng Weber (Wb); độ tự cảm L đo bằng Henry (H).\nBước 3: Kết luận đơn vị độ lớn cảm ứng từ B là Tesla (T)."
   },
   {
     "id": "phys12_w19_q3",
@@ -3750,7 +3750,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Các đường sức từ KHÔNG bao giờ cắt nhau vì tại mỗi điểm trong từ trường, véctơ cảm ứng từ B có hướng xác định duy nhất."
+    "explanation": "Bước 1: Kiểm tra các tính chất cơ bản của đường sức từ.\nBước 2: Tại mỗi điểm trong từ trường, véctơ cảm ứng từ B chỉ có một phương và một chiều xác định duy nhất, nên qua mỗi điểm chỉ vẽ được đúng một đường sức từ; các đường sức từ KHÔNG bao giờ cắt nhau.\nBước 3: Kết luận phát biểu SAI là 'Các đường sức từ của một từ trường bất kỳ có thể cắt nhau tại một điểm'."
   },
   {
     "id": "phys12_w19_q4",
@@ -3769,7 +3769,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Quy ước chiều đường sức từ bên ngoài nam châm đi ra từ cực Bắc (N) và đi vào cực Nam (S); bên trong đi từ S sang N tạo thành đường cong kín."
+    "explanation": "Bước 1: Nhắc lại quy ước chiều đường sức từ của thanh nam châm thẳng.\nBước 2: Đường sức từ là đường cong kín: bên ngoài thanh nam châm đi ra từ cực Bắc (N) và đi vào cực Nam (S), còn bên trong đi từ cực Nam (S) sang cực Bắc (N).\nBước 3: Kết luận ở bên ngoài nam châm thẳng, đường sức từ đi ra từ cực Bắc (N) và đi vào cực Nam (S)."
   },
   {
     "id": "phys12_w19_q5",
@@ -3788,7 +3788,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Trong từ trường đều, véctơ cảm ứng từ B có phương, chiều và độ lớn như nhau tại mọi điểm nên đường sức từ song song và cách đều nhau."
+    "explanation": "Bước 1: Nhắc lại định nghĩa từ trường đều.\nBước 2: Từ trường đều có véctơ cảm ứng từ B giống nhau (cùng phương, cùng chiều, cùng độ lớn) tại mọi điểm.\nBước 3: Do đó, các đường sức từ của từ trường đều là những đường thẳng song song, cùng chiều và cách đều nhau."
   },
   {
     "id": "phys12_w19_q6",
@@ -3807,7 +3807,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Theo quy ước, hướng của từ trường tại một điểm là hướng Nam → Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó."
+    "explanation": "Bước 1: Áp dụng quy ước xác định chiều của từ trường bằng kim nam châm thử.\nBước 2: Tại một điểm trong từ trường, kim nam châm nhỏ nằm cân bằng sẽ định hướng theo đường sức từ sao cho chiều từ cực Nam (S) đến cực Bắc (N) trùng với chiều véctơ cảm ứng từ B.\nBước 3: Kết luận cực Bắc (N) của kim nam châm chỉ theo hướng của véctơ cảm ứng từ B tại điểm đó."
   },
   {
     "id": "phys12_w19_q7",
@@ -3826,7 +3826,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Theo nguyên lý chồng chất từ trường, vì B₁ ⊥ B₂ nên B = √(B₁² + B₂²) = √(3² + 4²) = 5 mT."
+    "explanation": "Bước 1: Áp dụng nguyên lí chồng chất từ trường: véctơ cảm ứng từ tổng hợp B⃗ = B⃗₁ + B⃗₂.\nBước 2: Vì B⃗₁ ⊥ B⃗₂ nên theo định lí Pythagore: B = √(B₁² + B₂²) = √(3² + 4²) = √25.\nBước 3: Tính ra độ lớn cảm ứng từ tổng hợp là B = 5 mT."
   },
   {
     "id": "phys12_w19_q8",
@@ -3845,7 +3845,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Điện tích đứng yên chỉ gây ra điện trường tĩnh, không gây ra từ trường; điện tích chuyển động (dòng điện) mới sinh ra từ trường."
+    "explanation": "Bước 1: Xác định nguồn gốc sinh ra từ trường.\nBước 2: Từ trường chỉ tồn tại xung quanh nam châm, dòng điện hoặc điện tích chuyển động (chùm electron chuyển động tạo thành dòng điện). Một điện tích đứng yên chỉ tạo ra điện trường tĩnh, không sinh ra từ trường.\nBước 3: Kết luận đối tượng KHÔNG tồn tại từ trường xung quanh là một điện tích đứng yên."
   },
   {
     "id": "phys12_w19_q9",
@@ -3864,7 +3864,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Cảm ứng từ mạnh nhất ở hai cực của nam châm nên đường sức từ dày nhất và mạt sắt tập trung nhiều nhất tại hai cực."
+    "explanation": "Bước 1: Liên hệ mật độ mạt sắt trong từ phổ với độ lớn cảm ứng từ B.\nBước 2: Nơi nào từ trường mạnh hơn thì đường sức từ dày hơn và mạt sắt tập trung dày đặc hơn. Ở thanh nam châm thẳng, từ trường mạnh nhất tại hai đầu cực.\nBước 3: Kết luận mạt sắt xếp dày nhất ở gần hai đầu cực Bắc và cực Nam của thanh nam châm."
   },
   {
     "id": "phys12_w19_q10",
@@ -3883,7 +3883,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Áp dụng quy tắc nắm tay phải (hoặc quy tắc mặt Nam - Bắc): dòng điện chạy cùng chiều kim đồng hồ thì đường sức từ đi vào mặt đó → đó là cực Nam (S)."
+    "explanation": "Bước 1: Áp dụng quy tắc nắm tay phải (hoặc quy tắc mặt Nam - Bắc) cho vòng dây tròn mang dòng điện.\nBước 2: Nhìn vào mặt trước thấy dòng điện chạy theo chiều kim đồng hồ: nắm tay phải sao cho bốn ngón tay chỉ chiều dòng điện thì ngón cái hướng vào trong mặt phẳng vòng dây (đường sức từ đi vào mặt trước).\nBước 3: Nơi đường sức từ đi vào là cực Nam (S), nên mặt trước vòng dây tương ứng với cực Nam (S)."
   },
   {
     "id": "phys12_w20_q1",
@@ -3902,7 +3902,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Độ lớn lực từ tác dụng lên đoạn dây dẫn mang dòng điện là F = BIl sinα, với α là góc hợp bởi véctơ B và chiều dòng điện."
+    "explanation": "Bước 1: Áp dụng định luật Ampère về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện trong từ trường đều.\nBước 2: Độ lớn lực từ tỉ lệ thuận với cảm ứng từ B, cường độ dòng điện I, chiều dài l và sin góc α hợp bởi chiều dòng điện và véctơ B⃗.\nBước 3: Kết luận công thức đúng là F = BIl sinα."
   },
   {
     "id": "phys12_w20_q2",
@@ -3921,7 +3921,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "F = BIl sinα đạt cực đại F_max = BIl khi sinα = 1, tức là α = 90° (dây dẫn vuông góc với đường sức từ)."
+    "explanation": "Bước 1: Xét công thức độ lớn lực từ: F = BIl sinα.\nBước 2: Với B, I, l không đổi, lực từ F đạt giá trị cực đại F_max = BIl khi sinα = 1.\nBước 3: Giải sinα = 1 với 0° ≤ α ≤ 180° cho α = 90° (dây dẫn vuông góc với đường sức từ)."
   },
   {
     "id": "phys12_w20_q3",
@@ -3940,7 +3940,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi dây dẫn song song với B thì α = 0° hoặc 180°, do đó sinα = 0 → F = 0."
+    "explanation": "Bước 1: Áp dụng công thức lực từ: F = BIl sinα.\nBước 2: Khi đoạn dây dẫn đặt song song với các đường sức từ thì góc α = 0° hoặc α = 180°, suy ra sinα = 0.\nBước 3: Thay vào công thức: F = BIl × 0 = 0."
   },
   {
     "id": "phys12_w20_q4",
@@ -3959,7 +3959,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Quy tắc bàn tay trái: Đặt bàn tay trái sao cho các đường sức từ hướng vào lòng bàn tay, chiều từ cổ tay đến các ngón tay là chiều dòng điện, ngón cái choãi ra 90° chỉ chiều lực từ."
+    "explanation": "Bước 1: Xác định quy tắc tìm chiều lực từ (lực Ampère) tác dụng lên đoạn dây mang dòng điện.\nBước 2: Theo quy tắc bàn tay trái: đặt bàn tay trái hứng đường sức từ vào lòng bàn tay, chiều từ cổ tay đến bốn ngón tay là chiều dòng điện, ngón cái choãi ra 90° chỉ chiều lực từ.\nBước 3: Kết luận sử dụng quy tắc bàn tay trái (khác với quy tắc nắm tay phải dùng tìm chiều đường sức từ)."
   },
   {
     "id": "phys12_w20_q5",
@@ -3978,7 +3978,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "F = BIl sin90° = 0,2 × 4 × 0,5 × 1 = 0,4 N."
+    "explanation": "Bước 1: Áp dụng công thức tính độ lớn lực từ: F = BIl sinα.\nBước 2: Dây đặt vuông góc với đường sức từ nên α = 90° (sin90° = 1). Thay B = 0,2 T, I = 4 A, l = 0,5 m: F = 0,2 × 4 × 0,5 × 1 = 0,4 N.\nBước 3: Kết luận độ lớn lực từ tác dụng lên đoạn dây là 0,4 N."
   },
   {
     "id": "phys12_w20_q6",
@@ -3997,7 +3997,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "l = 0,2 m. F = BIl sin30° = 0,4 × 5 × 0,2 × 0,5 = 0,2 N."
+    "explanation": "Bước 1: Áp dụng công thức độ lớn lực từ: F = BIl sinα.\nBước 2: Đổi đơn vị chiều dài: l = 20 cm = 0,2 m. Thay B = 0,4 T, I = 5 A, α = 30° (sin30° = 0,5): F = 0,4 × 5 × 0,2 × 0,5.\nBước 3: Tính ra kết quả: F = 0,2 N."
   },
   {
     "id": "phys12_w20_q7",
@@ -4016,7 +4016,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Ngẫu lực từ tác dụng lên hai cạnh đối diện của khung dây rôto tạo ra momen quay làm động cơ hoạt động."
+    "explanation": "Bước 1: Phân tích nguyên lí hoạt động của động cơ điện một chiều.\nBước 2: Khi có dòng điện chạy qua khung dây (rôto) đặt trong từ trường của stato, lực từ tác dụng lên các cạnh của khung dây tạo thành ngẫu lực làm khung dây quay.\nBước 3: Kết luận bộ phận trực tiếp quay nhờ lực từ là rôto (khung dây dẫn đặt trong từ trường của stato)."
   },
   {
     "id": "phys12_w20_q8",
@@ -4035,7 +4035,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "B = F / (Il sin90°) = 0,04 / (2 × 1 × 1) = 0,02 T."
+    "explanation": "Bước 1: Từ công thức lực từ F = BIl sinα ⇒ cảm ứng từ B = F / (Il sinα).\nBước 2: Dây đặt vuông góc với từ trường nên α = 90° (sin90° = 1). Thay F = 0,04 N, I = 2 A, l = 1 m: B = 0,04 / (2 × 1 × 1).\nBước 3: Tính được độ lớn cảm ứng từ B = 0,02 T."
   },
   {
     "id": "phys12_w20_q9",
@@ -4054,7 +4054,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "F' = (B/2) · (2I) · l sinα = BIl sinα = F, lực từ không đổi."
+    "explanation": "Bước 1: Viết công thức lực từ ban đầu: F = BIl sinα.\nBước 2: Khi tăng I lên gấp đôi (I' = 2I) và giảm B xuống một nửa (B' = B/2), giữ nguyên l và α, ta có F' = (B/2)·(2I)·l sinα = BIl sinα.\nBước 3: Suy ra F' = F, lực từ tác dụng lên đoạn dây không đổi."
   },
   {
     "id": "phys12_w20_q10",
@@ -4073,7 +4073,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Lực từ nằm ngang F = BIl = 0,1 × 5 × 0,2 = 0,1 N. Trọng lực P = mg = 0,01 × 10 = 0,1 N. Khi cân bằng: tanα = F/P = 0,1/0,1 = 1 → α = 45°."
+    "explanation": "Bước 1: Xác định các lực tác dụng lên thanh MN khi cân bằng: trọng lực P = mg hướng thẳng đứng xuống, lực từ F = BIl hướng nằm ngang (do B⃗ thẳng đứng và thanh nằm ngang vuông góc với B⃗), và lực căng dây T.\nBước 2: Đổi đơn vị: m = 10 g = 0,01 kg. Tính P = 0,01 × 10 = 0,1 N; F = 0,1 × 5 × 0,2 = 0,1 N. Điều kiện cân bằng: tanα = F/P = 0,1/0,1 = 1.\nBước 3: Suy ra góc lệch của hai dây treo so với phương thẳng đứng là α = 45°."
   },
   {
     "id": "phys12_w21_q1",
@@ -4092,7 +4092,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Công thức lực Lorentz: f = |q|vB sinα."
+    "explanation": "Bước 1: Nhắc lại công thức độ lớn lực từ tác dụng lên hạt mang điện chuyển động trong từ trường đều (lực Lorentz).\nBước 2: Lực Lorentz phụ thuộc độ lớn điện tích |q|, tốc độ v, cảm ứng từ B và sin góc α hợp bởi v⃗ và B⃗.\nBước 3: Kết luận công thức đúng là f = |q|vB sinα."
   },
   {
     "id": "phys12_w21_q2",
@@ -4111,7 +4111,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Lực Lorentz f vuông góc với mặt phẳng chứa v và B, do đó luôn vuông góc với vận tốc v và không sinh công."
+    "explanation": "Bước 1: Xác định phương của lực Lorentz f⃗ tác dụng lên hạt mang điện chuyển động với vận tốc v⃗ trong từ trường B⃗.\nBước 2: Theo quy tắc bàn tay trái (hoặc tích có hướng f⃗ = q(v⃗ × B⃗)), lực Lorentz luôn vuông góc với mặt phẳng chứa cả hai véctơ v⃗ và B⃗.\nBước 3: Kết luận lực Lorentz luôn vuông góc với cả véctơ vận tốc v⃗ và véctơ cảm ứng từ B⃗."
   },
   {
     "id": "phys12_w21_q3",
@@ -4130,7 +4130,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Công của lực Lorentz A = f·s·cos90° = 0 nên động năng và tốc độ v của hạt được bảo toàn."
+    "explanation": "Bước 1: Tính công của lực Lorentz tác dụng lên hạt mang điện chuyển động trong từ trường đều.\nBước 2: Vì f⃗ ⊥ v⃗ tại mọi thời điểm nên công suất tức thời P = f⃗·v⃗ = 0 ⇒ lực Lorentz không sinh công (A = 0), do đó động năng W_đ = ½mv² không đổi.\nBước 3: Kết luận lực Lorentz không làm thay đổi độ lớn vận tốc (động năng) của hạt mà chỉ làm thay đổi hướng chuyển động."
   },
   {
     "id": "phys12_w21_q4",
@@ -4149,7 +4149,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi v ⊥ B, lực Lorentz đóng vai trò lực hướng tâm có độ lớn không đổi f = |q|vB, làm hạt chuyển động tròn đều."
+    "explanation": "Bước 1: Phân tích chuyển động của hạt mang điện khi bay vào từ trường đều với v⃗ ⊥ B⃗.\nBước 2: Lực Lorentz có độ lớn không đổi f = |q|vB và luôn vuông góc với vận tốc v⃗ nên đóng vai trò lực hướng tâm.\nBước 3: Kết luận quỹ đạo của hạt là đường tròn nằm trong mặt phẳng vuông góc với véctơ cảm ứng từ B⃗."
   },
   {
     "id": "phys12_w21_q5",
@@ -4168,7 +4168,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Lực Lorentz đóng vai trò lực hướng tâm: |q|vB = mv²/R → R = mv / (|q|B)."
+    "explanation": "Bước 1: Thiết lập phương trình lực hướng tâm cho hạt chuyển động tròn đều trong từ trường đều (v⃗ ⊥ B⃗).\nBước 2: Lực Lorentz đóng vai trò lực hướng tâm: |q|vB = mv²/R.\nBước 3: Rút gọn v ở hai vế và giải ra bán kính quỹ đạo: R = mv / (|q|B)."
   },
   {
     "id": "phys12_w21_q6",
@@ -4187,7 +4187,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "f = |q|vB sin90° = 1,6×10⁻¹⁹ × 2×10⁶ × 0,05 = 1,6×10⁻¹⁴ N."
+    "explanation": "Bước 1: Áp dụng công thức độ lớn lực Lorentz: f = |q|vB sinα.\nBước 2: Electron bay vuông góc với đường sức từ nên α = 90° (sin90° = 1). Thay |q| = 1,6×10⁻¹⁹ C, v = 2×10⁶ m/s, B = 0,05 T: f = 1,6×10⁻¹⁹ × 2×10⁶ × 0,05 × 1.\nBước 3: Tính được f = 1,6×10⁻¹⁴ N."
   },
   {
     "id": "phys12_w21_q7",
@@ -4206,7 +4206,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Vì v // B nên α = 0° (hoặc 180°), sinα = 0 → f = 0."
+    "explanation": "Bước 1: Áp dụng công thức độ lớn lực Lorentz: f = |q|vB sinα.\nBước 2: Proton chuyển động dọc theo đường sức từ (v⃗ song song với B⃗) nên góc α = 0° hoặc α = 180°, suy ra sinα = 0.\nBước 3: Thay vào công thức: f = 0 N (hạt tiếp tục chuyển động thẳng đều)."
   },
   {
     "id": "phys12_w21_q8",
@@ -4225,7 +4225,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Từ trường Trái Đất bẻ cong quỹ đạo các hạt mang điện (electron, proton) theo đường xoắn ốc về hai cực từ, kích thích phân tử khí quyển phát sáng."
+    "explanation": "Bước 1: Giải thích cơ chế hình thành hiện tượng cực quang (Aurora) bằng lực Lorentz trong từ trường Trái Đất.\nBước 2: Các hạt mang điện (electron, proton) trong gió Mặt Trời khi đi vào từ trường Trái Đất chịu tác dụng của lực Lorentz, chuyển động xoắn ốc dọc theo đường sức từ hội tụ về hai cực từ.\nBước 3: Tại vùng cực, chúng va chạm kích thích các phân tử khí quyển phát sáng tạo nên cực quang."
   },
   {
     "id": "phys12_w21_q9",
@@ -4244,7 +4244,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "f = |q|vB. Vì cùng v, B và α = 90° nên f_α / f_p = q_α / q_p = 2."
+    "explanation": "Bước 1: Áp dụng công thức độ lớn lực Lorentz: f = |q|vB sinα.\nBước 2: Hạt α và proton cùng bay vuông góc vào cùng từ trường đều B với cùng tốc độ v, nên f tỉ lệ thuận với độ lớn điện tích |q|: f_α / f_p = |q_α| / |q_p|.\nBước 3: Thay q_α = +3,2×10⁻¹⁹ C và q_p = +1,6×10⁻¹⁹ C: f_α / f_p = 3,2 / 1,6 = 2."
   },
   {
     "id": "phys12_w21_q10",
@@ -4263,7 +4263,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "R = mv / (|e|B) = (9,1×10⁻³¹ × 1,6×10⁶) / (1,6×10⁻¹⁹ × 9,1×10⁻⁴) = 10⁻² m = 1 cm."
+    "explanation": "Bước 1: Áp dụng công thức bán kính quỹ đạo tròn của điện tích chuyển động vuông góc với từ trường đều: R = mv / (|e|B).\nBước 2: Thay m = 9,1×10⁻³¹ kg, v = 1,6×10⁶ m/s, |e| = 1,6×10⁻¹⁹ C, B = 9,1×10⁻⁴ T: R = (9,1×10⁻³¹ × 1,6×10⁶) / (1,6×10⁻¹⁹ × 9,1×10⁻⁴) = 10⁻² m.\nBước 3: Đổi sang cm: R = 1 cm."
   },
   {
     "id": "phys12_w22_q1",
@@ -4282,7 +4282,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Xung quanh dòng điện thẳng dài, các đường sức từ là các đường tròn đồng tâm nằm trong mặt phẳng vuông góc với dây dẫn."
+    "explanation": "Bước 1: Nhắc lại hình dạng đường sức từ sinh ra bởi dòng điện chạy trong dây dẫn thẳng dài vô hạn.\nBước 2: Theo tính đối xứng trục và thí nghiệm từ phổ, các đường sức từ bao quanh dây dẫn tạo thành các đường tròn khép kín.\nBước 3: Kết luận đường sức từ là những đường tròn đồng tâm nằm trong mặt phẳng vuông góc với dây dẫn, tâm nằm trên dây dẫn."
   },
   {
     "id": "phys12_w22_q2",
@@ -4301,7 +4301,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "B = μ₀I / (2πr) = (4π×10⁻⁷ · I) / (2πr) = 2×10⁻⁷ · I / r."
+    "explanation": "Bước 1: Áp dụng công thức cảm ứng từ của dòng điện thẳng dài vô hạn trong không khí (chân không): B = μ₀I / (2πr).\nBước 2: Thay hằng số từ thẩm μ₀ = 4π×10⁻⁷ T·m/A vào công thức: B = (4π×10⁻⁷ · I) / (2πr).\nBước 3: Rút gọn 4π / 2π = 2, thu được công thức B = 2×10⁻⁷ · I / r."
   },
   {
     "id": "phys12_w22_q3",
@@ -4320,7 +4320,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Bên trong ống dây dài, đường sức từ song song với trục ống dây và cách đều nhau (từ trường đều), có độ lớn B = μ₀nI = 4π×10⁻⁷·(N/l)·I."
+    "explanation": "Bước 1: Xác định tính chất và công thức cảm ứng từ bên trong lòng ống dây hình trụ dài (solenoid).\nBước 2: Bên trong ống dây dài quấn đều, các đường sức từ song song với trục ống và cách đều nhau nên là từ trường đều.\nBước 3: Độ lớn cảm ứng từ là B = μ₀nI = 4π×10⁻⁷ · n · I (với n = N/l là số vòng dây trên 1 mét chiều dài)."
   },
   {
     "id": "phys12_w22_q4",
@@ -4339,7 +4339,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "r = 0,05 m. B = 2×10⁻⁷ × 10 / 0,05 = 4×10⁻⁵ T."
+    "explanation": "Bước 1: Áp dụng công thức cảm ứng từ tại điểm cách dây dẫn thẳng dài một đoạn r: B = 2×10⁻⁷ · I / r.\nBước 2: Đổi đơn vị: r = 5 cm = 0,05 m. Thay I = 10 A: B = 2×10⁻⁷ × 10 / 0,05.\nBước 3: Tính kết quả: B = 2×10⁻⁶ / 0,05 = 4×10⁻⁵ T."
   },
   {
     "id": "phys12_w22_q5",
@@ -4358,7 +4358,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "n = N/l = 1000 / 0,5 = 2000 vòng/m. B = 4π×10⁻⁷ × 2000 × 2 = 16π×10⁻⁴ ≈ 5,027×10⁻³ T."
+    "explanation": "Bước 1: Áp dụng công thức cảm ứng từ trong lòng ống dây solenoid: B = 4π×10⁻⁷ · (N/l) · I.\nBước 2: Đổi đơn vị: l = 50 cm = 0,5 m ⇒ mật độ vòng dây n = N/l = 1000 / 0,5 = 2000 vòng/m. Thay I = 2 A: B = 4π×10⁻⁷ × 2000 × 2 = 16π×10⁻⁴ T.\nBước 3: Tính gần đúng với π ≈ 3,1416: B ≈ 5,03×10⁻³ T."
   },
   {
     "id": "phys12_w22_q6",
@@ -4377,7 +4377,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Từ B = μ₀(N/l)I, tăng I gấp đôi hoặc tăng N gấp đôi (giữ nguyên l) sẽ làm B tăng gấp đôi."
+    "explanation": "Bước 1: Xét công thức cảm ứng từ bên trong ống dây: B = μ₀·(N/l)·I.\nBước 2: Vì kích thước ống dây (chiều dài l) giữ nguyên, để B tăng gấp đôi có thể tăng cường độ dòng điện I lên gấp đôi hoặc tăng số vòng dây N lên gấp đôi.\nBước 3: Kết luận đáp án đúng là tăng cường độ dòng điện qua ống dây lên gấp đôi (hoặc tăng gấp đôi số vòng dây trên cùng chiều dài)."
   },
   {
     "id": "phys12_w22_q7",
@@ -4396,7 +4396,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tại trung điểm, B₁ = B₂ = 2×10⁻⁷ × 5 / 0,1 = 10⁻⁵ T. Do hai dòng điện cùng chiều nên B₁ và B₂ ngược hướng nhau tại trung điểm → B = |B₁ - B₂| = 0."
+    "explanation": "Bước 1: Áp dụng nguyên lí chồng chất từ trường tại trung điểm đoạn nối hai dây: B⃗ = B⃗₁ + B⃗₂.\nBước 2: Mỗi dây cách trung điểm r = 20/2 = 10 cm = 0,1 m nên B₁ = B₂ = 2×10⁻⁷ × 5 / 0,1 = 10⁻⁵ T. Theo quy tắc nắm tay phải, hai dòng điện cùng chiều gây ra tại trung điểm hai véctơ B⃗₁ và B⃗₂ ngược chiều nhau.\nBước 3: Suy ra độ lớn cảm ứng từ tổng hợp B = |B₁ − B₂| = 0 T."
   },
   {
     "id": "phys12_w22_q8",
@@ -4415,7 +4415,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Nam châm điện cho phép bật/tắt và điều chỉnh lực từ dễ dàng thông qua việc đóng/ngắt và thay đổi cường độ dòng điện."
+    "explanation": "Bước 1: Xét đặc tính từ hoá nhanh và khử từ nhanh của lõi sắt non khi đóng/ngắt dòng điện trong ống dây.\nBước 2: Nhờ khả năng bật, tắt và điều chỉnh lực từ linh hoạt theo dòng điện, ống dây có lõi sắt non được dùng làm nam châm điện.\nBước 3: Ứng dụng phổ biến là nam châm điện trong cần cẩu từ, rơ-le điện từ và chuông điện."
   },
   {
     "id": "phys12_w22_q9",
@@ -4434,7 +4434,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "B tỉ lệ nghịch với khoảng cách r. Khi r tăng 3 lần thì B giảm 3 lần → B' = 3×10⁻⁵ / 3 = 1×10⁻⁵ T."
+    "explanation": "Bước 1: Xét sự phụ thuộc của cảm ứng từ do dòng điện thẳng dài gây ra theo khoảng cách r: B = 2×10⁻⁷ · I / r.\nBước 2: Khi I không đổi, B tỉ lệ nghịch với r (B ∝ 1/r). Khi khoảng cách tăng 3 lần (r' = 3r) thì cảm ứng từ giảm 3 lần: B' = B / 3.\nBước 3: Thay B = 3×10⁻⁵ T: B' = 3×10⁻⁵ / 3 = 1×10⁻⁵ T."
   },
   {
     "id": "phys12_w22_q10",
@@ -4453,7 +4453,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "R = 0,1 m. B = 2π×10⁻⁷ × 5 / 0,1 = π×10⁻⁵ ≈ 3,14×10⁻⁵ T."
+    "explanation": "Bước 1: Áp dụng công thức cảm ứng từ tại tâm vòng dây tròn mang dòng điện: B = 2π×10⁻⁷ · I / R.\nBước 2: Đổi đơn vị: R = 10 cm = 0,1 m. Thay I = 5 A: B = 2π×10⁻⁷ × 5 / 0,1 = π×10⁻⁵ T.\nBước 3: Lấy π ≈ 3,14, thu được B ≈ 3,14×10⁻⁵ T."
   },
   {
     "id": "phys12_w23_q1",
@@ -4472,7 +4472,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Định nghĩa từ thông qua diện tích phẳng S: Φ = BS cosα, đơn vị là Weber (Wb)."
+    "explanation": "Bước 1: Nhắc lại định nghĩa từ thông gửi qua diện tích phẳng S đặt trong từ trường đều B⃗.\nBước 2: Từ thông tỉ lệ với cảm ứng từ B, diện tích S và cosin của góc α hợp bởi véctơ pháp tuyến n⃗ của mặt phẳng khung dây và véctơ B⃗.\nBước 3: Kết luận công thức đúng là Φ = BS cosα (đơn vị Weber, Wb)."
   },
   {
     "id": "phys12_w23_q2",
@@ -4491,7 +4491,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Dòng điện cảm ứng chỉ xuất hiện trong mạch kín khi có sự biến thiên từ thông qua diện tích giới hạn bởi mạch kín đó."
+    "explanation": "Bước 1: Nhắc lại điều kiện xuất hiện dòng điện cảm ứng trong hiện tượng cảm ứng điện từ (thí nghiệm Faraday).\nBước 2: Dòng điện cảm ứng chỉ xuất hiện khi có sự biến thiên (tăng hoặc giảm) của từ thông gửi qua mạch kín đó; nếu từ thông lớn nhưng không đổi thì không có dòng điện cảm ứng.\nBước 3: Kết luận điều kiện là từ thông gửi qua mạch kín đó biến thiên theo thời gian."
   },
   {
     "id": "phys12_w23_q3",
@@ -4510,7 +4510,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Định luật Faraday: e_c = -ΔΦ/Δt; độ lớn suất điện động cảm ứng tỉ lệ với tốc độ biến thiên từ thông |ΔΦ/Δt|."
+    "explanation": "Bước 1: Phát biểu định luật Faraday về cảm ứng điện từ: e_c = −ΔΦ / Δt.\nBước 2: Xét độ lớn suất điện động cảm ứng: |e_c| = |ΔΦ / Δt|, trong đó |ΔΦ / Δt| là tốc độ biến thiên từ thông qua mạch kín.\nBước 3: Kết luận độ lớn suất điện động cảm ứng tỉ lệ thuận với tốc độ biến thiên từ thông qua mạch kín."
   },
   {
     "id": "phys12_w23_q4",
@@ -4529,7 +4529,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "S = 200×10⁻⁴ = 0,02 m². Φ = BS cos60° = 0,5 × 0,02 × 0,5 = 5×10⁻³ Wb."
+    "explanation": "Bước 1: Áp dụng công thức tính từ thông: Φ = BS cosα.\nBước 2: Đổi đơn vị diện tích: S = 200 cm² = 200×10⁻⁴ m² = 0,02 m². Thay B = 0,5 T và α = 60° (cos60° = 0,5): Φ = 0,5 × 0,02 × 0,5.\nBước 3: Tính ra từ thông Φ = 5×10⁻³ Wb."
   },
   {
     "id": "phys12_w23_q5",
@@ -4548,7 +4548,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "|e_c| = |ΔΦ / Δt| = |0,02 - 0,08| / 0,2 = 0,06 / 0,2 = 0,3 V."
+    "explanation": "Bước 1: Áp dụng định luật Faraday cho độ lớn suất điện động cảm ứng: |e_c| = |ΔΦ / Δt|.\nBước 2: Tính độ biến thiên từ thông: |ΔΦ| = |0,02 − 0,08| = 0,06 Wb trong khoảng thời gian Δt = 0,2 s.\nBước 3: Thay số: |e_c| = 0,06 / 0,2 = 0,3 V."
   },
   {
     "id": "phys12_w23_q6",
@@ -4567,7 +4567,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "S = 10⁻³ m². |e_c| = N · |ΔB·S / Δt| = 100 × (0,4 × 10⁻³) / 0,1 = 0,4 V."
+    "explanation": "Bước 1: Áp dụng định luật Faraday cho cuộn dây gồm N vòng: |e_c| = N · |ΔΦ / Δt| = N · S · |ΔB / Δt| (do đặt vuông góc với B⃗ nên α = 0°, cos0° = 1).\nBước 2: Đổi đơn vị: S = 10 cm² = 10×10⁻⁴ m² = 10⁻³ m². Độ biến thiên cảm ứng từ ΔB = 0,4 − 0 = 0,4 T trong Δt = 0,1 s.\nBước 3: Thay số: |e_c| = 100 × 10⁻³ × (0,4 / 0,1) = 0,1 × 4 = 0,4 V."
   },
   {
     "id": "phys12_w23_q7",
@@ -4586,7 +4586,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi mặt phẳng khung song song với đường sức từ, véctơ pháp tuyến n vuông góc với B (α = 90°), nên cos90° = 0 → Φ = 0."
+    "explanation": "Bước 1: Áp dụng công thức từ thông: Φ = BS cosα, với α là góc giữa véctơ pháp tuyến n⃗ của khung và véctơ B⃗.\nBước 2: Khi mặt phẳng khung dây đặt song song với các đường sức từ thì véctơ pháp tuyến n⃗ vuông góc với B⃗, tức α = 90°.\nBước 3: Vì cos90° = 0 nên từ thông Φ = BS × 0 = 0."
   },
   {
     "id": "phys12_w23_q8",
@@ -4605,7 +4605,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Máy phát điện xoay chiều, máy biến áp, bếp từ, sạc không dây đều hoạt động dựa trên hiện tượng cảm ứng điện từ."
+    "explanation": "Bước 1: Xác định nguyên lí hoạt động của các thiết bị điện nêu trong các phương án.\nBước 2: Đèn LED hoạt động dựa trên tái hợp điện tử - lỗ trống ở bán dẫn; ắc quy dựa trên phản ứng điện hoá; bàn là dựa trên tác dụng nhiệt của dòng điện (Jun - Lenz). Chỉ máy phát điện xoay chiều và máy biến áp hoạt động dựa trên sự biến thiên từ thông sinh ra suất điện động cảm ứng.\nBước 3: Kết luận thiết bị hoạt động dựa trực tiếp trên hiện tượng cảm ứng điện từ là máy phát điện xoay chiều và máy biến áp."
   },
   {
     "id": "phys12_w23_q9",
@@ -4624,7 +4624,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi nam châm chuyển động lại gần, từ thông qua vòng dây tăng lên (biến thiên) làm xuất hiện dòng điện cảm ứng."
+    "explanation": "Bước 1: Xét sự biến thiên từ thông qua vòng dây dẫn kín khi đưa nam châm lại gần.\nBước 2: Trong thời gian nam châm đang chuyển động lại gần, số đường sức từ xuyên qua vòng dây tăng lên (từ thông biến thiên), làm xuất hiện suất điện động cảm ứng và dòng điện cảm ứng.\nBước 3: Kết luận trong vòng dây sẽ xuất hiện dòng điện cảm ứng trong thời gian nam châm đang chuyển động."
   },
   {
     "id": "phys12_w23_q10",
@@ -4643,7 +4643,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "|e_c| = |ΔΦ/Δt| = 0,4 V → I_c = |e_c| / R = 0,4 / 2 = 0,2 A."
+    "explanation": "Bước 1: Áp dụng định luật Faraday tìm độ lớn suất điện động cảm ứng: |e_c| = |ΔΦ / Δt|, sau đó dùng định luật Ohm I_c = |e_c| / R.\nBước 2: Theo đề bài, tốc độ biến thiên từ thông |ΔΦ / Δt| = 0,4 Wb/s ⇒ |e_c| = 0,4 V.\nBước 3: Thay R = 2 Ω: I_c = 0,4 / 2 = 0,2 A."
   },
   {
     "id": "phys12_w24_q1",
@@ -4662,7 +4662,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Định luật Lenz (hệ quả của định luật bảo toàn năng lượng) khẳng định từ trường do dòng cảm ứng sinh ra luôn chống lại nguyên nhân sinh ra nó (sự biến thiên từ thông)."
+    "explanation": "Bước 1: Nhắc lại nội dung định luật Lenz dùng để xác định chiều dòng điện cảm ứng.\nBước 2: Theo định luật bảo toàn năng lượng, từ trường do dòng điện cảm ứng sinh ra luôn chống lại nguyên nhân đã sinh ra nó (tức chống lại sự tăng hoặc giảm từ thông ban đầu qua mạch).\nBước 3: Kết luận đáp án đúng là 'Dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường cảm ứng có tác dụng chống lại sự biến thiên của từ thông ban đầu qua mạch'."
   },
   {
     "id": "phys12_w24_q2",
@@ -4681,7 +4681,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Dấu trừ trong biểu thức Faraday - Lenz thể hiện chiều của suất điện động cảm ứng chống lại sự biến thiên từ thông."
+    "explanation": "Bước 1: Xét biểu thức định luật Faraday - Lenz: e_c = −ΔΦ / Δt.\nBước 2: Độ lớn |e_c| = |ΔΦ / Δt| cho biết tốc độ biến thiên từ thông, còn dấu trừ (−) biểu thị chiều của suất điện động cảm ứng luôn chống lại sự biến thiên từ thông qua mạch.\nBước 3: Kết luận dấu trừ biểu thị định luật Lenz: suất điện động cảm ứng chống lại sự biến thiên từ thông."
   },
   {
     "id": "phys12_w24_q3",
@@ -4700,7 +4700,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Theo định luật Lenz, khi đưa cực Bắc lại gần, vòng dây sinh ra dòng cảm ứng tạo mặt trước là cực Bắc (N) nhằm đẩy nam châm ra, chống lại sự lại gần."
+    "explanation": "Bước 1: Áp dụng định luật Lenz khi đưa cực Bắc (N) của nam châm lại gần mặt trước vòng dây kín.\nBước 2: Nam châm lại gần làm từ thông qua vòng dây tăng lên. Để chống lại sự tăng từ thông này, vòng dây sinh ra từ trường cảm ứng đẩy nam châm ra xa.\nBước 3: Muốn đẩy cực Bắc (N) của nam châm, mặt trước vòng dây phải là cực Bắc (N) (hai cực cùng tên đẩy nhau)."
   },
   {
     "id": "phys12_w24_q4",
@@ -4719,7 +4719,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Nam châm đi ra xa → từ thông giảm → vòng dây tạo mặt trước là cực Nam (S) để hút giữ nam châm lại → dòng cảm ứng chạy cùng chiều kim đồng hồ."
+    "explanation": "Bước 1: Áp dụng định luật Lenz và quy tắc nắm tay phải khi kéo cực Bắc (N) của nam châm ra xa vòng dây.\nBước 2: Nam châm đi ra xa làm từ thông qua vòng dây giảm ⇒ vòng dây tạo mặt trước là cực Nam (S) để hút giữ nam châm lại, chống lại sự giảm từ thông.\nBước 3: Với mặt trước là cực Nam (S) (đường sức từ cảm ứng đi vào mặt trước), theo quy tắc nắm tay phải, dòng điện cảm ứng chạy cùng chiều kim đồng hồ."
   },
   {
     "id": "phys12_w24_q5",
@@ -4738,7 +4738,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Thanh dẫn cắt các đường sức từ vuông góc sinh ra suất điện động cảm ứng |e_c| = Blv sin90° = Blv."
+    "explanation": "Bước 1: Áp dụng công thức suất điện động cảm ứng trong thanh dẫn chuyển động cắt đường sức từ đều: |e_c| = Blv sinα.\nBước 2: Thanh dẫn, véctơ vận tốc v⃗ và véctơ cảm ứng từ B⃗ đôi một vuông góc nhau nên sinα = sin90° = 1.\nBước 3: Suy ra độ lớn suất điện động cảm ứng giữa hai đầu thanh là |e_c| = Blv."
   },
   {
     "id": "phys12_w24_q6",
@@ -4757,7 +4757,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "|e_c| = Blv = 0,25 × 0,8 × 5 = 1,0 V."
+    "explanation": "Bước 1: Áp dụng công thức suất điện động cảm ứng trong đoạn dây chuyển động vuông góc với từ trường đều: |e_c| = Blv.\nBước 2: Thay B = 0,25 T, l = 0,8 m, v = 5 m/s vào công thức: |e_c| = 0,25 × 0,8 × 5.\nBước 3: Tính được |e_c| = 1,0 V."
   },
   {
     "id": "phys12_w24_q7",
@@ -4776,7 +4776,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "S = 5×10⁻³ m². E₀ = NBSω = 200 × 0,1 × 5×10⁻³ × 100 = 10 V."
+    "explanation": "Bước 1: Áp dụng công thức suất điện động cảm ứng cực đại trong khung dây quay đều trong từ trường đều: E₀ = NBSω.\nBước 2: Đổi đơn vị diện tích: S = 50 cm² = 50×10⁻⁴ m² = 5×10⁻³ m². Thay N = 200, B = 0,1 T, ω = 100 rad/s: E₀ = 200 × 0,1 × 5×10⁻³ × 100.\nBước 3: Tính được E₀ = 10 V."
   },
   {
     "id": "phys12_w24_q8",
@@ -4795,7 +4795,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Theo định luật Lenz, dòng điện cảm ứng (dòng Foucault) trong ống đồng chống lại chuyển động của nam châm, làm nam châm rơi chậm lại."
+    "explanation": "Bước 1: Áp dụng định luật Lenz cho ống dây đồng kín khi nam châm rơi xuyên qua.\nBước 2: Khi nam châm chuyển động qua ống dây, từ thông qua ống biến thiên sinh ra dòng điện cảm ứng (dòng Foucault) trong thành ống đồng; lực từ của dòng cảm ứng này chống lại chuyển động rơi của nam châm.\nBước 3: Kết luận thời gian rơi của nam châm qua ống dây lâu hơn so với rơi trong không khí bình thường."
   },
   {
     "id": "phys12_w24_q9",
@@ -4814,7 +4814,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Dòng Foucault là dòng điện cảm ứng sinh ra bên trong các khối vật dẫn (kim loại) khi từ thông qua chúng biến thiên, gây hiệu ứng tỏa nhiệt (ứng dụng trong bếp từ, phanh điện từ)."
+    "explanation": "Bước 1: Nhắc lại định nghĩa dòng điện Foucault (dòng điện xoáy).\nBước 2: Khi một khối kim loại (vật dẫn) đặt trong từ trường biến thiên hoặc chuyển động cắt đường sức từ, trong khối kim loại xuất hiện các dòng điện cảm ứng khép kín gọi là dòng Foucault.\nBước 3: Kết luận dòng điện Foucault xuất hiện trong khối kim loại đặt trong từ trường biến thiên hoặc chuyển động trong từ trường."
   },
   {
     "id": "phys12_w24_q10",
@@ -4833,7 +4833,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Ghép nhiều lá thép kỹ thuật điện mỏng có lớp sơn cách điện làm tăng điện trở đối với dòng xoáy, giảm mạnh dòng Foucault và nhiệt hao phí."
+    "explanation": "Bước 1: Xác định nguyên nhân gây hao phí do dòng Foucault và cách khắc phục trong lõi thép máy biến áp, động cơ điện.\nBước 2: Dòng Foucault tỉ lệ nghịch với điện trở của đường đi dòng điện trong lõi thép. Khi ghép nhiều lá thép kỹ thuật điện mỏng có lớp sơn cách điện xen kẽ (song song với đường sức từ), diện tích tiết diện vòng xoáy giảm mạnh và điện trở tăng lên.\nBước 3: Kết luận người ta chế tạo lõi thép gồm nhiều lá thép mỏng ghép cách điện với nhau thay vì khối thép đặc."
   },
   {
     "id": "phys12_w25_q1",
@@ -4852,7 +4852,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi dòng điện i qua cuộn dây biến thiên, từ thông riêng Φ = Li qua chính mạch đó biến thiên và sinh ra suất điện động tự cảm."
+    "explanation": "Bước 1: Nhắc lại định nghĩa hiện tượng tự cảm.\nBước 2: Khi cường độ dòng điện chạy trong chính mạch điện đó biến thiên theo thời gian, từ thông riêng Φ = Li qua mạch biến thiên và sinh ra suất điện động cảm ứng ngay trong mạch.\nBước 3: Kết luận hiện tượng tự cảm xảy ra do sự biến thiên của chính cường độ dòng điện chạy trong mạch đó gây ra."
   },
   {
     "id": "phys12_w25_q2",
@@ -4871,7 +4871,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Suất điện động tự cảm tỉ lệ với tốc độ biến thiên cường độ dòng điện: e_tc = -L (Δi/Δt)."
+    "explanation": "Bước 1: Áp dụng định luật Faraday cho từ thông riêng của cuộn dây: Φ = L·i ⇒ ΔΦ = L·Δi.\nBước 2: Thay vào công thức e_tc = −ΔΦ / Δt.\nBước 3: Thu được công thức suất điện động tự cảm: e_tc = −L · (Δi / Δt)."
   },
   {
     "id": "phys12_w25_q3",
@@ -4890,7 +4890,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Từ Φ = N·B·S = N·(4π×10⁻⁷·N/l·I)·S = L·I → L = 4π×10⁻⁷ · (N²/l) · S, đơn vị là Henry (H)."
+    "explanation": "Bước 1: Thiết lập công thức độ tự cảm L từ định nghĩa từ thông riêng: Φ = N·B·S = L·I.\nBước 2: Trong lòng ống dây dài không khí, cảm ứng từ là B = 4π×10⁻⁷ · (N/l) · I. Thay vào Φ: N · [4π×10⁻⁷ · (N/l) · I] · S = L·I.\nBước 3: Rút gọn I ở hai vế, suy ra L = 4π×10⁻⁷ · (N²/l) · S."
   },
   {
     "id": "phys12_w25_q4",
@@ -4909,7 +4909,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Năng lượng từ trường của ống dây có dòng điện I chạy qua là W = 0,5 L I²."
+    "explanation": "Bước 1: Nhắc lại công thức năng lượng từ trường tích lũy trong cuộn cảm có độ tự cảm L.\nBước 2: Khi có dòng điện cường độ I chạy qua cuộn cảm, năng lượng từ trường tỉ lệ với L và bình phương cường độ dòng điện I.\nBước 3: Kết luận công thức đúng là W = (1/2) L I²."
   },
   {
     "id": "phys12_w25_q5",
@@ -4928,7 +4928,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "|e_tc| = L · |Δi / Δt| = 0,4 × |0,5 - 2| / 0,05 = 0,4 × 1,5 / 0,05 = 12 V."
+    "explanation": "Bước 1: Áp dụng công thức độ lớn suất điện động tự cảm: |e_tc| = L · |Δi / Δt|.\nBước 2: Tính độ biến thiên cường độ dòng điện: |Δi| = |0,5 − 2| = 1,5 A trong Δt = 0,05 s. Thay L = 0,4 H: |e_tc| = 0,4 × (1,5 / 0,05).\nBước 3: Tính ra kết quả: |e_tc| = 0,4 × 30 = 12 V."
   },
   {
     "id": "phys12_w25_q6",
@@ -4947,7 +4947,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "W = 0,5 × L × I² = 0,5 × 0,2 × 3² = 0,9 J."
+    "explanation": "Bước 1: Áp dụng công thức năng lượng từ trường trong cuộn cảm: W = (1/2) L I².\nBước 2: Thay L = 0,2 H và I = 3 A: W = 0,5 × 0,2 × 3² = 0,1 × 9.\nBước 3: Tính được W = 0,9 J."
   },
   {
     "id": "phys12_w25_q7",
@@ -4966,7 +4966,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi ngắt mạch nhanh, Δi/Δt rất lớn → e_tc = -L(Δi/Δt) đạt giá trị hàng nghìn vôn, gây phóng điện qua khe hở tiếp điểm."
+    "explanation": "Bước 1: Áp dụng công thức suất điện động tự cảm: |e_tc| = L · |Δi / Δt|.\nBước 2: Khi ngắt cầu dao của mạch có cuộn cảm L lớn, dòng điện giảm đột ngột về 0 trong thời gian Δt rất ngắn, làm tốc độ |Δi / Δt| rất lớn và sinh ra |e_tc| lên tới hàng nghìn vôn.\nBước 3: Suất điện động tự cảm lớn làm ion hóa không khí ở khe hở tiếp điểm, tạo nên tia lửa điện lóe lên."
   },
   {
     "id": "phys12_w25_q8",
@@ -4985,7 +4985,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Cuộn cảm L chống lại sự tăng đột ngột của dòng điện qua nhánh 2 khi mới đóng mạch, nên Đ₂ sáng chậm hơn Đ₁."
+    "explanation": "Bước 1: Phân tích tác dụng của hiện tượng tự cảm khi mới đóng khóa K ở hai nhánh song song.\nBước 2: Ở nhánh 1 chỉ có điện trở thuần R nên dòng điện đạt giá trị ổn định gần như tức thời (Đ₁ sáng ngay). Ở nhánh 2 có cuộn cảm L nên khi dòng điện tăng đột ngột, suất điện động tự cảm xuất hiện chống lại sự tăng dòng điện.\nBước 3: Kết luận đèn Đ₁ sáng lên ngay, còn đèn Đ₂ sáng lên từ từ."
   },
   {
     "id": "phys12_w25_q9",
@@ -5004,7 +5004,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "L = 4π×10⁻⁷ × (1000² / 0,4) × 10×10⁻⁴ = 4π×10⁻⁷ × 2,5×10⁶ × 10⁻³ = π×10⁻³ H ≈ 3,14 mH."
+    "explanation": "Bước 1: Áp dụng công thức độ tự cảm của ống dây hình trụ dài đặt trong không khí: L = 4π×10⁻⁷ · (N² / l) · S.\nBước 2: Đổi đơn vị: l = 40 cm = 0,4 m; S = 10 cm² = 10×10⁻⁴ m² = 10⁻³ m². Thay N = 1000: L = 4π×10⁻⁷ × (1000² / 0,4) × 10⁻³ = 4π×10⁻⁷ × 2,5×10⁶ × 10⁻³ = π×10⁻³ H.\nBước 3: Đổi sang mH với π ≈ 3,14: L ≈ 3,14 mH."
   },
   {
     "id": "phys12_w25_q10",
@@ -5023,7 +5023,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Vì L tỉ lệ thuận với N² nên khi N tăng 2 lần (giữ nguyên l, S) thì L tăng 2² = 4 lần."
+    "explanation": "Bước 1: Xét công thức độ tự cảm của ống dây: L = 4π×10⁻⁷ · (N² / l) · S.\nBước 2: Khi giữ nguyên chiều dài l và tiết diện S, độ tự cảm L tỉ lệ thuận với bình phương số vòng dây N² (L ∝ N²).\nBước 3: Khi N tăng gấp 2 lần thì L tăng 2² = 4 lần."
   },
   {
     "id": "phys12_w26_q1",
@@ -5042,7 +5042,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Định luật khúc xạ ánh sáng: n₁ sin i = n₂ sin r (trong đó i là góc tới, r là góc khúc xạ)."
+    "explanation": "Bước 1: Nhắc lại định luật khúc xạ ánh sáng (định luật Snell - Descartes) tại mặt phân cách hai môi trường có chiết suất n₁, n₂.\nBước 2: Tích chiết suất môi trường và sin của góc hợp bởi tia sáng với pháp tuyến là không đổi khi tia sáng truyền qua mặt phân cách.\nBước 3: Kết luận hệ thức đúng là n₁ sin i = n₂ sin r (i là góc tới, r là góc khúc xạ)."
   },
   {
     "id": "phys12_w26_q2",
@@ -5061,7 +5061,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Phản xạ toàn phần chỉ xảy ra khi ánh sáng đi từ môi trường chiết quang hơn (n₁ lớn) sang môi trường chiết quang kém hơn (n₂ nhỏ) và góc tới i ≥ i_gh."
+    "explanation": "Bước 1: Nhắc lại hai điều kiện cần và đủ để xảy ra hiện tượng phản xạ toàn phần.\nBước 2: Điều kiện cần: ánh sáng truyền từ môi trường chiết quang hơn sang môi trường chiết quang kém hơn (n₁ > n₂). Điều kiện đủ: góc tới lớn hơn hoặc bằng góc giới hạn (i ≥ i_gh, với sin i_gh = n₂ / n₁).\nBước 3: Kết luận chọn đáp án đầu tiên: n₁ > n₂ và góc tới i ≥ i_gh (với sin i_gh = n₂ / n₁)."
   },
   {
     "id": "phys12_w26_q3",
@@ -5080,7 +5080,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "1 · sin30° = (4/3) · sin r → sin r = (3/4) × 0,5 = 3/8 = 0,375."
+    "explanation": "Bước 1: Áp dụng định luật khúc xạ ánh sáng: n₁ sin i = n₂ sin r.\nBước 2: Thay n₁ = 1, i = 30° (sin30° = 0,5) và n₂ = 4/3: 1 × 0,5 = (4/3) · sin r ⇒ sin r = (3/4) × 0,5.\nBước 3: Tính được sin r = 3/8 = 0,375."
   },
   {
     "id": "phys12_w26_q4",
@@ -5099,7 +5099,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "sin i_gh = n₂ / n₁ = 1 / 1,5 = 2/3 ≈ 0,6667 → i_gh ≈ 41,8°."
+    "explanation": "Bước 1: Áp dụng công thức góc giới hạn phản xạ toàn phần (với n₁ > n₂): sin i_gh = n₂ / n₁.\nBước 2: Thay n₁ = 1,5 (thuỷ tinh) và n₂ = 1 (không khí): sin i_gh = 1 / 1,5 = 2/3 ≈ 0,6667.\nBước 3: Bấm máy tính arcsin(2/3), thu được i_gh ≈ 41,8°."
   },
   {
     "id": "phys12_w26_q5",
@@ -5118,7 +5118,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Lõi sợi quang có chiết suất n₁ lớn hơn lớp vỏ n₂, tia sáng truyền trong lõi với góc tới lớn hơn góc giới hạn nên bị phản xạ toàn phần liên tiếp."
+    "explanation": "Bước 1: Phân tích cấu tạo và nguyên lí dẫn sáng của sợi quang học.\nBước 2: Sợi quang gồm lõi thuỷ tinh/nhựa có chiết suất n₁ lớn và lớp vỏ bọc có chiết suất n₂ nhỏ hơn (n₁ > n₂); tia sáng đi vào lõi với góc tới i > i_gh nên bị phản xạ toàn phần liên tiếp dọc theo lõi mà không thoát ra ngoài.\nBước 3: Kết luận cáp quang là ứng dụng của hiện tượng phản xạ toàn phần liên tiếp ở mặt phân cách lõi - vỏ."
   },
   {
     "id": "phys12_w26_q6",
@@ -5137,7 +5137,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tia sáng từ phần thìa ngập trong nước truyền ra không khí bị khúc xạ (góc khúc xạ lớn hơn góc tới), khiến mắt thấy ảnh ảo của phần thìa bị nâng lên."
+    "explanation": "Bước 1: Giải thích hiện tượng nhìn vật ngập trong nước từ không khí.\nBước 2: Tia sáng phát ra từ phần thìa ngập trong nước truyền qua mặt phân cách ra không khí (n₂ < n₁) bị khúc xạ lệch xa pháp tuyến (góc khúc xạ lớn hơn góc tới), khiến mắt thấy ảnh ảo của phần thìa trong nước bị nâng lên so với vị trí thực.\nBước 3: Kết luận hiện tượng là do sự khúc xạ ánh sáng khi tia sáng truyền từ phần thìa trong nước ra không khí đến mắt."
   },
   {
     "id": "phys12_w26_q7",
@@ -5156,7 +5156,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "sin i_gh = 1 / (4/3) = 0,75 → i_gh ≈ 48,6°. Vì góc tới i = 60° > 48,6° nên xảy ra phản xạ toàn phần."
+    "explanation": "Bước 1: Tính góc giới hạn phản xạ toàn phần khi ánh sáng truyền từ nước (n₁ = 4/3) ra không khí (n₂ = 1): sin i_gh = n₂ / n₁.\nBước 2: Thay số: sin i_gh = 1 / (4/3) = 3/4 = 0,75 ⇒ i_gh ≈ 48,6°.\nBước 3: Vì góc tới i = 60° > i_gh (48,6°) nên xảy ra hiện tượng phản xạ toàn phần (không có tia khúc xạ)."
   },
   {
     "id": "phys12_w26_q8",
@@ -5175,7 +5175,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Vì n₁ < n₂ nên sin r = (n₁/n₂) sin i < sin i → r < i, tia khúc xạ bị bẻ lệch lại gần pháp tuyến."
+    "explanation": "Bước 1: Áp dụng định luật khúc xạ ánh sáng: n₁ sin i = n₂ sin r ⇒ sin r = (n₁ / n₂) sin i.\nBước 2: Khi tia sáng truyền xiên góc (i > 0°) từ môi trường chiết suất nhỏ sang chiết suất lớn (n₁ < n₂) thì tỉ số n₁ / n₂ < 1, suy ra sin r < sin i.\nBước 3: Kết luận góc khúc xạ r luôn nhỏ hơn góc tới i (tia khúc xạ lệch lại gần pháp tuyến)."
   },
   {
     "id": "phys12_w26_q9",
@@ -5194,7 +5194,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Chiết suất tuyệt đối n = c / v → v = c / n = 3×10⁸ / 1,5 = 2×10⁸ m/s."
+    "explanation": "Bước 1: Áp dụng định nghĩa chiết suất tuyệt đối của môi trường: n = c / v ⇒ v = c / n.\nBước 2: Thay c = 3×10⁸ m/s và n = 1,5: v = (3×10⁸) / 1,5.\nBước 3: Tính được tốc độ truyền ánh sáng trong thuỷ tinh là v = 2×10⁸ m/s."
   },
   {
     "id": "phys12_w26_q10",
@@ -5213,7 +5213,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Lớp không khí sát mặt đường rất nóng có mật độ thấp và chiết suất nhỏ hơn lớp không khí phía trên, làm tia sáng từ bầu trời bị bẻ cong và phản xạ toàn phần hướng lên mắt."
+    "explanation": "Bước 1: Xét sự thay đổi chiết suất của các lớp không khí phía trên mặt đường nhựa nóng.\nBước 2: Lớp không khí sát mặt đường rất nóng có mật độ thấp nên chiết suất nhỏ hơn các lớp không khí mát phía trên. Tia sáng từ bầu trời đi xuống gặp các lớp chiết suất giảm dần sẽ bị khúc xạ liên tiếp (uốn cong) cho đến khi đạt góc tới vượt góc giới hạn và phản xạ toàn phần hướng lên mắt.\nBước 3: Kết luận ảo ảnh mặt đường là kết quả của sự khúc xạ liên tiếp và phản xạ toàn phần qua các lớp không khí sát mặt đường nóng."
   },
   {
     "id": "phys12_w27_q1",
@@ -5232,7 +5232,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-4) = 6.25 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã đã qua: t / T = 32 / 8 = 4. Thay vào công thức: N / N₀ = 2^(−4) = 1/16 = 0,0625.\nBước 3: Đổi sang phần trăm: 0,0625 × 100% = 6.25 %."
   },
   {
     "id": "phys12_w27_q2",
@@ -5251,7 +5251,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-5) = 3.13 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 40 / 8 = 5. Thay vào công thức: N / N₀ = 2^(−5) = 1/32 = 0,03125.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 3,125% ≈ 3.13 %."
   },
   {
     "id": "phys12_w27_q3",
@@ -5270,7 +5270,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-6) = 1.56 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 48 / 8 = 6. Thay vào công thức: N / N₀ = 2^(−6) = 1/64 ≈ 0,015625.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 1,5625% ≈ 1.56 %."
   },
   {
     "id": "phys12_w27_q4",
@@ -5289,7 +5289,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-7) = 0.78 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 56 / 8 = 7. Thay vào công thức: N / N₀ = 2^(−7) = 1/128 ≈ 0,0078125.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,78125% ≈ 0.78 %."
   },
   {
     "id": "phys12_w27_q5",
@@ -5308,7 +5308,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-8) = 0.39 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 64 / 8 = 8. Thay vào công thức: N / N₀ = 2^(−8) = 1/256 ≈ 0,003906.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,3906% ≈ 0.39 %."
   },
   {
     "id": "phys12_w27_q6",
@@ -5327,7 +5327,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-9) = 0.20 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 72 / 8 = 9. Thay vào công thức: N / N₀ = 2^(−9) = 1/512 ≈ 0,001953.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,1953% ≈ 0.20 %."
   },
   {
     "id": "phys12_w27_q7",
@@ -5346,7 +5346,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-10) = 0.10 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 80 / 8 = 10. Thay vào công thức: N / N₀ = 2^(−10) = 1/1024 ≈ 0,0009766.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,09766% ≈ 0.10 %."
   },
   {
     "id": "phys12_w27_q8",
@@ -5365,7 +5365,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-11) = 0.05 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 88 / 8 = 11. Thay vào công thức: N / N₀ = 2^(−11) = 1/2048 ≈ 0,0004883.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,04883% ≈ 0.05 %."
   },
   {
     "id": "phys12_w27_q9",
@@ -5384,7 +5384,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-12) = 0.02 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 96 / 8 = 12. Thay vào công thức: N / N₀ = 2^(−12) = 1/4096 ≈ 0,000244.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,0244% ≈ 0.02 %."
   },
   {
     "id": "phys12_w27_q10",
@@ -5403,7 +5403,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Số hạt nhân còn lại: N(t) = N₀ . 2^(-t/T).",
-    "explanation": "Áp dụng công thức N/N₀ = 2^(-t/T) = 2^(-13) = 0.01 %."
+    "explanation": "Bước 1: Áp dụng công thức định luật phóng xạ cho số hạt nhân còn lại: N / N₀ = 2^(−t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 104 / 8 = 13. Thay vào công thức: N / N₀ = 2^(−13) = 1/8192 ≈ 0,000122.\nBước 3: Đổi sang phần trăm (làm tròn 2 chữ số thập phân): 0,0122% ≈ 0.01 %."
   },
   {
     "id": "phys12_w28_q1",
@@ -5422,7 +5422,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Hạt nhân nguyên tử gồm các proton mang điện tích dương (+e) và các neutron không mang điện; gọi chung là nucleon."
+    "explanation": "Bước 1: Nhắc lại cấu tạo của hạt nhân nguyên tử.\nBước 2: Hạt nhân được tạo thành từ các hạt nucleon gồm hai loại: proton (mang điện tích +e) và neutron (không mang điện); còn electron nằm ở lớp vỏ nguyên tử.\nBước 3: Kết luận hai loại nucleon cấu tạo nên hạt nhân là proton và neutron."
   },
   {
     "id": "phys12_w28_q2",
@@ -5441,7 +5441,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Z là số hiệu nguyên tử (số proton), A là số khối (tổng số proton Z và số neutron N: A = Z + N)."
+    "explanation": "Bước 1: Giải thích ý nghĩa các chỉ số trong ký hiệu hạt nhân ᴬ_Z X.\nBước 2: Chỉ số dưới Z là số hiệu nguyên tử (bằng số proton trong hạt nhân); chỉ số trên A là số khối (bằng tổng số nucleon: A = Z + N).\nBước 3: Kết luận Z và A lần lượt cho biết số proton (Z) và số khối hay tổng số nucleon (A = Z + N)."
   },
   {
     "id": "phys12_w28_q3",
@@ -5460,7 +5460,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Z = 6 (số proton = 6); số neutron N = A - Z = 14 - 6 = 8."
+    "explanation": "Bước 1: Đọc chỉ số Z và A từ ký hiệu hạt nhân ¹⁴₆C: Z = 6, A = 14.\nBước 2: Số proton bằng Z = 6. Áp dụng công thức số khối A = Z + N ⇒ số neutron N = A − Z = 14 − 6 = 8.\nBước 3: Kết luận hạt nhân ¹⁴₆C có 6 proton và 8 neutron."
   },
   {
     "id": "phys12_w28_q4",
@@ -5479,7 +5479,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Đồng vị là các nguyên tử mà hạt nhân có cùng số proton Z (cùng vị trí trong bảng tuần hoàn) nhưng khác nhau về số neutron N."
+    "explanation": "Bước 1: Nhắc lại định nghĩa đồng vị trong vật lí hạt nhân.\nBước 2: Các hạt nhân đồng vị thuộc cùng một nguyên tố hoá học (cùng vị trí trong bảng tuần hoàn) nên có cùng số proton Z, nhưng khác nhau về số neutron N.\nBước 3: Do N khác nhau nên số khối A = Z + N cũng khác nhau (chọn đáp án cuối)."
   },
   {
     "id": "phys12_w28_q5",
@@ -5498,7 +5498,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Cả 3 đồng vị đều có Z = 1 proton và 1 electron, chỉ khác số neutron N = A - Z lần lượt là 0, 1, 2."
+    "explanation": "Bước 1: Xác định số proton Z và số neutron N = A − Z của ba đồng vị ¹₁H, ²₁H và ³₁H.\nBước 2: Cả ba đều có Z = 1 (1 proton, điện tích hạt nhân +1e). Số neutron lần lượt là: ¹₁H có 1 − 1 = 0; ²₁H có 2 − 1 = 1; ³₁H có 3 − 1 = 2.\nBước 3: Kết luận ba đồng vị khác nhau ở số neutron trong hạt nhân lần lượt là 0, 1 và 2."
   },
   {
     "id": "phys12_w28_q6",
@@ -5517,7 +5517,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "1 u (amu) = 1/12 khối lượng nguyên tử ¹²₆C ≈ 1,66055×10⁻²⁷ kg ≈ 931,5 MeV/c²."
+    "explanation": "Bước 1: Nhắc lại định nghĩa đơn vị khối lượng nguyên tử (u hay amu).\nBước 2: Theo quy ước quốc tế, 1 u được lấy bằng 1/12 khối lượng của nguyên tử đồng vị carbon ¹²₆C (1 u ≈ 1,66055×10⁻²⁷ kg ≈ 931,5 MeV/c²).\nBước 3: Kết luận chọn đáp án '1/12 khối lượng của nguyên tử đồng vị carbon ¹²₆C'."
   },
   {
     "id": "phys12_w28_q7",
@@ -5536,7 +5536,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Hạt nhân có Z = 13 proton mang điện dương nên q = +13e = 13 × 1,6×10⁻¹⁹ = +2,08×10⁻¹⁸ C."
+    "explanation": "Bước 1: Xác định điện tích hạt nhân từ số proton Z: q = +Z·e.\nBước 2: Hạt nhân ²⁷₁₃Al có Z = 13 proton, với điện tích nguyên tố e = 1,6×10⁻¹⁹ C ⇒ q = +13e = 13 × 1,6×10⁻¹⁹ = +2,08×10⁻¹⁸ C.\nBước 3: Kết luận điện tích hạt nhân ²⁷₁₃Al bằng +13e (≈ +2,08×10⁻¹⁸ C)."
   },
   {
     "id": "phys12_w28_q8",
@@ -5555,7 +5555,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Lực hạt nhân là lực tương tác mạnh có bán kính tác dụng cực ngắn (~10⁻¹⁵ m), không phụ thuộc điện tích các nucleon."
+    "explanation": "Bước 1: Nhắc lại các tính chất đặc trưng của lực hạt nhân (tương tác mạnh).\nBước 2: Lực hạt nhân là lực hút rất mạnh giữ các nucleon lại với nhau, không phải lực điện hay lực hấp dẫn; nó không phụ thuộc vào điện tích của nucleon (p-p, p-n, n-n như nhau) và chỉ tác dụng trong bán kính cỡ hạt nhân (~10⁻¹⁵ m).\nBước 3: Kết luận chọn đáp án đầu tiên."
   },
   {
     "id": "phys12_w28_q9",
@@ -5574,7 +5574,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "²³₁₁Na có N = 23 - 11 = 12 neutron; ²⁴₁₂Mg có N = 24 - 12 = 12 neutron."
+    "explanation": "Bước 1: Áp dụng công thức tính số neutron: N = A − Z.\nBước 2: Với ²³₁₁Na: N_Na = 23 − 11 = 12 neutron. Với ²⁴₁₂Mg: N_Mg = 24 − 12 = 12 neutron.\nBước 3: Kết luận hai hạt nhân có cùng số neutron đều bằng 12."
   },
   {
     "id": "phys12_w28_q10",
@@ -5593,7 +5593,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "R = 1,2×10⁻¹⁵ × 27^(1/3) = 1,2×10⁻¹⁵ × 3 = 3,6×10⁻¹⁵ m."
+    "explanation": "Bước 1: Áp dụng công thức kinh nghiệm tính bán kính hạt nhân: R = R₀ · A^(1/3).\nBước 2: Hạt nhân ²⁷₁₃Al có số khối A = 27 ⇒ A^(1/3) = 27^(1/3) = 3. Thay R₀ = 1,2×10⁻¹⁵ m: R = 1,2×10⁻¹⁵ × 3.\nBước 3: Tính được bán kính hạt nhân R ≈ 3,6×10⁻¹⁵ m."
   },
   {
     "id": "phys12_w29_q1",
@@ -5612,7 +5612,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khối lượng của một hạt nhân luôn nhỏ hơn tổng khối lượng các nucleon riêng rẽ tạo thành nó; hiệu số đó gọi là độ hụt khối Δm."
+    "explanation": "Bước 1: Nhắc lại khái niệm độ hụt khối Δm của hạt nhân ᴬ_Z X.\nBước 2: Tổng khối lượng các nucleon riêng rẽ gồm Z proton và N = A − Z neutron là Z·m_p + (A − Z)·m_n, luôn lớn hơn khối lượng hạt nhân m_X.\nBước 3: Hiệu số giữa tổng khối lượng các nucleon và khối lượng hạt nhân là Δm = Z·m_p + (A − Z)·m_n − m_X."
   },
   {
     "id": "phys12_w29_q2",
@@ -5631,7 +5631,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Năng lượng liên kết E_lk = Δm·c², là năng lượng tỏa ra khi các nucleon liên kết tạo thành hạt nhân (cũng là năng lượng tối thiểu để phá vỡ hạt nhân)."
+    "explanation": "Bước 1: Áp dụng hệ thức liên hệ giữa năng lượng và khối lượng của Einstein: E = mc².\nBước 2: Phần khối lượng bị hụt Δm khi các nucleon kết hợp thành hạt nhân chuyển thành năng lượng liên kết E_lk.\nBước 3: Suy ra công thức năng lượng liên kết: E_lk = Δm · c²."
   },
   {
     "id": "phys12_w29_q3",
@@ -5650,7 +5650,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Hạt nhân có năng lượng liên kết riêng E_lk/A càng lớn thì càng bền vững (các hạt nhân có số khối trung bình 50 < A < 80 như Fe bền vững nhất)."
+    "explanation": "Bước 1: Phân biệt độ lớn năng lượng liên kết E_lk và năng lượng liên kết riêng ε = E_lk / A.\nBước 2: Độ bền vững của hạt nhân không phụ thuộc vào tổng năng lượng liên kết E_lk mà phụ thuộc vào năng lượng liên kết tính trung bình cho mỗi nucleon (ε = E_lk / A).\nBước 3: Kết luận đại lượng đặc trưng cho mức độ bền vững của hạt nhân là năng lượng liên kết riêng (ε = E_lk / A)."
   },
   {
     "id": "phys12_w29_q4",
@@ -5669,7 +5669,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Δm = 2×1,0073 + 2×1,0087 - 4,0015 = 4,0320 - 4,0015 = 0,0305 u."
+    "explanation": "Bước 1: Áp dụng công thức độ hụt khối: Δm = Z·m_p + (A − Z)·m_n − m_He.\nBước 2: Hạt nhân ⁴₂He có Z = 2 proton và N = 4 − 2 = 2 neutron. Thay số: Δm = 2×1,0073 + 2×1,0087 − 4,0015 = 2,0146 + 2,0174 − 4,0015 = 4,0320 − 4,0015.\nBước 3: Tính được độ hụt khối Δm = 0,0305 u."
   },
   {
     "id": "phys12_w29_q5",
@@ -5688,7 +5688,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "E_lk = Δm · c² = 0,0305 × 931,5 ≈ 28,41 MeV."
+    "explanation": "Bước 1: Áp dụng công thức năng lượng liên kết: E_lk = Δm · c².\nBước 2: Với Δm = 0,0305 u và quy đổi 1 u·c² = 931,5 MeV, ta có: E_lk = 0,0305 × 931,5.\nBước 3: Tính kết quả: E_lk = 28,41075 ≈ 28,41 MeV."
   },
   {
     "id": "phys12_w29_q6",
@@ -5707,7 +5707,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "ε = E_lk / A = 92,16 / 12 = 7,68 MeV/nucleon."
+    "explanation": "Bước 1: Áp dụng công thức năng lượng liên kết riêng: ε = E_lk / A.\nBước 2: Hạt nhân ¹²₆C có số khối A = 12 và E_lk = 92,16 MeV. Thay số: ε = 92,16 / 12.\nBước 3: Tính được ε = 7,68 MeV/nucleon."
   },
   {
     "id": "phys12_w29_q7",
@@ -5726,7 +5726,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững → Y (8,8 MeV/nucleon) bền vững nhất."
+    "explanation": "Bước 1: Áp dụng tiêu chí so sánh độ bền vững của các hạt nhân dựa vào năng lượng liên kết riêng ε.\nBước 2: Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững. So sánh 4 giá trị: 7,1 < 7,6 < 8,4 < 8,8 (MeV/nucleon).\nBước 3: Kết luận hạt nhân Y (8,8 MeV/nucleon) bền vững nhất."
   },
   {
     "id": "phys12_w29_q8",
@@ -5745,7 +5745,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "E_lk = ε · A = 7,59 × 235 = 1783,65 MeV."
+    "explanation": "Bước 1: Từ định nghĩa năng lượng liên kết riêng ε = E_lk / A ⇒ E_lk = ε · A.\nBước 2: Hạt nhân ²³⁵₉₂U có số khối A = 235 và ε = 7,59 MeV/nucleon. Thay số: E_lk = 7,59 × 235.\nBước 3: Tính được năng lượng liên kết toàn phần E_lk = 1783,65 MeV."
   },
   {
     "id": "phys12_w29_q9",
@@ -5764,7 +5764,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Quá trình tạo hạt nhân làm giảm khối lượng (Δm > 0), phần khối lượng hụt chuyển thành năng lượng liên kết tỏa ra ngoài."
+    "explanation": "Bước 1: Áp dụng khái niệm độ hụt khối và bảo toàn năng lượng - khối lượng khi tạo thành hạt nhân bền vững.\nBước 2: Khối lượng hạt nhân tạo thành luôn nhỏ hơn tổng khối lượng các nucleon riêng rẽ ban đầu một lượng Δm > 0.\nBước 3: Phần khối lượng hụt Δm chuyển hoá thành năng lượng liên kết E_lk = Δm·c² toả ra ngoài (phản ứng toả năng lượng)."
   },
   {
     "id": "phys12_w29_q10",
@@ -5783,7 +5783,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Năng lượng tối thiểu để phá vỡ hạt nhân chính bằng năng lượng liên kết: E_lk = 0,0024 × 931,5 = 2,2356 MeV."
+    "explanation": "Bước 1: Xác định năng lượng tối thiểu để tách hạt nhân ²₁H thành 1 proton và 1 neutron riêng rẽ chính bằng năng lượng liên kết E_lk = Δm · c².\nBước 2: Thay Δm = 0,0024 u và 1 u·c² = 931,5 MeV: E_lk = 0,0024 × 931,5.\nBước 3: Tính được E_lk = 2,2356 MeV."
   },
   {
     "id": "phys12_w30_q1",
@@ -5802,7 +5802,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tia α là dòng các hạt nhân helium ⁴₂He chuyển động với tốc độ khoảng 2×10⁷ m/s, có khả năng ion hóa không khí mạnh nhưng đâm xuyên yếu."
+    "explanation": "Bước 1: Nhắc lại bản chất của các tia phóng xạ phổ biến (α, β⁻, β⁺, γ).\nBước 2: Tia α thực chất là dòng các hạt nhân nguyên tử Helium ⁴₂He (gồm 2 proton và 2 neutron, mang điện tích +2e), chuyển động với tốc độ khoảng 2×10⁷ m/s.\nBước 3: Kết luận bản chất của tia phóng xạ α là dòng các hạt nhân ⁴₂He."
   },
   {
     "id": "phys12_w30_q2",
@@ -5821,7 +5821,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tia γ là sóng điện từ (photon) không mang điện tích nên không bị lệch trong điện trường và từ trường."
+    "explanation": "Bước 1: Xét điện tích của các loại tia phóng xạ: tia α (+2e), tia β⁻ (−e), tia β⁺ (+e) và tia γ (sóng điện từ, điện tích bằng 0).\nBước 2: Chỉ những hạt mang điện mới chịu tác dụng của lực điện (F = qE) và lực từ Lorentz (f = |q|vB sinα).\nBước 3: Vì tia γ là photon không mang điện tích nên không bị lệch khi đi qua điện trường hoặc từ trường."
   },
   {
     "id": "phys12_w30_q3",
@@ -5840,7 +5840,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Phương trình phóng xạ β⁻: ᴬ_Z X → ᴬ_{Z+1} Y + ⁰₋₁e + ν̄_e, nên hạt nhân con tiến 1 ô trong bảng tuần hoàn."
+    "explanation": "Bước 1: Viết phương trình phóng xạ β⁻ của hạt nhân mẹ ᴬ_Z X: ᴬ_Z X → ᴬ_{Z+1} Y + ⁰₋₁e + ν̄_e.\nBước 2: Áp dụng định luật bảo toàn số khối A và bảo toàn điện tích Z: số khối A của hạt nhân con Y giữ nguyên (A_Y = A), còn điện tích hạt nhân tăng thêm 1 (Z_Y = Z + 1).\nBước 3: Kết luận hạt nhân con Y tiến lên 1 ô (tăng 1 ô: Z + 1, số khối A giữ nguyên) trong bảng tuần hoàn."
   },
   {
     "id": "phys12_w30_q4",
@@ -5859,7 +5859,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Chu kỳ bán rã T là hằng số đặc trưng cho từng chất phóng xạ, không phụ thuộc điều kiện nhiệt độ, áp suất bên ngoài."
+    "explanation": "Bước 1: Nhắc lại định nghĩa chu kỳ bán rã T trong định luật phân rã phóng xạ N(t) = N₀·2^(−t/T).\nBước 2: Khi t = T, số hạt nhân còn lại là N = N₀·2⁻¹ = N₀/2, nghĩa là một nửa số hạt nhân ban đầu đã bị phân rã (T là hằng số đặc trưng, không phụ thuộc nhiệt độ, áp suất).\nBước 3: Kết luận chu kỳ bán rã T là khoảng thời gian để một nửa số hạt nhân ban đầu của chất phóng xạ đó bị phân rã."
   },
   {
     "id": "phys12_w30_q5",
@@ -5878,7 +5878,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "²²⁶₈₈Ra → ⁴₂He + ²²²₈₆Rn (bảo toàn A: 226 = 4 + 222; bảo toàn Z: 88 = 2 + 86)."
+    "explanation": "Bước 1: Viết phương trình phóng xạ α (tức phát ra hạt nhân ⁴₂He): ²²⁶₈₈Ra → ⁴₂He + ᴬ_Z Rn.\nBước 2: Áp dụng định luật bảo toàn số khối A: 226 = 4 + A ⇒ A = 222. Áp dụng bảo toàn điện tích Z: 88 = 2 + Z ⇒ Z = 86.\nBước 3: Kết luận ký hiệu của hạt nhân con Radon là ²²²₈₆Rn."
   },
   {
     "id": "phys12_w30_q6",
@@ -5897,7 +5897,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "t / T = 24 / 8 = 3 chu kỳ. m = m₀ · (1/2)^(t/T) = 16 × (1/2)³ = 16 / 8 = 2 gam."
+    "explanation": "Bước 1: Áp dụng công thức khối lượng chất phóng xạ còn lại sau thời gian t: m = m₀ · (1/2)^(t/T).\nBước 2: Tính số chu kỳ bán rã: t / T = 24 / 8 = 3. Thay m₀ = 16 gam: m = 16 × (1/2)³ = 16 / 8.\nBước 3: Tính được khối lượng ¹³¹₅₃I còn lại là 2 gam."
   },
   {
     "id": "phys12_w30_q7",
@@ -5916,7 +5916,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Số hạt còn lại N / N₀ = (1/2)^(30/10) = 1/8 = 12,5%. Số hạt đã phân rã = 100% - 12,5% = 87,5%."
+    "explanation": "Bước 1: Tính tỉ lệ số hạt nhân còn lại sau thời gian t: N / N₀ = (1/2)^(t/T).\nBước 2: Với t = 30 giờ, T = 10 giờ ⇒ t / T = 3 ⇒ N / N₀ = (1/2)³ = 1/8 = 12,5%.\nBước 3: Tỉ lệ số hạt nhân ĐÃ BỊ PHÂN RÃ là ΔN / N₀ = 100% − 12,5% = 87,5% (tránh nhầm với 12,5% là phần còn lại)."
   },
   {
     "id": "phys12_w30_q8",
@@ -5935,7 +5935,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tuyến giáp hấp thụ mạnh Iodine, nên ¹³¹I được dùng trong xạ trị và chẩn đoán hình ảnh tuyến giáp; còn ¹⁴C dùng để định tuổi cổ vật."
+    "explanation": "Bước 1: Xác định ứng dụng của các đồng vị phóng xạ trong y học hạt nhân và khảo cổ học.\nBước 2: Tuyến giáp hấp thụ rất mạnh nguyên tố Iodine, nên đồng vị phóng xạ Iodine-131 (¹³¹I, chu kỳ bán rã ~8 ngày) được dùng phổ biến để chẩn đoán và điều trị bệnh tuyến giáp (còn ¹⁴C dùng định tuổi cổ vật).\nBước 3: Kết luận đồng vị được dùng là Iodine-131 (¹³¹I)."
   },
   {
     "id": "phys12_w30_q9",
@@ -5954,7 +5954,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Hằng số phóng xạ λ = ln2 / T ≈ 0,693 / T."
+    "explanation": "Bước 1: Xét định luật phóng xạ viết dưới dạng hàm mũ cơ số e: N(t) = N₀·e^(−λt) và cơ số 2: N(t) = N₀·2^(−t/T).\nBước 2: Khi t = T, ta có N₀/2 = N₀·e^(−λT) ⇒ e^(λT) = 2. Lấy logarit tự nhiên hai vế: λT = ln2.\nBước 3: Suy ra công thức liên hệ giữa hằng số phóng xạ λ và chu kỳ bán rã T là λ = ln2 / T (≈ 0,693 / T)."
   },
   {
     "id": "phys12_w30_q10",
@@ -5973,7 +5973,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "H / H₀ = (1/2)^(t/T) = 1/4 = (1/2)² → t = 2T = 2 × 5730 = 11460 năm."
+    "explanation": "Bước 1: Áp dụng công thức độ phóng xạ theo thời gian: H = H₀ · (1/2)^(t/T).\nBước 2: Theo đề bài, H / H₀ = 1/4 = (1/2)² ⇒ t / T = 2 ⇒ t = 2T.\nBước 3: Thay T = 5730 năm: tuổi của mẫu gỗ cổ là t = 2 × 5730 = 11460 năm."
   },
   {
     "id": "phys12_w31_q1",
@@ -5992,7 +5992,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Trong phản ứng hạt nhân KHÔNG có bảo toàn khối lượng nghỉ (vì có độ hụt khối chuyển hóa thành năng lượng hoặc ngược lại)."
+    "explanation": "Bước 1: Liệt kê 4 định luật bảo toàn luôn đúng trong mọi phản ứng hạt nhân: bảo toàn số nucleon (số khối A), bảo toàn điện tích (Z), bảo toàn động lượng và bảo toàn năng lượng toàn phần.\nBước 2: Trong phản ứng hạt nhân có sự chênh lệch khối lượng nghỉ trước và sau phản ứng (Δm = m_trước − m_sau ≠ 0) để chuyển hoá thành năng lượng toả ra hoặc thu vào.\nBước 3: Kết luận định luật KHÔNG còn đúng là bảo toàn khối lượng nghỉ của các hạt tương tác."
   },
   {
     "id": "phys12_w31_q2",
@@ -6011,7 +6011,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Bảo toàn số khối: 4 + 14 = 17 + A_X → A_X = 1. Bảo toàn điện tích: 2 + 7 = 8 + Z_X → Z_X = 1 → X là ¹₁p (proton)."
+    "explanation": "Bước 1: Áp dụng định luật bảo toàn số khối A và bảo toàn điện tích Z cho phản ứng: ⁴₂He + ¹⁴₇N → ¹⁷₈O + ᴬ_Z X.\nBước 2: Bảo toàn số khối: 4 + 14 = 17 + A_X ⇒ A_X = 1. Bảo toàn điện tích: 2 + 7 = 8 + Z_X ⇒ Z_X = 1.\nBước 3: Hạt có A = 1, Z = 1 là Proton (¹₁p hay ¹₁H)."
   },
   {
     "id": "phys12_w31_q3",
@@ -6030,7 +6030,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "A_X = (9 + 4) - 12 = 1; Z_X = (4 + 2) - 6 = 0 → X là neutron ¹₀n (phản ứng lịch sử phát hiện neutron của Chadwick năm 1932)."
+    "explanation": "Bước 1: Áp dụng định luật bảo toàn số khối A và bảo toàn điện tích Z cho phản ứng: ⁹₄Be + ⁴₂He → ¹²₆C + ᴬ_Z X.\nBước 2: Bảo toàn số khối: 9 + 4 = 12 + A_X ⇒ A_X = 1. Bảo toàn điện tích: 4 + 2 = 6 + Z_X ⇒ Z_X = 0.\nBước 3: Hạt có A = 1, Z = 0 là Neutron (¹₀n)."
   },
   {
     "id": "phys12_w31_q4",
@@ -6049,7 +6049,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi m_trước > m_sau, phần khối lượng chênh lệch Δm = m_trước - m_sau > 0 chuyển thành năng lượng tỏa ra: ΔE = (m_trước - m_sau)c²."
+    "explanation": "Bước 1: Áp dụng công thức năng lượng phản ứng hạt nhân tính theo khối lượng nghỉ: ΔE = (m_trước − m_sau)·c².\nBước 2: Phản ứng hạt nhân TỎA năng lượng khi ΔE > 0, tương đương với m_trước − m_sau > 0.\nBước 3: Kết luận điều kiện toả năng lượng là m_trước > m_sau."
   },
   {
     "id": "phys12_w31_q5",
@@ -6068,7 +6068,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "m_trước = 2,0136 + 3,0160 = 5,0296 u; m_sau = 4,0015 + 1,0087 = 5,0102 u. Δm = 0,0194 u → ΔE = 0,0194 × 931,5 ≈ 18,07 MeV."
+    "explanation": "Bước 1: Áp dụng công thức tính năng lượng phản ứng: ΔE = (m_trước − m_sau)·c².\nBước 2: Tính tổng khối lượng trước và sau phản ứng: m_trước = m_D + m_T = 2,0136 + 3,0160 = 5,0296 u; m_sau = m_He + m_n = 4,0015 + 1,0087 = 5,0102 u ⇒ Δm = 5,0296 − 5,0102 = 0,0194 u.\nBước 3: Quy đổi năng lượng (1 u·c² = 931,5 MeV): ΔE = 0,0194 × 931,5 ≈ 18,07 MeV."
   },
   {
     "id": "phys12_w31_q6",
@@ -6087,7 +6087,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Nếu tổng năng lượng liên kết sau phản ứng lớn hơn trước phản ứng (hạt nhân sản phẩm bền vững hơn) thì phản ứng tỏa năng lượng."
+    "explanation": "Bước 1: Áp dụng công thức tính năng lượng toả ra của phản ứng A + B → C + D theo năng lượng liên kết E_lk.\nBước 2: Vì khối lượng hạt nhân m = tổng khối lượng nucleon − Δm = tổng m_nucleon − E_lk/c², và tổng số nucleon bảo toàn nên ΔE = (m_A + m_B − m_C − m_D)c² = (E_lkC + E_lkD) − (E_lkA + E_lkB).\nBước 3: Kết luận công thức đúng là ΔE = (E_lkC + E_lkD) − (E_lkA + E_lkB)."
   },
   {
     "id": "phys12_w31_q7",
@@ -6106,7 +6106,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Bảo toàn điện tích: 92 + 0 = 42 + 57 + 2(0) + k(-1) → 92 = 99 - k → k = 7."
+    "explanation": "Bước 1: Áp dụng định luật bảo toàn điện tích (Z) cho phương trình phản ứng: ²³⁵₉₂U + ¹₀n → ⁹⁵₄₂Mo + ¹³⁹₅₇La + 2¹₀n + k·⁰₋₁e.\nBước 2: Tổng điện tích trước phản ứng bằng tổng điện tích sau phản ứng: 92 + 0 = 42 + 57 + 2×0 + k×(−1) ⇒ 92 = 99 − k.\nBước 3: Giải ra được k = 99 − 92 = 7."
   },
   {
     "id": "phys12_w31_q8",
@@ -6125,7 +6125,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "ΔE = 17,6×10⁶ × 1,6×10⁻¹⁹ = 2,816×10⁻¹² J."
+    "explanation": "Bước 1: Thực hiện đổi đơn vị năng lượng từ MeV sang eV và Jun (J): 1 MeV = 10⁶ eV và 1 eV = 1,6×10⁻¹⁹ J.\nBước 2: Nhân chuyển đổi: ΔE = 17,6 × 10⁶ × 1,6×10⁻¹⁹ J = 28,16×10⁻¹³ J.\nBước 3: Viết dưới dạng chuẩn khoa học: ΔE = 2,816×10⁻¹² J."
   },
   {
     "id": "phys12_w31_q9",
@@ -6144,7 +6144,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Trong các quá trình có biến đổi nucleon (như phóng xạ β⁻ biến neutron thành proton), số neutron và số proton riêng lẻ thay đổi, chỉ tổng số A và điện tích bảo toàn."
+    "explanation": "Bước 1: Kiểm tra các đại lượng bảo toàn trong phản ứng hạt nhân (kể cả khi có phóng xạ β).\nBước 2: Động lượng toàn phần, tổng số nucleon A và điện tích toàn phần luôn được bảo toàn. Tuy nhiên, trong phóng xạ β⁻ (n → p + e⁻ + ν̄_e) hay β⁺ (p → n + e⁺ + ν_e), neutron và proton chuyển hoá lẫn nhau nên số N và số Z riêng lẻ không bảo toàn.\nBước 3: Kết luận đại lượng KHÔNG bảo toàn là số neutron N và số proton Z riêng lẻ (nếu có phóng xạ β)."
   },
   {
     "id": "phys12_w31_q10",
@@ -6163,7 +6163,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Vì m_sau > m_trước nên phản ứng thu năng lượng ΔE = 0,0013 × 931,5 ≈ 1,21 MeV."
+    "explanation": "Bước 1: Xác định dấu của ΔE = (m_trước − m_sau)·c² dựa vào so sánh khối lượng trước và sau phản ứng.\nBước 2: Vì tổng khối lượng các hạt sau lớn hơn tổng khối lượng các hạt trước (m_sau − m_trước = 0,0013 u > 0) nên ΔE < 0, tức đây là phản ứng THU năng lượng.\nBước 3: Độ lớn năng lượng tối thiểu cần thu vào là |ΔE| = 0,0013 × 931,5 ≈ 1,21 MeV."
   },
   {
     "id": "phys12_w32_q1",
@@ -6182,7 +6182,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Phân hạch là sự phá vỡ hạt nhân nặng thành hai hạt nhân trung bình bền vững hơn khi hấp thụ neutron chậm."
+    "explanation": "Bước 1: Nhắc lại định nghĩa phản ứng phân hạch hạt nhân.\nBước 2: Phân hạch là quá trình một hạt nhân rất nặng (như ²³⁵U, ²³⁹Pu) hấp thụ một neutron chậm rồi vỡ thành hai hạt nhân có số khối trung bình, kèm theo giải phóng vài neutron mới và toả năng lượng rất lớn.\nBước 3: Kết luận chọn đáp án thứ ba."
   },
   {
     "id": "phys12_w32_q2",
@@ -6201,7 +6201,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi k = 1, số neutron sinh ra tham gia phân hạch ở thế hệ sau bằng thế hệ trước, phản ứng dây chuyền tự duy trì ổn định trong lò phản ứng."
+    "explanation": "Bước 1: Nhắc lại ý nghĩa hệ số nhân neutron k trong phản ứng phân hạch dây chuyền.\nBước 2: Hệ số k là số neutron trung bình sinh ra từ một phân hạch tiếp tục gây ra phân hạch ở thế hệ kế tiếp. Để lò phản ứng hoạt động ổn định, công suất không đổi thì số phân hạch mỗi thế hệ phải bằng nhau, tức k = 1.\nBước 3: Kết luận điều kiện trong lò phản ứng là k = 1."
   },
   {
     "id": "phys12_w32_q3",
@@ -6220,7 +6220,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Khi k > 1, số hạt nhân bị phân hạch tăng rất nhanh theo cấp số nhân, giải phóng năng lượng khổng lồ trong thời gian cực ngắn."
+    "explanation": "Bước 1: Phân tích diễn biến phản ứng phân hạch dây chuyền khi hệ số nhân neutron k > 1.\nBước 2: Khi k > 1 và không được kiểm soát, số neutron và số hạt nhân bị phân hạch tăng lên theo cấp số nhân (kⁿ) chỉ trong tích tắc.\nBước 3: Năng lượng giải phóng tăng cực nhanh gây bùng nổ tức thời (nguyên lí chế tạo bom nguyên tử)."
   },
   {
     "id": "phys12_w32_q4",
@@ -6239,7 +6239,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Boron (B) và Cadmium (Cd) có tiết diện hấp thụ neutron rất lớn, dùng làm thanh điều khiển để giữ k = 1 hoặc dập tắt lò khi khẩn cấp."
+    "explanation": "Bước 1: Xác định vai trò của các thanh điều khiển (chứa Boron hoặc Cadmium) trong lò phản ứng hạt nhân.\nBước 2: Boron (B) và Cadmium (Cd) có khả năng hấp thụ neutron rất mạnh. Khi nâng hoặc hạ các thanh điều khiển vào vùng lõi, ta điều chỉnh được lượng neutron tự do để giữ hệ số nhân k = 1.\nBước 3: Kết luận tác dụng là hấp thụ bớt neutron thừa để điều chỉnh k = 1, kiểm soát công suất lò."
   },
   {
     "id": "phys12_w32_q5",
@@ -6258,7 +6258,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "²³⁵U phân hạch hiệu quả nhất với neutron chậm, nên cần chất làm chậm để giảm tốc độ neutron nhanh sinh ra từ phân hạch trước."
+    "explanation": "Bước 1: Xác định điều kiện để hạt nhân ²³⁵U dễ dàng hấp thụ neutron và xảy ra phân hạch.\nBước 2: Các neutron sinh ra sau phân hạch là neutron nhanh (động năng lớn, khó bị ²³⁵U bắt giữ), nên phải cho va chạm với chất làm chậm (D₂O, H₂O, than chì) để giảm động năng thành neutron chậm (neutron nhiệt).\nBước 3: Kết luận chất làm chậm có nhiệm vụ làm giảm động năng của neutron nhanh thành neutron chậm để dễ gây phân hạch ²³⁵U."
   },
   {
     "id": "phys12_w32_q6",
@@ -6277,7 +6277,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "E_1hạt = 200×10⁶ × 1,6×10⁻¹⁹ = 3,2×10⁻¹¹ J. E_1mol = 6,02×10²³ × 3,2×10⁻¹¹ ≈ 1,926×10¹³ J."
+    "explanation": "Bước 1: Đổi năng lượng toả ra của 1 phân hạch ²³⁵U từ MeV sang Jun (J): 1 MeV = 1,6×10⁻¹³ J.\nBước 2: Năng lượng 1 hạt phân hạch: E₁ = 200 × 1,6×10⁻¹³ = 3,2×10⁻¹¹ J. Trong 1 mol có N_A = 6,02×10²³ hạt nhân ⇒ tổng năng lượng: E = N_A · E₁ = 6,02×10²³ × 3,2×10⁻¹¹.\nBước 3: Tính được E ≈ 1,926×10¹³ ≈ 1,93×10¹³ J."
   },
   {
     "id": "phys12_w32_q7",
@@ -6296,7 +6296,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "P_nhiệt = P_điện / H = 1000 / 0,25 = 4000 MW."
+    "explanation": "Bước 1: Áp dụng công thức hiệu suất nhà máy điện hạt nhân: H = P_điện / P_nhiệt ⇒ P_nhiệt = P_điện / H.\nBước 2: Thay P_điện = 1000 MW và H = 25% = 0,25: P_nhiệt = 1000 / 0,25.\nBước 3: Tính được công suất nhiệt toả ra từ lò phản ứng là 4000 MW."
   },
   {
     "id": "phys12_w32_q8",
@@ -6315,7 +6315,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "200 MeV / 4 eV = 200×10⁶ / 4 = 50×10⁶ (50 triệu lần)."
+    "explanation": "Bước 1: Quy đổi hai mức năng lượng về cùng đơn vị eV (1 MeV = 10⁶ eV).\nBước 2: Năng lượng phân hạch 1 hạt ²³⁵U là E₁ = 200 MeV = 200×10⁶ eV; đốt 1 nguyên tử carbon toả E₂ = 4 eV.\nBước 3: Tính tỉ số: E₁ / E₂ = (200×10⁶) / 4 = 50×10⁶ (gấp 50 triệu lần)."
   },
   {
     "id": "phys12_w32_q9",
@@ -6334,7 +6334,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Điện hạt nhân có mật độ năng lượng cực lớn và phát thải CO₂ cực thấp, tuy nhiên đòi hỏi công nghệ an toàn nghiêm ngặt và xử lý chất thải phóng xạ."
+    "explanation": "Bước 1: So sánh đặc điểm vận hành và môi trường giữa điện hạt nhân và nhiệt điện than.\nBước 2: Nhiệt điện than đốt nhiên liệu hoá thạch phát thải lượng lớn khí nhà kính CO₂, trong khi điện hạt nhân lấy năng lượng từ phân hạch nên không phát thải CO₂ trực tiếp khi vận hành, công suất ổn định (không phụ thuộc thời tiết) và mật độ năng lượng rất cao.\nBước 3: Kết luận chọn đáp án cuối."
   },
   {
     "id": "phys12_w32_q10",
@@ -6353,7 +6353,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "N / t = P / E_1hạt = (320×10⁶) / (3,2×10⁻¹¹) = 10¹⁹ hạt/s."
+    "explanation": "Bước 1: Áp dụng mối liên hệ giữa công suất nhiệt P, năng lượng mỗi phân hạch E₁ và số phân hạch trong mỗi giây (N/t): P = (N/t) · E₁ ⇒ N/t = P / E₁.\nBước 2: Đổi đơn vị công suất: P = 320 MW = 320×10⁶ W = 3,2×10⁸ J/s. Với E₁ = 3,2×10⁻¹¹ J, thay vào công thức: N/t = (3,2×10⁸) / (3,2×10⁻¹¹).\nBước 3: Tính được số hạt nhân ²³⁵U bị phân hạch mỗi giây là 10¹⁹ hạt/s."
   },
   {
     "id": "phys12_w33_q1",
@@ -6372,7 +6372,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Phản ứng nhiệt hạch là sự tổng hợp các hạt nhân nhẹ thành hạt nhân nặng hơn bền vững hơn ở nhiệt độ hàng chục đến hàng trăm triệu Kelvin."
+    "explanation": "Bước 1: Nhắc lại định nghĩa phản ứng nhiệt hạch (phản ứng tổng hợp hạt nhân).\nBước 2: Đây là quá trình kết hợp hai hạt nhân rất nhẹ (như deuterium ²₁H và tritium ³₁H) thành một hạt nhân nặng hơn, bền vững hơn (như ⁴₂He) ở nhiệt độ cực cao và toả ra năng lượng rất lớn.\nBước 3: Kết luận chọn đáp án thứ hai."
   },
   {
     "id": "phys12_w33_q2",
@@ -6391,7 +6391,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Các hạt nhân đều mang điện dương nên đẩy nhau rất mạnh; cần nhiệt độ cực cao để thắng lực đẩy Coulomb và chạm tới tầm tác dụng của lực hạt nhân (~10⁻¹⁵ m)."
+    "explanation": "Bước 1: Xét tương tác giữa hai hạt nhân nhẹ trước khi phản ứng nhiệt hạch xảy ra.\nBước 2: Các hạt nhân đều mang điện tích dương nên đẩy nhau rất mạnh theo định luật Coulomb. Để chúng tiến lại gần nhau đến phạm vi tác dụng của lực hạt nhân (~10⁻¹⁵ m), chúng phải có động năng chuyển động nhiệt cực lớn.\nBước 3: Động năng trung bình tỉ lệ thuận với nhiệt độ tuyệt đối T, nên cần nhiệt độ cực cao (hàng chục triệu độ C) để thắng lực đẩy Coulomb."
   },
   {
     "id": "phys12_w33_q3",
@@ -6410,7 +6410,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Trong lõi Mặt Trời ở nhiệt độ ~15 triệu K xảy ra chu trình nhiệt hạch biến đổi các hạt nhân Hydrogen thành Helium."
+    "explanation": "Bước 1: Xác định nguồn năng lượng duy trì bức xạ của Mặt Trời và các ngôi sao.\nBước 2: Trong lõi Mặt Trời ở nhiệt độ khoảng 15 triệu K, các hạt nhân Hydrogen (proton) tham gia chuỗi phản ứng nhiệt hạch tổng hợp thành hạt nhân Helium (⁴₂He) và giải phóng năng lượng khổng lồ.\nBước 3: Kết luận nguồn năng lượng bắt nguồn từ các phản ứng nhiệt hạch tổng hợp Hydrogen thành Helium trong lõi sao."
   },
   {
     "id": "phys12_w33_q4",
@@ -6429,7 +6429,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Mặc dù một phản ứng D+T tỏa ~17,6 MeV (nhỏ hơn ~200 MeV của một hạt U-235), nhưng khối lượng mỗi cặp D+T chỉ là 5 u (nhỏ hơn 47 lần so với 235 u), nên tính theo 1 kg nhiên liệu thì nhiệt hạch tỏa năng lượng lớn gấp ~4 lần phân hạch."
+    "explanation": "Bước 1: So sánh năng lượng toả ra trên cùng 1 đơn vị khối lượng nhiên liệu giữa phản ứng nhiệt hạch (D + T) và phân hạch (²³⁵U).\nBước 2: Một phản ứng D + T toả ~17,6 MeV ứng với khối lượng nhiên liệu 2 + 3 = 5 u (trung bình ~3,52 MeV/u); còn một phân hạch ²³⁵U toả ~200 MeV ứng với 235 u (trung bình ~0,85 MeV/u).\nBước 3: Tỉ số 3,52 / 0,85 ≈ 4,1, tức tính trên cùng khối lượng nhiên liệu, nhiệt hạch toả năng lượng lớn gấp khoảng 4 đến 5 lần phân hạch."
   },
   {
     "id": "phys12_w33_q5",
@@ -6448,7 +6448,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Plasma gồm các hạt mang điện chuyển động nên bị lực Lorentz của từ trường mạnh giữ lơ lửng theo đường sức từ kín trong buồng chân không hình xuyến, không chạm thành lò."
+    "explanation": "Bước 1: Xác định phương pháp giam giữ plasma siêu nóng (trên 100 triệu °C) trong lò Tokamak (dự án ITER).\nBước 2: Không có vật liệu rắn nào chịu được nhiệt độ 100 triệu °C. Vì plasma gồm các ion và electron mang điện chuyển động, ta dùng từ trường cực mạnh (tạo bởi nam châm siêu dẫn) để lực Lorentz uốn quỹ đạo các hạt mang điện xoắn ốc theo đường sức từ kín, không chạm thành lò.\nBước 3: Kết luận công cụ giam giữ plasma là từ trường cực mạnh (bẫy từ trường bằng nam châm siêu dẫn)."
   },
   {
     "id": "phys12_w33_q6",
@@ -6467,7 +6467,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Deuterium chiếm tỉ lệ tự nhiên trong nước biển rất dồi dào, sản phẩm ⁴He không độc hại và an toàn hơn hẳn so với phân hạch truyền thống."
+    "explanation": "Bước 1: Đánh giá ưu điểm về nguồn nhiên liệu và tác động môi trường của năng lượng nhiệt hạch.\nBước 2: Nhiên liệu Deuterium có trữ lượng rất dồi dào trong nước biển; sản phẩm chính của phản ứng là khí trơ Helium (⁴He) không phóng xạ, hầu như không để lại chất thải phóng xạ sống lâu dài như phân hạch.\nBước 3: Kết luận chọn đáp án thứ hai."
   },
   {
     "id": "phys12_w33_q7",
@@ -6486,7 +6486,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Mỗi phản ứng tạo 1 hạt ⁴He và tỏa 17,6 MeV → Số phản ứng (cũng là số hạt ⁴He) = 17,6×10⁶ / 17,6 = 10⁶ hạt."
+    "explanation": "Bước 1: Xác định số hạt nhân ⁴₂He tạo thành và năng lượng toả ra trong mỗi phản ứng: 1 phản ứng tạo ra 1 hạt ⁴₂He và toả 17,6 MeV.\nBước 2: Số phản ứng cần thiết để thu được tổng năng lượng E = 17,6×10⁶ MeV là N = E / 17,6 = (17,6×10⁶) / 17,6.\nBước 3: Tính được số hạt nhân ⁴₂He tạo thành là 10⁶ hạt."
   },
   {
     "id": "phys12_w33_q8",
@@ -6505,7 +6505,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "A_X = 2 + 2 - 3 = 1; Z_X = 1 + 1 - 2 = 0 → X là neutron ¹₀n."
+    "explanation": "Bước 1: Áp dụng định luật bảo toàn số khối A và bảo toàn điện tích Z cho phản ứng: ²₁H + ²₁H → ³₂He + ᴬ_Z X.\nBước 2: Bảo toàn số khối: 2 + 2 = 3 + A_X ⇒ A_X = 1. Bảo toàn điện tích: 1 + 1 = 2 + Z_X ⇒ Z_X = 0.\nBước 3: Hạt có A = 1, Z = 0 là Neutron (¹₀n)."
   },
   {
     "id": "phys12_w33_q9",
@@ -6524,7 +6524,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "P = N/t · E = 10³⁸ × 4,27×10⁻¹² = 4,27×10²⁶ W (xấp xỉ công suất bức xạ của Mặt Trời)."
+    "explanation": "Bước 1: Áp dụng công thức công suất phát xạ năng lượng: P = (N/t) · E₁.\nBước 2: Thay tốc độ tạo hạt ⁴₂He là N/t = 10³⁸ hạt/s và năng lượng mỗi hạt tạo thành E₁ = 4,27×10⁻¹² J: P = 10³⁸ × 4,27×10⁻¹².\nBước 3: Tính được công suất phát xạ của ngôi sao là P ≈ 4,27×10²⁶ W."
   },
   {
     "id": "phys12_w33_q10",
@@ -6543,7 +6543,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Cả phân hạch (tách hạt nặng thành trung bình) và nhiệt hạch (ghép hạt nhẹ thành nặng hơn) đều tiến về vùng hạt nhân trung bình có năng lượng liên kết riêng cao hơn nên đều tỏa năng lượng."
+    "explanation": "Bước 1: Giải thích nguyên nhân toả năng lượng chung của cả phản ứng phân hạch và nhiệt hạch dựa vào năng lượng liên kết.\nBước 2: Từ công thức ΔE = ΣE_lk(sau) − ΣE_lk(trước), cả phân hạch (tách hạt nặng thành các hạt trung bình bền hơn) và nhiệt hạch (ghép hạt nhẹ thành hạt nặng hơn bền hơn) đều có ΔE > 0.\nBước 3: Kết luận cả hai phản ứng đều có tổng năng lượng liên kết của các hạt nhân sản phẩm lớn hơn tổng năng lượng liên kết của các hạt nhân ban đầu."
   },
   {
     "id": "phys12_w34_q1",
@@ -6562,7 +6562,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Quy đổi chuẩn phổ thông: T(K) = t(°C) + 273 (chính xác hơn là 273,15)."
+    "explanation": "Bước 1: Nhắc lại quy ước chuyển đổi giữa thang nhiệt độ Celsius (°C) và thang nhiệt độ tuyệt đối Kelvin (K).\nBước 2: Độ chia 1 K bằng độ chia 1 °C, với điểm 0 °C ứng với 273 K (làm tròn từ 273,15 K).\nBước 3: Kết luận hệ thức đúng là T(K) = t(°C) + 273."
   },
   {
     "id": "phys12_w34_q2",
@@ -6581,7 +6581,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "ΔU = A + Q = -200 + 500 = +300 J → Nội năng của khí tăng 300 J."
+    "explanation": "Bước 1: Áp dụng định luật I nhiệt động lực học: ΔU = A + Q.\nBước 2: Thay Q = +500 J (khí nhận nhiệt) và A = −200 J (khí thực hiện công): ΔU = −200 + 500 = +300 J.\nBước 3: Vì ΔU > 0 nên nội năng của khí tăng 300 J."
   },
   {
     "id": "phys12_w34_q3",
@@ -6600,7 +6600,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Q = λ · m = 3,34×10⁵ × 2 = 6,68×10⁵ J."
+    "explanation": "Bước 1: Áp dụng công thức tính nhiệt lượng nóng chảy hoàn toàn ở nhiệt độ nóng chảy: Q = λ · m.\nBước 2: Thay λ = 3,34×10⁵ J/kg và m = 2 kg: Q = 3,34×10⁵ × 2.\nBước 3: Tính được nhiệt lượng cần thiết là Q = 6,68×10⁵ J."
   },
   {
     "id": "phys12_w34_q4",
@@ -6619,7 +6619,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Động năng tịnh tiến trung bình E_đ = (3/2) kT chỉ phụ thuộc vào nhiệt độ tuyệt đối T."
+    "explanation": "Bước 1: Áp dụng công thức động năng tịnh tiến trung bình của phân tử khí lí tưởng theo thuyết động học phân tử: E_đ = (3/2) kT.\nBước 2: Trong công thức, k là hằng số Boltzmann (1,38×10⁻²³ J/K), nên E_đ tỉ lệ thuận và chỉ phụ thuộc trực tiếp vào nhiệt độ tuyệt đối T.\nBước 3: Kết luận đáp án đúng là nhiệt độ tuyệt đối T của khối khí."
   },
   {
     "id": "phys12_w34_q5",
@@ -6638,7 +6638,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Định luật Boyle: p₁V₁ = p₂V₂ → p₂ = (1 × 10) / 4 = 2,5 atm."
+    "explanation": "Bước 1: Áp dụng định luật Boyle cho quá trình đẳng nhiệt: p₁V₁ = p₂V₂ ⇒ p₂ = (p₁V₁) / V₂.\nBước 2: Thay p₁ = 1 atm, V₁ = 10 lít, V₂ = 4 lít: p₂ = (1 × 10) / 4.\nBước 3: Tính được áp suất mới của khối khí là p₂ = 2,5 atm."
   },
   {
     "id": "phys12_w34_q6",
@@ -6657,7 +6657,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "T₁ = 27 + 273 = 300 K; T₂ = 177 + 273 = 450 K. Định luật Charles: p₂ = p₁ · (T₂/T₁) = 2 × (450/300) = 3 atm."
+    "explanation": "Bước 1: Áp dụng định luật Charles cho quá trình đẳng tích (bình kín thể tích không đổi): p₁/T₁ = p₂/T₂ ⇒ p₂ = p₁ · (T₂ / T₁).\nBước 2: Đổi nhiệt độ sang thang Kelvin: T₁ = 27 + 273 = 300 K; T₂ = 177 + 273 = 450 K. Thay p₁ = 2 atm: p₂ = 2 × (450 / 300) = 2 × 1,5.\nBước 3: Tính được áp suất khí trong bình là p₂ = 3 atm."
   },
   {
     "id": "phys12_w34_q7",
@@ -6676,7 +6676,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Vì p·V = const nên đường đẳng nhiệt trong hệ tọa độ (p, V) là một nhánh của đường hypebol."
+    "explanation": "Bước 1: Xét phương trình quá trình đẳng nhiệt của khí lí tưởng (định luật Boyle): p·V = hằng số C ⇒ p = C / V.\nBước 2: Trong hệ toạ độ (p, V) với p > 0, V > 0, đồ thị hàm số p = C/V là một đường cong tiệm cận hai trục toạ độ.\nBước 3: Kết luận đồ thị biểu diễn quá trình đẳng nhiệt trong hệ (p, V) có dạng đường hypebol."
   },
   {
     "id": "phys12_w34_q8",
@@ -6695,7 +6695,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "T₁ = 300 K; T₂ = 87 + 273 = 360 K. Định luật Gay-Lussac: V₂ = V₁ · (T₂/T₁) = 5 × (360/300) = 6 lít."
+    "explanation": "Bước 1: Áp dụng định luật Gay-Lussac cho quá trình đẳng áp: V₁/T₁ = V₂/T₂ ⇒ V₂ = V₁ · (T₂ / T₁).\nBước 2: Đổi nhiệt độ sang thang Kelvin: T₁ = 27 + 273 = 300 K; T₂ = 87 + 273 = 360 K. Thay V₁ = 5 lít: V₂ = 5 × (360 / 300) = 5 × 1,2.\nBước 3: Tính được thể tích của khối khí ở 87 °C là V₂ = 6 lít."
   },
   {
     "id": "phys12_w34_q9",
@@ -6714,7 +6714,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "V = 8,31×10⁻³ m³; T = 300 K. p = nRT / V = (2 × 8,31 × 300) / (8,31×10⁻³) = 6×10⁵ Pa."
+    "explanation": "Bước 1: Áp dụng phương trình Clapeyron - Mendeleev: pV = nRT ⇒ p = nRT / V.\nBước 2: Đổi sang đơn vị chuẩn SI: V = 8,31 lít = 8,31×10⁻³ m³; T = 27 + 273 = 300 K. Thay n = 2 mol, R = 8,31 J/(mol·K): p = (2 × 8,31 × 300) / (8,31×10⁻³).\nBước 3: Rút gọn 8,31 ở tử và mẫu, tính được p = 600 / 10⁻³ = 6×10⁵ Pa."
   },
   {
     "id": "phys12_w34_q10",
@@ -6733,7 +6733,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Q = m c Δt = 1,5 × 4200 × (100 - 20) = 504 000 J = 504 kJ."
+    "explanation": "Bước 1: Áp dụng công thức tính nhiệt lượng thu vào để làm nóng vật: Q = m · c · Δt.\nBước 2: Thay m = 1,5 kg, c = 4200 J/(kg·K), Δt = 100 − 20 = 80 °C (80 K): Q = 1,5 × 4200 × 80 = 504 000 J.\nBước 3: Đổi sang kilôjun: Q = 504 kJ."
   },
   {
     "id": "phys12_w35_q1",
@@ -6752,7 +6752,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "F = BIl sin90° = 0,5 × 3 × 0,4 × 1 = 0,6 N."
+    "explanation": "Bước 1: Áp dụng công thức độ lớn lực từ tác dụng lên đoạn dây dẫn mang dòng điện trong từ trường đều: F = BIl sinα.\nBước 2: Dây dẫn đặt vuông góc với đường sức từ nên α = 90° (sin90° = 1). Thay B = 0,5 T, I = 3 A, l = 0,4 m: F = 0,5 × 3 × 0,4 × 1.\nBước 3: Tính được độ lớn lực từ F = 0,6 N."
   },
   {
     "id": "phys12_w35_q2",
@@ -6771,7 +6771,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Từ thông có đơn vị là Weber (1 Wb = 1 T·m²)."
+    "explanation": "Bước 1: Xét công thức định nghĩa từ thông Φ = BS cosα.\nBước 2: Trong hệ SI, B đo bằng Tesla (T) và S đo bằng m², nên tích T·m² được đặt tên riêng là Weber (Wb).\nBước 3: Kết luận đơn vị của từ thông Φ là Weber (Wb) (khác với Tesla là cảm ứng từ, Henry là độ tự cảm, Volt là hiệu điện thế)."
   },
   {
     "id": "phys12_w35_q3",
@@ -6790,7 +6790,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "|e_c| = |ΔΦ / Δt| = |0,1 - 0,5| / 0,1 = 4 V."
+    "explanation": "Bước 1: Áp dụng định luật Faraday cho độ lớn suất điện động cảm ứng: |e_c| = |ΔΦ / Δt|.\nBước 2: Tính độ biến thiên từ thông: |ΔΦ| = |0,1 − 0,5| = 0,4 Wb trong thời gian Δt = 0,1 s.\nBước 3: Thay số: |e_c| = 0,4 / 0,1 = 4 V."
   },
   {
     "id": "phys12_w35_q4",
@@ -6809,7 +6809,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "W = (1/2) L I² = 0,5 × 0,5 × 2² = 1,0 J."
+    "explanation": "Bước 1: Áp dụng công thức năng lượng từ trường tích lũy trong cuộn cảm: W = (1/2) L I².\nBước 2: Thay L = 0,5 H và I = 2 A: W = 0,5 × 0,5 × 2² = 0,25 × 4.\nBước 3: Tính được năng lượng từ trường W = 1,0 J."
   },
   {
     "id": "phys12_w35_q5",
@@ -6828,7 +6828,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Số neutron N = A - Z = 238 - 92 = 146."
+    "explanation": "Bước 1: Xác định số khối A và số proton Z từ ký hiệu hạt nhân ²³⁸₉₂U: A = 238, Z = 92.\nBước 2: Áp dụng công thức số khối A = Z + N ⇒ số neutron N = A − Z = 238 − 92.\nBước 3: Tính được số neutron trong hạt nhân là 146."
   },
   {
     "id": "phys12_w35_q6",
@@ -6847,7 +6847,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Tia γ là bức xạ điện từ bước sóng cực ngắn, năng lượng cao nên có khả năng đâm xuyên mạnh nhất."
+    "explanation": "Bước 1: So sánh khả năng đâm xuyên của các tia phóng xạ α, β⁻, β⁺ và γ.\nBước 2: Tia α đâm xuyên yếu nhất (bị tờ giấy chặn lại); tia β đâm xuyên trung bình (qua vài mm nhôm); tia γ là bức xạ điện từ bước sóng cực ngắn, năng lượng rất cao và không mang điện nên đâm xuyên mạnh nhất.\nBước 3: Kết luận tia có khả năng đâm xuyên mạnh nhất (xuyên qua lớp chì dày vài cm) là tia γ."
   },
   {
     "id": "phys12_w35_q7",
@@ -6866,7 +6866,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 3,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "t / T = 276 / 138 = 2 → m = 20 × (1/2)² = 5 gam."
+    "explanation": "Bước 1: Áp dụng công thức khối lượng chất phóng xạ còn lại: m = m₀ · (1/2)^(t/T).\nBước 2: Tính số chu kỳ bán rã đã trôi qua: t / T = 276 / 138 = 2. Thay m₀ = 20 gam: m = 20 × (1/2)² = 20 / 4.\nBước 3: Tính được khối lượng ²¹⁰Po còn lại là 5 gam."
   },
   {
     "id": "phys12_w35_q8",
@@ -6885,7 +6885,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "A_X = 210 - 4 = 206; Z_X = 84 - 2 = 82 → X là đồng vị bền chì ²⁰⁶₈₂Pb."
+    "explanation": "Bước 1: Áp dụng định luật bảo toàn số khối A và bảo toàn điện tích Z cho phương trình phóng xạ: ²¹⁰₈₄Po → ⁴₂He + ᴬ_Z X.\nBước 2: Bảo toàn số khối: 210 = 4 + A_X ⇒ A_X = 206. Bảo toàn điện tích: 84 = 2 + Z_X ⇒ Z_X = 82.\nBước 3: Kết luận hạt nhân con X là đồng vị bền chì ²⁰⁶₈₂Pb."
   },
   {
     "id": "phys12_w35_q9",
@@ -6904,7 +6904,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "E_lk = Δm · c² = 0,05 × 931,5 = 46,575 MeV."
+    "explanation": "Bước 1: Áp dụng công thức năng lượng liên kết hạt nhân: E_lk = Δm · c².\nBước 2: Thay độ hụt khối Δm = 0,05 u và quy đổi 1 u·c² = 931,5 MeV: E_lk = 0,05 × 931,5.\nBước 3: Tính được năng lượng liên kết của hạt nhân là 46,575 MeV."
   },
   {
     "id": "phys12_w35_q10",
@@ -6923,7 +6923,7 @@ export const QUESTION_BANK_PHYSICS12 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng công thức và định luật Vật lí 12 GDPT 2018.",
-    "explanation": "Sóng điện từ là sóng ngang (E ⊥ B ⊥ phương truyền sóng), truyền được trong chân không với tốc độ ánh sáng c = 3×10⁸ m/s."
+    "explanation": "Bước 1: Nhắc lại các tính chất cơ bản của sóng điện từ.\nBước 2: Sóng điện từ là sóng ngang (véctơ cường độ điện trường E⃗, cảm ứng từ B⃗ và phương truyền sóng đôi một vuông góc nhau), truyền được trong các môi trường vật chất và cả trong chân không với tốc độ ánh sáng c = 3×10⁸ m/s.\nBước 3: Kết luận chọn đáp án thứ hai."
   }
 ];
 

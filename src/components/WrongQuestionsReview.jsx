@@ -164,7 +164,7 @@ export const WrongQuestionsReview = ({ onStartQuiz }) => {
               {(q.explanation || q.hint) && (
                 <div className="rounded-2xl bg-amber-50/80 border border-amber-200 p-3.5 text-xs sm:text-sm font-semibold text-amber-900 flex items-start gap-2.5">
                   <Lightbulb className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
-                  <div>
+                  <div className="whitespace-pre-line">
                     <span className="font-extrabold text-amber-800">Phương pháp & Giải thích: </span>
                     <MathRenderer text={q.explanation || q.hint} />
                   </div>
