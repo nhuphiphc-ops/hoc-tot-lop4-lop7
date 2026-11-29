@@ -5721,17 +5721,17 @@ export const QUESTION_BANK_ENG11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A qualification awarded after completing a university course is called a _____.",
+    "question": "To become more independent, teenagers should learn essential life skills such as time _____ and budgeting.",
     "options": [
-      "degree",
-      "salary",
-      "pension",
-      "fine"
+      "delay",
+      "management",
+      "confusion",
+      "refusal"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "degree",
-    "hint": "Bằng cấp đại học.",
-    "explanation": "\"Degree\" (bằng cấp) là văn bằng được cấp sau khi hoàn thành một khóa học đại học."
+    "correctIndex": 1,
+    "correctAnswer": "management",
+    "hint": "Kỹ năng quản lý thời gian.",
+    "explanation": "\"Time management\" (quản lý thời gian) là kỹ năng sống thiết yếu giúp thanh thiếu niên sắp xếp công việc khoa học và tự lập."
   },
   {
     "id": "Eng11_W27_Q2",

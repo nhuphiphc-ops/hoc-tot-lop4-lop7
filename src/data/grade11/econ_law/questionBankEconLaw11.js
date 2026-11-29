@@ -85,6 +85,34 @@ export const STAGES_ECONLAW11 = [
   }
 ];
 
+export const TOPIC_CATEGORIES_ECONLAW11 = [
+  {
+    "id": "macroeconomics",
+    "name": "Kinh Tế Vĩ Mô",
+    "color": "bg-sky-100 text-sky-800 border-sky-300"
+  },
+  {
+    "id": "international_economics",
+    "name": "Kinh Tế Quốc Tế",
+    "color": "bg-emerald-100 text-emerald-800 border-emerald-300"
+  },
+  {
+    "id": "civil_rights",
+    "name": "Quyền Công Dân",
+    "color": "bg-violet-100 text-violet-800 border-violet-300"
+  },
+  {
+    "id": "labor_law",
+    "name": "Pháp Luật Lao Động & SHTT",
+    "color": "bg-orange-100 text-orange-800 border-orange-300"
+  },
+  {
+    "id": "review",
+    "name": "Ôn Tập & Đề Thi",
+    "color": "bg-amber-100 text-amber-800 border-amber-300"
+  }
+];
+
 export const WEEKS_METADATA_ECONLAW11 = {
   "1": {
     "title": "Cạnh tranh trong nền kinh tế thị trường",
@@ -227,34 +255,6 @@ export const WEEKS_METADATA_ECONLAW11 = {
     "desc": "Hệ thống hóa kiến thức phần giáo dục pháp luật đã học trong năm: quyền bình đẳng công dân, các quyền tự do cơ bản, quyền và nghĩa vụ trong hôn nhân gia đình, lao động và sở hữu trí tuệ."
   }
 };
-
-export const TOPIC_CATEGORIES_ECONLAW11 = [
-  {
-    "id": "macroeconomics",
-    "name": "Kinh Tế Vĩ Mô",
-    "color": "bg-sky-100 text-sky-800 border-sky-300"
-  },
-  {
-    "id": "international_economics",
-    "name": "Kinh Tế Quốc Tế",
-    "color": "bg-emerald-100 text-emerald-800 border-emerald-300"
-  },
-  {
-    "id": "civil_rights",
-    "name": "Quyền Công Dân",
-    "color": "bg-violet-100 text-violet-800 border-violet-300"
-  },
-  {
-    "id": "labor_law",
-    "name": "Pháp Luật Lao Động & SHTT",
-    "color": "bg-orange-100 text-orange-800 border-orange-300"
-  },
-  {
-    "id": "review",
-    "name": "Ôn Tập & Đề Thi",
-    "color": "bg-amber-100 text-amber-800 border-amber-300"
-  }
-];
 
 export const QUESTION_BANK_ECONLAW11 = [
   {
@@ -2009,17 +2009,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lạm phát là gì?",
+    "question": "Chỉ số giá tiêu dùng (CPI) thường được sử dụng trực tiếp để đo lường hiện tượng kinh tế vĩ mô nào?",
     "options": [
-      "Sự giảm giá liên tục của hàng hóa",
-      "Tình trạng thất nghiệp gia tăng",
-      "Sự tăng trưởng GDP nhanh",
-      "Sự tăng mức giá chung liên tục của hàng hóa, dịch vụ theo thời gian, kèm theo sự mất giá của đồng tiền"
+      "Tỷ lệ biết chữ của lực lượng lao động",
+      "Tổng diện tích đất canh tác nông nghiệp",
+      "Mức độ lạm phát hoặc giảm phát của nền kinh tế",
+      "Số lượng doanh nghiệp thành lập mới trong tháng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Sự tăng mức giá chung liên tục của hàng hóa, dịch vụ theo thời gian, kèm theo sự mất giá của đồng tiền",
-    "hint": "Ôn lại khái niệm lạm phát.",
-    "explanation": "Lạm phát là sự tăng mức giá chung của nền kinh tế một cách liên tục trong một khoảng thời gian nhất định, gắn với sự mất giá của đồng tiền, đã học ở tuần 5, 6."
+    "correctIndex": 2,
+    "correctAnswer": "Mức độ lạm phát hoặc giảm phát của nền kinh tế",
+    "hint": "CPI đo lường sự biến động giá cả của rổ hàng hóa tiêu dùng.",
+    "explanation": "Chỉ số giá tiêu dùng (CPI) phản ánh mức thay đổi giá cả của một rổ hàng hóa, dịch vụ tiêu dùng điển hình qua thời gian, là thước đo phổ biến nhất của lạm phát."
   },
   {
     "id": "EconLaw11_W9_Q5",
@@ -3836,17 +3836,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hội nhập kinh tế quốc tế là gì?",
+    "question": "Đầu tư trực tiếp nước ngoài (FDI) khác với đầu tư gián tiếp nước ngoài (FPI) ở điểm cốt lõi nào?",
     "options": [
-      "Quá trình một quốc gia gắn kết nền kinh tế của mình với nền kinh tế các quốc gia khác trong khu vực và trên thế giới",
-      "Quá trình một quốc gia đóng cửa hoàn toàn nền kinh tế",
-      "Việc một quốc gia chỉ giao thương với một đối tác duy nhất",
-      "Việc xóa bỏ vai trò quản lí của Nhà nước"
+      "Nhà đầu tư FDI trực tiếp tham gia quản lý, điều hành doanh nghiệp hoặc dự án tại nước tiếp nhận vốn",
+      "FPI luôn mang theo chuyển giao dây chuyền công nghệ sản xuất trực tiếp",
+      "FDI chỉ tồn tại dưới dạng viện trợ nhân đạo không hoàn lại",
+      "Nhà đầu tư FDI chỉ mua trái phiếu chính phủ và không có quyền biểu quyết"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Quá trình một quốc gia gắn kết nền kinh tế của mình với nền kinh tế các quốc gia khác trong khu vực và trên thế giới",
-    "hint": "Ôn lại khái niệm hội nhập kinh tế quốc tế.",
-    "explanation": "Hội nhập kinh tế quốc tế là quá trình một quốc gia gắn kết nền kinh tế của mình với nền kinh tế các quốc gia khác trong khu vực và trên thế giới, dựa trên nguyên tắc chia sẻ lợi ích và tuân thủ chuẩn mực chung, nội dung đã học ở tuần 10, 11."
+    "correctAnswer": "Nhà đầu tư FDI trực tiếp tham gia quản lý, điều hành doanh nghiệp hoặc dự án tại nước tiếp nhận vốn",
+    "hint": "Chữ 'trực tiếp' gắn với quyền tham gia quản lý, điều hành.",
+    "explanation": "FDI là hình thức đầu tư dài hạn mà nhà đầu tư nước ngoài trực tiếp bỏ vốn xây dựng cơ sở sản xuất, kinh doanh và tham gia quản lý, điều hành; còn FPI chủ yếu mua cổ phiếu, trái phiếu để hưởng lãi/cổ tức."
   },
   {
     "id": "EconLaw11_W18_Q2",
@@ -3857,17 +3857,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thương mại quốc tế là gì?",
+    "question": "Trong thương mại quốc tế, hàng rào phi thuế quan bao gồm biện pháp nào sau đây?",
     "options": [
-      "Việc một quốc gia tự cung tự cấp hoàn toàn",
-      "Hoạt động viện trợ không hoàn lại giữa các quốc gia",
-      "Hoạt động trao đổi hàng hóa, dịch vụ giữa các quốc gia thông qua xuất khẩu, nhập khẩu",
-      "Hoạt động mua bán chỉ diễn ra trong một quốc gia"
+      "Miễn thị thực du lịch cho công dân nước ngoài",
+      "Giảm thuế xuất khẩu xuống 0%",
+      "Trợ cấp tiền mặt cho người tiêu dùng trong nước",
+      "Hạn ngạch nhập khẩu, tiêu chuẩn kỹ thuật, kiểm dịch động thực vật"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Hoạt động trao đổi hàng hóa, dịch vụ giữa các quốc gia thông qua xuất khẩu, nhập khẩu",
-    "hint": "Ôn lại khái niệm thương mại quốc tế.",
-    "explanation": "Thương mại quốc tế là hoạt động trao đổi hàng hóa, dịch vụ giữa các quốc gia thông qua hai hoạt động cơ bản là xuất khẩu và nhập khẩu, nội dung đã học ở tuần 12, 13."
+    "correctIndex": 3,
+    "correctAnswer": "Hạn ngạch nhập khẩu, tiêu chuẩn kỹ thuật, kiểm dịch động thực vật",
+    "hint": "Các rào cản không phải thuế quan.",
+    "explanation": "Hàng rào phi thuế quan là các quy định ngoài thuế như hạn ngạch (quota), giấy phép nhập khẩu, tiêu chuẩn vệ sinh an toàn thực phẩm, quy tắc xuất xứ."
   },
   {
     "id": "EconLaw11_W18_Q3",
@@ -3899,17 +3899,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khi cung lớn hơn cầu, giá cả thị trường có xu hướng nào?",
+    "question": "Khi cầu tăng mạnh đột biến trong khi cung hàng hóa chưa kịp tăng tương ứng, trạng thái cân bằng thị trường sẽ dịch chuyển theo hướng:",
     "options": [
-      "Không đổi",
-      "Biến động ngẫu nhiên",
-      "Tăng lên",
-      "Giảm xuống"
+      "Người sản xuất thu hẹp quy mô sản xuất",
+      "Giá cả thị trường có xu hướng tăng lên",
+      "Lượng hàng hóa tồn kho tăng vọt",
+      "Giá cả thị trường giảm mạnh xuống bằng 0"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Giảm xuống",
-    "hint": "Ôn lại quan hệ cung cầu và giá cả.",
-    "explanation": "Khi cung lớn hơn cầu, hàng hóa dư thừa so với nhu cầu nên giá cả thị trường có xu hướng giảm xuống, nội dung đã học ở tuần 4."
+    "correctIndex": 1,
+    "correctAnswer": "Giá cả thị trường có xu hướng tăng lên",
+    "hint": "Cầu > Cung tạo áp lực tăng giá.",
+    "explanation": "Theo quy luật cung - cầu, khi cầu vượt quá cung, người mua cạnh tranh nhau khiến giá cả thị trường có xu hướng tăng."
   },
   {
     "id": "EconLaw11_W18_Q5",
@@ -3941,17 +3941,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Lạm phát do cầu kéo xảy ra khi nào?",
+    "question": "Loại lạm phát bắt nguồn từ việc giá nguyên vật liệu đầu vào (như xăng dầu, điện, tiền lương) tăng mạnh làm đẩy giá bán sản phẩm lên cao gọi là:",
     "options": [
-      "Khi cung hàng hóa dư thừa",
-      "Khi Nhà nước giảm chi tiêu công",
-      "Khi tổng cầu của nền kinh tế tăng quá nhanh so với khả năng cung ứng",
-      "Khi chi phí sản xuất giảm"
+      "Lạm phát cầu kéo",
+      "Giảm phát cơ cấu",
+      "Lạm phát tiền tệ thuần túy",
+      "Lạm phát chi phí đẩy"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Khi tổng cầu của nền kinh tế tăng quá nhanh so với khả năng cung ứng",
-    "hint": "Ôn lại nguyên nhân lạm phát do cầu kéo.",
-    "explanation": "Lạm phát do cầu kéo xảy ra khi tổng cầu của nền kinh tế tăng nhanh vượt quá khả năng cung ứng hàng hóa, dịch vụ, đẩy mặt bằng giá chung tăng lên, nội dung đã học ở tuần 5."
+    "correctIndex": 3,
+    "correctAnswer": "Lạm phát chi phí đẩy",
+    "hint": "Chi phí sản xuất tăng đẩy giá thành lên.",
+    "explanation": "Lạm phát chi phí đẩy xảy ra khi chi phí sản xuất (nguyên liệu, năng lượng, nhân công) tăng lên, buộc doanh nghiệp tăng giá bán để bù đắp chi phí."
   },
   {
     "id": "EconLaw11_W18_Q7",
@@ -3983,17 +3983,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Thất nghiệp cơ cấu có nguyên nhân chủ yếu là gì?",
+    "question": "Thất nghiệp chu kỳ thường gia tăng mạnh nhất trong giai đoạn nào của chu kỳ kinh tế?",
     "options": [
-      "Người lao động nghỉ phép",
-      "Doanh nghiệp tăng lương",
-      "Nhu cầu tiêu dùng tăng đột biến",
-      "Sự mất cân đối giữa cơ cấu cung và cầu lao động về ngành nghề, trình độ, kĩ năng do chuyển dịch cơ cấu kinh tế"
+      "Thời điểm các sinh viên mới tốt nghiệp đại học",
+      "Giai đoạn kinh tế tăng trưởng nóng và toàn dụng nhân công",
+      "Mùa thu hoạch nông sản hàng năm",
+      "Giai đoạn suy thoái, khủng hoảng kinh tế khi tổng cầu sụt giảm"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Sự mất cân đối giữa cơ cấu cung và cầu lao động về ngành nghề, trình độ, kĩ năng do chuyển dịch cơ cấu kinh tế",
-    "hint": "Ôn lại các loại hình thất nghiệp.",
-    "explanation": "Thất nghiệp cơ cấu xảy ra do sự mất cân đối giữa cơ cấu cung và cầu lao động về ngành nghề, trình độ, kĩ năng, thường gắn với quá trình chuyển dịch cơ cấu kinh tế, nội dung đã học ở tuần 7."
+    "correctAnswer": "Giai đoạn suy thoái, khủng hoảng kinh tế khi tổng cầu sụt giảm",
+    "hint": "Gắn với suy thoái kinh tế.",
+    "explanation": "Thất nghiệp chu kỳ phát sinh do nền kinh tế rơi vào suy thoái, tổng cầu giảm khiến doanh nghiệp thu hẹp sản xuất và cắt giảm lao động."
   },
   {
     "id": "EconLaw11_W18_Q9",
@@ -5726,17 +5726,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền bình đẳng của công dân trước pháp luật được hiểu như thế nào?",
+    "question": "Theo Hiến pháp năm 2013, bình đẳng giới trong lĩnh vực kinh tế và lao động được thể hiện ở nội dung nào?",
     "options": [
-      "Mọi công dân đều bình đẳng về quyền, nghĩa vụ và trách nhiệm pháp lí, không phân biệt dân tộc, giới tính, tôn giáo, địa vị xã hội",
-      "Chỉ những người có địa vị cao mới được hưởng đầy đủ quyền công dân",
-      "Bình đẳng chỉ áp dụng cho công dân nam",
-      "Bình đẳng có nghĩa là mọi công dân phải có thu nhập như nhau"
+      "Chỉ lao động nam mới được ký hợp đồng lao động không xác định thời hạn",
+      "Lao động nữ không được phép thành lập hoặc làm chủ doanh nghiệp",
+      "Tiền lương tối thiểu của nữ luôn thấp hơn nam 20%",
+      "Nam và nữ bình đẳng về cơ hội tiếp cận việc làm, tiền công, thăng tiến và chế độ bảo hiểm xã hội"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Mọi công dân đều bình đẳng về quyền, nghĩa vụ và trách nhiệm pháp lí, không phân biệt dân tộc, giới tính, tôn giáo, địa vị xã hội",
-    "hint": "Ôn lại khái niệm bình đẳng của công dân.",
-    "explanation": "Quyền bình đẳng của công dân trước pháp luật là việc mọi công dân đều bình đẳng về quyền, nghĩa vụ và trách nhiệm pháp lí, không bị phân biệt đối xử, nội dung đã học ở tuần 19, 20, 21."
+    "correctIndex": 3,
+    "correctAnswer": "Nam và nữ bình đẳng về cơ hội tiếp cận việc làm, tiền công, thăng tiến và chế độ bảo hiểm xã hội",
+    "hint": "Bình đẳng cơ hội việc làm và trả công ngang nhau.",
+    "explanation": "Pháp luật Việt Nam bảo đảm nam và nữ bình đẳng về tiêu chuẩn, độ tuổi tuyển dụng, trả công ngang nhau cho công việc có giá trị ngang nhau."
   },
   {
     "id": "EconLaw11_W27_Q2",
@@ -5747,17 +5747,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền bất khả xâm phạm về thân thể của công dân được hiểu như thế nào?",
+    "question": "Trường hợp nào sau đây bị coi là xâm phạm quyền bất khả xâm phạm về thân thể của công dân?",
     "options": [
-      "Chỉ áp dụng với cán bộ, công chức nhà nước",
-      "Công dân có quyền làm bất cứ điều gì mà không chịu trách nhiệm",
-      "Không ai bị bắt nếu không có quyết định của Tòa án, quyết định hoặc phê chuẩn của Viện kiểm sát, trừ trường hợp phạm tội quả tang",
-      "Cơ quan chức năng có thể bắt giữ bất kỳ ai mà không cần căn cứ"
+      "Tự ý bắt giữ, giam cầm người khác trái pháp luật khi không có lệnh của cơ quan có thẩm quyền và không thuộc trường hợp phạm tội quả tang",
+      "Cơ quan chức năng bắt giữ người đang có quyết định truy nã toàn quốc",
+      "Bắt bị can, bị cáo để tạm giam theo lệnh đã được Viện kiểm sát phê chuẩn",
+      "Cơ quan công an bắt giữ người đang thực hiện hành vi cướp giật tài sản quả tang"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Không ai bị bắt nếu không có quyết định của Tòa án, quyết định hoặc phê chuẩn của Viện kiểm sát, trừ trường hợp phạm tội quả tang",
-    "hint": "Ôn lại quyền bất khả xâm phạm về thân thể.",
-    "explanation": "Quyền bất khả xâm phạm về thân thể có nghĩa là không ai bị bắt nếu không có quyết định của Tòa án, quyết định hoặc phê chuẩn của Viện kiểm sát, trừ trường hợp phạm tội quả tang, nội dung đã học ở tuần 22."
+    "correctIndex": 0,
+    "correctAnswer": "Tự ý bắt giữ, giam cầm người khác trái pháp luật khi không có lệnh của cơ quan có thẩm quyền và không thuộc trường hợp phạm tội quả tang",
+    "hint": "Mọi hành vi bắt giữ không đúng thẩm quyền, trình tự đều vi phạm.",
+    "explanation": "Chỉ được bắt người khi có quyết định của Tòa án hoặc quyết định/phê chuẩn của Viện kiểm sát, trừ trường hợp phạm tội quả tang hoặc đang bị truy nã."
   },
   {
     "id": "EconLaw11_W27_Q3",
@@ -5768,17 +5768,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc khám xét chỗ ở của công dân chỉ được thực hiện khi nào?",
+    "question": "Hành vi tự ý trèo tường vào sân nhà người khác để tìm đồ vật bị mất khi chủ nhà không đồng ý là xâm phạm quyền nào của công dân?",
     "options": [
-      "Bất kỳ lúc nào theo yêu cầu của người dân xung quanh",
-      "Khi có quyết định của cơ quan nhà nước có thẩm quyền và theo đúng trình tự pháp luật",
-      "Khi hàng xóm nghi ngờ có vi phạm xảy ra",
-      "Khi chủ nhà vắng mặt"
+      "Quyền bất khả xâm phạm về chỗ ở",
+      "Quyền sở hữu trí tuệ",
+      "Quyền tự do ngôn luận",
+      "Quyền bình đẳng trong bầu cử"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Khi có quyết định của cơ quan nhà nước có thẩm quyền và theo đúng trình tự pháp luật",
-    "hint": "Ôn lại quyền bất khả xâm phạm về chỗ ở.",
-    "explanation": "Việc khám xét chỗ ở của công dân chỉ được tiến hành khi có quyết định của cơ quan nhà nước có thẩm quyền và phải tuân thủ đúng trình tự, thủ tục pháp luật quy định, nội dung đã học ở tuần 23."
+    "correctIndex": 0,
+    "correctAnswer": "Quyền bất khả xâm phạm về chỗ ở",
+    "hint": "Chỗ ở của công dân bất khả xâm phạm.",
+    "explanation": "Không ai được tự ý vào chỗ ở của người khác nếu không được người đó đồng ý, trừ trường hợp do luật định."
   },
   {
     "id": "EconLaw11_W27_Q4",
@@ -5810,17 +5810,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Việc bóc mở thư tín, kiểm soát điện thoại của công dân chỉ được thực hiện trong trường hợp nào?",
+    "question": "Hành vi quay lén mật khẩu điện thoại rồi đọc trộm tin nhắn riêng tư của bạn cùng lớp là vi phạm:",
     "options": [
-      "Khi có quyết định của cơ quan nhà nước có thẩm quyền và theo đúng trình tự pháp luật quy định",
-      "Khi người thân muốn kiểm tra vì lo lắng",
-      "Khi chủ doanh nghiệp muốn theo dõi nhân viên",
-      "Bất kỳ lúc nào theo yêu cầu của người dân"
+      "Quyền tự do đi lại và cư trú",
+      "Quyền được bảo đảm an toàn và bí mật thư tín, điện thoại, điện tín",
+      "Quyền khiếu nại hành chính",
+      "Quyền tự do kinh doanh"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Khi có quyết định của cơ quan nhà nước có thẩm quyền và theo đúng trình tự pháp luật quy định",
-    "hint": "Ôn lại quyền được bảo đảm bí mật thư tín, điện thoại.",
-    "explanation": "Việc bóc mở thư tín, kiểm soát điện thoại, điện tín của công dân chỉ được thực hiện khi có quyết định của cơ quan nhà nước có thẩm quyền và phải tuân thủ đúng trình tự, thủ tục pháp luật quy định, nội dung đã học ở tuần 24."
+    "correctIndex": 1,
+    "correctAnswer": "Quyền được bảo đảm an toàn và bí mật thư tín, điện thoại, điện tín",
+    "hint": "Tin nhắn điện tử cũng thuộc phạm vi bí mật thư tín, điện tín.",
+    "explanation": "Pháp luật bảo vệ bí mật thư tín, điện thoại, điện tín và các hình thức trao đổi thông tin riêng tư khác của mọi cá nhân."
   },
   {
     "id": "EconLaw11_W27_Q6",
@@ -5831,17 +5831,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Cha mẹ có nghĩa vụ gì đối với con chưa thành niên theo pháp luật?",
+    "question": "Theo Luật Hôn nhân và Gia đình, nghĩa vụ cấp dưỡng giữa cha mẹ và con được áp dụng trong trường hợp nào sau đây?",
     "options": [
-      "Có thể giao toàn bộ trách nhiệm nuôi dạy con cho người khác",
-      "Không có nghĩa vụ gì đặc biệt",
-      "Thương yêu, nuôi dưỡng, chăm sóc, giáo dục con, tạo điều kiện học tập, phát triển toàn diện",
-      "Chỉ cần bảo đảm con có đủ thức ăn"
+      "Cha, mẹ không trực tiếp nuôi con khi ly hôn có nghĩa vụ cấp dưỡng cho con chưa thành niên; con đã thành niên có nghĩa vụ cấp dưỡng cho cha mẹ già yếu không có khả năng lao động",
+      "Việc cấp dưỡng chỉ mang tính tự nguyện, không có giá trị pháp lý",
+      "Chỉ người cha mới có nghĩa vụ cấp dưỡng, người mẹ không có nghĩa vụ",
+      "Con cái không có nghĩa vụ chăm sóc, phụng dưỡng cha mẹ già"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Thương yêu, nuôi dưỡng, chăm sóc, giáo dục con, tạo điều kiện học tập, phát triển toàn diện",
-    "hint": "Ôn lại nghĩa vụ của cha mẹ đối với con.",
-    "explanation": "Cha mẹ có nghĩa vụ và quyền thương yêu, nuôi dưỡng, chăm sóc, giáo dục con, tạo điều kiện cho con học tập, phát triển toàn diện theo quy định pháp luật, nội dung đã học ở tuần 26."
+    "correctIndex": 0,
+    "correctAnswer": "Cha, mẹ không trực tiếp nuôi con khi ly hôn có nghĩa vụ cấp dưỡng cho con chưa thành niên; con đã thành niên có nghĩa vụ cấp dưỡng cho cha mẹ già yếu không có khả năng lao động",
+    "hint": "Nghĩa vụ hai chiều giữa cha mẹ và con theo luật định.",
+    "explanation": "Luật Hôn nhân và Gia đình quy định rõ nghĩa vụ cấp dưỡng của cha mẹ đối với con chưa thành niên (hoặc con thành niên mất năng lực) và của con đối với cha mẹ không có khả năng lao động."
   },
   {
     "id": "EconLaw11_W27_Q7",
@@ -5852,17 +5852,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật quy định chặt chẽ về trình tự, thủ tục bắt, giam giữ người?",
+    "question": "Quy định về quyền được pháp luật bảo hộ về tính mạng, sức khỏe, danh dự và nhân phẩm nghiêm cấm hành vi nào sau đây?",
     "options": [
-      "Vì muốn gây khó khăn cho hoạt động điều tra",
-      "Vì nhằm bảo đảm quyền bất khả xâm phạm về thân thể, tránh bắt giữ tùy tiện, oan sai",
-      "Vì pháp luật muốn hạn chế quyền lực cơ quan điều tra",
-      "Vì quy định này chỉ mang tính hình thức"
+      "Trọng tài thể thao thổi còi phạt lỗi cầu thủ trên sân",
+      "Bác sĩ phẫu thuật cấp cứu bệnh nhân theo đúng chuyên môn và có sự đồng ý",
+      "Đe dọa giết người, cố ý gây thương tích, vu khống và làm nhục người khác",
+      "Cơ quan báo chí đăng tin phản ánh đúng sự thật về vụ án đã xét xử công khai"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì nhằm bảo đảm quyền bất khả xâm phạm về thân thể, tránh bắt giữ tùy tiện, oan sai",
-    "hint": "Ôn lại ý nghĩa của quy định về bắt, giam giữ người.",
-    "explanation": "Pháp luật quy định chặt chẽ về trình tự, thủ tục bắt, giam giữ người nhằm bảo đảm quyền bất khả xâm phạm về thân thể của công dân, ngăn ngừa tình trạng bắt giữ tùy tiện, oan sai, nội dung đã học ở tuần 22."
+    "correctIndex": 2,
+    "correctAnswer": "Đe dọa giết người, cố ý gây thương tích, vu khống và làm nhục người khác",
+    "hint": "Các hành vi xâm hại thân thể và uy tín cá nhân.",
+    "explanation": "Mọi hành vi xâm phạm tính mạng, sức khỏe, xúc phạm danh dự, nhân phẩm, vu khống đều bị pháp luật nghiêm cấm và xử lý nghiêm."
   },
   {
     "id": "EconLaw11_W27_Q8",
@@ -5873,17 +5873,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Việc pháp luật quy định các mức thuế thu nhập cá nhân khác nhau tùy theo mức thu nhập của mỗi người có mâu thuẫn với nguyên tắc bình đẳng về quyền và nghĩa vụ hay không?",
+    "question": "Bình đẳng về trách nhiệm pháp lý của công dân có nghĩa là:",
     "options": [
-      "Có mâu thuẫn vì người thu nhập cao bị đối xử bất công",
-      "Không liên quan đến nguyên tắc bình đẳng",
-      "Có mâu thuẫn vì mọi người phải nộp thuế như nhau",
-      "Không mâu thuẫn, vì bình đẳng là áp dụng cùng quy định pháp luật chung, tương ứng với hoàn cảnh mỗi người"
+      "Người có thu nhập cao được phép nộp tiền thay cho án phạt tù",
+      "Mọi người vi phạm khác nhau đều chịu mức phạt tiền giống hệt nhau",
+      "Bất kỳ ai vi phạm pháp luật đều phải chịu trách nhiệm pháp lý theo quy định, không phân biệt địa vị xã hội hay tài sản",
+      "Người có chức vụ cao được miễn trách nhiệm hình sự"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Không mâu thuẫn, vì bình đẳng là áp dụng cùng quy định pháp luật chung, tương ứng với hoàn cảnh mỗi người",
-    "hint": "Ôn lại bản chất của nguyên tắc bình đẳng.",
-    "explanation": "Việc áp dụng các mức thuế suất khác nhau tùy theo thu nhập không mâu thuẫn với nguyên tắc bình đẳng, vì bình đẳng không đồng nghĩa với cào bằng tuyệt đối mà là áp dụng chung một hệ thống quy định pháp luật công bằng, tương ứng với hoàn cảnh mỗi người, nội dung đã học ở tuần 19."
+    "correctIndex": 2,
+    "correctAnswer": "Bất kỳ ai vi phạm pháp luật đều phải chịu trách nhiệm pháp lý theo quy định, không phân biệt địa vị xã hội hay tài sản",
+    "hint": "Không có vùng cấm, không có ngoại lệ trước pháp luật.",
+    "explanation": "Công dân bình đẳng trước pháp luật nghĩa là mọi hành vi vi phạm đều bị xử lý theo đúng mức độ tính chất vi phạm, không có đặc quyền đặc lợi."
   },
   {
     "id": "EconLaw11_W27_Q9",
@@ -7238,17 +7238,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lạm phát là gì?",
+    "question": "Trong nền kinh tế thị trường, cạnh tranh lành mạnh mang lại tác động tích cực nào đối với người tiêu dùng?",
     "options": [
-      "Là sự giảm giá liên tục của hàng hóa",
-      "Là sự tăng mức giá chung liên tục của hàng hóa, dịch vụ theo thời gian và sự mất giá của đồng tiền",
-      "Là tình trạng thất nghiệp gia tăng",
-      "Là sự tăng trưởng GDP nhanh chóng"
+      "Làm giảm sự lựa chọn trên thị trường",
+      "Xóa bỏ hoàn toàn các doanh nghiệp vừa và nhỏ",
+      "Được hưởng hàng hóa, dịch vụ chất lượng cao hơn với mẫu mã đa dạng và giá cả hợp lý hơn",
+      "Buộc người tiêu dùng phải mua hàng độc quyền giá cao"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Là sự tăng mức giá chung liên tục của hàng hóa, dịch vụ theo thời gian và sự mất giá của đồng tiền",
-    "hint": "Ôn lại khái niệm lạm phát.",
-    "explanation": "Lạm phát là hiện tượng mức giá chung của nền kinh tế tăng lên liên tục trong một thời gian nhất định, đi kèm với sự suy giảm sức mua của đồng tiền, nội dung đã học ở tuần 5, 6."
+    "correctIndex": 2,
+    "correctAnswer": "Được hưởng hàng hóa, dịch vụ chất lượng cao hơn với mẫu mã đa dạng và giá cả hợp lý hơn",
+    "hint": "Người tiêu dùng được lợi về giá và chất lượng.",
+    "explanation": "Cạnh tranh lành mạnh thúc đẩy doanh nghiệp đổi mới công nghệ, nâng cao chất lượng và hạ giá thành, mang lại lợi ích thiết thực cho người tiêu dùng."
   },
   {
     "id": "EconLaw11_W34_Q4",
@@ -7259,17 +7259,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thất nghiệp cơ cấu có nguyên nhân chủ yếu là gì?",
+    "question": "Giải pháp nào của Nhà nước thuộc chính sách tiền tệ nhằm kiềm chế lạm phát tăng cao?",
     "options": [
-      "Người lao động nghỉ phép",
-      "Doanh nghiệp tăng lương",
-      "Nhu cầu tiêu dùng tăng đột biến",
-      "Sự mất cân đối giữa cơ cấu cung và cầu lao động về ngành nghề, trình độ, kĩ năng do chuyển dịch cơ cấu kinh tế"
+      "Bỏ hoàn toàn kiểm soát đối với tỷ giá và thị trường vàng",
+      "In thêm thật nhiều tiền giấy để phát miễn phí cho người dân",
+      "Thắt chặt cung tiền, nâng lãi suất điều hành và kiểm soát tăng trưởng tín dụng",
+      "Hạ lãi suất cho vay xuống 0% đồng loạt cho mọi lĩnh vực đầu cơ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Sự mất cân đối giữa cơ cấu cung và cầu lao động về ngành nghề, trình độ, kĩ năng do chuyển dịch cơ cấu kinh tế",
-    "hint": "Ôn lại các loại hình thất nghiệp.",
-    "explanation": "Thất nghiệp cơ cấu xảy ra do sự mất cân đối giữa cơ cấu cung và cầu lao động về ngành nghề, trình độ, kĩ năng, thường gắn với quá trình chuyển dịch cơ cấu kinh tế, nội dung đã học ở tuần 7."
+    "correctIndex": 2,
+    "correctAnswer": "Thắt chặt cung tiền, nâng lãi suất điều hành và kiểm soát tăng trưởng tín dụng",
+    "hint": "Chính sách tiền tệ thắt chặt giúp giảm áp lực lạm phát.",
+    "explanation": "Khi lạm phát cao, Ngân hàng Trung ương thường thực hiện chính sách tiền tệ thắt chặt (tăng lãi suất, giảm lượng tiền lưu thông) để hạ nhiệt tổng cầu."
   },
   {
     "id": "EconLaw11_W34_Q5",
@@ -7280,17 +7280,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Hội nhập kinh tế quốc tế là gì?",
+    "question": "Mục tiêu cốt lõi của việc Việt Nam ký kết các Hiệp định thương mại tự do thế hệ mới (như CPTPP, EVFTA) là:",
     "options": [
-      "Quá trình một quốc gia gắn kết nền kinh tế của mình với nền kinh tế các quốc gia khác trong khu vực và trên thế giới",
-      "Quá trình một quốc gia đóng cửa hoàn toàn nền kinh tế",
-      "Việc một quốc gia chỉ giao thương với một đối tác duy nhất",
-      "Việc xóa bỏ vai trò quản lí của Nhà nước"
+      "Đóng cửa thị trường nội địa trước hàng hóa nước ngoài",
+      "Cắt giảm thuế quan, mở rộng thị trường xuất khẩu hàng hóa và thúc đẩy cải cách thể chế kinh tế trong nước",
+      "Thay thế đồng Việt Nam bằng đồng ngoại tệ",
+      "Chấm dứt hoàn toàn hoạt động xuất khẩu nông sản"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Quá trình một quốc gia gắn kết nền kinh tế của mình với nền kinh tế các quốc gia khác trong khu vực và trên thế giới",
-    "hint": "Ôn lại khái niệm hội nhập kinh tế quốc tế.",
-    "explanation": "Hội nhập kinh tế quốc tế là quá trình một quốc gia gắn kết nền kinh tế của mình với nền kinh tế các quốc gia khác trong khu vực và trên thế giới, dựa trên nguyên tắc chia sẻ lợi ích, tuân thủ chuẩn mực chung, nội dung đã học ở tuần 10, 11."
+    "correctIndex": 1,
+    "correctAnswer": "Cắt giảm thuế quan, mở rộng thị trường xuất khẩu hàng hóa và thúc đẩy cải cách thể chế kinh tế trong nước",
+    "hint": "Tự do hóa thương mại và nâng chuẩn hội nhập.",
+    "explanation": "Các FTA thế hệ mới giúp hàng hóa Việt Nam tiếp cận thị trường lớn với thuế suất ưu đãi, đồng thời nâng cao tiêu chuẩn sản xuất và quản trị."
   },
   {
     "id": "EconLaw11_W34_Q6",
@@ -7301,17 +7301,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Cán cân thương mại xuất siêu xảy ra khi nào?",
+    "question": "Khi kim ngạch nhập khẩu của một quốc gia trong năm lớn hơn kim ngạch xuất khẩu, cán cân thương mại của quốc gia đó ở trạng thái nào?",
     "options": [
-      "Khi xuất khẩu và nhập khẩu bằng nhau tuyệt đối",
-      "Khi một quốc gia ngừng hoạt động ngoại thương",
-      "Khi giá trị xuất khẩu lớn hơn giá trị nhập khẩu",
-      "Khi giá trị nhập khẩu lớn hơn giá trị xuất khẩu"
+      "Cân bằng tuyệt đối",
+      "Xuất siêu (thặng dư thương mại)",
+      "Nhập siêu (thâm hụt thương mại)",
+      "Siêu lạm phát"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Khi giá trị xuất khẩu lớn hơn giá trị nhập khẩu",
-    "hint": "Ôn lại khái niệm xuất siêu.",
-    "explanation": "Xuất siêu xảy ra khi tổng giá trị hàng hóa xuất khẩu của một quốc gia lớn hơn tổng giá trị hàng hóa nhập khẩu trong cùng một thời kì, nội dung đã học ở tuần 13."
+    "correctAnswer": "Nhập siêu (thâm hụt thương mại)",
+    "hint": "Nhập khẩu > Xuất khẩu.",
+    "explanation": "Cán cân thương mại = Xuất khẩu - Nhập khẩu. Khi Nhập khẩu > Xuất khẩu gọi là nhập siêu (thâm hụt thương mại)."
   },
   {
     "id": "EconLaw11_W34_Q7",
@@ -7343,17 +7343,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao thúc đẩy sản xuất, tăng cung hàng hóa là một giải pháp quan trọng để kiềm chế lạm phát?",
+    "question": "Đạo đức kinh doanh của doanh nghiệp trong thời kỳ hội nhập quốc tế thể hiện rõ nhất qua hành vi nào?",
     "options": [
-      "Vì tăng cung sẽ làm giảm chất lượng hàng hóa",
-      "Vì tăng cung sẽ làm tăng lạm phát nhanh hơn",
-      "Vì tăng cung không ảnh hưởng đến giá cả",
-      "Vì khi cung hàng hóa tăng lên đáp ứng đủ nhu cầu, áp lực tăng giá do khan hiếm hàng hóa sẽ giảm bớt"
+      "Cố tình khai gian xuất xứ hàng hóa để hưởng ưu đãi thuế quan",
+      "Xả chất thải chưa qua xử lý ra sông để giảm giá thành sản phẩm",
+      "Quảng cáo sai sự thật về công dụng sản phẩm",
+      "Giữ chữ tín, sản xuất hàng hóa an toàn, minh bạch nguồn gốc và bảo vệ môi trường, quyền lợi người lao động"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì khi cung hàng hóa tăng lên đáp ứng đủ nhu cầu, áp lực tăng giá do khan hiếm hàng hóa sẽ giảm bớt",
-    "hint": "Ôn lại giải pháp kiềm chế lạm phát.",
-    "explanation": "Khi sản xuất được thúc đẩy, lượng hàng hóa cung ứng ra thị trường tăng lên đáp ứng đủ nhu cầu tiêu dùng, áp lực tăng giá do khan hiếm hàng hóa sẽ giảm bớt, góp phần kiềm chế lạm phát một cách bền vững, nội dung đã học ở tuần 6."
+    "correctAnswer": "Giữ chữ tín, sản xuất hàng hóa an toàn, minh bạch nguồn gốc và bảo vệ môi trường, quyền lợi người lao động",
+    "hint": "Trung thực, giữ chữ tín và trách nhiệm xã hội.",
+    "explanation": "Đạo đức kinh doanh đòi hỏi sự trung thực, minh bạch, tôn trọng khách hàng, người lao động và môi trường để phát triển bền vững."
   },
   {
     "id": "EconLaw11_W34_Q9",
@@ -7406,17 +7406,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền bình đẳng của công dân trước pháp luật được hiểu như thế nào?",
+    "question": "Quyền bình đẳng giữa các tôn giáo ở Việt Nam được pháp luật bảo đảm thông qua quy định nào?",
     "options": [
-      "Bình đẳng có nghĩa là mọi công dân phải có thu nhập như nhau",
-      "Mọi công dân đều bình đẳng về quyền, nghĩa vụ và trách nhiệm pháp lí, không phân biệt dân tộc, giới tính, tôn giáo, địa vị xã hội",
-      "Chỉ những người có địa vị cao mới được hưởng đầy đủ quyền công dân",
-      "Bình đẳng chỉ áp dụng cho công dân nam"
+      "Công dân bắt buộc phải theo tôn giáo của cha mẹ khi đủ 18 tuổi",
+      "Người theo tôn giáo không phải thực hiện nghĩa vụ công dân",
+      "Các tôn giáo đều bình đẳng trước pháp luật; công dân có quyền theo hoặc không theo một tôn giáo nào",
+      "Chỉ một tôn giáo duy nhất được phép xây dựng cơ sở thờ tự"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Mọi công dân đều bình đẳng về quyền, nghĩa vụ và trách nhiệm pháp lí, không phân biệt dân tộc, giới tính, tôn giáo, địa vị xã hội",
-    "hint": "Ôn lại khái niệm bình đẳng của công dân.",
-    "explanation": "Quyền bình đẳng của công dân trước pháp luật là việc mọi công dân đều bình đẳng về quyền, nghĩa vụ và trách nhiệm pháp lí, không bị phân biệt đối xử, nội dung đã học ở tuần 19, 20, 21."
+    "correctIndex": 2,
+    "correctAnswer": "Các tôn giáo đều bình đẳng trước pháp luật; công dân có quyền theo hoặc không theo một tôn giáo nào",
+    "hint": "Tự do tín ngưỡng, tôn giáo và bình đẳng trước pháp luật.",
+    "explanation": "Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo; mọi tôn giáo hoạt động hợp pháp đều bình đẳng trước pháp luật."
   },
   {
     "id": "EconLaw11_W35_Q2",
@@ -7427,17 +7427,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền bất khả xâm phạm về chỗ ở của công dân được hiểu như thế nào?",
+    "question": "Hành vi nào sau đây thể hiện công dân thực hiện đúng quyền tự do ngôn luận tại địa phương?",
     "options": [
-      "Công dân có quyền tự do vào bất kỳ nơi ở nào của người khác",
-      "Chỉ áp dụng với nhà ở của cán bộ, công chức",
-      "Chủ nhà không có quyền từ chối bất kỳ ai vào nhà mình",
-      "Không ai được tự ý vào chỗ ở của người khác nếu không được đồng ý, trừ trường hợp pháp luật cho phép"
+      "Tán phát tài liệu xuyên tạc đường lối, chính sách của Nhà nước",
+      "Đóng góp ý kiến xây dựng tại cuộc họp tổ dân phố hoặc gửi kiến nghị hợp pháp tới đại biểu HĐND",
+      "Đăng tải thông tin bịa đặt bôi nhọ cán bộ xã lên mạng xã hội",
+      "Lôi kéo người dân tụ tập gây rối trật tự tại trụ sở cơ quan nhà nước"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Không ai được tự ý vào chỗ ở của người khác nếu không được đồng ý, trừ trường hợp pháp luật cho phép",
-    "hint": "Ôn lại quyền bất khả xâm phạm về chỗ ở.",
-    "explanation": "Quyền bất khả xâm phạm về chỗ ở có nghĩa là không ai được tự ý vào chỗ ở của người khác nếu không được người đó đồng ý, trừ trường hợp pháp luật cho phép, nội dung đã học ở tuần 23."
+    "correctIndex": 1,
+    "correctAnswer": "Đóng góp ý kiến xây dựng tại cuộc họp tổ dân phố hoặc gửi kiến nghị hợp pháp tới đại biểu HĐND",
+    "hint": "Phát biểu xây dựng, trung thực và đúng nơi quy định.",
+    "explanation": "Công dân thực hiện quyền tự do ngôn luận thông qua các diễn đàn hợp pháp, đóng góp ý kiến xây dựng cơ quan, địa phương và xã hội."
   },
   {
     "id": "EconLaw11_W35_Q3",
@@ -7448,17 +7448,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Theo quy định pháp luật lao động, thời giờ làm việc bình thường của người lao động không được vượt quá bao nhiêu giờ trong một ngày?",
+    "question": "Theo Bộ luật Lao động năm 2019, khi người lao động làm việc vào ngày lễ, tết có hưởng lương thì tiền lương làm thêm giờ được tính ít nhất bằng bao nhiêu phần trăm so với đơn giá tiền lương ngày bình thường?",
     "options": [
-      "8 giờ",
-      "10 giờ",
-      "12 giờ",
-      "6 giờ"
+      "Ít nhất bằng 300% (chưa kể tiền lương ngày lễ đối với người hưởng lương ngày)",
+      "Ít nhất bằng 200%",
+      "Ít nhất bằng 100%",
+      "Ít nhất bằng 150%"
     ],
     "correctIndex": 0,
-    "correctAnswer": "8 giờ",
-    "hint": "Ôn lại quy định về thời giờ làm việc.",
-    "explanation": "Theo quy định pháp luật lao động, thời giờ làm việc bình thường không quá 8 giờ trong một ngày và không quá 48 giờ trong một tuần, nội dung đã học ở tuần 31."
+    "correctAnswer": "Ít nhất bằng 300% (chưa kể tiền lương ngày lễ đối với người hưởng lương ngày)",
+    "hint": "Ngày thường 150%, ngày nghỉ hàng tuần 200%, ngày lễ tết 300%.",
+    "explanation": "Điều 98 Bộ luật Lao động 2019 quy định làm thêm giờ vào ngày lễ, tết được trả ít nhất 300% chưa kể tiền lương ngày lễ đối với người lao động hưởng lương ngày."
   },
   {
     "id": "EconLaw11_W35_Q4",
@@ -7490,17 +7490,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Theo quy định pháp luật hiện hành, độ tuổi tối thiểu được phép kết hôn đối với nam và nữ là bao nhiêu?",
+    "question": "Theo Luật Hôn nhân và Gia đình, hành vi nào sau đây bị pháp luật nghiêm cấm?",
     "options": [
-      "Nam từ đủ 18, nữ từ đủ 16 tuổi",
-      "Nam từ đủ 20, nữ từ đủ 18 tuổi trở lên",
-      "Nam và nữ đều từ đủ 18 tuổi",
-      "Nam từ đủ 22, nữ từ đủ 20 tuổi"
+      "Đăng ký kết hôn tự nguyện tại UBND cấp xã khi đủ tuổi luật định",
+      "Tổ chức lễ cưới văn minh, tiết kiệm",
+      "Vợ chồng cùng thỏa thuận phân công công việc gia đình và nuôi dạy con",
+      "Tảo hôn, cưỡng ép kết hôn, kết hôn giả tạo và bạo lực gia đình"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Nam từ đủ 20, nữ từ đủ 18 tuổi trở lên",
-    "hint": "Ôn lại điều kiện kết hôn.",
-    "explanation": "Theo quy định của Luật Hôn nhân và gia đình, độ tuổi kết hôn tối thiểu là nam từ đủ 20 tuổi trở lên và nữ từ đủ 18 tuổi trở lên, nội dung đã học ở tuần 25."
+    "correctIndex": 3,
+    "correctAnswer": "Tảo hôn, cưỡng ép kết hôn, kết hôn giả tạo và bạo lực gia đình",
+    "hint": "Các hành vi vi phạm nguyên tắc tự nguyện, tiến bộ của hôn nhân.",
+    "explanation": "Điều 5 Luật Hôn nhân và Gia đình nghiêm cấm tảo hôn, cưỡng ép kết hôn, lừa dối kết hôn, kết hôn giả tạo và hành vi bạo lực gia đình."
   },
   {
     "id": "EconLaw11_W35_Q6",
@@ -7511,17 +7511,17 @@ export const QUESTION_BANK_ECONLAW11 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Hợp đồng lao động là gì?",
+    "question": "Đối tượng nào sau đây được pháp luật bảo hộ dưới hình thức 'Quyền tác giả' (bản quyền)?",
     "options": [
-      "Là văn bản do Nhà nước ban hành áp dụng chung cho mọi người lao động",
-      "Là thỏa thuận giữa hai người lao động với nhau",
-      "Là quyết định đơn phương của người sử dụng lao động",
-      "Là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên"
+      "Kiểu dáng công nghiệp của xe máy",
+      "Tên thương mại và nhãn hiệu hàng hóa công nghiệp",
+      "Giống cây trồng mới lai tạo trong nông nghiệp",
+      "Tác phẩm văn học, nghệ thuật, khoa học, chương trình máy tính và bài giảng"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên",
-    "hint": "Ôn lại khái niệm hợp đồng lao động.",
-    "explanation": "Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động, nội dung đã học ở tuần 29, 30."
+    "correctAnswer": "Tác phẩm văn học, nghệ thuật, khoa học, chương trình máy tính và bài giảng",
+    "hint": "Phân biệt Quyền tác giả với Quyền sở hữu công nghiệp.",
+    "explanation": "Luật Sở hữu trí tuệ chia làm Quyền tác giả (tác phẩm văn học, nghệ thuật, khoa học, phần mềm...) và Quyền sở hữu công nghiệp (sáng chế, nhãn hiệu, kiểu dáng công nghiệp...)."
   },
   {
     "id": "EconLaw11_W35_Q7",
