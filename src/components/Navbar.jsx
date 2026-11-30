@@ -19,9 +19,13 @@ import {
   BookMarked,
   Shield,
   Video,
-  LogOut
+  LogOut,
+  Sun,
+  Moon,
+  ChevronDown
 } from 'lucide-react';
 import { useLearning, SHOP_MASCOTS } from '../context/LearningContext';
+import { useTheme } from '../context/ThemeContext';
 import sounds from '../utils/soundEffects';
 
 export const Navbar = ({ currentTab, onSelectTab }) => {
@@ -58,7 +62,9 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
     unlockedMascots 
   } = useLearning();
 
+  const { isDark, toggleTheme } = useTheme();
   const [showProfileModal, setShowProfileModal] = useState(false);
+  const [showMobileGradeMenu, setShowMobileGradeMenu] = useState(false);
   const [tempName, setTempName] = useState(profile.name);
   const [tempSchool, setTempSchool] = useState(profile.school || (isGrade12 ? 'Trường PTTH Ngô Gia Tự' : ''));
   const [tempMascot, setTempMascot] = useState(profile.mascot || (isGrade12 ? 'dragon' : 'elephant'));
@@ -153,7 +159,7 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b-2 border-amber-200 shadow-sm w-full max-w-full overflow-hidden">
+    <header className="sticky top-0 z-40 bg-white/95 dark:bg-[#0b204d]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-white/10 shadow-sm w-full max-w-full">
       {/* ==================== DESKTOP HEADER (MD & UP) ==================== */}
       <div className="hidden md:block">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-3">
@@ -173,7 +179,7 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
             </div>
             <div>
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="font-black text-lg sm:text-2xl text-slate-800 tracking-tight font-nunito">
+                <span className="font-black text-lg sm:text-2xl text-slate-800 dark:text-white tracking-tight font-nunito">
                   {getSubjectTitle()}
                 </span>
                 <span className={`text-white text-xs font-black px-2.5 py-0.5 rounded-full shadow-sm ${
@@ -324,7 +330,17 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
             </div>
 
             <button
-              onClick={toggleSound}
+              onClick={() => { sounds.playClick(); toggleTheme(); }}
+              className={`p-2 rounded-xl border-2 transition-all cursor-pointer ${
+                isDark
+                  ? 'bg-[#122b66] border-white/15 text-amber-300 hover:bg-[#17357a]'
+                  : 'bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100'
+              }`}
+              title={isDark ? "Chuyển sang Chế độ Sáng" : "Chuyển sang Chế độ Tối"}
+            >
+              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
+            <button onClick={toggleSound}
               className={`p-2 rounded-xl border-2 transition-all cursor-pointer ${
                 soundEnabled 
                   ? 'bg-emerald-50 border-emerald-300 text-emerald-700 hover:bg-emerald-100' 
@@ -382,7 +398,7 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
         </div>
 
         {/* Desktop Tab Navigation Bar */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 border-t border-amber-100/80">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 border-t border-amber-100/80 dark:border-white/10">
           <nav className="flex items-center gap-1.5 overflow-x-auto scrollbar-none">
             {navItems.map((item) => {
               const Icon = item.icon;
@@ -397,7 +413,7 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
                   className={`flex items-center gap-2 px-3.5 py-2 rounded-xl font-extrabold text-xs sm:text-sm whitespace-nowrap transition-all cursor-pointer ${
                     isActive
                       ? 'bg-amber-400 text-amber-950 shadow-sm scale-105'
-                      : 'text-slate-600 hover:text-slate-900 hover:bg-amber-50/60'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-amber-50/60 dark:hover:bg-white/10'
                   }`}
                 >
                   <Icon className={`w-4 h-4 ${isActive ? 'text-amber-950' : 'text-slate-500'}`} />
@@ -415,211 +431,159 @@ export const Navbar = ({ currentTab, onSelectTab }) => {
       </div>
 
       {/* ==================== MOBILE PHONE HEADER (< MD) ==================== */}
-      <div className="block md:hidden px-3 py-2 space-y-2 w-full max-w-full overflow-hidden">
-        {/* Mobile Row 1: Brand & Profile */}
+      <div className="block md:hidden px-3 py-2 space-y-2 w-full max-w-full">
+        {/* Mobile Row 1: Compact App Bar (Logo + Title + Theme Toggle + Avatar) */}
         <div className="flex items-center justify-between gap-2">
-          <div 
+          <div
             onClick={() => { sounds.playClick(); onSelectTab('roadmap'); }}
             className="flex items-center gap-2 cursor-pointer flex-1 min-w-0"
           >
-            <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-xl shadow-xs flex-shrink-0 ${
-              isHighSchool ? 'bg-gradient-to-br from-red-500 to-rose-600' : 'bg-gradient-to-br from-amber-400 to-orange-500'
+            <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-lg shadow-xs flex-shrink-0 ${
+              isHighSchool
+                ? 'bg-gradient-to-br from-rose-500 to-red-600 text-white'
+                : 'bg-gradient-to-br from-amber-400 to-orange-500 text-white'
             }`}>
               {currentMascotObj.emoji}
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5">
-                <span className="font-black text-base text-slate-800 tracking-tight truncate font-nunito">
+                <span className="font-black text-[15px] text-slate-800 dark:text-white tracking-tight truncate font-nunito">
                   {getSubjectTitle()}
                 </span>
-                <span className={`text-white text-[9px] font-black px-1.5 py-0.2 rounded-md flex-shrink-0 ${
-                  isHighSchool ? 'bg-red-600' : 'bg-purple-600'
+                <span className={`text-[9px] font-black px-1.5 py-0.5 rounded-full flex-shrink-0 ${
+                  isDark
+                    ? 'bg-emerald-400/20 text-emerald-300 border border-emerald-400/30'
+                    : 'bg-emerald-100 text-emerald-800'
                 }`}>
                   {isHighSchool ? 'THPT 2026' : 'GDPT 2026'}
                 </span>
               </div>
-              <div className="text-[11px] font-bold text-slate-600 truncate">
-                {profile.school ? (<>🏫 <span className="text-blue-700 font-extrabold">{profile.school}</span> • <span className="text-emerald-700 font-black">{profile.name}</span></>) : (<span className="text-emerald-700 font-black">❤️ {profile.name}</span>)}
+              <div className="text-[11px] font-bold text-slate-500 dark:text-slate-300 truncate">
+                {profile.name} • ⭐ {totalStars} • 🪙 {coins}
               </div>
             </div>
           </div>
 
-          {/* Profile Trigger */}
-          <button
-            onClick={() => {
-              sounds.playPop();
-              setTempName(profile.name);
-              setTempSchool(profile.school);
-              setTempMascot(profile.mascot || 'dragon');
-              setShowProfileModal(true);
-            }}
-            className="p-1.5 bg-indigo-50 border border-indigo-200 rounded-xl text-lg flex-shrink-0 shadow-xs cursor-pointer"
-            title="Hồ sơ học sinh"
-          >
-            {currentMascotObj.emoji}
-          </button>
+          <div className="flex items-center gap-1.5 flex-shrink-0">
+            {/* Light / Dark Toggle */}
+            <button
+              onClick={() => { sounds.playClick(); toggleTheme(); }}
+              className={`w-9 h-9 rounded-full flex items-center justify-center border transition-all cursor-pointer ${
+                isDark
+                  ? 'bg-[#122b66] border-white/15 text-amber-300 hover:bg-[#17357a]'
+                  : 'bg-slate-100 border-slate-200 text-indigo-700 hover:bg-slate-200'
+              }`}
+              title={isDark ? 'Chế độ Sáng' : 'Chế độ Tối'}
+            >
+              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
 
-          {currentAccount && (
+            {/* Circular Avatar / Profile Button */}
             <button
               onClick={() => {
-                if (window.confirm(`Đăng xuất tài khoản "${currentAccount.name}"?`)) {
-                  logout();
-                }
+                sounds.playPop();
+                setTempName(profile.name);
+                setTempSchool(profile.school);
+                setTempMascot(profile.mascot || 'dragon');
+                setShowProfileModal(true);
               }}
-              className="p-1.5 bg-slate-50 border border-slate-200 rounded-xl flex-shrink-0 shadow-xs cursor-pointer text-slate-500"
-              title="Đăng xuất"
-            >
-              <LogOut className="w-4 h-4" />
-            </button>
-          )}
-        </div>
-
-        {/* Mobile Row 2: Stats & Controls */}
-        <div className="flex items-center justify-between gap-1 text-[11px] font-black bg-amber-50/70 p-1.5 rounded-xl border border-amber-200 w-full overflow-hidden">
-          <div className="flex items-center gap-1 text-amber-900">
-            <Star className="w-3.5 h-3.5 text-amber-500 fill-amber-400" />
-            <span>{totalStars}</span>
-          </div>
-          <div className="flex items-center gap-1 text-yellow-900">
-            <Coins className="w-3.5 h-3.5 text-yellow-500 fill-yellow-400" />
-            <span>{coins}</span>
-          </div>
-          <div className="flex items-center gap-1 text-orange-900">
-            <Flame className="w-3.5 h-3.5 text-orange-500 fill-orange-400" />
-            <span>{streakData.currentStreak}d</span>
-          </div>
-
-          <div className="flex items-center gap-1">
-            <button
-              onClick={toggleSound}
-              className={`p-1 rounded-lg border transition-all cursor-pointer ${
-                soundEnabled ? 'bg-emerald-100 border-emerald-300 text-emerald-700' : 'bg-slate-100 border-slate-300 text-slate-400'
+              className={`w-9 h-9 rounded-full flex items-center justify-center text-base border-2 transition-all cursor-pointer ${
+                isDark
+                  ? 'bg-[#17357a] border-emerald-400/50 text-white'
+                  : 'bg-indigo-50 border-indigo-200 text-indigo-900'
               }`}
+              title="Hồ sơ học sinh"
             >
-              {soundEnabled ? <Volume2 className="w-3 h-3" /> : <VolumeX className="w-3 h-3" />}
-            </button>
-
-            <button
-              onClick={toggleFreeMode}
-              className={`px-1.5 py-0.5 rounded-lg border text-[10px] font-bold transition-all cursor-pointer ${
-                isFreeMode ? 'bg-purple-100 border-purple-300 text-purple-800' : 'bg-slate-100 border-slate-200 text-slate-500'
-              }`}
-            >
-              {isFreeMode ? '🔓 Mở' : '🔒 Khóa'}
+              {currentMascotObj.emoji}
             </button>
           </div>
         </div>
 
-        {/* Mobile Row 3: Grade Selector (5-Column Horizontal Scroll / Grid) */}
-        <div className="flex items-center gap-1 overflow-x-auto scrollbar-none bg-slate-100 p-1 rounded-xl border border-slate-200 w-full">
-          {gradeList.filter((g) => !isGradeHidden(g.id)).map((g) => {
-            const isActive = currentGrade === g.id;
-            return (
-              <button
-                key={g.id}
-                onClick={() => switchGrade(g.id)}
-                className={`py-1 px-2.5 rounded-lg font-black text-xs whitespace-nowrap flex-1 flex items-center justify-center gap-1 transition-all cursor-pointer ${
-                  isActive
-                    ? `bg-gradient-to-r ${g.color} shadow-xs scale-102`
-                    : 'text-slate-600 hover:bg-white/60'
-                }`}
-              >
-                <span>{g.icon}</span>
-                <span>{g.label}</span>
-              </button>
-            );
-          })}
-        </div>
+        {/* Mobile Row 2: Compact Grade Pill + Scrollable Subject Chips */}
+        <div className="flex items-center gap-1.5 w-full relative">
+          {/* Grade Dropdown Trigger */}
+          <button
+            onClick={() => {
+              sounds.playClick();
+              setShowMobileGradeMenu((prev) => !prev);
+            }}
+            className={`flex items-center gap-1 px-2.5 py-1.5 rounded-xl font-black text-xs whitespace-nowrap flex-shrink-0 border transition-all cursor-pointer ${
+              isDark
+                ? 'bg-[#132d6b] border-white/15 text-white hover:bg-[#1a3a85]'
+                : 'bg-slate-100 border-slate-200 text-slate-800 hover:bg-slate-200'
+            }`}
+          >
+            <span>Lớp {currentGrade}</span>
+            <ChevronDown className={`w-3.5 h-3.5 transition-transform ${showMobileGradeMenu ? 'rotate-180' : ''}`} />
+          </button>
 
-        {/* Mobile Row 4: Subject Selector */}
-        <div className="w-full min-w-0 max-w-full overflow-hidden">
-          {isHighSchool ? (
-            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5 px-0.5 w-full">
-              {grade12SubjectsList.map(subj => {
-                const isSubjActive = currentSubject === subj.id;
-                return (
-                  <button
-                    key={subj.id}
-                    onClick={() => switchSubject(subj.id)}
-                    className={`px-2.5 py-1 rounded-xl font-black text-xs whitespace-nowrap flex-shrink-0 transition-all cursor-pointer border ${
-                      isSubjActive
-                        ? `bg-gradient-to-r ${subj.color} text-white shadow-xs border-transparent scale-102`
-                        : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
-                    }`}
-                  >
-                    {subj.label}
-                  </button>
-                );
-              })}
-            </div>
-          ) : (!isSecondary && !isHighSchool) ? (
-            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5 px-0.5 w-full">
-              {primarySubjectsList.map(subj => {
-                const isSubjActive = currentSubject === subj.id;
-                return (
-                  <button
-                    key={subj.id}
-                    onClick={() => switchSubject(subj.id)}
-                    className={`px-2.5 py-1 rounded-xl font-black text-xs whitespace-nowrap flex-shrink-0 transition-all cursor-pointer border ${
-                      isSubjActive
-                        ? `bg-gradient-to-r ${subj.color} text-white shadow-xs border-transparent scale-102`
-                        : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
-                    }`}
-                  >
-                    {subj.label}
-                  </button>
-                );
-              })}
-            </div>
-          ) : isSecondary ? (
-            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5 px-0.5 w-full">
-              {grade7SubjectsList.map(subj => {
-                const isSubjActive = currentSubject === subj.id;
-                return (
-                  <button
-                    key={subj.id}
-                    onClick={() => switchSubject(subj.id)}
-                    className={`px-2.5 py-1 rounded-xl font-black text-xs whitespace-nowrap flex-shrink-0 transition-all cursor-pointer border ${
-                      isSubjActive
-                        ? `bg-gradient-to-r ${subj.color} text-white shadow-xs border-transparent scale-102`
-                        : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
-                    }`}
-                  >
-                    {subj.label}
-                  </button>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="grid grid-cols-2 gap-1.5 w-full">
-              <button
-                onClick={() => switchSubject('math')}
-                className={`py-1 px-2 rounded-xl font-black text-xs flex items-center justify-center gap-1 transition-all cursor-pointer border ${
-                  isMath
-                    ? isSecondary
-                      ? 'bg-gradient-to-r from-blue-500 to-indigo-600 text-white border-transparent'
-                      : 'bg-gradient-to-r from-amber-400 to-orange-400 text-amber-950 border-amber-300'
-                    : 'bg-slate-50 border-slate-200 text-slate-700'
-                }`}
-              >
-                <Calculator className="w-3.5 h-3.5" />
-                <span>Toán {currentGrade}</span>
-              </button>
+          {/* Horizontal Scrollable Subject Chips */}
+          <div className="flex-1 min-w-0 flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5">
+            {(isHighSchool
+              ? grade12SubjectsList
+              : isSecondary
+              ? grade7SubjectsList
+              : primarySubjectsList
+            ).map((subj) => {
+              const isSubjActive = currentSubject === subj.id;
+              return (
+                <button
+                  key={subj.id}
+                  onClick={() => switchSubject(subj.id)}
+                  className={`px-2.5 py-1.5 rounded-xl font-extrabold text-xs whitespace-nowrap flex-shrink-0 transition-all cursor-pointer border ${
+                    isSubjActive
+                      ? `bg-gradient-to-r ${subj.color} text-white shadow-xs border-transparent`
+                      : isDark
+                      ? 'bg-[#122b66]/80 text-slate-200 border-white/10 hover:bg-[#17357a]'
+                      : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                  }`}
+                >
+                  {subj.label}
+                </button>
+              );
+            })}
+          </div>
 
-              <button
-                onClick={() => switchSubject('vietnamese')}
-                className={`py-1 px-2 rounded-xl font-black text-xs flex items-center justify-center gap-1 transition-all cursor-pointer border ${
-                  currentSubject === 'vietnamese'
-                    ? isSecondary
-                      ? 'bg-gradient-to-r from-rose-500 to-purple-600 text-white border-transparent'
-                      : 'bg-gradient-to-r from-rose-400 to-pink-500 text-white border-rose-300'
-                    : 'bg-slate-50 border-slate-200 text-slate-700'
+          {/* Floating Grade Picker Grid */}
+          {showMobileGradeMenu && (
+            <>
+              <div
+                className="fixed inset-0 z-40"
+                onClick={() => setShowMobileGradeMenu(false)}
+              />
+              <div
+                className={`absolute top-full left-0 mt-2 w-72 p-3 rounded-2xl border shadow-2xl z-50 grid grid-cols-3 gap-1.5 ${
+                  isDark
+                    ? 'bg-[#0e2457] border-white/15 text-white'
+                    : 'bg-white border-slate-200 text-slate-800'
                 }`}
               >
-                <BookMarked className="w-3.5 h-3.5" />
-                <span>{isSecondary ? `Ngữ Văn ${currentGrade}` : `Tiếng Việt ${currentGrade}`}</span>
-              </button>
-            </div>
+                {gradeList
+                  .filter((g) => !isGradeHidden(g.id))
+                  .map((g) => {
+                    const isActive = currentGrade === g.id;
+                    return (
+                      <button
+                        key={g.id}
+                        onClick={() => {
+                          switchGrade(g.id);
+                          setShowMobileGradeMenu(false);
+                        }}
+                        className={`py-2 px-2 rounded-xl font-black text-xs flex items-center justify-center gap-1 transition-all cursor-pointer border ${
+                          isActive
+                            ? `bg-gradient-to-r ${g.color} border-transparent shadow-sm`
+                            : isDark
+                            ? 'bg-[#132d6b] border-white/10 text-slate-200 hover:bg-[#1a3a85]'
+                            : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100'
+                        }`}
+                      >
+                        <span>{g.icon}</span>
+                        <span>{g.label}</span>
+                      </button>
+                    );
+                  })}
+              </div>
+            </>
           )}
         </div>
       </div>

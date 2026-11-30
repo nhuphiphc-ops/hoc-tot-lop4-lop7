@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { LearningProvider, useLearning } from './context/LearningContext';
+import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/Navbar';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { InstallAppBanner } from './components/InstallAppBanner';
@@ -153,11 +154,7 @@ const MainContent = () => {
   };
 
   return (
-    <div className={`min-h-screen font-nunito text-slate-800 flex flex-col ${
-      isMath 
-        ? 'bg-gradient-to-b from-amber-50/50 via-white to-orange-50/30' 
-        : 'bg-gradient-to-b from-rose-50/50 via-white to-purple-50/30'
-    }`}>
+    <div className="min-h-screen font-nunito flex flex-col bg-[#f3f6fc] text-slate-800 dark:bg-gradient-to-b dark:from-[#091b46] dark:via-[#071535] dark:to-[#05102b] dark:text-slate-100 transition-colors duration-200">
       {/* Mobile Install App Banner */}
       <InstallAppBanner />
 
@@ -178,7 +175,7 @@ const MainContent = () => {
       />
 
       {/* Main Tab & Quiz Arena View Routing */}
-      <main className="flex-1 pb-24 md:pb-16 pt-2">
+      <main className="flex-1 pb-28 md:pb-16 pt-2">
         {/* Active Quiz Player */}
         {activeQuizConfig && !currentResultData && (
           <QuizArena
@@ -291,9 +288,11 @@ const MainContent = () => {
 
 function App() {
   return (
-    <LearningProvider>
-      <MainContent />
-    </LearningProvider>
+    <ThemeProvider>
+      <LearningProvider>
+        <MainContent />
+      </LearningProvider>
+    </ThemeProvider>
   );
 }
 

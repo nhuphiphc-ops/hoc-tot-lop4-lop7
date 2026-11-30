@@ -4,8 +4,14 @@
 
 @layer base {
   body {
-    background-color: #FFFDF7;
-    color: #1E293B;
+    background-color: #f3f6fc;
+    color: #1e293b;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  html.dark body {
+    background-color: #071535;
+    color: #e2e8f0;
   }
 }
 
@@ -109,4 +115,80 @@
 .math-den {
   padding: 0 2px;
   line-height: 1.1;
+}
+
+/* Bottom sheet slide-up animation */
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Dark mode harmony for inner learning cards & views */
+html.dark ::-webkit-scrollbar-track {
+  background: #0b1c44;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-color: #0b1c44;
+}
+
+html.dark main .bg-white,
+html.dark main .bg-white\/95,
+html.dark main .bg-white\/90,
+html.dark main .bg-white\/80 {
+  background-color: #0e2457 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+html.dark main .bg-slate-50,
+html.dark main .bg-slate-50\/80,
+html.dark main .bg-slate-100 {
+  background-color: #132d6b !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.dark main .bg-amber-50,
+html.dark main .bg-amber-50\/70,
+html.dark main .bg-amber-50\/80,
+html.dark main .bg-amber-50\/60,
+html.dark main .bg-amber-50\/50 {
+  background-color: #162e63 !important;
+  border-color: rgba(251, 191, 36, 0.28) !important;
+}
+
+html.dark main .text-slate-900,
+html.dark main .text-slate-800 {
+  color: #f1f5f9 !important;
+}
+
+html.dark main .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html.dark main .text-slate-600,
+html.dark main .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html.dark main .text-amber-900,
+html.dark main .text-amber-800 {
+  color: #fde68a !important;
+}
+
+html.dark main .border-slate-200,
+html.dark main .border-slate-100,
+html.dark main .border-amber-200,
+html.dark main .border-amber-100 {
+  border-color: rgba(255, 255, 255, 0.12) !important;
 }
