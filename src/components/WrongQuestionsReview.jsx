@@ -132,8 +132,30 @@ export const WrongQuestionsReview = ({ onStartQuiz }) => {
                 <MathRenderer text={q.question} />
               </div>
 
+              {/* Đúng/Sai và Trả lời ngắn: hiển thị đáp án đúng */}
+              {q.type === 'tf' && Array.isArray(q.options) && (
+                <div className="space-y-1.5 text-xs sm:text-sm font-semibold">
+                  {q.options.map((stmt, oIdx) => (
+                    <div key={oIdx} className="p-2.5 rounded-xl border bg-slate-50 border-slate-200 text-slate-700 flex items-start gap-2">
+                      <span className="w-5 h-5 rounded-md bg-slate-200 text-slate-700 text-xs font-black flex items-center justify-center shrink-0">
+                        {'abcd'[oIdx]}
+                      </span>
+                      <span className="flex-1"><MathRenderer text={stmt} /></span>
+                      <span className={`text-[10px] px-1.5 py-0.5 rounded font-black shrink-0 ${q.answers?.[oIdx] ? 'bg-emerald-200 text-emerald-800' : 'bg-rose-200 text-rose-800'}`}>
+                        {q.answers?.[oIdx] ? 'Đúng' : 'Sai'}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              )}
+              {q.type === 'short' && (
+                <div className="inline-block px-3 py-2 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-900 text-sm font-black">
+                  Đáp án đúng: {String(q.answer ?? '')}
+                </div>
+              )}
+
               {/* Options Overview */}
-              {q.options && Array.isArray(q.options) && (
+              {q.type !== 'tf' && q.type !== 'short' && q.options && Array.isArray(q.options) && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm font-semibold">
                   {q.options.map((opt, oIdx) => (
                     <div 

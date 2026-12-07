@@ -110,6 +110,44 @@ for (const file of files) {
   if (w4) add(warnings, 'W4', 'cau sinh tu dong, khong co noi dung', w4);
 }
 
+// Cau hoi dang Dung/Sai (tf) va Tra loi ngan (short) cua cac file examFormat*.js
+function collectExamFiles(dir) {
+  const out = [];
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) out.push(...collectExamFiles(p));
+    else if (/^examFormat.*\.js$/.test(e.name) && e.name !== 'examFormat.js') out.push(p);
+  }
+  return out;
+}
+const isNumStr = (s) => /^[-+]?(\d+([.,]\d*)?|[.,]\d+)$/.test(String(s).trim().replace(/\s+/g, ''));
+for (const file of collectExamFiles(DATA).sort()) {
+  const mod = await import(url.pathToFileURL(file).href);
+  const key = Object.keys(mod).find((k) => k.startsWith('EXAM_FORMAT'));
+  const bank = key ? mod[key] : null;
+  if (!Array.isArray(bank) || bank.length === 0) continue;
+  totalQuestions += bank.length;
+  const name = label(file);
+  const add = (list, code, msg, n) => list.push({ name, code, msg, n });
+  const ids = new Map();
+  let e7 = 0, e8 = 0, e9 = 0, e6 = 0;
+  for (const q of bank) {
+    if (q.type === 'tf') {
+      if (!Array.isArray(q.options) || q.options.length !== 4 || !Array.isArray(q.answers) || q.answers.length !== 4 || q.answers.some((a) => typeof a !== 'boolean')) e7++;
+    } else if (q.type === 'short') {
+      if (!isNumStr(q.answer)) e8++;
+    } else e9++;
+    if (!q.question || !q.explanation) e6++;
+    ids.set(q.id, (ids.get(q.id) || 0) + 1);
+  }
+  if (e7) add(errors, 'E7', 'cau Dung/Sai thieu 4 y hoac answers[4] boolean', e7);
+  if (e8) add(errors, 'E8', 'cau Tra loi ngan thieu dap an dang so', e8);
+  if (e9) add(errors, 'E9', 'type khong hop le (tf|short)', e9);
+  if (e6) add(errors, 'E6', 'thieu de bai hoac loi giai', e6);
+  const dupId = [...ids.values()].filter((v) => v > 1).length;
+  if (dupId) add(errors, 'E5', 'trung id trong cung ngan hang', dupId);
+}
+
 const print = (list, title) => {
   console.log(`\n${title} (${list.length})`);
   if (!list.length) { console.log('  (khong co)'); return; }

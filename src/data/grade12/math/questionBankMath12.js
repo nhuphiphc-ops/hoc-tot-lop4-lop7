@@ -1698,7 +1698,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "|u| = √(x² + y² + z²); chú ý bình phương số âm thành số dương.",
-    "explanation": "Bước 1 (kiến thức): độ dài vectơ u = (x; y; z) là |u| = √(x² + y² + z²).\nBước 2: |u| = √(2² + (-1)² + 2²) = √(4 + 1 + 4) = √9 = 3.\nBước 3: Vậy |u| = 3 (bộ ba (2; -1; 2) là 'bộ ba Pytago không gian' quen thuộc cho độ dài nguyên).\nVì sao nhiễu sai: 9 là |u|² (quên lấy căn); 5 là cộng nhầm độ dài 2 + 1 + 2 mà không bình phương; √5 là bỏ sót một số 2² (chỉ tính 4 + 1).\nMẹo: các bộ độ dài nguyên hay gặp: (1; 2; 2) → 3, (2; 3; 6) → 7, (2; 6; 9) → 11."
+    "explanation": "Bước 1 (kiến thức): độ dài vectơ u = (x; y; z) là |u| = √(x² + y² + z²).\nBước 2: |u| = √(2² + (-1)² + 2²) = √(4 + 1 + 4) = √9 = 3.\nBước 3: Vậy |u| = 3 (bộ ba (2; -1; 2) là 'bộ ba Pytago không gian' quen thuộc cho độ dài nguyên).\nVì sao nhiễu sai: 9 là |u|² (quên lấy căn); 5 là cộng nhầm độ dài 2 + 1 + 2 mà không bình phương; √5 là bỏ sót một số 2² (chỉ tính 4 + 1).\nMẹo: các bộ độ dài nguyên hay gặp: (1; 2; 2) → 3, (2; 3; 6) → 7, (2; 6; 9) → 11.\nKiểm tra: 3² = 9 = 4 + 1 + 4 nên √9 = 3 đúng; giá trị 9 chỉ là bình phương độ dài, không phải độ dài."
   },
   {
     "id": "M12_08_06",
@@ -1736,7 +1736,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Hai vectơ vuông góc khi tích vô hướng bằng 0; lập phương trình ẩn m.",
-    "explanation": "Bước 1 (kiến thức): a ⊥ b ⇔ a·b = 0 (với a, b khác 0).\nBước 2: a·b = 1·2 + 2·(-3) + m·2 = 2 - 6 + 2m = 2m - 4. Giải 2m - 4 = 0 ⇔ m = 2.\nBước 3: Vậy m = 2. Kiểm tra: a = (1; 2; 2), b = (2; -3; 2), a·b = 2 - 6 + 4 = 0 đúng.\nVì sao nhiễu sai: m = 4 là khi quên chia cho 2 (2m = 4 nên m = 2, không phải 4); m = -2 do sai dấu khi chuyển vế; m = 1 không làm a·b = 0 (khi đó a·b = -2).\nMẹo: luôn thử lại bằng cách thay m vừa tìm vào tích vô hướng."
+    "explanation": "Bước 1 (kiến thức): a ⊥ b ⇔ a·b = 0 (với a, b khác 0).\nBước 2: a·b = 1·2 + 2·(-3) + m·2 = 2 - 6 + 2m = 2m - 4. Giải 2m - 4 = 0 ⇔ m = 2.\nBước 3: Vậy m = 2. Kiểm tra: a = (1; 2; 2), b = (2; -3; 2), a·b = 2 - 6 + 4 = 0 đúng.\nVì sao nhiễu sai: m = 4 là khi giải sai 2m - 4 = 0 thành m = 4 (quên chia cho 2); m = -2 do sai dấu khi chuyển vế; m = 1 không làm a·b = 0 (khi đó a·b = -2).\nMẹo: luôn thử lại bằng cách thay m vừa tìm vào tích vô hướng.\nLưu ý: a ⊥ b ⇔ a·b = 0 chỉ áp dụng khi cả hai vectơ khác vectơ không; ở đây a ≠ 0 và b ≠ 0 với mọi m nên điều kiện tích vô hướng bằng 0 là đủ."
   },
   {
     "id": "M12_08_08",
@@ -3370,7 +3370,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Đặt u = ln x thì du = (1/x)dx.",
-    "explanation": "Bước 1 (kiến thức): vì (ln x)' = 1/x nên dx/x = d(ln x); đặt u = ln x để chuyển về nguyên hàm của u.\nBước 2: ∫(ln x)/x dx = ∫u du = u²/2 + C = (ln x)²/2 + C.\nBước 3: Kiểm tra: ((ln x)²/2)' = (1/2)·2·ln x·(1/x) = (ln x)/x đúng.\nVì sao nhiễu sai: ln²(x) + C có đạo hàm 2·ln x/x (thừa 2); 2(ln x)² + C có đạo hàm 4·ln x/x; 1/x² + C có đạo hàm -2/x³ (không liên quan).\nMẹo: ln²x = (ln x)² chứ không phải ln(ln x) hay ln(x²); phải chia 2 khi tích phân u."
+    "explanation": "Bước 1 (kiến thức): vì (ln x)' = 1/x nên dx/x = d(ln x); đặt u = ln x để chuyển về nguyên hàm của u.\nBước 2: ∫(ln x)/x dx = ∫u du = u²/2 + C = (ln x)²/2 + C.\nBước 3: Kiểm tra: ((ln x)²/2)' = (1/2)·2·ln x·(1/x) = (ln x)/x đúng.\nVì sao nhiễu sai: ln²(x) + C có đạo hàm 2·ln x/x (thừa 2); 2(ln x)² + C có đạo hàm 4·ln x/x; 1/x² + C có đạo hàm -2/x³ (không liên quan).\nMẹo: ln²x = (ln x)² chứ không phải ln(ln x) hay ln(x²); phải chia 2 khi tích phân u.\nKiểm tra thêm: với u = ln x, khi x chạy từ 1 đến e thì u chạy từ 0 đến 1 và ∫[1→e] (ln x)/x dx = ∫[0→1] u du = 1/2, khớp công thức (ln x)²/2 tại hai cận."
   },
   {
     "id": "M12_17_04",
@@ -3503,7 +3503,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Đặt u = √x thì du = dx/(2√x); biểu diễn dx/√x theo du.",
-    "explanation": "Bước 1 (kiến thức): đặt u = √x (x > 0) thì du = dx/(2√x), suy ra dx/√x = 2 du.\nBước 2: ∫e^(√x)/√x dx = ∫e^u·2 du = 2e^u + C = 2e^(√x) + C.\nBước 3: So sánh với a·e^(√x) + C được a = 2. Kiểm tra: (2e^(√x))' = 2·e^(√x)·1/(2√x) = e^(√x)/√x đúng.\nVì sao nhiễu sai: a = 1 có đạo hàm e^(√x)/(2√x) (thiếu hệ số 2); a = 1/2 có đạo hàm e^(√x)/(4√x); a = 4 có đạo hàm 2e^(√x)/√x (thừa).\nMẹo: (√x)' = 1/(2√x), nên cần nhân 2 để bù lại số 2 ở mẫu."
+    "explanation": "Bước 1 (kiến thức): đặt u = √x (x > 0) thì du = dx/(2√x), suy ra dx/√x = 2 du.\nBước 2: ∫e^(√x)/√x dx = ∫e^u·2 du = 2e^u + C = 2e^(√x) + C.\nBước 3: So sánh với a·e^(√x) + C được a = 2. Kiểm tra: (2e^(√x))' = 2·e^(√x)·1/(2√x) = e^(√x)/√x đúng.\nVì sao nhiễu sai: a = 1 có đạo hàm e^(√x)/(2√x) (thiếu hệ số 2); a = 1/2 có đạo hàm e^(√x)/(4√x); a = 4 có đạo hàm 2e^(√x)/√x (thừa).\nMẹo: (√x)' = 1/(2√x), nên cần nhân 2 để bù lại số 2 ở mẫu.\nCách khác: viết e^(√x)/√x = 2·(e^(√x))' vì (e^(√x))' = e^(√x)/(2√x); do đó nguyên hàm trực tiếp là 2e^(√x) và a = 2."
   },
   {
     "id": "M12_18_01",
@@ -3712,7 +3712,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Nguyên hàm của 3x² là x³.",
-    "explanation": "Bước 1: Kiến thức nền: nếu F'(x) = f(x) thì ∫[a→b] f(x)dx = F(b) - F(a) (công thức Newton-Leibniz). Với f(x) = 3x² ta chọn F(x) = x³ vì (x³)' = 3x².\nBước 2: Thay cận: I = [x³] từ 0 đến 2 = 2³ - 0³ = 8 - 0 = 8.\nBước 3: Lỗi thường gặp: kết quả 12 chính là f(2) = 3·2² (nhầm giá trị hàm số với tích phân); kết quả 6 xuất hiện khi lấy nhầm nguyên hàm của 3x² là 3x.\nMẹo: luôn đạo hàm lại F(x) để chắc chắn F'(x) = f(x) trước khi thay cận."
+    "explanation": "Bước 1: Kiến thức nền: nếu F'(x) = f(x) thì ∫[a→b] f(x)dx = F(b) - F(a) (công thức Newton-Leibniz). Với f(x) = 3x² ta chọn F(x) = x³ vì (x³)' = 3x².\nBước 2: Thay cận: I = [x³] từ 0 đến 2 = 2³ - 0³ = 8 - 0 = 8.\nBước 3: Lỗi thường gặp: kết quả 12 chính là f(2) = 3·2² (nhầm giá trị hàm số với tích phân); kết quả 6 xuất hiện khi lấy nhầm nguyên hàm của 3x² là 3x.\nMẹo: luôn đạo hàm lại F(x) để chắc chắn F'(x) = f(x) trước khi thay cận.\nKiểm tra: giá trị trung bình của f(x) = 3x² trên [0; 2] là 8/2 = 4, nằm giữa f(0) = 0 và f(2) = 12 nên hợp lý."
   },
   {
     "id": "M12_19_02",
@@ -3731,7 +3731,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Sử dụng tính chất tuyến tính của tích phân.",
-    "explanation": "Bước 1: Kiến thức nền: tích phân có tính chất tuyến tính: ∫[a→b] [k·f(x) ± g(x)]dx = k·∫[a→b] f(x)dx ± ∫[a→b] g(x)dx (k là hằng số).\nBước 2: Thay ∫[0→3] f(x)dx = 5 và ∫[0→3] g(x)dx = 2: I = 2·5 - 2 = 10 - 2 = 8.\nBước 3: Lỗi thường gặp: kết quả 12 là cộng thay vì trừ (2·5 + 2); kết quả 3 là quên nhân hệ số 2 cho f(x) (5 - 2); kết quả 7 là lấy 5 + 2.\nMẹo: hệ số đứng trước hàm nào thì chỉ nhân cho tích phân của đúng hàm đó."
+    "explanation": "Bước 1: Kiến thức nền: tích phân có tính chất tuyến tính: ∫[a→b] [k·f(x) ± g(x)]dx = k·∫[a→b] f(x)dx ± ∫[a→b] g(x)dx (k là hằng số).\nBước 2: Thay ∫[0→3] f(x)dx = 5 và ∫[0→3] g(x)dx = 2: I = 2·5 - 2 = 10 - 2 = 8.\nBước 3: Lỗi thường gặp: kết quả 12 là cộng thay vì trừ (2·5 + 2); kết quả 3 là quên nhân hệ số 2 cho f(x) (5 - 2); kết quả 7 là lấy 5 + 2.\nMẹo: hệ số đứng trước hàm nào thì chỉ nhân cho tích phân của đúng hàm đó.\nKiểm tra: lấy f(x) = 5/3 và g(x) = 2/3 (hằng số trên [0; 3] cho đúng tích phân 5 và 2): 2f - g = 8/3 và ∫[0→3] (8/3)dx = 8, khớp."
   },
   {
     "id": "M12_19_03",
@@ -3807,7 +3807,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Nguyên hàm của 1/x trên (0; +∞) là ln(x).",
-    "explanation": "Bước 1: Kiến thức nền: ∫(1/x)dx = ln|x| + C; trên đoạn [1; e] có x > 0 nên nguyên hàm là ln x.\nBước 2: I = [ln x] từ 1 đến e = ln e - ln 1 = 1 - 0 = 1.\nBước 3: Lỗi thường gặp: kết quả e - 1 là coi nguyên hàm của 1/x là x; kết quả e là lấy ln e = e; kết quả 0 là quên ln e = 1.\nMẹo: nhớ ln e = 1 và ln 1 = 0. Nguyên hàm của 1/x là hàm logarit chứ không phải một hàm phân thức."
+    "explanation": "Bước 1: Kiến thức nền: ∫(1/x)dx = ln|x| + C; trên đoạn [1; e] có x > 0 nên nguyên hàm là ln x.\nBước 2: I = [ln x] từ 1 đến e = ln e - ln 1 = 1 - 0 = 1.\nBước 3: Lỗi thường gặp: kết quả e - 1 là coi nguyên hàm của 1/x là x; kết quả e là lấy ln e = e; kết quả 0 là quên ln e = 1.\nMẹo: nhớ ln e = 1 và ln 1 = 0. Nguyên hàm của 1/x là hàm logarit chứ không phải một hàm phân thức.\nKiểm tra: trên [1; e] hàm 1/x giảm từ 1 xuống 1/e nên diện tích dưới đồ thị nằm giữa (1/e)(e - 1) ≈ 0,63 và 1·(e - 1) ≈ 1,72; giá trị 1 thỏa."
   },
   {
     "id": "M12_19_07",
@@ -3845,7 +3845,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức Newton - Leibniz: ∫[a→b] f'(x)dx = f(b) - f(a).",
-    "explanation": "Bước 1: Kiến thức nền: f(x) là một nguyên hàm của f'(x) nên ∫[a→b] f'(x)dx = f(b) - f(a). Ta không cần biết công thức cụ thể của f.\nBước 2: Thay a = 1, b = 4: ∫[1→4] f'(x)dx = f(4) - f(1) = 10 - 2 = 8.\nBước 3: Lỗi thường gặp: kết quả -8 do đảo thứ tự f(a) - f(b); kết quả 12 là cộng 10 + 2; kết quả 5 là lấy 10 chia 2.\nMẹo: tích phân của đạo hàm chính là độ biến thiên của hàm số: giá trị ở cận cuối trừ giá trị ở cận đầu."
+    "explanation": "Bước 1: Kiến thức nền: f(x) là một nguyên hàm của f'(x) nên ∫[a→b] f'(x)dx = f(b) - f(a). Ta không cần biết công thức cụ thể của f.\nBước 2: Thay a = 1, b = 4: ∫[1→4] f'(x)dx = f(4) - f(1) = 10 - 2 = 8.\nBước 3: Lỗi thường gặp: kết quả -8 do đảo thứ tự f(a) - f(b); kết quả 12 là cộng 10 + 2; kết quả 5 là lấy 10 chia 2.\nMẹo: tích phân của đạo hàm chính là độ biến thiên của hàm số: giá trị ở cận cuối trừ giá trị ở cận đầu.\nKiểm tra: lấy f(x) = (8/3)x - 2/3 thì f(1) = 2, f(4) = 10 và f'(x) = 8/3, ∫[1→4] (8/3)dx = (8/3)·3 = 8, khớp với f(4) - f(1)."
   },
   {
     "id": "M12_19_09",
@@ -3921,7 +3921,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Đặt u = sin(x) ⇒ du = cos(x)dx.",
-    "explanation": "Bước 1: Kiến thức nền: dạng ∫ uⁿ·u' dx thì đặt u = hàm bên trong. Ở đây u = sin x ⇒ du = cos x dx.\nBước 2: Đổi cận: x = 0 ⇒ u = 0; x = π/2 ⇒ u = 1. Khi đó I = ∫[0→1] u² du = [u³/3] từ 0 đến 1 = 1/3.\nBước 3: Lỗi thường gặp: kết quả 2/3 là lấy đạo hàm (2u) thay vì nguyên hàm; kết quả 1/2 là coi nguyên hàm của u² là u²/2; kết quả 1/4 là dùng u⁴/4.\nMẹo: nguyên hàm của uⁿ là uⁿ⁺¹/(n + 1); với n = 2 thì phải chia cho 3."
+    "explanation": "Bước 1: Kiến thức nền: dạng ∫ uⁿ·u' dx thì đặt u = hàm bên trong. Ở đây u = sin x ⇒ du = cos x dx.\nBước 2: Đổi cận: x = 0 ⇒ u = 0; x = π/2 ⇒ u = 1. Khi đó I = ∫[0→1] u² du = [u³/3] từ 0 đến 1 = 1/3.\nBước 3: Lỗi thường gặp: kết quả 2/3 là lấy đạo hàm (2u) thay vì nguyên hàm; kết quả 1/2 là coi nguyên hàm của u² là u²/2; kết quả 1/4 là dùng u⁴/4.\nMẹo: nguyên hàm của uⁿ là uⁿ⁺¹/(n + 1); với n = 2 thì phải chia cho 3.\nKiểm tra: nguyên hàm trực tiếp là sin³x/3 vì (sin³x/3)' = sin²x·cos x; thay cận được sin³(π/2)/3 - sin³(0)/3 = 1/3 - 0 = 1/3."
   },
   {
     "id": "M12_20_03",
@@ -3959,7 +3959,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Đặt u = ln(x), dv = dx.",
-    "explanation": "Bước 1: Kiến thức nền: với hàm ln x, ta dùng tích phân từng phần và đặt u = ln x (đạo hàm 1/x đơn giản), dv = dx.\nBước 2: du = dx/x, v = x. I = [x·ln x] từ 1 đến e - ∫[1→e] 1 dx = (e·1 - 1·0) - (e - 1) = e - e + 1 = 1.\nBước 3: Lỗi thường gặp: kết quả e - 1 là chỉ tính ∫dx mà quên số hạng [x·ln x]; kết quả e là bỏ phần trừ ∫dx.\nMẹo: nên nhớ nguyên hàm của ln x là x·ln x - x + C. Thay cận: (e - e) - (0 - 1) = 1."
+    "explanation": "Bước 1: Kiến thức nền: với hàm ln x, ta dùng tích phân từng phần và đặt u = ln x (đạo hàm 1/x đơn giản), dv = dx.\nBước 2: du = dx/x, v = x. I = [x·ln x] từ 1 đến e - ∫[1→e] 1 dx = (e·1 - 1·0) - (e - 1) = e - e + 1 = 1.\nBước 3: Lỗi thường gặp: kết quả e - 1 là chỉ tính ∫dx mà quên số hạng [x·ln x]; kết quả e là bỏ phần trừ ∫dx.\nMẹo: nên nhớ nguyên hàm của ln x là x·ln x - x + C. Thay cận: (e - e) - (0 - 1) = 1.\nKiểm tra: F(x) = x·ln x - x có F'(x) = ln x + 1 - 1 = ln x. Ước lượng: trên [1; e] có 0 ≤ ln x ≤ 1 và độ dài đoạn e - 1 ≈ 1,72 nên I < 1,72; giá trị 1 hợp lý."
   },
   {
     "id": "M12_20_05",
@@ -3978,7 +3978,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Đặt u = √(x² + 1) ⇒ u du = x dx.",
-    "explanation": "Bước 1: Kiến thức nền: dạng ∫ x dx/√(x² + k) thì đặt u = √(x² + 1) ⇒ u² = x² + 1 ⇒ u du = x dx.\nBước 2: Cận: x = 0 ⇒ u = 1; x = √3 ⇒ u = 2. I = ∫[1→2] (u du)/u = ∫[1→2] du = 2 - 1 = 1.\nCách khác: (√(x² + 1))' = x/√(x² + 1) nên nguyên hàm chính là √(x² + 1), do đó I = √4 - √1 = 1.\nBước 3: Lỗi thường gặp: kết quả 2 là chỉ lấy giá trị tại cận trên mà quên trừ giá trị tại cận dưới; kết quả √3 - 1 là lấy hiệu hai cận của x mà không tính tích phân."
+    "explanation": "Bước 1: Kiến thức nền: dạng ∫ x dx/√(x² + k) thì đặt u = √(x² + 1) ⇒ u² = x² + 1 ⇒ u du = x dx.\nBước 2: Cận: x = 0 ⇒ u = 1; x = √3 ⇒ u = 2. I = ∫[1→2] (u du)/u = ∫[1→2] du = 2 - 1 = 1.\nCách khác: (√(x² + 1))' = x/√(x² + 1) nên nguyên hàm chính là √(x² + 1), do đó I = √4 - √1 = 1.\nBước 3: Lỗi thường gặp: kết quả 2 là chỉ lấy giá trị tại cận trên mà quên trừ giá trị tại cận dưới; kết quả √3 - 1 là lấy hiệu hai cận của x mà không tính tích phân.\nKiểm tra: x/√(x² + 1) ≥ 0 trên [0; √3] và lớn nhất tại x = √3 là √3/2 ≈ 0,87 nên I < 0,87·√3 ≈ 1,5; giá trị 1 thỏa."
   },
   {
     "id": "M12_20_06",
@@ -4035,7 +4035,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Đặt u = ln(x) ⇒ du = (1/x)dx.",
-    "explanation": "Bước 1: Kiến thức nền: biểu thức chứa ln x đi kèm 1/x gợi ý đặt u = ln x vì (ln x)' = 1/x, tức du = dx/x.\nBước 2: Cận: x = 1 ⇒ u = 0; x = e ⇒ u = 1. I = ∫[0→1] u du = [u²/2] từ 0 đến 1 = 1/2. Phân số 1/2 đã tối giản nên a = 1, b = 2.\nBước 3: Vậy a + b = 3.\nLỗi thường gặp: nếu tính nhầm tích phân bằng 1/3 sẽ ra 4, bằng 2/3 sẽ ra 5, bằng 1 sẽ ra 2.\nMẹo: nhớ ∫u du = u²/2 và luôn rút gọn phân số trước khi cộng a + b."
+    "explanation": "Bước 1: Kiến thức nền: biểu thức chứa ln x đi kèm 1/x gợi ý đặt u = ln x vì (ln x)' = 1/x, tức du = dx/x.\nBước 2: Cận: x = 1 ⇒ u = 0; x = e ⇒ u = 1. I = ∫[0→1] u du = [u²/2] từ 0 đến 1 = 1/2. Phân số 1/2 đã tối giản nên a = 1, b = 2.\nBước 3: Vậy a + b = 3.\nLỗi thường gặp: nếu tính nhầm tích phân bằng 1/3 sẽ ra 4, bằng 2/3 sẽ ra 5, bằng 1 sẽ ra 2.\nMẹo: nhớ ∫u du = u²/2 và luôn rút gọn phân số trước khi cộng a + b.\nKiểm tra: trên [1; e] có 0 ≤ ln x/x ≤ 1/e ≈ 0,37 và độ dài đoạn e - 1 ≈ 1,72 nên I ≤ 0,63; giá trị 1/2 thỏa. Nguyên hàm trực tiếp là (ln x)²/2, thay cận được 1/2 - 0."
   },
   {
     "id": "M12_20_09",
@@ -4054,7 +4054,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Đặt t = 3x² ⇒ dt = 6x dx.",
-    "explanation": "Bước 1: Kiến thức nền: với tích phân ∫ f(g(x))·g'(x)dx ta đặt t = g(x). Ở đây g(x) = 3x² có g'(x) = 6x nên x dx = dt/6.\nBước 2: Đổi cận: x = 0 ⇒ t = 0; x = 1 ⇒ t = 3. Khi đó I = (1/6)·∫[0→3] f(t)dt = 8/6 = 4/3.\nBước 3: Lỗi thường gặp: kết quả 8/3 là dùng hệ số 1/3 (đạo hàm sai); kết quả 4 là dùng 1/2 (nhầm với đạo hàm của x²); kết quả 16/3 là nhân nhầm với 2/3.\nMẹo: luôn tính đúng dt = (hệ số đạo hàm)·x dx rồi mới quy đổi."
+    "explanation": "Bước 1: Kiến thức nền: với tích phân ∫ f(g(x))·g'(x)dx ta đặt t = g(x). Ở đây g(x) = 3x² có g'(x) = 6x nên x dx = dt/6.\nBước 2: Đổi cận: x = 0 ⇒ t = 0; x = 1 ⇒ t = 3. Khi đó I = (1/6)·∫[0→3] f(t)dt = 8/6 = 4/3.\nBước 3: Lỗi thường gặp: kết quả 8/3 là dùng hệ số 1/3 (đạo hàm sai); kết quả 4 là dùng 1/2 (nhầm với đạo hàm của x²); kết quả 16/3 là nhân nhầm với 2/3.\nMẹo: luôn tính đúng dt = (hệ số đạo hàm)·x dx rồi mới quy đổi.\nKiểm tra: chọn f(t) = 8/3 (hằng số, ∫[0→3] f = 8); khi đó I = ∫[0→1] x·(8/3)dx = (8/3)·(1/2) = 4/3, khớp."
   },
   {
     "id": "M12_20_10",
@@ -4073,7 +4073,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng tích phân từng phần cho ∫[0→1] x·f'(x)dx với u = x, dv = f'(x)dx.",
-    "explanation": "Bước 1: Kiến thức nền: ∫[a→b] u dv = [uv] từ a đến b - ∫[a→b] v du. Chọn u = x, dv = f'(x)dx ⇒ du = dx, v = f(x).\nBước 2: 5 = ∫[0→1] x·f'(x)dx = [x·f(x)] từ 0 đến 1 - ∫[0→1] f(x)dx = (1·f(1) - 0·f(0)) - ∫[0→1] f(x)dx = 8 - ∫[0→1] f(x)dx.\nBước 3: Suy ra ∫[0→1] f(x)dx = 8 - 5 = 3.\nLỗi thường gặp: kết quả 13 là cộng nhầm 8 + 5; kết quả -3 là đảo dấu; kết quả 5 là coi hai tích phân bằng nhau. Số hạng 0·f(0) bằng 0 nên chỉ còn f(1)."
+    "explanation": "Bước 1: Kiến thức nền: ∫[a→b] u dv = [uv] từ a đến b - ∫[a→b] v du. Chọn u = x, dv = f'(x)dx ⇒ du = dx, v = f(x).\nBước 2: 5 = ∫[0→1] x·f'(x)dx = [x·f(x)] từ 0 đến 1 - ∫[0→1] f(x)dx = (1·f(1) - 0·f(0)) - ∫[0→1] f(x)dx = 8 - ∫[0→1] f(x)dx.\nBước 3: Suy ra ∫[0→1] f(x)dx = 8 - 5 = 3.\nLỗi thường gặp: kết quả 13 là cộng nhầm 8 + 5; kết quả -3 là đảo dấu; kết quả 5 là coi hai tích phân bằng nhau. Số hạng 0·f(0) bằng 0 nên chỉ còn f(1).\nKiểm tra bằng ví dụ: f(x) = 10x - 2 có f(1) = 8, ∫[0→1] x·10 dx = 5 đúng giả thiết; còn ∫[0→1] (10x - 2)dx = 5 - 2 = 3, khớp."
   },
   {
     "id": "M12_21_01",
@@ -4111,7 +4111,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "Vì x² ≥ 0 nên S = ∫[0→3] x² dx.",
-    "explanation": "Bước 1: Kiến thức nền: S = ∫[a→b] |f(x)|dx; khi f(x) ≥ 0 trên đoạn đang xét thì bỏ được dấu giá trị tuyệt đối.\nBước 2: Vì x² ≥ 0 nên S = ∫[0→3] x² dx = [x³/3] từ 0 đến 3 = 27/3 - 0 = 9.\nBước 3: Lỗi thường gặp: kết quả 9/2 là lấy nguyên hàm của x² là x²/2 (nhầm với nguyên hàm của x); kết quả 27 là quên chia 3 (dùng x³).\nMẹo: ∫xⁿ dx = xⁿ⁺¹/(n + 1); với n = 2 phải chia cho 3."
+    "explanation": "Bước 1: Kiến thức nền: S = ∫[a→b] |f(x)|dx; khi f(x) ≥ 0 trên đoạn đang xét thì bỏ được dấu giá trị tuyệt đối.\nBước 2: Vì x² ≥ 0 nên S = ∫[0→3] x² dx = [x³/3] từ 0 đến 3 = 27/3 - 0 = 9.\nBước 3: Lỗi thường gặp: kết quả 9/2 là lấy nguyên hàm của x² là x²/2 (nhầm với nguyên hàm của x); kết quả 27 là quên chia 3 (dùng x³).\nMẹo: ∫xⁿ dx = xⁿ⁺¹/(n + 1); với n = 2 phải chia cho 3.\nKiểm tra bằng ước lượng: parabol lồi nằm dưới dây cung nên S < diện tích tam giác 3·9/2 = 13,5; ngoài ra S bằng một phần ba hình chữ nhật 3 × 9 = 27, tức 9."
   },
   {
     "id": "M12_21_03",
@@ -4206,7 +4206,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Giải x² - 2x = x ⇔ x = 0 hoặc x = 3.",
-    "explanation": "Bước 1: Kiến thức nền: S = ∫[a→b] |f(x) - g(x)|dx giữa hai nghiệm liên tiếp của f(x) = g(x).\nBước 2: x² - 2x = x ⇔ x² - 3x = 0 ⇔ x = 0 hoặc x = 3. Trên [0; 3], đường thẳng y = x nằm trên parabol vì x - (x² - 2x) = 3x - x² ≥ 0. Do đó S = ∫[0→3] (3x - x²)dx = [3x²/2 - x³/3] từ 0 đến 3 = 27/2 - 9 = 9/2.\nBước 3: Lỗi thường gặp: kết quả 27/2 là quên trừ phần x³/3 (chỉ tính ∫3x dx); kết quả 9 là nhân đôi.\nMẹo nhanh: |a|(x₂ - x₁)³/6 = 27/6 = 9/2."
+    "explanation": "Bước 1: Kiến thức nền: S = ∫[a→b] |f(x) - g(x)|dx giữa hai nghiệm liên tiếp của f(x) = g(x).\nBước 2: x² - 2x = x ⇔ x² - 3x = 0 ⇔ x = 0 hoặc x = 3. Trên [0; 3], đường thẳng y = x nằm trên parabol vì x - (x² - 2x) = 3x - x² ≥ 0. Do đó S = ∫[0→3] (3x - x²)dx = [3x²/2 - x³/3] từ 0 đến 3 = 27/2 - 9 = 9/2.\nBước 3: Lỗi thường gặp: kết quả 27/2 là quên trừ phần x³/3 (chỉ tính ∫3x dx); kết quả 9 là nhân đôi.\nMẹo nhanh: |a|(x₂ - x₁)³/6 = 27/6 = 9/2.\nKiểm tra: hiệu 3x - x² có giá trị lớn nhất 9/4 tại x = 3/2; diện tích viên phân parabol bằng 2/3 · đáy · cao = (2/3)·3·(9/4) = 9/2, khớp."
   },
   {
     "id": "M12_21_08",
@@ -4244,7 +4244,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "S = ∫[1→e²] (1/x)dx.",
-    "explanation": "Bước 1: Kiến thức nền: ∫(1/x)dx = ln|x| + C và ln(eᵏ) = k. Trên [1; e²] có 1/x > 0 nên S = ∫[1→e²] (1/x)dx.\nBước 2: S = [ln x] từ 1 đến e² = ln(e²) - ln(1) = 2 - 0 = 2.\nBước 3: Lỗi thường gặp: kết quả ln 2 là nhầm ln(e²) thành ln 2; kết quả e² - 1 là coi nguyên hàm của 1/x là x; kết quả 1 là nhầm ln(e²) = 1.\nMẹo: ln(eᵏ) = k, nên ln(e²) = 2. Đồ thị 1/x giảm dần nhưng vẫn dương nên diện tích dương."
+    "explanation": "Bước 1: Kiến thức nền: ∫(1/x)dx = ln|x| + C và ln(eᵏ) = k. Trên [1; e²] có 1/x > 0 nên S = ∫[1→e²] (1/x)dx.\nBước 2: S = [ln x] từ 1 đến e² = ln(e²) - ln(1) = 2 - 0 = 2.\nBước 3: Lỗi thường gặp: kết quả ln 2 là nhầm ln(e²) thành ln 2; kết quả e² - 1 là coi nguyên hàm của 1/x là x; kết quả 1 là nhầm ln(e²) = 1.\nMẹo: ln(eᵏ) = k, nên ln(e²) = 2. Đồ thị 1/x giảm dần nhưng vẫn dương nên diện tích dương.\nKiểm tra: ln(e²) = 2·ln e = 2. Ước lượng: 1/x giảm từ 1 xuống 1/e² ≈ 0,135 trên đoạn dài e² - 1 ≈ 6,39 nên S nằm giữa 0,86 và 6,39; giá trị 2 hợp lý."
   },
   {
     "id": "M12_21_10",
@@ -4301,7 +4301,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "V = π ∫[0→2] x² dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = x, a = 0, b = 2.\nBước 2: V = π∫[0→2] x² dx = π·[x³/3] từ 0 đến 2 = π·(8/3 - 0) = 8π/3.\nBước 3: Kiểm tra bằng hình học: khối tạo thành là hình nón có bán kính đáy r = 2 và chiều cao h = 2, nên V = (1/3)πr²h = (1/3)π·4·2 = 8π/3, khớp.\nLỗi thường gặp: kết quả 8/3 thiếu thừa số π; kết quả 4π/3 hay 4π có được khi dùng sai bán kính hoặc sai nguyên hàm của x²."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = x, a = 0, b = 2.\nBước 2: V = π∫[0→2] x² dx = π·[x³/3] từ 0 đến 2 = π·(8/3 - 0) = 8π/3.\nBước 3: Kiểm tra bằng hình học: khối tạo thành là hình nón có bán kính đáy r = 2 và chiều cao h = 2, nên V = (1/3)πr²h = (1/3)π·4·2 = 8π/3, khớp.\nLỗi thường gặp: kết quả 8/3 thiếu thừa số π; kết quả 4π/3 hay 4π có được khi dùng sai bán kính hoặc sai nguyên hàm của x².\nVì sao dùng công thức này: lát cắt vuông góc với Ox tại hoành độ x là hình tròn bán kính f(x), diện tích πf²(x); cộng các lát từ a đến b chính là tích phân."
   },
   {
     "id": "M12_22_03",
@@ -4320,7 +4320,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "V = π ∫[1→4] (√x)² dx = π ∫[1→4] x dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx. Với f(x) = √x thì f²(x) = x (x ≥ 0), căn thức biến mất.\nBước 2: V = π∫[1→4] x dx = π·[x²/2] từ 1 đến 4 = π(16/2 - 1/2) = π(8 - 1/2) = 15π/2.\nBước 3: Lỗi thường gặp: kết quả 8π là quên trừ giá trị tại cận dưới (chỉ lấy 4²/2 = 8); kết quả 15/2 thiếu thừa số π; nếu quên bình phương và tích phân √x sẽ ra kết quả sai hoàn toàn.\nMẹo: bình phương căn thức làm mất căn: (√x)² = x."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx. Với f(x) = √x thì f²(x) = x (x ≥ 0), căn thức biến mất.\nBước 2: V = π∫[1→4] x dx = π·[x²/2] từ 1 đến 4 = π(16/2 - 1/2) = π(8 - 1/2) = 15π/2.\nBước 3: Lỗi thường gặp: kết quả 8π là quên trừ giá trị tại cận dưới (chỉ lấy 4²/2 = 8); kết quả 15/2 thiếu thừa số π; nếu quên bình phương và tích phân √x sẽ ra kết quả sai hoàn toàn.\nMẹo: bình phương căn thức làm mất căn: (√x)² = x.\nKiểm tra: ∫[1→4] x dx = 15/2 = 7,5 chính là diện tích hình thang dưới y = x (đáy 1 và 4, cao 3: (1 + 4)/2·3 = 7,5); nhân với π được 15π/2."
   },
   {
     "id": "M12_22_04",
@@ -4339,7 +4339,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "V = π ∫[0→1] e^(2x) dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx và (e^x)² = e^(2x).\nBước 2: V = π∫[0→1] e^(2x) dx = π·[e^(2x)/2] từ 0 đến 1 = π·(e² - e⁰)/2 = π(e² - 1)/2.\nBước 3: Lỗi thường gặp: kết quả π(e² - 1) là quên hệ số 1/2 khi lấy nguyên hàm e^(2x); kết quả πe²/2 là quên trừ e⁰ = 1; kết quả π(e - 1) là quên bình phương (dùng e^x thay vì e^(2x)).\nMẹo: ∫e^(ax)dx = e^(ax)/a nên với a = 2 phải chia cho 2."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx và (e^x)² = e^(2x).\nBước 2: V = π∫[0→1] e^(2x) dx = π·[e^(2x)/2] từ 0 đến 1 = π·(e² - e⁰)/2 = π(e² - 1)/2.\nBước 3: Lỗi thường gặp: kết quả π(e² - 1) là quên hệ số 1/2 khi lấy nguyên hàm e^(2x); kết quả πe²/2 là quên trừ e⁰ = 1; kết quả π(e - 1) là quên bình phương (dùng e^x thay vì e^(2x)).\nMẹo: ∫e^(ax)dx = e^(ax)/a nên với a = 2 phải chia cho 2.\nKiểm tra: e² ≈ 7,389 nên π(e² - 1)/2 ≈ 10,0; vì e^x nằm giữa 1 và e trên [0; 1], thể tích phải nằm giữa π ≈ 3,14 và πe² ≈ 23,2, giá trị 10,0 thỏa."
   },
   {
     "id": "M12_22_05",
@@ -4358,7 +4358,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Cận là x = -2 đến x = 2, hoặc dùng công thức thể tích mặt cầu bán kính R = 2.",
-    "explanation": "Bước 1: Kiến thức nền: y = √(4 - x²) là nửa đường tròn x² + y² = 4 (y ≥ 0) bán kính 2; quay quanh Ox cho khối cầu bán kính 2. Giao điểm với Ox: x = ±2.\nBước 2: V = π∫[-2→2] (4 - x²)dx = 2π·[4x - x³/3] từ 0 đến 2 = 2π(8 - 8/3) = 32π/3.\nBước 3: Kiểm tra: V = (4/3)πR³ = (4/3)π·8 = 32π/3, khớp.\nLỗi thường gặp: kết quả 16π/3 là quên nhân 2 (chỉ tính bán cầu [0; 2]); các kết quả 64π/3 và 8π/3 do dùng R² hoặc R thay cho R³ trong công thức (4/3)πR³."
+    "explanation": "Bước 1: Kiến thức nền: y = √(4 - x²) là nửa đường tròn x² + y² = 4 (y ≥ 0) bán kính 2; quay quanh Ox cho khối cầu bán kính 2. Giao điểm với Ox: x = ±2.\nBước 2: V = π∫[-2→2] (4 - x²)dx = 2π·[4x - x³/3] từ 0 đến 2 = 2π(8 - 8/3) = 32π/3.\nBước 3: Kiểm tra: V = (4/3)πR³ = (4/3)π·8 = 32π/3, khớp.\nLỗi thường gặp: kết quả 16π/3 là quên nhân 2 (chỉ tính bán cầu [0; 2]); các kết quả 64π/3 và 8π/3 do dùng R² hoặc R thay cho R³ trong công thức (4/3)πR³.\nKiểm tra: quay nửa đường tròn bán kính 2 tạo cả khối cầu (không phải nửa khối cầu) nên cận chạy từ -2 đến 2 và V = 32π/3 ≈ 33,5, đúng bằng (4/3)πR³."
   },
   {
     "id": "M12_22_06",
@@ -4377,7 +4377,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "V = π ∫[1→2] (1/x²) dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = 1/x nên f²(x) = 1/x² = x⁻².\nBước 2: Nguyên hàm của 1/x² là -1/x, nên V = π·[-1/x] từ 1 đến 2 = π(-1/2 - (-1)) = π(1 - 1/2) = π/2.\nBước 3: Lỗi thường gặp: kết quả π ln 2 là dùng nguyên hàm của 1/x thay vì 1/x² (quên bình phương); kết quả π là chỉ lấy giá trị -1/x tại cận dưới.\nMẹo: nguyên hàm của x⁻² là -x⁻¹ (dấu trừ); thay cận cần đúng thứ tự cận trên trừ cận dưới."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = 1/x nên f²(x) = 1/x² = x⁻².\nBước 2: Nguyên hàm của 1/x² là -1/x, nên V = π·[-1/x] từ 1 đến 2 = π(-1/2 - (-1)) = π(1 - 1/2) = π/2.\nBước 3: Lỗi thường gặp: kết quả π ln 2 là dùng nguyên hàm của 1/x thay vì 1/x² (quên bình phương); kết quả π là chỉ lấy giá trị -1/x tại cận dưới.\nMẹo: nguyên hàm của x⁻² là -x⁻¹ (dấu trừ); thay cận cần đúng thứ tự cận trên trừ cận dưới.\nKiểm tra: 1/x² dương và giảm từ 1 xuống 1/4 trên [1; 2] nên ∫[1→2] dx/x² nằm giữa 1/4 và 1; giá trị 1/2 thỏa, vậy V = π/2 ≈ 1,57."
   },
   {
     "id": "M12_22_07",
@@ -4396,7 +4396,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "V = π ∫[0→π] sin(x) dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx. Với f(x) = √(sin x) (sin x ≥ 0 trên [0; π]) thì f²(x) = sin x.\nBước 2: V = π∫[0→π] sin x dx = π·[-cos x] từ 0 đến π = π(-cos π + cos 0) = π(1 + 1) = 2π.\nBước 3: Lỗi thường gặp: kết quả π là chỉ tính một nửa (đoạn [0; π/2]); kết quả 4π là nhân đôi nhầm; kết quả π² là nhầm π·π.\nMẹo: ∫[0→π] sin x dx = 2 là diện tích một bụng sin; nhân thêm π được 2π."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx. Với f(x) = √(sin x) (sin x ≥ 0 trên [0; π]) thì f²(x) = sin x.\nBước 2: V = π∫[0→π] sin x dx = π·[-cos x] từ 0 đến π = π(-cos π + cos 0) = π(1 + 1) = 2π.\nBước 3: Lỗi thường gặp: kết quả π là chỉ tính một nửa (đoạn [0; π/2]); kết quả 4π là nhân đôi nhầm; kết quả π² là nhầm π·π.\nMẹo: ∫[0→π] sin x dx = 2 là diện tích một bụng sin; nhân thêm π được 2π.\nĐiều kiện cần chú ý: y = √(sin x) xác định vì sin x ≥ 0 trên [0; π]; khi bình phương căn biến mất. Kiểm tra: ∫[0→π] sin x dx = 2 > 0 nên V = 2π > 0."
   },
   {
     "id": "M12_22_08",
@@ -4491,7 +4491,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "P(A|B) = P(AB) / P(B).",
-    "explanation": "Bước 1: Kiến thức nền: P(A|B) = P(AB)/P(B), với P(B) > 0.\nBước 2: Thay P(AB) = 0.24 và P(B) = 0.6: P(A|B) = 0.24/0.6 = 0.4.\nBước 3: Lỗi thường gặp: kết quả 0.144 là nhân 0.24·0.6 thay vì chia; kết quả 0.36 là lấy hiệu 0.6 - 0.24; kết quả 0.6 chỉ là P(B).\nMẹo: kết quả là một xác suất nên phải nằm trong [0; 1]; ngoài ra P(A|B) luôn lớn hơn hoặc bằng P(AB) vì ta chia cho số không vượt quá 1."
+    "explanation": "Bước 1: Kiến thức nền: P(A|B) = P(AB)/P(B), với P(B) > 0.\nBước 2: Thay P(AB) = 0.24 và P(B) = 0.6: P(A|B) = 0.24/0.6 = 0.4.\nBước 3: Lỗi thường gặp: kết quả 0.144 là nhân 0.24·0.6 thay vì chia; kết quả 0.36 là lấy hiệu 0.6 - 0.24; kết quả 0.6 chỉ là P(B).\nMẹo: kết quả là một xác suất nên phải nằm trong [0; 1]; ngoài ra P(A|B) luôn lớn hơn hoặc bằng P(AB) vì ta chia cho số không vượt quá 1.\nKiểm tra ngược: P(A|B)·P(B) = 0.4·0.6 = 0.24 = P(AB), đúng với dữ kiện của đề."
   },
   {
     "id": "M12_23_03",
@@ -4567,7 +4567,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng công thức nhân xác suất: P(A₁A₂) = P(A₁) · P(A₂|A₁).",
-    "explanation": "Bước 1: Kiến thức nền: công thức nhân P(A₁A₂) = P(A₁)·P(A₂|A₁). Rút không hoàn lại nên thành phần hộp thay đổi sau lần rút đầu.\nBước 2: P(A₁) = 6/10. Sau khi rút một bi đỏ còn 9 bi, trong đó 5 bi đỏ nên P(A₂|A₁) = 5/9. Vậy P = (6/10)·(5/9) = 30/90 = 1/3.\nBước 3: Lỗi thường gặp: kết quả 9/25 = (3/5)·(3/5) là coi như rút có hoàn lại (hai lần độc lập); kết quả 3/5 chỉ là P(A₁).\nKiểm tra bằng tổ hợp: C(6,2)/C(10,2) = 15/45 = 1/3, khớp."
+    "explanation": "Bước 1: Kiến thức nền: công thức nhân P(A₁A₂) = P(A₁)·P(A₂|A₁). Rút không hoàn lại nên thành phần hộp thay đổi sau lần rút đầu.\nBước 2: P(A₁) = 6/10. Sau khi rút một bi đỏ còn 9 bi, trong đó 5 bi đỏ nên P(A₂|A₁) = 5/9. Vậy P = (6/10)·(5/9) = 30/90 = 1/3.\nBước 3: Lỗi thường gặp: kết quả 9/25 = (3/5)·(3/5) là coi như rút có hoàn lại (hai lần độc lập); kết quả 3/5 chỉ là P(A₁).\nKiểm tra bằng tổ hợp: C(6,2)/C(10,2) = 15/45 = 1/3, khớp.\nGhi nhớ: mẫu số giảm theo cả hai lần rút (10 rồi 9); nếu rút có hoàn lại thì xác suất mỗi lần đều là 6/10 và kết quả là 9/25."
   },
   {
     "id": "M12_23_07",
@@ -4586,7 +4586,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Tính P(AB) = P(A) + P(B) - P(A ∪ B) trước.",
-    "explanation": "Bước 1: Kiến thức nền: công thức cộng P(A ∪ B) = P(A) + P(B) - P(AB), suy ra P(AB) = 0.4 + 0.5 - 0.7 = 0.2.\nBước 2: Áp dụng công thức xác suất có điều kiện: P(A|B) = P(AB)/P(B) = 0.2/0.5 = 0.4.\nBước 3: Lỗi thường gặp: kết quả 0.2 là dừng lại ở P(AB) mà quên chia cho P(B); kết quả 0.5 chỉ là P(B); kết quả 0.6 là P(A') = 1 - 0.4.\nNhận xét: P(A|B) = 0.4 = P(A) và P(A)·P(B) = 0.2 = P(AB), nên A và B còn là hai biến cố độc lập."
+    "explanation": "Bước 1: Kiến thức nền: công thức cộng P(A ∪ B) = P(A) + P(B) - P(AB), suy ra P(AB) = 0.4 + 0.5 - 0.7 = 0.2.\nBước 2: Áp dụng công thức xác suất có điều kiện: P(A|B) = P(AB)/P(B) = 0.2/0.5 = 0.4.\nBước 3: Lỗi thường gặp: kết quả 0.2 là dừng lại ở P(AB) mà quên chia cho P(B); kết quả 0.5 chỉ là P(B); kết quả 0.6 là P(A') = 1 - 0.4.\nNhận xét: P(A|B) = 0.4 = P(A) và P(A)·P(B) = 0.2 = P(AB), nên A và B còn là hai biến cố độc lập.\nKiểm tra ngược: P(A|B)·P(B) = 0.4·0.5 = 0.2 = P(AB), khớp với kết quả ở bước 1."
   },
   {
     "id": "M12_23_08",
@@ -4643,7 +4643,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Lần 1 lấy được bi đen, lần 2 lấy được bi trắng.",
-    "explanation": "Bước 1: Kiến thức nền: phải lấy đúng 2 lần nghĩa là lần 1 ra bi đen (chưa dừng) và lần 2 ra bi trắng (dừng). Dùng công thức nhân P(Đ₁T₂) = P(Đ₁)·P(T₂|Đ₁).\nBước 2: P(Đ₁) = 3/8. Sau khi bỏ đi một bi đen còn 7 bi, trong đó 5 bi trắng nên P(T₂|Đ₁) = 5/7. Vậy P = (3/8)·(5/7) = 15/56.\nBước 3: Lỗi thường gặp: kết quả 15/64 = (3/8)·(5/8) là coi như có hoàn lại; kết quả 3/8 chỉ tính lần lấy đầu.\nMẹo: không hoàn lại thì mẫu số của lần sau giảm xuống 7."
+    "explanation": "Bước 1: Kiến thức nền: phải lấy đúng 2 lần nghĩa là lần 1 ra bi đen (chưa dừng) và lần 2 ra bi trắng (dừng). Dùng công thức nhân P(Đ₁T₂) = P(Đ₁)·P(T₂|Đ₁).\nBước 2: P(Đ₁) = 3/8. Sau khi bỏ đi một bi đen còn 7 bi, trong đó 5 bi trắng nên P(T₂|Đ₁) = 5/7. Vậy P = (3/8)·(5/7) = 15/56.\nBước 3: Lỗi thường gặp: kết quả 15/64 = (3/8)·(5/8) là coi như có hoàn lại; kết quả 3/8 chỉ tính lần lấy đầu.\nMẹo: không hoàn lại thì mẫu số của lần sau giảm xuống 7.\nKiểm tra: xác suất dừng ở lần 1 là 5/8 = 35/56, ở lần 2 là 15/56, ở lần 3 là (3/8)(2/7)(5/6) = 5/56 và ở lần 4 là 1/56; tổng 35 + 15 + 5 + 1 = 56 nên bằng 1."
   },
   {
     "id": "M12_24_01",
@@ -4681,7 +4681,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "P(B') = 1 - 0.4 = 0.6. Áp dụng công thức xác suất toàn phần.",
-    "explanation": "Bước 1: Kiến thức nền: P(A) = P(B)·P(A|B) + P(B')·P(A|B'), với P(B') = 1 - P(B) = 0.6.\nBước 2: P(A) = 0.4·0.5 + 0.6·0.2 = 0.20 + 0.12 = 0.32.\nBước 3: Lỗi thường gặp: kết quả 0.7 là cộng thẳng 0.5 + 0.2; kết quả 0.2 là bỏ qua nhánh B; kết quả 0.38 là đổi nhầm trọng số (0.4·0.2 + 0.6·0.5).\nMẹo kiểm tra: P(A) là trung bình có trọng số của 0.5 và 0.2 nên phải nằm giữa hai số này; 0.32 thỏa điều kiện và gần 0.2 hơn vì B' có trọng số lớn hơn."
+    "explanation": "Bước 1: Kiến thức nền: P(A) = P(B)·P(A|B) + P(B')·P(A|B'), với P(B') = 1 - P(B) = 0.6.\nBước 2: P(A) = 0.4·0.5 + 0.6·0.2 = 0.20 + 0.12 = 0.32.\nBước 3: Lỗi thường gặp: kết quả 0.7 là cộng thẳng 0.5 + 0.2; kết quả 0.2 là bỏ qua nhánh B; kết quả 0.38 là đổi nhầm trọng số (0.4·0.2 + 0.6·0.5).\nMẹo kiểm tra: P(A) là trung bình có trọng số của 0.5 và 0.2 nên phải nằm giữa hai số này; 0.32 thỏa điều kiện và gần 0.2 hơn vì B' có trọng số lớn hơn.\nKiểm tra: P(A) = 0.32 nằm giữa 0.2 và 0.5 (đúng với trung bình có trọng số); đổi chỗ trọng số sẽ cho 0.38, nên phải ghép đúng P(B) với P(A|B)."
   },
   {
     "id": "M12_24_03",
@@ -4890,7 +4890,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Giá trị đại diện bằng trung bình cộng hai đầu mút.",
-    "explanation": "Bước 1: Kiến thức nền: khi ghép nhóm, ta không biết giá trị cụ thể từng số liệu nên lấy điểm giữa của nhóm làm đại diện: cᵢ = (aᵢ + aᵢ₊₁)/2.\nBước 2: Với nhóm [20; 30): c = (20 + 30)/2 = 25.\nBước 3: Lỗi thường gặp: giá trị 20 và 30 chỉ là các đầu mút của nhóm; giá trị 10 là độ dài nhóm (30 - 20).\nMẹo: giá trị đại diện luôn nằm chính giữa nhóm và được dùng để tính số trung bình, phương sai, độ lệch chuẩn của mẫu ghép nhóm."
+    "explanation": "Bước 1: Kiến thức nền: khi ghép nhóm, ta không biết giá trị cụ thể từng số liệu nên lấy điểm giữa của nhóm làm đại diện: cᵢ = (aᵢ + aᵢ₊₁)/2.\nBước 2: Với nhóm [20; 30): c = (20 + 30)/2 = 25.\nBước 3: Lỗi thường gặp: giá trị 20 và 30 chỉ là các đầu mút của nhóm; giá trị 10 là độ dài nhóm (30 - 20).\nMẹo: giá trị đại diện luôn nằm chính giữa nhóm và được dùng để tính số trung bình, phương sai, độ lệch chuẩn của mẫu ghép nhóm.\nKiểm tra: giá trị đại diện 25 thuộc [20; 30) và cách đều hai đầu mút (25 - 20 = 30 - 25 = 5)."
   },
   {
     "id": "M12_25_04",
@@ -5042,7 +5042,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Độ lệch chuẩn là căn bậc hai số học của phương sai.",
-    "explanation": "Bước 1: Kiến thức nền: phương sai s² = (1/n)·Σnᵢ(cᵢ - x̄)² là trung bình bình phương độ lệch so với số trung bình, nên có đơn vị là bình phương đơn vị của dữ liệu.\nBước 2: Để đưa về cùng đơn vị với dữ liệu, ta lấy căn bậc hai số học: s = √(s²).\nBước 3: Lỗi thường gặp: s²/n và 2s² không có ý nghĩa thống kê; (s²)² bình phương thêm một lần nữa, ngược với phép lấy căn.\nMẹo: độ lệch chuẩn ứng với phép căn, phương sai ứng với phép bình phương."
+    "explanation": "Bước 1: Kiến thức nền: phương sai s² = (1/n)·Σnᵢ(cᵢ - x̄)² là trung bình bình phương độ lệch so với số trung bình, nên có đơn vị là bình phương đơn vị của dữ liệu.\nBước 2: Để đưa về cùng đơn vị với dữ liệu, ta lấy căn bậc hai số học: s = √(s²).\nBước 3: Lỗi thường gặp: s²/n và 2s² không có ý nghĩa thống kê; (s²)² bình phương thêm một lần nữa, ngược với phép lấy căn.\nMẹo: độ lệch chuẩn ứng với phép căn, phương sai ứng với phép bình phương.\nVí dụ: nếu s² = 16 (cm²) thì s = 4 (cm); độ lệch chuẩn cùng đơn vị với dữ liệu, còn phương sai mang đơn vị bình phương."
   },
   {
     "id": "M12_26_02",
@@ -5061,7 +5061,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Giá trị đại diện lần lượt là 5 và 15.",
-    "explanation": "Bước 1: Kiến thức nền: x̄ = (n₁c₁ + n₂c₂)/n với cᵢ là giá trị đại diện (điểm giữa nhóm). Ở đây c₁ = 5, c₂ = 15 và n = 4 + 6 = 10.\nBước 2: x̄ = (4·5 + 6·15)/10 = (20 + 90)/10 = 11.\nBước 3: Lỗi thường gặp: kết quả 10 là trung bình cộng đơn giản (5 + 15)/2, bỏ qua trọng số tần số; các kết quả 10,5 và 12 là tính sai tử số.\nMẹo: nhóm có tần số lớn hơn (6 > 4) sẽ kéo số trung bình về phía nó, nên x̄ phải lớn hơn 10 và gần 15 hơn."
+    "explanation": "Bước 1: Kiến thức nền: x̄ = (n₁c₁ + n₂c₂)/n với cᵢ là giá trị đại diện (điểm giữa nhóm). Ở đây c₁ = 5, c₂ = 15 và n = 4 + 6 = 10.\nBước 2: x̄ = (4·5 + 6·15)/10 = (20 + 90)/10 = 11.\nBước 3: Lỗi thường gặp: kết quả 10 là trung bình cộng đơn giản (5 + 15)/2, bỏ qua trọng số tần số; các kết quả 10,5 và 12 là tính sai tử số.\nMẹo: nhóm có tần số lớn hơn (6 > 4) sẽ kéo số trung bình về phía nó, nên x̄ phải lớn hơn 10 và gần 15 hơn.\nKiểm tra: x̄ = 11 nằm trong [5; 15] và lệch về phía 15 vì nhóm sau chiếm 60% mẫu: 5 + 0,6·10 = 11."
   },
   {
     "id": "M12_26_03",
@@ -5099,7 +5099,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Độ lệch chuẩn s là căn bậc hai của phương sai, tính √12.25.",
-    "explanation": "Bước 1: Kiến thức nền: độ lệch chuẩn là căn bậc hai số học của phương sai: s = √(s²).\nBước 2: Thay s² = 12.25: s = √12.25 = 3.5 vì 3.5² = 12.25.\nBước 3: Lỗi thường gặp: kết quả 6.125 là chia phương sai cho 2 thay vì lấy căn; kết quả 4.5 và 2.5 là nhầm số (4.5² = 20.25 còn 2.5² = 6.25).\nMẹo: kiểm tra bằng cách bình phương ngược lại: số nào bình phương lên bằng 12.25 thì mới đúng."
+    "explanation": "Bước 1: Kiến thức nền: độ lệch chuẩn là căn bậc hai số học của phương sai: s = √(s²).\nBước 2: Thay s² = 12.25: s = √12.25 = 3.5 vì 3.5² = 12.25.\nBước 3: Lỗi thường gặp: kết quả 6.125 là chia phương sai cho 2 thay vì lấy căn; kết quả 4.5 và 2.5 là nhầm số (4.5² = 20.25 còn 2.5² = 6.25).\nMẹo: kiểm tra bằng cách bình phương ngược lại: số nào bình phương lên bằng 12.25 thì mới đúng.\nKiểm tra: 3.5·3.5 = 12.25 đúng. Lưu ý: độ lệch chuẩn luôn không âm và cùng đơn vị với số liệu; nếu s² = 12.25 (cm²) thì s = 3.5 (cm)."
   },
   {
     "id": "M12_26_05",
@@ -5137,7 +5137,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "s² = [2(3-5)² + 6(5-5)² + 2(7-5)²] / 10.",
-    "explanation": "Bước 1: Kiến thức nền: s² = Σnᵢ(cᵢ - x̄)²/n. Với x̄ = 5 ta có các bình phương độ lệch: (3 - 5)² = 4, (5 - 5)² = 0, (7 - 5)² = 4.\nBước 2: s² = (2·4 + 6·0 + 2·4)/10 = 16/10 = 1.6.\nBước 3: Lỗi thường gặp: chia cho 5 hoặc 8 thay vì cỡ mẫu n = 10 cho các kết quả 3.2 và 2.0; quên nhân tần số cho các độ lệch sẽ cho kết quả sai khác.\nMẹo: nhóm giữa trùng x̄ nên đóng góp bằng 0 vào phương sai; chỉ hai nhóm biên đóng góp."
+    "explanation": "Bước 1: Kiến thức nền: s² = Σnᵢ(cᵢ - x̄)²/n. Với x̄ = 5 ta có các bình phương độ lệch: (3 - 5)² = 4, (5 - 5)² = 0, (7 - 5)² = 4.\nBước 2: s² = (2·4 + 6·0 + 2·4)/10 = 16/10 = 1.6.\nBước 3: Lỗi thường gặp: chia cho 5 hoặc 8 thay vì cỡ mẫu n = 10 cho các kết quả 3.2 và 2.0; quên nhân tần số cho các độ lệch sẽ cho kết quả sai khác.\nMẹo: nhóm giữa trùng x̄ nên đóng góp bằng 0 vào phương sai; chỉ hai nhóm biên đóng góp.\nKiểm tra: phương sai 1.6 khá nhỏ vì đa số dữ liệu (6 trên 10) tập trung ở nhóm giữa trùng x̄; nếu dồn hết vào hai nhóm biên thì s² = 4."
   },
   {
     "id": "M12_26_07",
@@ -5232,7 +5232,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "∫cos(x)dx = sin(x) + C.",
-    "explanation": "Bước 1: Kiến thức nền: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C và ∫cos x dx = sin x + C.\nBước 2: ∫4x³ dx = 4·x⁴/4 = x⁴; ∫cos x dx = sin x. Giữ dấu trừ ở giữa: ∫(4x³ - cos x)dx = x⁴ - sin x + C.\nBước 3: Lỗi thường gặp: x⁴/4 - sin x là quên nhân hệ số 4; x⁴ + sin x là sai dấu; 12x² + sin x là lấy đạo hàm thay vì nguyên hàm.\nMẹo: luôn kiểm tra bằng cách đạo hàm kết quả: (x⁴ - sin x)' = 4x³ - cos x, khớp với f(x)."
+    "explanation": "Bước 1: Kiến thức nền: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C và ∫cos x dx = sin x + C.\nBước 2: ∫4x³ dx = 4·x⁴/4 = x⁴; ∫cos x dx = sin x. Giữ dấu trừ ở giữa: ∫(4x³ - cos x)dx = x⁴ - sin x + C.\nBước 3: Lỗi thường gặp: x⁴/4 - sin x là quên nhân hệ số 4; x⁴ + sin x là sai dấu; 12x² + sin x là lấy đạo hàm thay vì nguyên hàm.\nMẹo: luôn kiểm tra bằng cách đạo hàm kết quả: (x⁴ - sin x)' = 4x³ - cos x, khớp với f(x).\nKiểm tra từng hạng tử: (x⁴)' = 4x³ và (-sin x)' = -cos x, ghép lại đúng bằng f(x). Mọi nguyên hàm khác chỉ khác nhau hằng số C."
   },
   {
     "id": "M12_27_02",
@@ -5251,7 +5251,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Nguyên hàm là x³ + x.",
-    "explanation": "Bước 1: Kiến thức nền: nguyên hàm của 3x² + 1 là F(x) = x³ + x, rồi áp dụng công thức Newton-Leibniz: ∫[a→b] f(x)dx = F(b) - F(a).\nBước 2: ∫[0→2] (3x² + 1)dx = [x³ + x] từ 0 đến 2 = (2³ + 2) - (0 + 0) = 8 + 2 = 10.\nBước 3: Lỗi thường gặp: kết quả 8 là quên số hạng +1 (chỉ tính ∫3x² dx); kết quả 6 hoặc 12 là nhầm nguyên hàm hoặc nhầm với giá trị hàm số.\nMẹo: hằng số 1 có nguyên hàm là x, đóng góp 2 khi lấy cận từ 0 đến 2."
+    "explanation": "Bước 1: Kiến thức nền: nguyên hàm của 3x² + 1 là F(x) = x³ + x, rồi áp dụng công thức Newton-Leibniz: ∫[a→b] f(x)dx = F(b) - F(a).\nBước 2: ∫[0→2] (3x² + 1)dx = [x³ + x] từ 0 đến 2 = (2³ + 2) - (0 + 0) = 8 + 2 = 10.\nBước 3: Lỗi thường gặp: kết quả 8 là quên số hạng +1 (chỉ tính ∫3x² dx); kết quả 6 hoặc 12 là nhầm nguyên hàm hoặc nhầm với giá trị hàm số.\nMẹo: hằng số 1 có nguyên hàm là x, đóng góp 2 khi lấy cận từ 0 đến 2.\nKiểm tra: f(x) = 3x² + 1 tăng từ 1 đến 13 trên đoạn dài 2 nên tích phân nằm giữa 2 và 26; giá trị 10 hợp lý (trung bình hàm là 5)."
   },
   {
     "id": "M12_27_03",
@@ -5270,7 +5270,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Trên [-1; 1], x² - 1 ≤ 0 nên |x² - 1| = 1 - x².",
-    "explanation": "Bước 1: Kiến thức nền: S = ∫|f(x)|dx. Trên [-1; 1] có x² - 1 ≤ 0 nên |x² - 1| = 1 - x².\nBước 2: S = ∫[-1→1] (1 - x²)dx = 2∫[0→1] (1 - x²)dx = 2[x - x³/3] từ 0 đến 1 = 2(1 - 1/3) = 4/3.\nBước 3: Lỗi thường gặp: kết quả -4/3 là tích phân đại số ∫(x² - 1)dx không lấy giá trị tuyệt đối, mà diện tích không thể âm; kết quả 8/3 là nhân đôi thêm; kết quả 2/3 là chỉ tính một nửa [0; 1].\nMẹo: diện tích luôn là số dương."
+    "explanation": "Bước 1: Kiến thức nền: S = ∫|f(x)|dx. Trên [-1; 1] có x² - 1 ≤ 0 nên |x² - 1| = 1 - x².\nBước 2: S = ∫[-1→1] (1 - x²)dx = 2∫[0→1] (1 - x²)dx = 2[x - x³/3] từ 0 đến 1 = 2(1 - 1/3) = 4/3.\nBước 3: Lỗi thường gặp: kết quả -4/3 là tích phân đại số ∫(x² - 1)dx không lấy giá trị tuyệt đối, mà diện tích không thể âm; kết quả 8/3 là nhân đôi thêm; kết quả 2/3 là chỉ tính một nửa [0; 1].\nMẹo: diện tích luôn là số dương.\nKiểm tra: parabol y = x² - 1 cắt Ox tại x = ±1, đáy 2, độ sâu tối đa 1 nên diện tích = (2/3)·2·1 = 4/3 (công thức viên phân parabol)."
   },
   {
     "id": "M12_27_04",
@@ -5289,7 +5289,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "V = π ∫[0→1] (2x)² dx = π ∫[0→1] 4x² dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = 2x nên f²(x) = 4x².\nBước 2: V = π∫[0→1] 4x² dx = π·[4x³/3] từ 0 đến 1 = 4π/3.\nBước 3: Kiểm tra bằng hình học: khối là hình nón có bán kính đáy r = 2 (tại x = 1, y = 2) và chiều cao h = 1, nên V = (1/3)πr²h = (1/3)π·4·1 = 4π/3, khớp.\nLỗi thường gặp: kết quả 4π là quên chia 3; kết quả 2π/3 là bình phương sai (dùng 2x² thay vì 4x²)."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = 2x nên f²(x) = 4x².\nBước 2: V = π∫[0→1] 4x² dx = π·[4x³/3] từ 0 đến 1 = 4π/3.\nBước 3: Kiểm tra bằng hình học: khối là hình nón có bán kính đáy r = 2 (tại x = 1, y = 2) và chiều cao h = 1, nên V = (1/3)πr²h = (1/3)π·4·1 = 4π/3, khớp.\nLỗi thường gặp: kết quả 4π là quên chia 3; kết quả 2π/3 là bình phương sai (dùng 2x² thay vì 4x²).\nLưu ý: y = 2x đi qua gốc tọa độ nên quay quanh Ox tạo hình nón đỉnh O; thể tích 4π/3 ≈ 4,19 bằng đúng 1/3 hình trụ cùng đáy (bán kính 2, cao 1, thể tích 4π)."
   },
   {
     "id": "M12_27_05",
@@ -5308,7 +5308,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Công thức nhân xác suất: P(AB) = P(A) · P(B|A).",
-    "explanation": "Bước 1: Kiến thức nền: từ P(B|A) = P(AB)/P(A) suy ra công thức nhân xác suất P(AB) = P(A)·P(B|A).\nBước 2: Thay số: P(AB) = 0.3 × 0.6 = 0.18.\nBước 3: Lỗi thường gặp: kết quả 0.9 là cộng 0.3 + 0.6; kết quả 0.3 chỉ là P(A); kết quả 0.5 không có cơ sở tính toán.\nMẹo kiểm tra: P(AB) không thể lớn hơn P(A) = 0.3 nên có thể loại ngay kết quả 0.9 và 0.5."
+    "explanation": "Bước 1: Kiến thức nền: từ P(B|A) = P(AB)/P(A) suy ra công thức nhân xác suất P(AB) = P(A)·P(B|A).\nBước 2: Thay số: P(AB) = 0.3 × 0.6 = 0.18.\nBước 3: Lỗi thường gặp: kết quả 0.9 là cộng 0.3 + 0.6; kết quả 0.3 chỉ là P(A); kết quả 0.5 không có cơ sở tính toán.\nMẹo kiểm tra: P(AB) không thể lớn hơn P(A) = 0.3 nên có thể loại ngay kết quả 0.9 và 0.5.\nÝ nghĩa: nếu làm 100 phép thử thì A xảy ra khoảng 30 lần, trong số đó B xảy ra khoảng 60%, tức 18 lần; vậy A và B cùng xảy ra khoảng 18/100 = 0.18."
   },
   {
     "id": "M12_27_06",
@@ -5327,7 +5327,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "e^(2 ln 2) = e^(ln 4) = 4.",
-    "explanation": "Bước 1: Kiến thức nền: ∫e^(2x)dx = (1/2)e^(2x) + C và e^(ln a) = a.\nBước 2: I = [(1/2)e^(2x)] từ 0 đến ln 2 = (1/2)(e^(2 ln 2) - e⁰). Vì e^(2 ln 2) = e^(ln 4) = 4 và e⁰ = 1 nên I = (1/2)(4 - 1) = 3/2.\nBước 3: Lỗi thường gặp: kết quả 3 là quên hệ số 1/2; kết quả 1/2 là nhầm e^(2 ln 2) = 2, khi đó (2 - 1)/2 = 1/2.\nMẹo: 2 ln 2 = ln 4 nên e^(2 ln 2) = 4, không phải 2."
+    "explanation": "Bước 1: Kiến thức nền: ∫e^(2x)dx = (1/2)e^(2x) + C và e^(ln a) = a.\nBước 2: I = [(1/2)e^(2x)] từ 0 đến ln 2 = (1/2)(e^(2 ln 2) - e⁰). Vì e^(2 ln 2) = e^(ln 4) = 4 và e⁰ = 1 nên I = (1/2)(4 - 1) = 3/2.\nBước 3: Lỗi thường gặp: kết quả 3 là quên hệ số 1/2; kết quả 1/2 là nhầm e^(2 ln 2) = 2, khi đó (2 - 1)/2 = 1/2.\nMẹo: 2 ln 2 = ln 4 nên e^(2 ln 2) = 4, không phải 2.\nKiểm tra: e^(2x) tăng từ 1 đến 4 trên đoạn [0; ln 2] dài ≈ 0,693 nên I nằm giữa 0,69 và 2,77; giá trị 1,5 hợp lý. Cách khác: đặt t = e^x thì I = ∫[1→2] t dt = (4 - 1)/2 = 3/2."
   },
   {
     "id": "M12_27_07",
@@ -5384,7 +5384,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "1 + tan²x = 1/cos²x có nguyên hàm là tan(x).",
-    "explanation": "Bước 1: Kiến thức nền: đẳng thức lượng giác 1 + tan²x = 1/cos²x, và nguyên hàm của 1/cos²x là tan x + C.\nBước 2: a = [tan x] từ 0 đến π/4 = tan(π/4) - tan 0 = 1 - 0 = 1.\nBước 3: Lỗi thường gặp: kết quả π/4 là chỉ tính ∫1 dx, quên tan²x; kết quả 2 là cộng nhầm 1 + 1; kết quả 1/2 là nhầm giá trị của tan(π/4).\nKiểm tra: ∫tan²x dx = tan x - x nên ∫(1 + tan²x)dx = x + tan x - x = tan x, nhất quán."
+    "explanation": "Bước 1: Kiến thức nền: đẳng thức lượng giác 1 + tan²x = 1/cos²x, và nguyên hàm của 1/cos²x là tan x + C.\nBước 2: a = [tan x] từ 0 đến π/4 = tan(π/4) - tan 0 = 1 - 0 = 1.\nBước 3: Lỗi thường gặp: kết quả π/4 là chỉ tính ∫1 dx, quên tan²x; kết quả 2 là cộng nhầm 1 + 1; kết quả 1/2 là nhầm giá trị của tan(π/4).\nKiểm tra: ∫tan²x dx = tan x - x nên ∫(1 + tan²x)dx = x + tan x - x = tan x, nhất quán.\nKiểm tra số học: trên [0; π/4] hàm 1 + tan²x tăng từ 1 đến 2 nên tích phân nằm giữa π/4 ≈ 0,785 và π/2 ≈ 1,57; giá trị 1 hợp lý."
   },
   {
     "id": "M12_27_10",
@@ -5403,7 +5403,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "∫[0→2] f(x)dx = F(2) - F(0).",
-    "explanation": "Bước 1: Kiến thức nền: công thức Newton-Leibniz: ∫[0→2] f(x)dx = F(2) - F(0), với F là một nguyên hàm của f.\nBước 2: Thay số: F(2) - 1 = 5 nên F(2) = 5 + 1 = 6.\nBước 3: Lỗi thường gặp: kết quả 4 là trừ nhầm 5 - 1; kết quả 5 là quên F(0); kết quả -4 là đảo thứ tự 1 - 5.\nMẹo: F(cận trên) = F(cận dưới) + giá trị tích phân."
+    "explanation": "Bước 1: Kiến thức nền: công thức Newton-Leibniz: ∫[0→2] f(x)dx = F(2) - F(0), với F là một nguyên hàm của f.\nBước 2: Thay số: F(2) - 1 = 5 nên F(2) = 5 + 1 = 6.\nBước 3: Lỗi thường gặp: kết quả 4 là trừ nhầm 5 - 1; kết quả 5 là quên F(0); kết quả -4 là đảo thứ tự 1 - 5.\nMẹo: F(cận trên) = F(cận dưới) + giá trị tích phân.\nKiểm tra: lấy f(x) = 5/2, F(x) = (5/2)x + 1 thỏa F(0) = 1 và ∫[0→2] f = 5, khi đó F(2) = 6 đúng. Chú ý F(2) khác giá trị tích phân vì F còn chứa hằng số F(0) = 1; đó chính là bẫy quên F(0)."
   },
   {
     "id": "M12_28_01",
@@ -5441,7 +5441,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Hàm trùng phương có ab = (-1)(4) = -4 < 0.",
-    "explanation": "Bước 1: Kiến thức nền: hàm trùng phương y = ax⁴ + bx² + c có 3 cực trị khi ab < 0 và chỉ có 1 cực trị khi ab ≥ 0.\nBước 2: Ở đây a = -1, b = 4 nên ab = -4 < 0. Kiểm tra: y' = -4x³ + 8x = -4x(x² - 2) = 0 ⇔ x = 0 hoặc x = ±√2, ba nghiệm đơn nên y' đổi dấu ở cả ba điểm.\nBước 3: Vậy hàm số có 3 điểm cực trị.\nLỗi thường gặp: chọn 1 cực trị là nhầm điều kiện ab > 0; còn 0 hay 2 cực trị không thể xảy ra với hàm trùng phương (chỉ có 1 hoặc 3)."
+    "explanation": "Bước 1: Kiến thức nền: hàm trùng phương y = ax⁴ + bx² + c có 3 cực trị khi ab < 0 và chỉ có 1 cực trị khi ab ≥ 0.\nBước 2: Ở đây a = -1, b = 4 nên ab = -4 < 0. Kiểm tra: y' = -4x³ + 8x = -4x(x² - 2) = 0 ⇔ x = 0 hoặc x = ±√2, ba nghiệm đơn nên y' đổi dấu ở cả ba điểm.\nBước 3: Vậy hàm số có 3 điểm cực trị.\nLỗi thường gặp: chọn 1 cực trị là nhầm điều kiện ab > 0; còn 0 hay 2 cực trị không thể xảy ra với hàm trùng phương (chỉ có 1 hoặc 3).\nKiểm tra bằng đồ thị: -x⁴ + 4x² - 1 có hệ số a < 0, dạng chữ M: hai cực đại tại x = ±√2 với y = 3 và một cực tiểu tại x = 0 với y = -1."
   },
   {
     "id": "M12_28_03",
@@ -5460,7 +5460,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "lim(x→±∞) (3x - 2)/(x + 2) = 3.",
-    "explanation": "Bước 1: Kiến thức nền: với hàm y = (ax + b)/(cx + d) (c ≠ 0) tiệm cận ngang là y = a/c và tiệm cận đứng là x = -d/c.\nBước 2: lim(x→±∞) (3x - 2)/(x + 2) = lim (3 - 2/x)/(1 + 2/x) = 3/1 = 3. Vậy tiệm cận ngang là y = 3.\nBước 3: Lỗi thường gặp: x = -2 là tiệm cận đứng (không phải ngang); y = -2 là lấy nhầm hệ số tự do ở tử số; y = -1 là lấy b/d = -2/2.\nMẹo: tiệm cận ngang chỉ phụ thuộc hệ số của x ở tử và mẫu."
+    "explanation": "Bước 1: Kiến thức nền: với hàm y = (ax + b)/(cx + d) (c ≠ 0) tiệm cận ngang là y = a/c và tiệm cận đứng là x = -d/c.\nBước 2: lim(x→±∞) (3x - 2)/(x + 2) = lim (3 - 2/x)/(1 + 2/x) = 3/1 = 3. Vậy tiệm cận ngang là y = 3.\nBước 3: Lỗi thường gặp: x = -2 là tiệm cận đứng (không phải ngang); y = -2 là lấy nhầm hệ số tự do ở tử số; y = -1 là lấy b/d = -2/2.\nMẹo: tiệm cận ngang chỉ phụ thuộc hệ số của x ở tử và mẫu.\nKiểm tra: y = (3x - 2)/(x + 2) = 3 - 8/(x + 2); khi x → ±∞ thì 8/(x + 2) → 0 nên y → 3 nhưng không bao giờ bằng 3."
   },
   {
     "id": "M12_28_04",
@@ -5517,7 +5517,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Số điểm cực trị bằng số nghiệm bội lẻ của f'(x) = 0.",
-    "explanation": "Bước 1: Kiến thức nền: x₀ là điểm cực trị khi f'(x) đổi dấu qua x₀, tức x₀ là nghiệm bội lẻ của f'(x) = 0; nghiệm bội chẵn không làm đổi dấu.\nBước 2: Xét f'(x) = 0: x = 1 (bội 1, lẻ), x = -2 (bội 2, chẵn, không đổi dấu), x = 3 (bội 3, lẻ). Vậy f'(x) chỉ đổi dấu qua x = 1 và x = 3.\nBước 3: Hàm số có 2 điểm cực trị.\nLỗi thường gặp: kết quả 3 là đếm cả x = -2 (bội chẵn); kết quả 6 là cộng các số bội 1 + 2 + 3; kết quả 1 là bỏ sót một nghiệm bội lẻ."
+    "explanation": "Bước 1: Kiến thức nền: x₀ là điểm cực trị khi f'(x) đổi dấu qua x₀, tức x₀ là nghiệm bội lẻ của f'(x) = 0; nghiệm bội chẵn không làm đổi dấu.\nBước 2: Xét f'(x) = 0: x = 1 (bội 1, lẻ), x = -2 (bội 2, chẵn, không đổi dấu), x = 3 (bội 3, lẻ). Vậy f'(x) chỉ đổi dấu qua x = 1 và x = 3.\nBước 3: Hàm số có 2 điểm cực trị.\nLỗi thường gặp: kết quả 3 là đếm cả x = -2 (bội chẵn); kết quả 6 là cộng các số bội 1 + 2 + 3; kết quả 1 là bỏ sót một nghiệm bội lẻ.\nKiểm tra: dấu của f'(x) trùng dấu của (x - 1)(x - 3) (trừ tại x = -2) vì (x + 2)² ≥ 0 và (x - 3)³ cùng dấu x - 3; vậy f' đổi dấu đúng hai lần."
   },
   {
     "id": "M12_28_07",
@@ -5555,7 +5555,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "y' = (2 - m)/(x + 2)² > 0 ⇔ m < 2.",
-    "explanation": "Bước 1: Kiến thức nền: hàm y = (ax + b)/(cx + d) có y' = (ad - bc)/(cx + d)²; đồng biến trên từng khoảng xác định khi ad - bc > 0.\nBước 2: Với y = (x + m)/(x + 2): y' = (1·2 - m·1)/(x + 2)² = (2 - m)/(x + 2)². Điều kiện 2 - m > 0 ⇔ m < 2.\nBước 3: m nguyên dương nên chỉ có m = 1. Vậy có 1 giá trị.\nLỗi thường gặp: chọn m = 2 là sai vì khi đó y = 1 là hàm hằng (ad - bc = 0); chọn 'vô số' là quên điều kiện m nguyên dương; chọn 0 là loại nhầm m = 1."
+    "explanation": "Bước 1: Kiến thức nền: hàm y = (ax + b)/(cx + d) có y' = (ad - bc)/(cx + d)²; đồng biến trên từng khoảng xác định khi ad - bc > 0.\nBước 2: Với y = (x + m)/(x + 2): y' = (1·2 - m·1)/(x + 2)² = (2 - m)/(x + 2)². Điều kiện 2 - m > 0 ⇔ m < 2.\nBước 3: m nguyên dương nên chỉ có m = 1. Vậy có 1 giá trị.\nLỗi thường gặp: chọn m = 2 là sai vì khi đó y = 1 là hàm hằng (ad - bc = 0); chọn 'vô số' là quên điều kiện m nguyên dương; chọn 0 là loại nhầm m = 1.\nKiểm tra: m = 1 cho y = (x + 1)/(x + 2) có y' = 1/(x + 2)² > 0 với mọi x ≠ -2, đồng biến trên từng khoảng; m ≤ 0 cũng thỏa nhưng không nguyên dương."
   },
   {
     "id": "M12_28_09",
@@ -5593,7 +5593,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "Điều kiện cần y'(3) = 0, điều kiện đủ y''(3) < 0.",
-    "explanation": "Bước 1: Kiến thức nền: hàm đạt cực đại tại x₀ khi y'(x₀) = 0 (điều kiện cần) và y''(x₀) < 0 (điều kiện đủ).\nBước 2: y' = x² - 2mx + m² - 4 nên y'(3) = 9 - 6m + m² - 4 = m² - 6m + 5 = 0 ⇔ m = 1 hoặc m = 5.\nBước 3: y'' = 2x - 2m nên y''(3) = 6 - 2m. Với m = 1: y''(3) = 4 > 0 (cực tiểu, loại); với m = 5: y''(3) = -4 < 0 (cực đại, nhận). Vậy m = 5.\nLỗi thường gặp: chọn 'm = 1 hoặc m = 5' là chỉ dùng điều kiện cần mà quên kiểm tra điều kiện đủ."
+    "explanation": "Bước 1: Kiến thức nền: hàm đạt cực đại tại x₀ khi y'(x₀) = 0 (điều kiện cần) và y''(x₀) < 0 (điều kiện đủ).\nBước 2: y' = x² - 2mx + m² - 4 nên y'(3) = 9 - 6m + m² - 4 = m² - 6m + 5 = 0 ⇔ m = 1 hoặc m = 5.\nBước 3: y'' = 2x - 2m nên y''(3) = 6 - 2m. Với m = 1: y''(3) = 4 > 0 (cực tiểu, loại); với m = 5: y''(3) = -4 < 0 (cực đại, nhận). Vậy m = 5.\nLỗi thường gặp: chọn 'm = 1 hoặc m = 5' là chỉ dùng điều kiện cần mà quên kiểm tra điều kiện đủ.\nKiểm tra: với m = 5, y' = x² - 10x + 21 = (x - 3)(x - 7) đổi dấu từ dương sang âm qua x = 3 nên x = 3 là điểm cực đại, khớp."
   },
   {
     "id": "M12_29_01",
@@ -5650,7 +5650,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "Thay a = -1, b = 2, c = 1, R = 3 vào phương trình chuẩn.",
-    "explanation": "Bước 1: Kiến thức nền: mặt cầu tâm I(a; b; c) bán kính R có phương trình (x - a)² + (y - b)² + (z - c)² = R².\nBước 2: Thay a = -1, b = 2, c = 1, R = 3: (x + 1)² + (y - 2)² + (z - 1)² = 9.\nBước 3: Lỗi thường gặp: đổi dấu toàn bộ tâm sẽ cho tâm (1; -2; -1); chỉ sai dấu hoành độ sẽ cho tâm (1; 2; 1); vế phải bằng 3 là quên bình phương bán kính.\nMẹo: trong dạng chuẩn, dấu trong ngoặc ngược với dấu tọa độ tâm, còn vế phải là R² chứ không phải R."
+    "explanation": "Bước 1: Kiến thức nền: mặt cầu tâm I(a; b; c) bán kính R có phương trình (x - a)² + (y - b)² + (z - c)² = R².\nBước 2: Thay a = -1, b = 2, c = 1, R = 3: (x + 1)² + (y - 2)² + (z - 1)² = 9.\nBước 3: Lỗi thường gặp: đổi dấu toàn bộ tâm sẽ cho tâm (1; -2; -1); chỉ sai dấu hoành độ sẽ cho tâm (1; 2; 1); vế phải bằng 3 là quên bình phương bán kính.\nMẹo: trong dạng chuẩn, dấu trong ngoặc ngược với dấu tọa độ tâm, còn vế phải là R² chứ không phải R.\nKiểm tra: phương trình tìm được khai triển thành x² + y² + z² + 2x - 4y - 2z - 3 = 0, tâm (-1; 2; 1) và R² = 1 + 4 + 1 + 3 = 9, đúng với đề."
   },
   {
     "id": "M12_29_04",
@@ -5688,7 +5688,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng công thức khoảng cách từ điểm đến mặt phẳng.",
-    "explanation": "Bước 1: Kiến thức nền: d(M, (P)) = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²) với (P): Ax + By + Cz + D = 0.\nBước 2: Tử số: |2·2 - (-1) + 2·2 - 3| = |4 + 1 + 4 - 3| = 6. Mẫu số: √(2² + (-1)² + 2²) = √9 = 3. Vậy d = 6/3 = 2.\nBước 3: Lỗi thường gặp: kết quả 6 là quên chia cho mẫu số √(A² + B² + C²); kết quả 3 là lấy nhầm mẫu số; kết quả 4/3 do sai dấu khi thay tọa độ (ví dụ tính 4 - 1 + 4 - 3 = 4).\nMẹo: chú ý dấu của y₀ = -1 khi thay vào hạng tử -y."
+    "explanation": "Bước 1: Kiến thức nền: d(M, (P)) = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²) với (P): Ax + By + Cz + D = 0.\nBước 2: Tử số: |2·2 - (-1) + 2·2 - 3| = |4 + 1 + 4 - 3| = 6. Mẫu số: √(2² + (-1)² + 2²) = √9 = 3. Vậy d = 6/3 = 2.\nBước 3: Lỗi thường gặp: kết quả 6 là quên chia cho mẫu số √(A² + B² + C²); kết quả 3 là lấy nhầm mẫu số; kết quả 4/3 do sai dấu khi thay tọa độ (ví dụ tính 4 - 1 + 4 - 3 = 4).\nMẹo: chú ý dấu của y₀ = -1 khi thay vào hạng tử -y.\nKiểm tra: vectơ pháp tuyến (2; -1; 2) có độ dài 3 và trùng với tọa độ của M, nên 2x - y + 2z tại M bằng 9; hơn hằng số 3 là 6 và khoảng cách bằng 6/3 = 2."
   },
   {
     "id": "M12_29_06",
@@ -5802,7 +5802,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Nguyên hàm là x³ + x² + x.",
-    "explanation": "Bước 1: Kiến thức nền: nguyên hàm của đa thức tính từng hạng tử: ∫3x² dx = x³, ∫2x dx = x², ∫1 dx = x. Vậy F(x) = x³ + x² + x.\nBước 2: Áp dụng Newton-Leibniz: I = [x³ + x² + x] từ 0 đến 1 = (1 + 1 + 1) - 0 = 3.\nBước 3: Lỗi thường gặp: kết quả 6 là f(1) = 3 + 2 + 1 (lấy giá trị hàm số thay vì nguyên hàm); các kết quả 2 và 4 là bỏ sót hoặc tính sai một hạng tử của nguyên hàm.\nMẹo: kiểm tra bằng cách đạo hàm F(x): (x³ + x² + x)' = 3x² + 2x + 1."
+    "explanation": "Bước 1: Kiến thức nền: nguyên hàm của đa thức tính từng hạng tử: ∫3x² dx = x³, ∫2x dx = x², ∫1 dx = x. Vậy F(x) = x³ + x² + x.\nBước 2: Áp dụng Newton-Leibniz: I = [x³ + x² + x] từ 0 đến 1 = (1 + 1 + 1) - 0 = 3.\nBước 3: Lỗi thường gặp: kết quả 6 là f(1) = 3 + 2 + 1 (lấy giá trị hàm số thay vì nguyên hàm); các kết quả 2 và 4 là bỏ sót hoặc tính sai một hạng tử của nguyên hàm.\nMẹo: kiểm tra bằng cách đạo hàm F(x): (x³ + x² + x)' = 3x² + 2x + 1.\nKiểm tra ước lượng: f(x) = 3x² + 2x + 1 tăng từ 1 đến 6 trên [0; 1] (độ dài 1) nên tích phân nằm giữa 1 và 6; giá trị 3 hợp lý."
   },
   {
     "id": "M12_30_02",
@@ -5821,7 +5821,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "P(AB) = P(B) · P(A|B).",
-    "explanation": "Bước 1: Kiến thức nền: từ P(A|B) = P(AB)/P(B) suy ra P(AB) = P(B)·P(A|B).\nBước 2: P(AB) = 0.4 × 0.6 = 0.24.\nBước 3: Lỗi thường gặp: kết quả 0.2 là P(A)·P(B) = 0.5·0.4 (coi A, B độc lập); kết quả 0.3 là P(A)·P(A|B) = 0.5·0.6 (nhân nhầm xác suất); kết quả 0.9 là cộng 0.4 + 0.5.\nMẹo: dữ kiện P(A) = 0.5 ở đây là thông tin thừa; với điều kiện B thì chỉ cần P(B) và P(A|B)."
+    "explanation": "Bước 1: Kiến thức nền: từ P(A|B) = P(AB)/P(B) suy ra P(AB) = P(B)·P(A|B).\nBước 2: P(AB) = 0.4 × 0.6 = 0.24.\nBước 3: Lỗi thường gặp: kết quả 0.2 là P(A)·P(B) = 0.5·0.4 (coi A, B độc lập); kết quả 0.3 là P(A)·P(A|B) = 0.5·0.6 (nhân nhầm xác suất); kết quả 0.9 là cộng 0.4 + 0.5.\nMẹo: dữ kiện P(A) = 0.5 ở đây là thông tin thừa; với điều kiện B thì chỉ cần P(B) và P(A|B).\nKiểm tra ngược: 0.24 ≤ min(P(A), P(B)) = 0.4 nên hợp lý. Nếu A, B độc lập thì P(AB) = 0.2; vì P(A|B) = 0.6 > P(A) = 0.5 nên P(AB) = 0.24 > 0.2, tức A và B không độc lập."
   },
   {
     "id": "M12_30_03",
@@ -5897,7 +5897,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "V = π ∫[0→3] (x + 1)dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx, với f(x) = √(x + 1) thì f²(x) = x + 1 (căn biến mất).\nBước 2: V = π∫[0→3] (x + 1)dx = π·[x²/2 + x] từ 0 đến 3 = π(9/2 + 3) = 15π/2.\nBước 3: Lỗi thường gặp: kết quả 15/2 thiếu thừa số π; kết quả 9π/2 là quên hạng tử +x (chỉ lấy x²/2); kết quả 7π là tính sai nguyên hàm hoặc cận.\nMẹo: khối tròn xoay luôn có π trong công thức thể tích."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx, với f(x) = √(x + 1) thì f²(x) = x + 1 (căn biến mất).\nBước 2: V = π∫[0→3] (x + 1)dx = π·[x²/2 + x] từ 0 đến 3 = π(9/2 + 3) = 15π/2.\nBước 3: Lỗi thường gặp: kết quả 15/2 thiếu thừa số π; kết quả 9π/2 là quên hạng tử +x (chỉ lấy x²/2); kết quả 7π là tính sai nguyên hàm hoặc cận.\nMẹo: khối tròn xoay luôn có π trong công thức thể tích.\nKiểm tra: ∫[0→3] (x + 1)dx = 15/2 là diện tích hình thang dưới y = x + 1 (đáy 1 và 4, cao 3: (1 + 4)/2·3 = 7,5); nhân với π được 15π/2 ≈ 23,56."
   },
   {
     "id": "M12_30_07",
@@ -5916,7 +5916,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Đặt u = x + 1, dv = e^x dx.",
-    "explanation": "Bước 1: Kiến thức nền: tích phân từng phần ∫u dv = uv - ∫v du. Chọn u = x + 1 (đạo hàm đơn giản) và dv = e^x dx.\nBước 2: du = dx, v = e^x. I = [(x + 1)e^x] từ 0 đến 1 - ∫[0→1] e^x dx = (2e - 1) - (e - 1) = e.\nBước 3: Kiểm tra: (x·e^x)' = e^x + x·e^x = (x + 1)e^x nên nguyên hàm là x·e^x, và I = [x·e^x] từ 0 đến 1 = e.\nLỗi thường gặp: kết quả 2e - 1 là quên trừ phần ∫e^x dx; kết quả e - 1 là chỉ tính ∫e^x dx; kết quả e + 1 là cộng thay vì trừ."
+    "explanation": "Bước 1: Kiến thức nền: tích phân từng phần ∫u dv = uv - ∫v du. Chọn u = x + 1 (đạo hàm đơn giản) và dv = e^x dx.\nBước 2: du = dx, v = e^x. I = [(x + 1)e^x] từ 0 đến 1 - ∫[0→1] e^x dx = (2e - 1) - (e - 1) = e.\nBước 3: Kiểm tra: (x·e^x)' = e^x + x·e^x = (x + 1)e^x nên nguyên hàm là x·e^x, và I = [x·e^x] từ 0 đến 1 = e.\nLỗi thường gặp: kết quả 2e - 1 là quên trừ phần ∫e^x dx; kết quả e - 1 là chỉ tính ∫e^x dx; kết quả e + 1 là cộng thay vì trừ.\nLưu ý: nguyên hàm trực tiếp x·e^x cho kết quả nhanh hơn; giá trị e ≈ 2,72 hợp lý vì (x + 1)e^x tăng từ 1 đến 2e ≈ 5,4 trên đoạn dài 1."
   },
   {
     "id": "M12_30_08",
@@ -5973,7 +5973,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Đặt u = sin(x) ⇒ du = cos(x)dx.",
-    "explanation": "Bước 1: Kiến thức nền: biểu thức cos x·e^(sin x) có dạng u'·e^u với u = sin x, nên đặt u = sin x ⇒ du = cos x dx.\nBước 2: Đổi cận: x = 0 ⇒ u = 0; x = π/2 ⇒ u = 1. I = ∫[0→1] e^u du = [e^u] từ 0 đến 1 = e - e⁰ = e - 1.\nBước 3: Lỗi thường gặp: kết quả e là quên trừ e⁰ = 1; kết quả e + 1 là cộng thay vì trừ; kết quả 1 là tính ∫cos x dx = 1 (bỏ hàm mũ).\nMẹo: nguyên hàm trực tiếp là e^(sin x), vì đạo hàm của nó là cos x·e^(sin x)."
+    "explanation": "Bước 1: Kiến thức nền: biểu thức cos x·e^(sin x) có dạng u'·e^u với u = sin x, nên đặt u = sin x ⇒ du = cos x dx.\nBước 2: Đổi cận: x = 0 ⇒ u = 0; x = π/2 ⇒ u = 1. I = ∫[0→1] e^u du = [e^u] từ 0 đến 1 = e - e⁰ = e - 1.\nBước 3: Lỗi thường gặp: kết quả e là quên trừ e⁰ = 1; kết quả e + 1 là cộng thay vì trừ; kết quả 1 là tính ∫cos x dx = 1 (bỏ hàm mũ).\nMẹo: nguyên hàm trực tiếp là e^(sin x), vì đạo hàm của nó là cos x·e^(sin x).\nKiểm tra: nguyên hàm trực tiếp e^(sin x) có đạo hàm cos x·e^(sin x) theo quy tắc hàm hợp; thay cận: e^(sin(π/2)) - e^(sin 0) = e - 1 ≈ 1,72."
   },
   {
     "id": "M12_31_01",
@@ -5992,7 +5992,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "y' = 4x(x² - 1) > 0.",
-    "explanation": "Bước 1: Kiến thức nền: hàm số đồng biến trên khoảng K khi y' ≥ 0 trên K. Tính y' = 4x³ - 4x = 4x(x - 1)(x + 1).\nBước 2: Xét dấu y': y' > 0 ⇔ -1 < x < 0 hoặc x > 1; y' < 0 ⇔ x < -1 hoặc 0 < x < 1. Vậy hàm số đồng biến trên (-1; 0) và (1; +∞).\nBước 3: Trong các khoảng đã cho chỉ có (1; +∞) nằm trọn trong khoảng đồng biến.\nLỗi thường gặp: (-∞; -1) là khoảng nghịch biến; (-1; 1) và (-∞; 0) chứa cả khoảng đồng biến lẫn nghịch biến nên không đơn điệu."
+    "explanation": "Bước 1: Kiến thức nền: hàm số đồng biến trên khoảng K khi y' ≥ 0 trên K. Tính y' = 4x³ - 4x = 4x(x - 1)(x + 1).\nBước 2: Xét dấu y': y' > 0 ⇔ -1 < x < 0 hoặc x > 1; y' < 0 ⇔ x < -1 hoặc 0 < x < 1. Vậy hàm số đồng biến trên (-1; 0) và (1; +∞).\nBước 3: Trong các khoảng đã cho chỉ có (1; +∞) nằm trọn trong khoảng đồng biến.\nLỗi thường gặp: (-∞; -1) là khoảng nghịch biến; (-1; 1) và (-∞; 0) chứa cả khoảng đồng biến lẫn nghịch biến nên không đơn điệu.\nKiểm tra: y = (x² - 1)² có hai cực tiểu tại x = ±1 (y = 0) và một cực đại tại x = 0 (y = 1), dạng chữ W nên đồng biến trên (-1; 0) và (1; +∞)."
   },
   {
     "id": "M12_31_02",
@@ -6011,7 +6011,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "∫(1/x)dx = ln|x| + C.",
-    "explanation": "Bước 1: Kiến thức nền: ∫(1/x)dx = ln|x| + C và ∫2x dx = x² + C.\nBước 2: Trên khoảng (0; +∞) có x > 0 nên ln|x| = ln x. Vậy họ nguyên hàm là ln x + x² + C.\nBước 3: Lỗi thường gặp: ln x + 2x² là quên chia cho 2 khi lấy nguyên hàm của 2x; -1/x² + 2 là lấy đạo hàm thay vì nguyên hàm; 1/x² + x² là coi nguyên hàm của 1/x là 1/x².\nMẹo: kiểm tra bằng cách đạo hàm kết quả: (ln x + x²)' = 1/x + 2x."
+    "explanation": "Bước 1: Kiến thức nền: ∫(1/x)dx = ln|x| + C và ∫2x dx = x² + C.\nBước 2: Trên khoảng (0; +∞) có x > 0 nên ln|x| = ln x. Vậy họ nguyên hàm là ln x + x² + C.\nBước 3: Lỗi thường gặp: ln x + 2x² là quên chia cho 2 khi lấy nguyên hàm của 2x; -1/x² + 2 là lấy đạo hàm thay vì nguyên hàm; 1/x² + x² là coi nguyên hàm của 1/x là 1/x².\nMẹo: kiểm tra bằng cách đạo hàm kết quả: (ln x + x²)' = 1/x + 2x.\nLưu ý: trên (0; +∞) viết ln x thay cho ln|x| là hợp lệ; trên (-∞; 0) nguyên hàm của 1/x vẫn là ln|x|. Số hạng 2x bậc 1 nên nguyên hàm có bậc 2 (x²)."
   },
   {
     "id": "M12_31_03",
@@ -6030,7 +6030,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Tính tọa độ u + v trước rồi lấy độ dài.",
-    "explanation": "Bước 1: Kiến thức nền: u + v = (x₁ + x₂; y₁ + y₂; z₁ + z₂) và |a| = √(x² + y² + z²).\nBước 2: u + v = (1 + 2; -2 + 1; 2 + 0) = (3; -1; 2), nên |u + v| = √(9 + 1 + 4) = √14.\nBước 3: Lỗi thường gặp: kết quả 3 là độ dài |u| = √(1 + 4 + 4) = 3 (chỉ tính một vectơ); không được cộng độ dài vì |u + v| ≠ |u| + |v|; kết quả √10 và 4 do cộng tọa độ sai.\nMẹo: cộng tọa độ tương ứng trước rồi mới lấy độ dài."
+    "explanation": "Bước 1: Kiến thức nền: u + v = (x₁ + x₂; y₁ + y₂; z₁ + z₂) và |a| = √(x² + y² + z²).\nBước 2: u + v = (1 + 2; -2 + 1; 2 + 0) = (3; -1; 2), nên |u + v| = √(9 + 1 + 4) = √14.\nBước 3: Lỗi thường gặp: kết quả 3 là độ dài |u| = √(1 + 4 + 4) = 3 (chỉ tính một vectơ); không được cộng độ dài vì |u + v| ≠ |u| + |v|; kết quả √10 và 4 do cộng tọa độ sai.\nMẹo: cộng tọa độ tương ứng trước rồi mới lấy độ dài.\nKiểm tra số học: |u + v| = √14 ≈ 3,74, còn |u| + |v| = 3 + √5 ≈ 5,24, khác nhau; điều này minh họa bất đẳng thức tam giác |u + v| ≤ |u| + |v|."
   },
   {
     "id": "M12_31_04",
@@ -6049,7 +6049,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Giải mẫu 2x + 6 = 0.",
-    "explanation": "Bước 1: Kiến thức nền: nghiệm của mẫu mà không triệt tiêu tử là tiệm cận đứng.\nBước 2: Mẫu 2x + 6 = 0 ⇔ x = -3. Tại x = -3, tử thức x - 2 = -5 ≠ 0 nên giới hạn tiến tới vô cực.\nBước 3: Vậy tiệm cận đứng là x = -3.\nLỗi thường gặp: x = 3 là sai dấu khi giải 2x + 6 = 0; y = 1/2 là tiệm cận ngang (a/c = 1/2); x = 2 là nghiệm của tử số chứ không phải của mẫu."
+    "explanation": "Bước 1: Kiến thức nền: nghiệm của mẫu mà không triệt tiêu tử là tiệm cận đứng.\nBước 2: Mẫu 2x + 6 = 0 ⇔ x = -3. Tại x = -3, tử thức x - 2 = -5 ≠ 0 nên giới hạn tiến tới vô cực.\nBước 3: Vậy tiệm cận đứng là x = -3.\nLỗi thường gặp: x = 3 là sai dấu khi giải 2x + 6 = 0; y = 1/2 là tiệm cận ngang (a/c = 1/2); x = 2 là nghiệm của tử số chứ không phải của mẫu.\nKiểm tra bằng giới hạn: khi x → -3⁺ thì mẫu 2x + 6 → 0⁺ còn tử → -5 nên y → -∞; khi x → -3⁻ thì y → +∞. Hai giới hạn vô cực xác nhận x = -3 là tiệm cận đứng."
   },
   {
     "id": "M12_31_05",
@@ -6087,7 +6087,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "1(x - 1) - 2(y - 1) + 3(z - 1) = 0.",
-    "explanation": "Bước 1: Kiến thức nền: mặt phẳng qua A(x₀; y₀; z₀) có vectơ pháp tuyến n = (A; B; C) là A(x - x₀) + B(y - y₀) + C(z - z₀) = 0.\nBước 2: 1(x - 1) - 2(y - 1) + 3(z - 1) = 0 ⇔ x - 1 - 2y + 2 + 3z - 3 = 0 ⇔ x - 2y + 3z - 2 = 0.\nBước 3: Kiểm tra bằng cách thay A(1; 1; 1): 1 - 2 + 3 - 2 = 0 đúng.\nLỗi thường gặp: x - 2y + 3z + 2 = 0 và x - 2y + 3z - 6 = 0 không qua A (thay vào ra 4 và -4); x + y + z - 3 = 0 có vectơ pháp tuyến sai."
+    "explanation": "Bước 1: Kiến thức nền: mặt phẳng qua A(x₀; y₀; z₀) có vectơ pháp tuyến n = (A; B; C) là A(x - x₀) + B(y - y₀) + C(z - z₀) = 0.\nBước 2: 1(x - 1) - 2(y - 1) + 3(z - 1) = 0 ⇔ x - 1 - 2y + 2 + 3z - 3 = 0 ⇔ x - 2y + 3z - 2 = 0.\nBước 3: Kiểm tra bằng cách thay A(1; 1; 1): 1 - 2 + 3 - 2 = 0 đúng.\nLỗi thường gặp: x - 2y + 3z + 2 = 0 và x - 2y + 3z - 6 = 0 không qua A (thay vào ra 4 và -4); x + y + z - 3 = 0 có vectơ pháp tuyến sai.\nKiểm tra thêm: hệ số tự do D = -(A·x₀ + B·y₀ + C·z₀) = -(1 - 2 + 3) = -2, nên phương trình tổng quát là x - 2y + 3z - 2 = 0 (cách làm nhanh hơn)."
   },
   {
     "id": "M12_31_07",
@@ -6106,7 +6106,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "Nguyên hàm là x² + 1/x.",
-    "explanation": "Bước 1: Kiến thức nền: ∫2x dx = x² và ∫(-1/x²)dx = 1/x (vì (1/x)' = -1/x²). Vậy nguyên hàm là x² + 1/x.\nBước 2: I = [x² + 1/x] từ 1 đến 2 = (4 + 1/2) - (1 + 1) = 9/2 - 2 = 5/2.\nBước 3: Lỗi thường gặp: kết quả 7/2 là sai dấu nguyên hàm của -1/x² (lấy -1/x), khi đó (4 - 1/2) - (1 - 1) = 7/2; các kết quả 3 và 3/2 do tính sai giá trị tại cận.\nMẹo: nguyên hàm của x⁻² là -x⁻¹, nên nguyên hàm của -x⁻² là +x⁻¹."
+    "explanation": "Bước 1: Kiến thức nền: ∫2x dx = x² và ∫(-1/x²)dx = 1/x (vì (1/x)' = -1/x²). Vậy nguyên hàm là x² + 1/x.\nBước 2: I = [x² + 1/x] từ 1 đến 2 = (4 + 1/2) - (1 + 1) = 9/2 - 2 = 5/2.\nBước 3: Lỗi thường gặp: kết quả 7/2 là sai dấu nguyên hàm của -1/x² (lấy -1/x), khi đó (4 - 1/2) - (1 - 1) = 7/2; các kết quả 3 và 3/2 do tính sai giá trị tại cận.\nMẹo: nguyên hàm của x⁻² là -x⁻¹, nên nguyên hàm của -x⁻² là +x⁻¹.\nKiểm tra: hàm 2x - 1/x² dương trên [1; 2] (từ 1 đến 3,75) nên I > 0; ước lượng trung bình khoảng 2,5 trên đoạn dài 1, khớp với 5/2."
   },
   {
     "id": "M12_31_08",
@@ -6144,7 +6144,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng BĐT Bunhiacopxki: (x + √(8 - x²))² ≤ 2(x² + 8 - x²) = 16.",
-    "explanation": "Bước 1: Kiến thức nền: tập xác định 8 - x² ≥ 0 ⇔ -2√2 ≤ x ≤ 2√2. Bất đẳng thức Bunhiacopxki: (1·x + 1·√(8 - x²))² ≤ (1² + 1²)(x² + 8 - x²) = 16.\nBước 2: Suy ra y ≤ |y| ≤ 4. Dấu bằng xảy ra khi x = √(8 - x²) ⇔ x² = 4 ⇔ x = 2 (thuộc tập xác định), khi đó y(2) = 2 + 2 = 4.\nBước 3: Vậy giá trị lớn nhất là 4.\nLỗi thường gặp: kết quả 2√2 là giá trị tại x = 0; kết quả 3√2 ≈ 4,24 vượt quá cận trên 4 nên không thể đạt được; kết quả 8 không có cơ sở."
+    "explanation": "Bước 1: Kiến thức nền: tập xác định 8 - x² ≥ 0 ⇔ -2√2 ≤ x ≤ 2√2. Bất đẳng thức Bunhiacopxki: (1·x + 1·√(8 - x²))² ≤ (1² + 1²)(x² + 8 - x²) = 16.\nBước 2: Suy ra y ≤ |y| ≤ 4. Dấu bằng xảy ra khi x = √(8 - x²) ⇔ x² = 4 ⇔ x = 2 (thuộc tập xác định), khi đó y(2) = 2 + 2 = 4.\nBước 3: Vậy giá trị lớn nhất là 4.\nLỗi thường gặp: kết quả 2√2 là giá trị tại x = 0; kết quả 3√2 ≈ 4,24 vượt quá cận trên 4 nên không thể đạt được; kết quả 8 không có cơ sở.\nKiểm tra bằng đạo hàm: y' = 1 - x/√(8 - x²) = 0 ⇔ x = √(8 - x²) ⇔ x = 2; y' > 0 trước x = 2 và y' < 0 sau x = 2 nên x = 2 là điểm cực đại, y(2) = 4."
   },
   {
     "id": "M12_31_10",
@@ -6220,7 +6220,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "∫[0→2] 2 dx = 4.",
-    "explanation": "Bước 1: Kiến thức nền: tính chất tuyến tính: ∫[0→2] [3f(x) - 2]dx = 3·∫[0→2] f(x)dx - ∫[0→2] 2 dx.\nBước 2: ∫[0→2] f(x)dx = 4 và ∫[0→2] 2 dx = [2x] từ 0 đến 2 = 4. Vậy tích phân bằng 3·4 - 4 = 8.\nBước 3: Lỗi thường gặp: kết quả 12 là quên trừ ∫2 dx (chỉ nhân 3 cho f); kết quả 10 là trừ 2 thay vì 4 (coi ∫[0→2] 2 dx = 2); kết quả 4 là chỉ lấy ∫f dx.\nMẹo: hằng số 2 cũng phải lấy tích phân trên đoạn [0; 2], được 2·(2 - 0) = 4."
+    "explanation": "Bước 1: Kiến thức nền: tính chất tuyến tính: ∫[0→2] [3f(x) - 2]dx = 3·∫[0→2] f(x)dx - ∫[0→2] 2 dx.\nBước 2: ∫[0→2] f(x)dx = 4 và ∫[0→2] 2 dx = [2x] từ 0 đến 2 = 4. Vậy tích phân bằng 3·4 - 4 = 8.\nBước 3: Lỗi thường gặp: kết quả 12 là quên trừ ∫2 dx (chỉ nhân 3 cho f); kết quả 10 là trừ 2 thay vì 4 (coi ∫[0→2] 2 dx = 2); kết quả 4 là chỉ lấy ∫f dx.\nMẹo: hằng số 2 cũng phải lấy tích phân trên đoạn [0; 2], được 2·(2 - 0) = 4.\nKiểm tra: chọn f(x) = 2 (hằng số, ∫[0→2] f = 4): khi đó 3f - 2 = 4 và ∫[0→2] 4 dx = 8, khớp."
   },
   {
     "id": "M12_32_04",
@@ -6258,7 +6258,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "∫e^(ax+b)dx = (1/a)e^(ax+b) + C.",
-    "explanation": "Bước 1: Kiến thức nền: ∫e^(ax + b)dx = (1/a)·e^(ax + b) + C (a ≠ 0), vì đạo hàm của e^(ax + b) là a·e^(ax + b).\nBước 2: Với a = 2, b = -1: ∫e^(2x - 1)dx = (1/2)e^(2x - 1) + C.\nBước 3: Lỗi thường gặp: 2e^(2x - 1) là nhân với a thay vì chia cho a; e^(2x - 1) + C là quên hệ số 1/a; (1/2)e^(2x) + C là bỏ mất phần -1 trong số mũ (sai hàm gốc).\nMẹo: kiểm tra bằng đạo hàm: ((1/2)e^(2x - 1))' = e^(2x - 1)."
+    "explanation": "Bước 1: Kiến thức nền: ∫e^(ax + b)dx = (1/a)·e^(ax + b) + C (a ≠ 0), vì đạo hàm của e^(ax + b) là a·e^(ax + b).\nBước 2: Với a = 2, b = -1: ∫e^(2x - 1)dx = (1/2)e^(2x - 1) + C.\nBước 3: Lỗi thường gặp: 2e^(2x - 1) là nhân với a thay vì chia cho a; e^(2x - 1) + C là quên hệ số 1/a; (1/2)e^(2x) + C là bỏ mất phần -1 trong số mũ (sai hàm gốc).\nMẹo: kiểm tra bằng đạo hàm: ((1/2)e^(2x - 1))' = e^(2x - 1).\nKiểm tra: theo quy tắc hàm hợp (e^(2x - 1))' = 2·e^(2x - 1), nên phải nhân 1/2 để bù hệ số 2 và thu lại đúng f(x). Hằng số C đại diện cho mọi nguyên hàm."
   },
   {
     "id": "M12_32_06",
@@ -6277,7 +6277,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "x² = 1 ⇔ x = ±1.",
-    "explanation": "Bước 1: Kiến thức nền: S = ∫|f(x) - g(x)|dx giữa hai nghiệm liên tiếp của f(x) = g(x). x² = 1 ⇔ x = -1 hoặc x = 1.\nBước 2: Trên [-1; 1] có 1 ≥ x² nên S = ∫[-1→1] (1 - x²)dx = 2∫[0→1] (1 - x²)dx = 2[x - x³/3] từ 0 đến 1 = 2(1 - 1/3) = 4/3.\nBước 3: Lỗi thường gặp: kết quả 2/3 là chỉ tính nửa [0; 1]; kết quả 8/3 là nhân đôi nhầm; kết quả 1/3 là ∫[0→1] x² dx (diện tích dưới parabol).\nMẹo: công thức nhanh |a|(x₂ - x₁)³/6 = 8/6 = 4/3."
+    "explanation": "Bước 1: Kiến thức nền: S = ∫|f(x) - g(x)|dx giữa hai nghiệm liên tiếp của f(x) = g(x). x² = 1 ⇔ x = -1 hoặc x = 1.\nBước 2: Trên [-1; 1] có 1 ≥ x² nên S = ∫[-1→1] (1 - x²)dx = 2∫[0→1] (1 - x²)dx = 2[x - x³/3] từ 0 đến 1 = 2(1 - 1/3) = 4/3.\nBước 3: Lỗi thường gặp: kết quả 2/3 là chỉ tính nửa [0; 1]; kết quả 8/3 là nhân đôi nhầm; kết quả 1/3 là ∫[0→1] x² dx (diện tích dưới parabol).\nMẹo: công thức nhanh |a|(x₂ - x₁)³/6 = 8/6 = 4/3.\nKiểm tra: viên phân parabol có đáy 2, chiều cao 1 nên diện tích bằng 2/3 hình chữ nhật 2 × 1 = 2, tức 4/3."
   },
   {
     "id": "M12_32_07",
@@ -6353,7 +6353,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "Đặt u = x² + 1 ⇒ x dx = du/2.",
-    "explanation": "Bước 1: Kiến thức nền: đặt u = x² + 1 ⇒ du = 2x dx ⇒ x dx = du/2, và đổi cận x = 0 ⇒ u = 1; x = 1 ⇒ u = 2.\nBước 2: I = (1/2)·∫[1→2] u² du = (1/2)·[u³/3] từ 1 đến 2 = (1/6)(8 - 1) = 7/6.\nBước 3: Lỗi thường gặp: kết quả 7/3 là quên hệ số 1/2; kết quả 3/2 hoặc 5/6 là tính sai nguyên hàm hoặc cận.\nKiểm tra bằng khai triển: x(x² + 1)² = x⁵ + 2x³ + x có nguyên hàm x⁶/6 + x⁴/2 + x²/2, thay cận 1 được 1/6 + 1/2 + 1/2 = 7/6."
+    "explanation": "Bước 1: Kiến thức nền: đặt u = x² + 1 ⇒ du = 2x dx ⇒ x dx = du/2, và đổi cận x = 0 ⇒ u = 1; x = 1 ⇒ u = 2.\nBước 2: I = (1/2)·∫[1→2] u² du = (1/2)·[u³/3] từ 1 đến 2 = (1/6)(8 - 1) = 7/6.\nBước 3: Lỗi thường gặp: kết quả 7/3 là quên hệ số 1/2; kết quả 3/2 hoặc 5/6 là tính sai nguyên hàm hoặc cận.\nKiểm tra bằng khai triển: x(x² + 1)² = x⁵ + 2x³ + x có nguyên hàm x⁶/6 + x⁴/2 + x²/2, thay cận 1 được 1/6 + 1/2 + 1/2 = 7/6.\nLưu ý: sau khi đổi biến phải đổi cận (1 và 2) hoặc quay lại biến x; nếu giữ cận cũ 0 và 1 sẽ ra kết quả sai. Ước lượng: x(x² + 1)² tăng từ 0 đến 4 trên [0; 1] nên I < 4; giá trị 7/6 ≈ 1,17 hợp lý."
   },
   {
     "id": "M12_33_01",
@@ -6391,7 +6391,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Cộng tọa độ 3 đỉnh rồi chia 3.",
-    "explanation": "Bước 1: Kiến thức nền: trọng tâm tam giác ABC có tọa độ G = ((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3; (z_A + z_B + z_C)/3).\nBước 2: x_G = (2 + 0 + 1)/3 = 1; y_G = (1 + 3 - 1)/3 = 1; z_G = (0 + 4 + 2)/3 = 2. Vậy G(1; 1; 2).\nBước 3: Lỗi thường gặp: (3; 3; 6) là tổng tọa độ nhưng quên chia 3; (1; -1; 2) là tọa độ điểm C; (1; 1; 3) là chia sai thành phần z.\nMẹo: trọng tâm là trung bình cộng tọa độ ba đỉnh."
+    "explanation": "Bước 1: Kiến thức nền: trọng tâm tam giác ABC có tọa độ G = ((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3; (z_A + z_B + z_C)/3).\nBước 2: x_G = (2 + 0 + 1)/3 = 1; y_G = (1 + 3 - 1)/3 = 1; z_G = (0 + 4 + 2)/3 = 2. Vậy G(1; 1; 2).\nBước 3: Lỗi thường gặp: (3; 3; 6) là tổng tọa độ nhưng quên chia 3; (1; -1; 2) là tọa độ điểm C; (1; 1; 3) là chia sai thành phần z.\nMẹo: trọng tâm là trung bình cộng tọa độ ba đỉnh.\nKiểm tra: tổng ba hoành độ 2 + 0 + 1 = 3 chia 3 được 1; tổng ba tung độ 1 + 3 - 1 = 3 chia 3 được 1; tổng ba cao độ 0 + 4 + 2 = 6 chia 3 được 2. Mỗi tọa độ của G nằm giữa giá trị nhỏ nhất và lớn nhất của ba đỉnh."
   },
   {
     "id": "M12_33_03",
@@ -6410,7 +6410,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "I = [-cos(x)] từ 0 đến π.",
-    "explanation": "Bước 1: Kiến thức nền: ∫sin x dx = -cos x + C (dấu trừ vì (cos x)' = -sin x).\nBước 2: I = [-cos x] từ 0 đến π = -cos π - (-cos 0) = -(-1) + 1 = 2.\nBước 3: Lỗi thường gặp: kết quả -2 là quên dấu trừ của nguyên hàm; kết quả 0 là nhầm với ∫[0→2π] sin x dx; kết quả 1 là giá trị của ∫[0→π/2] sin x dx (nửa đoạn).\nMẹo: một bụng sin trên [0; π] có diện tích bằng 2."
+    "explanation": "Bước 1: Kiến thức nền: ∫sin x dx = -cos x + C (dấu trừ vì (cos x)' = -sin x).\nBước 2: I = [-cos x] từ 0 đến π = -cos π - (-cos 0) = -(-1) + 1 = 2.\nBước 3: Lỗi thường gặp: kết quả -2 là quên dấu trừ của nguyên hàm; kết quả 0 là nhầm với ∫[0→2π] sin x dx; kết quả 1 là giá trị của ∫[0→π/2] sin x dx (nửa đoạn).\nMẹo: một bụng sin trên [0; π] có diện tích bằng 2.\nKiểm tra: bụng sin trên [0; π] có diện tích lớn hơn tam giác đáy π cao 1 (≈ 1,57) và nhỏ hơn hình chữ nhật π × 1 (≈ 3,14); giá trị 2 nằm giữa hai số này."
   },
   {
     "id": "M12_33_04",
@@ -6429,7 +6429,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 3,
     "hint": "y' = -4x³ + 4x = 0 ⇔ x = 0, x = 1 (trên [0; 2]).",
-    "explanation": "Bước 1: Kiến thức nền: GTLN trên đoạn đạt tại điểm tới hạn thuộc đoạn hoặc tại đầu mút. y' = -4x³ + 4x = -4x(x - 1)(x + 1) = 0 ⇔ x = 0, x = 1 (x = -1 ∉ [0; 2]).\nBước 2: y(0) = 3; y(1) = -1 + 2 + 3 = 4; y(2) = -16 + 8 + 3 = -5.\nBước 3: So sánh: giá trị lớn nhất là 4 (tại x = 1).\nLỗi thường gặp: kết quả 3 là giá trị tại đầu mút x = 0 (quên điểm tới hạn x = 1); kết quả -5 là giá trị nhỏ nhất; kết quả 5 không đạt được tại điểm nào."
+    "explanation": "Bước 1: Kiến thức nền: GTLN trên đoạn đạt tại điểm tới hạn thuộc đoạn hoặc tại đầu mút. y' = -4x³ + 4x = -4x(x - 1)(x + 1) = 0 ⇔ x = 0, x = 1 (x = -1 ∉ [0; 2]).\nBước 2: y(0) = 3; y(1) = -1 + 2 + 3 = 4; y(2) = -16 + 8 + 3 = -5.\nBước 3: So sánh: giá trị lớn nhất là 4 (tại x = 1).\nLỗi thường gặp: kết quả 3 là giá trị tại đầu mút x = 0 (quên điểm tới hạn x = 1); kết quả -5 là giá trị nhỏ nhất; kết quả 5 không đạt được tại điểm nào.\nKiểm tra: y = 4 - (x² - 1)² nên y ≤ 4 với mọi x và bằng 4 khi x = ±1; điều này khẳng định giá trị lớn nhất là 4, đạt tại x = 1 thuộc [0; 2]."
   },
   {
     "id": "M12_33_05",
@@ -6467,7 +6467,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 2,
     "hint": "V = π ∫[0→1] (x²)² dx = π ∫[0→1] x⁴ dx.",
-    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = x² nên f²(x) = x⁴.\nBước 2: V = π∫[0→1] x⁴ dx = π·[x⁵/5] từ 0 đến 1 = π/5.\nBước 3: Lỗi thường gặp: kết quả 1/5 thiếu thừa số π; kết quả π/3 là π∫x² dx (quên bình phương hàm); kết quả π/2 là π∫x dx.\nMẹo: bình phương hàm f(x) = x² cho x⁴, nên nguyên hàm là x⁵/5."
+    "explanation": "Bước 1: Kiến thức nền: V = π∫[a→b] f²(x) dx với f(x) = x² nên f²(x) = x⁴.\nBước 2: V = π∫[0→1] x⁴ dx = π·[x⁵/5] từ 0 đến 1 = π/5.\nBước 3: Lỗi thường gặp: kết quả 1/5 thiếu thừa số π; kết quả π/3 là π∫x² dx (quên bình phương hàm); kết quả π/2 là π∫x dx.\nMẹo: bình phương hàm f(x) = x² cho x⁴, nên nguyên hàm là x⁵/5.\nKiểm tra: y = x² nằm giữa 0 và 1 trên [0; 1] nên thể tích nhỏ hơn hình trụ bán kính 1, cao 1 (π). Ngoài ra quay y = x cho π/3 (hình nón) mà x² ≤ x nên thể tích phải nhỏ hơn π/3, đúng với π/5."
   },
   {
     "id": "M12_33_07",
@@ -6486,7 +6486,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "P(A) = P(B)·P(A|B) + P(B')·P(A|B').",
-    "explanation": "Bước 1: Kiến thức nền: công thức xác suất toàn phần P(A) = P(B)·P(A|B) + P(B')·P(A|B'), với P(B') = 1 - 0.25 = 0.75.\nBước 2: P(A) = 0.25·0.8 + 0.75·0.4 = 0.20 + 0.30 = 0.5.\nBước 3: Lỗi thường gặp: kết quả 0.6 là trung bình cộng đơn giản (0.8 + 0.4)/2, bỏ qua trọng số 0.25/0.75; kết quả 0.2 chỉ là nhánh B; kết quả 0.3 chỉ là nhánh B'.\nMẹo: kết quả nằm giữa 0.4 và 0.8, gần 0.4 hơn vì B' có trọng số lớn hơn."
+    "explanation": "Bước 1: Kiến thức nền: công thức xác suất toàn phần P(A) = P(B)·P(A|B) + P(B')·P(A|B'), với P(B') = 1 - 0.25 = 0.75.\nBước 2: P(A) = 0.25·0.8 + 0.75·0.4 = 0.20 + 0.30 = 0.5.\nBước 3: Lỗi thường gặp: kết quả 0.6 là trung bình cộng đơn giản (0.8 + 0.4)/2, bỏ qua trọng số 0.25/0.75; kết quả 0.2 chỉ là nhánh B; kết quả 0.3 chỉ là nhánh B'.\nMẹo: kết quả nằm giữa 0.4 và 0.8, gần 0.4 hơn vì B' có trọng số lớn hơn.\nKiểm tra: 0.5 nằm giữa 0.4 và 0.8; cách 0.4 là 0.1 và cách 0.8 là 0.3, tỉ lệ 1 : 3 ngược với tỉ lệ trọng số 0.75 : 0.25, đúng tính chất trung bình có trọng số."
   },
   {
     "id": "M12_33_08",
@@ -6524,7 +6524,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Giá trị đại diện là 1, 3, 5; x̄ = 3.",
-    "explanation": "Bước 1: Kiến thức nền: s² = Σnᵢ(cᵢ - x̄)²/n với cᵢ là giá trị đại diện. Ở đây c = 1, 3, 5; cỡ mẫu n = 1 + 2 + 1 = 4; x̄ = (1·1 + 2·3 + 1·5)/4 = 12/4 = 3.\nBước 2: s² = [1·(1 - 3)² + 2·(3 - 3)² + 1·(5 - 3)²]/4 = (4 + 0 + 4)/4 = 2.\nBước 3: Lỗi thường gặp: kết quả √2 là độ lệch chuẩn, không phải phương sai; kết quả 4 là quên chia cho n = 4 (chia cho 2); kết quả 1 là chia 8 cho 8 hoặc bỏ tần số.\nMẹo: nhóm giữa trùng x̄ nên không đóng góp vào tổng."
+    "explanation": "Bước 1: Kiến thức nền: s² = Σnᵢ(cᵢ - x̄)²/n với cᵢ là giá trị đại diện. Ở đây c = 1, 3, 5; cỡ mẫu n = 1 + 2 + 1 = 4; x̄ = (1·1 + 2·3 + 1·5)/4 = 12/4 = 3.\nBước 2: s² = [1·(1 - 3)² + 2·(3 - 3)² + 1·(5 - 3)²]/4 = (4 + 0 + 4)/4 = 2.\nBước 3: Lỗi thường gặp: kết quả √2 là độ lệch chuẩn, không phải phương sai; kết quả 4 là quên chia cho n = 4 (chia cho 2); kết quả 1 là chia 8 cho 8 hoặc bỏ tần số.\nMẹo: nhóm giữa trùng x̄ nên không đóng góp vào tổng.\nKiểm tra: dữ liệu đại diện 1, 3, 3, 5 đối xứng quanh 3 nên x̄ = 3; bình phương độ lệch lần lượt 4, 0, 0, 4 cộng được 8, chia n = 4 được 2."
   },
   {
     "id": "M12_33_10",
@@ -6790,7 +6790,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 0,
     "hint": "Đổi cận: ∫[1→3] g(x)dx = -∫[3→1] g(x)dx = -2.",
-    "explanation": "Bước 1: Kiến thức nền: đổi thứ tự cận thì tích phân đổi dấu: ∫[a→b] g(x)dx = -∫[b→a] g(x)dx. Do đó ∫[1→3] g(x)dx = -∫[3→1] g(x)dx = -2.\nBước 2: Tính chất tuyến tính: ∫[1→3] [f(x) + g(x)]dx = ∫[1→3] f(x)dx + ∫[1→3] g(x)dx = 5 + (-2) = 3.\nBước 3: Lỗi thường gặp: kết quả 7 là quên đổi dấu (5 + 2); kết quả -3 là đổi dấu nhầm cho cả f; kết quả 10 là nhân 5·2.\nMẹo: luôn đưa các tích phân về cùng chiều cận (từ nhỏ đến lớn) trước khi cộng."
+    "explanation": "Bước 1: Kiến thức nền: đổi thứ tự cận thì tích phân đổi dấu: ∫[a→b] g(x)dx = -∫[b→a] g(x)dx. Do đó ∫[1→3] g(x)dx = -∫[3→1] g(x)dx = -2.\nBước 2: Tính chất tuyến tính: ∫[1→3] [f(x) + g(x)]dx = ∫[1→3] f(x)dx + ∫[1→3] g(x)dx = 5 + (-2) = 3.\nBước 3: Lỗi thường gặp: kết quả 7 là quên đổi dấu (5 + 2); kết quả -3 là đổi dấu nhầm cho cả f; kết quả 10 là nhân 5·2.\nMẹo: luôn đưa các tích phân về cùng chiều cận (từ nhỏ đến lớn) trước khi cộng.\nKiểm tra: chọn hằng số f = 5/2 và g = -1 trên [1; 3] (độ dài 2) cho tích phân 5 và -2 đúng giả thiết; khi đó f + g = 3/2 và tích phân bằng 3."
   },
   {
     "id": "M12_35_04",
@@ -6866,7 +6866,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Chia tử cho mẫu: (2x + 1)/(x + 1) = 2 - 1/(x + 1).",
-    "explanation": "Bước 1: Kiến thức nền: với phân thức bậc nhất trên bậc nhất, tách phần nguyên: (2x + 1)/(x + 1) = (2(x + 1) - 1)/(x + 1) = 2 - 1/(x + 1).\nBước 2: I = [2x - ln|x + 1|] từ 0 đến 1 = (2 - ln 2) - (0 - ln 1) = 2 - ln 2. So sánh với a + b·ln 2 ta được a = 2, b = -1.\nBước 3: Vậy a + b = 2 + (-1) = 1.\nLỗi thường gặp: kết quả 3 là lấy b = +1 (quên dấu trừ trước ln 2); kết quả 2 chỉ là a; kết quả 0 là lấy a = 1 hoặc nhầm tách phân thức."
+    "explanation": "Bước 1: Kiến thức nền: với phân thức bậc nhất trên bậc nhất, tách phần nguyên: (2x + 1)/(x + 1) = (2(x + 1) - 1)/(x + 1) = 2 - 1/(x + 1).\nBước 2: I = [2x - ln|x + 1|] từ 0 đến 1 = (2 - ln 2) - (0 - ln 1) = 2 - ln 2. So sánh với a + b·ln 2 ta được a = 2, b = -1.\nBước 3: Vậy a + b = 2 + (-1) = 1.\nLỗi thường gặp: kết quả 3 là lấy b = +1 (quên dấu trừ trước ln 2); kết quả 2 chỉ là a; kết quả 0 là lấy a = 1 hoặc nhầm tách phân thức.\nKiểm tra: 2 - ln 2 ≈ 2 - 0,693 = 1,307; hàm (2x + 1)/(x + 1) tăng từ 1 đến 1,5 trên [0; 1] nên tích phân nằm giữa 1 và 1,5; giá trị 1,307 thỏa."
   },
   {
     "id": "M12_35_08",
@@ -6923,7 +6923,7 @@ export const QUESTION_BANK_MATH12 = [
     ],
     "correctIndex": 1,
     "hint": "Tính P(B) theo công thức xác suất toàn phần rồi áp dụng công thức Bayes.",
-    "explanation": "Bước 1: Kiến thức nền: xác suất toàn phần P(B) = P(A)·P(B|A) + P(A')·P(B|A'), với P(A') = 1 - 0.4 = 0.6.\nBước 2: P(B) = 0.4·0.5 + 0.6·0.25 = 0.20 + 0.15 = 0.35. Công thức Bayes: P(A|B) = P(A)·P(B|A)/P(B) = 0.20/0.35 = 20/35 = 4/7.\nBước 3: Lỗi thường gặp: kết quả 3/7 là xác suất của nhánh A' (0.15/0.35), tức P(A'|B) = 1 - 4/7; kết quả 5/7 và 2/7 do tính sai tử số hoặc mẫu số.\nKiểm tra: P(A|B) + P(A'|B) = 4/7 + 3/7 = 1."
+    "explanation": "Bước 1: Kiến thức nền: xác suất toàn phần P(B) = P(A)·P(B|A) + P(A')·P(B|A'), với P(A') = 1 - 0.4 = 0.6.\nBước 2: P(B) = 0.4·0.5 + 0.6·0.25 = 0.20 + 0.15 = 0.35. Công thức Bayes: P(A|B) = P(A)·P(B|A)/P(B) = 0.20/0.35 = 20/35 = 4/7.\nBước 3: Lỗi thường gặp: kết quả 3/7 là xác suất của nhánh A' (0.15/0.35), tức P(A'|B) = 1 - 4/7; kết quả 5/7 và 2/7 do tính sai tử số hoặc mẫu số.\nKiểm tra: P(A|B) + P(A'|B) = 4/7 + 3/7 = 1.\nKiểm tra bằng số: giả sử 1000 phép thử, A xảy ra 400 lần, trong đó B xảy ra 200 lần; A' xảy ra 600 lần, trong đó B xảy ra 150 lần. Tổng B = 350 nên P(A|B) = 200/350 = 4/7."
   }
 ];
 

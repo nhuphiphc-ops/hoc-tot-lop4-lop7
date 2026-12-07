@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { MathRenderer } from './MathRenderer';
 import sounds from '../utils/soundEffects';
+import { getQuestionType, QUESTION_TYPE_LABEL, TF_LABELS, formatCorrectAnswer, gradeQuestion } from '../utils/questionTypes';
 
 export const ExplanationView = ({ 
   resultData,
@@ -116,6 +117,9 @@ export const ExplanationView = ({
           const isCorrect = item.isCorrect;
           const userChoice = item.selectedIndex;
           const correctChoice = q.correctIndex;
+          const qType = getQuestionType(q);
+          const userAnswer = item.userAnswer !== undefined ? item.userAnswer : item.selectedIndex;
+          const tfRight = qType === 'tf' ? gradeQuestion(q, userAnswer).right : 0;
 
           return (
             <div
@@ -136,6 +140,11 @@ export const ExplanationView = ({
                   <span className="text-xs px-2.5 py-0.5 bg-slate-100 text-slate-700 font-bold rounded-lg">
                     {q.topic}
                   </span>
+                  {qType !== 'mcq' && (
+                    <span className="text-xs px-2.5 py-0.5 bg-indigo-100 text-indigo-800 font-black rounded-lg">
+                      {QUESTION_TYPE_LABEL[qType]}
+                    </span>
+                  )}
                 </div>
 
                 <div className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black border ${
@@ -151,7 +160,7 @@ export const ExplanationView = ({
                   ) : (
                     <>
                       <XCircle className="w-4 h-4 text-rose-600" />
-                      <span>CHƯA ĐÚNG</span>
+                      <span>{qType === 'tf' && tfRight > 0 ? `ĐÚNG ${tfRight}/4 Ý` : 'CHƯA ĐÚNG'}</span>
                     </>
                   )}
                 </div>
@@ -162,9 +171,59 @@ export const ExplanationView = ({
                 <MathRenderer text={q.question} />
               </div>
 
+              {/* Đúng / Sai: từng ý với đáp án đúng và lựa chọn của bé */}
+              {qType === 'tf' && (
+                <div className="space-y-2.5 mb-5">
+                  {(q.options || []).map((stmt, sIdx) => {
+                    const want = q.answers?.[sIdx];
+                    const got = Array.isArray(userAnswer) ? userAnswer[sIdx] : null;
+                    const ok = got === want;
+                    return (
+                      <div
+                        key={sIdx}
+                        className={`p-3.5 rounded-2xl border-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2 ${
+                          ok ? 'bg-emerald-50/80 border-emerald-300' : 'bg-rose-50/80 border-rose-300'
+                        }`}
+                      >
+                        <div className="flex items-start gap-3 min-w-0">
+                          <span className={`w-8 h-8 rounded-xl font-black text-sm flex items-center justify-center shrink-0 ${ok ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white'}`}>
+                            {TF_LABELS[sIdx]}
+                          </span>
+                          <span className="text-sm sm:text-base font-bold text-slate-800 leading-relaxed">
+                            <MathRenderer text={stmt} />
+                          </span>
+                        </div>
+                        <div className="flex items-center gap-2 shrink-0 text-[11px] font-black">
+                          <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">
+                            Đáp án: {want ? 'Đúng' : 'Sai'}
+                          </span>
+                          <span className={`px-2 py-0.5 rounded-full border ${ok ? 'bg-emerald-100 text-emerald-800 border-emerald-300' : 'bg-rose-100 text-rose-800 border-rose-300'}`}>
+                            Bé chọn: {got === true ? 'Đúng' : got === false ? 'Sai' : 'Bỏ trống'}
+                          </span>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+
+              {/* Trả lời ngắn: đáp án của bé và đáp án đúng */}
+              {qType === 'short' && (
+                <div className="flex flex-wrap gap-3 mb-5">
+                  <div className={`px-4 py-3 rounded-2xl border-2 font-black ${isCorrect ? 'bg-emerald-50 border-emerald-400 text-emerald-900' : 'bg-rose-50 border-rose-400 text-rose-900'}`}>
+                    <div className="text-[11px] uppercase tracking-wider opacity-70">Bé điền</div>
+                    <div className="text-lg">{typeof userAnswer === 'string' && userAnswer !== '' ? userAnswer : 'Bỏ trống'}</div>
+                  </div>
+                  <div className="px-4 py-3 rounded-2xl border-2 bg-emerald-50 border-emerald-400 text-emerald-900 font-black">
+                    <div className="text-[11px] uppercase tracking-wider opacity-70">Đáp án đúng</div>
+                    <div className="text-lg">{formatCorrectAnswer(q)}</div>
+                  </div>
+                </div>
+              )}
+
               {/* 4 Options with Status Coloring */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
-                {q.options.map((opt, optIdx) => {
+              <div className={`${qType === 'mcq' ? 'grid' : 'hidden'} grid-cols-1 sm:grid-cols-2 gap-3 mb-5`}>
+                {qType === 'mcq' && q.options.map((opt, optIdx) => {
                   const isUserSelection = userChoice === optIdx;
                   const isTargetCorrect = correctChoice === optIdx;
 

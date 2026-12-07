@@ -14,6 +14,7 @@ import {
 import { MathRenderer } from './MathRenderer';
 import { Scratchpad } from './Scratchpad';
 import sounds from '../utils/soundEffects';
+import { getQuestionType, QUESTION_TYPE_LABEL, TF_LABELS, isAnswered, gradeQuestion } from '../utils/questionTypes';
 
 export const QuizArena = ({ 
   quizConfig,
@@ -143,7 +144,8 @@ export const QuizArena = ({
 
   const currentQuestion = questions[currentIndex] || questions[0];
 
-  const answeredCount = Object.keys(answers).length;
+  const answeredCount = questions.filter((q, i) => isAnswered(q, answers[i])).length;
+  const currentType = getQuestionType(currentQuestion);
   const progressPercent = Math.round(((currentIndex + 1) / totalQuestions) * 100);
 
   // Format time (MM:SS)
@@ -159,6 +161,22 @@ export const QuizArena = ({
       ...prev,
       [currentIndex]: optIndex
     }));
+  };
+
+  // Đúng/Sai: chọn Đúng hoặc Sai cho từng ý a,b,c,d (bấm lại để bỏ chọn)
+  const handleSelectTf = (stmtIdx, value) => {
+    sounds.playSelect();
+    setAnswers(prev => {
+      const cur = Array.isArray(prev[currentIndex]) ? [...prev[currentIndex]] : [null, null, null, null];
+      cur[stmtIdx] = cur[stmtIdx] === value ? null : value;
+      return { ...prev, [currentIndex]: cur };
+    });
+  };
+
+  // Trả lời ngắn: chỉ nhận chữ số, dấu trừ, dấu phẩy/chấm
+  const handleShortChange = (text) => {
+    const cleaned = text.replace(/[^0-9.,\-−]/g, '').slice(0, 8);
+    setAnswers(prev => ({ ...prev, [currentIndex]: cleaned }));
   };
 
   const handleToggleFlag = () => {
@@ -203,18 +221,23 @@ export const QuizArena = ({
 
     // Compute results
     let correctCount = 0;
+    let creditSum = 0;
     const details = questions.map((q, idx) => {
-      const selectedIndex = answers[idx] !== undefined ? answers[idx] : null;
-      const isCorrect = selectedIndex === q.correctIndex;
+      const userAnswer = answers[idx] !== undefined ? answers[idx] : null;
+      const { credit, isCorrect } = gradeQuestion(q, userAnswer);
       if (isCorrect) correctCount++;
+      creditSum += credit;
       return {
         question: q,
-        selectedIndex,
+        // selectedIndex giữ nguyên ý nghĩa cũ cho câu trắc nghiệm; userAnswer dùng cho mọi dạng câu
+        selectedIndex: getQuestionType(q) === 'mcq' ? userAnswer : null,
+        userAnswer,
+        credit,
         isCorrect
       };
     });
 
-    const score = Math.round((correctCount / totalQuestions) * 100);
+    const score = Math.round((creditSum / totalQuestions) * 100);
     const timeSpent = activeTimeLimit - timeLeft;
 
     try {
@@ -324,6 +347,11 @@ export const QuizArena = ({
             }`}>
               {currentQuestion.difficulty === 'easy' ? 'Dễ' : currentQuestion.difficulty === 'medium' ? 'Trung bình' : 'Nâng cao'}
             </span>
+            {currentType !== 'mcq' && (
+              <span className="text-[11px] font-black px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800">
+                {QUESTION_TYPE_LABEL[currentType]}
+              </span>
+            )}
           </div>
 
           {/* Flag & Hint Tools */}
@@ -374,9 +402,74 @@ export const QuizArena = ({
           <MathRenderer text={currentQuestion.question} />
         </div>
 
+        {/* Đúng / Sai: 4 ý a,b,c,d, mỗi ý chọn Đúng hoặc Sai */}
+        {currentType === 'tf' && (
+          <div className="space-y-3 pt-2">
+            <p className="text-xs font-bold text-slate-500">
+              Với mỗi ý a), b), c), d) hãy chọn <span className="text-emerald-600">Đúng</span> hoặc <span className="text-rose-600">Sai</span>. Đúng 1 ý: 0,1 • 2 ý: 0,25 • 3 ý: 0,5 • 4 ý: 1 điểm.
+            </p>
+            {(currentQuestion.options || []).map((stmt, sIdx) => {
+              const cur = Array.isArray(answers[currentIndex]) ? answers[currentIndex][sIdx] : null;
+              return (
+                <div key={sIdx} className="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center gap-3">
+                  <div className="flex items-start gap-3 flex-1 min-w-0">
+                    <span className="w-8 h-8 rounded-xl bg-white border-2 border-slate-300 text-slate-600 font-black text-sm flex items-center justify-center shrink-0">
+                      {TF_LABELS[sIdx]}
+                    </span>
+                    <div className="text-base sm:text-lg font-bold text-slate-800 leading-relaxed">
+                      <MathRenderer text={stmt} />
+                    </div>
+                  </div>
+                  <div className="flex gap-2 shrink-0 self-end sm:self-auto">
+                    <button
+                      onClick={() => handleSelectTf(sIdx, true)}
+                      className={`px-4 py-2 rounded-xl border-2 font-black text-sm transition-all ${
+                        cur === true
+                          ? 'bg-emerald-500 border-emerald-600 text-white shadow-bouncy-sm'
+                          : 'bg-white border-slate-300 text-slate-600 hover:border-emerald-400'
+                      }`}
+                    >
+                      Đúng
+                    </button>
+                    <button
+                      onClick={() => handleSelectTf(sIdx, false)}
+                      className={`px-4 py-2 rounded-xl border-2 font-black text-sm transition-all ${
+                        cur === false
+                          ? 'bg-rose-500 border-rose-600 text-white shadow-bouncy-sm'
+                          : 'bg-white border-slate-300 text-slate-600 hover:border-rose-400'
+                      }`}
+                    >
+                      Sai
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        {/* Trả lời ngắn: điền đáp án số */}
+        {currentType === 'short' && (
+          <div className="space-y-2 pt-2">
+            <label className="text-xs font-bold text-slate-500 block">
+              Điền đáp án (số). Dùng dấu phẩy hoặc dấu chấm cho số thập phân; làm tròn theo yêu cầu của đề.
+            </label>
+            <input
+              type="text"
+              inputMode="text"
+              autoComplete="off"
+              maxLength={8}
+              value={typeof answers[currentIndex] === 'string' ? answers[currentIndex] : ''}
+              onChange={(e) => handleShortChange(e.target.value)}
+              placeholder="Ví dụ: -1,5"
+              className="w-full sm:w-64 px-4 py-3 rounded-2xl border-2 border-amber-300 bg-white text-xl font-black text-slate-800 focus:outline-none focus:ring-4 focus:ring-amber-300/50 focus:border-amber-500"
+            />
+          </div>
+        )}
+
         {/* 4 Options Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
-          {currentQuestion.options.map((opt, optIdx) => {
+        <div className={`${currentType === 'mcq' ? 'grid' : 'hidden'} grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2`}>
+          {currentType === 'mcq' && currentQuestion.options.map((opt, optIdx) => {
             const isSelected = answers[currentIndex] === optIdx;
             return (
               <button
@@ -457,8 +550,8 @@ export const QuizArena = ({
         </div>
 
         <div className="flex flex-wrap gap-2">
-          {questions.map((_, qIdx) => {
-            const isAnswered = answers[qIdx] !== undefined;
+          {questions.map((qItem, qIdx) => {
+            const isAnswered_ = isAnswered(qItem, answers[qIdx]);
             const isCurrent = currentIndex === qIdx;
             const isFlagged = flagged[qIdx];
 
@@ -471,7 +564,7 @@ export const QuizArena = ({
                     ? 'ring-2 ring-amber-500 ring-offset-2 scale-110 z-10'
                     : ''
                 } ${
-                  isAnswered
+                  isAnswered_
                     ? 'bg-amber-400 text-amber-950 font-black'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}

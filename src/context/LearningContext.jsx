@@ -130,6 +130,7 @@ import { STAGES_TECH11, TOPIC_CATEGORIES_TECH11, WEEKS_METADATA_TECH11, QUESTION
 
 
 // Grade 12 (THPT 2026) Data - 11 Subjects for Nguyen Nhat Minh
+import { withExamFormatForWeek, withExamFormatFiltered } from '../data/grade12/examFormat.js';
 import { STAGES_MATH12, TOPIC_CATEGORIES_MATH12, WEEKS_METADATA_MATH12, QUESTION_BANK_MATH12, getQuestionsByWeekMath12, getFilteredQuestionsMath12 } from '../data/grade12/math/questionBankMath12.js';
 import { STAGES_LIT12, TOPIC_CATEGORIES_LIT12, WEEKS_METADATA_LIT12, QUESTION_BANK_LIT12, getQuestionsByWeekLit12, getFilteredQuestionsLit12 } from '../data/grade12/literature/questionBankLit12.js';
 import { STAGES_ENG12, TOPIC_CATEGORIES_ENG12, WEEKS_METADATA_ENG12, QUESTION_BANK_ENG12, getQuestionsByWeekEng12, getFilteredQuestionsEng12 } from '../data/grade12/english/questionBankEng12.js';
@@ -2228,11 +2229,11 @@ const [g6EngWrong, setG6EngWrong] = useState(() => { try { const s = localStorag
       if (currentSubject === 'technology') return getQuestionsByWeekTECH7(weekNum);
     }
     if (isGrade12) {
-      if (currentSubject === 'math') return getQuestionsByWeekMath12(weekNum);
+      if (currentSubject === 'math') return withExamFormatForWeek('math', weekNum, getQuestionsByWeekMath12(weekNum));
       if (currentSubject === 'vietnamese') return getQuestionsByWeekLit12(weekNum);
       if (currentSubject === 'english') return getQuestionsByWeekEng12(weekNum);
-      if (currentSubject === 'physics') return getQuestionsByWeekPhysics12(weekNum);
-      if (currentSubject === 'chemistry') return getQuestionsByWeekChem12(weekNum);
+      if (currentSubject === 'physics') return withExamFormatForWeek('physics', weekNum, getQuestionsByWeekPhysics12(weekNum));
+      if (currentSubject === 'chemistry') return withExamFormatForWeek('chemistry', weekNum, getQuestionsByWeekChem12(weekNum));
       if (currentSubject === 'biology') return getQuestionsByWeekBio12(weekNum);
       if (currentSubject === 'history') return getQuestionsByWeekHist12(weekNum);
       if (currentSubject === 'geography') return getQuestionsByWeekGeo12(weekNum);
@@ -2371,11 +2372,11 @@ const [g6EngWrong, setG6EngWrong] = useState(() => { try { const s = localStorag
       if (currentSubject === 'technology') return getFilteredQuestionsTECH7(params);
     }
     if (isGrade12) {
-      if (currentSubject === 'math') return getFilteredQuestionsMath12(params);
+      if (currentSubject === 'math') return withExamFormatFiltered('math', params, getFilteredQuestionsMath12(params));
       if (currentSubject === 'vietnamese') return getFilteredQuestionsLit12(params);
       if (currentSubject === 'english') return getFilteredQuestionsEng12(params);
-      if (currentSubject === 'physics') return getFilteredQuestionsPhysics12(params);
-      if (currentSubject === 'chemistry') return getFilteredQuestionsChem12(params);
+      if (currentSubject === 'physics') return withExamFormatFiltered('physics', params, getFilteredQuestionsPhysics12(params));
+      if (currentSubject === 'chemistry') return withExamFormatFiltered('chemistry', params, getFilteredQuestionsChem12(params));
       if (currentSubject === 'biology') return getFilteredQuestionsBio12(params);
       if (currentSubject === 'history') return getFilteredQuestionsHist12(params);
       if (currentSubject === 'geography') return getFilteredQuestionsGeo12(params);
