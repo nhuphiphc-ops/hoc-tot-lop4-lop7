@@ -131,6 +131,7 @@ import { STAGES_TECH11, TOPIC_CATEGORIES_TECH11, WEEKS_METADATA_TECH11, QUESTION
 
 // Grade 12 (THPT 2026) Data - 11 Subjects for Nguyen Nhat Minh
 import { withExamFormatForWeek, withExamFormatFiltered } from '../data/grade12/examFormat.js';
+import { withExamFormat8ForWeek, withExamFormat8Filtered } from '../data/grade8/examFormat8.js';
 import { STAGES_MATH12, TOPIC_CATEGORIES_MATH12, WEEKS_METADATA_MATH12, QUESTION_BANK_MATH12, getQuestionsByWeekMath12, getFilteredQuestionsMath12 } from '../data/grade12/math/questionBankMath12.js';
 import { STAGES_LIT12, TOPIC_CATEGORIES_LIT12, WEEKS_METADATA_LIT12, QUESTION_BANK_LIT12, getQuestionsByWeekLit12, getFilteredQuestionsLit12 } from '../data/grade12/literature/questionBankLit12.js';
 import { STAGES_ENG12, TOPIC_CATEGORIES_ENG12, WEEKS_METADATA_ENG12, QUESTION_BANK_ENG12, getQuestionsByWeekEng12, getFilteredQuestionsEng12 } from '../data/grade12/english/questionBankEng12.js';
@@ -2135,9 +2136,9 @@ const [g6EngWrong, setG6EngWrong] = useState(() => { try { const s = localStorag
     }
 
     if (isGrade8) {
-      if (currentSubject === 'math') return getQuestionsByWeekMath8(weekNum);
+      if (currentSubject === 'math') return withExamFormat8ForWeek('math', weekNum, getQuestionsByWeekMath8(weekNum));
         if (currentSubject === 'english') return getQuestionsByWeekEng8(weekNum);
-        if (currentSubject === 'science') return getQuestionsByWeekSci8(weekNum);
+        if (currentSubject === 'science') return withExamFormat8ForWeek('science', weekNum, getQuestionsByWeekSci8(weekNum));
         if (currentSubject === 'history_geo') return getQuestionsByWeekHG8(weekNum);
         if (currentSubject === 'informatics') return getQuestionsByWeekIT8(weekNum);
         if (currentSubject === 'civics') return getQuestionsByWeekCiv8(weekNum);
@@ -2278,9 +2279,9 @@ const [g6EngWrong, setG6EngWrong] = useState(() => { try { const s = localStorag
     }
 
     if (isGrade8) {
-      if (currentSubject === 'math') return getFilteredQuestionsMath8(params);
+      if (currentSubject === 'math') return withExamFormat8Filtered('math', params, getFilteredQuestionsMath8(params));
         if (currentSubject === 'english') return getFilteredQuestionsEng8(params);
-        if (currentSubject === 'science') return getFilteredQuestionsSci8(params);
+        if (currentSubject === 'science') return withExamFormat8Filtered('science', params, getFilteredQuestionsSci8(params));
         if (currentSubject === 'history_geo') return getFilteredQuestionsHG8(params);
         if (currentSubject === 'informatics') return getFilteredQuestionsIT8(params);
         if (currentSubject === 'civics') return getFilteredQuestionsCiv8(params);
