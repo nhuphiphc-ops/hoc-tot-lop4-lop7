@@ -132,6 +132,7 @@ import { STAGES_TECH11, TOPIC_CATEGORIES_TECH11, WEEKS_METADATA_TECH11, QUESTION
 // Grade 12 (THPT 2026) Data - 11 Subjects for Nguyen Nhat Minh
 import { withExamFormatForWeek, withExamFormatFiltered } from '../data/grade12/examFormat.js';
 import { withExamFormat8ForWeek, withExamFormat8Filtered } from '../data/grade8/examFormat8.js';
+import { withExamFormat7ForWeek, withExamFormat7Filtered } from '../data/grade7/examFormat7.js';
 import { STAGES_MATH12, TOPIC_CATEGORIES_MATH12, WEEKS_METADATA_MATH12, QUESTION_BANK_MATH12, getQuestionsByWeekMath12, getFilteredQuestionsMath12 } from '../data/grade12/math/questionBankMath12.js';
 import { STAGES_LIT12, TOPIC_CATEGORIES_LIT12, WEEKS_METADATA_LIT12, QUESTION_BANK_LIT12, getQuestionsByWeekLit12, getFilteredQuestionsLit12 } from '../data/grade12/literature/questionBankLit12.js';
 import { STAGES_ENG12, TOPIC_CATEGORIES_ENG12, WEEKS_METADATA_ENG12, QUESTION_BANK_ENG12, getQuestionsByWeekEng12, getFilteredQuestionsEng12 } from '../data/grade12/english/questionBankEng12.js';
@@ -2220,7 +2221,7 @@ const [g6EngWrong, setG6EngWrong] = useState(() => { try { const s = localStorag
       return [];
     }
     if (isGrade7) {
-      if (currentSubject === 'math') return getQuestionsByWeekMath7(weekNum);
+      if (currentSubject === 'math') return withExamFormat7ForWeek('math', weekNum, getQuestionsByWeekMath7(weekNum));
       if (currentSubject === 'vietnamese') return getQuestionsByWeekLit7(weekNum);
       if (currentSubject === 'english') return getQuestionsByWeekENG7(weekNum);
       if (currentSubject === 'science') return getQuestionsByWeekSCI7(weekNum);
@@ -2363,7 +2364,7 @@ const [g6EngWrong, setG6EngWrong] = useState(() => { try { const s = localStorag
       return [];
     }
     if (isGrade7) {
-      if (currentSubject === 'math') return getFilteredQuestionsMath7(params);
+      if (currentSubject === 'math') return withExamFormat7Filtered('math', params, getFilteredQuestionsMath7(params));
       if (currentSubject === 'vietnamese') return getFilteredQuestionsLit7(params);
       if (currentSubject === 'english') return getFilteredQuestionsENG7(params);
       if (currentSubject === 'science') return getFilteredQuestionsSCI7(params);
