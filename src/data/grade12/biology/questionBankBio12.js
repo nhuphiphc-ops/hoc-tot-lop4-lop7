@@ -280,36 +280,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Khái niệm mã di truyền",
     "category": "theory",
     "difficulty": "easy",
     "question": "Mã di truyền trên mRNA được đọc theo quy ước nào sau đây?",
     "options": [
-      "Cứ 4 nucleotide liên tiếp mã hóa cho một amino acid",
-      "Cứ 3 nucleotide liên tiếp (một codon) mã hóa cho một amino acid hoặc tín hiệu kết thúc",
       "Cứ 2 nucleotide liên tiếp mã hóa cho một amino acid",
-      "Mỗi nucleotide mã hóa trực tiếp cho một amino acid"
+      "Cứ 3 nucleotide liên tiếp (một codon) mã hóa cho một amino acid hoặc tín hiệu kết thúc",
+      "Mỗi nucleotide mã hóa trực tiếp cho một amino acid",
+      "Cứ 4 nucleotide liên tiếp mã hóa cho một amino acid"
     ],
     "correctIndex": 1,
     "hint": "Có 4 loại nucleotide nhưng có tới 20 loại amino acid, cần xét xem tổ hợp mấy nucleotide đủ để mã hóa.",
-    "explanation": "Mã di truyền là mã bộ ba: cứ 3 nucleotide liên tiếp trên mRNA tạo thành một codon. Vì chỉ có 4 loại nucleotide, nếu dùng 1 nucleotide sẽ có 4 tổ hợp, dùng 2 nucleotide có 4² = 16 tổ hợp, đều không đủ mã hóa 20 amino acid; dùng 3 nucleotide có 4³ = 64 tổ hợp, đủ và còn dư. Vì vậy các phương án 1, 2 nucleotide là sai, phương án 4 nucleotide không phải quy ước của tế bào."
+    "explanation": "Mã di truyền là mã bộ ba: cứ 3 nucleotide liên tiếp trên mRNA tạo thành một codon. Vì chỉ có 4 loại nucleotide, nếu dùng 1 nucleotide sẽ có 4 tổ hợp, dùng 2 nucleotide có 4² = 16 tổ hợp, đều không đủ mã hóa 20 amino acid; dùng 3 nucleotide có 4³ = 64 tổ hợp, đủ và còn dư. Vì vậy các ý \"1 nucleotide\" và \"2 nucleotide mã hóa một amino acid\" đều sai, còn ý \"4 nucleotide\" không phải quy ước của tế bào."
   },
   {
     "id": "B12_01_02",
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Số bộ ba mã hóa amino acid",
     "category": "theory",
     "difficulty": "easy",
     "question": "Trong 64 bộ ba của mã di truyền, có bao nhiêu bộ ba mã hóa cho các amino acid?",
     "options": [
-      "60",
-      "61",
       "62",
-      "64"
+      "64",
+      "61",
+      "60"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Trong 64 bộ ba có một số bộ ba chỉ làm tín hiệu kết thúc dịch mã (UAA, UAG, UGA).",
     "explanation": "Có 4³ = 64 bộ ba. Trong đó có 3 bộ ba kết thúc là UAA, UAG, UGA không mã hóa amino acid. Vậy số bộ ba mã hóa amino acid là 64 − 3 = 61. Con số 64 là sai vì tính cả bộ ba kết thúc. Con số 60 hay 62 thường do nhớ nhầm số bộ ba kết thúc hoặc trừ thêm bộ ba mở đầu AUG (AUG vừa là bộ ba mở đầu vừa mã hóa methionine nên vẫn thuộc 61 bộ ba)."
   },
@@ -318,17 +318,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Bộ ba mở đầu AUG",
     "category": "theory",
     "difficulty": "easy",
     "question": "Bộ ba mở đầu AUG trên mRNA của sinh vật nhân thực mã hóa amino acid nào?",
     "options": [
-      "Formylmethionine",
       "Methionine",
-      "Tryptophan",
-      "Valine"
+      "Valine",
+      "Formylmethionine",
+      "Tryptophan"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Amino acid mở đầu chuỗi polypeptide ở sinh vật nhân thực chưa được biến đổi thành dạng có gốc formyl.",
     "explanation": "AUG là bộ ba mở đầu, ở sinh vật nhân thực mã hóa methionine (Met). Ở sinh vật nhân sơ, AUG mã hóa formylmethionine (fMet), đây là chỗ học sinh hay nhầm. Valine được mã hóa bởi GUU, GUC, GUA, GUG; tryptophan chỉ do UGG mã hóa. Mẹo nhớ: AUG vừa là tín hiệu khởi đầu dịch mã, vừa mã hóa methionine, nên amino acid đầu tiên của chuỗi mới tổng hợp ở nhân thực là Met."
   },
@@ -337,7 +337,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Tính số nucleotide từ chiều dài gene",
     "category": "application",
     "difficulty": "medium",
     "question": "Một gene có chiều dài 408 nm. Tổng số nucleotide của gene là bao nhiêu?",
@@ -356,34 +356,34 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Tính số liên kết hydrogen",
     "category": "application",
     "difficulty": "medium",
     "question": "Một gene có 1800 nucleotide, trong đó loại A chiếm 30% tổng số nucleotide. Tổng số liên kết hydrogen của gene là bao nhiêu?",
     "options": [
-      "2340",
       "3240",
+      "1800",
       "2160",
-      "1800"
+      "2340"
     ],
     "correctIndex": 2,
     "hint": "Tính A, rồi G theo nguyên tắc A + G = N/2, sau đó dùng H = 2A + 3G.",
-    "explanation": "A = T = 30% × 1800 = 540. Vì A + G = N/2 = 900 nên G = X = 900 − 540 = 360. Số liên kết hydrogen H = 2A + 3G = 2 × 540 + 3 × 360 = 1080 + 1080 = 2160. Phương án 2340 do tính nhầm G = 30% rồi cộng A, G; phương án 1800 chính là số nucleotide; phương án 3240 do áp dụng 3 liên kết cho A và 2 liên kết cho G (đảo ngược cặp A-T có 2 liên kết, G-X có 3 liên kết)."
+    "explanation": "A = T = 30% × 1800 = 540. Vì A + G = N/2 = 900 nên G = X = 900 − 540 = 360. Số liên kết hydrogen H = 2A + 3G = 2 × 540 + 3 × 360 = 1080 + 1080 = 2160. Phương án 2340 do áp dụng 3 liên kết cho A và 2 liên kết cho G (3 × 540 + 2 × 360), tức đảo ngược số liên kết của cặp A-T và G-X; phương án 1800 chính là số nucleotide; phương án 3240 do nhầm G cũng bằng 540 rồi tính 3 liên kết cho mọi cặp. Mẹo: A-T có 2 liên kết, G-X có 3 liên kết."
   },
   {
     "id": "B12_01_06",
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Khối lượng phân tử gene",
     "category": "application",
     "difficulty": "medium",
     "question": "Một gene có 3000 nucleotide. Biết khối lượng trung bình của một nucleotide là 300 đvC, khối lượng phân tử của gene là bao nhiêu?",
     "options": [
       "900000 đvC",
-      "9000000 đvC",
       "300000 đvC",
-      "450000 đvC"
+      "450000 đvC",
+      "9000000 đvC"
     ],
     "correctIndex": 0,
     "hint": "M = N × 300 đvC, N là tổng số nucleotide cả hai mạch.",
@@ -394,17 +394,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Tính phổ biến của mã di truyền",
     "category": "theory",
     "difficulty": "medium",
     "question": "Hầu hết các loài sinh vật đều dùng chung một bộ mã di truyền. Điều này chứng tỏ điều gì?",
     "options": [
-      "Mọi loài đều có cùng số lượng gene",
-      "Mọi gene trong sinh giới đều có trình tự giống nhau",
       "Các loài sinh vật có nguồn gốc chung",
-      "Các loài đều có cùng bộ nhiễm sắc thể"
+      "Mọi loài đều có cùng số lượng gene",
+      "Các loài đều có cùng bộ nhiễm sắc thể",
+      "Mọi gene trong sinh giới đều có trình tự giống nhau"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Tính phổ biến của mã di truyền là bằng chứng sinh học phân tử ủng hộ một giả thuyết về nguồn gốc sinh giới.",
     "explanation": "Tính phổ biến của mã di truyền (cùng một codon mã hóa cùng một amino acid ở hầu hết các loài, từ vi khuẩn đến người) là một bằng chứng sinh học phân tử cho thấy các loài đều tiến hóa từ một tổ tiên chung. Các phương án còn lại sai: dùng chung bộ mã không có nghĩa là mọi loài có cùng số gene, cùng trình tự gene hay cùng bộ NST; chính trình tự gene khác nhau mới tạo nên sự đa dạng loài."
   },
@@ -413,17 +413,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Tính chiều dài gene từ liên kết hydrogen",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một gene có tổng số 3900 liên kết hydrogen và có 900 nucleotide loại G. Chiều dài của gene là bao nhiêu?",
     "options": [
-      "5100 Å",
+      "4080 Å",
       "3060 Å",
       "10200 Å",
-      "4080 Å"
+      "5100 Å"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Từ H = 2A + 3G tìm A, suy ra N = 2(A + G), rồi L = (N/2) × 3,4 Å.",
     "explanation": "Bước 1: H = 2A + 3G ⇒ 3900 = 2A + 3 × 900 ⇒ 2A = 1200 ⇒ A = 600. Bước 2: N = 2(A + G) = 2 × (600 + 900) = 3000 nucleotide. Bước 3: L = (N/2) × 3,4 = 1500 × 3,4 = 5100 Å. Phương án 10200 Å do nhân 3,4 với N thay vì N/2. Phương án 4080 Å ứng với N = 2400 và 3060 Å ứng với N = 1800, đều là kết quả của sai sót khi tìm A."
   },
@@ -432,13 +432,13 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Liên kết phosphodiester trong gene",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Gene có tổng 3000 nucleotide. Tổng số liên kết phosphodiester nối giữa các nucleotide kế tiếp trên cùng một mạch (của cả hai mạch) là bao nhiêu?",
     "options": [
-      "3000",
       "2999",
+      "3000",
       "5998",
       "2998"
     ],
@@ -451,17 +451,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 1,
     "semester": 1,
     "stage": 1,
-    "topic": "Gene & mã di truyền",
+    "topic": "Số bộ ba từ hỗn hợp nucleotide",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Tổng hợp nhân tạo một mRNA chỉ từ hỗn hợp ba loại ribonucleotide A, U và G. Số loại bộ ba tối đa trên mRNA này có khả năng mã hóa amino acid là bao nhiêu?",
     "options": [
+      "27",
       "64",
       "24",
-      "27",
       "21"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Số bộ ba tạo từ 3 loại nucleotide là 3³; sau đó loại các bộ ba kết thúc chỉ gồm A, U, G.",
     "explanation": "Từ 3 loại nucleotide có 3³ = 27 loại bộ ba. Cả ba bộ ba kết thúc UAA, UAG, UGA đều chỉ gồm A, U, G nên cùng nằm trong 27 bộ ba này. Các bộ ba mã hóa amino acid là 27 − 3 = 24. Phương án 27 quên loại bộ ba kết thúc, phương án 64 là tổng toàn bộ mã di truyền khi dùng đủ 4 loại nucleotide, phương án 21 do trừ thừa."
   },
@@ -470,17 +470,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Nguyên tắc nhân đôi DNA",
     "category": "theory",
     "difficulty": "easy",
     "question": "Quá trình nhân đôi DNA diễn ra theo những nguyên tắc nào?",
     "options": [
-      "Nguyên tắc bổ sung và nguyên tắc bảo toàn",
-      "Nguyên tắc bán bảo toàn và nguyên tắc khuôn mẫu một mạch",
       "Nguyên tắc bổ sung và nguyên tắc bán bảo toàn",
-      "Chỉ theo nguyên tắc bổ sung"
+      "Nguyên tắc bổ sung và nguyên tắc bảo toàn",
+      "Chỉ theo nguyên tắc bổ sung",
+      "Nguyên tắc bảo toàn và nguyên tắc khuôn mẫu"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Mỗi DNA con gồm một mạch cũ của DNA mẹ và một mạch mới tổng hợp.",
     "explanation": "Nhân đôi DNA tuân theo nguyên tắc bổ sung (A liên kết T bằng 2 liên kết hydrogen, G liên kết X bằng 3 liên kết hydrogen) và nguyên tắc bán bảo toàn (mỗi DNA con có một mạch của DNA mẹ, một mạch mới). Thí nghiệm của Meselson và Stahl đã chứng minh cơ chế bán bảo toàn, không phải bảo toàn (DNA mẹ giữ nguyên cả hai mạch). Các phương án còn lại thiếu hoặc sai một trong hai nguyên tắc."
   },
@@ -489,17 +489,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Enzyme trong nhân đôi DNA",
     "category": "theory",
     "difficulty": "easy",
     "question": "Enzyme nào có chức năng chính là lắp ráp các nucleotide tự do vào mạch DNA mới đang tổng hợp?",
     "options": [
-      "DNA polymerase",
-      "RNA polymerase",
       "Helicase",
-      "Ligase"
+      "Ligase",
+      "RNA polymerase",
+      "DNA polymerase"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Enzyme này nối nucleotide vào đầu 3'-OH của mạch đang kéo dài.",
     "explanation": "DNA polymerase gắn các nucleotide tự do vào đầu 3'-OH, kéo dài mạch mới theo chiều 5' → 3' theo nguyên tắc bổ sung với mạch khuôn. Helicase chỉ tháo xoắn, phá liên kết hydrogen giữa hai mạch. Ligase nối các đoạn Okazaki trên mạch gián đoạn. RNA polymerase tổng hợp RNA trong phiên mã (ở nhân đôi DNA thì primase, một dạng RNA polymerase đặc biệt, tạo đoạn mồi RNA)."
   },
@@ -508,17 +508,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Chiều tổng hợp mạch mới",
     "category": "theory",
     "difficulty": "easy",
     "question": "Trong nhân đôi DNA, mạch mới được tổng hợp liên tục là mạch có chiều tổng hợp như thế nào so với hướng mở của chạc chữ Y?",
     "options": [
       "Chiều 5' → 3' ngược với hướng tháo xoắn",
+      "Chiều 3' → 5' ngược hướng tháo xoắn",
       "Chiều 5' → 3' cùng hướng với chiều tháo xoắn của chạc chữ Y",
-      "Chiều 3' → 5' cùng hướng với chiều tháo xoắn",
-      "Chiều 3' → 5' ngược hướng tháo xoắn"
+      "Chiều 3' → 5' cùng hướng với chiều tháo xoắn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "DNA polymerase chỉ kéo dài mạch theo chiều 5' → 3'.",
     "explanation": "DNA polymerase chỉ tổng hợp mạch mới theo chiều 5' → 3'. Mạch khuôn có chiều 3' → 5' (tính từ chạc ba) cho phép tổng hợp mạch mới liên tục theo chiều cùng với hướng tháo xoắn. Mạch khuôn còn lại (5' → 3') buộc mạch mới tổng hợp ngược hướng tháo xoắn, thành từng đoạn ngắn (đoạn Okazaki) rồi được ligase nối lại. Không có enzyme nào tổng hợp mạch mới theo chiều 3' → 5'."
   },
@@ -527,36 +527,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Số DNA con sau nhiều lần nhân đôi",
     "category": "application",
     "difficulty": "medium",
     "question": "Một phân tử DNA nhân đôi liên tiếp 4 lần. Số phân tử DNA con được tạo ra là bao nhiêu?",
     "options": [
-      "8",
       "32",
-      "4",
-      "16"
+      "16",
+      "8",
+      "4"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Sau k lần nhân đôi, một DNA tạo ra 2^k DNA con.",
-    "explanation": "Số DNA con = 2^k = 2⁴ = 16. Phương án 8 là kết quả của 2³ (nhầm số lần). Phương án 32 là 2⁵. Phương án 4 là 2² hoặc do nhân 1 × 4. Cần nhớ nhân đôi liên tiếp theo cấp số nhân: mỗi lần số phân tử tăng gấp đôi, nên sau 4 lần có 16 phân tử."
+    "explanation": "Số DNA con = 2^k = 2⁴ = 16. Phương án 8 là kết quả của 2³ (nhầm số lần). Phương án 32 là 2⁵. Phương án 4 là 2² hoặc do nhân 1 × 4. Cần nhớ nhân đôi liên tiếp theo cấp số nhân: mỗi lần số phân tử tăng gấp đôi, nên sau 4 lần có 16 phân tử. Kiến thức nền: nhân đôi theo nguyên tắc bán bảo toàn nên trong 16 DNA con luôn có đúng 2 phân tử giữ lại một mạch cũ của DNA mẹ, 14 phân tử còn lại gồm hai mạch mới hoàn toàn."
   },
   {
     "id": "B12_02_05",
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Nhân đôi DNA đánh dấu đồng vị",
     "category": "application",
     "difficulty": "medium",
     "question": "Một DNA chứa 15N ở cả hai mạch được chuyển sang môi trường chỉ có 14N rồi nhân đôi 3 lần. Số phân tử DNA chỉ chứa 14N ở cả hai mạch là bao nhiêu?",
     "options": [
-      "6",
-      "8",
+      "2",
       "7",
-      "2"
+      "8",
+      "6"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Do nhân đôi bán bảo toàn nên luôn có 2 DNA con còn giữ một mạch 15N của DNA mẹ.",
     "explanation": "Sau 3 lần nhân đôi có 2³ = 8 phân tử DNA con. Hai mạch 15N của DNA mẹ chỉ tồn tại trong 2 phân tử (mỗi phân tử gồm một mạch 15N và một mạch 14N). Số phân tử chỉ chứa 14N = 8 − 2 = 6. Phương án 8 sai vì bỏ qua nguyên tắc bán bảo toàn. Phương án 2 là số phân tử còn 15N chứ không phải chỉ 14N. Phương án 7 do trừ 1 thay vì 2."
   },
@@ -565,36 +565,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Nucleotide môi trường cung cấp",
     "category": "application",
     "difficulty": "medium",
     "question": "Gene có 2400 nucleotide, trong đó A chiếm 20%. Gene nhân đôi 3 lần. Số nucleotide loại A môi trường nội bào cần cung cấp là bao nhiêu?",
     "options": [
-      "3360",
-      "1680",
+      "2880",
       "3840",
-      "2880"
+      "1440",
+      "3360"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Số nucleotide tự do cần cung cấp = số nucleotide mỗi loại × (2^k − 1).",
-    "explanation": "A = 20% × 2400 = 480. Với k = 3 lần nhân đôi, số nucleotide loại A cần cung cấp = 480 × (2³ − 1) = 480 × 7 = 3360. Phương án 3840 = 480 × 8 tính cả lượng A của gene ban đầu (tổng A có trong các gene con). Phương án 2880 = 480 × 6 do dùng (2^k − 2). Phương án 1680 = 480 × 3,5 là kết quả của nhầm công thức, không có cơ sở."
+    "explanation": "A = 20% × 2400 = 480. Với k = 3 lần nhân đôi, số nucleotide loại A cần cung cấp = 480 × (2³ − 1) = 480 × 7 = 3360. Phương án 3840 = 480 × 8 tính cả lượng A của gene ban đầu (tổng A có trong các gene con). Phương án 2880 = 480 × 6 do dùng (2^k − 2). Phương án 1440 = 480 × 3 do lấy hệ số bằng số lần nhân đôi (k) thay vì 2^k − 1."
   },
   {
     "id": "B12_02_07",
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Đơn vị tái bản và chạc chữ Y",
     "category": "application",
     "difficulty": "medium",
     "question": "Một phân tử DNA ở tế bào nhân thực có 20 đơn vị tái bản đang cùng nhân đôi, mỗi đơn vị tái bản có hai chạc chữ Y. Tổng số chạc chữ Y là bao nhiêu?",
     "options": [
+      "20",
       "10",
       "60",
-      "40",
-      "20"
+      "40"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Mỗi đơn vị tái bản (mắt tái bản) mở theo hai hướng nên có hai chạc.",
     "explanation": "Mỗi đơn vị tái bản hình thành một mắt tái bản và mở rộng theo cả hai hướng, nên có 2 chạc chữ Y. Với 20 đơn vị tái bản thì số chạc là 20 × 2 = 40. Phương án 20 nhầm số chạc với số đơn vị tái bản. Phương án 10 do chia đôi thay vì nhân đôi. Phương án 60 là kết quả của việc nhân thêm cho ba. DNA nhân thực dài nên có nhiều đơn vị tái bản để quá trình nhân đôi nhanh hơn."
   },
@@ -603,17 +603,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Liên kết hydrogen bị phá khi nhân đôi",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Gene có 2400 nucleotide với A = 480 nhân đôi liên tiếp 3 lần. Tổng số liên kết hydrogen bị phá vỡ trong cả quá trình là bao nhiêu?",
     "options": [
       "24960",
+      "9360",
       "21840",
-      "18720",
-      "9360"
+      "18720"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Tính H của gene, rồi nhân với tổng số gene tham gia nhân đôi qua các lần: 2^0 + 2^1 + ... + 2^(k−1) = 2^k − 1.",
     "explanation": "A = 480 ⇒ G = N/2 − A = 1200 − 480 = 720. H = 2A + 3G = 960 + 2160 = 3120. Qua 3 lần nhân đôi, số gene tham gia tháo xoắn là 1 + 2 + 4 = 7 (= 2³ − 1). Số liên kết hydrogen bị phá = 3120 × 7 = 21840. Phương án 24960 = 3120 × 8 tính cả lượng gene sau cùng không còn bị phá. Phương án 18720 = 3120 × 6 và 9360 = 3120 × 3 do sai công thức (2^k − 2 hoặc k)."
   },
@@ -622,17 +622,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Tính số nucleotide từ một mạch",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Mạch 1 của một gene có A = 150, T = 300, G = 400, X = 250. Gene nhân đôi 2 lần. Số nucleotide loại G môi trường cung cấp là bao nhiêu?",
     "options": [
-      "1300",
       "1950",
+      "1200",
       "2600",
-      "1200"
+      "1300"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Số G của gene = G1 + X1 (mạch 2 có G2 = X1). Cung cấp = số G × (2^k − 1).",
     "explanation": "Số G của gene = G1 + G2 = G1 + X1 = 400 + 250 = 650 (A = A1 + T1 = 450, N = 2 × (450 + 650) = 2200). Với k = 2: số G môi trường cung cấp = 650 × (2² − 1) = 650 × 3 = 1950. Phương án 2600 = 650 × 4 tính cả lượng G có sẵn ở gene ban đầu. Phương án 1300 = 650 × 2 và 1200 = 400 × 3 do chỉ lấy G ở mạch 1 hoặc dùng sai hệ số."
   },
@@ -641,17 +641,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 2,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhân đôi DNA",
+    "topic": "Thí nghiệm Meselson - Stahl",
     "category": "advanced",
     "difficulty": "hard",
     "question": "E. coli được nuôi nhiều thế hệ trong môi trường 15N rồi chuyển sang môi trường 14N. Sau 2 thế hệ, thành phần DNA (nhẹ 14N-14N, trung gian 14N-15N, nặng 15N-15N) là:",
     "options": [
+      "75% DNA nhẹ, 25% DNA trung gian, 0% DNA nặng",
       "50% DNA nhẹ, 50% DNA trung gian, 0% DNA nặng",
-      "100% DNA trung gian",
       "25% DNA nặng, 50% trung gian, 25% nhẹ",
-      "75% DNA nhẹ, 25% DNA trung gian, 0% DNA nặng"
+      "100% DNA trung gian"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Vẽ sơ đồ hai thế hệ với mỗi DNA con giữ một mạch cũ (bán bảo toàn).",
     "explanation": "Ban đầu DNA nặng (15N-15N). Sau thế hệ 1: 2 DNA đều trung gian (một mạch 15N, một mạch 14N), tức 100% trung gian. Sau thế hệ 2: 4 DNA, trong đó 2 DNA trung gian (mang 2 mạch 15N cũ) và 2 DNA nhẹ (cả hai mạch 14N mới). Do đó 50% nhẹ, 50% trung gian, không còn DNA nặng. Phương án 100% trung gian đúng với thế hệ 1, không phải thế hệ 2. Phương án 25 - 50 - 25 chỉ đúng nếu có DNA nặng, trái với bán bảo toàn."
   },
@@ -660,7 +660,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Enzyme phiên mã",
     "category": "theory",
     "difficulty": "easy",
     "question": "Enzyme nào xúc tác tổng hợp mRNA từ mạch khuôn của gene trong quá trình phiên mã?",
@@ -679,17 +679,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Chiều tổng hợp RNA",
     "category": "theory",
     "difficulty": "easy",
     "question": "Trong phiên mã, mạch RNA được tổng hợp theo chiều nào và mạch DNA làm khuôn có chiều nào?",
     "options": [
       "RNA tổng hợp theo chiều 3' → 5', mạch khuôn đọc theo chiều 3' → 5'",
       "RNA tổng hợp theo chiều 3' → 5', mạch khuôn đọc theo chiều 5' → 3'",
-      "RNA tổng hợp theo chiều 5' → 3', mạch khuôn đọc theo chiều 3' → 5'",
-      "RNA tổng hợp theo chiều 5' → 3', mạch khuôn đọc theo chiều 5' → 3'"
+      "RNA tổng hợp theo chiều 5' → 3', mạch khuôn đọc theo chiều 5' → 3'",
+      "RNA tổng hợp theo chiều 5' → 3', mạch khuôn đọc theo chiều 3' → 5'"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Hai mạch bổ sung luôn ngược chiều nhau (đối song song).",
     "explanation": "Mọi polymerase đều kéo dài mạch mới theo chiều 5' → 3'. Vì RNA và mạch khuôn bổ sung theo kiểu đối song song nên mạch khuôn được đọc theo chiều 3' → 5'. Các phương án khác vi phạm tính đối song song hoặc mô tả enzyme tổng hợp theo chiều 3' → 5', điều không có ở bất kì enzyme polymerase nào."
   },
@@ -698,17 +698,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Thành phần đặc trưng của RNA",
     "category": "theory",
     "difficulty": "easy",
     "question": "Loại nucleotide nào có trong RNA nhưng không có trong DNA?",
     "options": [
-      "Cytosine (X)",
+      "Adenine (A)",
       "Thymine (T)",
-      "Uracil (U)",
-      "Adenine (A)"
+      "Cytosine (X)",
+      "Uracil (U)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Thymine chỉ có trong DNA, ở RNA nó được thay bằng một base khác.",
     "explanation": "RNA có 4 loại ribonucleotide chứa base A, U, G, X; DNA có 4 loại nucleotide chứa A, T, G, X. Vì vậy uracil (U) là base chỉ có ở RNA, thay thế cho thymine (T). Adenine và cytosine có ở cả DNA lẫn RNA nên không thể là đáp án. Thymine chỉ có ở DNA, đáp án đảo ngược của câu hỏi."
   },
@@ -717,14 +717,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Xác định trình tự mRNA",
     "category": "application",
     "difficulty": "medium",
     "question": "Một đoạn mạch gốc của gene có trình tự 3'-TAC GGT AAG-5'. Trình tự mRNA được phiên mã từ đoạn này là:",
     "options": [
+      "5'-ATG CCA TTC-3'",
       "5'-CUU ACC GUA-3'",
       "5'-UAC GGU AAG-3'",
-      "5'-ATG CCA TTC-3'",
       "5'-AUG CCA UUC-3'"
     ],
     "correctIndex": 3,
@@ -736,17 +736,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Số ribonucleotide của mRNA",
     "category": "application",
     "difficulty": "medium",
     "question": "Một gene ở sinh vật nhân sơ có 2400 nucleotide. Khi phiên mã một lần, số ribonucleotide của phân tử mRNA tạo ra là bao nhiêu?",
     "options": [
-      "600",
-      "1200",
       "2400",
-      "3600"
+      "600",
+      "3600",
+      "1200"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "mRNA chỉ được tổng hợp từ một mạch gốc của gene.",
     "explanation": "Mỗi lần phiên mã chỉ dùng một mạch gốc làm khuôn nên số ribonucleotide của mRNA bằng số nucleotide của một mạch, tức N/2 = 2400/2 = 1200. Phương án 2400 nhầm mRNA được tổng hợp từ cả hai mạch. Phương án 600 là N/4. Phương án 3600 là kết quả của nhân 1,5 vô lý. Ở sinh vật nhân sơ, gene không phân mảnh nên mRNA sơ khai có độ dài tương ứng với cả gene."
   },
@@ -755,17 +755,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Phiên mã ở sinh vật nhân sơ",
     "category": "theory",
     "difficulty": "medium",
     "question": "Ở sinh vật nhân sơ, quá trình dịch mã có thể bắt đầu ngay cả khi phiên mã chưa kết thúc. Nguyên nhân chủ yếu là:",
     "options": [
+      "Tế bào chưa có màng nhân và mRNA không cần qua giai đoạn cắt intron, nối exon",
       "Phiên mã ở nhân sơ do DNA polymerase thực hiện",
       "Ribosome ở nhân sơ có kích thước lớn hơn ribosome nhân thực",
-      "mRNA ở nhân sơ chứa nhiều intron hơn",
-      "Tế bào chưa có màng nhân và mRNA không cần qua giai đoạn cắt intron, nối exon"
+      "mRNA ở nhân sơ chứa nhiều intron hơn"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Hãy so sánh vị trí diễn ra phiên mã và dịch mã ở hai nhóm sinh vật.",
     "explanation": "Tế bào nhân sơ không có màng nhân nên mRNA vừa tổng hợp đã tiếp xúc ngay với ribosome ở tế bào chất; gene ở nhân sơ không phân mảnh nên mRNA không cần cắt intron, nối exon. Ở nhân thực, phiên mã trong nhân, mRNA sơ khai phải được xử lí rồi mới qua lỗ nhân ra tế bào chất. Ribosome nhân sơ nhỏ hơn (70S), gene nhân sơ không có intron, và phiên mã luôn do RNA polymerase chứ không phải DNA polymerase."
   },
@@ -774,17 +774,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "mRNA trưởng thành ở sinh vật nhân thực",
     "category": "application",
     "difficulty": "medium",
-    "question": "Một gene phân mảnh ở sinh vật nhân thực có 3000 nucleotide. Tổng độ dài các đoạn intron tương ứng 800 nucleotide trên mỗi mạch. Bỏ qua mũ và đuôi poly-A, mRNA trưởng thành có bao nhiêu ribonucleotide?",
+    "question": "Một gene phân mảnh ở sinh vật nhân thực có 3000 nucleotide (coi toàn bộ gene được phiên mã). Tổng độ dài các đoạn intron tương ứng 800 nucleotide trên mỗi mạch. Bỏ qua mũ và đuôi poly-A, mRNA trưởng thành có bao nhiêu ribonucleotide?",
     "options": [
+      "700",
       "800",
-      "1500",
       "2200",
-      "700"
+      "1500"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "mRNA sơ khai dài N/2; sau xử lí sẽ cắt bỏ các intron và nối các exon.",
     "explanation": "mRNA sơ khai có N/2 = 1500 ribonucleotide. Tổng intron 800 nucleotide bị cắt bỏ khi hoàn thiện mRNA nên mRNA trưởng thành có 1500 − 800 = 700 ribonucleotide (gồm các exon). Phương án 1500 là mRNA sơ khai chưa cắt intron. Phương án 800 chính là tổng độ dài intron. Phương án 2200 do lấy 3000 − 800, tức quên rằng mRNA chỉ có độ dài một mạch."
   },
@@ -793,36 +793,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Gene từ thành phần mRNA",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một mRNA có 1000 ribonucleotide với tỉ lệ A : U : G : X = 1 : 2 : 3 : 4. Tổng số liên kết hydrogen của gene đã phiên mã ra mRNA này là bao nhiêu?",
     "options": [
-      "3400",
-      "2300",
+      "1350",
+      "1100",
       "2700",
-      "2400"
+      "2300"
     ],
     "correctIndex": 2,
     "hint": "Tính số mỗi loại ribonucleotide; số A của gene = rA + rU, số G của gene = rG + rX.",
-    "explanation": "Tổng tỉ lệ = 10 nên rA = 100, rU = 200, rG = 300, rX = 400. Số A = T của gene = rA + rU = 300; số G = X của gene = rG + rX = 700. N = 2 × (300 + 700) = 2000. H = 2A + 3G = 2 × 300 + 3 × 700 = 600 + 2100 = 2700. Phương án 2300 do lấy G = 600 bằng cách nhầm cặp; 3400 do nhân 3 cho cả A; 2400 là kết quả của việc chỉ tính H của một mạch."
+    "explanation": "Tổng tỉ lệ = 10 nên rA = 100, rU = 200, rG = 300, rX = 400. Số A = T của gene = rA + rU = 300; số G = X của gene = rG + rX = 700. N = 2 × (300 + 700) = 2000. H = 2A + 3G = 2 × 300 + 3 × 700 = 600 + 2100 = 2700. Phương án 2300 do đảo ngược số liên kết (3 × 300 + 2 × 700); 1350 là một nửa kết quả đúng do tính H cho một mạch; 1100 do chỉ dùng số rA và rG của mRNA (2 × 100 + 3 × 300) mà quên rằng A, G của gene gồm cả hai mạch."
   },
   {
     "id": "B12_03_09",
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Liên kết hydrogen bị phá khi phiên mã",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một gene dài 3000 nucleotide có A chiếm 30%. Gene phiên mã 5 lần. Giả sử mỗi lần phiên mã toàn bộ liên kết hydrogen của gene đều bị phá vỡ tạm thời. Tổng số liên kết hydrogen bị phá vỡ là bao nhiêu?",
     "options": [
-      "14400",
-      "21600",
       "18000",
-      "3600"
+      "3600",
+      "21600",
+      "14400"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Tính H = 2A + 3G của gene rồi nhân với số lần phiên mã.",
     "explanation": "A = T = 30% × 3000 = 900; G = X = 1500 − 900 = 600. H = 2 × 900 + 3 × 600 = 1800 + 1800 = 3600. Mỗi lần phiên mã phá vỡ 3600 liên kết hydrogen nên 5 lần phá vỡ 3600 × 5 = 18000. Khác với nhân đôi, gene không tăng số lượng sau phiên mã nên không dùng hệ số (2^k − 1). Phương án 3600 chỉ là một lần; 14400 là 4 lần; 21600 là 6 lần do đếm sai số lần."
   },
@@ -831,7 +831,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 3,
     "semester": 1,
     "stage": 1,
-    "topic": "Phiên mã",
+    "topic": "Thành phần mRNA và mạch gốc",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một gene có 3000 nucleotide với A = 900. Gene này phiên mã tạo mRNA có rA = 250. Số ribonucleotide loại rU của mRNA là bao nhiêu?",
@@ -850,14 +850,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Cấu tạo ribosome",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ribosome, nơi diễn ra quá trình dịch mã, được cấu tạo từ những thành phần nào?",
     "options": [
-      "mRNA và protein",
-      "tRNA và DNA",
       "DNA và protein histone",
+      "tRNA và DNA",
+      "mRNA và protein",
       "rRNA và protein"
     ],
     "correctIndex": 3,
@@ -869,17 +869,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Bộ ba đối mã",
     "category": "theory",
     "difficulty": "easy",
     "question": "Bộ ba đối mã (anticodon) nằm trên loại phân tử nào?",
     "options": [
       "mRNA",
+      "DNA",
       "rRNA",
-      "tRNA",
-      "DNA"
+      "tRNA"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Phân tử này có cấu trúc 'chân chữ thập' với một đầu gắn amino acid.",
     "explanation": "Anticodon là bộ ba nucleotide nằm ở một thùy của phân tử tRNA, khớp bổ sung với codon trên mRNA trong quá trình dịch mã. Đầu 3'-OH của tRNA gắn amino acid tương ứng. mRNA mang các codon; rRNA là thành phần của ribosome; DNA mang các bộ ba mã gốc. Học sinh hay nhầm 'bộ ba đối mã' với 'bộ ba mã gốc' trên mạch khuôn của gene."
   },
@@ -888,17 +888,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Bộ ba kết thúc",
     "category": "theory",
     "difficulty": "easy",
     "question": "Bộ ba nào sau đây là bộ ba kết thúc dịch mã trên mRNA?",
     "options": [
-      "5'-UGA-3'",
       "5'-AUG-3'",
+      "5'-UGA-3'",
       "5'-UGU-3'",
       "5'-UGG-3'"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Ba bộ ba kết thúc đều bắt đầu bằng U và không có tRNA tương ứng.",
     "explanation": "Ba bộ ba kết thúc là UAA, UAG, UGA; ribosome gặp chúng thì dịch mã dừng và chuỗi polypeptide được giải phóng. UGG mã hóa tryptophan, UGU mã hóa cysteine, AUG là bộ ba mở đầu (methionine). Mẹo nhớ ba bộ ba kết thúc: U-A-A, U-A-G, U-G-A (đều có U ở vị trí đầu, hai nucleotide sau là AA, AG, GA)."
   },
@@ -907,17 +907,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Chuỗi polypeptide hoàn chỉnh",
     "category": "application",
     "difficulty": "medium",
     "question": "Một mRNA có trình tự 5'-AUG GCU UUC AAA UAG-3'. Số amino acid của chuỗi polypeptide hoàn chỉnh (sau khi đã cắt amino acid mở đầu) là:",
     "options": [
-      "15",
-      "5",
       "4",
-      "3"
+      "3",
+      "5",
+      "15"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Đếm số codon, bỏ bộ ba kết thúc và amino acid mở đầu bị cắt.",
     "explanation": "mRNA có 5 bộ ba: AUG, GCU, UUC, AAA, UAG. UAG là bộ ba kết thúc nên không mã hóa amino acid; còn 4 amino acid (Met - Ala - Phe - Lys). Sau dịch mã amino acid mở đầu (Met) bị enzyme cắt khỏi chuỗi nên chuỗi hoàn chỉnh còn 3 amino acid. Phương án 4 là chuỗi mới tổng hợp chưa cắt Met. Phương án 5 tính cả bộ ba kết thúc. Phương án 15 là số nucleotide."
   },
@@ -926,17 +926,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Tính số amino acid từ gene",
     "category": "application",
     "difficulty": "medium",
-    "question": "Một gene ở sinh vật nhân sơ có 3000 nucleotide. Phân tử protein hoàn chỉnh do gene này mã hóa có bao nhiêu amino acid?",
+    "question": "Một gene ở sinh vật nhân sơ có 3000 nucleotide (coi toàn bộ gene là trình tự mã hóa, kể cả bộ ba kết thúc). Phân tử protein hoàn chỉnh do gene này mã hóa có bao nhiêu amino acid?",
     "options": [
-      "498",
       "1500",
       "500",
+      "498",
       "499"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "mRNA có N/2 ribonucleotide, chia 3 được số bộ ba; loại bộ ba kết thúc và amino acid mở đầu.",
     "explanation": "mRNA có 3000/2 = 1500 ribonucleotide, tức 1500/3 = 500 bộ ba. Trong đó 1 bộ ba kết thúc không mã hóa amino acid nên chuỗi mới tổng hợp có 499 amino acid. Sau khi cắt amino acid mở đầu, protein hoàn chỉnh có 498 amino acid. Công thức: (N/6) − 2. Phương án 499 là chuỗi chưa cắt Met; 500 là số bộ ba; 1500 là số ribonucleotide."
   },
@@ -945,17 +945,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Polysome",
     "category": "application",
     "difficulty": "medium",
     "question": "Có 5 phân tử mRNA giống nhau, trên mỗi mRNA có 8 ribosome cùng trượt qua một lượt để dịch mã. Tổng số chuỗi polypeptide được tổng hợp là:",
     "options": [
-      "8",
-      "5",
       "13",
-      "40"
+      "5",
+      "40",
+      "8"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Mỗi ribosome trượt hết một mRNA tạo ra đúng một chuỗi polypeptide.",
     "explanation": "Mỗi ribosome trượt qua mRNA một lần tạo một chuỗi polypeptide. Số chuỗi = số mRNA × số ribosome trên mỗi mRNA = 5 × 8 = 40 chuỗi, giống hệt nhau vì cùng một mRNA khuôn. Phương án 13 do cộng 5 + 8. Phương án 8 chỉ tính trên một mRNA. Phương án 5 chỉ là số mRNA. Hiện tượng nhiều ribosome cùng dịch mã một mRNA gọi là polysome, giúp tăng hiệu suất tổng hợp protein."
   },
@@ -964,17 +964,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Chiều trượt của ribosome",
     "category": "theory",
     "difficulty": "medium",
     "question": "Trong giai đoạn kéo dài chuỗi polypeptide, ribosome dịch chuyển trên mRNA theo hướng nào?",
     "options": [
-      "Theo chiều 5' → 3', mỗi lần dịch chuyển một nucleotide",
+      "Theo chiều 5' → 3', mỗi lần dịch chuyển một bộ ba",
       "Theo chiều 3' → 5', mỗi lần dịch chuyển một nucleotide",
       "Theo chiều 3' → 5', mỗi lần dịch chuyển một bộ ba",
-      "Theo chiều 5' → 3', mỗi lần dịch chuyển một bộ ba"
+      "Theo chiều 5' → 3', mỗi lần dịch chuyển một nucleotide"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Codon mở đầu AUG nằm ở gần đầu 5' của vùng mã hóa, còn bộ ba kết thúc ở phía đầu 3'.",
     "explanation": "Ribosome bắt đầu ở codon mở đầu (gần đầu 5') và trượt về phía đầu 3' của mRNA, mỗi bước dịch đúng một bộ ba (codon) để tRNA mới vào vị trí A. Sự dịch chuyển theo từng nucleotide sẽ làm đọc lệch khung mã. Chiều 3' → 5' không phù hợp với vị trí codon mở đầu, kết thúc và với chiều đọc mã của hệ thống dịch mã."
   },
@@ -983,17 +983,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Số lượt tRNA tham gia dịch mã",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một mRNA có 1200 ribonucleotide (kể cả bộ ba kết thúc). Có 6 ribosome cùng trượt qua mRNA này một lượt. Số lượt tRNA mang amino acid vào ribosome (tính cả tRNA mang amino acid mở đầu) là:",
     "options": [
-      "2400",
-      "2388",
+      "2394",
       "7200",
-      "2394"
+      "2388",
+      "2400"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Tính số bộ ba của mRNA rồi trừ bộ ba kết thúc (không có tRNA); nhân với số ribosome.",
     "explanation": "Số bộ ba của mRNA = 1200/3 = 400. Bộ ba kết thúc không có tRNA tương ứng nên mỗi ribosome cần 400 − 1 = 399 lượt tRNA (lượt tRNA mở đầu mang Met vẫn tính). Với 6 ribosome: 399 × 6 = 2394. Phương án 2400 = 400 × 6 quên loại bộ ba kết thúc. Phương án 2388 = 398 × 6 trừ thêm bộ ba mở đầu. Phương án 7200 = 1200 × 6 nhầm giữa số nucleotide và số bộ ba."
   },
@@ -1002,15 +1002,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Liên kết peptide trong protein nhiều chuỗi",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một phân tử protein gồm 2 chuỗi polypeptide, mỗi chuỗi có 150 amino acid. Tổng số liên kết peptide trong phân tử protein này là bao nhiêu?",
     "options": [
       "148",
-      "299",
+      "300",
       "298",
-      "300"
+      "299"
     ],
     "correctIndex": 2,
     "hint": "Mỗi chuỗi có n amino acid chứa (n − 1) liên kết peptide.",
@@ -1021,15 +1021,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 4,
     "semester": 1,
     "stage": 1,
-    "topic": "Dịch mã & protein",
+    "topic": "Tính số nucleotide của gene từ liên kết peptide",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một protein hoàn chỉnh gồm một chuỗi polypeptide có 349 liên kết peptide. Gene nhân sơ mã hóa chuỗi này có bao nhiêu nucleotide?",
     "options": [
-      "2118",
-      "2112",
       "2100",
-      "2106"
+      "2112",
+      "2106",
+      "2118"
     ],
     "correctIndex": 1,
     "hint": "Số amino acid = số liên kết peptide + 1; cần cộng thêm bộ ba kết thúc và amino acid mở đầu đã bị cắt.",
@@ -1040,17 +1040,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Cấu trúc operon Lac",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ở vi khuẩn E. coli, một operon Lac gồm những thành phần nào?",
     "options": [
-      "Gene điều hòa (R) và các gene cấu trúc Z, Y, A",
-      "Chỉ gồm các gene cấu trúc Z, Y, A",
       "Gene điều hòa (R), vùng khởi động (P) và vùng vận hành (O)",
-      "Vùng khởi động (P), vùng vận hành (O) và các gene cấu trúc Z, Y, A"
+      "Chỉ gồm các gene cấu trúc Z, Y, A",
+      "Vùng khởi động (P), vùng vận hành (O) và các gene cấu trúc Z, Y, A",
+      "Gene điều hòa (R) và các gene cấu trúc Z, Y, A"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Gene điều hòa không thuộc operon, nó nằm ở phía trước và có promoter riêng.",
     "explanation": "Operon Lac gồm vùng khởi động P (promoter, nơi RNA polymerase bám), vùng vận hành O (operator, nơi protein ức chế bám) và nhóm gene cấu trúc Z, Y, A mã hóa các enzyme phân giải lactose (β-galactosidase, permease, transacetylase). Gene điều hòa R nằm trước operon, có promoter riêng và mã hóa protein ức chế, không phải một phần của operon. Hai phương án có R vì thế sai."
   },
@@ -1059,15 +1059,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Operon Lac khi không có lactose",
     "category": "theory",
     "difficulty": "easy",
     "question": "Khi môi trường không có lactose, operon Lac ở trạng thái nào và vì sao?",
     "options": [
       "Hoạt động mạnh vì RNA polymerase bám vào vùng P",
-      "Không hoạt động vì RNA polymerase không nhận ra gene Z, Y, A",
+      "Hoạt động vì lactose bám vào vùng khởi động",
       "Không hoạt động vì protein ức chế bám vào vùng vận hành O",
-      "Hoạt động vì lactose bám vào vùng khởi động"
+      "Không hoạt động vì RNA polymerase không nhận ra gene Z, Y, A"
     ],
     "correctIndex": 2,
     "hint": "Protein ức chế do gene R tổng hợp luôn được tạo ra và có ái lực với vùng vận hành.",
@@ -1078,15 +1078,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Vai trò chất cảm ứng lactose",
     "category": "theory",
     "difficulty": "easy",
     "question": "Khi môi trường có lactose, chất cảm ứng (dạng allolactose) làm cho operon Lac hoạt động bằng cách nào?",
     "options": [
-      "Gắn vào gene điều hòa R làm gene này ngừng phiên mã",
-      "Gắn vào protein ức chế làm biến đổi cấu hình protein, nên protein không bám được vào vùng O",
       "Gắn vào RNA polymerase để RNA polymerase bám vào P",
-      "Gắn vào vùng vận hành O để cho RNA polymerase đi qua"
+      "Gắn vào protein ức chế làm biến đổi cấu hình protein, nên protein không bám được vào vùng O",
+      "Gắn vào vùng vận hành O để cho RNA polymerase đi qua",
+      "Gắn vào gene điều hòa R làm gene này ngừng phiên mã"
     ],
     "correctIndex": 1,
     "hint": "Chất cảm ứng không gắn trực tiếp vào DNA mà tác động lên protein điều hòa.",
@@ -1097,7 +1097,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Đột biến vùng vận hành",
     "category": "application",
     "difficulty": "medium",
     "question": "Một chủng E. coli có đột biến ở vùng vận hành O làm vùng này không còn khả năng liên kết với protein ức chế. Hiện tượng nào sau đây xảy ra?",
@@ -1116,7 +1116,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Đột biến gene điều hòa",
     "category": "application",
     "difficulty": "medium",
     "question": "Gene điều hòa R bị đột biến làm protein ức chế biến đổi, không còn khả năng liên kết với lactose nhưng vẫn bám được vào vùng vận hành. Khi môi trường có lactose, các gene Z, Y, A sẽ:",
@@ -1135,17 +1135,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Đột biến vùng khởi động",
     "category": "application",
     "difficulty": "medium",
     "question": "Đột biến ở vùng khởi động (P) của operon Lac làm vùng này mất khả năng liên kết với RNA polymerase. Kết quả là:",
     "options": [
-      "Các gene Z, Y, A không được phiên mã dù môi trường có lactose",
-      "Gene điều hòa R không phiên mã",
       "Protein ức chế không bám được vào vùng O",
-      "Các gene Z, Y, A phiên mã liên tục"
+      "Các gene Z, Y, A phiên mã liên tục",
+      "Gene điều hòa R không phiên mã",
+      "Các gene Z, Y, A không được phiên mã dù môi trường có lactose"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Muốn phiên mã, RNA polymerase trước hết phải bám vào promoter.",
     "explanation": "Promoter P là nơi RNA polymerase bám để khởi động phiên mã. Nếu P không còn được RNA polymerase nhận biết thì Z, Y, A không thể phiên mã dù lactose có làm protein ức chế rời khỏi O. Gene R có promoter riêng nên vẫn hoạt động. Protein ức chế vẫn bám O bình thường vì O không bị đột biến. Phiên mã liên tục chỉ xảy ra khi đột biến O hoặc khi protein ức chế mất khả năng bám O."
   },
@@ -1154,17 +1154,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Phiên mã đồng thời của Z, Y, A",
     "category": "application",
     "difficulty": "medium",
     "question": "Trong một tế bào E. coli, khi operon Lac hoạt động, gene Z phiên mã 5 lần. Số lần phiên mã của gene Y là bao nhiêu?",
     "options": [
       "15 lần",
+      "0 lần",
       "10 lần",
-      "5 lần",
-      "0 lần"
+      "5 lần"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Các gene cấu trúc của một operon dùng chung một promoter và phiên mã thành một phân tử mRNA chung.",
     "explanation": "Z, Y, A cùng thuộc một operon, được phiên mã chung thành một phân tử mRNA đa cistron nên số lần phiên mã của chúng luôn bằng nhau. Gene Z phiên mã 5 lần thì Y cũng phiên mã 5 lần (tạo 5 phân tử mRNA, mỗi phân tử mang thông tin của cả Z, Y, A). Phương án 10 hoặc 15 sai vì cộng gộp số lần phiên mã của các gene. Phương án 0 sai vì Y hoạt động đồng thời với Z."
   },
@@ -1173,14 +1173,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Số phân tử mRNA của operon",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một tế bào E. coli nhân đôi (phân chia) liên tiếp 5 lần tạo ra các tế bào con. Mỗi tế bào con có 1 operon Lac, và mỗi operon phiên mã 10 lần trong môi trường có lactose. Tổng số phân tử mRNA của operon Lac được tạo ra ở thế hệ tế bào cuối cùng là:",
     "options": [
       "960",
-      "50",
       "160",
+      "50",
       "320"
     ],
     "correctIndex": 3,
@@ -1192,17 +1192,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Lưỡng bội một phần I⁻ / I⁺",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một chủng E. coli có hai bản sao operon Lac: I⁻ O⁺ Z⁺ / I⁺ O⁺ Z⁻ (I⁻: gene R mất chức năng, Z⁻: gene Z mất chức năng). Biểu hiện enzyme β-galactosidase có chức năng là:",
     "options": [
-      "Luôn có, kể cả khi không có lactose",
       "Không có cả khi có lactose",
-      "Không có khi không có lactose, có khi có lactose",
-      "Chỉ có khi không có lactose"
+      "Chỉ có khi không có lactose",
+      "Luôn có, kể cả khi không có lactose",
+      "Không có khi không có lactose, có khi có lactose"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Protein ức chế do I⁺ tạo ra khuếch tán trong tế bào và tác động lên cả hai operator.",
     "explanation": "Gene I⁺ tạo protein ức chế hoạt động bình thường, protein này khuếch tán trong tế bào chất (tác động trans) bám vào cả hai vùng O⁺, nên khi không có lactose cả hai operon đều bị khóa, không có β-galactosidase. Khi có lactose, protein ức chế bị gỡ khỏi O, operon mang Z⁺ phiên mã tạo β-galactosidase chức năng (operon mang Z⁻ tạo enzyme hỏng). Vì vậy chỉ tạo enzyme có chức năng khi có lactose; các phương án khác không phù hợp với kiểu gene này."
   },
@@ -1211,7 +1211,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Điều hòa biểu hiện gene & operon Lac",
+    "topic": "Đột biến O^c tác động cis",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một chủng E. coli lưỡng bội một phần có kiểu gene I⁺ Oᶜ Z⁻ / I⁺ O⁺ Z⁺ (Oᶜ: vùng vận hành đột biến không gắn được protein ức chế). Khi môi trường không có lactose, enzyme β-galactosidase có chức năng:",
@@ -1230,17 +1230,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Khái niệm đột biến gene",
     "category": "theory",
     "difficulty": "easy",
     "question": "Đột biến gene là gì?",
     "options": [
-      "Những biến đổi trong cấu trúc của nhiễm sắc thể",
+      "Những biến đổi trong cấu trúc của gene liên quan đến một hoặc một số cặp nucleotide",
       "Sự thay đổi kiểu hình do điều kiện môi trường",
-      "Những biến đổi về số lượng nhiễm sắc thể",
-      "Những biến đổi trong cấu trúc của gene liên quan đến một hoặc một số cặp nucleotide"
+      "Những biến đổi trong cấu trúc của nhiễm sắc thể",
+      "Những biến đổi về số lượng nhiễm sắc thể"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Đột biến gene là biến đổi ở mức phân tử, không nhìn thấy dưới kính hiển vi thường.",
     "explanation": "Đột biến gene là những biến đổi nhỏ trong cấu trúc của gene, liên quan đến một cặp hoặc một số cặp nucleotide (mất, thêm, thay thế). Biến đổi số lượng hoặc cấu trúc nhiễm sắc thể thuộc đột biến NST. Sự thay đổi kiểu hình do môi trường không di truyền được là thường biến, không phải đột biến."
   },
@@ -1249,17 +1249,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Tác nhân gây đột biến 5-BU",
     "category": "theory",
     "difficulty": "easy",
     "question": "Chất 5-bromouracil (5-BU) gây đột biến gene dạng nào?",
     "options": [
-      "Thay thế cặp A-T bằng cặp G-X",
       "Thay thế cặp G-X bằng cặp A-T",
       "Thêm một cặp nucleotide",
-      "Mất một cặp nucleotide"
+      "Mất một cặp nucleotide",
+      "Thay thế cặp A-T bằng cặp G-X"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "5-BU là chất đồng đẳng của thymine, có thể bắt cặp nhầm với guanine.",
     "explanation": "5-BU là chất đồng đẳng của thymine, bắt cặp với adenine; khi nhân đôi có thể bắt nhầm với guanine, qua các lần nhân đôi sẽ làm cặp A-T thay bằng cặp G-X (A-T → A-5BU → G-5BU → G-X). Dạng thay G-X bằng A-T thường do EMS gây ra. Mất hoặc thêm một cặp nucleotide thường do các chất xen vào DNA như acridine."
   },
@@ -1268,17 +1268,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Thể đột biến",
     "category": "theory",
     "difficulty": "easy",
     "question": "Thể đột biến là:",
     "options": [
-      "Tất cả những cá thể trong quần thể mang đột biến",
-      "Những cá thể mang đột biến gene lặn chưa biểu hiện ra kiểu hình",
       "Những cá thể mang đột biến đã biểu hiện ra kiểu hình",
-      "Những cá thể có kiểu hình khác bố mẹ do môi trường"
+      "Những cá thể mang đột biến gene lặn chưa biểu hiện ra kiểu hình",
+      "Những cá thể có kiểu hình khác bố mẹ do môi trường",
+      "Tất cả những cá thể trong quần thể mang đột biến"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Điều kiện quyết định là đột biến đó phải thể hiện thành kiểu hình.",
     "explanation": "Thể đột biến là những cá thể mang đột biến đã biểu hiện thành kiểu hình. Đột biến gene lặn ở trạng thái dị hợp không biểu hiện nên cá thể đó chưa phải thể đột biến. Sự thay đổi kiểu hình do môi trường (không có biến đổi di truyền) là thường biến. Không phải mọi cá thể mang đột biến đều là thể đột biến."
   },
@@ -1287,14 +1287,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Đột biến câm",
     "category": "application",
     "difficulty": "medium",
     "question": "Đột biến thay thế một cặp nucleotide nhưng không làm thay đổi trình tự amino acid trong chuỗi polypeptide là đột biến nào, và nguyên nhân chủ yếu là gì?",
     "options": [
-      "Đột biến vô nghĩa do xuất hiện bộ ba kết thúc",
-      "Đột biến đồng nghĩa (câm) do tính thoái hóa của mã di truyền",
       "Đột biến dịch khung do mất nucleotide",
+      "Đột biến đồng nghĩa (câm) do tính thoái hóa của mã di truyền",
+      "Đột biến vô nghĩa do xuất hiện bộ ba kết thúc",
       "Đột biến nhầm nghĩa do thay amino acid"
     ],
     "correctIndex": 1,
@@ -1306,17 +1306,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Đột biến dịch khung",
     "category": "application",
     "difficulty": "medium",
     "question": "Một gene bị mất một cặp nucleotide ở vị trí tương ứng với bộ ba thứ 10 của mRNA. Chuỗi polypeptide do gene đột biến tổng hợp có thay đổi nào?",
     "options": [
-      "Chuỗi polypeptide không thay đổi",
       "Chỉ các amino acid từ vị trí 1 đến 9 thay đổi",
       "Trình tự amino acid thay đổi từ vị trí thứ 10 trở đi",
-      "Chỉ amino acid thứ 10 thay đổi"
+      "Chỉ amino acid thứ 10 thay đổi",
+      "Chuỗi polypeptide không thay đổi"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Mất một nucleotide làm lệch khung đọc của tất cả các bộ ba phía sau.",
     "explanation": "Mất một cặp nucleotide làm thay đổi khung đọc bắt đầu từ bộ ba chứa vị trí đột biến, nên toàn bộ các bộ ba phía sau đều bị đọc lệch. Do đó trình tự amino acid thay đổi từ vị trí thứ 10 đến hết chuỗi (hoặc chuỗi ngắn lại, dài ra do xuất hiện hay mất bộ ba kết thúc). Các amino acid 1 đến 9 nằm trước vị trí đột biến nên giữ nguyên. Đột biến thay thế mới có thể chỉ đổi đúng một amino acid."
   },
@@ -1325,15 +1325,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Đột biến vô nghĩa",
     "category": "application",
     "difficulty": "medium",
     "question": "Một đột biến thay thế cặp nucleotide làm codon UGG (tryptophan) trên mRNA thành codon UGA. Hậu quả đối với chuỗi polypeptide là gì?",
     "options": [
       "Chuỗi polypeptide dài hơn bình thường",
-      "Chuỗi polypeptide không thay đổi vì mã thoái hóa",
+      "Chỉ một amino acid bị thay thế bằng amino acid khác",
       "Chuỗi polypeptide ngắn hơn bình thường do dịch mã kết thúc sớm",
-      "Chỉ một amino acid bị thay thế bằng amino acid khác"
+      "Chuỗi polypeptide không thay đổi vì mã thoái hóa"
     ],
     "correctIndex": 2,
     "hint": "Hãy xác định UGA là bộ ba nào.",
@@ -1344,17 +1344,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Thay đổi số liên kết hydrogen",
     "category": "application",
     "difficulty": "medium",
     "question": "Một gene có A = 540 và G = 360 (tổng liên kết hydrogen H = 2160). Đột biến thay thế một cặp A-T bằng một cặp G-X. Gene đột biến có số liên kết hydrogen là:",
     "options": [
-      "2161",
-      "2160",
       "2163",
-      "2159"
+      "2160",
+      "2159",
+      "2161"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Cặp A-T có 2 liên kết hydrogen, cặp G-X có 3 liên kết hydrogen.",
     "explanation": "Ban đầu H = 2 × 540 + 3 × 360 = 2160. Sau đột biến: A = 539, G = 361 nên H = 2 × 539 + 3 × 361 = 1078 + 1083 = 2161. Nói cách khác, thay một cặp A-T (2 liên kết) bằng cặp G-X (3 liên kết) thì H tăng 1. Phương án 2159 là kết quả của đột biến ngược lại (thay G-X bằng A-T). Phương án 2160 là không thay đổi, phương án 2163 do cộng 3 thay vì 1."
   },
@@ -1363,17 +1363,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Nucleotide cung cấp cho gene đột biến",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Gene bình thường có 2400 nucleotide, A = 480, G = 720. Gene đột biến do mất một cặp G-X, rồi nhân đôi 2 lần. Số nucleotide loại G môi trường cung cấp cho gene đột biến nhân đôi là:",
     "options": [
-      "2876",
       "1438",
-      "2160",
-      "2157"
+      "2876",
+      "2157",
+      "2160"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Tính G của gene đột biến, rồi nhân với (2^k − 1).",
     "explanation": "Mất một cặp G-X thì G = X = 720 − 1 = 719. Gene đột biến nhân đôi k = 2 lần cần số G tự do = 719 × (2² − 1) = 719 × 3 = 2157. Phương án 2160 = 720 × 3 dùng số G của gene ban đầu. Phương án 2876 = 719 × 4 tính cả G có sẵn trong gene ban đầu. Phương án 1438 = 719 × 2 do dùng hệ số 2 thay vì 3."
   },
@@ -1382,17 +1382,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Chiều dài và liên kết H sau đột biến thêm",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Gene dài 4080 Å có tổng số liên kết hydrogen là 3120. Gene bị đột biến thêm một cặp A-T. Chiều dài và số liên kết hydrogen của gene đột biến lần lượt là:",
     "options": [
-      "4083,4 Å và 3122",
       "4083,4 Å và 3121",
-      "4080 Å và 3122",
-      "4076,6 Å và 3118"
+      "4076,6 Å và 3118",
+      "4083,4 Å và 3122",
+      "4080 Å và 3122"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Thêm một cặp nucleotide làm tăng chiều dài 3,4 Å, thêm một cặp A-T tăng 2 liên kết hydrogen.",
     "explanation": "Mỗi cặp nucleotide dài 3,4 Å nên thêm một cặp làm chiều dài tăng từ 4080 lên 4080 + 3,4 = 4083,4 Å. Cặp A-T có 2 liên kết hydrogen nên H = 3120 + 2 = 3122. Phương án 3121 là kết quả của đột biến thay thế A-T bằng G-X chứ không phải thêm cặp. Phương án 4076,6 Å và 3118 ứng với mất một cặp A-T. Phương án 4080 Å giữ nguyên chiều dài, chỉ đúng với đột biến thay thế."
   },
@@ -1401,15 +1401,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến gene",
+    "topic": "Dịch khung và thoái hóa mã",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một đoạn mRNA 5'-AUG UUU GAA CCC UGA-3' mã hóa chuỗi Met - Phe - Glu - Pro. Mất nucleotide U đầu tiên của bộ ba UUU thì 4 amino acid đầu tiên là Met - Leu - Asn - Pro. So với ban đầu, có bao nhiêu amino acid bị thay đổi?",
     "options": [
+      "3",
       "4",
-      "1",
       "2",
-      "3"
+      "1"
     ],
     "correctIndex": 2,
     "hint": "Đọc lại khung mới (AUG UUG AAC CCU GA...) và so sánh từng vị trí; chú ý tính thoái hóa của mã.",
@@ -1420,17 +1420,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Cấu trúc nucleosome",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ở sinh vật nhân thực, đơn vị cơ bản cấu trúc nên nhiễm sắc thể là nucleosome. Mỗi nucleosome gồm:",
     "options": [
-      "Một phân tử histone quấn quanh 8 đoạn DNA",
       "8 phân tử histone được quấn quanh bởi một đoạn DNA dài 146 cặp nucleotide (khoảng 1¾ vòng)",
+      "Một phân tử histone quấn quanh 8 đoạn DNA",
       "8 phân tử protein không histone quấn quanh 146 cặp nucleotide",
       "6 phân tử histone được quấn bởi 100 cặp nucleotide"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Lõi nucleosome là một khối protein histone, DNA quấn bên ngoài.",
     "explanation": "Mỗi nucleosome gồm lõi là 8 phân tử protein histone (2 phân tử mỗi loại H2A, H2B, H3, H4) và một đoạn DNA dài khoảng 146 cặp nucleotide quấn quanh lõi 1¾ vòng. Các nucleosome nối với nhau bằng đoạn DNA nối, tạo sợi cơ bản (đường kính 11 nm), sau đó cuộn xoắn thành sợi nhiễm sắc (30 nm) và các mức cuộn xoắn cao hơn. Các phương án khác sai số lượng histone hoặc sai thành phần protein."
   },
@@ -1439,17 +1439,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Các dạng đột biến cấu trúc NST",
     "category": "theory",
     "difficulty": "easy",
     "question": "Các dạng đột biến cấu trúc nhiễm sắc thể gồm:",
     "options": [
-      "Lệch bội, đa bội, lặp đoạn, đảo đoạn",
       "Mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn",
+      "Mất đoạn, thêm cặp nucleotide, đảo đoạn, chuyển đoạn",
       "Thay thế cặp nucleotide, mất đoạn, lặp đoạn, đảo đoạn",
-      "Mất đoạn, thêm cặp nucleotide, đảo đoạn, chuyển đoạn"
+      "Lệch bội, đa bội, lặp đoạn, đảo đoạn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Đột biến cấu trúc NST làm biến đổi một đoạn của nhiễm sắc thể, không thay đổi số lượng NST.",
     "explanation": "Đột biến cấu trúc NST có bốn dạng: mất đoạn (một đoạn bị mất), lặp đoạn (một đoạn lặp lại một hay nhiều lần), đảo đoạn (một đoạn đứt ra, quay 180° rồi nối lại) và chuyển đoạn (trao đổi đoạn trong một NST hoặc giữa các NST không tương đồng). Lệch bội và đa bội là đột biến số lượng NST. Thêm hoặc thay thế cặp nucleotide thuộc đột biến gene."
   },
@@ -1458,17 +1458,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Hội chứng mèo kêu",
     "category": "theory",
     "difficulty": "easy",
     "question": "Hội chứng mèo kêu (tiếng khóc của trẻ nghe như tiếng mèo kêu) ở người là do:",
     "options": [
       "Lặp đoạn trên nhiễm sắc thể số 13",
-      "Mất đoạn ở vai ngắn của nhiễm sắc thể số 5",
       "Thêm một nhiễm sắc thể số 21",
-      "Mất một nhiễm sắc thể giới tính X"
+      "Mất một nhiễm sắc thể giới tính X",
+      "Mất đoạn ở vai ngắn của nhiễm sắc thể số 5"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Đây là hội chứng do đột biến cấu trúc NST, dạng mất đoạn.",
     "explanation": "Hội chứng mèo kêu (cri-du-chat) do mất đoạn ở vai ngắn của NST số 5, bệnh nhân bị chậm phát triển trí tuệ, đầu nhỏ, khóc như mèo kêu. Thêm một NST 21 gây hội chứng Down (đột biến số lượng), mất một NST X gây hội chứng Turner (XO). Các phương án này đều không phải đột biến cấu trúc dạng mất đoạn như hội chứng mèo kêu."
   },
@@ -1477,17 +1477,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Nhận dạng đột biến đảo đoạn",
     "category": "application",
     "difficulty": "medium",
     "question": "Một NST có trình tự gene ABCDEFGH. Sau đột biến, NST có trình tự ABEDCFGH. Đây là dạng đột biến:",
     "options": [
-      "Chuyển đoạn trên cùng một NST",
-      "Đảo đoạn CDE",
       "Lặp đoạn DE",
-      "Mất đoạn CD"
+      "Mất đoạn CD",
+      "Đảo đoạn CDE",
+      "Chuyển đoạn trên cùng một NST"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "So sánh trình tự trước và sau, chú ý các gene vẫn còn đủ nhưng thứ tự bị đảo.",
     "explanation": "Trình tự ban đầu ABCDEFGH, sau đột biến ABEDCFGH. Các gene A, B, C, D, E, F, G, H vẫn đủ, chỉ có đoạn CDE bị đảo ngược thành EDC. Đây là đảo đoạn, không làm thay đổi số lượng gene mà chỉ làm thay đổi vị trí gene, có thể làm thay đổi hoạt động của gene. Nếu mất đoạn thì số gene giảm, lặp đoạn thì có gene lặp lại, chuyển đoạn thì có đoạn dời sang vị trí/NST khác."
   },
@@ -1496,17 +1496,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Nhận dạng đột biến lặp đoạn",
     "category": "application",
     "difficulty": "medium",
     "question": "Một NST có trình tự gene ABCDEFGH. Sau đột biến có trình tự ABCBCDEFGH. Dạng đột biến này là:",
     "options": [
-      "Lặp đoạn BC",
-      "Chuyển đoạn BC",
       "Mất đoạn BC",
-      "Đảo đoạn BC"
+      "Lặp đoạn BC",
+      "Đảo đoạn BC",
+      "Chuyển đoạn BC"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Đếm số lần xuất hiện của từng gene sau đột biến.",
     "explanation": "Sau đột biến, các gene B và C xuất hiện hai lần (ABC BC DEFGH) còn các gene khác vẫn một lần, nên đây là đột biến lặp đoạn BC. Lặp đoạn làm tăng số lượng gene trên NST, có thể làm tăng hoặc giảm cường độ biểu hiện tính trạng. Đảo đoạn giữ nguyên số gene, mất đoạn làm giảm số gene, còn chuyển đoạn chuyển đoạn gene sang vị trí khác."
   },
@@ -1515,17 +1515,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Ứng dụng đột biến lặp đoạn",
     "category": "theory",
     "difficulty": "medium",
     "question": "Ở đại mạch, đột biến lặp đoạn NST có ý nghĩa ứng dụng nào trong sản xuất?",
     "options": [
+      "Làm giảm hoạt tính của enzyme amylase",
       "Làm tăng hoạt tính của enzyme amylase, có ý nghĩa trong công nghiệp sản xuất bia",
-      "Làm tăng kích thước cả cây do tăng số NST",
       "Làm cây không còn khả năng nảy mầm",
-      "Làm giảm hoạt tính của enzyme amylase"
+      "Làm tăng kích thước cả cây do tăng số NST"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Lặp đoạn có thể làm gene lặp lại nhiều lần, tăng sản phẩm của gene đó.",
     "explanation": "Ở đại mạch, đột biến lặp đoạn làm tăng số bản sao gene quy định enzyme amylase nên tăng hoạt tính enzyme này, có ý nghĩa trong công nghiệp sản xuất bia (thủy phân tinh bột malt thành đường). Lặp đoạn không làm giảm hoạt tính enzyme và cũng không làm tăng số NST; việc tăng kích thước cả cây thường liên quan đến đột biến đa bội, không phải lặp đoạn."
   },
@@ -1534,17 +1534,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Tính số histone từ chiều dài DNA",
     "category": "application",
     "difficulty": "medium",
     "question": "Một đoạn DNA dài 4000 cặp nucleotide (kể cả đoạn nối) được cuộn thành các nucleosome. Biết mỗi nucleosome ứng với khoảng 200 cặp nucleotide và mỗi nucleosome có 8 phân tử histone. Tổng số phân tử histone là:",
     "options": [
-      "160",
       "320",
+      "160",
       "20",
       "80"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Số nucleosome = 4000/200; mỗi nucleosome có 8 phân tử histone.",
     "explanation": "Số nucleosome = 4000/200 = 20. Mỗi nucleosome gồm lõi 8 phân tử histone nên tổng số histone = 20 × 8 = 160. Phương án 20 chỉ là số nucleosome. Phương án 80 do nhầm mỗi nucleosome có 4 phân tử histone, phương án 320 do nhân 16 phân tử histone mỗi nucleosome (hoặc gấp đôi số nucleosome)."
   },
@@ -1553,36 +1553,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Giao tử cân bằng khi chuyển đoạn",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một loài có 2n = 8. Ở cặp NST số 1 một NST bị mất đoạn (nhưng đoạn mất được gắn lên một NST của cặp số 2: chuyển đoạn không tương hỗ), các cặp NST còn lại bình thường. Cặp số 1 gồm 1 NST bình thường và 1 NST mất đoạn; cặp số 2 gồm 1 NST bình thường và 1 NST mang đoạn thêm. Giảm phân bình thường. Tỉ lệ giao tử cân bằng (không thừa, không thiếu vật chất di truyền) là:",
     "options": [
+      "75%",
       "12,5%",
-      "25%",
       "50%",
-      "75%"
+      "25%"
     ],
     "correctIndex": 2,
     "hint": "Giao tử cân bằng khi nhận cả hai NST bình thường hoặc cả hai NST đột biến (mất đoạn và mang đoạn thêm cùng nhau).",
-    "explanation": "Mỗi cặp phân li cho giao tử mang NST bình thường (1/2) hoặc NST đột biến (1/2). Giao tử cân bằng gồm: (1) cả hai NST bình thường: 1/2 × 1/2 = 1/4; (2) cả hai NST đột biến (NST mất đoạn và NST mang đoạn chuyển đến) nên vẫn đủ vật chất: 1/2 × 1/2 = 1/4. Tổng = 1/4 + 1/4 = 1/2 = 50%. Phương án 25% chỉ tính giao tử bình thường, 75% là tỉ lệ giao tử còn lại sai bản chất, 12,5% sai do tính 1/8."
+    "explanation": "Mỗi cặp phân li cho giao tử mang NST bình thường (1/2) hoặc NST đột biến (1/2). Giao tử cân bằng gồm: (1) cả hai NST bình thường: 1/2 × 1/2 = 1/4; (2) cả hai NST đột biến (NST mất đoạn và NST mang đoạn chuyển đến) nên vẫn đủ vật chất: 1/2 × 1/2 = 1/4. Tổng = 1/4 + 1/4 = 1/2 = 50%. Phương án 25% chỉ tính giao tử bình thường mà quên giao tử mang cả hai NST đột biến; 75% do coi mọi giao tử có mang NST đột biến đều cân bằng; 12,5% do nhầm số loại giao tử (1/8)."
   },
   {
     "id": "B12_07_09",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Tỉ lệ giao tử bình thường ở thể đột biến cấu trúc",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một cơ thể 2n = 6 có mỗi cặp NST đều là dị hợp về cấu trúc (một NST bình thường, một NST đột biến). Giảm phân bình thường, không trao đổi chéo. Tỉ lệ giao tử không mang NST đột biến nào là:",
     "options": [
       "50%",
-      "87,5%",
+      "12,5%",
       "25%",
-      "12,5%"
+      "87,5%"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Với mỗi cặp, xác suất chọn NST bình thường là 1/2; tích xác suất của 3 cặp.",
     "explanation": "Cơ thể có 3 cặp NST, mỗi cặp cho giao tử mang NST bình thường với xác suất 1/2. Xác suất giao tử không mang NST đột biến nào = (1/2)³ = 1/8 = 12,5%. Phương án 87,5% là tỉ lệ giao tử mang ít nhất một NST đột biến (1 − 1/8). Phương án 25% và 50% là do tính cho 2 cặp hoặc 1 cặp. Tổng số loại giao tử là 2³ = 8 với xác suất bằng nhau."
   },
@@ -1591,17 +1591,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Nhiễm sắc thể & đột biến cấu trúc NST",
+    "topic": "Chiều dài DNA trong nhiễm sắc thể",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một phân tử DNA trong một NST của sinh vật nhân thực gồm 6 × 10⁸ cặp nucleotide. Chiều dài của phân tử DNA này (mỗi cặp nucleotide dài 3,4 Å) là:",
     "options": [
-      "20,4 cm",
-      "204 cm",
       "2,04 cm",
+      "204 cm",
+      "20,4 cm",
       "10,2 cm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Chiều dài = số cặp nucleotide × 3,4 Å; đổi Å ra cm (1 Å = 10⁻⁸ cm).",
     "explanation": "L = 6 × 10⁸ × 3,4 Å = 2,04 × 10⁹ Å. Vì 1 Å = 10⁻⁸ cm nên L = 2,04 × 10⁹ × 10⁻⁸ = 20,4 cm. Như vậy DNA của một NST dài hàng chục cm nhưng được cuộn xoắn nhiều mức để nằm gọn trong nhân tế bào (NST dài chỉ vài micromet). Phương án 2,04 cm và 204 cm sai bậc 10 khi đổi đơn vị; phương án 10,2 cm là kết quả khi nhầm số cặp nucleotide là 3 × 10⁸."
   },
@@ -1610,7 +1610,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Phân biệt lệch bội và đa bội",
     "category": "theory",
     "difficulty": "easy",
     "question": "Đột biến lệch bội là đột biến làm thay đổi số lượng NST như thế nào?",
@@ -1629,17 +1629,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Hội chứng Down",
     "category": "theory",
     "difficulty": "easy",
     "question": "Người mắc hội chứng Down có đặc điểm nào về bộ nhiễm sắc thể?",
     "options": [
-      "Có 1 NST số 21, tổng cộng 45 NST",
-      "Có 3 NST số 21, tổng cộng 47 NST",
+      "Có 45 NST do mất NST giới tính X",
       "Có 3 NST X, tổng cộng 47 NST",
-      "Có 45 NST do mất NST giới tính X"
+      "Có 3 NST số 21, tổng cộng 47 NST",
+      "Có 1 NST số 21, tổng cộng 45 NST"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Hội chứng Down còn gọi là tam nhiễm sắc thể 21.",
     "explanation": "Hội chứng Down do thể ba ở cặp NST số 21 (2n + 1 = 47). Người bệnh có biểu hiện chậm phát triển trí tuệ, mắt xếch, cổ ngắn. Phương án một NST 21 là thể một, hiếm khi sống sót. Có 3 NST X (XXX) gây hội chứng siêu nữ, còn 45 NST do mất X (XO) là hội chứng Turner. Hãy nhớ: Down = 3 NST số 21."
   },
@@ -1648,17 +1648,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Hội chứng Turner",
     "category": "theory",
     "difficulty": "easy",
     "question": "Hội chứng Turner ở người có kiểu NST giới tính là:",
     "options": [
       "XYY (47 NST)",
       "XXY (47 NST)",
-      "XXX (47 NST)",
-      "XO (45 NST)"
+      "XO (45 NST)",
+      "XXX (47 NST)"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Người mắc bệnh là nữ, thiếu một NST giới tính.",
     "explanation": "Hội chứng Turner có kiểu NST giới tính XO (2n − 1 = 45 NST), bệnh nhân là nữ, lùn, cổ ngắn, không có kinh nguyệt, vô sinh. XXY là hội chứng Klinefelter (nam, tinh hoàn nhỏ, vô sinh). XYY là hội chứng siêu nam, XXX là hội chứng siêu nữ. Các hội chứng này đều do lệch bội NST giới tính nhưng khác với Turner."
   },
@@ -1667,17 +1667,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Số NST thể ba kép",
     "category": "application",
     "difficulty": "medium",
     "question": "Một loài có bộ NST lưỡng bội 2n = 24. Số NST trong tế bào sinh dưỡng của thể ba kép (2n + 1 + 1) là:",
     "options": [
-      "25",
       "27",
       "26",
-      "22"
+      "22",
+      "25"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Thể ba kép có hai cặp NST khác nhau, mỗi cặp thừa một NST.",
     "explanation": "Thể ba kép là thể lệch bội có hai cặp NST, mỗi cặp thừa một chiếc: số NST = 2n + 1 + 1 = 24 + 2 = 26. Phương án 25 là số NST của thể ba (2n + 1). Phương án 27 ứng với thể ba ở ba cặp (2n + 1 + 1 + 1). Phương án 22 là số NST thể một kép (2n − 1 − 1) hoặc thể không (2n − 2)."
   },
@@ -1686,7 +1686,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Số dạng thể ba",
     "category": "application",
     "difficulty": "medium",
     "question": "Một loài thực vật có bộ NST 2n = 24. Có thể xuất hiện tối đa bao nhiêu dạng thể ba khác nhau (2n + 1) ở loài này?",
@@ -1705,15 +1705,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Giao tử của thể tứ bội",
     "category": "application",
     "difficulty": "medium",
     "question": "Cơ thể tứ bội có kiểu gene AAaa giảm phân bình thường cho các loại giao tử lưỡng bội. Tỉ lệ giao tử aa là:",
     "options": [
       "1/6",
+      "1/2",
       "1/4",
-      "4/6",
-      "1/2"
+      "4/6"
     ],
     "correctIndex": 0,
     "hint": "Chọn 2 trong 4 allele (A1, A2, a1, a2), có 6 cách chọn cặp.",
@@ -1724,7 +1724,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Số NST của thể tam bội",
     "category": "application",
     "difficulty": "medium",
     "question": "Loài thực vật có bộ NST lưỡng bội 2n = 14. Cho cây tứ bội (4n) lai với cây lưỡng bội (2n), cả hai giảm phân bình thường. Số NST trong tế bào sinh dưỡng của cây F1 là bao nhiêu?",
@@ -1743,15 +1743,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Lai tứ bội AAaa × AAaa",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở một loài thực vật, allele A trội hoàn toàn so với a. Cho cây tứ bội AAaa tự thụ phấn (giảm phân bình thường, giao tử 2n có khả năng thụ tinh). Tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "3 trội : 1 lặn",
+      "1 trội : 1 lặn",
       "35 trội : 1 lặn",
       "11 trội : 1 lặn",
-      "1 trội : 1 lặn"
+      "3 trội : 1 lặn"
     ],
     "correctIndex": 1,
     "hint": "Kiểu hình lặn chỉ gồm cây aaaa, được tạo từ hai giao tử aa.",
@@ -1762,15 +1762,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Lai tứ bội AAaa × Aaaa",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở một loài thực vật, allele A trội hoàn toàn so với a. Cho cây tứ bội AAaa lai với cây tứ bội Aaaa (giảm phân bình thường, giao tử 2n thụ tinh bình thường). Tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "35 trội : 1 lặn",
+      "5 trội : 1 lặn",
       "11 trội : 1 lặn",
-      "3 trội : 1 lặn",
-      "5 trội : 1 lặn"
+      "35 trội : 1 lặn",
+      "3 trội : 1 lặn"
     ],
     "correctIndex": 1,
     "hint": "Tìm giao tử aa của mỗi cây: AAaa cho 1/6 aa; Aaaa cho giao tử Aa và aa với tỉ lệ 1 : 1.",
@@ -1781,17 +1781,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Đột biến số lượng NST",
+    "topic": "Không phân li ở giảm phân I",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một tế bào sinh tinh có kiểu gene AaBb (hai cặp gene trên hai cặp NST khác nhau) giảm phân; ở giảm phân I cặp Aa không phân li, giảm phân II bình thường, cặp Bb phân li bình thường. Các giao tử có thể được tạo ra từ tế bào này là:",
     "options": [
+      "Aa và O",
       "AaB và b hoặc Aab và B",
-      "AaB, Aab, B, b",
       "AB, Ab, aB, ab",
-      "Aa và O"
+      "AaB, Aab, B, b"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Một tế bào sinh tinh chỉ tạo 4 tinh trùng thuộc tối đa 2 loại.",
     "explanation": "Ở giảm phân I cặp Aa không phân li nên một tế bào con nhận cả A và a (đã nhân đôi), tế bào con kia không nhận allele nào của cặp này. Cặp Bb phân li bình thường: tế bào con thứ nhất nhận B (hoặc b), tế bào con kia nhận b (hoặc B). Giảm phân II tạo 4 giao tử: 2 giao tử AaB và 2 giao tử b, hoặc 2 giao tử Aab và 2 giao tử B. Một tế bào sinh tinh chỉ cho một trong hai trường hợp, nên không thể tạo đồng thời cả 4 loại AaB, Aab, B, b. AB, Ab, aB, ab là giao tử bình thường của nhiều tế bào."
   },
@@ -1800,17 +1800,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Dòng thông tin di truyền",
     "category": "exam",
     "difficulty": "easy",
     "question": "Trình tự đúng của dòng thông tin di truyền ở mức phân tử trong tế bào (theo quan điểm trung tâm) là:",
     "options": [
       "Protein → RNA → DNA",
-      "DNA → protein → RNA",
       "DNA → RNA → protein",
-      "RNA → DNA → protein"
+      "RNA → DNA → protein",
+      "DNA → protein → RNA"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Phiên mã tạo RNA từ DNA, dịch mã tạo protein từ RNA.",
     "explanation": "Thông tin di truyền ở dạng trình tự nucleotide của DNA được phiên mã thành mRNA, rồi mRNA được dịch mã thành chuỗi polypeptide (protein), tức DNA → RNA → protein. Ở một số virus có hiện tượng phiên mã ngược (RNA → DNA) nhưng không phải trình tự phổ biến. Protein không thể trở thành khuôn tạo RNA hay DNA."
   },
@@ -1819,17 +1819,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Bộ ba đối mã và bộ ba mã sao",
     "category": "exam",
     "difficulty": "easy",
     "question": "tRNA mang methionine có anticodon (bộ ba đối mã) là:",
     "options": [
-      "3'-UAC-5'",
-      "3'-GUA-5'",
       "3'-TAC-5'",
-      "3'-AUG-5'"
+      "3'-GUA-5'",
+      "3'-AUG-5'",
+      "3'-UAC-5'"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Anticodon bắt cặp bổ sung, đối song song với codon 5'-AUG-3' trên mRNA.",
     "explanation": "Codon mở đầu trên mRNA là 5'-AUG-3'. Anticodon bổ sung và đối song song là 3'-UAC-5' (A-U, U-A, G-C đọc ngược chiều). Phương án 3'-TAC-5' là bộ ba trên mạch gốc của gene (DNA có T, không phải U). Phương án 3'-AUG-5' trùng với codon, không bổ sung. Phương án 3'-GUA-5' là sai thứ tự vì không bổ sung với AUG."
   },
@@ -1838,17 +1838,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Đa bội ở thực vật và động vật",
     "category": "exam",
     "difficulty": "easy",
     "question": "Đột biến đa bội thường gặp phổ biến ở nhóm sinh vật nào?",
     "options": [
-      "Thực vật",
       "Vi khuẩn",
+      "Thực vật",
       "Động vật có xương sống bậc cao",
       "Động vật có vú"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Thực vật có thể sinh sản vô tính và tự thụ phấn nên cơ thể đa bội vẫn duy trì được.",
     "explanation": "Đa bội phổ biến ở thực vật (nhiều loài cây trồng như lúa mì, bông, khoai tây là đa bội) vì thực vật có thể sinh sản vô tính, tự thụ phấn nên cơ thể đa bội vẫn sinh sản được. Ở động vật, đa bội rất hiếm vì ảnh hưởng đến cơ chế xác định giới tính, cân bằng gene, dễ gây chết. Vi khuẩn không có NST thật sự nên không có khái niệm đa bội như sinh vật nhân thực."
   },
@@ -1857,17 +1857,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Nucleotide cung cấp cho nhân đôi",
     "category": "exam",
     "difficulty": "medium",
     "question": "Một gene có 3000 nucleotide nhân đôi liên tiếp 3 lần. Tổng số nucleotide tự do môi trường cung cấp cho quá trình nhân đôi là:",
     "options": [
       "18000",
+      "24000",
       "9000",
-      "21000",
-      "24000"
+      "21000"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Số nucleotide cần cung cấp = N × (2^k − 1).",
     "explanation": "Số nucleotide môi trường cung cấp = N × (2³ − 1) = 3000 × 7 = 21000. Đó là số nucleotide dùng để tạo các mạch mới (tổng cộng 8 gene con có 24000 nucleotide, trừ đi 3000 nucleotide của gene ban đầu). Phương án 24000 là tổng nucleotide của các gene con. Phương án 18000 = 3000 × 6 và 9000 = 3000 × 3 do dùng sai công thức."
   },
@@ -1876,17 +1876,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Amino acid môi trường cung cấp",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Một gene ở sinh vật nhân sơ có 3000 nucleotide phiên mã 2 lần, mỗi phân tử mRNA có 5 ribosome trượt qua một lượt. Tổng số amino acid môi trường cung cấp cho quá trình dịch mã là:",
+    "question": "Một gene ở sinh vật nhân sơ có 3000 nucleotide (coi toàn bộ gene là trình tự mã hóa, kể cả bộ ba kết thúc) phiên mã 2 lần, mỗi phân tử mRNA có 5 ribosome trượt qua một lượt. Tổng số amino acid môi trường cung cấp cho quá trình dịch mã là:",
     "options": [
-      "4980",
       "4990",
-      "5000",
-      "9980"
+      "9980",
+      "4980",
+      "5000"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Số amino acid cung cấp cho một chuỗi = N/6 − 1 (kể cả amino acid mở đầu); nhân với tổng số chuỗi.",
     "explanation": "mRNA có 1500 ribonucleotide, tức 500 bộ ba, trong đó 1 bộ ba kết thúc không mã hóa amino acid, nên mỗi chuỗi cần 499 amino acid môi trường cung cấp (kể cả Met mở đầu). Số chuỗi polypeptide = 2 × 5 = 10. Tổng = 499 × 10 = 4990. Phương án 4980 = 498 × 10 là số amino acid của chuỗi hoàn chỉnh (sau khi cắt Met). Phương án 5000 là 500 × 10 tính cả bộ ba kết thúc. Phương án 9980 là kết quả khi nhân 2 lần nữa."
   },
@@ -1895,17 +1895,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Mất ba cặp nucleotide liên tiếp",
     "category": "exam",
     "difficulty": "medium",
     "question": "Gene bị đột biến mất 3 cặp nucleotide liên tiếp ứng với đúng một bộ ba nằm ở giữa vùng mã hóa. Hậu quả đối với chuỗi polypeptide là:",
     "options": [
-      "Chuỗi polypeptide mất 1 amino acid, các amino acid còn lại giữ nguyên",
       "Chuỗi polypeptide bị mất hoàn toàn chức năng và ngắn đi nhiều",
       "Chuỗi polypeptide không thay đổi",
+      "Chuỗi polypeptide mất 1 amino acid, các amino acid còn lại giữ nguyên",
       "Toàn bộ amino acid phía sau vị trí đột biến thay đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Mất đúng một bộ ba thì khung đọc phía sau vẫn được giữ nguyên.",
     "explanation": "Mất 3 cặp nucleotide liên tiếp ứng với đúng một bộ ba thì khung đọc không bị lệch: các bộ ba trước và sau vẫn nguyên, chỉ thiếu một amino acid trong chuỗi polypeptide. Nếu mất 1 hoặc 2 cặp nucleotide thì khung đọc bị lệch (dịch khung) làm thay đổi toàn bộ amino acid phía sau. Chuỗi polypeptide chắc chắn thay đổi (ngắn đi 1 amino acid), và chưa thể kết luận mất hoàn toàn chức năng."
   },
@@ -1914,17 +1914,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Số NST đơn ở kì sau nguyên phân của thể một",
     "category": "exam",
     "difficulty": "medium",
     "question": "Loài có 2n = 14. Một tế bào sinh dưỡng của thể một đang ở kì sau của nguyên phân. Số NST đơn trong tế bào là:",
     "options": [
-      "26",
-      "13",
       "28",
-      "14"
+      "26",
+      "14",
+      "13"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Thể một có 2n − 1 NST; ở kì sau nguyên phân, mỗi NST kép tách thành hai NST đơn.",
     "explanation": "Thể một có 2n − 1 = 13 NST (kép) trước khi bước vào kì sau. Ở kì sau nguyên phân, các NST kép tách tâm động thành 2 NST đơn nên số NST đơn trong tế bào là 13 × 2 = 26. Phương án 13 là số NST ở kì đầu, kì giữa (kép). Phương án 28 là số NST đơn ở kì sau của tế bào bình thường (2n) khi 2n = 14 gấp đôi. Phương án 14 là số NST của tế bào lưỡng bội bình thường."
   },
@@ -1933,17 +1933,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Nucleotide cung cấp cho gene đột biến thay thế",
     "category": "exam",
     "difficulty": "hard",
     "question": "Gene dài 5100 Å, có A chiếm 20% tổng số nucleotide. Đột biến thay thế một cặp G-X bằng một cặp A-T. Gene đột biến nhân đôi 3 lần. Số nucleotide loại A môi trường cung cấp là:",
     "options": [
-      "4808",
-      "3606",
+      "4207",
       "4200",
-      "4207"
+      "4808",
+      "3606"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Tính số A của gene bình thường, cộng 1 cho gene đột biến, rồi nhân với (2^k − 1).",
     "explanation": "N = 2L/3,4 = 3000; A = 20% × 3000 = 600 (G = 900). Thay một cặp G-X bằng A-T làm A = 601, G = 899. Gene đột biến nhân đôi 3 lần cần cung cấp A = 601 × (2³ − 1) = 601 × 7 = 4207. Phương án 4200 = 600 × 7 dùng số A của gene bình thường. Phương án 4808 = 601 × 8 tính cả A của gene ban đầu. Phương án 3606 = 601 × 6 do dùng sai hệ số."
   },
@@ -1952,17 +1952,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Đếm bộ ba chứa nucleotide A",
     "category": "exam",
     "difficulty": "hard",
     "question": "Trên mRNA có 4 loại ribonucleotide A, U, G, X. Có bao nhiêu loại bộ ba chứa ít nhất một nucleotide loại A?",
     "options": [
-      "48",
-      "16",
       "37",
-      "27"
+      "27",
+      "48",
+      "16"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Lấy tổng số bộ ba trừ số bộ ba không chứa A (chỉ dùng U, G, X).",
     "explanation": "Tổng số bộ ba là 4³ = 64. Số bộ ba không chứa A (chỉ lập từ U, G, X) là 3³ = 27. Vậy số bộ ba chứa ít nhất một A là 64 − 27 = 37. Phương án 27 chính là số bộ ba không chứa A. Phương án 16 là 4² còn 48 là 64 − 16, đều không đúng với cách đếm bộ ba theo phép bù."
   },
@@ -1971,17 +1971,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 9,
     "semester": 1,
     "stage": 1,
-    "topic": "Ôn tập Chặng 1",
+    "topic": "Lai tứ bội với lưỡng bội",
     "category": "exam",
     "difficulty": "hard",
     "question": "Ở một loài thực vật, allele A trội hoàn toàn so với a. Cho cây tứ bội AAaa lai với cây lưỡng bội aa, các cây giảm phân bình thường (giao tử 2n của cây tứ bội, giao tử n của cây lưỡng bội). Tỉ lệ kiểu hình ở đời con (tam bội) là:",
     "options": [
-      "35 trội : 1 lặn",
-      "11 trội : 1 lặn",
       "1 trội : 1 lặn",
-      "5 trội : 1 lặn"
+      "5 trội : 1 lặn",
+      "35 trội : 1 lặn",
+      "11 trội : 1 lặn"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Kiểu hình lặn là aaa, được tạo từ giao tử aa của cây 4n và giao tử a của cây 2n.",
     "explanation": "AAaa cho giao tử 1/6 AA : 4/6 Aa : 1/6 aa; cây aa cho giao tử a. Đời con: 1/6 AAa : 4/6 Aaa : 1/6 aaa. Kiểu hình lặn aaa = 1/6, kiểu hình trội = 5/6, tức 5 trội : 1 lặn. Phương án 11 : 1 và 35 : 1 là kết quả của các phép lai tứ bội × tứ bội. Phương án 1 : 1 sai vì chỉ đúng với phép lai phân tích lưỡng bội Aa × aa."
   },
@@ -1990,17 +1990,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Phương pháp nghiên cứu của Mendel",
     "category": "theory",
     "difficulty": "easy",
     "question": "Phương pháp nghiên cứu di truyền độc đáo của Mendel là gì?",
     "options": [
-      "Phương pháp phân tích các thế hệ lai",
       "Phương pháp lai tế bào xôma",
       "Phương pháp nghiên cứu trẻ đồng sinh",
+      "Phương pháp phân tích các thế hệ lai",
       "Phương pháp nghiên cứu phả hệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Mendel tạo dòng thuần chủng, lai, theo dõi từng cặp tính trạng qua các thế hệ và phân tích bằng thống kê.",
     "explanation": "Mendel dùng phương pháp phân tích các thế hệ lai gồm: tạo dòng thuần chủng về từng tính trạng; lai các dòng thuần chủng khác nhau; theo dõi sự biểu hiện từng tính trạng ở F1, F2, F3; dùng toán xác suất thống kê xử lí kết quả; đưa ra giả thuyết và kiểm chứng bằng lai phân tích. Nghiên cứu phả hệ, trẻ đồng sinh dùng ở người, còn lai tế bào xôma là kĩ thuật hiện đại không phải của Mendel."
   },
@@ -2009,17 +2009,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Nội dung quy luật phân li",
     "category": "theory",
     "difficulty": "easy",
     "question": "Nội dung của quy luật phân li của Mendel là:",
     "options": [
-      "Tính trạng do gene trong tế bào chất quy định di truyền theo dòng mẹ",
       "Các gene nằm trên cùng một NST thường di truyền cùng nhau",
       "Mỗi tính trạng do một cặp allele quy định, các allele của bố mẹ phân li đồng đều về các giao tử, mỗi giao tử chỉ chứa một allele của cặp",
-      "Các cặp allele phân li độc lập với nhau trong quá trình hình thành giao tử"
+      "Các cặp allele phân li độc lập với nhau trong quá trình hình thành giao tử",
+      "Tính trạng do gene trong tế bào chất quy định di truyền theo dòng mẹ"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Quy luật phân li chỉ xét sự phân li của một cặp allele.",
     "explanation": "Theo quy luật phân li, mỗi tính trạng do một cặp allele quy định; khi giảm phân hai allele của cặp phân li đồng đều về các giao tử nên mỗi giao tử chỉ mang một allele. Nội dung 'các cặp allele phân li độc lập' là quy luật phân li độc lập, 'gene cùng NST di truyền cùng nhau' là liên kết gene, còn di truyền theo dòng mẹ liên quan gene ngoài nhân. Cần phân biệt các quy luật dựa vào số cặp tính trạng và vị trí gene."
   },
@@ -2028,17 +2028,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Tỉ lệ ở F2 khi trội hoàn toàn",
     "category": "theory",
     "difficulty": "easy",
     "question": "Khi lai hai cơ thể thuần chủng khác nhau về một cặp tính trạng tương phản (trội hoàn toàn), tỉ lệ kiểu gene và kiểu hình ở F2 lần lượt là:",
     "options": [
-      "3 : 1 và 1 : 2 : 1",
       "9 : 3 : 3 : 1 và 1 : 1 : 1 : 1",
-      "1 : 1 và 1 : 1",
-      "1 : 2 : 1 và 3 : 1"
+      "3 : 1 và 1 : 2 : 1",
+      "1 : 2 : 1 và 3 : 1",
+      "1 : 1 và 1 : 1"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "F1 dị hợp Aa tự thụ hoặc giao phấn với nhau cho 4 tổ hợp giao tử.",
     "explanation": "F1 có kiểu gene Aa. Khi F1 × F1: Aa × Aa → 1 AA : 2 Aa : 1 aa (tỉ lệ kiểu gene 1 : 2 : 1). Vì A trội hoàn toàn nên AA và Aa cùng kiểu hình trội, kiểu hình là 3 trội : 1 lặn. Phương án đảo thứ tự hai tỉ lệ là nhầm lẫn thường gặp. Tỉ lệ 1 : 1 gặp ở phép lai phân tích, còn 9 : 3 : 3 : 1 gặp khi xét hai cặp tính trạng phân li độc lập."
   },
@@ -2047,17 +2047,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Tỉ lệ dị hợp trong số kiểu hình trội",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở một loài thực vật, allele A quy định hoa đỏ trội hoàn toàn so với a quy định hoa trắng. Cho các cây hoa đỏ dị hợp tự thụ phấn. Trong số các cây hoa đỏ ở đời con, tỉ lệ cây dị hợp là:",
     "options": [
-      "1/2",
-      "2/3",
+      "3/4",
       "1/3",
-      "3/4"
+      "2/3",
+      "1/2"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Aa × Aa → 1 AA : 2 Aa : 1 aa; chỉ xét nhóm kiểu hình đỏ (A-).",
     "explanation": "Aa × Aa → 1/4 AA : 2/4 Aa : 1/4 aa. Cây hoa đỏ (A-) gồm AA và Aa với tỉ lệ 1/4 + 2/4 = 3/4. Tỉ lệ dị hợp trong số cây hoa đỏ = (2/4)/(3/4) = 2/3. Phương án 1/2 là tỉ lệ Aa trong toàn bộ đời con (không xét điều kiện). Phương án 3/4 là tỉ lệ cây hoa đỏ. Phương án 1/3 là tỉ lệ cây đồng hợp trội AA trong số cây hoa đỏ."
   },
@@ -2066,17 +2066,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Phép lai phân tích",
     "category": "application",
     "difficulty": "medium",
-    "question": "Cho cây hoa đỏ (A- ) lai với cây hoa trắng (aa), đời con thu được 50% cây hoa đỏ và 50% cây hoa trắng. Kiểu gene của cây hoa đỏ đem lai là:",
+    "question": "Cho cây hoa đỏ (A-) lai với cây hoa trắng (aa), đời con thu được 50% cây hoa đỏ và 50% cây hoa trắng. Kiểu gene của cây hoa đỏ đem lai là:",
     "options": [
-      "AA hoặc Aa tùy trường hợp",
       "Aa",
+      "AA hoặc Aa tùy trường hợp",
       "aa",
       "AA"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cây hoa trắng aa chỉ cho giao tử a, nên kiểu hình đời con phản ánh giao tử của cây hoa đỏ.",
     "explanation": "Cây hoa trắng aa chỉ cho giao tử a. Đời con có cây hoa trắng (aa) nên cây hoa đỏ phải cho được giao tử a, và có cả hoa đỏ nên cho cả giao tử A: kiểu gene Aa. Tỉ lệ Aa × aa → 1 Aa : 1 aa (1 đỏ : 1 trắng). Nếu cây đỏ là AA thì 100% đời con đỏ. Phương án aa sai vì cây đỏ không thể có kiểu gene aa. Phương án cuối sai vì kết quả đã xác định được duy nhất kiểu gene Aa."
   },
@@ -2085,17 +2085,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Trội không hoàn toàn",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở hoa phấn, allele A quy định hoa đỏ, a quy định hoa trắng, kiểu gene Aa cho hoa hồng (trội không hoàn toàn). Cho cây hoa hồng lai với cây hoa trắng, tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "3 hoa đỏ : 1 hoa trắng",
       "1 hoa hồng : 1 hoa trắng",
-      "1 hoa đỏ : 2 hoa hồng : 1 hoa trắng",
-      "100% hoa hồng"
+      "3 hoa đỏ : 1 hoa trắng",
+      "100% hoa hồng",
+      "1 hoa đỏ : 2 hoa hồng : 1 hoa trắng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Viết sơ đồ lai Aa × aa và đọc kiểu hình tương ứng với từng kiểu gene.",
     "explanation": "Aa (hồng) × aa (trắng) cho đời con 1 Aa : 1 aa, kiểu hình 1 hoa hồng : 1 hoa trắng (kiểu hình phản ánh đúng kiểu gene nên tỉ lệ kiểu hình bằng tỉ lệ kiểu gene). Tỉ lệ 1 đỏ : 2 hồng : 1 trắng xuất hiện khi lai Aa × Aa. Tỉ lệ 3 : 1 chỉ đúng khi trội hoàn toàn. Kết quả 100% hồng ứng với phép lai AA × aa."
   },
@@ -2104,17 +2104,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Xác suất nhiều con",
     "category": "application",
     "difficulty": "medium",
     "question": "Cho Aa × Aa (A trội hoàn toàn). Xác suất để 3 cá thể con được sinh ra đều có kiểu hình trội là:",
     "options": [
-      "3/4",
       "9/16",
-      "1/64",
-      "27/64"
+      "3/4",
+      "27/64",
+      "1/64"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Xác suất một con có kiểu hình trội là 3/4; các lần sinh độc lập nhau.",
     "explanation": "Aa × Aa cho đời con kiểu hình trội với xác suất 3/4. Ba lần sinh là biến cố độc lập nên xác suất cả 3 con đều trội = (3/4)³ = 27/64. Phương án 9/16 là xác suất 2 con trội. Phương án 3/4 chỉ cho một con. Phương án 1/64 là xác suất cả 3 con đều lặn (1/4)³."
   },
@@ -2123,15 +2123,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Tự thụ phấn các cây hoa đỏ F2",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở đậu Hà Lan, hoa đỏ (A) trội hoàn toàn so với hoa trắng (a). Ở F2 thu được 3 đỏ : 1 trắng. Lấy tất cả các cây hoa đỏ F2 cho tự thụ phấn. Tỉ lệ cây hoa trắng ở đời sau là:",
     "options": [
       "1/6",
       "1/9",
-      "1/4",
-      "1/3"
+      "1/3",
+      "1/4"
     ],
     "correctIndex": 0,
     "hint": "Cây hoa đỏ F2 gồm 1/3 AA và 2/3 Aa; chỉ cây Aa tự thụ mới tạo cây aa.",
@@ -2142,17 +2142,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Giao phấn ngẫu nhiên các cây hoa đỏ F2",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở đậu Hà Lan, hoa đỏ (A) trội hoàn toàn so với hoa trắng (a). Lấy tất cả các cây hoa đỏ ở F2 (từ F1 Aa tự thụ) cho giao phấn ngẫu nhiên với nhau. Tỉ lệ cây hoa trắng ở đời sau là:",
     "options": [
       "1/4",
-      "1/6",
       "1/9",
-      "4/9"
+      "4/9",
+      "1/6"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Tính tần số giao tử a của quần thể cây hoa đỏ F2 (1/3 AA : 2/3 Aa), rồi bình phương.",
     "explanation": "Cây hoa đỏ F2: 1/3 AA : 2/3 Aa. Tần số giao tử a = 2/3 × 1/2 = 1/3, giao tử A = 2/3. Giao phấn ngẫu nhiên: tỉ lệ aa = (1/3)² = 1/9. Phương án 1/6 là kết quả của tự thụ phấn. Phương án 1/4 là tỉ lệ aa của Aa × Aa. Phương án 4/9 là tỉ lệ kiểu gene Aa (2 × 2/3 × 1/3 = 4/9) chứ không phải aa."
   },
@@ -2161,17 +2161,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 10,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li của Mendel",
+    "topic": "Xác suất sinh con bạch tạng",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Bệnh bạch tạng ở người do allele lặn nằm trên NST thường quy định. Một cặp vợ chồng bình thường đều có kiểu gene dị hợp. Xác suất để họ sinh hai người con, trong đó một người bình thường và một người bị bạch tạng (không phân biệt thứ tự) là:",
     "options": [
-      "3/8",
       "3/16",
       "9/16",
-      "1/4"
+      "1/4",
+      "3/8"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Xác suất con bình thường là 3/4, con bạch tạng là 1/4; có hai thứ tự sinh khác nhau.",
     "explanation": "Aa × Aa cho con bình thường (A-) với xác suất 3/4 và con bạch tạng (aa) với xác suất 1/4. Hai con gồm một người bình thường và một người bạch tạng có hai thứ tự sinh (bình thường trước hoặc sau), nên xác suất = 2 × (3/4) × (1/4) = 6/16 = 3/8. Phương án 3/16 chỉ tính một thứ tự sinh. Phương án 9/16 là xác suất hai con đều bình thường. Phương án 1/4 là xác suất con đầu bạch tạng."
   },
@@ -2180,17 +2180,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Nội dung quy luật phân li độc lập",
     "category": "theory",
     "difficulty": "easy",
     "question": "Điều kiện nghiệm đúng của quy luật phân li độc lập của Mendel là:",
     "options": [
       "Các cặp gene nằm trên NST giới tính",
       "Các gene quy định các tính trạng nằm trên cùng một cặp NST",
-      "Mỗi gene quy định một tính trạng, các cặp gene nằm trên các cặp NST tương đồng khác nhau",
-      "Mỗi tính trạng do nhiều gene tương tác quy định"
+      "Mỗi tính trạng do nhiều gene tương tác quy định",
+      "Mỗi gene quy định một tính trạng, các cặp gene nằm trên các cặp NST tương đồng khác nhau"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Các cặp gene phân li độc lập chỉ khi chúng không cùng nằm trên một NST.",
     "explanation": "Quy luật phân li độc lập nghiệm đúng khi mỗi gene quy định một tính trạng và các cặp gene nằm trên các cặp NST tương đồng khác nhau, nên sự phân li của cặp NST này không phụ thuộc vào cặp NST kia. Gene cùng nằm trên một NST sẽ di truyền liên kết, còn tính trạng do nhiều gene tương tác là tương tác gene. Gene trên NST giới tính tuân theo quy luật di truyền liên kết giới tính."
   },
@@ -2199,13 +2199,13 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Số kiểu gene của phép lai hai cặp gene",
     "category": "application",
     "difficulty": "easy",
     "question": "Phép lai AaBb × AaBb (các gene phân li độc lập) cho đời con có bao nhiêu loại kiểu gene?",
     "options": [
-      "4",
       "6",
+      "4",
       "16",
       "9"
     ],
@@ -2218,17 +2218,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Số loại giao tử",
     "category": "application",
     "difficulty": "easy",
     "question": "Một cơ thể có kiểu gene AaBbDd (các gene phân li độc lập, giảm phân bình thường) cho tối đa bao nhiêu loại giao tử?",
     "options": [
+      "16",
       "6",
       "4",
-      "8",
-      "16"
+      "8"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Mỗi cặp dị hợp cho 2 loại giao tử, nhân số loại giao tử của các cặp.",
     "explanation": "Mỗi cặp gene dị hợp cho 2 loại giao tử (A, a; B, b; D, d). Với 3 cặp dị hợp phân li độc lập, số loại giao tử = 2³ = 8 (ABD, ABd, AbD, Abd, aBD, aBd, abD, abd). Phương án 6 do cộng 2 + 2 + 2. Phương án 4 là số loại giao tử của hai cặp dị hợp. Phương án 16 là 2⁴, tức số loại giao tử khi có 4 cặp dị hợp."
   },
@@ -2237,14 +2237,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Tỉ lệ kiểu hình ba cặp gene",
     "category": "application",
     "difficulty": "medium",
     "question": "Cho phép lai AaBbDd × AaBbDd (các gene phân li độc lập, trội hoàn toàn). Tỉ lệ cá thể mang kiểu hình trội về cả 3 tính trạng (A-B-D-) ở đời con là:",
     "options": [
-      "9/64",
-      "27/64",
       "1/64",
+      "27/64",
+      "9/64",
       "3/64"
     ],
     "correctIndex": 1,
@@ -2256,17 +2256,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Tỉ lệ kiểu gene dị hợp 3 cặp",
     "category": "application",
     "difficulty": "medium",
     "question": "Cho phép lai AaBbDd × AabbDd (các gene phân li độc lập). Tỉ lệ kiểu gene AaBbDd ở đời con là:",
     "options": [
-      "1/4",
       "3/8",
       "1/8",
-      "1/16"
+      "1/16",
+      "1/4"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Xét từng cặp: Aa × Aa → Aa; Bb × bb → Bb; Dd × Dd → Dd; rồi nhân xác suất.",
     "explanation": "Aa × Aa cho Aa với xác suất 1/2. Bb × bb cho Bb với xác suất 1/2. Dd × Dd cho Dd với xác suất 1/2. Do phân li độc lập, tỉ lệ AaBbDd = 1/2 × 1/2 × 1/2 = 1/8. Phương án 1/16 sai do nhầm tỉ lệ Bb. Phương án 1/4 là tích của hai cặp. Phương án 3/8 là tỉ lệ nhóm có hai cặp dị hợp, không phải một kiểu gene cụ thể."
   },
@@ -2275,17 +2275,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Số kiểu gene ba cặp gene",
     "category": "application",
     "difficulty": "medium",
     "question": "Phép lai AaBbDd × AaBbDd (phân li độc lập) cho đời con có bao nhiêu loại kiểu gene?",
     "options": [
+      "18",
       "27",
-      "64",
       "8",
-      "18"
+      "64"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Mỗi cặp Aa × Aa cho 3 kiểu gene; có 3 cặp.",
     "explanation": "Mỗi cặp gene dị hợp × dị hợp cho 3 loại kiểu gene (đồng hợp trội, dị hợp, đồng hợp lặn). Với 3 cặp phân li độc lập, số kiểu gene = 3³ = 27. Phương án 8 là số loại kiểu hình (2³) và cũng là số loại giao tử. Phương án 64 là số tổ hợp giao tử (8 × 8). Phương án 18 do tính 3 × 3 × 2 nhầm cặp thứ ba."
   },
@@ -2294,17 +2294,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Phép lai phân tích hai cặp gene",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở đậu Hà Lan, hạt vàng (A) trội so với hạt xanh (a), hạt trơn (B) trội so với hạt nhăn (b); hai cặp gene phân li độc lập. Cho cây hạt vàng, trơn dị hợp hai cặp gene lai phân tích. Tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "1 vàng trơn : 1 vàng nhăn : 1 xanh trơn : 1 xanh nhăn",
-      "9 : 3 : 3 : 1",
       "1 vàng trơn : 1 xanh nhăn",
-      "3 vàng trơn : 1 xanh nhăn"
+      "9 : 3 : 3 : 1",
+      "3 vàng trơn : 1 xanh nhăn",
+      "1 vàng trơn : 1 vàng nhăn : 1 xanh trơn : 1 xanh nhăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Cây lặn aabb chỉ cho một loại giao tử ab nên kiểu hình đời con phản ánh bốn loại giao tử của cây AaBb.",
     "explanation": "Cây AaBb cho 4 loại giao tử AB, Ab, aB, ab với tỉ lệ bằng nhau, cây lặn aabb chỉ cho giao tử ab. Đời con: 1 AaBb (vàng trơn) : 1 Aabb (vàng nhăn) : 1 aaBb (xanh trơn) : 1 aabb (xanh nhăn). Tỉ lệ 9 : 3 : 3 : 1 là kết quả của AaBb × AaBb. Phương án 3 : 1 xuất hiện khi chỉ xét một cặp tính trạng. Phương án 1 : 1 chỉ có hai kiểu hình sẽ xuất hiện khi liên kết gene hoàn toàn."
   },
@@ -2313,36 +2313,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Tự thụ phấn cây vàng trơn F2",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở đậu Hà Lan, A hạt vàng trội so với a hạt xanh, B hạt trơn trội so với b hạt nhăn; các gene phân li độc lập. Lấy tất cả các cây hạt vàng, trơn ở F2 (của phép lai AABB × aabb) cho tự thụ phấn. Tỉ lệ hạt xanh, nhăn ở đời sau là:",
     "options": [
-      "1/16",
-      "1/36",
       "1/4",
-      "1/9"
+      "1/9",
+      "1/16",
+      "1/36"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Cây vàng trơn F2 gồm AABB (1/9), AaBB (2/9), AABb (2/9), AaBb (4/9); chỉ AaBb tự thụ tạo được aabb.",
-    "explanation": "Cây A-B- ở F2 chiếm 9/16 và trong số đó AaBb chiếm 4/9 (AABB 1/9, AaBB 2/9, AABb 2/9). Chỉ AaBb tự thụ mới cho cây aabb với xác suất 1/16. Vậy tỉ lệ hạt xanh, nhăn ở đời sau = 4/9 × 1/16 = 1/36. Phương án 1/16 sai vì coi tất cả cây vàng trơn đều là AaBb. Phương án 1/9 là tỉ lệ cây thuần chủng AABB trong số cây vàng trơn. Phương án 1/4 là tỉ lệ sai không dựa vào số liệu."
+    "explanation": "Cây A-B- ở F2 chiếm 9/16 và trong số đó AaBb chiếm 4/9 (AABB 1/9, AaBB 2/9, AABb 2/9). Chỉ AaBb tự thụ mới cho cây aabb với xác suất 1/16. Vậy tỉ lệ hạt xanh, nhăn ở đời sau = 4/9 × 1/16 = 1/36. Phương án 1/16 sai vì coi tất cả cây vàng trơn đều là AaBb. Phương án 1/9 là tỉ lệ cây thuần chủng AABB trong số cây vàng trơn. Phương án 1/4 là tỉ lệ cây lặn về một cặp gene khi Aa hoặc Bb tự thụ, không phải kiểu hình lặn cả hai cặp aabb."
   },
   {
     "id": "B12_11_09",
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Kiểu hình hai trội một lặn",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho phép lai AaBbDd × AaBbdd (các gene phân li độc lập, trội hoàn toàn). Tỉ lệ cá thể có kiểu hình hai tính trạng trội và một tính trạng lặn ở đời con là:",
     "options": [
-      "15/32",
-      "9/32",
+      "3/8",
       "27/64",
-      "3/8"
+      "9/32",
+      "15/32"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Có ba trường hợp: A-B-dd, A-bbD-, aaB-D-; tính từng trường hợp rồi cộng.",
     "explanation": "Xác suất trội/lặn từng cặp: Aa × Aa: A- = 3/4, aa = 1/4; Bb × Bb: B- = 3/4, bb = 1/4; Dd × dd: D- = 1/2, dd = 1/2. Hai trội một lặn gồm: A-B-dd = 3/4 × 3/4 × 1/2 = 9/32; A-bbD- = 3/4 × 1/4 × 1/2 = 3/32; aaB-D- = 1/4 × 3/4 × 1/2 = 3/32. Tổng = 9/32 + 3/32 + 3/32 = 15/32. Phương án 9/32 chỉ là một trường hợp. Phương án 27/64 là tỉ lệ A-B-D- của AaBbDd × AaBbDd. Phương án 3/8 = 12/32 do bỏ sót một phần."
   },
@@ -2351,17 +2351,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 11,
     "semester": 1,
     "stage": 2,
-    "topic": "Quy luật phân li độc lập",
+    "topic": "Xác suất dị hợp hai trong ba cặp",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho cây AaBbDd tự thụ phấn (các gene phân li độc lập). Ở đời con, tỉ lệ cá thể dị hợp về đúng hai cặp gene là:",
     "options": [
-      "1/8",
-      "3/8",
       "3/4",
-      "1/4"
+      "1/4",
+      "1/8",
+      "3/8"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Mỗi cặp dị hợp với xác suất 1/2 và đồng hợp với xác suất 1/2; chọn 2 trong 3 cặp để dị hợp.",
     "explanation": "Với mỗi cặp, Aa × Aa cho Aa với xác suất 1/2 và đồng hợp (AA hoặc aa) với xác suất 1/2. Chọn 2 trong 3 cặp dị hợp có C(3,2) = 3 cách. Tỉ lệ = 3 × (1/2)² × (1/2) = 3/8. Phương án 1/8 là tỉ lệ dị hợp cả ba cặp hoặc đồng hợp cả ba cặp. Phương án 1/4 và 3/4 không khớp với cách tính tổ hợp bội ba."
   },
@@ -2370,17 +2370,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Tương tác bổ sung",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ở đậu thơm, màu hoa đỏ xuất hiện khi có mặt đồng thời hai gene trội A và B, các kiểu gene còn lại cho hoa trắng. Đây là hiện tượng nào?",
     "options": [
+      "Tương tác cộng gộp",
       "Tương tác bổ sung giữa các gene không allele",
-      "Gene đa hiệu",
       "Trội không hoàn toàn",
-      "Tương tác cộng gộp"
+      "Gene đa hiệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Hai gene trội cần phối hợp với nhau mới tạo ra kiểu hình mới.",
     "explanation": "Khi hai gene không allele phối hợp với nhau quy định một kiểu hình mới (hoa đỏ cần có cả A và B) là tương tác bổ sung, cho tỉ lệ kiểu hình 9 : 7 ở F2. Tương tác cộng gộp là các gene đóng góp hiệu ứng cộng dồn vào tính trạng số lượng. Gene đa hiệu là một gene chi phối nhiều tính trạng. Trội không hoàn toàn liên quan đến một cặp allele."
   },
@@ -2389,17 +2389,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Gene đa hiệu",
     "category": "theory",
     "difficulty": "easy",
     "question": "Hiện tượng một gene quy định nhiều tính trạng khác nhau được gọi là:",
     "options": [
-      "Tương tác cộng gộp",
       "Liên kết gene",
-      "Gene đa hiệu",
-      "Tương tác bổ sung"
+      "Tương tác bổ sung",
+      "Tương tác cộng gộp",
+      "Gene đa hiệu"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Ví dụ: một đột biến ở gene quy định hemoglobin ở người gây ra nhiều biểu hiện bệnh khác nhau.",
     "explanation": "Gene đa hiệu là hiện tượng một gene ảnh hưởng đến nhiều tính trạng. Ví dụ, đột biến gene HbA thành HbS gây bệnh hồng cầu hình liềm, kéo theo thiếu máu, tổn thương tim, thận, lách,... Tương tác bổ sung và cộng gộp là nhiều gene cùng chi phối một tính trạng. Liên kết gene là các gene cùng nằm trên một NST di truyền cùng nhau."
   },
@@ -2408,17 +2408,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Tương tác cộng gộp",
     "category": "theory",
     "difficulty": "easy",
     "question": "Tương tác cộng gộp thường chi phối loại tính trạng nào sau đây?",
     "options": [
-      "Các tính trạng chất lượng như nhóm máu",
-      "Các tính trạng số lượng như chiều cao cây, sản lượng sữa",
+      "Các tính trạng do gene trong tế bào chất",
       "Các tính trạng liên kết với giới tính",
-      "Các tính trạng do gene trong tế bào chất"
+      "Các tính trạng chất lượng như nhóm máu",
+      "Các tính trạng số lượng như chiều cao cây, sản lượng sữa"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Hiệu ứng của các allele trội cộng dồn lại, tạo ra nhiều mức biểu hiện liên tục.",
     "explanation": "Trong tương tác cộng gộp, mỗi allele trội (của các gene không allele) đóng góp một lượng như nhau vào tính trạng, nên kiểu hình phụ thuộc số allele trội. Cách di truyền này chi phối các tính trạng số lượng như chiều cao cây, sản lượng sữa, khối lượng hạt, màu da ở người. Nhóm máu là tính trạng chất lượng, gene ngoài nhân và liên kết giới tính có quy luật di truyền riêng."
   },
@@ -2427,17 +2427,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Lai phân tích tương tác bổ sung 9:7",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở một loài thực vật, màu hoa do hai cặp gene phân li độc lập tương tác bổ sung: A-B- cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho cây AaBb lai phân tích, tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "9 hoa đỏ : 7 hoa trắng",
-      "3 hoa đỏ : 1 hoa trắng",
+      "1 hoa đỏ : 3 hoa trắng",
       "1 hoa đỏ : 1 hoa trắng",
-      "1 hoa đỏ : 3 hoa trắng"
+      "9 hoa đỏ : 7 hoa trắng",
+      "3 hoa đỏ : 1 hoa trắng"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Lai phân tích AaBb × aabb cho 4 kiểu gene với tỉ lệ bằng nhau; chỉ AaBb là hoa đỏ.",
     "explanation": "AaBb × aabb cho 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb. Chỉ AaBb có đủ cả A và B nên hoa đỏ (1/4); Aabb, aaBb, aabb đều hoa trắng (3/4). Tỉ lệ 1 đỏ : 3 trắng. Tỉ lệ 9 : 7 là kết quả của AaBb × AaBb. Tỉ lệ 3 : 1 hay 1 : 1 không khớp vì sơ đồ lai phân tích cho tổ hợp 4 loại kiểu gene bằng nhau."
   },
@@ -2446,13 +2446,13 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Át chế trội 12:3:1",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở bí ngô, gene A át chế sự biểu hiện của gene B và b (kiểu gene A- cho quả trắng); aaB- cho quả vàng; aabb cho quả xanh. Cho AaBb × AaBb, tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "9 trắng : 6 vàng : 1 xanh",
       "9 trắng : 3 vàng : 4 xanh",
+      "9 trắng : 6 vàng : 1 xanh",
       "15 trắng : 1 xanh",
       "12 trắng : 3 vàng : 1 xanh"
     ],
@@ -2465,17 +2465,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Tương tác bổ sung 9:6:1",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở bí, hình dạng quả do hai gene không allele tương tác: A-B- quả dẹt; A-bb và aaB- quả tròn; aabb quả dài. Cho cây AaBb tự thụ phấn, tỉ lệ cây có quả tròn ở đời con là:",
     "options": [
-      "9/16",
-      "1/4",
       "3/8",
-      "1/16"
+      "9/16",
+      "1/16",
+      "1/4"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Quả tròn gồm hai nhóm kiểu gene A-bb và aaB-, mỗi nhóm chiếm 3/16.",
     "explanation": "AaBb tự thụ cho 9 A-B- (dẹt) : 3 A-bb : 3 aaB- : 1 aabb. Quả tròn gồm A-bb và aaB- nên chiếm 3/16 + 3/16 = 6/16 = 3/8. Tỉ lệ kiểu hình 9 dẹt : 6 tròn : 1 dài. Phương án 9/16 là tỉ lệ quả dẹt. Phương án 1/16 là tỉ lệ quả dài. Phương án 1/4 là tỉ lệ sai không khớp với các nhóm kiểu gene."
   },
@@ -2484,17 +2484,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Lai phân tích tương tác cộng gộp 15:1",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở một loài, màu hạt do hai cặp gene cộng gộp: chỉ cần có ít nhất một allele trội (A hoặc B) thì hạt đỏ, kiểu gene aabb hạt trắng (F2 phân li 15 đỏ : 1 trắng). Cho F1 AaBb lai phân tích, tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "1 hạt đỏ : 1 hạt trắng",
-      "3 hạt đỏ : 1 hạt trắng",
       "1 hạt đỏ : 3 hạt trắng",
-      "15 hạt đỏ : 1 hạt trắng"
+      "15 hạt đỏ : 1 hạt trắng",
+      "1 hạt đỏ : 1 hạt trắng",
+      "3 hạt đỏ : 1 hạt trắng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Lai phân tích cho 4 loại kiểu gene với tỉ lệ bằng nhau; chỉ aabb là hạt trắng.",
     "explanation": "AaBb × aabb cho 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb. Ba kiểu gene đầu có ít nhất một allele trội nên hạt đỏ (3/4); chỉ aabb hạt trắng (1/4). Tỉ lệ 3 đỏ : 1 trắng. Tỉ lệ 1 : 3 là của tương tác bổ sung 9 : 7 khi lai phân tích. Tỉ lệ 15 : 1 là kết quả của F1 × F1, không phải lai phân tích."
   },
@@ -2503,17 +2503,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Tương tác cộng gộp theo số allele trội",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở một loài, chiều cao cây do hai cặp gene phân li độc lập tương tác cộng gộp; mỗi allele trội làm cây cao thêm 5 cm, cây aabb cao 100 cm. Cho AaBb × AaBb, tỉ lệ cây cao 110 cm ở đời con là:",
     "options": [
-      "3/8",
-      "1/2",
       "1/16",
-      "1/4"
+      "1/4",
+      "1/2",
+      "3/8"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Cây cao 110 cm có 2 allele trội; đếm số kiểu gene có đúng 2 allele trội.",
     "explanation": "Cây cao 110 cm = 100 + 2 × 5 nên có 2 allele trội. Các kiểu gene có đúng 2 allele trội: AAbb (1/16), aaBB (1/16), AaBb (4/16). Tổng = 6/16 = 3/8. Phân bố chiều cao ở F2: 100 cm (1/16), 105 cm (4/16), 110 cm (6/16), 115 cm (4/16), 120 cm (1/16). Phương án 1/4 là tỉ lệ cây 105 cm hoặc 115 cm, 1/16 là tỉ lệ cây cao nhất (AABB) hoặc thấp nhất, 1/2 không khớp."
   },
@@ -2522,7 +2522,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Cộng gộp ba cặp gene",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Màu da ở người do 3 cặp gene phân li độc lập tương tác cộng gộp, mỗi allele trội làm da sẫm thêm như nhau. Bố mẹ đều có kiểu gene AaBbDd. Xác suất sinh con có đúng 5 allele trội là:",
@@ -2541,17 +2541,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 12,
     "semester": 1,
     "stage": 2,
-    "topic": "Tương tác gene & gene đa hiệu",
+    "topic": "Cây đỏ F2 tự thụ cho toàn hoa đỏ",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở một loài thực vật, hoa đỏ do tương tác bổ sung (A-B- đỏ; các kiểu gene còn lại trắng). F1 AaBb tự thụ cho F2. Lấy ngẫu nhiên một cây hoa đỏ F2 cho tự thụ phấn. Xác suất để toàn bộ đời con đều hoa đỏ là:",
     "options": [
-      "1/9",
       "1/16",
-      "1/3",
-      "4/9"
+      "1/9",
+      "4/9",
+      "1/3"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Đời con toàn hoa đỏ chỉ khi cây đỏ F2 có kiểu gene AABB; tìm tỉ lệ AABB trong số cây A-B-.",
     "explanation": "Cây hoa đỏ F2 gồm 9 kiểu tổ hợp: AABB (1), AaBB (2), AABb (2), AaBb (4). Cây tự thụ cho toàn hoa đỏ khi đồng hợp trội cả hai cặp (AABB) - các cây còn lại tự thụ đều tạo ra một phần cây hoa trắng. Xác suất lấy được AABB = 1/9. Phương án 1/16 là tỉ lệ AABB trong tổng F2, không phải trong số cây hoa đỏ. Phương án 1/3 là tỉ lệ cây đồng hợp một cặp, phương án 4/9 là tỉ lệ AaBb."
   },
@@ -2560,17 +2560,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Nhóm gene liên kết",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Ở một loài có bộ NST lưỡng bội 2n = 8, số nhóm gene liên kết tối đa là:",
+    "question": "Ở một loài lưỡng tính (không có cặp NST giới tính) có bộ NST lưỡng bội 2n = 8, số nhóm gene liên kết tối đa là:",
     "options": [
-      "8",
-      "16",
+      "2",
       "4",
-      "2"
+      "8",
+      "16"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Số nhóm gene liên kết bằng số NST trong bộ đơn bội (n) đối với loài không phân biệt giới tính.",
     "explanation": "Các gene nằm trên cùng một NST tạo thành một nhóm gene liên kết, nên số nhóm gene liên kết bằng số cặp NST tương đồng, tức bộ NST đơn bội n. Với 2n = 8 thì n = 4, có 4 nhóm gene liên kết. Phương án 8 là số NST lưỡng bội. Phương án 2 và 16 không ứng với số cặp NST. Ở loài có NST giới tính XY thì số nhóm liên kết là n + 1 (vì X và Y chứa các gene khác nhau)."
   },
@@ -2579,17 +2579,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Ý nghĩa của liên kết gene",
     "category": "theory",
     "difficulty": "easy",
     "question": "Hiện tượng liên kết gene hoàn toàn có ý nghĩa nào sau đây?",
     "options": [
+      "Làm tăng số biến dị tổ hợp",
       "Hạn chế biến dị tổ hợp, duy trì sự ổn định của nhóm tính trạng tốt",
       "Làm tăng tần số đột biến gene",
-      "Làm tăng số biến dị tổ hợp",
       "Làm giảm số lượng nhiễm sắc thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Các gene cùng nằm trên một NST di truyền cùng nhau nên không tổ hợp lại độc lập.",
     "explanation": "Khi các gene liên kết hoàn toàn trên cùng một NST, chúng luôn đi cùng nhau qua các thế hệ nên hạn chế sự xuất hiện biến dị tổ hợp và duy trì sự ổn định của loài. Nhờ đó người ta có thể chọn được những nhóm tính trạng tốt di truyền cùng nhau. Biến dị tổ hợp tăng lên khi có phân li độc lập hoặc hoán vị gene. Liên kết gene không làm tăng đột biến cũng không thay đổi số lượng NST."
   },
@@ -2598,17 +2598,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Liên kết hoàn toàn ở ruồi giấm",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ở ruồi giấm, liên kết gene hoàn toàn (không có hoán vị gene) xảy ra ở giới nào?",
     "options": [
-      "Không xảy ra ở giới nào",
-      "Cả ruồi đực và ruồi cái",
       "Ruồi đực",
-      "Ruồi cái"
+      "Ruồi cái",
+      "Không xảy ra ở giới nào",
+      "Cả ruồi đực và ruồi cái"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Morgan phát hiện hoán vị gene khi lai phân tích ruồi cái F1.",
     "explanation": "Ở ruồi giấm, hoán vị gene chỉ xảy ra ở giới cái nên ruồi đực chỉ cho giao tử liên kết (liên kết hoàn toàn). Do đó khi lai phân tích ruồi đực F1 dị hợp hai cặp gene liên kết đều chỉ thu được hai kiểu hình với tỉ lệ 1 : 1. Ở tằm dâu thì ngược lại, hoán vị chỉ xảy ra ở giới đực. Các phương án khác không phù hợp với kết quả thí nghiệm của Morgan."
   },
@@ -2617,17 +2617,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Phép lai hai cơ thể dị hợp đều",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở ruồi giấm, A thân xám trội hoàn toàn so với a thân đen; B cánh dài trội hoàn toàn so với b cánh cụt; hai gene liên kết hoàn toàn. Cho ruồi AB/ab × AB/ab, tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "1 xám, dài : 1 đen, cụt",
-      "1 xám, cụt : 2 xám, dài : 1 đen, dài",
       "3 xám, dài : 1 đen, cụt",
+      "1 xám, cụt : 2 xám, dài : 1 đen, dài",
+      "1 xám, dài : 1 đen, cụt",
       "9 xám, dài : 3 xám, cụt : 3 đen, dài : 1 đen, cụt"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Mỗi bên bố mẹ chỉ cho 2 loại giao tử liên kết AB và ab với tỉ lệ bằng nhau.",
     "explanation": "AB/ab cho 2 loại giao tử AB và ab (1 : 1). Đời con: 1 AB/AB : 2 AB/ab : 1 ab/ab, kiểu hình 3 xám, dài : 1 đen, cụt. Phương án 1 : 1 là kết quả lai phân tích AB/ab × ab/ab. Phương án 9 : 3 : 3 : 1 chỉ xuất hiện khi hai gene phân li độc lập. Phương án 1 : 2 : 1 xuất hiện ở phép lai Ab/aB × Ab/aB liên kết hoàn toàn."
   },
@@ -2636,13 +2636,13 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Phép lai Ab/aB",
     "category": "application",
     "difficulty": "medium",
     "question": "Cho cây dị hợp chéo Ab/aB tự thụ phấn (liên kết hoàn toàn; A, B trội hoàn toàn). Tỉ lệ kiểu hình ở đời con là:",
     "options": [
-      "1 : 1 : 1 : 1",
       "9 : 3 : 3 : 1",
+      "1 : 1 : 1 : 1",
       "3 A-B- : 1 aabb",
       "1 A-bb : 2 A-B- : 1 aaB-"
     ],
@@ -2655,17 +2655,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Lai phân tích liên kết hoàn toàn",
     "category": "application",
     "difficulty": "medium",
     "question": "Lai phân tích cây AB/ab (liên kết hoàn toàn) với cây ab/ab thì đời con có tỉ lệ kiểu hình là:",
     "options": [
-      "1 A-bb : 1 aaB-",
-      "3 : 1",
       "1 A-B- : 1 aabb",
-      "1 : 1 : 1 : 1"
+      "1 A-bb : 1 aaB-",
+      "1 : 1 : 1 : 1",
+      "3 : 1"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Cây ab/ab chỉ cho giao tử ab; cây AB/ab cho 2 loại giao tử liên kết.",
     "explanation": "AB/ab cho giao tử AB và ab (1 : 1) khi liên kết hoàn toàn; cây ab/ab cho giao tử ab. Đời con: 1 AB/ab (A-B-) : 1 ab/ab (aabb). Nếu phân li độc lập mới có tỉ lệ 1 : 1 : 1 : 1. Phương án 3 : 1 thuộc phép lai giữa hai cơ thể dị hợp. Phương án 1 A-bb : 1 aaB- không thể xảy ra vì cần giao tử hoán vị Ab và aB."
   },
@@ -2674,17 +2674,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Số loại giao tử khi vừa liên kết vừa phân li độc lập",
     "category": "application",
     "difficulty": "medium",
     "question": "Cơ thể AB/ab Dd (hai gene A, B liên kết hoàn toàn trên một NST; gene D nằm trên NST khác) giảm phân bình thường cho tối đa bao nhiêu loại giao tử?",
     "options": [
-      "4",
-      "6",
       "8",
-      "2"
+      "2",
+      "6",
+      "4"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Hai gene liên kết hoàn toàn tính như một gene dị hợp cho 2 loại giao tử; nhân với số loại giao tử của cặp Dd.",
     "explanation": "Cặp AB/ab liên kết hoàn toàn cho 2 loại giao tử (AB, ab). Cặp Dd cho 2 loại giao tử (D, d). Do hai nhóm phân li độc lập nên số loại giao tử = 2 × 2 = 4: ABD, ABd, abD, abd. Phương án 8 sai vì coi A, B phân li độc lập. Phương án 2 bỏ qua cặp Dd. Phương án 6 do cộng thay vì nhân."
   },
@@ -2693,17 +2693,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Liên kết hoàn toàn kết hợp phân li độc lập",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho phép lai AB/ab Dd × AB/ab Dd (hai gene A, B liên kết hoàn toàn; D phân li độc lập; trội hoàn toàn). Tỉ lệ kiểu hình A-B-dd ở đời con là:",
     "options": [
-      "3/16",
-      "3/8",
+      "1/16",
       "9/16",
-      "1/16"
+      "3/8",
+      "3/16"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Tính riêng tỉ lệ A-B- (từ AB/ab × AB/ab) và tỉ lệ dd (từ Dd × Dd), rồi nhân.",
     "explanation": "AB/ab × AB/ab liên kết hoàn toàn cho 3/4 A-B- : 1/4 aabb. Dd × Dd cho 1/4 dd và 3/4 D-. Tỉ lệ A-B-dd = 3/4 × 1/4 = 3/16. Phương án 9/16 là tỉ lệ A-B-D- (3/4 × 3/4). Phương án 1/16 là tỉ lệ aabbdd. Phương án 3/8 là tổng hai kiểu hình A-B-dd và aabbD- (3/16 + 3/16), không đúng với yêu cầu."
   },
@@ -2712,17 +2712,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Lai Ab/aB × AB/ab",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho phép lai Ab/aB × AB/ab (liên kết hoàn toàn ở cả hai bên; A, B trội hoàn toàn). Tỉ lệ kiểu hình ở đời con là:",
     "options": [
+      "1 A-bb : 2 A-B- : 1 aabb",
       "3 A-B- : 1 aabb",
       "2 A-B- : 1 A-bb : 1 aaB-",
-      "1 A-bb : 2 A-B- : 1 aabb",
       "1 A-B- : 1 aabb"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Ab/aB cho giao tử Ab, aB; AB/ab cho giao tử AB, ab; tổ hợp 4 loại kiểu gene mỗi loại 1/4.",
     "explanation": "Ab/aB cho giao tử Ab, aB (1/2 mỗi loại); AB/ab cho giao tử AB, ab (1/2 mỗi loại). Tổ hợp: AB/Ab (A-B-), AB/aB (A-B-), Ab/ab (A-bb), aB/ab (aaB-), mỗi loại 1/4. Do đó 2 A-B- : 1 A-bb : 1 aaB-. Không có kiểu hình aabb vì không có giao tử ab × ab (Ab/aB không cho ab). Các phương án khác chứa aabb hoặc tỉ lệ sai."
   },
@@ -2731,17 +2731,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 13,
     "semester": 1,
     "stage": 2,
-    "topic": "Liên kết gene hoàn toàn",
+    "topic": "Số kiểu gene tối đa của hai gene liên kết",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Gene A có 2 allele (A, a), gene B có 2 allele (B, b) cùng nằm trên một cặp NST thường. Số kiểu gene tối đa trong quần thể về hai gene này là:",
     "options": [
+      "9",
       "16",
-      "10",
       "4",
-      "9"
+      "10"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Có 4 loại NST khác nhau (AB, Ab, aB, ab); số kiểu gene là số cách chọn 2 NST (có lặp) từ 4 loại.",
     "explanation": "Hai gene liên kết trên một cặp NST tạo ra 4 loại NST (AB, Ab, aB, ab). Số kiểu gene = số tổ hợp của 2 NST chọn từ 4 loại có lặp: 4 × (4 + 1)/2 = 10 (4 kiểu đồng hợp và 6 kiểu dị hợp). Phương án 9 là số kiểu gene khi hai gene phân li độc lập (3 × 3) hoặc bỏ sót kiểu dị hợp chéo/đều. Phương án 16 là số tổ hợp có xét thứ tự, phương án 4 là số loại giao tử."
   },
@@ -2750,17 +2750,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Cơ chế hoán vị gene",
     "category": "theory",
     "difficulty": "easy",
     "question": "Hoán vị gene xảy ra do hiện tượng nào trong giảm phân?",
     "options": [
-      "Sự phân li độc lập của các cặp NST ở kì sau giảm phân I",
-      "Sự không phân li của cặp NST tương đồng ở giảm phân I",
+      "Trao đổi chéo giữa các chromatid không phải chị em của cặp NST tương đồng ở kì đầu giảm phân I",
       "Trao đổi chéo giữa hai chromatid chị em của cùng một NST ở kì đầu giảm phân II",
-      "Trao đổi chéo giữa các chromatid không phải chị em của cặp NST tương đồng ở kì đầu giảm phân I"
+      "Sự không phân li của cặp NST tương đồng ở giảm phân I",
+      "Sự phân li độc lập của các cặp NST ở kì sau giảm phân I"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Trao đổi chéo xảy ra khi các NST kép tương đồng tiếp hợp với nhau.",
     "explanation": "Ở kì đầu giảm phân I, các NST kép tương đồng bắt cặp (tiếp hợp) và có thể trao đổi các đoạn tương ứng giữa các chromatid không chị em, làm các allele đổi vị trí và tạo giao tử mang tổ hợp gene mới (giao tử hoán vị). Trao đổi giữa các chromatid chị em không tạo tổ hợp mới vì chúng giống nhau. Không phân li gây đột biến lệch bội, còn phân li độc lập là cơ chế của quy luật Mendel."
   },
@@ -2769,15 +2769,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Tần số hoán vị gene",
     "category": "theory",
     "difficulty": "easy",
     "question": "Phát biểu nào về tần số hoán vị gene là đúng?",
     "options": [
       "Luôn bằng 50% với mọi cặp gene trên cùng NST",
       "Không vượt quá 50%, và các gene nằm càng xa nhau thì tần số hoán vị càng lớn",
-      "Luôn lớn hơn 50% khi các gene nằm gần nhau",
-      "Không phụ thuộc khoảng cách giữa các gene"
+      "Không phụ thuộc khoảng cách giữa các gene",
+      "Luôn lớn hơn 50% khi các gene nằm gần nhau"
     ],
     "correctIndex": 1,
     "hint": "Xác suất trao đổi chéo xảy ra giữa hai gene tăng theo khoảng cách giữa chúng.",
@@ -2788,17 +2788,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Đơn vị centiMorgan",
     "category": "theory",
     "difficulty": "easy",
     "question": "Hai gene cách nhau 18 cM trên một NST. Tần số hoán vị gene giữa hai gene này xấp xỉ là:",
     "options": [
+      "18%",
       "36%",
       "9%",
-      "18%",
       "82%"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Đơn vị bản đồ di truyền: 1 cM tương ứng 1% tần số hoán vị.",
     "explanation": "Một đơn vị bản đồ (1 centiMorgan, cM) ứng với 1% tần số hoán vị gene. Vậy khoảng cách 18 cM tương ứng tần số hoán vị 18%. Phương án 9% là một nửa (số này hay nhầm với tần số mỗi loại giao tử hoán vị Ab hoặc aB). Phương án 36% là gấp đôi, còn 82% là tỉ lệ giao tử liên kết (100% − 18%)."
   },
@@ -2807,17 +2807,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Tỉ lệ giao tử hoán vị",
     "category": "application",
     "difficulty": "medium",
     "question": "Cơ thể có kiểu gene AB/ab giảm phân với tần số hoán vị gene 20%. Tỉ lệ giao tử Ab là:",
     "options": [
-      "10%",
       "5%",
+      "20%",
       "40%",
-      "20%"
+      "10%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Giao tử hoán vị gồm hai loại bằng nhau (Ab và aB), tổng bằng tần số hoán vị f.",
     "explanation": "Tần số hoán vị f = 20% là tổng tỉ lệ các giao tử hoán vị (Ab + aB). Hai loại này bằng nhau nên mỗi loại = f/2 = 10%. Các giao tử liên kết AB và ab chiếm 80%, mỗi loại 40%. Phương án 20% là tổng giao tử hoán vị. Phương án 40% là tỉ lệ giao tử liên kết AB hoặc ab. Phương án 5% do chia f cho 4 sai."
   },
@@ -2826,17 +2826,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Giao tử của dị hợp chéo",
     "category": "application",
     "difficulty": "medium",
     "question": "Cơ thể có kiểu gene Ab/aB giảm phân với tần số hoán vị gene 30%. Tỉ lệ giao tử ab là:",
     "options": [
-      "15%",
-      "30%",
       "35%",
-      "70%"
+      "70%",
+      "15%",
+      "30%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Với dị hợp chéo, AB và ab là giao tử hoán vị; Ab và aB là giao tử liên kết.",
     "explanation": "Ab/aB là dị hợp chéo nên các giao tử liên kết là Ab và aB (mỗi loại (1 − f)/2 = 35%), các giao tử hoán vị là AB và ab (mỗi loại f/2 = 15%). Vậy giao tử ab = 15%. Phương án 35% là tỉ lệ giao tử liên kết Ab hoặc aB. Phương án 30% là tổng giao tử hoán vị (AB + ab). Phương án 70% là tổng giao tử liên kết (Ab + aB)."
   },
@@ -2845,17 +2845,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Lai phân tích có hoán vị",
     "category": "application",
     "difficulty": "medium",
     "question": "Lai phân tích ruồi giấm cái AB/ab có tần số hoán vị gene 18% với ruồi đực ab/ab. Tỉ lệ kiểu hình aabb (đen, cụt) ở đời con là:",
     "options": [
-      "18%",
       "41%",
       "9%",
+      "18%",
       "82%"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Kiểu hình aabb xuất hiện từ giao tử ab của cái (giao tử liên kết) kết hợp với ab của đực.",
     "explanation": "Ruồi cái AB/ab cho giao tử liên kết AB = ab = (1 − 0,18)/2 = 41% và giao tử hoán vị Ab = aB = 9%. Ruồi đực ab/ab chỉ cho giao tử ab nên kiểu hình aabb = tỉ lệ giao tử ab của cái = 41%. Tỉ lệ kiểu hình đời con: 41% A-B- : 41% aabb : 9% A-bb : 9% aaB-. Phương án 9% là tỉ lệ kiểu hình hoán vị. Phương án 18% là f, phương án 82% là tổng kiểu hình liên kết."
   },
@@ -2864,17 +2864,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Hoán vị chỉ xảy ra ở một giới",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở ruồi giấm, cho ruồi cái AB/ab (f = 20%) lai với ruồi đực AB/ab (hoán vị không xảy ra ở ruồi đực). Tỉ lệ kiểu hình A-B- ở đời con là:",
     "options": [
-      "70%",
-      "50%",
+      "75%",
       "66%",
-      "75%"
+      "50%",
+      "70%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Tính tỉ lệ aabb = ab(cái) × ab(đực), rồi A-B- = 50% + aabb.",
     "explanation": "Ruồi cái cho giao tử ab = 40%; ruồi đực chỉ cho giao tử AB và ab (mỗi loại 50%). aabb = 40% × 50% = 20%. Với hai gene dị hợp, tỉ lệ A-B- = 50% + %aabb = 50% + 20% = 70%. Phương án 66% là kết quả khi hoán vị xảy ra ở cả hai giới (0,5 + 0,16). Phương án 75% là tỉ lệ khi không có hoán vị ở cả hai bên theo cách coi như phân li độc lập, phương án 50% sai công thức."
   },
@@ -2883,17 +2883,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Tính tần số hoán vị từ số liệu thí nghiệm",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Lai phân tích ruồi giấm cái F1 thân xám, cánh dài với ruồi đực thân đen, cánh cụt thu được: 965 xám, dài; 944 đen, cụt; 206 xám, cụt; 185 đen, dài. Tần số hoán vị gene là:",
     "options": [
-      "41,5%",
       "83%",
-      "17%",
-      "8,5%"
+      "8,5%",
+      "41,5%",
+      "17%"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Tần số hoán vị = số cá thể có kiểu hình tái tổ hợp / tổng số cá thể thu được.",
     "explanation": "Tổng số cá thể = 965 + 944 + 206 + 185 = 2300. Kiểu hình tái tổ hợp (do hoán vị) là xám, cụt (206) và đen, dài (185): 206 + 185 = 391. Tần số hoán vị f = 391/2300 = 0,17 = 17%. Phương án 41,5% là tỉ lệ mỗi kiểu hình liên kết. Phương án 8,5% là tỉ lệ mỗi kiểu hình hoán vị. Phương án 83% là tổng tỉ lệ kiểu hình liên kết (965 + 944)/2300."
   },
@@ -2902,36 +2902,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Hoán vị ở hai giới",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho cây AB/ab tự thụ phấn, tần số hoán vị gene 20% xảy ra như nhau ở cả hai giới. Tỉ lệ kiểu hình A-bb ở đời con là:",
     "options": [
-      "25%",
-      "4%",
       "16%",
-      "9%"
+      "9%",
+      "25%",
+      "4%"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Tính aabb = (0,4)², sau đó A-bb = 25% − aabb.",
-    "explanation": "Giao tử ab = 40% ở cả hai giới nên aabb = 0,4 × 0,4 = 16%. Với hai cặp gene dị hợp: A-B- = 50% + 16% = 66%; A-bb = aaB- = 25% − 16% = 9%. Phương án 16% là tỉ lệ kiểu hình aabb, phương án 25% là hằng số khi không xét aabb, phương án 4% là kết quả sai khi dùng f/2 = 10% để bình phương rồi nhầm với giao tử ab."
+    "explanation": "Giao tử ab = 40% ở cả hai giới nên aabb = 0,4 × 0,4 = 16%. Với hai cặp gene dị hợp: A-B- = 50% + 16% = 66%; A-bb = aaB- = 25% − 16% = 9%. Phương án 16% là tỉ lệ kiểu hình aabb, phương án 25% là hằng số khi không xét aabb, phương án 4% là kết quả sai khi lấy giao tử ab bằng tần số hoán vị f = 20% rồi bình phương (0,2²)."
   },
   {
     "id": "B12_14_10",
     "week": 14,
     "semester": 1,
     "stage": 2,
-    "topic": "Hoán vị gene",
+    "topic": "Dị hợp chéo tự thụ có hoán vị",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho cây dị hợp chéo Ab/aB tự thụ phấn, tần số hoán vị gene 40% xảy ra ở cả hai giới. Tỉ lệ kiểu hình A-B- ở đời con là:",
     "options": [
-      "54%",
-      "66%",
+      "50%",
       "59%",
-      "50%"
+      "66%",
+      "54%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Giao tử ab (hoán vị) = f/2; aabb = (f/2)²; A-B- = 50% + aabb.",
     "explanation": "Với Ab/aB, giao tử ab là giao tử hoán vị = f/2 = 20%. aabb = 0,2 × 0,2 = 4%. A-B- = 50% + 4% = 54%. Phương án 66% là kết quả của dị hợp đều AB/ab với f = 20% (aabb = 16%). Phương án 50% quên cộng aabb. Phương án 59% là sai khi dùng aabb = 9% (do lấy giao tử hoán vị bằng 30%)."
   },
@@ -2940,15 +2940,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Cơ chế xác định giới tính ở chim",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ở chim, cặp NST giới tính của giới đực và giới cái lần lượt là:",
     "options": [
-      "Đực ZW, cái ZZ",
       "Đực XX, cái XO",
+      "Đực XY, cái XX",
       "Đực ZZ, cái ZW",
-      "Đực XY, cái XX"
+      "Đực ZW, cái ZZ"
     ],
     "correctIndex": 2,
     "hint": "Ở chim, giới cái là giới dị giao tử.",
@@ -2959,7 +2959,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Di truyền chéo",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ở người, bệnh mù màu do allele lặn nằm trên NST X (không có allele tương ứng trên Y). Mẹ mù màu (XmXm) lấy chồng bình thường (XMY). Kiểu hình của các con là:",
@@ -2978,17 +2978,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Di truyền thẳng của gene trên Y",
     "category": "theory",
     "difficulty": "easy",
     "question": "Gene nằm trên NST Y (không có allele tương ứng trên X) ở người di truyền theo quy luật nào?",
     "options": [
+      "Di truyền theo dòng mẹ",
       "Di truyền thẳng: chỉ truyền từ bố cho tất cả con trai",
       "Di truyền ngẫu nhiên cho cả con trai và con gái",
-      "Di truyền chéo từ mẹ sang con trai",
-      "Di truyền theo dòng mẹ"
+      "Di truyền chéo từ mẹ sang con trai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "NST Y chỉ có ở giới đực và chỉ truyền từ bố sang con trai.",
     "explanation": "NST Y chỉ có ở nam giới và luôn truyền từ bố sang tất cả con trai nên gene nằm trên Y (không có allele trên X) biểu hiện ở tất cả nam giới trong dòng họ theo đường thẳng, nữ giới không mang gene này. Ví dụ tật dính ngón tay 2 - 3 hoặc túm lông tai ở người. Di truyền chéo là của gene lặn trên X, theo dòng mẹ là của gene trong tế bào chất."
   },
@@ -2997,17 +2997,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Xác suất sinh con trai mù màu",
     "category": "application",
     "difficulty": "medium",
-    "question": "Một người phụ nữ bình thường nhưng mang gene mù màu (XMXm) kết hôn với người đàn ông bình thường (XMY). Xác suất họ sinh con trai bị mù màu là:",
+    "question": "Một người phụ nữ bình thường nhưng mang gene mù màu (XMXm) kết hôn với người đàn ông bình thường (XMY). Xác suất để một đứa con của họ là con trai bị mù màu (tính trên tổng số con) là:",
     "options": [
-      "3/4",
-      "1/4",
+      "1/8",
       "1/2",
-      "1/8"
+      "1/4",
+      "3/4"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Liệt kê các kiểu gene con: XMXM, XMXm, XMY, XmY.",
     "explanation": "XMXm × XMY cho đời con 1 XMXM : 1 XMXm : 1 XMY : 1 XmY (mỗi loại 1/4). Con trai mù màu là XmY với xác suất 1/4 trong tổng số con. Nếu hỏi 'trong số con trai' thì tỉ lệ bị bệnh là 1/2. Phương án 1/2 là tỉ lệ bệnh trong số con trai. Phương án 1/8 do nhân thêm xác suất giới tính 1/2 lần nữa, còn 3/4 không ứng với bất kì nhóm con nào."
   },
@@ -3016,17 +3016,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Lai thuận nghịch ở ruồi giấm",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở ruồi giấm, allele W (mắt đỏ) trội hoàn toàn so với w (mắt trắng), nằm trên NST X, không có allele trên Y. Cho ruồi cái mắt trắng lai với ruồi đực mắt đỏ, kiểu hình ở F1 là:",
     "options": [
+      "Tất cả ruồi cái mắt đỏ, tất cả ruồi đực mắt trắng",
       "Tất cả ruồi mắt đỏ",
       "1 đỏ : 1 trắng ở cả hai giới",
-      "Tất cả ruồi cái mắt trắng, tất cả ruồi đực mắt đỏ",
-      "Tất cả ruồi cái mắt đỏ, tất cả ruồi đực mắt trắng"
+      "Tất cả ruồi cái mắt trắng, tất cả ruồi đực mắt đỏ"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Ruồi đực nhận X từ mẹ; ruồi cái nhận một X từ bố và một X từ mẹ.",
     "explanation": "XwXw × XWY cho F1: XWXw (cái mắt đỏ) và XwY (đực mắt trắng). Con đực nhận Xw từ mẹ nên mắt trắng, con cái nhận XW của bố nên mắt đỏ. Kết quả lai thuận (đực đỏ × cái trắng) và lai nghịch (cái đỏ thuần chủng × đực trắng) khác nhau - đặc trưng của gene liên kết giới tính. Phương án 1 : 1 ở cả hai giới ứng với XWXw × XwY."
   },
@@ -3035,17 +3035,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Gene trên Z ở chim",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở chim, gene quy định lông vằn (A) trội hoàn toàn so với lông không vằn (a), nằm trên NST Z, không có allele trên W. Cho chim mái lông vằn (ZAW) giao phối với chim trống lông không vằn (ZaZa). Kiểu hình ở đời con là:",
     "options": [
-      "Chim trống lông không vằn, chim mái lông vằn",
       "Chim trống lông vằn, chim mái lông không vằn",
-      "1 vằn : 1 không vằn ở cả hai giới",
-      "Tất cả lông vằn"
+      "Tất cả lông vằn",
+      "Chim trống lông không vằn, chim mái lông vằn",
+      "1 vằn : 1 không vằn ở cả hai giới"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Chim trống ZZ nhận một Z từ mỗi bố mẹ; chim mái ZW nhận Z từ bố và W từ mẹ.",
     "explanation": "ZAW × ZaZa cho đời con: ZAZa (trống, lông vằn) và ZaW (mái, lông không vằn). Chim mái nhận Z từ bố (Za), nên mang kiểu hình không vằn; chim trống nhận ZA từ mẹ và Za từ bố nên có lông vằn (do A trội). Đây cũng là một dạng di truyền chéo nhưng ngược với ở người: con trống mang tính trạng của mẹ (mái), con mái mang tính trạng của bố. Các phương án khác sai vì không đúng kiểu gene đời con."
   },
@@ -3054,17 +3054,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Xác suất sinh con gái bệnh máu khó đông",
     "category": "application",
     "difficulty": "medium",
     "question": "Bệnh máu khó đông do allele lặn h nằm trên NST X. Người vợ bình thường mang gene bệnh (XHXh) lấy chồng bị bệnh (XhY). Xác suất họ sinh con gái bị bệnh (tính trên tổng số con) là:",
     "options": [
       "1/8",
+      "1/2",
       "1/4",
-      "0",
-      "1/2"
+      "0"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Con gái bị bệnh phải là XhXh, nhận Xh từ cả bố và mẹ.",
     "explanation": "XHXh × XhY cho 1 XHXh : 1 XhXh : 1 XHY : 1 XhY. Con gái bị bệnh (XhXh) chiếm 1/4 tổng số con. Trong số con gái, tỉ lệ bệnh là 1/2. Phương án 1/2 là tỉ lệ bệnh trong số con gái hoặc trong số con trai. Phương án 1/8 do nhân thêm xác suất giới tính không cần thiết. Phương án 0 sai vì mẹ mang gene bệnh có thể truyền Xh cho con gái."
   },
@@ -3073,17 +3073,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Kết hợp gene thường và gene liên kết X",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở ruồi giấm, A thân xám trội so với a thân đen (NST thường); B mắt đỏ trội so với b mắt trắng (NST X, không có allele trên Y). Cho P: AaXBXb × AaXBY. Tỉ lệ ruồi đực thân xám, mắt trắng ở F1 (tính trên tổng số cá thể) là:",
     "options": [
       "3/8",
+      "9/16",
       "1/16",
-      "3/16",
-      "9/16"
+      "3/16"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Xét riêng: A- = 3/4 và XbY = 1/4 trong tổng số con; nhân hai xác suất.",
     "explanation": "Aa × Aa cho A- (thân xám) với xác suất 3/4. XBXb × XBY cho 1 XBXB : 1 XBXb : 1 XBY : 1 XbY nên ruồi đực mắt trắng XbY = 1/4 tổng số con. Hai cặp gene phân li độc lập nên tỉ lệ ruồi đực thân xám mắt trắng = 3/4 × 1/4 = 3/16. Phương án 1/16 là ruồi đực thân đen, mắt trắng. Phương án 3/8 = 3/4 × 1/2 là tỉ lệ ruồi thân xám, đực. Phương án 9/16 là tỉ lệ A- XB-."
   },
@@ -3092,17 +3092,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Hoán vị gene kết hợp liên kết giới tính",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở ruồi giấm, hai gene A và B cùng nằm trên NST X (không có allele trên Y). Cho ruồi cái XABXab (hoán vị gene với tần số 20%) lai với ruồi đực XABY. Tỉ lệ ruồi đực có kiểu hình lặn về cả hai tính trạng (XabY) trong tổng số cá thể F1 là:",
     "options": [
-      "20%",
       "10%",
+      "5%",
       "40%",
-      "5%"
+      "20%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Ruồi cái cho giao tử Xab = (1 − f)/2; ruồi đực cho giao tử Y với tỉ lệ 1/2.",
     "explanation": "Ruồi cái XABXab dị hợp đều, giao tử liên kết XAB = Xab = (1 − 0,2)/2 = 40%, giao tử hoán vị XAb = XaB = 10%. Ruồi đực XABY cho 50% XAB và 50% Y. Ruồi đực XabY tạo từ giao tử Xab của cái (40%) và Y của đực (50%): 0,4 × 0,5 = 20% tổng số cá thể F1. Phương án 40% chỉ tính theo giao tử cái, phương án 10% và 5% là sai khi lấy giao tử hoán vị."
   },
@@ -3111,17 +3111,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 15,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền liên kết với giới tính",
+    "topic": "Xác suất bệnh máu khó đông qua phả hệ",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Bệnh máu khó đông do allele lặn h trên NST X. Một phụ nữ bình thường có bố bình thường, mẹ bình thường và em trai bị bệnh. Người này lấy chồng bình thường. Xác suất để đứa con đầu lòng là con trai bị bệnh là:",
     "options": [
-      "1/2",
       "1/16",
       "1/8",
-      "1/4"
+      "1/4",
+      "1/2"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Em trai bị bệnh XhY cho biết mẹ là XHXh; tính xác suất người phụ nữ mang gene Xh rồi nhân với xác suất con trai bệnh.",
     "explanation": "Em trai bị bệnh (XhY) nhận Xh từ mẹ nên mẹ có kiểu gene XHXh; bố bình thường là XHY. Người phụ nữ nhận XH từ bố và X từ mẹ (XH hoặc Xh) nên xác suất cô ấy là XHXh = 1/2. Chồng bình thường XHY. Nếu vợ XHXh thì xác suất sinh con trai bệnh XhY = 1/4. Xác suất = 1/2 × 1/4 = 1/8. Phương án 1/4 là kết quả khi cô ấy chắc chắn mang gene. Phương án 1/2 là xác suất mang gene bệnh, còn 1/16 sai do nhân thêm 1/2."
   },
@@ -3130,17 +3130,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Di truyền theo dòng mẹ",
     "category": "theory",
     "difficulty": "easy",
     "question": "Gene nằm trong ti thể hoặc lục lạp (gene ngoài nhân) di truyền theo quy luật nào?",
     "options": [
-      "Di truyền thẳng theo dòng bố",
       "Di truyền chéo",
       "Di truyền theo dòng mẹ",
+      "Di truyền thẳng theo dòng bố",
       "Phân li độc lập theo Mendel"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Hợp tử nhận tế bào chất chủ yếu từ giao tử nào?",
     "explanation": "Trong thụ tinh, giao tử cái (trứng) có nhiều tế bào chất với ti thể và lục lạp, còn tinh trùng hầu như chỉ đóng góp nhân. Do đó gene trong tế bào chất (ti thể, lục lạp) của hợp tử gần như hoàn toàn đến từ mẹ nên di truyền theo dòng mẹ. Di truyền chéo và di truyền thẳng liên quan đến gene trên NST giới tính. Phân li độc lập là quy luật của gene trong nhân."
   },
@@ -3149,17 +3149,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Khái niệm thường biến",
     "category": "theory",
     "difficulty": "easy",
     "question": "Thường biến là:",
     "options": [
       "Những biến đổi trong cấu trúc của gene, di truyền được",
-      "Những biến đổi kiểu hình của cùng một kiểu gene do ảnh hưởng của môi trường, không di truyền được",
+      "Sự tổ hợp lại các gene trong giảm phân và thụ tinh",
       "Những biến đổi trong cấu trúc của NST, di truyền được",
-      "Sự tổ hợp lại các gene trong giảm phân và thụ tinh"
+      "Những biến đổi kiểu hình của cùng một kiểu gene do ảnh hưởng của môi trường, không di truyền được"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Thường biến không làm thay đổi vật chất di truyền.",
     "explanation": "Thường biến là sự biến đổi kiểu hình của cùng một kiểu gene khi sống trong điều kiện môi trường khác nhau; không làm biến đổi vật chất di truyền nên không di truyền được. Ví dụ: cây bàng rụng lá vào mùa đông, tắc kè hoa đổi màu theo nền, cây rau mác có lá khác nhau khi ở trên cạn hay dưới nước. Biến đổi cấu trúc gene hoặc NST là đột biến; tổ hợp lại gene là biến dị tổ hợp."
   },
@@ -3168,17 +3168,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Mức phản ứng",
     "category": "theory",
     "difficulty": "easy",
     "question": "Mức phản ứng của một kiểu gene là:",
     "options": [
-      "Tập hợp các kiểu hình của cùng một kiểu gene tương ứng với các điều kiện môi trường khác nhau",
+      "Khả năng sinh sản của cơ thể",
       "Tập hợp các kiểu gene của một kiểu hình",
       "Số lượng allele của một gene",
-      "Khả năng sinh sản của cơ thể"
+      "Tập hợp các kiểu hình của cùng một kiểu gene tương ứng với các điều kiện môi trường khác nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Mức phản ứng do kiểu gene quy định; môi trường tác động vào để tạo ra các kiểu hình.",
     "explanation": "Mức phản ứng là tập hợp các kiểu hình khác nhau của cùng một kiểu gene khi sống trong các điều kiện môi trường khác nhau. Mức phản ứng do kiểu gene quy định nên di truyền được, còn thường biến (kiểu hình cụ thể) thì không di truyền. Các phương án khác lẫn lộn khái niệm (kiểu gene với kiểu hình) hoặc không liên quan đến định nghĩa."
   },
@@ -3187,17 +3187,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Dấu hiệu gene ngoài nhân",
     "category": "theory",
     "difficulty": "medium",
     "question": "Dấu hiệu nào sau đây cho thấy một tính trạng do gene trong tế bào chất quy định?",
     "options": [
-      "Kết quả lai thuận và lai nghịch giống nhau",
-      "Tỉ lệ kiểu hình ở F2 là 3 : 1 ở cả hai giới",
+      "Kết quả lai thuận và lai nghịch khác nhau, đời con luôn có kiểu hình giống mẹ",
       "Đời con luôn giống bố",
-      "Kết quả lai thuận và lai nghịch khác nhau, đời con luôn có kiểu hình giống mẹ"
+      "Tỉ lệ kiểu hình ở F2 là 3 : 1 ở cả hai giới",
+      "Kết quả lai thuận và lai nghịch giống nhau"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Hãy so sánh kết quả khi đổi vai trò bố và mẹ trong phép lai.",
     "explanation": "Với gene trong tế bào chất, hợp tử nhận tế bào chất từ mẹ nên đời con luôn mang kiểu hình giống mẹ; do đó kết quả lai thuận và lai nghịch khác nhau. Nếu kết quả lai thuận nghịch giống nhau thì gene nằm trên NST thường. Đời con luôn giống bố không phù hợp với gene ngoài nhân. Tỉ lệ 3 : 1 ở F2 đặc trưng cho gene trong nhân trội hoàn toàn trên NST thường."
   },
@@ -3206,17 +3206,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Mức phản ứng của tính trạng",
     "category": "theory",
     "difficulty": "medium",
     "question": "Loại tính trạng nào sau đây thường có mức phản ứng rộng?",
     "options": [
-      "Tính trạng chất lượng như nhóm máu, hình dạng hạt",
-      "Tính trạng số lượng như năng suất, sản lượng sữa",
       "Tính trạng màu mắt ở người",
-      "Tính trạng do gene quy định không chịu ảnh hưởng môi trường"
+      "Tính trạng do gene quy định không chịu ảnh hưởng môi trường",
+      "Tính trạng chất lượng như nhóm máu, hình dạng hạt",
+      "Tính trạng số lượng như năng suất, sản lượng sữa"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tính trạng nào thay đổi nhiều theo điều kiện chăm sóc, dinh dưỡng?",
     "explanation": "Các tính trạng số lượng như năng suất, sản lượng sữa, khối lượng thường chịu ảnh hưởng mạnh của điều kiện môi trường (dinh dưỡng, kĩ thuật chăm sóc) nên có mức phản ứng rộng. Các tính trạng chất lượng như nhóm máu, màu mắt, hình dạng hạt hầu như ít thay đổi trước môi trường nên mức phản ứng hẹp. Vì vậy trong chăn nuôi, trồng trọt, cần cải thiện cả giống lẫn kĩ thuật để phát huy tiềm năng."
   },
@@ -3225,17 +3225,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Bệnh do đột biến gene ti thể",
     "category": "application",
     "difficulty": "medium",
     "question": "Một người phụ nữ bị bệnh do đột biến gene trong ti thể (giả sử toàn bộ ti thể đều mang đột biến) lấy chồng bình thường. Các con của họ sẽ như thế nào?",
     "options": [
+      "Một nửa số con mắc bệnh",
       "Chỉ con trai mắc bệnh",
       "Tất cả đều mắc bệnh",
-      "Tất cả đều bình thường",
-      "Một nửa số con mắc bệnh"
+      "Tất cả đều bình thường"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Ti thể của hợp tử đến từ mẹ.",
     "explanation": "Ti thể của hợp tử hầu như hoàn toàn đến từ trứng của mẹ; gene trong ti thể di truyền theo dòng mẹ, không phụ thuộc giới tính của con. Nếu toàn bộ ti thể của mẹ mang đột biến thì tất cả con (trai và gái) đều nhận ti thể đột biến và mắc bệnh. Ngược lại, nếu người cha bị bệnh do gene ti thể và mẹ bình thường thì các con đều bình thường. Tỉ lệ 1/2 hay chỉ con trai bệnh là đặc trưng của gene trên NST giới tính."
   },
@@ -3244,17 +3244,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Thỏ Himalaya",
     "category": "theory",
     "difficulty": "medium",
     "question": "Thỏ Himalaya có lông trắng toàn thân, trừ các đầu mút (tai, đuôi, mõm, bàn chân) có lông đen. Nguyên nhân là do:",
     "options": [
-      "Gene tổng hợp melanin chỉ có ở tế bào ở đầu mút",
-      "Enzyme tổng hợp sắc tố melanin chỉ hoạt động ở nhiệt độ thấp, nên chỉ vùng đầu mút (nhiệt độ thấp hơn) có lông đen",
       "Các vùng đầu mút mang gene đột biến khác với các vùng còn lại",
-      "Thỏ bị đột biến NST ở các tế bào ở đầu mút"
+      "Gene tổng hợp melanin chỉ có ở tế bào ở đầu mút",
+      "Thỏ bị đột biến NST ở các tế bào ở đầu mút",
+      "Enzyme tổng hợp sắc tố melanin chỉ hoạt động ở nhiệt độ thấp, nên chỉ vùng đầu mút (nhiệt độ thấp hơn) có lông đen"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tất cả tế bào của một cơ thể đều có cùng kiểu gene; sự khác biệt do biểu hiện gene chịu ảnh hưởng của yếu tố bên ngoài.",
     "explanation": "Tất cả tế bào trong cơ thể thỏ có cùng kiểu gene, nhưng enzyme tổng hợp melanin chỉ hoạt động ở nhiệt độ thấp. Các đầu mút (tai, đuôi, mõm, chân) có nhiệt độ thấp hơn phần còn lại của cơ thể nên có lông đen. Nếu cạo lông trắng ở lưng rồi chườm đá, lông mọc lại sẽ có màu đen. Đây là ví dụ về sự biểu hiện kiểu gene phụ thuộc môi trường (nhiệt độ). Các phương án còn lại giả thiết có sự khác biệt về kiểu gene giữa các vùng, điều không đúng."
   },
@@ -3263,15 +3263,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "So sánh mức phản ứng hai giống lúa",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Giống lúa X cho năng suất 3 - 10 tấn/ha tùy điều kiện canh tác, giống lúa Y cho năng suất 5 - 7 tấn/ha trong cùng các điều kiện. Nhận định nào sau đây đúng?",
     "options": [
-      "Giống Y có mức phản ứng rộng hơn giống X",
-      "Giống X có mức phản ứng rộng hơn, khi thâm canh tốt giống X có thể cho năng suất cao hơn giống Y",
       "Giống X luôn cho năng suất cao hơn giống Y ở mọi điều kiện",
-      "Hai giống có mức phản ứng như nhau vì cùng loài"
+      "Giống X có mức phản ứng rộng hơn, khi thâm canh tốt giống X có thể cho năng suất cao hơn giống Y",
+      "Hai giống có mức phản ứng như nhau vì cùng loài",
+      "Giống Y có mức phản ứng rộng hơn giống X"
     ],
     "correctIndex": 1,
     "hint": "Mức phản ứng càng rộng khi biên độ dao động năng suất càng lớn.",
@@ -3282,17 +3282,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Di truyền ngoài nhân qua nhiều thế hệ",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở một loài thực vật, tính trạng lá xanh do gene lục lạp quy định, lá đốm do gene lục lạp đột biến. Cho ♂ lá đốm × ♀ lá xanh được F1 toàn lá xanh. Cho cây F1 làm mẹ thụ phấn bằng phấn của cây lá đốm, kiểu hình ở F2 là:",
     "options": [
+      "1 xanh : 1 đốm",
       "100% lá xanh",
-      "3 xanh : 1 đốm",
       "100% lá đốm",
-      "1 xanh : 1 đốm"
+      "3 xanh : 1 đốm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Chỉ cần xét kiểu hình của cây mẹ ở mỗi phép lai (gene trong tế bào chất).",
     "explanation": "Gene lục lạp di truyền theo dòng mẹ nên F1 giống cây mẹ lá xanh. Ở phép lai F2, cây mẹ là cây F1 lá xanh nên F2 cũng 100% lá xanh bất kể kiểu hình của cây bố cung cấp phấn (lá đốm). Phương án 100% lá đốm là kết quả nếu chọn nhầm cây bố làm nguồn lục lạp. Các tỉ lệ 1 : 1 hay 3 : 1 chỉ áp dụng cho gene nằm trong nhân phân li theo Mendel."
   },
@@ -3301,17 +3301,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 16,
     "semester": 1,
     "stage": 2,
-    "topic": "Di truyền ngoài nhân & ảnh hưởng của môi trường",
+    "topic": "Phân biệt thường biến và đột biến",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Phát biểu nào sau đây đúng khi phân biệt thường biến và đột biến?",
     "options": [
-      "Thường biến phát sinh đồng loạt theo hướng xác định ở các cá thể cùng kiểu gene và không di truyền; đột biến phát sinh vô hướng, ngẫu nhiên và di truyền được",
-      "Thường biến phát sinh ngẫu nhiên, riêng lẻ ở từng cá thể còn đột biến phát sinh đồng loạt",
       "Cả thường biến và đột biến đều làm thay đổi vật chất di truyền",
-      "Thường biến di truyền được còn đột biến không di truyền được"
+      "Thường biến phát sinh ngẫu nhiên, riêng lẻ ở từng cá thể còn đột biến phát sinh đồng loạt",
+      "Thường biến di truyền được còn đột biến không di truyền được",
+      "Thường biến phát sinh đồng loạt theo hướng xác định ở các cá thể cùng kiểu gene và không di truyền; đột biến phát sinh vô hướng, ngẫu nhiên và di truyền được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Hãy xét xem biến đổi có liên quan đến vật chất di truyền hay không.",
     "explanation": "Thường biến chỉ là biến đổi kiểu hình do môi trường, không đụng đến vật chất di truyền; thường phát sinh đồng loạt theo cùng một hướng ở các cá thể cùng kiểu gene trong cùng điều kiện sống, có lợi cho thích nghi và không di truyền. Đột biến là biến đổi trong vật chất di truyền, xảy ra ngẫu nhiên, vô hướng, riêng lẻ ở từng cá thể và có thể di truyền cho đời sau. Các phương án còn lại đảo lộn đặc điểm của hai loại biến dị."
   },
@@ -3320,7 +3320,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Phả hệ: gene lặn trên NST thường",
     "category": "theory",
     "difficulty": "easy",
     "question": "Trong một phả hệ, bố mẹ đều bình thường sinh ra một người con gái bị bệnh. Bệnh này do:",
@@ -3339,17 +3339,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Phả hệ: bệnh do allele trội",
     "category": "theory",
     "difficulty": "easy",
     "question": "Trong một phả hệ, bố mẹ đều bị bệnh nhưng sinh ra một người con bình thường. Có thể kết luận gì về allele gây bệnh?",
     "options": [
+      "Allele gây bệnh nằm trên NST Y",
       "Allele gây bệnh là allele lặn",
       "Allele gây bệnh là allele trội",
-      "Allele gây bệnh nằm trên NST Y",
       "Allele gây bệnh nằm trong ti thể"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Con có kiểu hình khác bố mẹ nên kiểu hình của bố mẹ là tính trạng trội.",
     "explanation": "Bố mẹ cùng kiểu hình (bị bệnh) sinh con có kiểu hình khác (bình thường) chứng tỏ bố mẹ dị hợp và kiểu hình bị bệnh là trội so với bình thường. Do đó allele gây bệnh là allele trội. Nếu gene bệnh ở trong ti thể thì mẹ bệnh sẽ truyền cho toàn bộ con; nếu gene nằm trên Y thì mẹ không thể bệnh. Allele lặn gây bệnh thì bố mẹ bệnh phải sinh toàn con bệnh."
   },
@@ -3358,17 +3358,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Phả hệ: gene lặn trên X",
     "category": "theory",
     "difficulty": "easy",
     "question": "Một bệnh di truyền gặp chủ yếu ở nam giới; người mẹ bị bệnh thì tất cả con trai đều bị bệnh; bố bệnh thì con gái không bệnh nếu mẹ bình thường (đồng hợp). Gene gây bệnh nhiều khả năng là:",
     "options": [
-      "Allele lặn trên NST X",
       "Allele trội trên NST X",
+      "Allele nằm trên NST Y",
       "Allele lặn trên NST thường",
-      "Allele nằm trên NST Y"
+      "Allele lặn trên NST X"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Mẹ XaXa luôn truyền Xa cho mọi con trai.",
     "explanation": "Mẹ bị bệnh (XaXa) truyền Xa cho tất cả các con trai (XaY) nên tất cả con trai bị bệnh, đặc trưng của gene lặn trên X (di truyền chéo). Bố bị bệnh (XaY) truyền Xa cho con gái, nhưng nếu mẹ bình thường (XAXA) con gái là XAXa, mang gene nhưng không bệnh. Gene trên Y thì mẹ không thể bệnh; gene trội trên X sẽ làm con gái của bố bệnh luôn bệnh."
   },
@@ -3377,15 +3377,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Xác suất sinh con bệnh từ phả hệ",
     "category": "application",
     "difficulty": "medium",
     "question": "Bệnh do allele lặn a nằm trên NST thường. Người chồng bình thường có mẹ bị bệnh; người vợ bình thường có bố mẹ bình thường và em gái bị bệnh. Xác suất cặp vợ chồng này sinh con bị bệnh là:",
     "options": [
       "1/3",
       "1/6",
-      "1/4",
-      "1/9"
+      "1/9",
+      "1/4"
     ],
     "correctIndex": 1,
     "hint": "Chồng chắc chắn Aa; vợ là Aa với xác suất 2/3 (vì bố mẹ cô đều dị hợp Aa và cô bình thường).",
@@ -3396,15 +3396,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Xác suất sinh con trai bình thường",
     "category": "application",
     "difficulty": "medium",
     "question": "Một cặp vợ chồng bình thường đều có kiểu gene Aa (bệnh do allele lặn a trên NST thường). Xác suất họ sinh con trai bình thường là:",
     "options": [
       "3/8",
+      "3/4",
       "1/2",
-      "1/4",
-      "3/4"
+      "1/4"
     ],
     "correctIndex": 0,
     "hint": "Nhân xác suất sinh con trai (1/2) với xác suất con bình thường (3/4).",
@@ -3415,13 +3415,13 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Xác suất người con gái mang gene bệnh",
     "category": "application",
     "difficulty": "medium",
-    "question": "Bệnh mù màu do allele lặn m trên NST X. Cặp vợ chồng: vợ bình thường có bố bị mù màu, chồng bình thường. Xác suất sinh con gái bình thường mang gene bệnh (XMXm) là:",
+    "question": "Bệnh mù màu do allele lặn m trên NST X. Cặp vợ chồng: vợ bình thường có bố bị mù màu, chồng bình thường. Xác suất sinh con gái bình thường mang gene bệnh (XMXm), tính trên tổng số con, là:",
     "options": [
-      "1/8",
       "1/2",
+      "1/8",
       "0",
       "1/4"
     ],
@@ -3434,17 +3434,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Phả hệ: bệnh trội trên X",
     "category": "theory",
     "difficulty": "medium",
     "question": "Một bệnh di truyền gặp ở cả nam và nữ. Người đàn ông bị bệnh có tất cả con gái bị bệnh, còn tất cả con trai không bị bệnh (vợ bình thường). Bệnh này do:",
     "options": [
-      "Allele trội nằm trên NST thường",
       "Allele trội nằm trên NST X",
       "Allele nằm trên NST Y",
+      "Allele trội nằm trên NST thường",
       "Allele lặn nằm trên NST X"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Con trai nhận Y của bố; con gái nhận X của bố.",
     "explanation": "Bố bệnh truyền X của mình cho tất cả con gái (nên con gái đều bệnh) và truyền Y cho con trai (nên con trai không nhận gene bệnh nếu mẹ bình thường). Nếu bệnh do allele lặn trên X thì con gái bố bệnh chỉ là người mang gene (nếu mẹ bình thường đồng hợp). Gene trên Y thì con gái không bị bệnh; gene trội trên NST thường thì chỉ khoảng 1/2 con bị bệnh nếu bố dị hợp. Vậy là gene trội trên X."
   },
@@ -3453,17 +3453,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Hai bệnh di truyền độc lập",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Bệnh P do allele lặn a trên NST thường; bệnh Q do allele lặn b trên NST X (không có allele trên Y). Người vợ bình thường có mẹ bị bệnh P và bố bị bệnh Q; người chồng bình thường có kiểu gene AaXBY. Xác suất họ sinh đứa con đầu lòng bị cả hai bệnh là:",
     "options": [
-      "1/4",
-      "1/8",
+      "1/32",
       "1/16",
-      "1/32"
+      "1/8",
+      "1/4"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Xác định kiểu gene chắc chắn của vợ (AaXBXb), rồi nhân xác suất aa và XbY.",
     "explanation": "Vợ nhận a từ mẹ bị bệnh P (aa) nên là Aa; nhận Xb từ bố bị bệnh Q (XbY) nên là XBXb. Vậy vợ AaXBXb, chồng AaXBY. Xác suất con aa = 1/4. XBXb × XBY cho con trai bị bệnh XbY với xác suất 1/4 tổng số con. Hai cặp gene phân li độc lập nên xác suất con bị cả hai bệnh = 1/4 × 1/4 = 1/16. Phương án 1/8 là kết quả nếu tính xác suất XbY là 1/2. Phương án 1/4 chỉ ứng với một bệnh. Phương án 1/32 sai do nhân thừa 1/2."
   },
@@ -3472,15 +3472,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Xác suất sinh con gái bình thường",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Bệnh do allele lặn a trên NST thường. Người II.4 bình thường có bố mẹ bình thường và em gái bị bệnh; người II.5 bình thường có mẹ bị bệnh. II.4 kết hôn với II.5. Xác suất họ sinh con gái bình thường là:",
     "options": [
       "5/12",
       "3/8",
-      "1/2",
-      "1/12"
+      "1/12",
+      "1/2"
     ],
     "correctIndex": 0,
     "hint": "II.5 chắc chắn Aa; II.4 là Aa với xác suất 2/3. Tính xác suất con bình thường rồi nhân với 1/2 (giới tính).",
@@ -3491,7 +3491,7 @@ export const QUESTION_BANK_BIO12 = [
     "week": 17,
     "semester": 1,
     "stage": 2,
-    "topic": "Phả hệ",
+    "topic": "Xác suất ít nhất một con bị bệnh",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Bệnh do allele lặn a trên NST thường. Hai người bình thường, mỗi người có bố mẹ đều dị hợp Aa, kết hôn với nhau. Xác suất họ sinh hai người con mà ít nhất một người bị bệnh là:",
@@ -3510,17 +3510,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Nhóm gene liên kết",
     "category": "exam",
     "difficulty": "easy",
     "question": "Một loài thực vật có bộ NST lưỡng bội 2n = 24 (không có NST giới tính). Số nhóm gene liên kết của loài này là:",
     "options": [
       "48",
-      "24",
       "12",
-      "6"
+      "6",
+      "24"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Số nhóm gene liên kết bằng số NST trong bộ đơn bội n.",
     "explanation": "Các gene trên cùng một NST di truyền liên kết với nhau tạo một nhóm gene liên kết. Số nhóm gene liên kết bằng số cặp NST tương đồng, tức n = 24/2 = 12. Phương án 24 là số NST lưỡng bội, 6 là n/2, 48 là số NST ở kì sau nguyên phân (cả bộ) không liên quan đến số nhóm liên kết. Chỉ ở loài có cặp NST giới tính XY thì số nhóm gene liên kết là n + 1."
   },
@@ -3529,17 +3529,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Phép lai phân tích",
     "category": "exam",
     "difficulty": "easy",
     "question": "Phép lai nào sau đây là phép lai phân tích?",
     "options": [
-      "Lai hai cá thể thuần chủng khác nhau về một cặp tính trạng",
-      "Lai hai cá thể có kiểu hình trội với nhau",
       "Lai cá thể mang kiểu hình trội với cá thể mang kiểu hình lặn tương ứng",
-      "Cho cá thể mang kiểu hình trội tự thụ phấn"
+      "Lai hai cá thể có kiểu hình trội với nhau",
+      "Cho cá thể mang kiểu hình trội tự thụ phấn",
+      "Lai hai cá thể thuần chủng khác nhau về một cặp tính trạng"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Cá thể mang tính trạng lặn đồng hợp tử chỉ tạo một loại giao tử.",
     "explanation": "Phép lai phân tích là phép lai giữa cá thể mang tính trạng trội cần xác định kiểu gene với cá thể mang tính trạng lặn (đồng hợp lặn). Vì cá thể lặn chỉ cho một loại giao tử nên kiểu hình đời con phản ánh trực tiếp loại giao tử của cá thể cần kiểm tra. Lai hai cá thể trội với nhau, lai giữa hai cá thể thuần chủng hay tự thụ phấn đều không phải lai phân tích."
   },
@@ -3548,14 +3548,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Tỉ lệ 9:6:1",
     "category": "exam",
     "difficulty": "easy",
     "question": "Tỉ lệ kiểu hình 9 : 6 : 1 ở F2 (F1 dị hợp hai cặp gene) là kết quả của kiểu tương tác gene nào?",
     "options": [
-      "Tương tác cộng gộp",
       "Gene đa hiệu",
       "Át chế trội",
+      "Tương tác cộng gộp",
       "Tương tác bổ sung"
     ],
     "correctIndex": 3,
@@ -3567,15 +3567,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Tỉ lệ đồng hợp toàn bộ",
     "category": "exam",
     "difficulty": "medium",
     "question": "Cho cây có kiểu gene AaBbDdEe tự thụ phấn (các gene phân li độc lập). Tỉ lệ cá thể có kiểu gene đồng hợp về cả 4 cặp gene ở đời con là:",
     "options": [
+      "1/81",
       "1/8",
-      "1/4",
       "1/16",
-      "1/81"
+      "1/4"
     ],
     "correctIndex": 2,
     "hint": "Mỗi cặp dị hợp tự thụ cho đồng hợp với xác suất 1/2.",
@@ -3586,13 +3586,13 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Hoán vị gene trong phép lai phân tích",
     "category": "exam",
     "difficulty": "medium",
     "question": "Lai phân tích cây dị hợp chéo Ab/aB (tần số hoán vị gene 20%) với cây ab/ab. Tỉ lệ cây có kiểu hình A-B- ở đời con là:",
     "options": [
-      "20%",
       "40%",
+      "20%",
       "50%",
       "10%"
     ],
@@ -3605,15 +3605,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Gene liên kết X ở ruồi giấm",
     "category": "exam",
     "difficulty": "medium",
     "question": "Ở ruồi giấm, allele W (mắt đỏ) trội so với w (mắt trắng), nằm trên NST X. Cho ruồi cái XWXw lai với ruồi đực XWY. Tỉ lệ ruồi mắt trắng ở đời con (tính trên tổng số cá thể) là:",
     "options": [
       "12,5%",
-      "75%",
+      "50%",
       "25%",
-      "50%"
+      "75%"
     ],
     "correctIndex": 2,
     "hint": "Liệt kê bốn kiểu gene con: XWXW, XWXw, XWY, XwY.",
@@ -3624,17 +3624,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Cây thuần chủng trong số cây hoa trắng",
     "category": "exam",
     "difficulty": "medium",
     "question": "Ở một loài thực vật, hoa đỏ do tương tác bổ sung của hai gene (A-B- đỏ, các kiểu gene còn lại trắng). Cho F1 AaBb tự thụ phấn. Trong số cây hoa trắng ở F2, tỉ lệ cây thuần chủng là:",
     "options": [
-      "4/7",
       "1/3",
-      "3/7",
-      "1/4"
+      "1/4",
+      "4/7",
+      "3/7"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Cây hoa trắng gồm 7/16: AAbb, aaBB, aabb (thuần chủng) và Aabb, aaBb (không thuần chủng).",
     "explanation": "Cây hoa trắng ở F2 chiếm 7/16, gồm các kiểu gene: AAbb (1/16), Aabb (2/16), aaBB (1/16), aaBb (2/16), aabb (1/16). Cây thuần chủng gồm AAbb, aaBB, aabb: 1/16 + 1/16 + 1/16 = 3/16. Trong số cây hoa trắng, tỉ lệ thuần chủng = (3/16)/(7/16) = 3/7. Phương án 4/7 là tỉ lệ cây hoa trắng không thuần chủng. Phương án 1/4 và 1/3 không phù hợp với số kiểu gene cụ thể."
   },
@@ -3643,36 +3643,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Hoán vị gene kết hợp gene phân li độc lập",
     "category": "exam",
     "difficulty": "hard",
     "question": "Cho phép lai AB/ab Dd × AB/ab Dd, tần số hoán vị gene giữa A và B là 20% xảy ra ở cả hai giới (A, B, D trội hoàn toàn). Tỉ lệ kiểu hình A-B-D- ở đời con là:",
     "options": [
-      "66%",
       "49,5%",
       "54%",
+      "66%",
       "56,25%"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Tính A-B- = 50% + aabb với aabb = (0,4)²; nhân với tỉ lệ D- = 3/4.",
-    "explanation": "Giao tử ab = 40% nên aabb = 0,4 × 0,4 = 0,16 và A-B- = 0,5 + 0,16 = 0,66. Dd × Dd cho D- = 3/4. Gene D phân li độc lập với hai gene A, B nên A-B-D- = 0,66 × 0,75 = 0,495 = 49,5%. Phương án 56,25% = (3/4)³ là kết quả nếu cả ba gene phân li độc lập. Phương án 66% quên nhân tỉ lệ D-. Phương án 54% là A-B- khi f = 40% (không phù hợp với đề)."
+    "explanation": "Giao tử ab = 40% nên aabb = 0,4 × 0,4 = 0,16 và A-B- = 0,5 + 0,16 = 0,66. Dd × Dd cho D- = 3/4. Gene D phân li độc lập với hai gene A, B nên A-B-D- = 0,66 × 0,75 = 0,495 = 49,5%. Phương án 56,25% = (3/4)³ là kết quả nếu cả ba gene phân li độc lập. Phương án 66% quên nhân tỉ lệ D-. Phương án 54% là A-B- khi lấy giao tử ab = 20% (nhầm với f), khi đó aabb = 4%, không phù hợp với đề."
   },
   {
     "id": "B12_18_09",
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Số kiểu gene tối đa trong quần thể",
     "category": "exam",
     "difficulty": "hard",
     "question": "Một gene có 2 allele nằm trên NST thường; một gene khác có 3 allele nằm trên NST X ở vùng không tương đồng với Y. Số kiểu gene tối đa trong quần thể về hai gene này là:",
     "options": [
-      "27",
-      "9",
       "18",
-      "36"
+      "27",
+      "36",
+      "9"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Với gene trên X: giới XX có C(3,2) + 3 kiểu gene; giới XY có 3 kiểu gene. Nhân với số kiểu gene của gene thường.",
     "explanation": "Gene thường có 2 allele cho 3 kiểu gene (AA, Aa, aa). Gene trên X có 3 allele: ở giới XX số kiểu gene là 3 × 4/2 = 6; ở giới XY là 3 (mỗi allele một kiểu). Tổng số kiểu gene về gene trên X = 6 + 3 = 9. Số kiểu gene tối đa về hai gene = 3 × 9 = 27. Phương án 18 chỉ tính giới XX (3 × 6). Phương án 9 là số kiểu gene trên X. Phương án 36 do tính sai số kiểu gene ở giới XY."
   },
@@ -3681,17 +3681,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 18,
     "semester": 1,
     "stage": 2,
-    "topic": "Ôn tập Chặng 2",
+    "topic": "Giao phấn ngẫu nhiên cây hoa đỏ F2 (bổ sung)",
     "category": "exam",
     "difficulty": "hard",
     "question": "Ở một loài thực vật, hoa đỏ do tương tác bổ sung của hai gene phân li độc lập (A-B- đỏ, các kiểu gene khác trắng). F1 AaBb tự thụ phấn được F2. Lấy tất cả cây hoa đỏ ở F2 cho giao phấn ngẫu nhiên, tỉ lệ cây hoa đỏ ở đời sau là:",
     "options": [
       "7/9",
+      "64/81",
       "16/81",
-      "8/9",
-      "64/81"
+      "8/9"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Cây hoa đỏ F2 có A- (1/3 AA : 2/3 Aa) và B- tương tự; xét tần số giao tử của từng gene.",
     "explanation": "Cây hoa đỏ F2 (A-B-): ở mỗi gene, 1/3 đồng hợp trội : 2/3 dị hợp nên tần số giao tử a = 1/3, A = 2/3, tương tự b = 1/3. Giao phấn ngẫu nhiên: A- = 1 − (1/3)² = 8/9; B- = 8/9. Hai gene phân li độc lập nên tỉ lệ A-B- (hoa đỏ) = 8/9 × 8/9 = 64/81. Phương án 8/9 chỉ xét một gene. Phương án 16/81 = (4/9)² là tỉ lệ dị hợp cả hai gene sai bản chất. Phương án 7/9 là tỉ lệ sai không dựa vào cách tính."
   },
@@ -3700,15 +3700,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Vốn gene và tần số allele",
     "category": "theory",
     "difficulty": "easy",
     "question": "Tần số một allele của gene trong quần thể được tính bằng:",
     "options": [
-      "Tỉ lệ giữa số cá thể mang allele đó trên tổng số cá thể",
       "Tỉ lệ giữa số cá thể đồng hợp trên tổng số cá thể",
+      "Tỉ lệ giữa số kiểu gene chứa allele đó trên tổng số kiểu gene",
       "Tỉ lệ giữa số lượng allele đó trên tổng số allele của gene đó trong quần thể",
-      "Tỉ lệ giữa số kiểu gene chứa allele đó trên tổng số kiểu gene"
+      "Tỉ lệ giữa số cá thể mang allele đó trên tổng số cá thể"
     ],
     "correctIndex": 2,
     "hint": "Mỗi cá thể lưỡng bội mang hai allele của một gene; cần đếm allele, không chỉ đếm cá thể.",
@@ -3719,15 +3719,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tần số kiểu gene",
     "category": "theory",
     "difficulty": "easy",
     "question": "Một quần thể có 500 cá thể, trong đó 200 cá thể có kiểu gene Aa. Tần số kiểu gene Aa của quần thể là:",
     "options": [
       "0,4",
+      "0,2",
       "0,5",
-      "0,25",
-      "0,2"
+      "0,25"
     ],
     "correctIndex": 0,
     "hint": "Tần số kiểu gene = số cá thể có kiểu gene đó / tổng số cá thể.",
@@ -3738,17 +3738,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tự thụ phấn qua các thế hệ",
     "category": "theory",
     "difficulty": "easy",
     "question": "Khi cho quần thể thực vật tự thụ phấn liên tiếp qua nhiều thế hệ, xu hướng biến đổi của quần thể là:",
     "options": [
-      "Tỉ lệ dị hợp giảm dần, tỉ lệ đồng hợp tăng dần, tần số allele không đổi",
+      "Tỉ lệ dị hợp tăng dần, tỉ lệ đồng hợp giảm dần",
       "Quần thể luôn đạt trạng thái cân bằng di truyền",
       "Tần số các allele thay đổi theo hướng loại bỏ allele lặn",
-      "Tỉ lệ dị hợp tăng dần, tỉ lệ đồng hợp giảm dần"
+      "Tỉ lệ dị hợp giảm dần, tỉ lệ đồng hợp tăng dần, tần số allele không đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Aa tự thụ chỉ cho 1/2 Aa ở thế hệ sau, nửa còn lại thành AA và aa.",
     "explanation": "Mỗi thế hệ tự thụ phấn, kiểu gene dị hợp Aa giảm một nửa (1/2 Aa) và thay bằng các kiểu gene đồng hợp AA, aa, nên tỉ lệ dị hợp giảm dần còn đồng hợp tăng dần. Tuy vậy tần số allele của quần thể không thay đổi vì tự thụ phấn không làm xuất hiện hay loại bỏ allele nào. Quần thể tự thụ không ở trạng thái cân bằng Hardy-Weinberg và không loại bỏ allele lặn."
   },
@@ -3757,36 +3757,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tính tần số allele từ số cá thể",
     "category": "application",
     "difficulty": "medium",
     "question": "Một quần thể có 200 cá thể gồm 80 cá thể AA, 80 cá thể Aa và 40 cá thể aa. Tần số allele A của quần thể là:",
     "options": [
+      "0,8",
+      "0,5",
       "0,6",
-      "0,7",
-      "0,4",
-      "0,5"
+      "0,4"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Số allele A = 2 × số AA + số Aa; tổng số allele = 2 × tổng số cá thể.",
-    "explanation": "Số allele A = 2 × 80 + 80 = 240. Tổng số allele = 2 × 200 = 400. Tần số A = 240/400 = 0,6, từ đó a = 0,4. Phương án 0,4 là tần số allele a. Phương án 0,7 do chỉ tính (80 + 40)/... hoặc nhầm công thức. Phương án 0,5 xuất hiện khi tính tần số allele bằng trung bình tần số của AA và aa (0,4 và 0,2), không đúng."
+    "explanation": "Số allele A = 2 × 80 + 80 = 240. Tổng số allele = 2 × 200 = 400. Tần số A = 240/400 = 0,6, từ đó a = 0,4. Phương án 0,4 là tần số allele a. Phương án 0,8 là tổng tần số kiểu gene AA và Aa (0,4 + 0,4), quên chia đôi tần số Aa. Phương án 0,5 chỉ đúng nếu hai allele có số lượng bằng nhau, không khớp với số liệu đếm được. Công thức nhanh: p = tần số AA + (tần số Aa)/2 = 0,4 + 0,2 = 0,6."
   },
   {
     "id": "B12_19_05",
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tự thụ phấn từ quần thể toàn dị hợp",
     "category": "application",
     "difficulty": "medium",
     "question": "Một quần thể thực vật có 100% cá thể kiểu gene Aa, tự thụ phấn bắt buộc. Ở F3, tỉ lệ kiểu gene Aa là:",
     "options": [
       "25%",
       "43,75%",
-      "12,5%",
-      "6,25%"
+      "6,25%",
+      "12,5%"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Tỉ lệ dị hợp ở thế hệ F_n bằng (1/2)^n.",
     "explanation": "Aa tự thụ phấn qua mỗi thế hệ giảm một nửa tỉ lệ dị hợp. Sau n = 3 thế hệ: tỉ lệ Aa = (1/2)³ = 1/8 = 12,5%. Tỉ lệ AA = aa = (1 − 1/8)/2 = 43,75% mỗi loại. Phương án 25% là tỉ lệ ở F2, phương án 6,25% là ở F4, phương án 43,75% là tỉ lệ AA (hoặc aa) ở F3."
   },
@@ -3795,17 +3795,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tự thụ phấn quần thể hỗn hợp",
     "category": "application",
     "difficulty": "medium",
     "question": "Một quần thể có thành phần kiểu gene 0,4 AA : 0,4 Aa : 0,2 aa, tự thụ phấn qua 2 thế hệ. Tỉ lệ kiểu gene AA ở F2 là:",
     "options": [
-      "0,6",
+      "0,5",
       "0,45",
-      "0,55",
-      "0,5"
+      "0,6",
+      "0,55"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Aa giảm còn (1/2)² = 1/4 sau 2 thế hệ; phần Aa mất đi chia đều cho AA và aa.",
     "explanation": "Sau 2 thế hệ tự thụ: Aa = 0,4 × (1/2)² = 0,1. Phần Aa bị mất đi là 0,4 − 0,1 = 0,3, chia đều cho AA và aa (mỗi loại thêm 0,15). AA = 0,4 + 0,15 = 0,55; aa = 0,2 + 0,15 = 0,35. Kiểm tra: 0,55 + 0,1 + 0,35 = 1. Phương án 0,5 do chia nhầm 0,4 + 0,1; phương án 0,45 và 0,6 là tính sai phần cộng thêm."
   },
@@ -3814,14 +3814,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tần số allele của gene trên NST X",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở một quần thể động vật, gene có hai allele A và a nằm trên NST X (không có allele trên Y). Ở giới cái có 40 XAXA, 40 XAXa, 20 XaXa; ở giới đực có 60 XAY và 40 XaY. Tần số allele A của quần thể là:",
     "options": [
-      "0,65",
-      "0,6",
       "0,7",
+      "0,6",
+      "0,65",
       "0,5"
     ],
     "correctIndex": 1,
@@ -3833,36 +3833,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Số thế hệ tự thụ để dị hợp giảm dưới 1%",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một quần thể có 100% cá thể kiểu gene Aa tự thụ phấn liên tiếp. Sau ít nhất bao nhiêu thế hệ thì tỉ lệ cá thể dị hợp Aa nhỏ hơn 1%?",
     "options": [
-      "10",
-      "7",
+      "8",
       "6",
-      "8"
+      "7",
+      "10"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Tỉ lệ Aa ở F_n = (1/2)^n; tìm n nhỏ nhất để (1/2)^n < 0,01.",
-    "explanation": "Tỉ lệ Aa ở F_n = (1/2)^n. Với n = 6: 1/64 ≈ 1,56% (chưa nhỏ hơn 1%). Với n = 7: 1/128 ≈ 0,78% < 1%. Vậy cần ít nhất 7 thế hệ. Phương án 6 chỉ đạt 1,56%. Phương án 8 (0,39%) và 10 (0,098%) cũng thỏa nhưng không phải số thế hệ ít nhất."
+    "explanation": "Tỉ lệ Aa ở F_n = (1/2)^n. Với n = 6: 1/64 ≈ 1,56% (chưa nhỏ hơn 1%). Với n = 7: 1/128 ≈ 0,78% < 1%. Vậy cần ít nhất 7 thế hệ. Phương án 6 chỉ đạt 1,56%. Phương án 8 (0,39%) và 10 (0,098%) cũng thỏa nhưng không phải số thế hệ ít nhất. Kiến thức nền: tự thụ phấn làm tỉ lệ dị hợp giảm một nửa sau mỗi thế hệ, quần thể dần phân hóa thành các dòng thuần đồng hợp AA và aa mà tần số allele không đổi."
   },
   {
     "id": "B12_19_09",
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Quần thể cân bằng chuyển sang tự thụ phấn",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một quần thể ngẫu phối đang cân bằng di truyền có thành phần kiểu gene 0,64 AA : 0,32 Aa : 0,04 aa. Cho quần thể này tự thụ phấn qua 2 thế hệ, tỉ lệ kiểu gene aa ở F2 là:",
     "options": [
-      "0,04",
-      "0,12",
+      "0,2",
       "0,16",
-      "0,2"
+      "0,12",
+      "0,04"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Aa giảm còn 1/4 sau 2 thế hệ tự thụ; phần Aa mất đi chia đều cho AA và aa.",
     "explanation": "Sau 2 thế hệ tự thụ: Aa = 0,32 × (1/2)² = 0,08. Phần Aa mất đi là 0,32 − 0,08 = 0,24, chia đều: mỗi loại AA, aa tăng 0,12. Vậy aa = 0,04 + 0,12 = 0,16; AA = 0,64 + 0,12 = 0,76; kiểm tra 0,76 + 0,08 + 0,16 = 1. Phương án 0,04 là tỉ lệ aa ban đầu (nếu quần thể tiếp tục ngẫu phối). Phương án 0,12 là phần aa được cộng thêm. Phương án 0,2 không có cơ sở."
   },
@@ -3871,17 +3871,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 19,
     "semester": 2,
     "stage": 3,
-    "topic": "Cấu trúc di truyền của quần thể",
+    "topic": "Tự thụ phấn 3 thế hệ từ quần thể hỗn hợp",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một quần thể có thành phần kiểu gene 0,2 AA : 0,6 Aa : 0,2 aa tự thụ phấn qua 3 thế hệ. Tỉ lệ kiểu gene aa ở F3 là:",
     "options": [
       "20%",
-      "43,75%",
       "46,25%",
-      "50%"
+      "50%",
+      "43,75%"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Aa ở F3 = 0,6 × (1/2)³; phần Aa mất đi chia đều cho AA và aa.",
     "explanation": "Aa ở F3 = 0,6 × 1/8 = 0,075. Phần Aa mất đi là 0,6 − 0,075 = 0,525, chia đều: mỗi loại đồng hợp thêm 0,2625. aa ở F3 = 0,2 + 0,2625 = 0,4625 = 46,25% (AA cũng 46,25%). Phương án 43,75% là kết quả nếu quần thể ban đầu 100% Aa. Phương án 50% là giá trị giới hạn khi n rất lớn (q = 0,5). Phương án 20% là tỉ lệ aa ban đầu."
   },
@@ -3890,17 +3890,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Điều kiện nghiệm đúng của định luật Hardy-Weinberg",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Điều kiện nào sau đây không cần thiết để quần thể đạt trạng thái cân bằng Hardy-Weinberg?",
+    "question": "Đặc điểm nào sau đây KHÔNG phải là điều kiện nghiệm đúng của định luật Hardy-Weinberg?",
     "options": [
-      "Quần thể có kích thước nhỏ",
-      "Không có đột biến và chọn lọc tự nhiên",
+      "Không có di - nhập gene",
       "Các cá thể giao phối ngẫu nhiên",
-      "Không có di - nhập gene"
+      "Không có đột biến và chọn lọc tự nhiên",
+      "Quần thể có kích thước nhỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Kích thước nhỏ làm tăng tác động của yếu tố ngẫu nhiên (phiêu bạt di truyền).",
     "explanation": "Định luật Hardy-Weinberg nghiệm đúng khi quần thể lớn, giao phối ngẫu nhiên, không có đột biến, không có chọn lọc tự nhiên, không có di - nhập gene. Quần thể có kích thước nhỏ dễ chịu tác động của phiêu bạt di truyền làm thay đổi tần số allele, phá vỡ cân bằng, vì vậy 'kích thước nhỏ' không phải điều kiện cần mà là điều kiện cản trở."
   },
@@ -3909,14 +3909,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Công thức Hardy-Weinberg",
     "category": "theory",
     "difficulty": "easy",
     "question": "Quần thể ngẫu phối đạt cân bằng di truyền, gene có hai allele A (tần số p) và a (tần số q). Công thức thành phần kiểu gene là:",
     "options": [
-      "p²AA + pqAa + q²aa = 1",
       "p²AA + 2pqAa + q²aa = p + q",
       "pAA + 2pqAa + qaa = 1",
+      "p²AA + pqAa + q²aa = 1",
       "p²AA + 2pqAa + q²aa = 1"
     ],
     "correctIndex": 3,
@@ -3928,55 +3928,55 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Tính tần số kiểu gene dị hợp",
     "category": "application",
     "difficulty": "easy",
     "question": "Quần thể ngẫu phối đang cân bằng có tần số allele A = 0,6 và a = 0,4. Tỉ lệ kiểu gene dị hợp Aa là:",
     "options": [
-      "0,24",
+      "0,16",
       "0,36",
       "0,48",
-      "0,16"
+      "0,24"
     ],
     "correctIndex": 2,
     "hint": "Tần số kiểu gene dị hợp = 2pq.",
-    "explanation": "Ở trạng thái cân bằng Hardy-Weinberg: AA = p² = 0,36; Aa = 2pq = 2 × 0,6 × 0,4 = 0,48; aa = q² = 0,16. Kiểm tra: 0,36 + 0,48 + 0,16 = 1. Phương án 0,24 là kết quả quên nhân 2 (pq). Phương án 0,36 là tỉ lệ AA, 0,16 là tỉ lệ aa."
+    "explanation": "Ở trạng thái cân bằng Hardy-Weinberg: AA = p² = 0,36; Aa = 2pq = 2 × 0,6 × 0,4 = 0,48; aa = q² = 0,16. Kiểm tra: 0,36 + 0,48 + 0,16 = 1. Phương án 0,24 là kết quả quên nhân 2 (pq). Phương án 0,36 là tỉ lệ AA, 0,16 là tỉ lệ aa. Mẹo nhớ: hệ số 2 trong 2pq có vì dị hợp được tạo theo hai cách (A từ bố, a từ mẹ hoặc ngược lại); quên hệ số này là lỗi thường gặp nhất."
   },
   {
     "id": "B12_20_04",
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Tần số kiểu gene dị hợp từ tỉ lệ đồng hợp lặn",
     "category": "application",
     "difficulty": "medium",
     "question": "Một quần thể ngẫu phối đang cân bằng di truyền, trong đó kiểu hình lặn (aa) chiếm 4%. Tỉ lệ kiểu gene dị hợp Aa là:",
     "options": [
-      "64%",
-      "32%",
+      "16%",
       "48%",
-      "16%"
+      "64%",
+      "32%"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "q² = 0,04 nên q = 0,2; p = 1 − q.",
-    "explanation": "aa = q² = 0,04 ⇒ q = 0,2 và p = 0,8. Aa = 2pq = 2 × 0,8 × 0,2 = 0,32 = 32%. AA = p² = 0,64. Phương án 16% là pq (quên nhân 2). Phương án 64% là tỉ lệ AA. Phương án 48% là 2pq khi p = 0,6, q = 0,4, không phải số liệu của đề."
+    "explanation": "aa = q² = 0,04 ⇒ q = 0,2 và p = 0,8. Aa = 2pq = 2 × 0,8 × 0,2 = 0,32 = 32%. AA = p² = 0,64. Phương án 16% là pq (quên nhân 2). Phương án 64% là tỉ lệ AA. Phương án 48% là 2pq khi p = 0,6, q = 0,4, không phải số liệu của đề. Lưu ý: chỉ kiểu hình lặn mới cho biết trực tiếp q² vì aa chỉ có một kiểu gene; kiểu hình trội gồm cả AA lẫn Aa nên không thể dùng để suy ra p hay q ngay."
   },
   {
     "id": "B12_20_05",
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Tính tỉ lệ người mang gene bệnh",
     "category": "application",
     "difficulty": "medium",
     "question": "Ở người, bệnh bạch tạng do allele lặn nằm trên NST thường quy định. Một quần thể người đang cân bằng di truyền có tỉ lệ người bị bạch tạng là 1/10000. Tỉ lệ người mang gene bệnh (dị hợp Aa) trong quần thể xấp xỉ là:",
     "options": [
-      "1,98%",
       "0,98%",
+      "1,98%",
       "1%",
       "2,5%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "q² = 1/10000 nên q = 0,01; p = 0,99; Aa = 2pq.",
     "explanation": "aa = q² = 1/10000 ⇒ q = 0,01, p = 0,99. Tỉ lệ người dị hợp Aa = 2pq = 2 × 0,99 × 0,01 = 0,0198 ≈ 1,98%. Phương án 1% là tần số allele a (q) chứ không phải tỉ lệ người mang gene. Phương án 0,98% là pq (quên nhân 2). Phương án 2,5% không phù hợp với tính toán. Số người mang gene bệnh lớn gấp khoảng 200 lần số người bệnh."
   },
@@ -3985,36 +3985,36 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Nhận biết quần thể cân bằng",
     "category": "application",
     "difficulty": "medium",
     "question": "Quần thể nào sau đây (tần số kiểu gene AA : Aa : aa) đang ở trạng thái cân bằng Hardy-Weinberg?",
     "options": [
-      "0,49 : 0,42 : 0,09",
-      "0,6 : 0,2 : 0,2",
       "0,36 : 0,36 : 0,28",
-      "0,5 : 0,4 : 0,1"
+      "0,6 : 0,2 : 0,2",
+      "0,5 : 0,4 : 0,1",
+      "0,49 : 0,42 : 0,09"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Tính tần số allele p, q từ tần số kiểu gene rồi kiểm tra p² = AA, 2pq = Aa, q² = aa.",
-    "explanation": "Với 0,49 : 0,42 : 0,09: q² = 0,09 nên q = 0,3, p = 0,7; kiểm tra p² = 0,49, 2pq = 2 × 0,7 × 0,3 = 0,42 đều khớp nên quần thể cân bằng. Với 0,5 : 0,4 : 0,1: p = 0,7 nhưng p² = 0,49 ≠ 0,5. Với 0,36 : 0,36 : 0,28: q² phải bằng 0,28 nhưng 2pq không khớp. Với 0,6 : 0,2 : 0,2: p = 0,7, p² = 0,49 ≠ 0,6. Chỉ phương án 1 thỏa."
+    "explanation": "Với 0,49 : 0,42 : 0,09: q² = 0,09 nên q = 0,3, p = 0,7; kiểm tra p² = 0,49, 2pq = 2 × 0,7 × 0,3 = 0,42 đều khớp nên quần thể cân bằng. Với 0,5 : 0,4 : 0,1: p = 0,7 nhưng p² = 0,49 ≠ 0,5. Với 0,36 : 0,36 : 0,28: p = 0,36 + 0,18 = 0,54 nên p² ≈ 0,29 ≠ 0,36. Với 0,6 : 0,2 : 0,2: p = 0,7, p² = 0,49 ≠ 0,6. Chỉ quần thể 0,49 : 0,42 : 0,09 thỏa cân bằng."
   },
   {
     "id": "B12_20_07",
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Gene lặn trên NST X",
     "category": "application",
     "difficulty": "medium",
     "question": "Một quần thể người cân bằng di truyền, gene gây bệnh mù màu là allele lặn trên NST X (không có trên Y). Tỉ lệ nam mắc bệnh là 8%. Tỉ lệ nữ mắc bệnh là:",
     "options": [
-      "1,28%",
-      "8%",
       "0,64%",
-      "4%"
+      "1,28%",
+      "4%",
+      "8%"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Ở nam XY, tỉ lệ mắc bệnh bằng tần số allele lặn q; ở nữ XX, tỉ lệ mắc bệnh là q².",
     "explanation": "Nam chỉ có một NST X nên tỉ lệ nam mắc bệnh = q = 0,08. Nữ mắc bệnh khi có hai allele lặn nên tỉ lệ = q² = 0,08² = 0,0064 = 0,64%. Phương án 8% là tỉ lệ nam mắc bệnh. Phương án 4% là q/2 (nhầm). Phương án 1,28% = 2q² chưa đúng vì 2pq mới là tỉ lệ nữ dị hợp (chứ không phải mắc bệnh)."
   },
@@ -4023,17 +4023,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Ngẫu phối sau một thế hệ",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một quần thể ban đầu có thành phần kiểu gene 0,5 AA : 0,4 Aa : 0,1 aa. Cho các cá thể giao phối ngẫu nhiên, sau một thế hệ tỉ lệ kiểu gene Aa là:",
     "options": [
-      "0,42",
-      "0,40",
+      "0,49",
       "0,21",
-      "0,49"
+      "0,42",
+      "0,40"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Tính tần số allele p = 0,5 + 0,4/2; q = 0,1 + 0,4/2; rồi áp dụng 2pq.",
     "explanation": "Tần số allele A = 0,5 + 0,4/2 = 0,7; a = 0,1 + 0,4/2 = 0,3. Sau một thế hệ ngẫu phối, quần thể đạt cân bằng: AA = 0,7² = 0,49; Aa = 2 × 0,7 × 0,3 = 0,42; aa = 0,3² = 0,09. Phương án 0,40 là tỉ lệ Aa ban đầu. Phương án 0,49 là AA ở F1. Phương án 0,21 là pq (quên nhân 2)."
   },
@@ -4042,17 +4042,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Nhóm máu hệ ABO",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Ở quần thể người cân bằng di truyền về hệ nhóm máu ABO có tần số allele IA = 0,3, IB = 0,2, IO = 0,5. Tỉ lệ người có nhóm máu A là:",
     "options": [
+      "39%",
       "30%",
-      "9%",
       "25%",
-      "39%"
+      "9%"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Nhóm máu A gồm các kiểu gene IAIA và IAIO.",
     "explanation": "Nhóm máu A gồm IAIA = 0,3² = 0,09 và IAIO = 2 × 0,3 × 0,5 = 0,30. Tỉ lệ nhóm máu A = 0,09 + 0,30 = 0,39 = 39%. Kiểm tra các nhóm khác: O = 0,25; B = 0,04 + 0,20 = 0,24; AB = 2 × 0,3 × 0,2 = 0,12; tổng = 1. Phương án 9% chỉ tính IAIA, phương án 30% chỉ tính IAIO, phương án 25% là tỉ lệ nhóm máu O."
   },
@@ -4061,15 +4061,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 20,
     "semester": 2,
     "stage": 3,
-    "topic": "Định luật Hardy-Weinberg",
+    "topic": "Xác suất sinh con bệnh trong quần thể cân bằng",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một quần thể người cân bằng di truyền có tỉ lệ người bị bệnh do allele lặn trên NST thường là 9%. Hai người bình thường lấy nhau, mỗi người được chọn ngẫu nhiên trong quần thể. Xác suất sinh con đầu lòng bị bệnh là:",
     "options": [
-      "3/26",
+      "9/100",
       "9/169",
-      "36/169",
-      "9/100"
+      "3/26",
+      "36/169"
     ],
     "correctIndex": 1,
     "hint": "Tính xác suất một người bình thường là Aa = 2pq/(p² + 2pq), sau đó nhân với nhau và với 1/4.",
@@ -4080,17 +4080,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Nguồn vật liệu chọn giống",
     "category": "theory",
     "difficulty": "easy",
     "question": "Nguồn vật liệu chủ yếu để chọn giống vật nuôi, cây trồng là:",
     "options": [
-      "Thường biến và biến dị không di truyền",
-      "Thường biến",
       "Biến dị di truyền (đột biến, biến dị tổ hợp)",
-      "Hiện tượng đồng hóa kiểu hình"
+      "Thường biến",
+      "Hiện tượng đồng hóa kiểu hình",
+      "Thường biến và biến dị không di truyền"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Chọn giống chỉ hiệu quả khi tính trạng đó di truyền được.",
     "explanation": "Nguồn vật liệu chọn giống là các biến dị di truyền được, gồm đột biến (tự nhiên hoặc nhân tạo) và biến dị tổ hợp (do lai hữu tính). Thường biến không di truyền nên không thể làm vật liệu cho chọn giống lâu dài. Người ta tạo nguồn biến dị bằng cách gây đột biến, lai giống, công nghệ gene hoặc nhập nội giống."
   },
@@ -4099,17 +4099,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Ưu thế lai",
     "category": "theory",
     "difficulty": "easy",
     "question": "Ưu thế lai là hiện tượng:",
     "options": [
       "Con lai F1 có đặc điểm giống hệt bố mẹ",
-      "Con lai F1 không có khả năng sinh sản",
       "Con lai F1 có sức sống, khả năng sinh trưởng và phát triển vượt trội so với bố mẹ",
-      "Con lai F1 luôn mang kiểu gene thuần chủng"
+      "Con lai F1 luôn mang kiểu gene thuần chủng",
+      "Con lai F1 không có khả năng sinh sản"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Ưu thế lai thường biểu hiện cao nhất ở F1 rồi giảm dần.",
     "explanation": "Ưu thế lai là hiện tượng con lai F1 có sức sống cao hơn, sinh trưởng nhanh, phát triển mạnh, chống chịu tốt, năng suất cao hơn các dạng bố mẹ. Ưu thế lai cao nhất ở F1 và giảm dần qua các thế hệ sau vì tỉ lệ dị hợp giảm. Con lai F1 thường dị hợp, không thuần chủng; ưu thế lai không có nghĩa là mất khả năng sinh sản."
   },
@@ -4118,17 +4118,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Công cụ của công nghệ gene",
     "category": "theory",
     "difficulty": "easy",
     "question": "Trong kĩ thuật tạo DNA tái tổ hợp, hai enzyme chính được dùng lần lượt để cắt và nối DNA là:",
     "options": [
-      "Helicase và ligase",
       "DNA polymerase và RNA polymerase",
       "Restrictase (enzyme giới hạn) và ligase",
+      "Helicase và ligase",
       "Restrictase và DNA polymerase"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Một enzyme cắt tại trình tự nhận biết đặc hiệu, một enzyme nối các đầu dính.",
     "explanation": "Restrictase (enzyme cắt giới hạn) cắt DNA cho và thể truyền (plasmid) tại các trình tự nhận biết đặc hiệu, tạo các đầu dính tương ứng. Ligase nối các đầu dính để tạo DNA tái tổ hợp. DNA polymerase và RNA polymerase tổng hợp mạch DNA, RNA; helicase tháo xoắn DNA. Vì vậy chỉ cặp restrictase - ligase là đúng."
   },
@@ -4137,17 +4137,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Quy trình tạo DNA tái tổ hợp",
     "category": "theory",
     "difficulty": "medium",
     "question": "Trong quy trình chuyển gene vào vi khuẩn bằng plasmid, bước đầu tiên là:",
     "options": [
-      "Nuôi cấy vi khuẩn trong môi trường kháng sinh",
       "Phân lập dòng tế bào có DNA tái tổ hợp",
+      "Tạo DNA tái tổ hợp bằng cách cắt gene cần chuyển và plasmid bằng cùng một loại restrictase rồi nối bằng ligase",
       "Đưa plasmid vào tế bào vi khuẩn",
-      "Tạo DNA tái tổ hợp bằng cách cắt gene cần chuyển và plasmid bằng cùng một loại restrictase rồi nối bằng ligase"
+      "Nuôi cấy vi khuẩn trong môi trường kháng sinh"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Cần chuẩn bị DNA tái tổ hợp trước khi đưa vào tế bào nhận.",
     "explanation": "Quy trình có ba bước: (1) tạo DNA tái tổ hợp: dùng cùng một restrictase cắt gene cần chuyển và plasmid để có các đầu dính khớp nhau, rồi nối bằng ligase; (2) đưa DNA tái tổ hợp vào tế bào nhận (biến nạp); (3) phân lập dòng tế bào chứa DNA tái tổ hợp nhờ gene đánh dấu. Vì vậy bước đầu tiên là tạo DNA tái tổ hợp."
   },
@@ -4156,15 +4156,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Giả thuyết siêu trội",
     "category": "theory",
     "difficulty": "medium",
     "question": "Theo giả thuyết siêu trội giải thích ưu thế lai, vì sao con lai F1 thể hiện ưu thế lai cao nhất?",
     "options": [
-      "Con lai chỉ mang các allele có lợi của một bên bố hoặc mẹ",
+      "Các allele lặn có hại biểu hiện đầy đủ ở con lai",
       "Con lai luôn có số lượng NST nhiều hơn bố mẹ",
       "Kiểu gene dị hợp về nhiều cặp gene cho kiểu hình vượt trội hơn các dạng đồng hợp",
-      "Các allele lặn có hại biểu hiện đầy đủ ở con lai"
+      "Con lai chỉ mang các allele có lợi của một bên bố hoặc mẹ"
     ],
     "correctIndex": 2,
     "hint": "Giả thuyết này nhấn mạnh vai trò của trạng thái dị hợp.",
@@ -4175,14 +4175,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Tạo dưa hấu không hạt",
     "category": "application",
     "difficulty": "medium",
     "question": "Để tạo giống dưa hấu không hạt (tam bội, 3n), người ta thường thực hiện cách nào sau đây?",
     "options": [
-      "Cho cây lưỡng bội tự thụ phấn",
-      "Gây đa bội tạo cây tứ bội (4n), rồi cho lai với cây lưỡng bội (2n)",
       "Cho cây tứ bội tự thụ phấn",
+      "Gây đa bội tạo cây tứ bội (4n), rồi cho lai với cây lưỡng bội (2n)",
+      "Cho cây lưỡng bội tự thụ phấn",
       "Cho hai cây tam bội lai với nhau"
     ],
     "correctIndex": 1,
@@ -4194,17 +4194,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Nuôi cấy mô tế bào thực vật",
     "category": "theory",
     "difficulty": "medium",
     "question": "Các cây con tạo ra bằng phương pháp nuôi cấy mô tế bào từ một cây mẹ có đặc điểm nào sau đây?",
     "options": [
-      "Có kiểu gene khác nhau do tổ hợp lại",
-      "Có kiểu gene khác cây mẹ do đột biến chắc chắn xảy ra",
+      "Luôn là cây đa bội",
       "Có kiểu gene giống hệt nhau và giống cây mẹ",
-      "Luôn là cây đa bội"
+      "Có kiểu gene khác cây mẹ do đột biến chắc chắn xảy ra",
+      "Có kiểu gene khác nhau do tổ hợp lại"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Nuôi cấy mô dựa trên sinh sản vô tính bằng nguyên phân.",
     "explanation": "Nuôi cấy mô tế bào là kĩ thuật sinh sản vô tính dựa trên nguyên phân, nên các cây con có kiểu gene giống hệt nhau và giống cây mẹ (nếu không xảy ra đột biến ngẫu nhiên). Phương pháp này nhân nhanh một giống tốt, sạch bệnh. Biến dị tổ hợp chỉ xuất hiện trong sinh sản hữu tính, còn đa bội hóa cần xử lí đặc biệt chứ không tự xảy ra."
   },
@@ -4213,17 +4213,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Tự thụ phấn tạo dòng thuần hai cặp gene",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cây F1 có kiểu gene AaBb (hai cặp gene phân li độc lập) tự thụ phấn liên tiếp qua 3 thế hệ. Tỉ lệ cá thể đồng hợp về cả hai cặp gene ở thế hệ thứ 3 là:",
     "options": [
       "3/4",
+      "7/8",
       "49/64",
-      "1/64",
-      "7/8"
+      "1/64"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Với mỗi cặp: tỉ lệ đồng hợp ở thế hệ n = 1 − (1/2)^n; hai cặp độc lập nên nhân hai xác suất.",
     "explanation": "Với mỗi cặp gene dị hợp, sau 3 thế hệ tự thụ tỉ lệ đồng hợp = 1 − (1/2)³ = 7/8. Vì hai cặp gene phân li độc lập nên tỉ lệ đồng hợp cả hai cặp = (7/8)² = 49/64 ≈ 76,6%. Phương án 7/8 chỉ đúng với một cặp gene. Phương án 3/4 là tỉ lệ ở thế hệ 2 của một cặp. Phương án 1/64 là tỉ lệ dị hợp cả hai cặp ở thế hệ thứ 3 ((1/2)³)² = 1/64."
   },
@@ -4232,17 +4232,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Số đoạn DNA sau khi cắt bằng restrictase",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một phân tử DNA mạch thẳng và một plasmid dạng vòng, mỗi phân tử có 4 vị trí nhận biết của cùng một loại restrictase. Sau khi cắt hoàn toàn bằng restrictase này, số đoạn DNA thu được lần lượt từ DNA thẳng và từ plasmid vòng là:",
     "options": [
       "4 đoạn và 4 đoạn",
-      "5 đoạn và 5 đoạn",
       "5 đoạn và 4 đoạn",
+      "5 đoạn và 5 đoạn",
       "4 đoạn và 5 đoạn"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Cắt k lần: DNA thẳng tạo k + 1 đoạn, DNA vòng tạo k đoạn.",
     "explanation": "DNA mạch thẳng bị cắt tại k vị trí tạo k + 1 đoạn, nên 4 vị trí cho 5 đoạn. Plasmid dạng vòng khi cắt tại k vị trí tạo k đoạn (vì vòng khép kín), nên 4 vị trí cho 4 đoạn. Đáp án 4 đoạn và 5 đoạn đảo ngược hai trường hợp. Hai phương án còn lại bỏ qua sự khác biệt giữa DNA thẳng và vòng."
   },
@@ -4251,14 +4251,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 21,
     "semester": 2,
     "stage": 3,
-    "topic": "Ứng dụng di truyền trong chọn giống",
+    "topic": "Dùng cDNA để biểu hiện gene người trong vi khuẩn",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Khi chuyển gene mã hóa insulin của người vào vi khuẩn E. coli, người ta thường dùng DNA bổ sung (cDNA) được tạo từ mRNA trưởng thành nhờ enzyme phiên mã ngược thay vì dùng trực tiếp gene của người. Nguyên nhân chủ yếu là:",
     "options": [
+      "Gene của người quá nhỏ nên khó cắt bằng restrictase",
       "Vi khuẩn không có ribosome để dịch mã mRNA",
       "Gene của người không chứa vùng mã hóa amino acid",
-      "Gene của người quá nhỏ nên khó cắt bằng restrictase",
       "Vi khuẩn không có cơ chế cắt intron và nối exon, nên gene có intron của người sẽ không tạo được mRNA đúng để dịch mã"
     ],
     "correctIndex": 3,
@@ -4270,17 +4270,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Bệnh phenylketon niệu",
     "category": "theory",
     "difficulty": "easy",
     "question": "Bệnh phenylketon niệu ở người do đột biến gene lặn gây thiếu enzyme chuyển hóa phenylalanine thành tyrosine. Biện pháp nào giúp hạn chế biểu hiện bệnh ở trẻ bị bệnh?",
     "options": [
-      "Áp dụng chế độ ăn kiêng ít hoặc không có phenylalanine ngay từ khi sinh",
-      "Bổ sung nhiều thức ăn giàu phenylalanine",
+      "Chiếu tia tử ngoại để loại bỏ gene bệnh",
       "Tiêm vaccine phòng bệnh",
-      "Chiếu tia tử ngoại để loại bỏ gene bệnh"
+      "Áp dụng chế độ ăn kiêng ít hoặc không có phenylalanine ngay từ khi sinh",
+      "Bổ sung nhiều thức ăn giàu phenylalanine"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Bệnh xảy ra do phenylalanine bị tích tụ trong máu; cần giảm lượng chất này.",
     "explanation": "Do thiếu enzyme chuyển hóa nên phenylalanine tích tụ trong máu, gây độc cho hệ thần kinh, làm trẻ chậm phát triển trí tuệ. Khi phát hiện sớm (xét nghiệm sàng lọc sơ sinh), cho trẻ ăn chế độ ăn kiêng phenylalanine thì trẻ phát triển bình thường dù kiểu gene không đổi. Đây cũng minh họa tương tác giữa kiểu gene và môi trường. Vaccine không phòng được bệnh di truyền; tia tử ngoại gây đột biến chứ không loại gene."
   },
@@ -4289,15 +4289,15 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Bệnh hồng cầu hình liềm",
     "category": "theory",
     "difficulty": "easy",
     "question": "Bệnh hồng cầu hình liềm ở người do dạng đột biến nào gây ra?",
     "options": [
       "Đột biến thay thế một cặp nucleotide ở gene mã hóa chuỗi β của hemoglobin, làm glutamic acid bị thay bằng valine",
+      "Đột biến mất một NST giới tính",
       "Đột biến thêm một NST số 21",
-      "Đột biến mất một đoạn NST số 5",
-      "Đột biến mất một NST giới tính"
+      "Đột biến mất một đoạn NST số 5"
     ],
     "correctIndex": 0,
     "hint": "Đây là bệnh di truyền phân tử, chỉ thay đổi 1 amino acid trong chuỗi β-globin.",
@@ -4308,17 +4308,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Tư vấn di truyền",
     "category": "theory",
     "difficulty": "easy",
     "question": "Tư vấn di truyền y học có vai trò chủ yếu là:",
     "options": [
-      "Chẩn đoán, cho lời khuyên về khả năng xuất hiện bệnh di truyền ở đời con để hạn chế sinh con mắc bệnh",
-      "Thay đổi kiểu gene của người bệnh",
       "Làm tăng tần số đột biến gene để chọn lọc",
-      "Chữa khỏi hoàn toàn mọi bệnh di truyền"
+      "Thay đổi kiểu gene của người bệnh",
+      "Chữa khỏi hoàn toàn mọi bệnh di truyền",
+      "Chẩn đoán, cho lời khuyên về khả năng xuất hiện bệnh di truyền ở đời con để hạn chế sinh con mắc bệnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Tư vấn di truyền không chữa bệnh mà dự đoán nguy cơ và đưa ra lời khuyên.",
     "explanation": "Tư vấn di truyền thực hiện chẩn đoán (lập phả hệ, xét nghiệm NST, DNA), dự đoán khả năng bệnh di truyền xuất hiện ở đời con và cho lời khuyên về việc kết hôn, sinh con, giúp hạn chế sinh con mắc bệnh nặng. Kĩ thuật này không chữa khỏi bệnh, không thay đổi kiểu gene và không làm tăng đột biến. Các lĩnh vực chữa trị gene thuộc liệu pháp gene."
   },
@@ -4327,17 +4327,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Hội chứng Klinefelter",
     "category": "application",
     "difficulty": "medium",
     "question": "Người có bộ NST 44A + XXY (47 NST) mắc hội chứng nào và có biểu hiện gì?",
     "options": [
-      "Hội chứng Down: chậm phát triển trí tuệ",
-      "Hội chứng Turner: nữ, lùn, cổ ngắn, vô sinh",
       "Hội chứng Klinefelter: nam, tinh hoàn nhỏ, thường vô sinh",
-      "Hội chứng siêu nữ: nữ có buồng trứng phát triển kém"
+      "Hội chứng Turner: nữ, lùn, cổ ngắn, vô sinh",
+      "Hội chứng siêu nữ: nữ có buồng trứng phát triển kém",
+      "Hội chứng Down: chậm phát triển trí tuệ"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Có NST Y nên là nam; thừa một NST X.",
     "explanation": "Người có kiểu NST giới tính XXY là hội chứng Klinefelter (thể ba ở cặp NST giới tính): có kiểu hình nam, nhưng tinh hoàn nhỏ, ít hoặc không có tinh trùng nên thường vô sinh, chân tay dài, có thể chậm phát triển trí tuệ. Hội chứng Turner là XO, Down là thể ba NST số 21, siêu nữ là XXX. Dựa vào có hay không có NST Y và số NST X để phân biệt nhanh các hội chứng."
   },
@@ -4346,17 +4346,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Chẩn đoán trước sinh",
     "category": "theory",
     "difficulty": "medium",
     "question": "Kĩ thuật nào sau đây được dùng để phát hiện sớm hội chứng Down ở thai nhi trước khi sinh?",
     "options": [
       "Xét nghiệm nhóm máu của mẹ",
-      "Đo thân nhiệt của thai phụ",
       "Chọc dò dịch ối hoặc sinh thiết nhau thai để phân tích bộ NST",
-      "Tiêm vaccine cho thai phụ"
+      "Tiêm vaccine cho thai phụ",
+      "Đo thân nhiệt của thai phụ"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Cần lấy tế bào của thai nhi để quan sát bộ NST.",
     "explanation": "Chọc dò dịch ối (hoặc sinh thiết nhau thai) lấy tế bào thai nhi, nuôi cấy và phân tích bộ NST để phát hiện các bất thường như thể ba NST 21 (hội chứng Down). Ngoài ra còn có sàng lọc bằng siêu âm và xét nghiệm máu mẹ (NIPT). Đo thân nhiệt, xét nghiệm nhóm máu của mẹ hay tiêm vaccine không cho biết bất thường NST ở thai nhi."
   },
@@ -4365,17 +4365,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Liệu pháp gene",
     "category": "theory",
     "difficulty": "medium",
     "question": "Liệu pháp gene là kĩ thuật chữa bệnh bằng cách:",
     "options": [
-      "Đưa gene lành vào cơ thể người bệnh để thay thế hoặc bổ sung gene bị đột biến",
       "Cho người bệnh uống thuốc kháng sinh liều cao",
+      "Đưa gene lành vào cơ thể người bệnh để thay thế hoặc bổ sung gene bị đột biến",
       "Chiếu xạ để gây đột biến ngược",
       "Loại bỏ toàn bộ NST bị đột biến khỏi tế bào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Mục tiêu là phục hồi chức năng của gene bị hỏng.",
     "explanation": "Liệu pháp gene là kĩ thuật chữa bệnh bằng cách đưa gene lành (thường dùng virus làm thể truyền) vào tế bào người bệnh để thay thế gene bệnh hoặc bổ sung chức năng cho gene bị đột biến. Nhiều thử nghiệm đã thành công với một số bệnh như suy giảm miễn dịch di truyền. Kháng sinh không tác động lên gene; loại bỏ cả NST hoặc chiếu xạ gây đột biến ngược đều không phải liệu pháp gene."
   },
@@ -4384,14 +4384,14 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Xác suất con trai bị bệnh PKU",
     "category": "application",
     "difficulty": "medium",
     "question": "Một cặp vợ chồng bình thường sinh con đầu bị bệnh phenylketon niệu (do allele lặn trên NST thường). Xác suất họ sinh đứa con thứ hai là con trai bị bệnh là:",
     "options": [
-      "3/8",
-      "1/4",
       "1/2",
+      "1/4",
+      "3/8",
       "1/8"
     ],
     "correctIndex": 3,
@@ -4403,17 +4403,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Không phân li ở mẹ gây hội chứng Klinefelter",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một cặp vợ chồng bình thường sinh con trai bị máu khó đông (allele lặn h trên X) và đồng thời mắc hội chứng Klinefelter (kiểu gene XhXhY). Biết không có đột biến gene và người mẹ có kiểu gene XHXh, người bố XHY. Rối loạn phân bào xảy ra ở:",
     "options": [
-      "Giảm phân II ở người mẹ",
-      "Giảm phân I ở người mẹ",
       "Giảm phân I ở người bố",
-      "Giảm phân II ở người bố"
+      "Giảm phân II ở người mẹ",
+      "Giảm phân II ở người bố",
+      "Giảm phân I ở người mẹ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Y đến từ bố; cặp XhXh phải đến từ mẹ; xét xem hai NST X giống nhau (cùng mang Xh) là hai chromatid chị em hay hai NST tương đồng.",
     "explanation": "Người bố cho giao tử Y bình thường nên hai NST Xh đều đến từ mẹ (kiểu gene XHXh). Để giao tử của mẹ mang hai NST X giống nhau (XhXh), cặp XH và Xh phải phân li bình thường ở giảm phân I, còn ở giảm phân II hai chromatid chị em của Xh không tách nhau. Nếu rối loạn ở giảm phân I thì giao tử mẹ sẽ là XHXh. Người bố XHY không thể cho giao tử có Xh, do đó rối loạn không thuộc người bố."
   },
@@ -4422,17 +4422,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Xác suất sinh con bệnh trong quần thể",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Bệnh phenylketon niệu do allele lặn trên NST thường; tần số người bị bệnh trong quần thể cân bằng là 1/10000. Người vợ bình thường có em trai bị bệnh (bố mẹ bình thường) kết hôn với người chồng bình thường ngẫu nhiên trong quần thể. Xác suất sinh con đầu lòng bị bệnh xấp xỉ là:",
     "options": [
+      "1,98%",
       "0,5%",
       "0,0099%",
-      "0,33%",
-      "1,98%"
+      "0,33%"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Vợ là Aa với xác suất 2/3. Chồng bình thường là Aa với xác suất 2pq/(p² + 2pq).",
     "explanation": "Vợ bình thường có bố mẹ Aa (vì có em bị bệnh) nên Aa với xác suất 2/3. Trong quần thể q² = 1/10000 ⇒ q = 0,01, p = 0,99. Xác suất chồng bình thường là Aa = 2pq/(p² + 2pq) = 0,0198/0,9999 ≈ 0,0198. Con bị bệnh nếu cả hai Aa và con aa: 2/3 × 0,0198 × 1/4 ≈ 0,0033 = 0,33%. Phương án 1,98% chỉ là xác suất chồng mang gene bệnh. Phương án 0,0099% là q²/... không đúng. Phương án 0,5% không có cơ sở tính toán."
   },
@@ -4441,17 +4441,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 22,
     "semester": 2,
     "stage": 3,
-    "topic": "Di truyền y học & bệnh di truyền ở người",
+    "topic": "Ưu thế của thể dị hợp ở bệnh hồng cầu hình liềm",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Allele đột biến HbS gây bệnh hồng cầu hình liềm (ở thể đồng hợp HbS/HbS) vẫn tồn tại với tần số khá cao ở những vùng có bệnh sốt rét. Nguyên nhân chủ yếu là:",
     "options": [
       "HbS giúp hồng cầu bị kí sinh trùng sốt rét phá hủy nhanh hơn",
-      "Đột biến HbS xuất hiện nhiều hơn ở vùng có sốt rét",
+      "Thể dị hợp HbA/HbS có sức đề kháng với bệnh sốt rét nên được chọn lọc tự nhiên giữ lại trong môi trường có sốt rét",
       "HbS là allele trội làm tăng sức sống ở mọi môi trường",
-      "Thể dị hợp HbA/HbS có sức đề kháng với bệnh sốt rét nên được chọn lọc tự nhiên giữ lại trong môi trường có sốt rét"
+      "Đột biến HbS xuất hiện nhiều hơn ở vùng có sốt rét"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Trong môi trường có sốt rét, kiểu gene dị hợp có lợi thế thích nghi.",
     "explanation": "Ở vùng sốt rét, thể đồng hợp HbA/HbA dễ bị sốt rét nặng, thể đồng hợp HbS/HbS mắc bệnh thiếu máu hồng cầu hình liềm nặng, nhưng thể dị hợp HbA/HbS chỉ thiếu máu nhẹ và kháng được sốt rét nên có sức sống cao nhất. Chọn lọc cân bằng này duy trì cả hai allele trong quần thể (ưu thế dị hợp). HbS không phải allele trội hoàn toàn gây tăng sức sống ở mọi môi trường và không làm tăng tốc độ đột biến ở vùng có sốt rét."
   },
@@ -4460,17 +4460,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Cơ quan tương đồng",
     "category": "theory",
     "difficulty": "easy",
     "question": "Cánh dơi, tay người, chi trước của mèo là ví dụ về:",
     "options": [
+      "Cơ quan tương tự, phản ánh tiến hóa đồng quy",
       "Cơ quan thoái hóa",
       "Cơ quan có nguồn gốc khác nhau nhưng chức năng giống nhau",
-      "Cơ quan tương đồng, phản ánh tiến hóa phân li",
-      "Cơ quan tương tự, phản ánh tiến hóa đồng quy"
+      "Cơ quan tương đồng, phản ánh tiến hóa phân li"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Các cơ quan có cùng nguồn gốc nhưng thực hiện chức năng khác nhau.",
     "explanation": "Cánh dơi, tay người, chi trước của mèo có cùng nguồn gốc (cùng xuất phát từ chi trước của tổ tiên chung) với kiểu cấu tạo xương giống nhau nhưng thực hiện các chức năng khác nhau; đó là cơ quan tương đồng, phản ánh sự tiến hóa phân li (các loài thích nghi với môi trường khác nhau). Cơ quan tương tự có chức năng giống nhau nhưng nguồn gốc khác nhau (như cánh chim và cánh côn trùng)."
   },
@@ -4479,17 +4479,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Cơ quan tương tự",
     "category": "theory",
     "difficulty": "easy",
     "question": "Cánh của chim và cánh của côn trùng là ví dụ về:",
     "options": [
       "Cơ quan tương đồng, phản ánh tiến hóa phân li",
-      "Cơ quan tương tự, phản ánh sự tiến hóa đồng quy",
       "Bằng chứng tế bào học",
+      "Cơ quan tương tự, phản ánh sự tiến hóa đồng quy",
       "Cơ quan thoái hóa"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Hai cơ quan thực hiện chức năng bay nhưng cấu tạo và nguồn gốc khác nhau.",
     "explanation": "Cánh chim có nguồn gốc từ chi trước (có xương), cánh côn trùng là phần mở rộng của vỏ cơ thể (không có xương), nhưng cùng thực hiện chức năng bay nên đó là các cơ quan tương tự, phản ánh sự tiến hóa đồng quy (thích nghi với cùng điều kiện sống). Cơ quan tương đồng thì nguồn gốc giống nhau, cơ quan thoái hóa là cơ quan còn dấu vết nhưng mất chức năng ban đầu."
   },
@@ -4498,17 +4498,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Cơ quan thoái hóa",
     "category": "theory",
     "difficulty": "easy",
     "question": "Cơ quan nào sau đây ở người được coi là cơ quan thoái hóa?",
     "options": [
-      "Ruột thừa",
       "Tim",
-      "Gan",
-      "Phổi"
+      "Phổi",
+      "Ruột thừa",
+      "Gan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Cơ quan thoái hóa là cơ quan phát triển không đầy đủ, mất chức năng ban đầu so với tổ tiên.",
     "explanation": "Ruột thừa ở người là cơ quan thoái hóa: ở động vật ăn thực vật (như thỏ) nó là túi manh tràng lớn tiêu hóa cellulose, còn ở người nó nhỏ và gần như mất chức năng tiêu hóa. Các cơ quan thoái hóa khác ở người có xương cụt, răng khôn, nếp thịt ở khóe mắt. Tim, phổi, gan đều hoạt động đầy đủ chức năng nên không phải cơ quan thoái hóa."
   },
@@ -4517,17 +4517,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Bằng chứng sinh học phân tử",
     "category": "theory",
     "difficulty": "medium",
     "question": "Dựa vào bằng chứng sinh học phân tử (so sánh trình tự DNA, protein), loài nào sau đây có quan hệ họ hàng gần gũi nhất với loài người?",
     "options": [
+      "Khỉ đột",
       "Tinh tinh",
-      "Khỉ Rhesus",
       "Đười ươi",
-      "Khỉ đột"
+      "Khỉ Rhesus"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Loài có trình tự DNA và protein giống người nhiều nhất thì có quan hệ gần nhất.",
     "explanation": "So sánh trình tự DNA cho thấy DNA của người và tinh tinh giống nhau khoảng 98,8%, cao hơn so với khỉ đột, đười ươi và khỉ Rhesus. Do đó tinh tinh có quan hệ họ hàng gần với người nhất trong các loài được nêu. Mức độ giống nhau về DNA và protein càng cao thì thời điểm phân li từ tổ tiên chung càng gần, đó là cơ sở xây dựng cây phát sinh chủng loại."
   },
@@ -4536,17 +4536,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Xác định tuổi hóa thạch bằng 14C",
     "category": "application",
     "difficulty": "medium",
     "question": "Đồng vị phóng xạ 14C có chu kì bán rã 5730 năm. Một mẫu hóa thạch còn 25% lượng 14C so với mẫu sinh vật còn sống. Tuổi của mẫu hóa thạch là:",
     "options": [
-      "11460 năm",
-      "5730 năm",
+      "22920 năm",
       "17190 năm",
-      "22920 năm"
+      "11460 năm",
+      "5730 năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "25% = (1/2)²; số chu kì bán rã đã trôi qua là 2.",
     "explanation": "Lượng 14C còn lại = 25% = (1/2)² nên đã trải qua 2 chu kì bán rã. Tuổi = 2 × 5730 = 11460 năm. Phương án 5730 năm ứng với còn 50%. Phương án 17190 năm ứng với còn 12,5% (3 chu kì). Phương án 22920 năm ứng với còn 6,25% (4 chu kì). Phương pháp này dùng được cho mẫu vật có tuổi không quá khoảng 50000 năm."
   },
@@ -4555,17 +4555,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Bằng chứng địa lí sinh vật học",
     "category": "theory",
     "difficulty": "medium",
     "question": "Hệ động, thực vật trên các đảo đại dương thường có nhiều loài đặc hữu so với đất liền. Điều này được giải thích chủ yếu là do:",
     "options": [
-      "Sinh vật trên đảo không chịu tác dụng của chọn lọc tự nhiên",
-      "Quần thể trên đảo bị cách li với đất liền trong thời gian dài, chịu chọn lọc theo điều kiện riêng nên hình thành các loài mới",
       "Đất trên đảo có nhiều khoáng chất gây đột biến",
-      "Sinh vật trên đảo không có kẻ thù"
+      "Sinh vật trên đảo không có kẻ thù",
+      "Quần thể trên đảo bị cách li với đất liền trong thời gian dài, chịu chọn lọc theo điều kiện riêng nên hình thành các loài mới",
+      "Sinh vật trên đảo không chịu tác dụng của chọn lọc tự nhiên"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Cách li địa lí là điều kiện thúc đẩy phân hóa vốn gene giữa các quần thể.",
     "explanation": "Các đảo đại dương hình thành độc lập, sinh vật di cư đến bị cách li địa lí lâu dài với đất liền, chịu tác động của chọn lọc tự nhiên theo điều kiện riêng và phân hóa vốn gene, dẫn đến hình thành loài đặc hữu (ví dụ chim sẻ ở quần đảo Galápagos). Các phương án khác không đúng: chọn lọc tự nhiên vẫn tác động trên đảo, và đất trên đảo không gây ra đột biến đặc biệt."
   },
@@ -4574,17 +4574,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Bằng chứng phôi sinh học",
     "category": "theory",
     "difficulty": "medium",
     "question": "Phôi của các loài động vật có xương sống ở giai đoạn đầu có nhiều điểm giống nhau (ví dụ có khe mang, đuôi). Điều này chứng tỏ:",
     "options": [
-      "Các loài này có nguồn gốc chung",
+      "Các loài này có cùng số lượng NST",
       "Các loài này sống trong cùng một môi trường",
       "Các loài này không có sự tiến hóa",
-      "Các loài này có cùng số lượng NST"
+      "Các loài này có nguồn gốc chung"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Sự giống nhau trong giai đoạn phát triển phôi phản ánh mối quan hệ nguồn gốc.",
     "explanation": "Sự giống nhau trong các giai đoạn phát triển phôi sớm của các loài động vật có xương sống (cá, lưỡng cư, bò sát, chim, thú, người đều có khe mang, đuôi ở giai đoạn đầu) là bằng chứng phôi sinh học cho thấy chúng có nguồn gốc chung. Các giai đoạn muộn sự khác biệt mới rõ hơn. Số lượng NST và môi trường sống không được dùng để giải thích đặc điểm này."
   },
@@ -4593,17 +4593,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Tuổi của lớp đá dựa vào phóng xạ",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một lớp đá chứa đồng vị phóng xạ có chu kì bán rã 0,7 tỉ năm. Phân tích cho thấy tỉ lệ nguyên tử đồng vị mẹ : nguyên tử đồng vị con bền là 1 : 7. Tuổi của lớp đá là:",
     "options": [
-      "4,9 tỉ năm",
-      "2,1 tỉ năm",
       "1,4 tỉ năm",
-      "0,7 tỉ năm"
+      "0,7 tỉ năm",
+      "4,9 tỉ năm",
+      "2,1 tỉ năm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tỉ lệ 1 : 7 nghĩa là đồng vị mẹ còn lại 1/8 so với lượng ban đầu.",
     "explanation": "Tỉ lệ mẹ : con = 1 : 7 nghĩa là trong tổng 8 phần (ban đầu) còn 1 phần là đồng vị mẹ, tức còn lại 1/8 = (1/2)³ so với ban đầu. Số chu kì bán rã = 3 nên tuổi = 3 × 0,7 = 2,1 tỉ năm. Phương án 1,4 tỉ năm ứng với 2 chu kì (còn 1/4, tỉ lệ 1 : 3). Phương án 0,7 tỉ năm ứng với 1 chu kì (tỉ lệ 1 : 1). Phương án 4,9 tỉ năm ứng với 7 chu kì, do nhầm tỉ lệ 1 : 7 là số chu kì."
   },
@@ -4612,17 +4612,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Đếm cặp cơ quan tương đồng",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho các cặp cơ quan: (1) tay người và chi trước của mèo; (2) cánh chim và cánh côn trùng; (3) gai xương rồng và gai hoa hồng; (4) vây ngực cá voi và chi trước của chó; (5) mang cá và mang tôm. Số cặp cơ quan tương đồng là:",
     "options": [
       "1",
-      "3",
       "2",
+      "3",
       "4"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Cơ quan tương đồng có cùng nguồn gốc phôi và cùng cấu trúc cơ bản, dù chức năng có thể khác nhau.",
     "explanation": "Cặp (1) và (4) đều là chi trước của động vật có xương sống có cùng nguồn gốc, kiểu cấu tạo xương giống nhau nên là cơ quan tương đồng. Cặp (2) cánh chim (chi trước) và cánh côn trùng (mở rộng của vỏ cơ thể) là cơ quan tương tự. Cặp (3) gai xương rồng (lá biến đổi) và gai hoa hồng (do biểu bì phát triển) nguồn gốc khác nhau nên tương tự. Cặp (5) mang cá và mang tôm khác nguồn gốc nên tương tự. Vậy có 2 cặp tương đồng."
   },
@@ -4631,17 +4631,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 23,
     "semester": 2,
     "stage": 3,
-    "topic": "Bằng chứng tiến hóa",
+    "topic": "Phân tích số liệu trình tự amino acid",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Số liệu giả định về số amino acid khác nhau ở chuỗi β của hemoglobin so với người: tinh tinh 0, khỉ đột 1, khỉ Rhesus 8, lợn 10. Thứ tự các loài từ gần gũi nhất đến xa nhất với người là:",
     "options": [
-      "Tinh tinh, khỉ đột, khỉ Rhesus, lợn",
-      "Khỉ đột, tinh tinh, lợn, khỉ Rhesus",
       "Lợn, khỉ Rhesus, khỉ đột, tinh tinh",
-      "Khỉ Rhesus, lợn, tinh tinh, khỉ đột"
+      "Khỉ Rhesus, lợn, tinh tinh, khỉ đột",
+      "Tinh tinh, khỉ đột, khỉ Rhesus, lợn",
+      "Khỉ đột, tinh tinh, lợn, khỉ Rhesus"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Số amino acid khác biệt càng ít thì quan hệ họ hàng càng gần.",
     "explanation": "Số amino acid khác nhau so với người càng ít thì trình tự protein càng giống nhau, loài đó càng có quan hệ gần với người (thời gian phân li từ tổ tiên chung càng muộn). Sắp xếp theo số amino acid khác nhau tăng dần: tinh tinh (0) < khỉ đột (1) < khỉ Rhesus (8) < lợn (10). Do đó thứ tự gần đến xa là tinh tinh, khỉ đột, khỉ Rhesus, lợn. Các phương án còn lại đảo ngược hoặc xáo trộn thứ tự này."
   },
@@ -4650,17 +4650,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Quan điểm của Lamarck",
     "category": "theory",
     "difficulty": "easy",
     "question": "Theo Lamarck, nguyên nhân chủ yếu làm cho sinh vật biến đổi dần dần là:",
     "options": [
       "Đột biến và giao phối ngẫu nhiên",
-      "Các yếu tố ngẫu nhiên và di - nhập gene",
+      "Ngoại cảnh thay đổi chậm chạp, tập quán hoạt động của động vật (sử dụng hay không sử dụng cơ quan) và các đặc điểm thu được di truyền cho đời sau",
       "Chọn lọc tự nhiên tác động lên biến dị cá thể",
-      "Ngoại cảnh thay đổi chậm chạp, tập quán hoạt động của động vật (sử dụng hay không sử dụng cơ quan) và các đặc điểm thu được di truyền cho đời sau"
+      "Các yếu tố ngẫu nhiên và di - nhập gene"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Lamarck cho rằng các đặc điểm thu được trong đời sống cá thể có thể di truyền.",
     "explanation": "Lamarck cho rằng ngoại cảnh thay đổi chậm làm sinh vật biến đổi theo hướng thích nghi; ở động vật, tập quán hoạt động (sử dụng thường xuyên thì cơ quan phát triển, không sử dụng thì tiêu giảm) tạo ra các đặc điểm thu được và di truyền cho đời sau. Quan điểm này không được chấp nhận vì tính trạng thu được trong đời cá thể (thường biến) không di truyền. Chọn lọc tự nhiên là quan điểm của Darwin, đột biến và di - nhập gene là nội dung thuyết tiến hóa hiện đại."
   },
@@ -4669,17 +4669,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Quan điểm của Darwin",
     "category": "theory",
     "difficulty": "easy",
     "question": "Theo Darwin, nguyên nhân chủ yếu hình thành các đặc điểm thích nghi và hình thành loài mới là:",
     "options": [
       "Sử dụng và không sử dụng cơ quan",
+      "Sự biến đổi của ngoại cảnh trực tiếp làm biến đổi sinh vật",
       "Đột biến gene và giao phối ngẫu nhiên",
-      "Chọn lọc tự nhiên tác động lên các biến dị cá thể di truyền được",
-      "Sự biến đổi của ngoại cảnh trực tiếp làm biến đổi sinh vật"
+      "Chọn lọc tự nhiên tác động lên các biến dị cá thể di truyền được"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Darwin nhấn mạnh vai trò của biến dị cá thể và quá trình chọn lọc.",
     "explanation": "Theo Darwin, chọn lọc tự nhiên (CLTN) giữ lại các cá thể mang biến dị có lợi, đào thải các cá thể mang biến dị bất lợi; biến dị cá thể xuất hiện ngẫu nhiên theo nhiều hướng và di truyền được, chọn lọc tích lũy qua nhiều thế hệ tạo ra đặc điểm thích nghi và loài mới. Darwin chưa biết cơ sở di truyền của biến dị (đột biến, gene), nên chưa giải thích được đầy đủ. Các phương án khác là quan điểm của Lamarck hoặc của thuyết tiến hóa tổng hợp."
   },
@@ -4688,17 +4688,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Nhân tố tiến hóa",
     "category": "theory",
     "difficulty": "easy",
     "question": "Nhân tố nào sau đây không phải là nhân tố tiến hóa theo thuyết tiến hóa tổng hợp hiện đại?",
     "options": [
-      "Phiêu bạt di truyền",
       "Giao phối ngẫu nhiên",
-      "Đột biến",
-      "Chọn lọc tự nhiên"
+      "Chọn lọc tự nhiên",
+      "Phiêu bạt di truyền",
+      "Đột biến"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nhân tố tiến hóa là nhân tố làm thay đổi tần số allele hoặc thành phần kiểu gene của quần thể.",
     "explanation": "Các nhân tố tiến hóa gồm đột biến, di - nhập gene, chọn lọc tự nhiên, các yếu tố ngẫu nhiên (phiêu bạt di truyền) và giao phối không ngẫu nhiên. Giao phối ngẫu nhiên không làm thay đổi tần số allele và duy trì trạng thái cân bằng di truyền nên không phải nhân tố tiến hóa; nó chỉ tạo biến dị tổ hợp, cung cấp nguyên liệu thứ cấp."
   },
@@ -4707,17 +4707,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Vai trò của đột biến",
     "category": "theory",
     "difficulty": "medium",
     "question": "Vai trò chủ yếu của đột biến đối với quá trình tiến hóa là:",
     "options": [
-      "Loại bỏ các allele có hại ra khỏi quần thể",
-      "Tạo ra các biến dị tổ hợp",
+      "Định hướng quá trình tiến hóa",
       "Cung cấp nguyên liệu sơ cấp cho tiến hóa, làm thay đổi tần số allele rất chậm",
-      "Định hướng quá trình tiến hóa"
+      "Tạo ra các biến dị tổ hợp",
+      "Loại bỏ các allele có hại ra khỏi quần thể"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Đột biến tạo allele mới, nhưng tần số đột biến của từng gene rất thấp.",
     "explanation": "Đột biến tạo ra các allele mới (nguyên liệu sơ cấp), tuy nhiên tần số đột biến của mỗi gene rất thấp (10⁻⁶ - 10⁻⁴) nên tốc độ làm thay đổi tần số allele rất chậm. Đột biến vô hướng, không định hướng tiến hóa; việc định hướng do chọn lọc tự nhiên. Biến dị tổ hợp (nguyên liệu thứ cấp) do giao phối tạo ra. Việc loại bỏ allele có hại chủ yếu do chọn lọc tự nhiên chứ không phải đột biến."
   },
@@ -4726,17 +4726,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Di - nhập gene",
     "category": "application",
     "difficulty": "medium",
     "question": "Quần thể A có 400 cá thể, tần số allele A là 0,8. Có 100 cá thể từ quần thể B (tần số allele A là 0,3) nhập cư vào A và hòa nhập hoàn toàn. Tần số allele A của quần thể A sau nhập cư là:",
     "options": [
       "0,75",
       "0,6",
-      "0,7",
-      "0,55"
+      "0,55",
+      "0,7"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Tần số mới = tổng số allele A / tổng số allele; mỗi cá thể mang số allele như nhau nên có thể tính theo số cá thể.",
     "explanation": "Số allele A (tính theo cá thể, mỗi cá thể có 2 allele nên hệ số 2 chung bị triệt tiêu): ở A: 400 × 0,8 = 320; ở B: 100 × 0,3 = 30. Tổng allele A = 350 trên tổng 500 cá thể, nên tần số A = 350/500 = 0,7. Phương án 0,55 là trung bình cộng đơn giản (0,8 + 0,3)/2 không xét kích thước quần thể. Phương án 0,6 và 0,75 là kết quả của tính sai trọng số."
   },
@@ -4745,17 +4745,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Phiêu bạt di truyền",
     "category": "theory",
     "difficulty": "medium",
     "question": "Nhân tố tiến hóa nào làm thay đổi tần số allele và thành phần kiểu gene của quần thể một cách ngẫu nhiên, đặc biệt mạnh ở quần thể có kích thước nhỏ?",
     "options": [
-      "Phiêu bạt di truyền (các yếu tố ngẫu nhiên)",
-      "Giao phối ngẫu nhiên",
       "Đột biến thuận",
-      "Chọn lọc tự nhiên"
+      "Chọn lọc tự nhiên",
+      "Phiêu bạt di truyền (các yếu tố ngẫu nhiên)",
+      "Giao phối ngẫu nhiên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Nhân tố này không có hướng xác định, có thể làm mất allele có lợi.",
     "explanation": "Phiêu bạt di truyền là sự thay đổi tần số allele do các yếu tố ngẫu nhiên (thiên tai, dịch bệnh, thắt cổ chai quần thể) làm giảm số lượng cá thể nên có thể làm mất hẳn một allele (kể cả allele có lợi) hoặc cố định allele có hại. Tác động mạnh ở quần thể nhỏ. Chọn lọc tự nhiên có hướng xác định theo sức sống, giao phối ngẫu nhiên không làm thay đổi tần số allele."
   },
@@ -4764,17 +4764,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Số allele đột biến mới",
     "category": "application",
     "difficulty": "medium",
-    "question": "Một quần thể gồm 500000 cá thể lưỡng bội. Tần số đột biến A → a ở mỗi giao tử là 10⁻⁵. Số allele a mới xuất hiện ở mỗi thế hệ do đột biến là:",
+    "question": "Một quần thể gồm 500000 cá thể lưỡng bội. Tần số đột biến A → a là 10⁻⁵ trên mỗi allele A ở mỗi thế hệ (coi vốn gene ban đầu chỉ gồm allele A). Số allele a mới xuất hiện ở mỗi thế hệ do đột biến là:",
     "options": [
-      "1",
-      "10",
+      "5",
       "100",
-      "5"
+      "10",
+      "1"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Số giao tử (số allele) = 2 × số cá thể; số allele đột biến = số allele × tần số đột biến.",
     "explanation": "Số allele A cần xét = 2 × 500000 = 10⁶. Số allele a mới do đột biến = 10⁶ × 10⁻⁵ = 10. Phương án 5 nhầm khi dùng 500000 × 10⁻⁵ (quên nhân 2 vì mỗi cá thể lưỡng bội có 2 allele). Phương án 1 và 100 là sai bậc 10. Mặc dù tần số đột biến thấp, nhưng với quần thể lớn và số gene nhiều, số đột biến xuất hiện vẫn đủ lớn làm nguyên liệu cho tiến hóa."
   },
@@ -4783,17 +4783,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Đột biến thuận làm thay đổi tần số allele",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Trong một quần thể lớn, tần số allele a là 0,2. Đột biến A → a xảy ra với tần số u = 10⁻³ ở mỗi thế hệ (bỏ qua đột biến ngược, chọn lọc, di - nhập gene và phiêu bạt). Tần số allele a ở thế hệ kế tiếp xấp xỉ là:",
     "options": [
-      "0,2008",
-      "0,201",
       "0,2016",
+      "0,201",
+      "0,2008",
       "0,2002"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Lượng allele a tăng thêm = u × tần số allele A (p = 1 − q).",
     "explanation": "p = 1 − 0,2 = 0,8. Số allele a tăng thêm = u × p = 10⁻³ × 0,8 = 0,0008. Tần số a ở thế hệ sau q₁ = q₀ + u·p = 0,2 + 0,0008 = 0,2008. Phương án 0,201 là kết quả khi làm tròn không chính xác. Phương án 0,2002 do dùng u × q = 0,0002. Phương án 0,2016 là dùng u × p × 2 (nhân thừa 2)."
   },
@@ -4802,17 +4802,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Mất allele do phiêu bạt di truyền",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Một quần thể rất nhỏ gồm 4 cá thể lưỡng bội đều có kiểu gene Aa (A = a = 0,5). Giả sử vốn gene thế hệ sau gồm 8 allele được chọn ngẫu nhiên độc lập từ vốn gene hiện tại. Xác suất để sau một thế hệ quần thể chỉ còn một loại allele (A hoặc a bị mất hoàn toàn) là:",
     "options": [
-      "1/128",
-      "1/64",
+      "1/32",
       "1/256",
-      "1/32"
+      "1/64",
+      "1/128"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Xác suất cả 8 allele đều là A bằng (1/2)⁸; tính tương tự cho a rồi cộng.",
     "explanation": "Xác suất cả 8 allele đều là A là (1/2)⁸ = 1/256; xác suất cả 8 allele đều là a cũng là 1/256. Hai biến cố này loại trừ nhau nên xác suất mất hoàn toàn một allele (quần thể chỉ còn một loại) = 2/256 = 1/128. Phương án 1/256 chỉ tính một trong hai allele. Phương án 1/64 và 1/32 là kết quả của việc dùng số mũ nhỏ hơn (6 hoặc 5), không đúng với 8 allele. Ví dụ này cho thấy quần thể nhỏ dễ mất allele do phiêu bạt di truyền."
   },
@@ -4821,17 +4821,17 @@ export const QUESTION_BANK_BIO12 = [
     "week": 24,
     "semester": 2,
     "stage": 3,
-    "topic": "Học thuyết tiến hóa & các nhân tố tiến hóa",
+    "topic": "Nhân tố tiến hóa không có hướng",
     "category": "advanced",
     "difficulty": "hard",
     "question": "Cho các nhân tố: (1) đột biến; (2) chọn lọc tự nhiên; (3) di - nhập gene; (4) giao phối không ngẫu nhiên; (5) phiêu bạt di truyền. Có bao nhiêu nhân tố làm thay đổi tần số allele của quần thể theo hướng không xác định?",
     "options": [
-      "3",
-      "4",
       "5",
-      "2"
+      "3",
+      "2",
+      "4"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Loại chọn lọc tự nhiên (có hướng) và giao phối không ngẫu nhiên (không làm đổi tần số allele).",
     "explanation": "Đột biến, di - nhập gene và phiêu bạt di truyền đều làm thay đổi tần số allele một cách vô hướng (không theo hướng xác định). Chọn lọc tự nhiên làm thay đổi tần số allele theo hướng xác định (tăng allele thích nghi). Giao phối không ngẫu nhiên (tự phối, giao phối cận huyết) chỉ làm thay đổi thành phần kiểu gene (tăng đồng hợp), không làm thay đổi tần số allele. Vậy có 3 nhân tố: (1), (3), (5)."
   },
@@ -4840,2090 +4840,2090 @@ export const QUESTION_BANK_BIO12 = [
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
+    "topic": "Đối tượng tác động của chọn lọc tự nhiên",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Theo thuyết tiến hóa tổng hợp hiện đại, chọn lọc tự nhiên tác động trực tiếp lên đối tượng nào của quần thể?",
+    "question": "Chọn lọc tự nhiên tác động trực tiếp lên đối tượng nào và gián tiếp lên đối tượng nào?",
     "options": [
-      "Trình tự nuclêôtit trên mARN",
-      "Các bào quan trong tế bào chất",
-      "Kiểu hình của các cá thể",
-      "Từng alen riêng lẻ nằm trong nhân tế bào"
+      "Trực tiếp lên kiểu gene, gián tiếp lên kiểu hình",
+      "Trực tiếp lên allele, gián tiếp lên nhiễm sắc thể",
+      "Trực tiếp lên kiểu hình, gián tiếp lên kiểu gene",
+      "Chỉ tác động lên kiểu gene"
     ],
     "correctIndex": 2,
-    "hint": "Môi trường sàng lọc các cá thể dựa trên các đặc điểm biểu hiện ra bên ngoài.",
-    "explanation": "Chọn lọc tự nhiên tác động trực tiếp lên kiểu hình, qua đó gián tiếp làm biến đổi tần số kiểu gen và tần số alen của quần thể."
+    "hint": "Môi trường tác động trực tiếp lên những đặc điểm quan sát được của sinh vật.",
+    "explanation": "Chọn lọc tự nhiên đào thải hay giữ lại cá thể dựa vào kiểu hình (khả năng sống sót, sinh sản). Do kiểu hình do kiểu gene quy định nên chọn lọc gián tiếp làm thay đổi tần số allele và kiểu gene trong quần thể. Vì vậy phương án 'trực tiếp lên kiểu hình, gián tiếp lên kiểu gene' đúng. Các phương án khác đảo ngược hoặc nói sai đối tượng tác động trực tiếp."
   },
   {
     "id": "B12_25_02",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
+    "topic": "Chọn lọc chống allele trội và allele lặn",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Vai trò độc đáo nhất của chọn lọc tự nhiên so với các nhân tố tiến hóa khác (đột biến, phiêu bạt di truyền, di - nhập gene) là gì?",
+    "question": "Chọn lọc tự nhiên loại bỏ allele trội gây hại nhanh hơn hay chậm hơn allele lặn gây hại, và vì sao?",
     "options": [
-      "Làm thay đổi tần số alen một cách hoàn toàn ngẫu nhiên",
-      "Chỉ làm tăng tần số các alen lặn có hại",
-      "Tạo ra nguồn biến dị sơ cấp cho quần thể",
-      "Quy định chiều hướng tiến hóa và tạo nên các đặc điểm thích nghi hợp lí"
+      "Chậm hơn, vì allele lặn biểu hiện ngay ở thể dị hợp",
+      "Như nhau, vì chọn lọc không phụ thuộc vào kiểu gene",
+      "Chậm hơn, vì allele trội chỉ biểu hiện ở thể đồng hợp",
+      "Nhanh hơn, vì allele trội biểu hiện ngay ở cả thể đồng hợp và dị hợp"
     ],
     "correctIndex": 3,
-    "hint": "Đây là nhân tố tiến hóa có hướng duy nhất.",
-    "explanation": "Chọn lọc tự nhiên sàng lọc những kiểu hình thích nghi với môi trường, quy định chiều hướng và nhịp điệu tiến hóa."
+    "hint": "Allele lặn có thể 'ẩn' trong thể dị hợp, thoát khỏi chọn lọc.",
+    "explanation": "Allele trội biểu hiện ra kiểu hình ngay ở cả thể đồng hợp và thể dị hợp nên bị chọn lọc đào thải nhanh. Allele lặn gây hại chỉ biểu hiện ở thể đồng hợp lặn; ở thể dị hợp nó không biểu hiện nên tồn tại trong quần thể một thời gian dài (nhất là khi tần số thấp, hầu hết allele lặn nằm trong dị hợp). Vì vậy chọn lọc loại bỏ allele lặn chậm hơn, và không thể loại bỏ hoàn toàn allele lặn khỏi quần thể ngẫu phối."
   },
   {
     "id": "B12_25_03",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
-    "difficulty": "medium",
-    "question": "So sánh tốc độ loại bỏ alen lặn gây hại (aa) và alen trội gây hại (AA, Aa) ra khỏi quần thể ngẫu phối dưới tác động của chọn lọc tự nhiên:",
+    "topic": "Bướm sâu đo bạch dương",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Ở vùng công nghiệp ô nhiễm bụi than ở Anh, tỉ lệ bướm sâu đo bạch dương màu đen tăng dần so với bướm màu trắng. Nguyên nhân chủ yếu là:",
     "options": [
-      "Hai loại alen bị loại bỏ với tốc độ như nhau",
-      "Chọn lọc tự nhiên không thể tác động lên alen trội",
-      "Alen lặn gây hại bị loại bỏ nhanh hơn vì luôn biểu hiện ra kiểu hình",
-      "Alen trội gây hại bị loại bỏ nhanh hơn vì biểu hiện ngay ở kiểu hình dị hợp Aa"
+      "Chim ăn sâu khó phát hiện bướm đen trên thân cây sẫm màu, nên chọn lọc tự nhiên giữ lại bướm đen",
+      "Bướm đen sinh sản nhanh hơn bướm trắng ở mọi môi trường",
+      "Bụi than làm bướm trắng đột biến thành bướm đen",
+      "Bướm trắng di cư khỏi vùng công nghiệp"
     ],
-    "correctIndex": 3,
-    "hint": "Alen lặn có thể 'ẩn nấp' trong thể dị hợp Aa mà không bị đào thải.",
-    "explanation": "Chọn lọc tự nhiên không thể loại bỏ hoàn toàn alen lặn ra khỏi quần thể vì alen lặn tồn tại ở trạng thái dị hợp Aa có kiểu hình bình thường."
+    "correctIndex": 0,
+    "hint": "Màu sắc quyết định mức độ bị chim phát hiện trên nền thân cây.",
+    "explanation": "Ở vùng bị ô nhiễm bụi than, thân cây bạch dương bị phủ bụi sẫm màu nên bướm đen được ngụy trang tốt, ít bị chim phát hiện và ăn thịt, sống sót và sinh sản nhiều hơn; bướm trắng dễ bị phát hiện nên bị loại bỏ. Qua nhiều thế hệ, tần số allele quy định màu đen tăng lên. Bụi than không gây đột biến định hướng, và nếu môi trường sạch thì bướm trắng lại được ưu thế. Đây là ví dụ kinh điển về chọn lọc tự nhiên."
   },
   {
     "id": "B12_25_04",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
+    "topic": "Tần số allele sau chọn lọc",
+    "category": "application",
     "difficulty": "medium",
-    "question": "Hình thức chọn lọc nào giữ lại các cá thể mang giá trị tính trạng trung bình và đào thải các cá thể mang tính trạng cực đoan khi điều kiện môi trường ổn định?",
+    "question": "Một quần thể có thành phần kiểu gene 0,25 AA : 0,5 Aa : 0,25 aa. Do điều kiện môi trường, toàn bộ cá thể aa chết trước tuổi sinh sản. Tần số allele a ở các cá thể còn lại tham gia sinh sản là:",
     "options": [
-      "Chọn lọc ngẫu nhiên",
-      "Chọn lọc vận động (Directional selection)",
-      "Chọn lọc phân hóa (Disruptive selection)",
-      "Chọn lọc ổn định (Stabilizing selection)"
+      "1/3",
+      "1/2",
+      "1/4",
+      "1/5"
     ],
-    "correctIndex": 3,
-    "hint": "Ví dụ: cân nặng trẻ sơ sinh ở mức trung bình có tỉ lệ sống sót cao nhất.",
-    "explanation": "Chọn lọc ổn định bảo tồn tính trạng trung bình phù hợp với môi trường ít thay đổi."
+    "correctIndex": 0,
+    "hint": "Chỉ còn AA và Aa; chuẩn hóa lại tỉ lệ rồi tính tần số allele a.",
+    "explanation": "Sau khi loại aa, các cá thể còn lại là 0,25 AA và 0,5 Aa, tổng 0,75. Chuẩn hóa: AA = 1/3, Aa = 2/3. Tần số allele a = 0 × 1/3 + (1/2) × 2/3 = 1/3. Phương án 1/4 là tỉ lệ aa ban đầu chứ không phải tần số allele a sau chọn lọc. Phương án 1/2 là tần số allele a của quần thể ban đầu (0,25 + 0,5/2). Phương án 1/5 không có cơ sở tính toán."
   },
   {
     "id": "B12_25_05",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
+    "topic": "Tỉ lệ aa ở thế hệ sau chọn lọc",
+    "category": "application",
     "difficulty": "medium",
-    "question": "Hiện tượng hóa đen công nghiệp ở loài bướm Biston betularia tại Anh (tỉ lệ bướm thân đen tăng mạnh khi thân cây bạch dương bị khói bụi làm đen) là ví dụ kinh điển của:",
+    "question": "Quần thể 0,25 AA : 0,5 Aa : 0,25 aa, các cá thể aa chết hết trước tuổi sinh sản; các cá thể còn lại giao phối ngẫu nhiên. Tỉ lệ cá thể aa ở đời con là:",
     "options": [
-      "Phiêu bạt di truyền",
-      "Chọn lọc ổn định",
-      "Giao phối không ngẫu nhiên",
-      "Chọn lọc vận động (chuyển dịch theo một hướng)"
+      "1/6",
+      "1/9",
+      "1/3",
+      "1/4"
     ],
-    "correctIndex": 3,
-    "hint": "Môi trường thay đổi theo một hướng làm thay đổi hướng có lợi của kiểu hình.",
-    "explanation": "Khi thân cây sẫm màu, bướm đen ít bị chim ăn thịt phát hiện nên sống sót và sinh sản nhiều hơn."
+    "correctIndex": 1,
+    "hint": "Tần số allele a ở nhóm sinh sản là 1/3; sau ngẫu phối aa = q².",
+    "explanation": "Nhóm sinh sản gồm 1/3 AA và 2/3 Aa nên tần số allele a là q = 1/3. Giao phối ngẫu nhiên cho tỉ lệ aa = q² = (1/3)² = 1/9. Phương án 1/4 là tỉ lệ aa ban đầu. Phương án 1/6 là tỉ lệ aa khi nhóm Aa tự thụ (2/3 × 1/4). Phương án 1/3 là tần số allele a chứ không phải tỉ lệ kiểu gene aa."
   },
   {
     "id": "B12_25_06",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
+    "topic": "Chọn lọc chống kiểu hình trội",
+    "category": "application",
     "difficulty": "medium",
-    "question": "Trong y học, việc lạm dụng thuốc kháng sinh liều thấp hoặc không đủ liệu trình làm xuất hiện nhanh các chủng vi khuẩn kháng thuốc là do:",
+    "question": "Quần thể ngẫu phối có thành phần 0,36 AA : 0,48 Aa : 0,16 aa (A trội hoàn toàn). Nếu chọn lọc tự nhiên đào thải hoàn toàn các cá thể có kiểu hình trội trước khi sinh sản thì ở thế hệ kế tiếp quần thể sẽ như thế nào?",
     "options": [
-      "Cơ thể người tự sản sinh ra vi khuẩn kháng thuốc",
-      "Vi khuẩn tự học cách chống lại thuốc trong một đêm",
-      "Thuốc kháng sinh đóng vai trò là tác nhân chọn lọc tự nhiên giữ lại và nhân lên các đột biến kháng thuốc vốn đã có sẵn trong quần thể vi khuẩn",
-      "Thuốc kháng sinh trực tiếp biến đổi tất cả vi khuẩn thường thành vi khuẩn kháng thuốc"
+      "Tần số allele A giảm còn một nửa",
+      "Chỉ còn cá thể aa, tần số allele A bằng 0",
+      "Vẫn còn đủ ba kiểu gene như cũ",
+      "Chỉ còn cá thể Aa"
     ],
-    "correctIndex": 2,
-    "hint": "Chọn lọc tự nhiên không tạo ra đột biến mới mà chỉ sàng lọc biến dị có sẵn.",
-    "explanation": "Các cá thể vi khuẩn mang gen kháng thuốc sống sót qua đợt điều trị và nhanh chóng sinh sản thành quần thể kháng thuốc."
+    "correctIndex": 1,
+    "hint": "Cá thể có kiểu hình trội gồm AA và Aa; xem allele A còn lại trong nhóm nào.",
+    "explanation": "Các cá thể kiểu hình trội gồm AA và Aa bị loại bỏ hoàn toàn, chỉ còn cá thể aa sinh sản. Các cá thể aa chỉ cho giao tử a nên đời sau 100% aa, tần số allele A = 0. Chọn lọc chống allele trội có thể loại bỏ allele đó chỉ trong một thế hệ. Điều này khác với chọn lọc chống allele lặn vì allele lặn ẩn trong thể dị hợp nên không bị loại hết."
   },
   {
     "id": "B12_25_07",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Một quần thể ngẫu phối có cấu trúc di truyền ban đầu: 0,25 AA : 0,50 Aa : 0,25 aa. Nếu chọn lọc tự nhiên chống lại hoàn toàn kiểu gen đồng hợp lặn (aa không có khả năng sinh sản), tần số alen a ở thế hệ tiếp theo (F₁) là:",
+    "topic": "Sâu kháng thuốc trừ sâu",
+    "category": "theory",
+    "difficulty": "medium",
+    "question": "Việc sử dụng liên tục một loại thuốc trừ sâu làm tăng tỉ lệ sâu kháng thuốc trong quần thể. Giải thích đúng là:",
     "options": [
-      "0",
-      "1/3 (≈ 0,333)",
-      "0,25",
-      "0,5"
+      "Thuốc trừ sâu gây đột biến kháng thuốc theo hướng xác định ở mọi cá thể",
+      "Sâu tiếp xúc thuốc thì tập quán thay đổi và di truyền cho đời sau",
+      "Thuốc trừ sâu đóng vai trò nhân tố chọn lọc, giữ lại các cá thể có allele kháng thuốc sẵn có trong quần thể",
+      "Thuốc trừ sâu làm tăng tốc độ sinh sản của sâu"
     ],
-    "correctIndex": 1,
-    "hint": "Loại bỏ 0,25 aa, chuẩn hóa lại tỉ lệ 0,25 AA + 0,50 Aa = 0,75 thành 1/3 AA : 2/3 Aa.",
-    "explanation": "Quần thể còn lại sau chọn lọc: (1/3) AA : (2/3) Aa. Do đó tần số alen a = (2/3)/2 = 1/3."
+    "correctIndex": 2,
+    "hint": "Biến dị kháng thuốc có trước khi có sự tác động của thuốc, thuốc chỉ chọn lọc.",
+    "explanation": "Trong quần thể sâu, đột biến ngẫu nhiên đã tạo ra một số cá thể mang allele kháng thuốc. Khi dùng thuốc, các cá thể mẫn cảm bị tiêu diệt còn các cá thể kháng thuốc sống sót, sinh sản và truyền allele kháng thuốc cho đời sau nên tần số allele này tăng dần. Thuốc đóng vai trò chọn lọc chứ không gây đột biến định hướng. Việc cho rằng sâu thay đổi tập tính và di truyền lại là quan điểm của Lamarck, không đúng."
   },
   {
     "id": "B12_25_08",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
+    "topic": "Chọn lọc loại bỏ aa qua nhiều thế hệ",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Với bài toán trên (loại bỏ hoàn toàn kiểu gen lặn aa), nếu ban đầu p(A) = 0,5 và q(a) = 0,5, sau n thế hệ chọn lọc tần số alen a giảm theo công thức qₙ = q₀ / (1 + n·q₀). Sau 3 thế hệ chọn lọc, tần số alen a là:",
+    "question": "Một quần thể ngẫu phối có tần số allele a là q₀ = 0,2. Kiểu gene aa bị chọn lọc đào thải hoàn toàn trước tuổi sinh sản ở mỗi thế hệ. Biết tần số allele a sau n thế hệ là qₙ = q₀/(1 + n·q₀). Tần số allele a sau 3 thế hệ là:",
     "options": [
-      "0,25 (1/4)",
-      "0,1 (1/10)",
-      "0,125 (1/8)",
-      "0,2 (1/5)"
+      "0,0667",
+      "0,1",
+      "0,125",
+      "0,15"
     ],
-    "correctIndex": 3,
-    "hint": "Thay q₀ = 0,5 và n = 3 vào công thức qₙ = 0,5 / (1 + 3 × 0,5).",
-    "explanation": "q₃ = 0,5 / (1 + 1,5) = 0,5 / 2,5 = 0,2."
+    "correctIndex": 2,
+    "hint": "Thay q₀ = 0,2 và n = 3 vào công thức; có thể kiểm tra bằng cách tính từng thế hệ.",
+    "explanation": "Thay vào công thức: q₃ = 0,2/(1 + 3 × 0,2) = 0,2/1,6 = 0,125. Kiểm tra từng bước: q₁ = 0,2/1,2 ≈ 0,1667; q₂ = 0,1667/1,1667 ≈ 0,1429; q₃ = 0,1429/1,1429 = 0,125. Phương án 0,1 là kết quả khi dùng n = 5. Phương án 0,15 do cho q giảm đều theo đường thẳng (0,2 − 3 × 0,0167), không đúng vì q giảm chậm dần; phương án 0,0667 ứng với n = 10 (q₀/(1 + 10 q₀)). Công thức cho thấy loại bỏ allele lặn ở tần số thấp diễn ra rất chậm."
   },
   {
     "id": "B12_25_09",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
+    "topic": "Tỉ lệ aa sau một thế hệ chọn lọc",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Tại sao ở vùng có dịch sốt rét lưu hành, alen gây bệnh thiếu máu hồng cầu hình liềm (lặn, gây chết ở thể đồng hợp) vẫn được duy trì với tần số tương đối cao?",
+    "question": "Quần thể có thành phần 0,5 AA : 0,4 Aa : 0,1 aa. Các cá thể aa không có khả năng sinh sản, các cá thể còn lại giao phối ngẫu nhiên. Tỉ lệ cá thể aa ở đời con là:",
     "options": [
-      "Do giao phối cận huyết",
-      "Do chọn lọc tự nhiên ưu tiên kiểu gen đồng hợp lặn",
-      "Do đột biến xảy ra ở 50% dân số mỗi thế hệ",
-      "Do ưu thế dị hợp tử: người mang kiểu gen dị hợp vừa không bị thiếu máu nặng vừa có khả năng đề kháng bệnh sốt rét tốt hơn"
+      "2/9",
+      "4/81",
+      "4/9",
+      "1/9"
     ],
-    "correctIndex": 3,
-    "hint": "Chọn lọc cân bằng (Balancing selection) bảo vệ thể dị hợp.",
-    "explanation": "Thể dị hợp có giá trị thích nghi cao nhất trong vùng sốt rét nên cả hai alen cùng được duy trì."
+    "correctIndex": 1,
+    "hint": "Nhóm sinh sản gồm AA (0,5) và Aa (0,4); tính q rồi bình phương.",
+    "explanation": "Nhóm sinh sản có tổng 0,9, gồm AA = 5/9 và Aa = 4/9. Tần số allele a = (1/2) × 4/9 = 2/9. Giao phối ngẫu nhiên cho aa = (2/9)² = 4/81 ≈ 4,94%. Phương án 1/9 là tỉ lệ aa của bài toán có q = 1/3. Phương án 2/9 chính là tần số allele a (chưa bình phương). Phương án 4/9 là tỉ lệ Aa trong nhóm sinh sản."
   },
   {
     "id": "B12_25_10",
     "week": 25,
     "semester": 2,
     "stage": 3,
-    "topic": "Chọn lọc tự nhiên",
-    "category": "exam",
+    "topic": "Chọn lọc không hoàn toàn chống aa",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Phát biểu nào sau đây KHÔNG đúng về chọn lọc tự nhiên theo quan niệm hiện đại?",
+    "question": "Quần thể ngẫu phối cân bằng có tần số allele A = 0,6 và a = 0,4. Giá trị thích nghi của AA, Aa, aa lần lượt là 1, 1 và 0,5. Sau một thế hệ chọn lọc, tần số allele a xấp xỉ là:",
     "options": [
-      "Chọn lọc tự nhiên chỉ tác động ở cấp độ phân tử ADN mà không tác động ở cấp độ cá thể và quần thể",
-      "Chọn lọc tự nhiên làm thay đổi tần số alen và thành phần kiểu gen theo một hướng xác định",
-      "Tốc độ thay đổi tần số alen phụ thuộc vào áp lực chọn lọc và tính trội/lặn của alen",
-      "Chọn lọc tự nhiên thực chất là quá trình phân hóa khả năng sống sót và sinh sản của các kiểu gen khác nhau"
+      "0,348",
+      "0,3",
+      "0,4",
+      "0,32"
     ],
     "correctIndex": 0,
-    "hint": "Đơn vị tác động chủ yếu của CLTN là cá thể và quần thể.",
-    "explanation": "CLTN tác động trực tiếp lên kiểu hình của cá thể và làm biến đổi vốn gen của quần thể."
+    "hint": "Tính thành phần kiểu gene (0,36 : 0,48 : 0,16), nhân với giá trị thích nghi, chuẩn hóa rồi tính tần số a.",
+    "explanation": "Thành phần ban đầu: AA = 0,36; Aa = 0,48; aa = 0,16. Sau chọn lọc (nhân với giá trị thích nghi): AA = 0,36; Aa = 0,48; aa = 0,16 × 0,5 = 0,08; tổng = 0,92. Tần số a = (0,48/2 + 0,08)/0,92 = 0,32/0,92 ≈ 0,348. Phương án 0,4 là tần số ban đầu (không có chọn lọc). Phương án 0,32 là tử số chưa chuẩn hóa. Phương án 0,3 không ứng với phép tính nào."
   },
   {
     "id": "B12_26_01",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
+    "topic": "Tiêu chuẩn phân biệt loài",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Tiêu chuẩn quan trọng nhất để phân biệt hai loài sinh vật có quan hệ gần gũi giao phối hữu tính là gì?",
+    "question": "Ở các loài sinh sản hữu tính, tiêu chuẩn quan trọng nhất để phân biệt hai loài thân thuộc là:",
     "options": [
-      "Tiêu chuẩn hình thái",
-      "Tiêu chuẩn cách li sinh sản",
-      "Tiêu chuẩn màu sắc lông",
-      "Tiêu chuẩn địa lí"
+      "Cách li sinh sản",
+      "Sinh hóa",
+      "Hình thái",
+      "Địa lí - sinh thái"
     ],
-    "correctIndex": 1,
-    "hint": "Theo khái niệm loài sinh học của Ernst Mayr.",
-    "explanation": "Các cá thể thuộc hai loài khác nhau bị cách li sinh sản (không giao phối được hoặc sinh con bất thụ)."
+    "correctIndex": 0,
+    "hint": "Hai loài khác nhau không thể giao phối sinh con hữu thụ với nhau trong tự nhiên.",
+    "explanation": "Loài giao phối là nhóm quần thể có khả năng giao phối tự do với nhau và sinh ra đời con hữu thụ, cách li sinh sản với các nhóm khác. Vì vậy cách li sinh sản là tiêu chuẩn chính xác và quan trọng nhất để phân biệt hai loài thân thuộc, trong khi các tiêu chuẩn hình thái, địa lí - sinh thái và sinh hóa chỉ mang tính tương đối (có loài rất giống nhau nhưng khác loài, có loài hình thái khác nhau nhưng cùng loài)."
   },
   {
     "id": "B12_26_02",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
+    "topic": "Cách li sau hợp tử",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Con la (kết quả lai giữa ngựa cái và lừa đực) khỏe mạnh nhưng không có khả năng sinh sản (bất thụ). Đây là ví dụ về cơ chế cách li nào?",
+    "question": "Ngựa cái lai với lừa đực sinh ra con la không có khả năng sinh sản. Đây là dạng cách li nào?",
     "options": [
-      "Cách li sau hợp tử",
       "Cách li tập tính",
-      "Cách li mùa vụ",
-      "Cách li nơi ở"
+      "Cách li nơi ở",
+      "Cách li thời gian (mùa vụ)",
+      "Cách li sau hợp tử"
     ],
-    "correctIndex": 0,
-    "hint": "Hợp tử đã được tạo thành và phát triển thành con lai, nhưng con lai bất thụ.",
-    "explanation": "Con lai bất thụ là dạng cách li sau hợp tử do khác biệt bộ nhiễm sắc thể giữa hai loài bố mẹ."
+    "correctIndex": 3,
+    "hint": "Hợp tử vẫn được tạo thành và phát triển nhưng con lai bất thụ.",
+    "explanation": "Ngựa và lừa vẫn giao phối được và hình thành hợp tử, phát triển thành con la, nhưng con la bất thụ nên không có khả năng truyền gene qua giao tử. Đây là cách li sau hợp tử (hợp tử tạo thành nhưng không phát triển hoặc con lai bất thụ). Cách li nơi ở, tập tính, thời gian là các dạng cách li trước hợp tử, ngăn cản sự giao phối."
   },
   {
     "id": "B12_26_03",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
-    "category": "application",
-    "difficulty": "medium",
-    "question": "Hai loài ếch sống cùng một ao nhưng một loài sinh sản vào mùa xuân, loài kia sinh sản vào mùa thu. Đây là ví dụ của dạng cách li trước hợp tử nào?",
+    "topic": "Hình thành loài bằng đa bội hóa",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Hình thành loài mới bằng con đường lai xa kèm đa bội hóa có đặc điểm nào sau đây?",
     "options": [
-      "Cách li thời gian (mùa vụ)",
-      "Cách li sau hợp tử",
-      "Cách li cơ học",
-      "Cách li tập tính"
+      "Chỉ xảy ra ở vi khuẩn",
+      "Luôn cần cách li địa lí",
+      "Diễn ra rất chậm, thường gặp ở động vật",
+      "Diễn ra nhanh, thường gặp ở thực vật"
     ],
-    "correctIndex": 0,
-    "hint": "Khác nhau về thời điểm sinh sản.",
-    "explanation": "Sự lệch nhau về mùa sinh sản ngăn cản sự giao phối giữa hai loài."
+    "correctIndex": 3,
+    "hint": "Cơ thể đa bội mới thường cách li sinh sản ngay với loài gốc.",
+    "explanation": "Lai xa tạo con lai bất thụ; đa bội hóa làm tăng gấp đôi bộ NST nên các NST có cặp tương đồng, giảm phân bình thường, con lai hữu thụ và cách li sinh sản với các loài bố mẹ ngay lập tức. Con đường này thường gặp ở thực vật vì thực vật dễ sinh sản vô tính, tự thụ phấn; ở động vật hiếm gặp. Quá trình không cần cách li địa lí và diễn ra nhanh."
   },
   {
     "id": "B12_26_04",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
-    "category": "application",
+    "topic": "Hình thành loài khác khu vực địa lí",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Trong quá trình hình thành loài khác khu vực địa lí (Allopatric speciation), vai trò của trở ngại địa lí (núi cao, sông lớn, biển) là:",
+    "question": "Trong quá trình hình thành loài mới bằng con đường cách li địa lí, vai trò của cách li địa lí là:",
     "options": [
-      "Trực tiếp tạo ra các đột biến mới giống nhau",
-      "Giúp hai quần thể trao đổi gen mạnh mẽ hơn",
-      "Làm xuất hiện ngay lập tức loài mới chỉ sau 1 thế hệ",
-      "Ngăn cản các cá thể giữa hai quần thể gặp gỡ và giao phối tự do (cách li địa lí), tạo điều kiện cho sự phân hóa vốn gen diễn ra độc lập"
+      "Trực tiếp tạo ra cách li sinh sản",
+      "Làm tăng tần số hoán vị gene",
+      "Ngăn cản giao lưu gene giữa các quần thể, tạo điều kiện duy trì và củng cố sự khác biệt về vốn gene do các nhân tố tiến hóa tạo ra",
+      "Trực tiếp gây ra đột biến tạo allele mới"
     ],
-    "correctIndex": 3,
-    "hint": "Cách li địa lí chỉ ngăn cản dòng gen (di - nhập gen), không trực tiếp gây ra đột biến.",
-    "explanation": "Trở ngại địa lí giúp hai quần thể tích lũy các biến dị khác nhau dưới tác động của CLTN và phiêu bạt di truyền, dần dẫn tới cách li sinh sản."
+    "correctIndex": 2,
+    "hint": "Cách li địa lí không tạo ra biến dị, chỉ ngăn cản sự trao đổi gene.",
+    "explanation": "Cách li địa lí (sông, núi, biển) chia cắt quần thể gốc thành các quần thể nhỏ, ngăn cản sự giao lưu gene giữa chúng. Mỗi quần thể chịu tác động riêng của đột biến, chọn lọc, phiêu bạt di truyền, nên vốn gene phân hóa dần; cách li địa lí giúp duy trì và củng cố các khác biệt đó cho đến khi xuất hiện cách li sinh sản và loài mới hình thành. Cách li địa lí không trực tiếp gây đột biến hay cách li sinh sản."
   },
   {
     "id": "B12_26_05",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
-    "category": "application",
+    "topic": "Cách li thời gian (mùa vụ)",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Con đường hình thành loài nhanh nhất ở thực vật, diễn ra ngay trong một khu vực địa lí (cùng khu) mà không cần cách li địa lí kéo dài là:",
+    "question": "Hai loài cây gần nhau cùng mọc ở một khu vực nhưng nở hoa vào hai mùa khác nhau nên không thụ phấn cho nhau. Đây là ví dụ về:",
     "options": [
-      "Lai xa và đa bội hóa",
-      "Cách li tập tính",
+      "Cách li trước hợp tử (cách li mùa vụ)",
       "Cách li địa lí",
-      "Chọn lọc ổn định"
+      "Cách li sau hợp tử",
+      "Cách li sau hợp tử do con lai bất thụ"
     ],
     "correctIndex": 0,
-    "hint": "Thường gặp ở thực vật (lúa mì, cải bắp – cải củ...) nhờ cơ chế tự thụ phấn hoặc sinh sản vô tính.",
-    "explanation": "Lai xa tạo con lai bất thụ, sau đó đa bội hóa (tăng gấp đôi bộ NST) tạo thể song nhị bội hữu thụ – một loài mới ngay lập tức."
+    "hint": "Hai loài không tạo được hợp tử vì không gặp nhau để thụ phấn.",
+    "explanation": "Do thời gian nở hoa khác nhau nên hạt phấn của loài này không đến được hoa của loài kia, hợp tử không hình thành. Đó là cách li trước hợp tử (cách li thời gian hay mùa vụ). Cách li địa lí là sự ngăn cách về không gian bởi các chướng ngại địa lí. Các dạng cách li sau hợp tử xảy ra khi hợp tử đã hình thành nhưng không phát triển hoặc con lai bất thụ."
   },
   {
     "id": "B12_26_06",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
-    "category": "application",
+    "topic": "Cách li tập tính",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Quá trình hình thành các loài chim sẻ khác nhau về hình dạng mỏ trên quần đảo Galápagos từ một loài tổ tiên chung ở đất liền Nam Mỹ là ví dụ điển hình của:",
+    "question": "Ở các loài chim gần nhau, con đực của mỗi loài có kiểu hót và điệu múa tán tỉnh riêng nên con cái chỉ chấp nhận con đực cùng loài. Đây là dạng cách li nào và có vai trò gì?",
     "options": [
-      "Hình thành loài bằng con đường địa lí (kết hợp phân li thích nghi sinh thái)",
-      "Lai xa và đa bội hóa",
-      "Cách li cơ học đột ngột",
-      "Tiến hóa thoái bộ"
+      "Cách li tập tính, ngăn cản giao phối giữa các loài (cách li trước hợp tử)",
+      "Cách li sau hợp tử, làm con lai bất thụ",
+      "Cách li nơi ở, ngăn cản hợp tử phát triển",
+      "Cách li địa lí, tạo ra đột biến mới"
     ],
     "correctIndex": 0,
-    "hint": "Mỗi hòn đảo có nguồn thức ăn và điều kiện sinh thái riêng.",
-    "explanation": "Cách li địa lí giữa các đảo kết hợp CLTN theo hướng thích nghi với các loại thức ăn khác nhau tạo nên nhiều loài chim sẻ mới."
+    "hint": "Hai loài sống chung nhưng không giao phối vì tín hiệu sinh sản không phù hợp.",
+    "explanation": "Mỗi loài có tập tính sinh sản đặc trưng (tiếng hót, điệu múa, tín hiệu hóa học) nên con cái chỉ nhận ra và chấp nhận con đực cùng loài, các loài dù sống chung nơi vẫn không giao phối. Đây là cách li tập tính, thuộc cách li trước hợp tử, góp phần duy trì sự toàn vẹn của vốn gene mỗi loài. Cách li sau hợp tử là khi hợp tử đã hình thành nhưng chết hay bất thụ; cách li địa lí là sự ngăn cách về không gian và không trực tiếp tạo đột biến."
   },
   {
     "id": "B12_26_07",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Loài A (2n = 14) lai với loài B (2n = 18) tạo con lai bất thụ, sau đó gây đa bội hóa con lai thu được loài C hữu thụ. Bộ nhiễm sắc thể lưỡng bội của loài C là:",
+    "topic": "Số NST của thể song nhị bội",
+    "category": "application",
+    "difficulty": "medium",
+    "question": "Cải củ có 2n = 18 (bộ NST R), cải bắp có 2n = 18 (bộ NST B). Lai cải củ với cải bắp được cây F1 bất thụ. Gây đa bội hóa F1 thu được cây hữu thụ (thể song nhị bội). Số NST trong tế bào sinh dưỡng của cây hữu thụ này là:",
     "options": [
-      "28",
-      "32",
+      "72",
+      "27",
       "36",
-      "16"
+      "18"
     ],
-    "correctIndex": 1,
-    "hint": "Loài C mang bộ NST song nhị bội = 2n_A + 2n_B.",
-    "explanation": "Giao tử loài A (n = 7) kết hợp giao tử loài B (n = 9) tạo con lai có 16 NST đơn bội khác nguồn. Đa bội hóa lên thành 2n_C = 14 + 18 = 32."
+    "correctIndex": 2,
+    "hint": "F1 chứa n của loài này cộng n của loài kia; đa bội hóa làm gấp đôi số NST của F1.",
+    "explanation": "Giao tử của cải củ có n = 9 (R), giao tử của cải bắp có n = 9 (B), nên F1 có 9R + 9B = 18 NST nhưng không có cặp tương đồng nên bất thụ. Đa bội hóa gấp đôi bộ NST thành 18R + 18B = 36 NST (2n = 36, kí hiệu RRBB), có từng cặp tương đồng nên giảm phân bình thường và hữu thụ. Phương án 18 là số NST của F1. Phương án 27 là 3n của một loài. Phương án 72 là gấp đôi đa bội hóa hai lần."
   },
   {
     "id": "B12_26_08",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
+    "topic": "Số NST của thể song nhị bội từ hai loài khác nhau",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Dấu hiệu quyết định đánh dấu sự hình thành một loài mới hoàn chỉnh từ một quần thể gốc là:",
+    "question": "Loài A có 2n = 14, loài B có 2n = 18. Cho lai A × B được F1 bất thụ; đa bội hóa F1 tạo thể song nhị bội hữu thụ. Số NST trong tế bào sinh dưỡng của thể song nhị bội là:",
     "options": [
-      "Số lượng cá thể tăng lên gấp đôi",
-      "Sự xuất hiện cơ chế cách li sinh sản với quần thể gốc",
-      "Việc di cư sang một vùng đất mới",
-      "Sự thay đổi màu lông"
+      "25",
+      "64",
+      "16",
+      "32"
     ],
-    "correctIndex": 1,
-    "hint": "Cách li địa lí chỉ là bước khởi đầu; cách li sinh sản mới là tiêu chí kết thúc.",
-    "explanation": "Chỉ khi hai quần thể không còn giao phối tạo con hữu thụ được nữa (cách li sinh sản) thì loài mới mới thực sự hình thành."
+    "correctIndex": 3,
+    "hint": "F1 có nA + nB NST; thể song nhị bội có gấp đôi số đó.",
+    "explanation": "Giao tử của loài A có n = 7 NST, giao tử của loài B có n = 9 NST nên F1 có 7 + 9 = 16 NST (bất thụ). Đa bội hóa gấp đôi bộ NST: 16 × 2 = 32 NST (2nA + 2nB = 14 + 18 = 32). Phương án 16 là số NST của F1. Phương án 64 do đa bội hóa hai lần. Phương án 25 do cộng 7 + 18 hoặc nhầm lẫn giữa n và 2n."
   },
   {
     "id": "B12_26_09",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
+    "topic": "Cách li sinh sản giữa dạng tứ bội và lưỡng bội",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Vì sao hình thành loài bằng con đường lai xa và đa bội hóa rất phổ biến ở thực vật nhưng cực kỳ hiếm gặp ở động vật bậc cao?",
+    "question": "Một loài thực vật lưỡng bội có 2n = 24. Từ loài này xuất hiện dạng tứ bội 4n = 48. Khi lai cây 2n với cây 4n, F1 có số NST trong tế bào sinh dưỡng và đặc điểm sinh sản là:",
     "options": [
-      "Vì ở động vật bậc cao, đa bội hóa thường gây rối loạn cơ chế xác định giới tính và bất thường phát triển phôi dẫn đến chết",
-      "Vì động vật không thể giao phối",
-      "Vì thực vật có tốc độ di chuyển nhanh hơn",
-      "Vì động vật không có nhiễm sắc thể"
+      "36 NST, bất thụ, chứng tỏ hai dạng đã cách li sinh sản (là hai loài khác nhau)",
+      "72 NST, hữu thụ",
+      "24 NST, hữu thụ",
+      "48 NST, bất thụ"
     ],
     "correctIndex": 0,
-    "hint": "Cơ chế giới tính XX/XY rất nhạy cảm với sự thay đổi số lượng NST.",
-    "explanation": "Động vật bậc cao phụ thuộc chặt chẽ vào cân bằng giới tính NST và hệ thần kinh phức tạp nên khó sống sót khi đa bội hóa."
+    "hint": "Cây 2n cho giao tử n; cây 4n cho giao tử 2n; F1 là thể tam bội.",
+    "explanation": "Cây 2n = 24 cho giao tử n = 12; cây 4n = 48 cho giao tử 2n = 24; F1 có 12 + 24 = 36 NST (thể tam bội, 3n) nên bất thụ do số NST lẻ không thể phân li đều ở giảm phân. Vì con lai bất thụ nên dạng tứ bội và lưỡng bội cách li sinh sản với nhau, được coi là hai loài khác nhau. Phương án 72 là tổng 24 + 48 (cộng thẳng). Các phương án khác sai số NST hoặc kết luận về khả năng sinh sản."
   },
   {
     "id": "B12_26_10",
     "week": 26,
     "semester": 2,
     "stage": 3,
-    "topic": "Loài & hình thành loài mới",
-    "category": "exam",
+    "topic": "Phân loại các dạng cách li",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Hai quần thể chim cùng sống trên một cánh đồng, nhưng nhóm 1 chỉ hát giai điệu thu hút bạn tình vào sáng sớm, nhóm 2 chỉ hát giai điệu khác vào chiều tối. Đây là biểu hiện của:",
+    "question": "Cho các ví dụ: (1) ngựa lai lừa sinh con la bất thụ; (2) hai loài ruồi giao phối vào hai mùa khác nhau; (3) hai loài chim có tập tính ve vãn khác nhau nên không giao phối; (4) hai loài cây có cấu tạo hoa khác nhau, hạt phấn không đặt đúng vị trí trên côn trùng thụ phấn; (5) hợp tử tạo ra nhưng chết ở giai đoạn phôi sớm. Số ví dụ thuộc cách li trước hợp tử là:",
     "options": [
-      "Cách li tập tính (và cách li thời gian) dẫn đến hình thành loài cùng khu vực",
-      "Di – nhập gen",
-      "Cách li sau hợp tử",
-      "Cách li địa lí"
+      "2",
+      "3",
+      "4",
+      "1"
     ],
-    "correctIndex": 0,
-    "hint": "Tiếng hót giao phối khác nhau ngăn cản sự bắt cặp.",
-    "explanation": "Khác biệt về tập tính ve vãn là dạng cách li trước hợp tử phổ biến ở chim."
+    "correctIndex": 1,
+    "hint": "Cách li trước hợp tử ngăn cản sự thụ tinh; cách li sau hợp tử xảy ra khi đã có hợp tử.",
+    "explanation": "Ví dụ (2) cách li thời gian, (3) cách li tập tính, (4) cách li cơ học (cấu tạo cơ quan sinh sản) đều ngăn cản sự giao phối hay thụ phấn, tức cách li trước hợp tử. Ví dụ (1) con lai bất thụ và (5) hợp tử chết ở giai đoạn phôi là cách li sau hợp tử. Vậy có 3 ví dụ thuộc cách li trước hợp tử."
   },
   {
     "id": "B12_27_01",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Nhân tố tiến hóa có hướng",
     "category": "exam",
     "difficulty": "easy",
-    "question": "Một quần thể có tần số alen A = 0,6 và a = 0,4. Nếu quần thể đạt trạng thái cân bằng Hardy - Weinberg, tỉ lệ kiểu gen dị hợp Aa là:",
+    "question": "Nhân tố tiến hóa nào làm thay đổi tần số allele và thành phần kiểu gene của quần thể theo một hướng xác định?",
     "options": [
-      "0,36",
-      "0,24",
-      "0,48",
-      "0,16"
+      "Phiêu bạt di truyền",
+      "Chọn lọc tự nhiên",
+      "Di - nhập gene",
+      "Đột biến"
     ],
-    "correctIndex": 2,
-    "hint": "Áp dụng công thức p² + 2pq + q² = 1 với 2pq là tỉ lệ Aa.",
-    "explanation": "Tỉ lệ Aa = 2 × 0,6 × 0,4 = 0,48."
+    "correctIndex": 1,
+    "hint": "Nhân tố này giữ lại các kiểu gene thích nghi với môi trường.",
+    "explanation": "Chọn lọc tự nhiên phân hóa khả năng sống sót và sinh sản của các kiểu gene, làm tăng tần số allele thích nghi và giảm tần số allele kém thích nghi theo hướng xác định (định hướng tiến hóa). Đột biến, phiêu bạt di truyền và di - nhập gene làm thay đổi tần số allele một cách vô hướng, không có hướng xác định."
   },
   {
     "id": "B12_27_02",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Hóa thạch là bằng chứng tiến hóa",
     "category": "exam",
     "difficulty": "easy",
-    "question": "Cơ quan nào sau đây là ví dụ về cơ quan tương đồng (cùng nguồn gốc phôi sinh, thực hiện chức năng khác nhau)?",
+    "question": "Bằng chứng trực tiếp cho thấy lịch sử phát triển của sinh giới và mối quan hệ giữa các nhóm sinh vật trong quá khứ là:",
     "options": [
-      "Mang cá và mang tôm",
-      "Gai cây xương rồng và gai cây hoa hồng",
-      "Cánh chim và cánh bướm",
-      "Tay người và cánh dơi"
+      "Cơ quan tương tự",
+      "Cơ quan thoái hóa",
+      "Hóa thạch",
+      "Sự giống nhau về mã di truyền"
     ],
-    "correctIndex": 3,
-    "hint": "Phân biệt cơ quan tương đồng (tiến hóa phân li) và cơ quan tương tự (tiến hóa hội tụ).",
-    "explanation": "Chi trước của người và cánh dơi có cấu tạo xương tương đồng vì cùng bắt nguồn từ tổ tiên động vật có xương sống bốn chân."
+    "correctIndex": 2,
+    "hint": "Đây là di tích của sinh vật sống trong các thời đại địa chất trước.",
+    "explanation": "Hóa thạch là di tích của sinh vật sống trong các thời đại địa chất xa xưa được bảo quản trong lớp đất đá; nó là bằng chứng trực tiếp cho biết lịch sử phát sinh, biến đổi của sinh giới và mối quan hệ của các loài. Cơ quan thoái hóa, cơ quan tương tự và mã di truyền chung là các bằng chứng gián tiếp, suy luận từ cấu tạo, chức năng hoặc phân tử của sinh vật hiện tại."
   },
   {
     "id": "B12_27_03",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Thể truyền trong công nghệ gene",
     "category": "exam",
-    "difficulty": "medium",
-    "question": "Nhân tố tiến hóa nào làm thay đổi tần số alen một cách đột ngột, vô hướng và thường làm nghèo vốn gen của quần thể có kích thước nhỏ?",
+    "difficulty": "easy",
+    "question": "Thể truyền thường dùng để chuyển gene vào tế bào vi khuẩn trong công nghệ gene là:",
     "options": [
-      "Phiêu bạt di truyền (các yếu tố ngẫu nhiên)",
-      "Giao phối ngẫu nhiên",
-      "Chọn lọc tự nhiên",
-      "Đột biến"
+      "Ribosome",
+      "Plasmid",
+      "Ti thể",
+      "Nhiễm sắc thể của người"
     ],
-    "correctIndex": 0,
-    "hint": "Ví dụ hiệu ứng thắt cổ chai hoặc hiệu ứng kẻ sáng lập.",
-    "explanation": "Phiêu bạt di truyền có thể loại bỏ ngẫu nhiên cả những alen có lợi, làm giảm đa dạng di truyền."
+    "correctIndex": 1,
+    "hint": "Đây là phân tử DNA vòng nhỏ, có khả năng tự nhân đôi độc lập với NST của vi khuẩn.",
+    "explanation": "Plasmid là DNA vòng nhỏ, tồn tại trong tế bào chất của vi khuẩn, có khả năng tự nhân đôi độc lập với NST nên được dùng làm thể truyền để mang gene cần chuyển vào tế bào nhận. Ngoài plasmid còn dùng virus (thể thực khuẩn) làm thể truyền. Ribosome, ti thể, NST của người không có chức năng này."
   },
   {
     "id": "B12_27_04",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Hardy-Weinberg từ tỉ lệ kiểu hình",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Nếu một quần thể tự thụ phấn bắt buộc có thành phần kiểu gen ban đầu là 100% Aa, sau 3 thế hệ tự thụ phấn (F₃), tỉ lệ kiểu gen dị hợp Aa còn lại là:",
+    "question": "Một quần thể ngẫu phối cân bằng di truyền, có 75% cá thể mang kiểu hình trội (A trội hoàn toàn so với a). Tỉ lệ kiểu gene Aa là:",
     "options": [
-      "50% (1/2)",
-      "12,5% (1/8)",
-      "6,25% (1/16)",
-      "25% (1/4)"
+      "50%",
+      "37,5%",
+      "25%",
+      "75%"
     ],
-    "correctIndex": 1,
-    "hint": "Tỉ lệ Aa sau n thế hệ tự thụ phấn = (1/2)ⁿ.",
-    "explanation": "Ở F₃ (n = 3): tỉ lệ Aa = (1/2)³ = 1/8 = 12,5%."
+    "correctIndex": 0,
+    "hint": "Kiểu hình lặn = 25% = q²; tính q rồi 2pq.",
+    "explanation": "Kiểu hình lặn aa = 100% − 75% = 25% = q² ⇒ q = 0,5, p = 0,5. Tỉ lệ Aa = 2pq = 2 × 0,5 × 0,5 = 0,5 = 50%. Phương án 25% là tỉ lệ aa (hoặc AA). Phương án 37,5% là kết quả sai khi lấy 75% của 50%. Phương án 75% là tỉ lệ kiểu hình trội gồm cả AA và Aa. Kiểm tra: AA = p² = 0,25, Aa = 0,5, aa = 0,25, tổng bằng 1 nên quần thể thỏa p² + 2pq + q² = 1."
   },
   {
     "id": "B12_27_05",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Tự thụ phấn một thế hệ",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Trong kĩ thuật di truyền (công nghệ gene), để nối đoạn ADN chứa gene cần chuyển vào thể truyền (plasmid) đã cắt mở vòng, người ta sử dụng enzim nào?",
+    "question": "Quần thể có thành phần kiểu gene 0,2 AA : 0,4 Aa : 0,4 aa tự thụ phấn một thế hệ. Tỉ lệ kiểu gene aa ở F1 là:",
     "options": [
-      "Enzim cắt giới hạn (Restrictase)",
-      "Amilase",
-      "ADN ligase",
-      "ARN polymerase"
+      "0,6",
+      "0,3",
+      "0,5",
+      "0,4"
     ],
     "correctIndex": 2,
-    "hint": "Cắt dùng Restrictase, nối dùng Ligase.",
-    "explanation": "Enzim ADN ligase xúc tác hình thành liên kết cộng hóa trị nối hai đoạn ADN thành ADN tái tổ hợp."
+    "hint": "Aa tự thụ cho 1/4 AA : 1/2 Aa : 1/4 aa.",
+    "explanation": "Ở F1: aa = 0,4 (từ aa tự thụ) + 0,4 × 1/4 (từ Aa tự thụ) = 0,4 + 0,1 = 0,5. Các kiểu gene còn lại: AA = 0,2 + 0,1 = 0,3; Aa = 0,4 × 1/2 = 0,2. Kiểm tra: 0,3 + 0,2 + 0,5 = 1. Phương án 0,4 là tỉ lệ aa ban đầu. Phương án 0,6 và 0,3 là kết quả của việc cộng sai phần Aa tự thụ."
   },
   {
     "id": "B12_27_06",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Tần số allele từ số cá thể",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Bằng chứng tiến hóa nào phản ánh trực tiếp nhất lịch sử phát sinh và phát triển của sinh giới qua các đại địa chất?",
+    "question": "Một quần thể có 100 cá thể AA, 200 cá thể Aa và 200 cá thể aa. Tần số allele A là:",
     "options": [
-      "Bằng chứng phôi sinh học",
-      "Bằng chứng giải phẫu so sánh",
-      "Hóa thạch",
-      "Bằng chứng tế bào học"
+      "0,4",
+      "0,6",
+      "0,3",
+      "0,5"
     ],
-    "correctIndex": 2,
-    "hint": "Di tích sinh vật để lại trong các lớp đất đá.",
-    "explanation": "Hóa thạch là bằng chứng trực tiếp giúp xác định tuổi và thứ tự xuất hiện của các loài cổ sinh."
+    "correctIndex": 0,
+    "hint": "Số allele A = 2 × 100 + 200; tổng allele = 2 × 500.",
+    "explanation": "Số allele A = 2 × 100 + 200 = 400. Tổng số allele = 2 × 500 = 1000. Tần số A = 400/1000 = 0,4, suy ra a = 0,6. Phương án 0,6 là tần số a. Phương án 0,5 là tính nhầm bằng trung bình cộng của tần số AA và aa. Phương án 0,3 không ứng với phép tính nào. Kiến thức nền: mỗi cá thể lưỡng bội mang 2 allele của gene nên phải tính tần số allele trên tổng số allele (2 × số cá thể), không phải trên số cá thể; cá thể dị hợp Aa chỉ đóng góp 1 allele A."
   },
   {
     "id": "B12_27_07",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Di - nhập gene làm thay đổi tần số allele",
     "category": "exam",
-    "difficulty": "hard",
-    "question": "Trong y học tư vấn di truyền, một bệnh di truyền do alen lặn trên NST thường quy định. Bố và mẹ đều bình thường nhưng sinh con đầu lòng bị bệnh. Xác suất để đứa con thứ hai của họ là con trai KHÔNG bị bệnh là:",
+    "difficulty": "medium",
+    "question": "Quần thể 1 có 1000 cá thể, tần số allele a là 0,1. Có 200 cá thể từ quần thể 2 (tần số allele a là 0,4) nhập cư vào quần thể 1. Tần số allele a của quần thể 1 sau nhập cư là:",
     "options": [
-      "3/8 (37,5%)",
-      "3/4 (75%)",
-      "1/8 (12,5%)",
-      "1/4 (25%)"
+      "0,2",
+      "0,15",
+      "0,12",
+      "0,25"
     ],
-    "correctIndex": 0,
-    "hint": "Bố mẹ đều Aa × Aa → tỉ lệ không bị bệnh là 3/4; xác suất sinh con trai là 1/2.",
-    "explanation": "Xác suất = (1/2) × (3/4) = 3/8 = 37,5%."
+    "correctIndex": 1,
+    "hint": "Tần số mới = (1000 × 0,1 + 200 × 0,4)/1200.",
+    "explanation": "Số cá thể tính theo allele a (hệ số 2 giống nhau nên triệt tiêu): ở quần thể 1: 1000 × 0,1 = 100; ở nhóm nhập cư: 200 × 0,4 = 80. Tổng = 180 trên 1200 cá thể, tần số a = 180/1200 = 0,15. Phương án 0,25 là trung bình đơn giản (0,1 + 0,4)/2. Phương án 0,2 và 0,12 là sai trọng số do bỏ qua kích thước nhóm."
   },
   {
     "id": "B12_27_08",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Xác suất sinh con bệnh trong quần thể cân bằng",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Trong số các nhân tố tiến hóa: (1) Đột biến, (2) Di - nhập gene, (3) Chọn lọc tự nhiên, (4) Giao phối không ngẫu nhiên, (5) Phiêu bạt di truyền. Những nhân tố nào có thể làm giàu vốn gen (tăng đa dạng di truyền) của quần thể?",
+    "question": "Ở người, bệnh do allele lặn nằm trên NST thường. Một quần thể người cân bằng di truyền có 16% người bị bệnh. Một cặp vợ chồng bình thường được chọn ngẫu nhiên trong quần thể này. Xác suất họ sinh con bị bệnh là:",
     "options": [
-      "(3) và (5)",
-      "(3) và (4)",
-      "(1) Đột biến và (2) Di - nhập gene (nhập cư)",
-      "(4) và (5)"
+      "1/16",
+      "16/49",
+      "1/6",
+      "4/49"
     ],
-    "correctIndex": 2,
-    "hint": "Các nhân tố đưa alen mới vào quần thể.",
-    "explanation": "Đột biến tạo alen mới và nhập cư mang thêm alen mới từ quần thể khác vào."
+    "correctIndex": 3,
+    "hint": "q² = 0,16 nên q = 0,4; xác suất một người bình thường là Aa = 2pq/(p² + 2pq).",
+    "explanation": "q = 0,4, p = 0,6. Người bình thường chiếm p² + 2pq = 0,36 + 0,48 = 0,84; xác suất một người bình thường là Aa = 0,48/0,84 = 4/7. Con bị bệnh khi cả hai Aa (4/7 × 4/7 = 16/49) và con aa (1/4): 16/49 × 1/4 = 4/49. Phương án 16/49 quên nhân 1/4. Phương án 1/6 và 1/16 không ứng với phép tính theo số liệu của đề."
   },
   {
     "id": "B12_27_09",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Gene trên NST X trong quần thể cân bằng",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Ưu thế lai (F₁ có sức sống và năng suất vượt trội bố mẹ thuần chủng) thường giảm dần ở các thế hệ sau (F₂, F₃...) nếu cho tự thụ phấn hoặc giao phối gần vì:",
+    "question": "Một gene có hai allele nằm trên NST X (không có allele trên Y); allele lặn gây bệnh. Quần thể cân bằng di truyền có 10% nam bị bệnh. Tỉ lệ nữ mang gene bệnh nhưng không bị bệnh (dị hợp) trong tổng số nữ là:",
     "options": [
-      "Môi trường sống thay đổi đột ngột",
-      "Số lượng nhiễm sắc thể giảm một nửa mỗi thế hệ",
-      "Các đột biến có lợi bị mất hết",
-      "Tỉ lệ kiểu gen dị hợp tử giảm dần và tỉ lệ đồng hợp tử (kể cả đồng hợp lặn có hại) tăng lên"
+      "9%",
+      "1%",
+      "18%",
+      "20%"
     ],
-    "correctIndex": 3,
-    "hint": "Ưu thế lai cao nhất ở F₁ có nhiều cặp gen dị hợp.",
-    "explanation": "Do vậy không dùng con lai F₁ làm giống cho thế hệ sau mà chỉ dùng vào mục đích thương phẩm."
+    "correctIndex": 2,
+    "hint": "Ở nam, tỉ lệ bệnh bằng q; ở nữ dị hợp = 2pq.",
+    "explanation": "Nam có một NST X nên tỉ lệ nam bệnh = q = 0,1, p = 0,9. Trong giới nữ cân bằng: XAXA = p² = 0,81; XAXa = 2pq = 2 × 0,9 × 0,1 = 0,18; XaXa = q² = 0,01. Vậy tỉ lệ nữ dị hợp = 18%. Phương án 1% là tỉ lệ nữ bị bệnh. Phương án 9% = pq (quên nhân 2). Phương án 20% là 2q, không đúng."
   },
   {
     "id": "B12_27_10",
     "week": 27,
     "semester": 2,
     "stage": 3,
-    "topic": "Ôn tập Chặng 3",
+    "topic": "Tỉ lệ cá thể aa sau chọn lọc ở phôi",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Bằng chứng sinh học phân tử cho thấy mọi loài sinh vật trên Trái Đất đều dùng chung một bộ mã di truyền (trừ một vài ngoại lệ nhỏ) và cùng cấu tạo từ 20 loại axit amin. Điều này chứng minh:",
+    "question": "Quần thể ngẫu phối có thành phần 0,64 AA : 0,32 Aa : 0,04 aa. Giả sử toàn bộ cá thể aa chết ở giai đoạn phôi, các cá thể còn lại giao phối ngẫu nhiên. Tỉ lệ kiểu gene aa ở đời con (tại thời điểm thụ tinh) là:",
     "options": [
-      "Mã di truyền thay đổi ngẫu nhiên hàng ngày",
-      "Mỗi loài có nguồn gốc riêng biệt độc lập",
-      "Mọi loài sinh vật đều bắt nguồn từ một tổ tiên chung",
-      "Các loài sinh vật không có quan hệ họ hàng"
+      "1/36",
+      "1/25",
+      "1/9",
+      "1/16"
     ],
-    "correctIndex": 2,
-    "hint": "Tính thống nhất của sinh giới ở cấp độ phân tử.",
-    "explanation": "Sự thống nhất về ADN, ARN, protein và mã di truyền là bằng chứng mạnh mẽ nhất về nguồn gốc chung của sinh giới."
+    "correctIndex": 0,
+    "hint": "Nhóm sinh sản gồm AA (0,64) và Aa (0,32); tần số a = 0,16/0,96.",
+    "explanation": "Nhóm sinh sản có tổng 0,96, trong đó Aa = 0,32/0,96 = 1/3. Tần số allele a = (1/2) × 1/3 = 1/6. Giao phối ngẫu nhiên cho aa = (1/6)² = 1/36 ≈ 2,78%. Phương án 1/25 và 1/16 là tỉ lệ khi q = 1/5 hoặc 1/4. Phương án 1/9 ứng với q = 1/3 (quần thể 0,25 AA : 0,5 Aa : 0,25 aa). Kết quả cho thấy CLTN loại bỏ allele lặn gây hại rất chậm."
   },
   {
     "id": "B12_28_01",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
+    "topic": "Phân loại nhân tố sinh thái",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Nhóm nhân tố sinh thái nào sau đây thuộc nhóm nhân tố VÔ SINH?",
+    "question": "Nhân tố sinh thái nào sau đây thuộc nhóm nhân tố hữu sinh?",
     "options": [
-      "Vi khuẩn, nấm, thực vật, động vật",
-      "Mối quan hệ cạnh tranh giữa các cá thể",
-      "Ánh sáng, nhiệt độ, độ ẩm, pH đất, gió",
-      "Tác động săn bắt của con người"
+      "Ánh sáng",
+      "Mối quan hệ giữa các sinh vật (cạnh tranh, kí sinh, ăn thịt)",
+      "Nhiệt độ",
+      "Độ ẩm không khí"
     ],
-    "correctIndex": 2,
-    "hint": "Các yếu tố vật lý, hóa học của môi trường không sống.",
-    "explanation": "Nhân tố vô sinh gồm các thành phần khí hậu, thổ nhưỡng, địa hình, nước."
+    "correctIndex": 1,
+    "hint": "Nhân tố hữu sinh là tác động của thế giới sinh vật lên sinh vật khác.",
+    "explanation": "Nhân tố sinh thái chia thành nhân tố vô sinh (nhiệt độ, ánh sáng, độ ẩm, pH, chất khoáng...) và nhân tố hữu sinh (các mối quan hệ giữa sinh vật với sinh vật, bao gồm tác động của con người). Cạnh tranh, kí sinh, ăn thịt là tác động của sinh vật này lên sinh vật khác nên thuộc nhân tố hữu sinh. Nhiệt độ, ánh sáng, độ ẩm là nhân tố vô sinh."
   },
   {
     "id": "B12_28_02",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
+    "topic": "Giới hạn sinh thái",
     "category": "theory",
     "difficulty": "easy",
-    "question": "'Giới hạn sinh thái' của một loài đối với một nhân tố sinh thái (như nhiệt độ) là:",
+    "question": "Giới hạn sinh thái là:",
     "options": [
-      "Tất cả các loài động vật sống trong cùng một khu rừng",
-      "Khoảng giá trị xác định của nhân tố sinh thái mà trong khoảng đó sinh vật có thể tồn tại và phát triển ổn định",
-      "Điểm nhiệt độ cao nhất làm sinh vật chết ngay lập tức",
-      "Khu vực địa lí nơi loài đó di cư qua"
+      "Nơi ở của sinh vật",
+      "Khoảng giá trị xác định của một nhân tố sinh thái mà trong khoảng đó sinh vật có thể tồn tại và phát triển",
+      "Số lượng cá thể tối đa của một quần thể",
+      "Tập hợp tất cả các nhân tố sinh thái của môi trường"
     ],
     "correctIndex": 1,
-    "hint": "Gồm khoảng thuận lợi (nằm ở giữa) và các khoảng chống chịu ở hai đầu.",
-    "explanation": "Ngoài giới hạn sinh thái (dưới điểm gây chết dưới hoặc trên điểm gây chết trên), sinh vật sẽ chết."
+    "hint": "Giới hạn gồm điểm giới hạn dưới, điểm giới hạn trên và điểm cực thuận.",
+    "explanation": "Giới hạn sinh thái là khoảng giá trị xác định của một nhân tố sinh thái mà sinh vật tồn tại và phát triển ổn định theo thời gian; nằm giữa giới hạn dưới và giới hạn trên, trong đó có điểm cực thuận (sinh vật sống tốt nhất) và các khoảng chống chịu ở hai phía. Nơi ở là địa điểm cư trú, còn tổng hợp các nhân tố sinh thái mà loài cần là ổ sinh thái; sức chứa của môi trường liên quan đến số lượng cá thể tối đa."
   },
   {
     "id": "B12_28_03",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
-    "category": "application",
-    "difficulty": "medium",
-    "question": "Cá rô phi Việt Nam có giới hạn nhiệt độ từ 5,6°C đến 42°C, phát triển thuận lợi nhất từ 20°C đến 35°C. Khi nhiệt độ nước xuống 4°C, điều gì xảy ra?",
+    "topic": "Ổ sinh thái và nơi ở",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Ổ sinh thái của một loài là:",
     "options": [
-      "Cá rô phi không bị ảnh hưởng",
-      "Cá rô phi chuyển sang đẻ nhiều trứng hơn",
-      "Cá rô phi sẽ chết vì nhiệt độ nằm ngoài giới hạn dưới (5,6°C)",
-      "Cá rô phi sinh trưởng nhanh nhất"
+      "Nơi cư trú của loài",
+      "Nơi loài kiếm ăn trong quần xã",
+      "Không gian sinh thái mà ở đó tất cả các nhân tố sinh thái nằm trong giới hạn sinh thái cho phép loài tồn tại và phát triển",
+      "Số lượng cá thể của loài trong quần xã"
     ],
     "correctIndex": 2,
-    "hint": "4°C < 5,6°C (điểm gây chết dưới).",
-    "explanation": "Nhiệt độ xuống dưới điểm gây chết dưới làm rối loạn trao đổi chất và gây chết cá."
+    "hint": "Ổ sinh thái bao gồm cả nơi ở lẫn cách sống (nguồn thức ăn, thời gian hoạt động...).",
+    "explanation": "Ổ sinh thái của loài là không gian sinh thái (hình học nhiều chiều) mà ở đó tất cả các nhân tố sinh thái của môi trường nằm trong giới hạn sinh thái cho phép loài tồn tại và phát triển lâu dài. Nó mô tả cách sống của loài (thức ăn, thời gian hoạt động, vị trí trong không gian). Nơi ở chỉ là địa điểm cư trú (một yếu tố của ổ sinh thái), nên 'nơi cư trú' là khái niệm khác."
   },
   {
     "id": "B12_28_04",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
+    "topic": "So sánh giới hạn nhiệt độ của hai loài cá",
     "category": "application",
     "difficulty": "medium",
-    "question": "Sự khác nhau giữa 'Nơi ở' (Habitat) và 'Ổ sinh thái' (Ecological niche) là:",
+    "question": "Cá rô phi sống được trong khoảng nhiệt độ từ 5,6°C đến 42°C; cá chép sống được trong khoảng từ 2°C đến 44°C. Khoảng giới hạn nhiệt độ của cá chép rộng hơn cá rô phi bao nhiêu độ?",
     "options": [
-      "Nơi ở chỉ địa điểm cư trú của loài; còn ổ sinh thái là 'không gian sinh thái' bao gồm tất cả các giới hạn sinh thái và vai trò dinh dưỡng của loài đó",
-      "Hai khái niệm hoàn toàn giống nhau",
-      "Nơi ở rộng hơn và bao gồm cả chuỗi thức ăn",
-      "Ổ sinh thái chỉ có ở thực vật"
+      "3,6°C",
+      "36,4°C",
+      "5,6°C",
+      "2°C"
     ],
-    "correctIndex": 0,
-    "hint": "Ví dụ: nhiều loài chim cùng sống trên một tán cây (cùng nơi ở) nhưng ăn các loại thức ăn khác nhau ở tầng tán khác nhau (khác ổ sinh thái).",
-    "explanation": "Phân hóa ổ sinh thái giúp các loài giảm cạnh tranh và cùng tồn tại ổn định."
+    "correctIndex": 2,
+    "hint": "Tính độ rộng của từng khoảng (giới hạn trên − giới hạn dưới) rồi lấy hiệu.",
+    "explanation": "Độ rộng giới hạn nhiệt độ của cá rô phi = 42 − 5,6 = 36,4°C; của cá chép = 44 − 2 = 42°C. Chênh lệch = 42 − 36,4 = 5,6°C. Phương án 36,4°C là độ rộng của cá rô phi, 2°C và 3,6°C là các hiệu của từng giới hạn riêng lẻ (không phải độ rộng khoảng). Loài có giới hạn sinh thái rộng thường phân bố rộng hơn."
   },
   {
     "id": "B12_28_05",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
-    "category": "application",
+    "topic": "Giới hạn sinh thái và vùng phân bố",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Theo quy tắc nhiệt độ (quy tắc Bergmann), các loài động vật đẳng nhiệt (thú, chim) sống ở vùng ôn đới/hàn đới lạnh giá thường có kích thước cơ thể như thế nào so với loài họ hàng ở vùng nhiệt đới?",
+    "question": "Loài sinh vật có giới hạn sinh thái rộng đối với nhiều nhân tố sinh thái thường có đặc điểm nào?",
     "options": [
-      "Nhỏ hơn rất nhiều",
-      "Bằng nhau tuyệt đối",
-      "Lớn hơn (tỉ lệ S/V nhỏ giúp giảm tỏa nhiệt)",
-      "Không có lông mao hay lớp mỡ"
+      "Có vùng phân bố rộng",
+      "Chỉ sống ở một môi trường nhất định",
+      "Có vùng phân bố hẹp",
+      "Không bị ảnh hưởng bởi nhân tố sinh thái"
     ],
-    "correctIndex": 2,
-    "hint": "Cơ thể lớn có diện tích bề mặt trên đơn vị thể tích nhỏ giúp giữ nhiệt tốt hơn.",
-    "explanation": "Ví dụ gấu Bắc Cực có kích thước lớn hơn nhiều so với gấu ngựa hay gấu chó ở vùng nhiệt đới."
+    "correctIndex": 0,
+    "hint": "Loài chịu đựng được nhiều điều kiện thì có thể sống ở nhiều nơi.",
+    "explanation": "Một loài có giới hạn sinh thái rộng đối với nhiều nhân tố thì chịu đựng được nhiều điều kiện môi trường khác nhau, nên có vùng phân bố rộng (như cá chép, cây lau sậy). Ngược lại loài có giới hạn sinh thái hẹp chỉ sống ở các môi trường đặc biệt, phân bố hẹp. Không có loài nào hoàn toàn không bị ảnh hưởng bởi các nhân tố sinh thái; chúng chỉ chịu đựng được trong giới hạn nhất định."
   },
   {
     "id": "B12_28_06",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
-    "category": "application",
+    "topic": "Thích nghi với ánh sáng ở thực vật",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Nhịp sinh học (chu kì ngày đêm, chu kì mùa như rụng lá mùa đông, ngủ đông, di cư) ở sinh vật được hình thành chủ yếu do sự biến đổi có chu kì của:",
+    "question": "Đặc điểm nào sau đây thường gặp ở cây ưa bóng (sống dưới tán rừng)?",
     "options": [
-      "Các nhân tố vô sinh của môi trường (ánh sáng, nhiệt độ)",
-      "Nguồn thức ăn nhân tạo",
-      "Sự tác động ngẫu nhiên",
-      "Mật độ kẻ thù"
+      "Lá có lớp cutin dày, tầng lông bao phủ",
+      "Thân cao thẳng, nhiều cành ở gần gốc",
+      "Phiến lá dày, hẹp, màu xanh nhạt, mô giậu phát triển mạnh",
+      "Phiến lá mỏng, rộng, màu xanh sẫm, mô giậu kém phát triển"
     ],
-    "correctIndex": 0,
-    "hint": "Thích nghi với sự luân phiên ngày – đêm và bốn mùa.",
-    "explanation": "Nhịp sinh học giúp sinh vật chủ động thích nghi với thay đổi có quy luật của môi trường."
+    "correctIndex": 3,
+    "hint": "Cây ưa bóng cần thu nhận tối đa lượng ánh sáng yếu dưới tán.",
+    "explanation": "Cây ưa bóng sống dưới tán rừng, ánh sáng yếu nên lá có phiến mỏng, rộng, màu xanh sẫm (nhiều diệp lục), mô giậu kém phát triển để thu được nhiều ánh sáng tán xạ. Cây ưa sáng có lá dày, hẹp, màu xanh nhạt, mô giậu phát triển, lớp cutin dày để chống mất nước dưới ánh sáng mạnh. Hai phương án còn lại mô tả cây ưa sáng hoặc cây ở môi trường khô nóng."
   },
   {
     "id": "B12_28_07",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Khi hai loài có ổ sinh thái trùng nhau hoàn toàn cùng sống trong một sinh cảnh có nguồn sống giới hạn, kết cục tất yếu theo nguyên lý loại trừ cạnh tranh (Gause) là:",
+    "topic": "Quy tắc Allen",
+    "category": "theory",
+    "difficulty": "medium",
+    "question": "Theo quy tắc Allen, so với các động vật hằng nhiệt cùng loài hoặc loài gần nhau ở vùng nóng, những loài sống ở vùng ôn đới lạnh có:",
     "options": [
-      "Cạnh tranh gay gắt dẫn đến một loài bị loại trừ hoặc hai loài phải phân li ổ sinh thái để giảm trùng lặp",
-      "Không có sự tương tác nào",
-      "Cả hai loài cùng tăng số lượng vô hạn",
-      "Hai loài hợp tác giao phối tạo thành một loài duy nhất"
+      "Tai, đuôi, chi lớn hơn để dự trữ mỡ",
+      "Kích thước các phần phụ không thay đổi",
+      "Tai, đuôi, chi lớn hơn để tăng tỏa nhiệt",
+      "Tai, đuôi, chi và các phần thò ra ngoài cơ thể nhỏ hơn để giảm mất nhiệt"
     ],
-    "correctIndex": 0,
-    "hint": "Ổ sinh thái trùng nhau càng nhiều thì cạnh tranh càng khốc liệt.",
-    "explanation": "Phân li ổ sinh thái là kết quả của chọn lọc tự nhiên nhằm giảm cạnh tranh."
+    "correctIndex": 3,
+    "hint": "Tỉ lệ diện tích bề mặt/thể tích giảm sẽ làm giảm sự mất nhiệt.",
+    "explanation": "Quy tắc Allen: động vật hằng nhiệt sống ở vùng lạnh có tai, đuôi, chi... nhỏ hơn so với loài tương tự ở vùng nóng, nhằm giảm diện tích tỏa nhiệt và giữ nhiệt (ví dụ cáo Bắc cực tai nhỏ hơn cáo sa mạc). Quy tắc Bergmann bổ sung: động vật hằng nhiệt ở vùng lạnh có kích thước cơ thể lớn hơn. Các phương án khác đảo ngược quy tắc hoặc đưa ra cơ chế không phù hợp."
   },
   {
     "id": "B12_28_08",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
+    "topic": "Phân li ổ sinh thái",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Loài sinh vật nào thường có vùng phân bố địa lí RỘNG nhất?",
+    "question": "Trên cùng một cây, nhiều loài chim ăn sâu cùng sinh sống nhưng mỗi loài kiếm ăn ở tầng tán và vị trí khác nhau. Sự phân hóa này có ý nghĩa gì?",
     "options": [
-      "Loài hẹp nhiệt, chỉ ăn một loại thức ăn duy nhất",
-      "Loài có giới hạn sinh thái rất hẹp",
-      "Loài rộng nhiệt, rộng ẩm, có giới hạn sinh thái rộng đối với nhiều nhân tố",
-      "Loài chỉ sống ở độ sâu 5.000 m dưới đáy biển"
+      "Làm tăng cạnh tranh để chọn lọc loài mạnh nhất",
+      "Dẫn tới loại trừ hoàn toàn các loài yếu",
+      "Làm các loài chim giao phối với nhau thường xuyên hơn",
+      "Giảm sự cạnh tranh giữa các loài, cho phép nhiều loài cùng tồn tại trong một quần xã"
     ],
-    "correctIndex": 2,
-    "hint": "Giới hạn sinh thái rộng giúp thích nghi với nhiều kiểu môi trường khác nhau.",
-    "explanation": "Sinh vật rộng sinh thái có khả năng phân bố rộng rãi hơn hẳn sinh vật hẹp sinh thái."
+    "correctIndex": 3,
+    "hint": "Ổ sinh thái của các loài chồng lấp càng ít thì cạnh tranh càng giảm.",
+    "explanation": "Khi các loài có ổ sinh thái chồng lấp nhiều (cùng nguồn thức ăn, cùng vị trí) sẽ cạnh tranh gay gắt. Sự phân hóa ổ sinh thái (kiếm ăn ở tầng khác nhau, thời gian khác nhau) làm giảm cạnh tranh, giúp nhiều loài cùng tồn tại và sử dụng hiệu quả nguồn sống. Điều này khác với nguyên tắc loại trừ cạnh tranh, vốn xảy ra khi hai loài có ổ sinh thái trùng nhau hoàn toàn."
   },
   {
     "id": "B12_28_09",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
+    "topic": "Xét điều kiện tồn tại với hai nhân tố",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Trong nông nghiệp, hiểu biết về nhóm cây ưa sáng và cây ưa bóng giúp người nông dân ứng dụng hiệu quả biện pháp nào?",
+    "question": "Một loài có giới hạn sinh thái về nhiệt độ là 10 - 38°C và về độ ẩm là 60 - 90%. Cho 5 điều kiện (nhiệt độ; độ ẩm): (a) 30°C; 75%; (b) 36°C; 80%; (c) 40°C; 75%; (d) 20°C; 65%; (e) 28°C; 95%. Số điều kiện loài này không thể tồn tại là:",
     "options": [
-      "Trồng tất cả cây ưa bóng ra ngoài trời nắng gắt",
-      "Trồng xen canh hợp lí nhiều tầng (ví dụ trồng cây gừng, lá lốt ưa bóng dưới tán cây ăn quả ưa sáng)",
-      "Trồng cây lúa trong hang tối",
-      "Không cần bón phân cho cây trồng"
+      "3",
+      "4",
+      "2",
+      "1"
     ],
-    "correctIndex": 1,
-    "hint": "Tận dụng tối đa nguồn ánh sáng và diện tích đất canh tác.",
-    "explanation": "Trồng xen canh theo nhu cầu ánh sáng giúp tăng năng suất sinh học trên cùng một đơn vị diện tích."
+    "correctIndex": 2,
+    "hint": "Loài chỉ tồn tại khi tất cả các nhân tố sinh thái đồng thời nằm trong giới hạn sinh thái của nó.",
+    "explanation": "Điều kiện (a): 30°C và 75% đều trong giới hạn nên tồn tại. (b): 36°C và 80% đều trong giới hạn nên tồn tại (tuy 36°C gần giới hạn trên). (c): 40°C vượt giới hạn trên 38°C nên loài không tồn tại. (d): 20°C và 65% đều trong giới hạn nên tồn tại. (e): độ ẩm 95% vượt giới hạn trên 90% nên loài không tồn tại dù nhiệt độ 28°C thích hợp. Vậy có 2 điều kiện (c) và (e) loài không thể tồn tại."
   },
   {
     "id": "B12_28_10",
     "week": 28,
     "semester": 2,
     "stage": 4,
-    "topic": "Môi trường & nhân tố sinh thái",
-    "category": "exam",
+    "topic": "Tổng nhiệt hữu hiệu",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Theo quy luật tác động không đồng đều của nhân tố sinh thái, nếu một nhân tố sinh thái tối quan trọng (như nước ở sa mạc) ở dưới mức tối thiểu thì:",
+    "question": "Một loài sâu có ngưỡng nhiệt phát triển C = 10°C và tổng nhiệt hữu hiệu cho một chu kì phát triển là S = 200 độ-ngày. Biết thời gian phát triển n = S/(T − C) với T là nhiệt độ trung bình. Nếu nhiệt độ trung bình là 25°C, một chu kì phát triển kéo dài khoảng:",
     "options": [
-      "Sinh vật vẫn phát triển bình thường",
-      "Sinh vật sẽ tăng tốc độ sinh sản",
-      "Ánh sáng dư thừa có thể thay thế hoàn toàn cho nước",
-      "Sinh vật không thể tồn tại dù các nhân tố khác (như ánh sáng, khoáng) đều đang ở mức thuận lợi nhất"
+      "13,3 ngày",
+      "10 ngày",
+      "8 ngày",
+      "20 ngày"
     ],
-    "correctIndex": 3,
-    "hint": "Các nhân tố sinh thái tác động tổng hợp lên sinh vật, không thể thay thế hoàn toàn cho nhau.",
-    "explanation": "Nhân tố giới hạn ở mức cực đoan sẽ quyết định sự sống còn của sinh vật."
+    "correctIndex": 0,
+    "hint": "Thay S = 200, T = 25, C = 10 vào công thức n = S/(T − C).",
+    "explanation": "Thời gian một chu kì n = 200/(25 − 10) = 200/15 ≈ 13,3 ngày. Phương án 20 ngày ứng với T = 20°C (200/10). Phương án 8 ngày là 200/25 (quên trừ ngưỡng nhiệt C). Phương án 10 ngày ứng với T = 30°C. Công thức này cho thấy nhiệt độ cao hơn thì sâu phát triển nhanh hơn, và là cơ sở dự báo thời điểm bùng phát dịch sâu bệnh."
   },
   {
     "id": "B12_29_01",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
-    "category": "application",
+    "topic": "Khái niệm quần thể sinh vật",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Tập hợp sinh vật nào sau đây là một QUẦN THỂ sinh vật?",
+    "question": "Tập hợp nào sau đây là một quần thể sinh vật?",
     "options": [
-      "Tập hợp các cây gỗ, chim và thú trong một khu rừng",
-      "Các con gà nhốt trong một lồng ở chợ",
-      "Tập hợp các cá thể cá chép sống trong một hồ nước tự nhiên",
-      "Tập hợp các loài cá sống trong một ao"
+      "Các cá thể cá chép sống trong một hồ nước",
+      "Tất cả các loài chim sống trong một cánh đồng",
+      "Các cây cỏ và cây bụi trong một khu rừng",
+      "Các cá thể cá chép và cá rô phi sống trong một hồ"
     ],
-    "correctIndex": 2,
-    "hint": "Quần thể gồm các cá thể CÙNG LOÀI, cùng sống trong một không gian xác định, tại một thời điểm và có khả năng sinh sản tạo thế hệ mới.",
-    "explanation": "Cá chép trong một hồ thỏa mãn đầy đủ đặc trưng cùng loài, cùng không gian – thời gian và giao phối tạo thế hệ mới."
+    "correctIndex": 0,
+    "hint": "Quần thể gồm các cá thể cùng loài, cùng sống trong một khoảng không gian, thời gian xác định, có khả năng sinh sản.",
+    "explanation": "Quần thể sinh vật là tập hợp các cá thể cùng loài, cùng sinh sống trong một khoảng không gian xác định, vào một thời điểm xác định và có khả năng sinh sản tạo thế hệ mới. Các cá thể cá chép trong một hồ thỏa mãn. Các phương án còn lại gồm nhiều loài khác nhau nên là quần xã (hoặc một phần của quần xã)."
   },
   {
     "id": "B12_29_02",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
-    "category": "application",
+    "topic": "Các kiểu phân bố cá thể",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Kiểu phân bố cá thể phổ biến nhất trong tự nhiên của quần thể sinh vật là:",
+    "question": "Kiểu phân bố đồng đều của các cá thể trong quần thể thường xuất hiện khi:",
     "options": [
-      "Phân bố theo nhóm",
-      "Phân bố ngẫu nhiên",
-      "Phân bố theo tầng thẳng đứng",
-      "Phân bố đồng đều"
+      "Quần thể có kích thước rất nhỏ",
+      "Các cá thể không cạnh tranh và điều kiện sống đồng nhất",
+      "Điều kiện sống phân bố không đồng đều và các cá thể có xu hướng sống tụ họp",
+      "Điều kiện sống phân bố đồng đều và có sự cạnh tranh gay gắt giữa các cá thể"
     ],
-    "correctIndex": 0,
-    "hint": "Khi điều kiện sống phân bố không đều và các cá thể có tập tính tụ họp hỗ trợ nhau.",
-    "explanation": "Phân bố theo nhóm giúp các cá thể hỗ trợ nhau tìm kiếm thức ăn và chống lại kẻ thù hiệu quả."
+    "correctIndex": 3,
+    "hint": "Phân bố đồng đều giúp giảm sự cạnh tranh giữa các cá thể.",
+    "explanation": "Phân bố đồng đều xuất hiện khi điều kiện sống phân bố đồng đều trong môi trường và giữa các cá thể có sự cạnh tranh gay gắt (hoặc lãnh thổ rõ rệt), như cây thông trong rừng thông, chim hải âu làm tổ. Phân bố theo nhóm xảy ra khi điều kiện sống không đồng đều hoặc cá thể sống tụ họp. Phân bố ngẫu nhiên khi điều kiện sống đồng nhất và các cá thể không cạnh tranh."
   },
   {
     "id": "B12_29_03",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
+    "topic": "Tính mật độ quần thể",
     "category": "application",
-    "difficulty": "medium",
-    "question": "Kiểu phân bố ĐỒNG ĐỀU thường gặp trong trường hợp nào?",
+    "difficulty": "easy",
+    "question": "Một quần thể thú có 450 cá thể sống trên diện tích 3 ha. Mật độ của quần thể này là:",
     "options": [
-      "Môi trường đồng nhất và giữa các cá thể có sự cạnh tranh gay gắt về không gian sống hoặc nguồn dinh dưỡng (như chim hải âu làm tổ, cây thông trong rừng trồng)",
-      "Điều kiện sống cực kỳ khan hiếm ở một điểm",
-      "Môi trường không đồng nhất, cá thể sống thành bầy đàn",
-      "Các cá thể hoàn toàn không tương tác với nhau"
+      "150 cá thể/ha",
+      "0,0067 cá thể/ha",
+      "1350 cá thể/ha",
+      "453 cá thể/ha"
     ],
     "correctIndex": 0,
-    "hint": "Giúp giảm mức độ cạnh tranh gay gắt giữa các cá thể.",
-    "explanation": "Phân bố đồng đều tối ưu hóa khoảng cách lãnh thổ giữa các cá thể cùng loài."
+    "hint": "Mật độ = số lượng cá thể / diện tích.",
+    "explanation": "Mật độ cá thể = số cá thể/diện tích = 450/3 = 150 cá thể/ha. Phương án 1350 do nhân thay vì chia. Phương án 0,0067 do chia ngược (3/450). Phương án 453 do cộng số cá thể với diện tích. Mật độ là đặc trưng cơ bản ảnh hưởng đến mức sử dụng nguồn sống, khả năng sinh sản và tử vong của quần thể."
   },
   {
     "id": "B12_29_04",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
+    "topic": "Kích thước quần thể",
     "category": "application",
     "difficulty": "medium",
-    "question": "Tháp tuổi của một quần thể có đáy rất rộng (nhóm tuổi trước sinh sản chiếm tỉ lệ lớn hơn nhiều so với nhóm sinh sản và sau sinh sản) cho thấy quần thể đang ở trạng thái:",
+    "question": "Một quần thể có 1000 cá thể ở đầu năm. Trong năm có 150 cá thể sinh ra, 80 cá thể chết, 20 cá thể nhập cư và 40 cá thể xuất cư. Kích thước quần thể vào cuối năm là:",
     "options": [
-      "Suy thoái (giảm số lượng)",
-      "Ổn định",
-      "Đang phát triển (tăng trưởng nhanh)",
-      "Sắp tuyệt chủng"
+      "1110",
+      "1070",
+      "1050",
+      "1090"
     ],
     "correctIndex": 2,
-    "hint": "Lớp kế cận sinh sản rất đông đảo.",
-    "explanation": "Tháp tuổi đáy rộng đặc trưng cho quần thể trẻ, có xu hướng tăng nhanh kích thước."
+    "hint": "N_t = N₀ + B − D + I − E.",
+    "explanation": "Kích thước quần thể cuối năm = N₀ + B − D + I − E = 1000 + 150 − 80 + 20 − 40 = 1050 cá thể. Phương án 1070 là kết quả khi bỏ qua cả nhập cư và xuất cư (1000 + 150 − 80). Phương án 1090 do bỏ qua xuất cư (1000 + 150 − 80 + 20). Phương án 1110 do cộng xuất cư thay vì trừ (1000 + 150 − 80 + 40)."
   },
   {
     "id": "B12_29_05",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
-    "category": "application",
+    "topic": "Đường cong tăng trưởng thực tế",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Mối quan hệ HỖ TRỢ cùng loài (như các cây thông liền rễ, chó rừng săn mồi theo đàn) mang lại ý nghĩa sinh thái gì?",
+    "question": "Đường cong tăng trưởng thực tế của quần thể có dạng chữ S vì:",
     "options": [
-      "Gây ra hiện tượng ăn thịt đồng loại",
-      "Làm cạn kiệt nguồn thức ăn ngay lập tức",
-      "Làm giảm nhanh số lượng cá thể trong quần thể",
-      "Giúp quần thể khai thác tối ưu nguồn sống, chống chọi tốt hơn với điều kiện bất lợi và kẻ thù, tăng khả năng sống sót"
+      "Các cá thể không cạnh tranh nhau",
+      "Môi trường bị giới hạn về nguồn sống, không gian nên tốc độ tăng trưởng giảm dần khi tiến đến sức chứa K",
+      "Tỉ lệ tử vong luôn bằng 0",
+      "Quần thể sinh sản vô hạn trong môi trường lí tưởng"
     ],
-    "correctIndex": 3,
-    "hint": "Hiệu quả nhóm giúp nâng cao sức đề kháng của cả quần thể.",
-    "explanation": "Hỗ trợ cùng loài là cơ sở duy trì ổn định và phát triển quần thể."
+    "correctIndex": 1,
+    "hint": "Khi số lượng cá thể đến gần sức chứa của môi trường, cạnh tranh tăng mạnh.",
+    "explanation": "Trong tự nhiên, nguồn sống, không gian, kẻ thù... là các nhân tố hạn chế nên quần thể tăng trưởng nhanh ở giai đoạn đầu rồi chậm dần khi đến gần sức chứa của môi trường K, đường cong có dạng chữ S (tăng trưởng logistic). Đường cong chữ J ứng với tăng trưởng theo tiềm năng sinh học trong điều kiện môi trường không giới hạn, ít gặp trong thực tế."
   },
   {
     "id": "B12_29_06",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
-    "category": "application",
+    "topic": "Tháp tuổi của quần thể",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Khi mật độ quần thể tăng quá cao vượt quá sức chứa của môi trường, hiện tượng nào sẽ xảy ra?",
+    "question": "Tháp tuổi có đáy rộng, các nhóm tuổi sau giảm dần nhanh và đỉnh hẹp thể hiện quần thể có đặc điểm nào?",
     "options": [
-      "Mỗi cá thể đều nhận được nhiều thức ăn hơn",
-      "Không có sự thay đổi nào về tỉ lệ sinh tử",
-      "Kích thước quần thể tăng lên vô cực",
-      "Cạnh tranh cùng loài tăng mạnh, tỉ lệ tử vong tăng, tỉ lệ sinh sản giảm hoặc di cư, giúp điều chỉnh số lượng cá thể về mức cân bằng"
+      "Quần thể đang phát triển, nhóm tuổi trước sinh sản chiếm tỉ lệ lớn",
+      "Quần thể ổn định",
+      "Quần thể không có cấu trúc tuổi",
+      "Quần thể suy thoái, nhóm tuổi sau sinh sản chiếm tỉ lệ lớn"
     ],
-    "correctIndex": 3,
-    "hint": "Cơ chế tự điều chỉnh mật độ quần thể.",
-    "explanation": "Cạnh tranh cùng loài là động lực tự điều chỉnh giúp quần thể không vượt quá ngưỡng chịu đựng của môi trường."
+    "correctIndex": 0,
+    "hint": "Đáy tháp rộng nghĩa là có nhiều cá thể non.",
+    "explanation": "Tháp tuổi có đáy rộng (nhiều cá thể trước sinh sản), đỉnh hẹp thể hiện quần thể trẻ, tỉ lệ sinh cao nên đang phát triển. Tháp ổn định có đáy và thân tương đối đều, tháp suy thoái có đáy hẹp hơn thân (ít cá thể non, nhiều cá thể già). Cấu trúc tuổi giúp dự đoán xu hướng biến động số lượng cá thể."
   },
   {
     "id": "B12_29_07",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Đường cong tăng trưởng thực tế của quần thể sinh vật trong điều kiện môi trường có nguồn sống GIỚI HẠN có hình dạng nào?",
+    "topic": "Tăng trưởng theo hàm mũ",
+    "category": "application",
+    "difficulty": "medium",
+    "question": "Một quần thể ban đầu có 500 cá thể, tăng trưởng theo tiềm năng sinh học với tốc độ tăng 20% mỗi năm (môi trường không giới hạn). Sau 3 năm số cá thể của quần thể là:",
     "options": [
-      "Đường thẳng giảm dần về 0",
-      "Hình chữ S (tăng trưởng logistic, tiệm cận sức chứa K của môi trường)",
-      "Đường tròn khép kín",
-      "Hình chữ J (tăng theo hàm mũ vô hạn)"
+      "864",
+      "800",
+      "1080",
+      "1728"
     ],
-    "correctIndex": 1,
-    "hint": "Chữ J khi điều kiện không giới hạn; chữ S khi bị giới hạn bởi sức chứa K.",
-    "explanation": "Trong tự nhiên, nguồn sống luôn có hạn nên quần thể tăng trưởng theo đường cong chữ S."
+    "correctIndex": 0,
+    "hint": "N = N₀ × (1 + 0,2)ⁿ.",
+    "explanation": "N = 500 × (1,2)³ = 500 × 1,728 = 864 cá thể. Phương án 800 là kết quả khi tính tăng tuyến tính (500 + 3 × 100, mỗi năm chỉ tăng 20% của số ban đầu) thay vì cộng dồn theo lãi kép. Phương án 1080 không ứng với phép tính hàm mũ nào của đề. Phương án 1728 là (1,2)³ × 1000, dùng nhầm số ban đầu. Tăng trưởng theo hàm mũ làm đường cong có dạng chữ J."
   },
   {
     "id": "B12_29_08",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
+    "topic": "Ước lượng kích thước quần thể bằng đánh dấu - bắt lại",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Một quần thể có kích thước ban đầu N₀ = 1.000 cá thể. Trong 1 năm có 150 cá thể sinh ra, 50 cá thể chết đi, 30 cá thể nhập cư và 20 cá thể xuất cư. Kích thước quần thể sau 1 năm là:",
+    "question": "Để ước lượng kích thước quần thể cá trong hồ, người ta bắt 100 con, đánh dấu rồi thả lại. Sau một thời gian bắt lại 120 con, trong đó có 15 con có dấu. Kích thước quần thể ước lượng là:",
     "options": [
-      "1.090 cá thể",
-      "1.110 cá thể",
-      "1.200 cá thể",
-      "1.100 cá thể"
+      "1000 con",
+      "800 con",
+      "1200 con",
+      "1800 con"
     ],
     "correctIndex": 1,
-    "hint": "N₁ = N₀ + (Sinh - Tử) + (Nhập cư - Xuất cư).",
-    "explanation": "N₁ = 1000 + (150 - 50) + (30 - 20) = 1000 + 100 + 10 = 1.110 cá thể."
+    "hint": "N = (số bắt lần 1 × số bắt lần 2)/số con có dấu ở lần 2.",
+    "explanation": "Theo phương pháp đánh dấu - bắt lại: N = (100 × 120)/15 = 800 con. Cơ sở: tỉ lệ cá thể có dấu ở lần bắt thứ hai (15/120 = 1/8) bằng tỉ lệ số cá thể đã đánh dấu trên toàn quần thể (100/N) nên N = 800. Phương án 1200 do lấy số con có dấu là 10 thay vì 15 (100 × 120/10); phương án 1800 do nhân 15 × 120 thay vì chia; phương án 1000 là số tròn không dựa vào công thức và số liệu của đề."
   },
   {
     "id": "B12_29_09",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
+    "topic": "Biến động số lượng quần thể qua nhiều năm",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Để ước tính kích thước quần thể cá trong một hồ bằng phương pháp bắt – đánh dấu – thả – bắt lại: lần 1 bắt và đánh dấu 100 con rồi thả lại; lần 2 bắt ngẫu nhiên 80 con thấy có 10 con mang dấu. Kích thước ước tính của quần thể cá là:",
+    "question": "Quần thể có 200 cá thể. Mỗi năm tỉ lệ sinh là 12%, tỉ lệ tử là 8%, tỉ lệ xuất cư là 2%, tỉ lệ nhập cư là 1% (so với số cá thể đầu năm). Sau 2 năm, số cá thể của quần thể xấp xỉ là:",
     "options": [
-      "800 con",
-      "600 con",
-      "1.000 con",
-      "400 con"
+      "206",
+      "224",
+      "212",
+      "218"
     ],
-    "correctIndex": 0,
-    "hint": "N = (M × C) / R = (100 × 80) / 10.",
-    "explanation": "N = (100 × 80) / 10 = 800 con."
+    "correctIndex": 2,
+    "hint": "Tốc độ tăng = 12% − 8% − 2% + 1% = 3% mỗi năm; N = 200 × (1,03)².",
+    "explanation": "Mức tăng ròng mỗi năm = 12% − 8% − 2% + 1% = 3%. Sau 1 năm: 200 × 1,03 = 206; sau 2 năm: 206 × 1,03 = 212,18 ≈ 212 cá thể. Phương án 206 là số sau 1 năm. Phương án 224 là kết quả khi bỏ xuất cư, nhập cư và tử vong (200 × 1,12). Phương án 218 ứng với mức tăng 9% mỗi năm (200 × 1,09), do tính nhầm 12% − 2% − 1% (bỏ tử vong, trừ nhầm cả nhập cư)."
   },
   {
     "id": "B12_29_10",
     "week": 29,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần thể sinh vật",
-    "category": "exam",
+    "topic": "Mô hình tăng trưởng logistic",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Ứng dụng hiểu biết về 'kích thước tối thiểu của quần thể' trong bảo tồn sinh vật có ý nghĩa gì?",
+    "question": "Theo mô hình logistic, tốc độ tăng trưởng của quần thể là dN/dt = r·N·(K − N)/K. Với r = 0,1/năm, N = 200, K = 1000 thì tốc độ tăng trưởng tức thời là:",
     "options": [
-      "Nếu số lượng cá thể giảm xuống dưới ngưỡng tối thiểu, quần thể dễ rơi vào suy vong và tuyệt chủng do giao phối gần và mất khả năng hỗ trợ; do đó phải bảo vệ số lượng trên ngưỡng tối thiểu",
-      "Nên đánh bắt càng nhiều cá thể càng tốt để giảm kích thước xuống dưới tối thiểu",
-      "Kích thước tối thiểu không ảnh hưởng đến sự tồn tại của loài",
-      "Quần thể chỉ cần 1 cá thể đực là đủ duy trì mãi mãi"
+      "80 cá thể/năm",
+      "10 cá thể/năm",
+      "16 cá thể/năm",
+      "20 cá thể/năm"
     ],
-    "correctIndex": 0,
-    "hint": "Ngưỡng sống còn của một quần thể.",
-    "explanation": "Dưới kích thước tối thiểu, các biến cố ngẫu nhiên và suy thoái cận huyết sẽ xóa sổ quần thể."
+    "correctIndex": 2,
+    "hint": "Thay các giá trị vào công thức, chú ý hệ số (K − N)/K.",
+    "explanation": "dN/dt = 0,1 × 200 × (1000 − 200)/1000 = 0,1 × 200 × 0,8 = 16 cá thể/năm. Phương án 20 cá thể/năm = r·N là tốc độ theo tiềm năng sinh học (bỏ hệ số hạn chế (K − N)/K = 0,8). Phương án 80 và 10 là kết quả của các phép nhân sai. Hệ số (K − N)/K cho biết phần môi trường còn lại chưa được sử dụng, làm giảm tốc độ tăng trưởng khi N tiến gần K."
   },
   {
     "id": "B12_30_01",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
+    "topic": "Khái niệm quần xã",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Hai đặc trưng cơ bản nhất về thành phần loài của một quần xã sinh vật là:",
+    "question": "Quần xã sinh vật là:",
     "options": [
-      "Tỉ lệ giới tính của một quần thể",
-      "Mật độ cá thể của một loài duy nhất",
-      "Nhiệt độ và độ ẩm của đất",
-      "Độ đa dạng (số lượng loài) và độ nhiều của mỗi loài"
+      "Tập hợp các sinh vật và các nhân tố vô sinh của môi trường",
+      "Tập hợp các cá thể khác loài sống ở nhiều khu vực khác nhau",
+      "Tập hợp các quần thể thuộc các loài khác nhau cùng sống trong một không gian xác định, có quan hệ gắn bó với nhau",
+      "Tập hợp các cá thể cùng loài sống trong một khu vực"
     ],
-    "correctIndex": 3,
-    "hint": "Quần xã là tập hợp nhiều quần thể thuộc nhiều loài khác nhau cùng sống trong một sinh cảnh.",
-    "explanation": "Quần xã càng đa dạng về thành phần loài thì cấu trúc càng ổn định và bền vững."
+    "correctIndex": 2,
+    "hint": "Quần xã gồm nhiều quần thể khác loài.",
+    "explanation": "Quần xã sinh vật là tập hợp các quần thể thuộc các loài khác nhau cùng sống trong một không gian xác định (sinh cảnh), có mối quan hệ gắn bó với nhau như một thể thống nhất. Tập hợp cá thể cùng loài là quần thể. Tập hợp các sinh vật cùng với các nhân tố vô sinh của môi trường là hệ sinh thái."
   },
   {
     "id": "B12_30_02",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
+    "topic": "Quan hệ cộng sinh",
     "category": "theory",
     "difficulty": "easy",
-    "question": "'Loài ưu thế' trong quần xã sinh vật là loài:",
+    "question": "Địa y là sự kết hợp giữa nấm và tảo (hoặc vi khuẩn lam), cả hai đều có lợi. Mối quan hệ này là:",
     "options": [
-      "Chỉ tồn tại ở một vùng địa lí duy nhất",
-      "Không tham gia vào lưới thức ăn",
-      "Có kích thước cơ thể nhỏ nhất",
-      "Có số lượng cá thể nhiều, sinh khối lớn hoặc có hoạt động mạnh chi phối các loài khác và môi trường (như cây đước ở rừng ngập mặn)"
+      "Hội sinh",
+      "Cộng sinh",
+      "Hợp tác",
+      "Kí sinh"
     ],
-    "correctIndex": 3,
-    "hint": "Ví dụ: cây thông trong rừng thông, cây lúa trên đồng ruộng.",
-    "explanation": "Loài ưu thế đóng vai trò quan trọng quyết định đặc trưng cảnh quan của quần xã."
+    "correctIndex": 1,
+    "hint": "Cộng sinh là quan hệ chặt chẽ bắt buộc, hai bên cùng có lợi.",
+    "explanation": "Trong địa y, tảo quang hợp cung cấp chất hữu cơ cho nấm, còn nấm cung cấp nước, muối khoáng và bảo vệ cho tảo. Hai bên cùng có lợi và gắn bó chặt chẽ không thể tách rời nên là quan hệ cộng sinh. Hợp tác cũng là hai bên cùng có lợi nhưng không bắt buộc (như chim sáo và trâu rừng). Hội sinh là một bên có lợi, bên kia không bị hại; kí sinh là một bên có lợi, bên kia bị hại."
   },
   {
     "id": "B12_30_03",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
-    "category": "application",
-    "difficulty": "medium",
-    "question": "Mối quan hệ giữa vi khuẩn cố định đạm (Rhizobium) và rễ cây họ Đậu thuộc kiểu quan hệ nào?",
+    "topic": "Quan hệ ức chế - cảm nhiễm",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Hiện tượng tảo giáp nở hoa trên biển, tiết chất độc làm chết cá, tôm và các loài thủy sinh khác là mối quan hệ:",
     "options": [
-      "Cộng sinh (hai bên cùng có lợi và gắn bó chặt chẽ, bắt buộc)",
-      "Cạnh tranh khác loài",
-      "Ức chế – cảm nhiễm",
-      "Kí sinh – vật chủ"
+      "Ức chế - cảm nhiễm",
+      "Cạnh tranh",
+      "Cộng sinh",
+      "Kí sinh"
     ],
     "correctIndex": 0,
-    "hint": "Vi khuẩn cung cấp đạm (NH₄⁺) cho cây, cây cung cấp chất hữu cơ và nơi ở cho vi khuẩn.",
-    "explanation": "Cộng sinh là mối quan hệ hợp tác đôi bên cùng có lợi thiết yếu."
+    "hint": "Một loài tiết chất gây hại cho các loài khác mà bản thân không có lợi hay hại rõ rệt.",
+    "explanation": "Trong quan hệ ức chế - cảm nhiễm, sinh vật này tiết chất làm ảnh hưởng xấu đến sinh vật khác sống chung mà bản thân không có lợi hay bị hại (như tảo giáp tiết độc tố, cây tỏi tiết chất kìm hãm vi sinh vật). Cạnh tranh là các loài tranh giành nguồn sống. Kí sinh là sống nhờ trên cơ thể vật chủ và lấy chất dinh dưỡng. Cộng sinh là hai bên cùng có lợi."
   },
   {
     "id": "B12_30_04",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
-    "category": "application",
+    "topic": "Nguyên tắc loại trừ cạnh tranh",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Mối quan hệ giữa cây phong lan bám trên thân cây gỗ lớn trong rừng mưa nhiệt đới (cây lan lấy ánh sáng, cây gỗ không bị hại cũng không có lợi) là:",
+    "question": "Khi nuôi hai loài trùng cỏ Paramecium aurelia và Paramecium caudatum chung trong một bể nuôi cấy với cùng nguồn thức ăn, kết quả sau một thời gian là P. aurelia tồn tại còn P. caudatum bị tiêu diệt. Kết quả này minh họa:",
     "options": [
-      "Hội sinh",
-      "Cạnh tranh",
-      "Cộng sinh",
-      "Kí sinh"
+      "Nguyên tắc loại trừ cạnh tranh giữa hai loài có ổ sinh thái trùng nhau",
+      "Quan hệ vật ăn thịt - con mồi",
+      "Quan hệ cộng sinh",
+      "Quan hệ hội sinh"
     ],
     "correctIndex": 0,
-    "hint": "Một bên có lợi (+), một bên không có lợi cũng không bị hại (0).",
-    "explanation": "Hội sinh giúp loài bám tận dụng vị trí thuận lợi mà không gây hại cho vật chủ."
+    "hint": "Hai loài có nhu cầu về nguồn sống giống nhau sẽ cạnh tranh gay gắt.",
+    "explanation": "Hai loài trùng cỏ có ổ sinh thái trùng nhau (cùng thức ăn là vi khuẩn) nên cạnh tranh gay gắt; loài có ưu thế (sinh sản nhanh hơn) tồn tại, loài còn lại bị loại trừ. Đó là nguyên tắc loại trừ cạnh tranh của Gause. Hai loài này không ăn nhau (không phải vật ăn thịt - con mồi) và không có lợi cho nhau (không cộng sinh, hội sinh)."
   },
   {
     "id": "B12_30_05",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
-    "category": "application",
+    "topic": "Phân biệt quan hệ kí sinh và vật ăn thịt",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Hiện tượng tảo giáp nở hoa gây 'thủy triều đỏ' làm chết hàng loạt cá tôm xung quanh là ví dụ của mối quan hệ:",
+    "question": "Phát biểu nào sau đây đúng khi phân biệt quan hệ kí sinh với quan hệ vật ăn thịt - con mồi?",
     "options": [
-      "Cộng sinh",
-      "Hợp tác",
-      "Ức chế – cảm nhiễm",
-      "Hội sinh"
+      "Cả hai đều là quan hệ cộng sinh",
+      "Sinh vật kí sinh thường nhỏ hơn vật chủ, sống bám trên hoặc trong vật chủ và thường không giết chết vật chủ ngay",
+      "Vật ăn thịt thường nhỏ hơn con mồi và sống bám trên con mồi",
+      "Sinh vật kí sinh luôn giết chết vật chủ ngay lập tức"
     ],
-    "correctIndex": 2,
-    "hint": "Một loài vô tình tiết chất độc gây hại cho các loài khác (0 / -).",
-    "explanation": "Tảo tiết độc tố vào nước làm chết các loài thủy sinh sống chung môi trường."
+    "correctIndex": 1,
+    "hint": "Kí sinh lấy chất dinh dưỡng từ vật chủ trong thời gian dài; vật ăn thịt giết con mồi để ăn.",
+    "explanation": "Sinh vật kí sinh (như giun sán, bọ chét, tầm gửi) thường nhỏ hơn vật chủ, sống bám trên hoặc trong cơ thể vật chủ và lấy chất dinh dưỡng, thường không giết vật chủ ngay. Vật ăn thịt giết chết con mồi rồi ăn; thường có kích thước lớn hơn hoặc linh hoạt hơn con mồi. Cả hai đều là quan hệ đối kháng (một bên có lợi, một bên bị hại), không phải cộng sinh."
   },
   {
     "id": "B12_30_06",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
-    "category": "application",
+    "topic": "Độ đa dạng và tính ổn định của quần xã",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Sử dụng bọ rùa để tiêu diệt rệp hại cây trồng hoặc dùng ong mắt đỏ diệt sâu đục thân là ứng dụng của hiện tượng nào?",
+    "question": "So sánh rừng mưa nhiệt đới với đồng cỏ ôn đới, nhận định nào sau đây thường đúng?",
     "options": [
-      "Hiệu ứng nhà kính",
-      "Cộng sinh",
-      "Khống chế sinh học (dựa trên quan hệ vật ăn thịt – con mồi / kí sinh)",
-      "Diễn thế nguyên sinh"
+      "Rừng mưa nhiệt đới có độ đa dạng loài cao hơn và cấu trúc quần xã ổn định hơn",
+      "Hai quần xã có độ đa dạng tương đương",
+      "Đồng cỏ ôn đới có độ đa dạng loài cao hơn",
+      "Quần xã có độ đa dạng thấp ổn định hơn quần xã đa dạng"
     ],
-    "correctIndex": 2,
-    "hint": "Thiên địch kiểm soát số lượng loài sâu hại.",
-    "explanation": "Khống chế sinh học giúp phòng trừ sâu bệnh an toàn, thay thế thuốc trừ sâu hóa học."
+    "correctIndex": 0,
+    "hint": "Càng nhiều loài thì lưới thức ăn càng phức tạp và quần xã càng ít bị biến động.",
+    "explanation": "Rừng mưa nhiệt đới có điều kiện thuận lợi (nóng ẩm quanh năm) nên có số loài rất lớn, lưới thức ăn phức tạp, các mối quan hệ giữa loài đa dạng nên cấu trúc ổn định và ít bị biến động khi một vài loài suy giảm. Quần xã có độ đa dạng thấp thường kém ổn định hơn. Vì vậy phương án 'rừng mưa nhiệt đới có độ đa dạng cao và ổn định hơn' là đúng."
   },
   {
     "id": "B12_30_07",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Sự khác nhau cơ bản giữa diễn thế nguyên sinh và diễn thế thứ sinh là:",
+    "topic": "Loài chủ chốt",
+    "category": "theory",
+    "difficulty": "medium",
+    "question": "Loài chủ chốt trong quần xã là loài:",
     "options": [
-      "Diễn thế nguyên sinh khởi đầu từ môi trường trống trơn chưa có sinh vật; diễn thế thứ sinh xuất hiện ở môi trường đã từng có quần xã sinh vật phát triển nhưng bị hủy diệt",
-      "Diễn thế thứ sinh không bao giờ hình thành lại rừng",
-      "Diễn thế nguyên sinh luôn kết thúc bằng quần xã suy thoái",
-      "Diễn thế nguyên sinh diễn ra trong 1 ngày"
+      "Luôn có số lượng cá thể nhiều nhất trong quần xã",
+      "Có sinh khối lớn nhất",
+      "Có vai trò quan trọng trong việc duy trì cấu trúc quần xã, dù số lượng cá thể không nhiều",
+      "Chỉ có ở một quần xã nhất định"
     ],
-    "correctIndex": 0,
-    "hint": "Ví dụ diễn thế thứ sinh: rừng bị chặt phá hoặc cháy rừng phục hồi dần qua các giai đoạn.",
-    "explanation": "Diễn thế nguyên sinh mất thời gian rất dài từ đá trọc; diễn thế thứ sinh có sẵn mầm mống và đất nên nhanh hơn."
+    "correctIndex": 2,
+    "hint": "Nếu loài này bị loại bỏ thì cấu trúc quần xã thay đổi mạnh.",
+    "explanation": "Loài chủ chốt có vai trò kiểm soát và duy trì cấu trúc quần xã; sự biến mất của nó làm thay đổi mạnh số lượng các loài khác, dù số lượng cá thể hay sinh khối không lớn (ví dụ sao biển Pisaster ăn trai ở vùng bờ đá, giúp duy trì đa dạng loài). Loài ưu thế mới là loài có số lượng cá thể hoặc sinh khối lớn nhất, chi phối quần xã."
   },
   {
     "id": "B12_30_08",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
+    "topic": "Quan hệ hỗ trợ trong quần xã",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Khái niệm 'Loài chủ chốt' (Keystone species) trong quần xã sinh vật chỉ loài:",
+    "question": "Cho các ví dụ: (1) phong lan sống bám trên thân cây gỗ; (2) cá ép bám vào cá lớn để di chuyển; (3) vi khuẩn nốt sần sống trong rễ cây họ Đậu; (4) sâu ăn lá cây; (5) chim sáo đậu trên lưng trâu rừng bắt rận. Số ví dụ thuộc nhóm quan hệ hỗ trợ (cộng sinh, hợp tác, hội sinh) là:",
     "options": [
-      "Có số lượng cá thể đông nhất quần xã",
-      "Dù có số lượng ít nhưng giữ vai trò kiểm soát cấu trúc và duy trì sự ổn định của toàn bộ quần xã (nếu mất đi, quần xã bị xáo trộn mạnh)",
-      "Không có vai trò sinh thái nào",
-      "Là loài ngoại lai mới xâm nhập"
+      "3",
+      "5",
+      "4",
+      "2"
     ],
-    "correctIndex": 1,
-    "hint": "Ví dụ: rái cá biển ăn cầu gai giúp bảo vệ rừng tảo bẹ.",
-    "explanation": "Mất loài chủ chốt có thể gây sụp đổ hàng loạt các mắt xích khác trong quần xã."
+    "correctIndex": 2,
+    "hint": "Quan hệ hỗ trợ là quan hệ trong đó không có loài nào bị hại.",
+    "explanation": "(1) phong lan sống bám trên thân cây gỗ: hội sinh (phong lan có lợi, cây gỗ không bị hại). (2) cá ép bám cá lớn: hội sinh. (3) vi khuẩn nốt sần - cây họ Đậu: cộng sinh (cố định đạm cho cây, cây cung cấp chất hữu cơ cho vi khuẩn). (5) chim sáo - trâu rừng: hợp tác (chim có thức ăn, trâu được bắt rận). (4) sâu ăn lá cây là quan hệ động vật ăn thực vật (một bên có lợi, một bên bị hại) nên không thuộc quan hệ hỗ trợ. Vậy có 4 ví dụ."
   },
   {
     "id": "B12_30_09",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
+    "topic": "Diễn thế nguyên sinh",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Vì sao quần xã rừng mưa nhiệt đới có độ ổn định cao hơn nhiều so với quần xã đồng ruộng nhân tạo?",
+    "question": "Trên một đảo mới hình thành do núi lửa phun trào chưa có sinh vật, quần xã sinh vật đầu tiên (loài tiên phong) thường là:",
     "options": [
-      "Vì có độ đa dạng loài rất cao, lưới thức ăn phức tạp với nhiều mắt xích thay thế",
-      "Vì con người chăm sóc hàng ngày",
-      "Vì không có sự cạnh tranh",
-      "Vì không có sâu bệnh"
+      "Các loài thú ăn thịt, sau đó đến thực vật",
+      "Các loài chim lớn, sau đó đến địa y",
+      "Địa y và các sinh vật tự dưỡng nhỏ bé, sau đó đến rêu, cỏ, cây bụi và cây gỗ",
+      "Cây gỗ lớn, sau đó đến cây bụi và cỏ"
     ],
-    "correctIndex": 0,
-    "hint": "Độ đa dạng càng cao thì khả năng tự điều chỉnh càng lớn.",
-    "explanation": "Lưới thức ăn phức tạp giúp quần xã tự cân bằng khi một loài nào đó biến động số lượng."
+    "correctIndex": 2,
+    "hint": "Môi trường trơ trụi, đất chưa phát triển nên loài đầu tiên phải chịu được điều kiện khắc nghiệt.",
+    "explanation": "Đây là diễn thế nguyên sinh bắt đầu từ môi trường chưa có sinh vật. Loài tiên phong (địa y, vi sinh vật tự dưỡng) phân hủy đá, tạo lớp đất mỏng; tiếp theo là rêu, cỏ, cây bụi và cuối cùng là cây gỗ khi đất đủ dày và giàu dinh dưỡng. Quá trình kết thúc ở quần xã đỉnh cực tương đối ổn định. Thú ăn thịt, chim lớn hay cây gỗ không thể là loài đầu tiên vì chưa có điều kiện sống phù hợp."
   },
   {
     "id": "B12_30_10",
     "week": 30,
     "semester": 2,
     "stage": 4,
-    "topic": "Quần xã sinh vật",
-    "category": "exam",
+    "topic": "Chỉ số đa dạng Simpson",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Nguyên nhân BÊN TRONG thúc đẩy quá trình diễn thế sinh thái là:",
+    "question": "Một quần xã có 5 loài với số cá thể lần lượt là 40, 30, 20, 8 và 2 (tổng 100). Chỉ số đa dạng Simpson D = 1 − Σpᵢ² (pᵢ là tỉ lệ cá thể loài i) của quần xã là:",
     "options": [
-      "Bão lũ và động đất",
-      "Thay đổi khí hậu toàn cầu",
-      "Hoạt động khai thác rừng của con người",
-      "Sự cạnh tranh gay gắt giữa các loài trong quần xã làm thay đổi điều kiện môi trường, khiến loài cũ không còn thích nghi và bị nhóm loài mới thay thế"
+      "0,703",
+      "0,5",
+      "0,4",
+      "0,297"
     ],
-    "correctIndex": 3,
-    "hint": "Phân biệt nguyên nhân bên ngoài (thiên tai, con người) và nguyên nhân bên trong (tương tác giữa các loài trong quần xã).",
-    "explanation": "Chính hoạt động sống của quần xã tự cải biến môi trường và dẫn đến sự thay thế tuần tự các quần xã."
+    "correctIndex": 0,
+    "hint": "Tính pᵢ = 0,4; 0,3; 0,2; 0,08; 0,02 rồi lấy tổng bình phương.",
+    "explanation": "Σpᵢ² = 0,4² + 0,3² + 0,2² + 0,08² + 0,02² = 0,16 + 0,09 + 0,04 + 0,0064 + 0,0004 = 0,2968. Chỉ số Simpson D = 1 − 0,2968 = 0,7032 ≈ 0,703. Phương án 0,297 chính là Σpᵢ² (chưa lấy 1 trừ). Phương án 0,4 là tỉ lệ loài phong phú nhất. Phương án 0,5 không ứng với phép tính. D càng gần 1 thì quần xã càng đa dạng."
   },
   {
     "id": "B12_31_01",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
-    "category": "application",
+    "topic": "Thành phần của hệ sinh thái",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Một hệ sinh thái hoàn chỉnh bao gồm hai thành phần cấu trúc cơ bản là:",
+    "question": "Hệ sinh thái bao gồm những thành phần nào?",
     "options": [
-      "Chỉ có thực vật và động vật ăn thịt",
-      "Thành phần vô sinh (sinh cảnh) và thành phần hữu sinh (quần xã sinh vật)",
-      "Chỉ có sinh vật phân giải",
-      "Chỉ có đất và nước"
+      "Quần thể sinh vật và sinh vật phân giải",
+      "Chỉ gồm các nhân tố vô sinh",
+      "Chỉ gồm các sinh vật sản xuất và sinh vật tiêu thụ",
+      "Quần xã sinh vật và sinh cảnh (môi trường vô sinh)"
     ],
-    "correctIndex": 1,
-    "hint": "Hệ sinh thái = Quần xã sinh vật + Sinh cảnh.",
-    "explanation": "Trong hệ sinh thái, sinh vật và môi trường vô sinh luôn trao đổi vật chất và chuyển hóa năng lượng với nhau."
+    "correctIndex": 3,
+    "hint": "Hệ sinh thái là một hệ thống sinh học gồm cả phần sống và phần không sống.",
+    "explanation": "Hệ sinh thái gồm quần xã sinh vật (sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân giải) và sinh cảnh (các nhân tố vô sinh như đất, nước, ánh sáng, nhiệt độ). Các sinh vật và môi trường tác động qua lại thông qua chu trình vật chất và dòng năng lượng. Phương án chỉ gồm một nhóm sinh vật hoặc chỉ gồm nhân tố vô sinh đều thiếu thành phần."
   },
   {
     "id": "B12_31_02",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
-    "category": "application",
+    "topic": "Sinh vật phân giải",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Nhóm sinh vật nào có vai trò biến đổi chất hữu cơ phức tạp từ xác sinh vật thành chất vô cơ trả lại cho môi trường?",
+    "question": "Nhóm sinh vật nào đóng vai trò phân giải xác chết và chất thải hữu cơ thành các chất vô cơ trả lại môi trường?",
     "options": [
-      "Sinh vật tiêu thụ bậc 1",
-      "Sinh vật tiêu thụ bậc cao",
-      "Sinh vật phân giải (vi khuẩn, nấm hoại sinh, giun đất...)",
-      "Sinh vật sản xuất"
+      "Động vật ăn thịt",
+      "Vi khuẩn và nấm hoại sinh",
+      "Động vật ăn cỏ",
+      "Thực vật quang hợp"
     ],
-    "correctIndex": 2,
-    "hint": "Khép kín vòng tuần hoàn vật chất trong tự nhiên.",
-    "explanation": "Sinh vật phân giải phân hủy xác bã hữu cơ thành muối khoáng, CO₂, H₂O cho sinh vật sản xuất tái sử dụng."
+    "correctIndex": 1,
+    "hint": "Nhóm này sống nhờ chất hữu cơ chết.",
+    "explanation": "Sinh vật phân giải (chủ yếu là vi khuẩn, nấm hoại sinh, giun đất) phân giải xác chết và chất thải hữu cơ thành chất vô cơ (CO₂, nước, muối khoáng), trả lại môi trường cho sinh vật sản xuất sử dụng, giúp khép kín chu trình vật chất. Thực vật quang hợp là sinh vật sản xuất; động vật ăn cỏ và ăn thịt là sinh vật tiêu thụ."
   },
   {
     "id": "B12_31_03",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
-    "category": "application",
-    "difficulty": "medium",
-    "question": "Cho chuỗi thức ăn: Cỏ → Châu chấu → Ếch → Rắn → Đại bàng. Trong chuỗi này, Rắn thuộc bậc dinh dưỡng cấp mấy?",
+    "topic": "Bậc dinh dưỡng",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Trong chuỗi thức ăn, sinh vật tiêu thụ bậc 1 là:",
     "options": [
-      "Bậc dinh dưỡng cấp 2",
-      "Bậc dinh dưỡng cấp 3",
-      "Bậc dinh dưỡng cấp 4 (Sinh vật tiêu thụ bậc 3)",
-      "Bậc dinh dưỡng cấp 5"
+      "Động vật ăn thực vật",
+      "Thực vật quang hợp",
+      "Động vật ăn thịt bậc 1",
+      "Vi khuẩn phân giải"
     ],
-    "correctIndex": 2,
-    "hint": "Cỏ (cấp 1) → Châu chấu (cấp 2) → Ếch (cấp 3) → Rắn (cấp 4) → Đại bàng (cấp 5).",
-    "explanation": "Sinh vật sản xuất luôn là bậc dinh dưỡng cấp 1; do đó Rắn là bậc dinh dưỡng cấp 4."
+    "correctIndex": 0,
+    "hint": "Sinh vật sản xuất là bậc dinh dưỡng cấp 1; sinh vật tiêu thụ bậc 1 ăn sinh vật sản xuất.",
+    "explanation": "Sinh vật sản xuất (thực vật, tảo) là bậc dinh dưỡng cấp 1. Sinh vật tiêu thụ bậc 1 (động vật ăn thực vật, bậc dinh dưỡng cấp 2) trực tiếp ăn sinh vật sản xuất. Động vật ăn thịt bậc 1 ăn động vật ăn thực vật nên là sinh vật tiêu thụ bậc 2. Vi khuẩn phân giải không thuộc một bậc dinh dưỡng cố định trong chuỗi mà phân giải chất hữu cơ từ mọi bậc."
   },
   {
     "id": "B12_31_04",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
+    "topic": "Xác định bậc dinh dưỡng trong chuỗi",
     "category": "application",
     "difficulty": "medium",
-    "question": "Bậc dinh dưỡng cấp 1 trong chuỗi thức ăn khởi đầu bằng sinh vật tự dưỡng luôn là:",
+    "question": "Cho chuỗi thức ăn: Lúa → sâu → ếch → rắn → diều hâu. Rắn thuộc sinh vật tiêu thụ bậc mấy và bậc dinh dưỡng cấp mấy?",
     "options": [
-      "Nấm hoại sinh",
-      "Động vật ăn cỏ",
-      "Động vật ăn thịt",
-      "Sinh vật sản xuất (thực vật, tảo, vi khuẩn quang hợp)"
+      "Sinh vật tiêu thụ bậc 3, bậc dinh dưỡng cấp 3",
+      "Sinh vật tiêu thụ bậc 2, bậc dinh dưỡng cấp 3",
+      "Sinh vật tiêu thụ bậc 4, bậc dinh dưỡng cấp 5",
+      "Sinh vật tiêu thụ bậc 3, bậc dinh dưỡng cấp 4"
     ],
     "correctIndex": 3,
-    "hint": "Nhóm có khả năng tổng hợp chất hữu cơ từ chất vô cơ nhờ quang hợp hoặc hóa tổng hợp.",
-    "explanation": "Sinh vật sản xuất là cầu nối đưa năng lượng mặt trời vào hệ sinh thái."
+    "hint": "Lúa là bậc dinh dưỡng cấp 1; tiêu thụ bậc k thuộc bậc dinh dưỡng cấp k + 1.",
+    "explanation": "Lúa là sinh vật sản xuất, bậc dinh dưỡng cấp 1; sâu là tiêu thụ bậc 1 (cấp 2); ếch là tiêu thụ bậc 2 (cấp 3); rắn là tiêu thụ bậc 3 (cấp 4); diều hâu là tiêu thụ bậc 4 (cấp 5). Do đó rắn là sinh vật tiêu thụ bậc 3 và thuộc bậc dinh dưỡng cấp 4. Các phương án khác nhầm số thứ tự bậc tiêu thụ với bậc dinh dưỡng."
   },
   {
     "id": "B12_31_05",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
+    "topic": "Đếm số chuỗi thức ăn trong lưới thức ăn",
     "category": "application",
     "difficulty": "medium",
-    "question": "Trong ba loại tháp sinh thái (tháp số lượng, tháp sinh khối, tháp năng lượng), loại tháp nào LUÔN có dạng chuẩn (đáy rộng, đỉnh hẹp) trong mọi hệ sinh thái?",
+    "question": "Trong một lưới thức ăn: cỏ là thức ăn của châu chấu và thỏ; châu chấu là thức ăn của ếch và chim; ếch và chim đều là thức ăn của rắn; thỏ là thức ăn của cáo; rắn là thức ăn của đại bàng. Số chuỗi thức ăn trong lưới này (tính từ cỏ đến sinh vật không bị ăn thêm) là:",
     "options": [
-      "Tháp số lượng",
-      "Tháp năng lượng",
-      "Tháp sinh khối",
-      "Cả ba loại luôn có dạng chuẩn"
+      "5",
+      "4",
+      "3",
+      "2"
     ],
-    "correctIndex": 1,
-    "hint": "Theo định luật 10%, năng lượng luôn thất thoát rất lớn khi chuyển qua mỗi bậc dinh dưỡng.",
-    "explanation": "Tháp năng lượng luôn thắt nhỏ dần từ dưới lên trên; tháp số lượng và tháp sinh khối đôi khi có thể bị đảo ngược."
+    "correctIndex": 2,
+    "hint": "Đi theo từng hướng từ cỏ đến sinh vật cuối cùng.",
+    "explanation": "Các chuỗi thức ăn: (1) cỏ → châu chấu → ếch → rắn → đại bàng; (2) cỏ → châu chấu → chim → rắn → đại bàng; (3) cỏ → thỏ → cáo. Không còn đường đi nào khác nên có 3 chuỗi thức ăn. Phương án 4 hoặc 5 do đếm các đoạn con của chuỗi (ví dụ cỏ → thỏ) như một chuỗi riêng; phương án 2 do bỏ sót nhánh chim hoặc thỏ."
   },
   {
     "id": "B12_31_06",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
-    "category": "application",
+    "topic": "Tháp sinh thái",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Trong một hệ sinh thái ao hồ, tháp sinh khối có thể bị đảo ngược (sinh khối động vật phù du lớn hơn thực vật phù du tại một thời điểm) là do:",
+    "question": "Loại tháp sinh thái nào luôn có dạng chuẩn (đáy rộng, đỉnh hẹp) trong mọi hệ sinh thái?",
     "options": [
-      "Không có sự trao đổi chất",
-      "Động vật phù du tự quang hợp được",
-      "Thực vật phù du có kích thước nhỏ nhưng tốc độ sinh sản rất nhanh, vòng đời ngắn nên nhanh chóng bổ sung sinh khối bị tiêu thụ",
-      "Năng lượng ở bậc trên lớn hơn bậc dưới"
+      "Tháp năng lượng",
+      "Tháp số lượng",
+      "Tháp sinh khối",
+      "Tháp sinh khối ở hệ sinh thái nước"
     ],
-    "correctIndex": 2,
-    "hint": "Tốc độ luân chuyển sinh khối cực nhanh ở thực vật phù du.",
-    "explanation": "Dù sinh khối tại một thời điểm nhỏ hơn nhưng tổng năng suất tích lũy theo thời gian của thực vật phù du vẫn lớn hơn nhiều."
+    "correctIndex": 0,
+    "hint": "Năng lượng luôn bị thất thoát qua mỗi bậc dinh dưỡng.",
+    "explanation": "Do năng lượng bị mất mát (hô hấp, nhiệt, chất thải) qua mỗi bậc dinh dưỡng nên năng lượng ở bậc sau luôn nhỏ hơn bậc trước (hiệu suất khoảng 10%), tháp năng lượng luôn có dạng chuẩn. Tháp số lượng có thể ngược (nhiều sâu ăn trên một cây to) và tháp sinh khối ở sinh thái nước có thể ngược (sinh khối tảo nhỏ hơn sinh khối động vật phù du vì tảo sinh sản rất nhanh)."
   },
   {
     "id": "B12_31_07",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Trong một lưới thức ăn, một loài sinh vật (ví dụ chim ăn sâu và ăn hạt) có thể tham gia vào:",
+    "topic": "Hiệu suất sinh thái giữa hai bậc",
+    "category": "application",
+    "difficulty": "medium",
+    "question": "Năng lượng ở các bậc dinh dưỡng của một hệ sinh thái: sinh vật sản xuất 2 × 10⁶ kcal; sinh vật tiêu thụ bậc 1: 1,4 × 10⁵ kcal; sinh vật tiêu thụ bậc 2: 2,1 × 10⁴ kcal. Hiệu suất sinh thái giữa sinh vật tiêu thụ bậc 2 và bậc 1 là:",
     "options": [
-      "Chỉ làm sinh vật phân giải",
-      "Chỉ một chuỗi thức ăn duy nhất",
-      "Nhiều chuỗi thức ăn khác nhau và có thể ở các bậc dinh dưỡng khác nhau",
-      "Không thuộc bậc dinh dưỡng nào"
+      "1,05%",
+      "15%",
+      "10,5%",
+      "7%"
     ],
-    "correctIndex": 2,
-    "hint": "Khi ăn hạt (cây → chim) là bậc 2; khi ăn sâu (cây → sâu → chim) là bậc 3.",
-    "explanation": "Động vật ăn tạp thường giữ nhiều bậc dinh dưỡng khác nhau trong lưới thức ăn."
+    "correctIndex": 1,
+    "hint": "Hiệu suất = năng lượng bậc sau / năng lượng bậc trước × 100%.",
+    "explanation": "Hiệu suất giữa bậc tiêu thụ 2 và bậc tiêu thụ 1 = (2,1 × 10⁴)/(1,4 × 10⁵) × 100% = 0,15 × 100% = 15%. Phương án 7% là hiệu suất giữa tiêu thụ bậc 1 và sinh vật sản xuất (1,4 × 10⁵/2 × 10⁶). Phương án 10,5% và 1,05% là kết quả sai khi chia cho giá trị sai bậc. Hiệu suất sinh thái trung bình giữa các bậc khoảng 10%."
   },
   {
     "id": "B12_31_08",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
+    "topic": "Năng lượng qua nhiều bậc dinh dưỡng",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Trong lưới thức ăn đồng cỏ, nếu loài thú ăn thịt đầu bảng (ví dụ Sói) bị con người săn bắt hết thì điều gì thường xảy ra đầu tiên?",
+    "question": "Năng lượng của bậc dinh dưỡng cấp 1 là 8 × 10⁶ J. Hiệu suất chuyển hóa năng lượng từ cấp 1 lên cấp 2 là 10%, từ cấp 2 lên cấp 3 là 15%, từ cấp 3 lên cấp 4 là 20%. Năng lượng tích lũy ở bậc dinh dưỡng cấp 4 là:",
     "options": [
-      "Cỏ biến mất ngay lập tức không nguyên nhân",
-      "Số lượng động vật ăn cỏ (hươu, thỏ) tăng vọt gây suy giảm thảm thực vật, dẫn đến mất cân bằng sinh thái",
-      "Các loài không hề bị ảnh hưởng",
-      "Thực vật phát triển tươi tốt hơn mãi mãi"
+      "2,4 × 10⁴ J",
+      "1,2 × 10⁵ J",
+      "8 × 10⁴ J",
+      "2,4 × 10³ J"
     ],
-    "correctIndex": 1,
-    "hint": "Mắt xích kiểm soát quần thể ăn cỏ bị mất.",
-    "explanation": "Thú ăn thịt đóng vai trò kiểm soát mật độ động vật ăn cỏ, giúp bảo vệ thảm thực vật."
+    "correctIndex": 0,
+    "hint": "Nhân năng lượng cấp 1 lần lượt với ba hiệu suất 0,1; 0,15; 0,2.",
+    "explanation": "Cấp 2: 8 × 10⁶ × 0,1 = 8 × 10⁵ J. Cấp 3: 8 × 10⁵ × 0,15 = 1,2 × 10⁵ J. Cấp 4: 1,2 × 10⁵ × 0,2 = 2,4 × 10⁴ J. Phương án 1,2 × 10⁵ J là năng lượng ở cấp 3. Phương án 8 × 10⁴ J là kết quả của việc dùng hiệu suất 1% hoặc chỉ nhân 10% hai lần. Phương án 2,4 × 10³ J do sai bậc 10 khi nhân."
   },
   {
     "id": "B12_31_09",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
+    "topic": "Dự đoán biến động khi mất một mắt xích",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Hiện tượng khuếch đại sinh học (tích tụ chất độc như DDT, thủy ngân tăng dần nồng độ qua các bậc dinh dưỡng) gây nguy hiểm nhất cho nhóm sinh vật nào?",
+    "question": "Trong lưới thức ăn: cỏ → châu chấu → (ếch, chim) → rắn → đại bàng, nếu quần thể rắn bị săn bắt làm giảm mạnh số lượng thì trước mắt, dự đoán hợp lí nhất là:",
     "options": [
-      "Động vật ăn cỏ kích thước nhỏ",
-      "Thực vật tự dưỡng",
-      "Các loài động vật ăn thịt bậc cao ở đỉnh chuỗi thức ăn (như đại bàng, cá mập, con người)",
-      "Vi khuẩn phân giải"
+      "Quần thể ếch và chim giảm, quần thể châu chấu tăng",
+      "Quần thể cỏ giảm do châu chấu giảm",
+      "Quần thể đại bàng tăng do thiếu thiên địch",
+      "Quần thể ếch và chim có xu hướng tăng, quần thể châu chấu có xu hướng giảm"
     ],
-    "correctIndex": 2,
-    "hint": "Chất độc không bị phân hủy nên tích tụ dồn qua từng bậc.",
-    "explanation": "Sinh vật ở bậc dinh dưỡng càng cao thì hàm lượng độc tố tích lũy trong cơ thể càng lớn."
+    "correctIndex": 3,
+    "hint": "Xét mối quan hệ vật ăn thịt - con mồi: số lượng thiên địch giảm thì con mồi thế nào?",
+    "explanation": "Rắn là thiên địch của ếch và chim. Rắn giảm mạnh thì áp lực săn mồi lên ếch và chim giảm nên số lượng chúng có xu hướng tăng; ếch và chim tăng sẽ ăn nhiều châu chấu hơn nên châu chấu giảm, kéo theo cỏ có thể phục hồi. Đại bàng thiếu thức ăn (rắn) nên có xu hướng giảm chứ không tăng. Các phương án còn lại đảo chiều ảnh hưởng của chuỗi thức ăn."
   },
   {
     "id": "B12_31_10",
     "week": 31,
     "semester": 2,
     "stage": 4,
-    "topic": "Hệ sinh thái & chuỗi thức ăn",
-    "category": "exam",
+    "topic": "Tính sinh khối từ hiệu suất sinh thái",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Điểm khác biệt chính giữa hệ sinh thái tự nhiên và hệ sinh thái nhân tạo (như đồng ruộng, ao nuôi cá công nghiệp) là:",
+    "question": "Trong chuỗi thức ăn tảo → giáp xác → cá → người, hiệu suất chuyển hóa năng lượng giữa hai bậc dinh dưỡng liên tiếp đều là 10% (coi sinh khối tỉ lệ với năng lượng). Muốn tăng thêm 1 kg sinh khối ở người thì cần bao nhiêu kg tảo?",
     "options": [
-      "Hệ sinh thái nhân tạo có độ đa dạng loài thấp, kém ổn định hơn và cần con người bổ sung vật chất, năng lượng (phân bón, thức ăn, làm cỏ)",
-      "Hệ sinh thái nhân tạo có nhiều bậc dinh dưỡng hơn rừng nhiệt đới",
-      "Hệ sinh thái nhân tạo tự ổn định hoàn toàn không cần con người",
-      "Hệ sinh thái tự nhiên không có sinh vật sản xuất"
+      "1000 kg",
+      "300 kg",
+      "10000 kg",
+      "100 kg"
     ],
     "correctIndex": 0,
-    "hint": "Con người thu hoạch nông sản mang ra khỏi hệ nên phải bù đắp lại.",
-    "explanation": "Hệ sinh thái nhân tạo cho năng suất một số loài mục tiêu rất cao nhưng dễ bùng phát sâu bệnh nếu thiếu chăm sóc."
+    "hint": "Từ tảo đến người có 3 lần chuyển bậc, mỗi lần hiệu suất 10%.",
+    "explanation": "Tảo (cấp 1) → giáp xác (cấp 2) → cá (cấp 3) → người (cấp 4) có 3 lần chuyển hóa, mỗi lần giữ lại 10%. Sinh khối tảo cần = 1 kg ÷ (0,1)³ = 1 ÷ 0,001 = 1000 kg. Phương án 100 kg ứng với chỉ 2 lần chuyển hóa. Phương án 10000 kg ứng với 4 lần chuyển hóa. Phương án 300 kg là kết quả của việc cộng 3 × 100, không đúng với quy luật nhân hiệu suất."
   },
   {
     "id": "B12_32_01",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
+    "topic": "Chu trình carbon",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Trong hệ sinh thái, dòng năng lượng được truyền theo hướng nào?",
+    "question": "Hoạt động nào sau đây làm tăng nồng độ CO₂ trong khí quyển?",
     "options": [
-      "Chỉ truyền trong đất",
-      "Truyền một chiều từ Mặt Trời → Sinh vật sản xuất → Các bậc tiêu thụ → Thất thoát ra môi trường dưới dạng nhiệt (không tuần hoàn)",
-      "Tuần hoàn khép kín 100% không bị mất đi",
-      "Truyền ngược từ động vật ăn thịt về thực vật"
+      "Quang hợp của thực vật",
+      "Đốt nhiên liệu hóa thạch (than, dầu mỏ)",
+      "Trồng rừng",
+      "Phục hồi rừng ngập mặn"
     ],
     "correctIndex": 1,
-    "hint": "Vật chất tuần hoàn, còn năng lượng truyền một chiều (hở).",
-    "explanation": "Hệ sinh thái cần được cung cấp năng lượng liên tục từ Mặt Trời vì năng lượng bị tiêu hao qua hô hấp và nhiệt."
+    "hint": "Hoạt động nào giải phóng carbon đã tích lũy lâu dài vào khí quyển?",
+    "explanation": "Đốt nhiên liệu hóa thạch giải phóng lượng carbon tích lũy qua hàng triệu năm vào khí quyển dưới dạng CO₂, làm nồng độ CO₂ tăng, góp phần gây hiệu ứng nhà kính. Trồng rừng, quang hợp, phục hồi rừng ngập mặn đều hấp thụ CO₂ từ khí quyển để tạo chất hữu cơ nên làm giảm CO₂. Hô hấp của sinh vật và phân giải chất hữu cơ cũng trả CO₂ lại môi trường."
   },
   {
     "id": "B12_32_02",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
+    "topic": "Cố định đạm",
+    "category": "theory",
     "difficulty": "easy",
-    "question": "Trung bình qua mỗi bậc dinh dưỡng trong chuỗi thức ăn, tỉ lệ năng lượng chuyển lên bậc tiếp theo (hiệu suất sinh thái) chỉ đạt khoảng bao nhiêu phần trăm?",
+    "question": "Quá trình chuyển nitrogen phân tử (N₂) trong khí quyển thành dạng nitrogen mà thực vật hấp thụ được (NH₃/NH₄⁺) nhờ vi khuẩn gọi là:",
     "options": [
-      "Khoảng 50%",
-      "Khoảng 90%",
-      "100%",
-      "Khoảng 10%"
+      "Cố định đạm",
+      "Phản nitrate hóa",
+      "Nitrate hóa",
+      "Amôn hóa"
     ],
-    "correctIndex": 3,
-    "hint": "Khoảng 90% năng lượng bị mất qua hô hấp, tỏa nhiệt, chất thải và phần không sử dụng.",
-    "explanation": "Quy luật 10% giải thích vì sao chuỗi thức ăn tự nhiên hiếm khi dài quá 4–5 mắt xích."
+    "correctIndex": 0,
+    "hint": "Vi khuẩn như Rhizobium sống cộng sinh trong rễ cây họ Đậu thực hiện quá trình này.",
+    "explanation": "Cố định đạm là quá trình vi khuẩn (Rhizobium cộng sinh trong nốt sần cây họ Đậu, Azotobacter, vi khuẩn lam) chuyển N₂ thành NH₃/NH₄⁺. Nitrate hóa là chuyển NH₄⁺ thành NO₂⁻ rồi NO₃⁻; phản nitrate hóa chuyển NO₃⁻ thành N₂ trở lại khí quyển; amôn hóa là phân giải chất hữu cơ chứa N thành NH₄⁺."
   },
   {
     "id": "B12_32_03",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
-    "difficulty": "medium",
-    "question": "Cho chuỗi thức ăn: Thực vật phù du → Động vật phù du → Cá nhỏ → Cá lớn. Nếu năng lượng tích lũy ở Thực vật phù du là 1.000.000 kcal và hiệu suất sinh thái mỗi bậc là 10%, năng lượng ở Cá lớn là:",
+    "topic": "Dòng năng lượng và chu trình vật chất",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Điểm khác nhau cơ bản giữa dòng năng lượng và chu trình vật chất trong hệ sinh thái là:",
     "options": [
-      "100.000 kcal",
-      "100 kcal",
-      "10.000 kcal",
-      "1.000 kcal"
+      "Năng lượng truyền một chiều và thất thoát dưới dạng nhiệt, còn vật chất được tuần hoàn",
+      "Cả năng lượng và vật chất đều truyền một chiều",
+      "Cả năng lượng và vật chất đều tuần hoàn",
+      "Năng lượng tuần hoàn còn vật chất truyền một chiều"
     ],
-    "correctIndex": 3,
-    "hint": "Nhân 10% qua 3 bước chuyển bậc (10⁻³).",
-    "explanation": "ĐV phù du: 100.000 kcal → Cá nhỏ: 10.000 kcal → Cá lớn: 1.000 kcal."
+    "correctIndex": 0,
+    "hint": "Năng lượng không được tái sử dụng sau khi chuyển thành nhiệt.",
+    "explanation": "Năng lượng mặt trời được sinh vật sản xuất hấp thụ rồi truyền qua các bậc dinh dưỡng, ở mỗi bậc phần lớn thất thoát dưới dạng nhiệt nên dòng năng lượng chỉ đi một chiều. Vật chất (C, N, P, nước...) được sinh vật hấp thụ, sử dụng rồi sinh vật phân giải trả lại môi trường nên được tuần hoàn. Các phương án còn lại đảo ngược hoặc nhầm lẫn đặc điểm của hai quá trình."
   },
   {
     "id": "B12_32_04",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
+    "topic": "Sản lượng sinh vật sơ cấp tinh",
+    "category": "application",
     "difficulty": "medium",
-    "question": "Trong chu trình Carbon, carbon đi từ môi trường vô sinh vào quần xã sinh vật thông qua quá trình nào là chủ yếu?",
+    "question": "Một hệ sinh thái có sản lượng sơ cấp toàn phần (GPP) là 8000 kcal/m²/năm; thực vật dùng 3000 kcal/m²/năm cho hô hấp. Sản lượng sơ cấp tinh (NPP) là:",
     "options": [
-      "Hô hấp của động vật",
-      "Đốt cháy nhiên liệu hóa thạch",
-      "Quang hợp của thực vật, tảo và vi khuẩn lam (hấp thụ CO₂)",
-      "Núi lửa phun trào"
+      "2667 kcal/m²/năm",
+      "11000 kcal/m²/năm",
+      "5000 kcal/m²/năm",
+      "3000 kcal/m²/năm"
     ],
     "correctIndex": 2,
-    "hint": "Chuyển hóa CO₂ vô cơ thành chất hữu cơ (glucôzơ).",
-    "explanation": "Quang hợp là con đường chính cố định carbon vào sinh giới."
+    "hint": "NPP = GPP − năng lượng hô hấp của sinh vật sản xuất.",
+    "explanation": "Sản lượng sơ cấp tinh là phần năng lượng còn lại trong chất hữu cơ sau khi trừ phần dùng cho hô hấp: NPP = 8000 − 3000 = 5000 kcal/m²/năm. Phần này là nguồn thức ăn cho các sinh vật tiêu thụ. Phương án 11000 do cộng thay vì trừ. Phương án 3000 là năng lượng hô hấp. Phương án 2667 là kết quả của phép chia 8000/3, không đúng định nghĩa."
   },
   {
     "id": "B12_32_05",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
+    "topic": "Khí nhà kính",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Nguyên nhân chính gây gia tăng nồng độ khí CO₂ trong khí quyển dẫn đến hiệu ứng nhà kính và biến đổi khí hậu hiện nay là:",
+    "question": "Khí nào sau đây không phải là khí gây hiệu ứng nhà kính?",
     "options": [
-      "Quang hợp của cây xanh tăng quá mạnh",
-      "Đốt nhiên liệu hóa thạch (than đá, dầu mỏ, khí đốt) quá mức và nạn phá rừng",
-      "Sự bốc hơi nước biển",
-      "Quá trình cố định đạm của vi khuẩn"
+      "CO₂",
+      "N₂",
+      "CH₄",
+      "N₂O"
     ],
     "correctIndex": 1,
-    "hint": "Giải phóng lượng carbon hóa thạch tích tụ hàng triệu năm và giảm bể hấp thụ rừng.",
-    "explanation": "Hoạt động công nghiệp đốt nhiên liệu hóa thạch làm mất cân bằng chu trình carbon toàn cầu."
+    "hint": "Khí nhà kính là khí hấp thụ bức xạ hồng ngoại do Trái Đất phát ra và giữ nhiệt; hãy tìm phân tử không có tính chất này.",
+    "explanation": "Các khí nhà kính chính là CO₂, CH₄, N₂O, hơi nước và các khí CFC; chúng hấp thụ bức xạ hồng ngoại do bề mặt Trái Đất phát ra và giữ nhiệt trong khí quyển. N₂ (chiếm khoảng 78% khí quyển) và O₂ gần như không hấp thụ bức xạ hồng ngoại nên không phải khí nhà kính. Việc tăng nồng độ các khí nhà kính do hoạt động của con người làm Trái Đất nóng lên."
   },
   {
     "id": "B12_32_06",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
+    "topic": "Vi khuẩn trong chu trình nitrogen",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Thực vật chỉ hấp thụ được Nitơ (Nitrogen) dưới hai dạng ion khoáng nào từ đất?",
+    "question": "Chuỗi biến đổi nào sau đây do hai nhóm vi khuẩn nitrate hóa thực hiện?",
     "options": [
-      "Prôtêin động vật",
-      "NH₄⁺ (amoni) và NO₃⁻ (nitrat)",
-      "Khí NH₃",
-      "Khí N₂ tự do trong không khí"
+      "NO₃⁻ → N₂",
+      "N₂ → NH₄⁺",
+      "NH₄⁺ → NO₂⁻ → NO₃⁻",
+      "Chất hữu cơ → NH₄⁺"
     ],
-    "correctIndex": 1,
-    "hint": "Dù N₂ chiếm 78% khí quyển nhưng cây không trực tiếp hấp thụ được.",
-    "explanation": "Cây phải nhờ vi khuẩn cố định đạm hoặc tia chớp chuyển hóa N₂ thành NH₄⁺ và NO₃⁻."
+    "correctIndex": 2,
+    "hint": "Nitrosomonas và Nitrobacter lần lượt oxi hóa các dạng nitrogen.",
+    "explanation": "Quá trình nitrate hóa gồm hai bước: vi khuẩn Nitrosomonas oxi hóa NH₄⁺ thành NO₂⁻, rồi Nitrobacter oxi hóa NO₂⁻ thành NO₃⁻ (dạng thực vật dễ hấp thụ). N₂ → NH₄⁺ là cố định đạm, NO₃⁻ → N₂ là phản nitrate hóa, chất hữu cơ → NH₄⁺ là amôn hóa; đây là các giai đoạn khác trong chu trình nitrogen."
   },
   {
     "id": "B12_32_07",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Nhóm vi khuẩn nào gây thất thoát đạm trong đất (chuyển hóa NO₃⁻ thành N₂ bay lên khí quyển) khi đất bị ngập úng, thiếu khí O₂?",
+    "topic": "Chu trình nước",
+    "category": "theory",
+    "difficulty": "medium",
+    "question": "Việc chặt phá rừng bừa bãi ở đầu nguồn ảnh hưởng đến chu trình nước như thế nào?",
     "options": [
-      "Vi khuẩn nitrat hóa",
-      "Vi khuẩn amôn hóa",
-      "Vi khuẩn cố định đạm",
-      "Vi khuẩn phản nitrat hóa (kị khí)"
+      "Làm tăng lượng hơi nước thoát qua lá cây",
+      "Làm tăng khả năng giữ nước của đất",
+      "Không ảnh hưởng đến chu trình nước",
+      "Giảm sự thoát hơi nước và khả năng giữ nước của đất, làm giảm lượng mưa cục bộ, tăng nguy cơ lũ lụt và xói mòn"
     ],
     "correctIndex": 3,
-    "hint": "Làm đất nghèo dinh dưỡng đạm nên nông dân phải xới đất cho thoáng khí.",
-    "explanation": "Vi khuẩn phản nitrat hóa hoạt động mạnh trong điều kiện yếm khí làm mất nitrat trong đất."
+    "hint": "Rừng giữ nước và duy trì độ ẩm không khí.",
+    "explanation": "Thảm thực vật rừng làm chậm dòng chảy mặt, giữ nước trong đất và thoát hơi nước tạo mây, mưa. Khi rừng bị chặt phá, đất khó giữ nước, nước chảy tràn gây lũ lụt, xói mòn; thoát hơi nước giảm nên độ ẩm không khí và lượng mưa cục bộ giảm, có thể dẫn tới hạn hán. Vì vậy bảo vệ rừng đầu nguồn rất quan trọng cho điều hòa chu trình nước."
   },
   {
     "id": "B12_32_08",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
+    "topic": "Hiệu suất sinh thái tổng hợp",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Nếu một bậc dinh dưỡng nhận được 20.000 kcal và truyền lên bậc kế tiếp 1.600 kcal thì hiệu suất sinh thái giữa hai bậc đó bằng bao nhiêu?",
+    "question": "Trong một chuỗi thức ăn, sinh vật sản xuất tích lũy 2 × 10⁸ kcal, sinh vật tiêu thụ bậc 3 (bậc dinh dưỡng cấp 4) chỉ tích lũy được 1,2 × 10⁶ kcal. Hiệu suất sinh thái từ sinh vật sản xuất đến sinh vật tiêu thụ bậc 3 là:",
     "options": [
-      "8%",
-      "12%",
-      "10%",
-      "80%"
+      "1,67%",
+      "0,6%",
+      "6%",
+      "0,06%"
     ],
-    "correctIndex": 0,
-    "hint": "H = (Năng lượng bậc sau / Năng lượng bậc trước) × 100%.",
-    "explanation": "H = (1.600 / 20.000) × 100% = 8%."
+    "correctIndex": 1,
+    "hint": "Hiệu suất = năng lượng bậc cuối / năng lượng sinh vật sản xuất × 100%.",
+    "explanation": "Hiệu suất = (1,2 × 10⁶)/(2 × 10⁸) × 100% = 0,006 × 100% = 0,6%. Điều này cho thấy chỉ một phần rất nhỏ năng lượng ở sinh vật sản xuất đến được bậc dinh dưỡng cuối. Phương án 6% và 0,06% sai bậc 10; phương án 1,67% là kết quả chia ngược (2 × 10⁸ chia cho 1,2 × 10⁶ ≈ 167 rồi nhầm đơn vị)."
   },
   {
     "id": "B12_32_09",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
+    "topic": "Tính lượng CO₂ trong quang hợp",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Trong chu trình nước toàn cầu, thực vật đóng vai trò quan trọng nào?",
+    "question": "Phương trình quang hợp: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (C = 12, H = 1, O = 16). Để tổng hợp 90 g glucose, cây cần hấp thụ bao nhiêu gam CO₂?",
     "options": [
-      "Hút nước từ đất, thoát hơi nước qua khí khổng điều hòa khí hậu và giữ nước ngầm, hạn chế xói mòn lũ lụt",
-      "Biến nước ngọt thành nước mặn",
-      "Tiêu hủy hoàn toàn lượng nước trên Trái Đất",
-      "Ngăn cản hoàn toàn mưa rơi xuống đất"
+      "66 g",
+      "264 g",
+      "88 g",
+      "132 g"
     ],
-    "correctIndex": 0,
-    "hint": "Rừng là 'bọt biển' khổng lồ giữ nước cho lục địa.",
-    "explanation": "Thảm thực vật giúp nước mưa thấm xuống tầng ngầm và làm dịu khí hậu qua thoát hơi nước."
+    "correctIndex": 3,
+    "hint": "Tính số mol glucose (M = 180), từ đó suy ra số mol CO₂ (gấp 6 lần) và khối lượng (M = 44).",
+    "explanation": "Số mol glucose = 90/180 = 0,5 mol. Theo phương trình, 1 mol glucose cần 6 mol CO₂ nên cần 0,5 × 6 = 3 mol CO₂, khối lượng = 3 × 44 = 132 g. Phương án 88 g ứng với 2 mol CO₂ (thiếu), phương án 264 g ứng với 6 mol CO₂ (dùng 180 g glucose), phương án 66 g ứng với 1,5 mol CO₂. Lượng O₂ thải ra tương ứng 3 mol, tức 96 g."
   },
   {
     "id": "B12_32_10",
     "week": 32,
     "semester": 2,
     "stage": 4,
-    "topic": "Dòng năng lượng & chu trình sinh địa hóa",
-    "category": "exam",
+    "topic": "Tích lũy sinh học",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Vì sao ăn các loại thực phẩm ở bậc dinh dưỡng thấp (ngũ cốc, rau quả) lại tiết kiệm tài nguyên và nuôi sống được nhiều người hơn so với ăn thịt động vật ăn thịt bậc cao?",
+    "question": "Một chất độc không phân hủy (như DDT) có nồng độ 0,5 ppm trong tảo (bậc dinh dưỡng cấp 1). Giả sử qua mỗi bậc dinh dưỡng kế tiếp, nồng độ chất này trong cơ thể sinh vật tăng gấp 10 lần. Chim ăn cá ở bậc dinh dưỡng cấp 5 có nồng độ chất độc xấp xỉ là:",
     "options": [
-      "Vì thực vật chứa nhiều chất độc hơn",
-      "Vì giảm số bước chuyển bậc dinh dưỡng nên hạn chế thất thoát tới 90% năng lượng qua mỗi bậc",
-      "Vì tháp năng lượng bị đảo ngược ở đất liền",
-      "Vì động vật không có năng lượng"
+      "5000 ppm",
+      "50000 ppm",
+      "500 ppm",
+      "2500 ppm"
     ],
-    "correctIndex": 1,
-    "hint": "Liên hệ trực tiếp với hiệu suất sinh thái 10%.",
-    "explanation": "Rút ngắn chuỗi thức ăn giúp tận dụng tối đa năng lượng sơ cấp từ thực vật."
+    "correctIndex": 0,
+    "hint": "Từ cấp 1 lên cấp 5 có 4 lần chuyển bậc; mỗi lần nồng độ nhân với 10.",
+    "explanation": "Từ bậc dinh dưỡng cấp 1 đến cấp 5 có 4 lần chuyển bậc, mỗi lần nồng độ tăng gấp 10: 0,5 × 10⁴ = 5000 ppm. Hiện tượng chất độc tích lũy và khuếch đại ở các bậc dinh dưỡng cao gọi là tích lũy sinh học (khuếch đại sinh học). Phương án 500 ppm ứng với 3 lần chuyển, phương án 50000 ppm ứng với 5 lần chuyển, phương án 2500 ppm không ứng với phép nhân nào của đề."
   },
   {
     "id": "B12_33_01",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
+    "topic": "Nguyên nhân suy giảm đa dạng sinh học",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Đa dạng sinh học được đánh giá ở ba cấp độ chính nào?",
+    "question": "Nguyên nhân chính làm suy giảm đa dạng sinh học hiện nay là:",
     "options": [
-      "Đa dạng khí hậu, đa dạng địa hình",
-      "Chỉ tính số lượng cá thể của một loài",
-      "Đa dạng đất, đa dạng đá và đa dạng nước",
-      "Đa dạng di truyền (đa dạng gen), đa dạng loài và đa dạng hệ sinh thái"
+      "Sự gia tăng tần số đột biến tự nhiên",
+      "Mất và chia cắt nơi sống, khai thác quá mức, ô nhiễm, loài ngoại lai xâm hại và biến đổi khí hậu",
+      "Sự phát triển của các loài ăn thực vật",
+      "Hoạt động của núi lửa duy nhất"
     ],
-    "correctIndex": 3,
-    "hint": "Từ cấp độ phân tử (gen) → cấp độ loài → cấp độ hệ sinh thái.",
-    "explanation": "Ba cấp độ này liên kết chặt chẽ tạo nên sự phong phú của sinh quyển."
+    "correctIndex": 1,
+    "hint": "Các nguyên nhân chủ yếu liên quan đến hoạt động của con người.",
+    "explanation": "Đa dạng sinh học suy giảm chủ yếu do tác động của con người: phá rừng, chia cắt và mất nơi sống; khai thác, săn bắt quá mức; ô nhiễm môi trường; du nhập loài ngoại lai xâm hại; biến đổi khí hậu toàn cầu. Đột biến tự nhiên, sự phát triển của loài ăn thực vật hay núi lửa không phải nguyên nhân chính của sự suy giảm đa dạng sinh học ở quy mô hiện nay."
   },
   {
     "id": "B12_33_02",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
+    "topic": "Bảo tồn nguyên vị và chuyển vị",
     "category": "theory",
     "difficulty": "easy",
-    "question": "Nguyên nhân hàng đầu làm suy giảm đa dạng sinh học trên Trái Đất hiện nay là:",
+    "question": "Biện pháp bảo tồn nguyên vị (in situ) đa dạng sinh học là:",
     "options": [
-      "Mất và phân mảnh sinh cảnh sống tự nhiên do hoạt động của con người (phá rừng, đô thị hóa, nông nghiệp hóa)",
-      "Hoạt động quang hợp của thực vật",
-      "Quá trình diễn thế tự nhiên ổn định",
-      "Thủy triều lên xuống hàng ngày"
+      "Nuôi, trồng loài ngoài môi trường tự nhiên trong vườn thú, vườn thực vật",
+      "Lưu giữ tinh trùng, trứng ở nhiệt độ thấp",
+      "Bảo vệ loài ngay trong môi trường sống tự nhiên của chúng (vườn quốc gia, khu bảo tồn thiên nhiên)",
+      "Lưu giữ hạt giống trong ngân hàng gene"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng với khai thác quá mức, ô nhiễm, sinh vật ngoại lai xâm hại và biến đổi khí hậu.",
-    "explanation": "Phá hủy môi trường sống tước đoạt nơi ở và nguồn thức ăn của hàng triệu loài."
+    "correctIndex": 2,
+    "hint": "Nguyên vị nghĩa là tại chỗ, ở nơi sinh vật sống tự nhiên.",
+    "explanation": "Bảo tồn nguyên vị (in situ) là bảo vệ các loài và hệ sinh thái ngay trong môi trường sống tự nhiên như vườn quốc gia (Cúc Phương, Cát Tiên), khu bảo tồn thiên nhiên. Bảo tồn chuyển vị (ex situ) là đưa loài ra khỏi môi trường sống tự nhiên để bảo vệ ở vườn thú, vườn thực vật, ngân hàng gene (hạt giống, mô, tinh trùng, trứng)."
   },
   {
     "id": "B12_33_03",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
-    "category": "application",
-    "difficulty": "medium",
-    "question": "Biện pháp bảo tồn nguyên vị (In-situ conservation) là gì?",
+    "topic": "Phát triển bền vững",
+    "category": "theory",
+    "difficulty": "easy",
+    "question": "Phát triển bền vững là sự phát triển:",
     "options": [
-      "Thả động vật ngoại lai vào rừng",
-      "Bảo tồn các loài sinh vật ngay trong môi trường sống tự nhiên của chúng (xây dựng vườn quốc gia, khu bảo tồn thiên nhiên, khu dự trữ sinh quyển)",
-      "Đưa tất cả thú rừng về nuôi trong lồng sắt tại thành phố",
-      "Chỉ lưu giữ hạt giống trong tủ lạnh"
+      "Khai thác tối đa tài nguyên để tăng thu nhập",
+      "Chỉ bảo vệ môi trường mà không phát triển kinh tế",
+      "Đáp ứng nhu cầu của thế hệ hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của các thế hệ tương lai",
+      "Chỉ tập trung vào tăng trưởng kinh tế bằng mọi giá"
     ],
-    "correctIndex": 1,
-    "hint": "In-situ = tại chỗ; Ex-situ = chuyển vị (vườn thú, ngân hàng gen).",
-    "explanation": "Bảo tồn nguyên vị giữ nguyên được các mối quan hệ sinh thái và quá trình tiến hóa tự nhiên."
+    "correctIndex": 2,
+    "hint": "Phát triển bền vững cân bằng giữa kinh tế, xã hội và môi trường.",
+    "explanation": "Phát triển bền vững là sự phát triển đáp ứng được nhu cầu của hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của các thế hệ tương lai, kết hợp hài hòa ba trụ cột kinh tế, xã hội, môi trường. Các phương án chỉ chú trọng một mặt (tăng trưởng bằng mọi giá, khai thác tối đa tài nguyên hay chỉ bảo vệ mà không phát triển) đều không phải phát triển bền vững."
   },
   {
     "id": "B12_33_04",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
-    "category": "application",
+    "topic": "Diễn thế thứ sinh",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Loài ngoại lai xâm hại (như ốc bươu vàng, cây mai dương, rùa tai đỏ) gây tác hại lớn cho hệ sinh thái bản địa vì:",
+    "question": "Đặc điểm nào sau đây đúng với diễn thế thứ sinh?",
     "options": [
-      "Không có thiên địch tự nhiên ở vùng đất mới nên sinh sản bùng nổ, cạnh tranh lấn át và tiêu diệt các loài bản địa",
-      "Chúng tự động chết hết sau 1 tuần",
-      "Chúng làm sạch hoàn toàn nguồn nước",
-      "Chúng giúp tăng số lượng loài quý hiếm"
+      "Không chịu ảnh hưởng của nhân tố ngoại cảnh",
+      "Bắt đầu từ môi trường đã có một quần xã sinh vật từng sinh sống nhưng bị hủy hoại, thường diễn ra nhanh hơn diễn thế nguyên sinh",
+      "Luôn dẫn đến quần xã suy thoái",
+      "Bắt đầu từ môi trường trống trơn chưa có sinh vật"
     ],
-    "correctIndex": 0,
-    "hint": "Ví dụ ốc bươu vàng phá hoại mùa màng và lấn át ốc nhồi, ốc vặn bản địa.",
-    "explanation": "Kiểm soát loài ngoại lai xâm hại là nhiệm vụ quan trọng trong bảo tồn đa dạng sinh học."
+    "correctIndex": 1,
+    "hint": "Đất còn lại các mầm sống như hạt, rễ, thân ngầm.",
+    "explanation": "Diễn thế thứ sinh xảy ra ở môi trường đã từng có quần xã (rừng bị cháy, đồng ruộng bỏ hoang), đất còn dinh dưỡng và mầm sống nên diễn ra nhanh hơn diễn thế nguyên sinh, có thể dẫn đến quần xã ổn định hoặc quần xã suy thoái tùy điều kiện. Diễn thế nguyên sinh mới bắt đầu từ môi trường trống trơn. Diễn thế luôn chịu tác động của cả nhân tố bên trong và bên ngoài."
   },
   {
     "id": "B12_33_05",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
-    "category": "application",
+    "topic": "Biến đổi khí hậu",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "'Phát triển bền vững' được hiểu đúng là:",
+    "question": "Biện pháp nào sau đây góp phần giảm thiểu biến đổi khí hậu?",
     "options": [
-      "Sự phát triển đáp ứng nhu cầu của thế hệ hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của các thế hệ tương lai (hài hòa kinh tế – xã hội – môi trường)",
-      "Ngừng mọi hoạt động sản xuất công nghiệp và nông nghiệp",
-      "Khai thác toàn bộ tài nguyên thật nhanh để tăng trưởng GDP bằng mọi giá",
-      "Chỉ quan tâm đến lợi ích kinh tế trước mắt"
+      "Giảm đốt nhiên liệu hóa thạch, tăng sử dụng năng lượng tái tạo và trồng rừng",
+      "Tăng sử dụng phân bón hóa học không kiểm soát",
+      "Phá rừng để mở rộng đất canh tác",
+      "Tăng khai thác than đá"
     ],
     "correctIndex": 0,
-    "hint": "Ba trụ cột: Kinh tế – Xã hội – Môi trường.",
-    "explanation": "Phát triển bền vững đặt tăng trưởng kinh tế trong giới hạn chịu đựng của hệ sinh thái."
+    "hint": "Cần giảm phát thải khí nhà kính và tăng khả năng hấp thụ CO₂.",
+    "explanation": "Biến đổi khí hậu chủ yếu do nồng độ khí nhà kính (CO₂, CH₄, N₂O) tăng. Giảm đốt than, dầu, khí; dùng năng lượng gió, mặt trời; trồng và bảo vệ rừng sẽ giảm phát thải và tăng hấp thụ CO₂. Tăng khai thác than, phá rừng hay lạm dụng phân bón (sinh ra N₂O) đều làm tăng khí nhà kính nên góp phần làm nghiêm trọng hơn biến đổi khí hậu."
   },
   {
     "id": "B12_33_06",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
-    "category": "application",
+    "topic": "Loài ngoại lai xâm hại",
+    "category": "theory",
     "difficulty": "medium",
-    "question": "Hành lang đa dạng sinh học (kết nối các khu rừng bị chia cắt bằng dải cây xanh) có tác dụng sinh thái gì?",
+    "question": "Ốc bươu vàng du nhập vào Việt Nam gây thiệt hại lớn cho lúa. Đây là ví dụ về tác động của:",
     "options": [
-      "Làm giảm diện tích rừng",
-      "Chỉ để làm đẹp đường cao tốc",
-      "Giúp động vật di chuyển, tìm kiếm thức ăn, bạn tình và trao đổi gen giữa các quần thể bị cô lập, tránh suy thoái cận huyết",
-      "Ngăn cản động vật giao phối"
+      "Diễn thế nguyên sinh",
+      "Cách li địa lí giữa các quần thể",
+      "Quan hệ cộng sinh",
+      "Loài ngoại lai xâm hại gây mất cân bằng sinh thái và suy giảm loài bản địa"
     ],
-    "correctIndex": 2,
-    "hint": "Khắc phục tác hại của sự phân mảnh sinh cảnh.",
-    "explanation": "Kết nối sinh cảnh duy trì dòng gen và kích thước quần thể an toàn cho các loài lớn."
+    "correctIndex": 3,
+    "hint": "Loài du nhập không có thiên địch tự nhiên, sinh sản mạnh ở môi trường mới.",
+    "explanation": "Ốc bươu vàng là loài ngoại lai du nhập, ở môi trường mới không có hoặc ít thiên địch nên phát triển nhanh, ăn hại lúa và cạnh tranh với ốc bản địa, gây mất cân bằng sinh thái và có thể làm suy giảm các loài bản địa. Đây là một trong những nguyên nhân làm suy giảm đa dạng sinh học. Đây không phải cộng sinh (không có lợi cho bên kia) hay diễn thế nguyên sinh."
   },
   {
     "id": "B12_33_07",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
-    "category": "advanced",
-    "difficulty": "hard",
-    "question": "Biện pháp nào góp phần vừa bảo vệ môi trường vừa phát triển kinh tế tuần hoàn?",
+    "topic": "Chọn biện pháp phát triển bền vững",
+    "category": "application",
+    "difficulty": "medium",
+    "question": "Biện pháp nào sau đây phù hợp với định hướng phát triển bền vững trong nông nghiệp?",
     "options": [
-      "Tiết kiệm tài nguyên, tái chế – tái sử dụng chất thải (biến phụ phẩm thành nguyên liệu đầu vào), sử dụng năng lượng tái tạo",
-      "Đốt rơm rạ ngoài đồng gây khói bụi",
-      "Xả thẳng nước thải chưa xử lý ra sông",
-      "Sử dụng đồ nhựa dùng một lần thật nhiều rồi chôn lấp"
+      "Đốt rơm rạ, phá rừng để mở rộng diện tích",
+      "Lạm dụng thuốc trừ sâu hóa học",
+      "Độc canh một giống cây trên diện tích lớn",
+      "Luân canh, xen canh, dùng phân hữu cơ và biện pháp phòng trừ sinh học"
     ],
-    "correctIndex": 0,
-    "hint": "Kinh tế tuần hoàn khép kín vòng đời vật liệu thay cho kinh tế tuyến tính 'khai thác – dùng – vứt bỏ'.",
-    "explanation": "Kinh tế tuần hoàn giảm khai thác tài nguyên nguyên sinh và giảm phát thải ra môi trường."
+    "correctIndex": 3,
+    "hint": "Biện pháp phải bảo vệ đất, nước và đa dạng sinh học để canh tác lâu dài.",
+    "explanation": "Luân canh, xen canh giúp bảo vệ đất, hạn chế sâu bệnh; phân hữu cơ cải tạo đất; phòng trừ sinh học (dùng thiên địch) hạn chế ô nhiễm. Đó là các biện pháp duy trì năng suất lâu dài mà không làm cạn kiệt tài nguyên. Đốt rơm rạ, phá rừng, lạm dụng thuốc trừ sâu và độc canh gây ô nhiễm, xói mòn, mất đa dạng sinh học nên không bền vững."
   },
   {
     "id": "B12_33_08",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
+    "topic": "Tính diện tích rừng hấp thụ CO₂",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Sinh thái học phục hồi (Restoration ecology) sử dụng biện pháp 'xử lý sinh học' (Bioremediation) nhằm mục đích gì?",
+    "question": "Một nhà máy thải ra 4000 tấn CO₂ mỗi năm. Biết 1 ha rừng trồng hấp thụ trung bình 8 tấn CO₂ mỗi năm. Để hấp thụ hết lượng CO₂ do nhà máy thải ra thì cần ít nhất bao nhiêu ha rừng?",
     "options": [
-      "Sử dụng vi sinh vật hoặc thực vật để phân hủy, hấp thụ chất ô nhiễm (dầu tràn, kim loại nặng) làm sạch đất và nước",
-      "Dùng hóa chất độc mạnh hơn để tẩy rửa",
-      "Chặt hết cây cối quanh khu công nghiệp",
-      "San lấp toàn bộ vùng đất ô nhiễm"
+      "50 ha",
+      "500 ha",
+      "32000 ha",
+      "320 ha"
     ],
-    "correctIndex": 0,
-    "hint": "Ví dụ trồng cây dương xỉ hấp thụ asen hoặc thả vi khuẩn phân hủy dầu.",
-    "explanation": "Xử lý sinh học là giải pháp thân thiện môi trường để phục hồi các hệ sinh thái suy thoái."
+    "correctIndex": 1,
+    "hint": "Diện tích cần = lượng CO₂ thải / lượng CO₂ hấp thụ trên 1 ha.",
+    "explanation": "Diện tích rừng cần thiết = 4000 tấn/năm ÷ 8 tấn/ha/năm = 500 ha. Phương án 32000 do nhân 4000 × 8 thay vì chia. Phương án 50 ha là sai bậc 10 khi chia. Phương án 320 ha không ứng với phép tính nào. Kết quả cho thấy việc giảm phát thải tại nguồn hiệu quả hơn việc chỉ dựa vào trồng rừng bù đắp."
   },
   {
     "id": "B12_33_09",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
+    "topic": "So sánh độ đa dạng hai quần xã",
     "category": "advanced",
     "difficulty": "hard",
-    "question": "Hiện tượng 'phú dưỡng hóa' (Eutrophication) ở ao hồ do dư thừa phân bón đạm, lân chảy tràn gây ra hậu quả gì?",
+    "question": "Quần xã A có 4 loài, mỗi loài 25 cá thể; quần xã B có 4 loài với số cá thể lần lượt là 85, 5, 5, 5. Chỉ số đa dạng Simpson D = 1 − Σpᵢ² của quần xã B là:",
     "options": [
-      "Làm giảm nhiệt độ Trái Đất",
-      "Nước hồ trở nên trong vắt và giàu oxi hơn",
-      "Đa dạng sinh học tăng mạnh",
-      "Tảo sinh sôi dày đặc rồi chết hàng loạt làm vi khuẩn phân hủy tiêu thụ cạn kiệt O₂ hòa tan, khiến cá tôm chết ngạt"
+      "0,73",
+      "0,27",
+      "0,75",
+      "0,85"
     ],
-    "correctIndex": 3,
-    "hint": "Thừa dinh dưỡng gây bùng phát tảo nở hoa và thiếu oxi tầng đáy.",
-    "explanation": "Kiểm soát lượng phân bón nông nghiệp và xử lý nước thải sinh hoạt giúp ngăn ngừa phú dưỡng."
+    "correctIndex": 1,
+    "hint": "Với B: pᵢ = 0,85; 0,05; 0,05; 0,05.",
+    "explanation": "Với quần xã B (tổng 100 cá thể): Σpᵢ² = 0,85² + 3 × 0,05² = 0,7225 + 0,0075 = 0,73; D = 1 − 0,73 = 0,27. Với quần xã A: Σpᵢ² = 4 × 0,25² = 0,25, D = 0,75. Vậy A đa dạng hơn B dù có cùng số loài vì các loài trong A phân bố đều, còn B có một loài chiếm ưu thế rất lớn. Phương án 0,73 là Σpᵢ² (chưa lấy 1 trừ), 0,75 là chỉ số của quần xã A."
   },
   {
     "id": "B12_33_10",
     "week": 33,
     "semester": 2,
     "stage": 4,
-    "topic": "Bảo tồn đa dạng sinh học & phát triển bền vững",
-    "category": "exam",
+    "topic": "Đánh giá các biện pháp bảo tồn",
+    "category": "advanced",
     "difficulty": "hard",
-    "question": "Vườn quốc gia nào ở Việt Nam nằm trên đảo, bảo vệ cả hệ sinh thái rừng nhiệt đới và rạn san hô biển?",
+    "question": "Cho các biện pháp: (1) xây dựng khu bảo tồn thiên nhiên; (2) cấm săn bắt, buôn bán động vật hoang dã; (3) nuôi nhốt tất cả các loài hoang dã trong vườn thú và không bảo vệ môi trường sống tự nhiên; (4) trồng rừng, phục hồi hệ sinh thái; (5) du nhập nhiều loài ngoại lai để tăng số loài; (6) giáo dục nâng cao nhận thức cộng đồng. Số biện pháp góp phần bảo tồn đa dạng sinh học đúng là:",
     "options": [
-      "Vườn quốc gia Ba Vì",
-      "Vườn quốc gia Tam Đảo",
-      "Vườn quốc gia Cúc Phương",
-      "Vườn quốc gia Cát Bà (Hải Phòng) / Côn Đảo (BR-VT) / Phú Quốc (Kiên Giang)"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
-    "correctIndex": 3,
-    "hint": "Các vườn quốc gia có cả hợp phần rừng trên đảo và hợp phần bảo tồn biển.",
-    "explanation": "Cát Bà, Côn Đảo, Phú Quốc là những mô hình bảo tồn đa hệ sinh thái rừng – biển tiêu biểu."
+    "correctIndex": 1,
+    "hint": "Loại biện pháp chỉ bảo tồn một phần hoặc gây hại cho loài bản địa.",
+    "explanation": "Các biện pháp (1), (2), (4), (6) đều đúng: bảo vệ nơi sống, chống khai thác quá mức, phục hồi hệ sinh thái và nâng cao nhận thức. Biện pháp (3) sai vì chỉ bảo tồn chuyển vị mà bỏ qua môi trường sống tự nhiên, không đủ cho đa số loài; biện pháp (5) sai vì loài ngoại lai có thể xâm hại, làm suy giảm loài bản địa. Vậy có 4 biện pháp đúng."
   },
   {
     "id": "B12_34_01",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Tính đặc hiệu của mã di truyền",
     "category": "exam",
     "difficulty": "easy",
-    "question": "Trong quá trình nhân đôi ADN, enzim nào làm nhiệm vụ tổng hợp mạch mới theo nguyên tắc bổ sung (A–T, G–X)?",
+    "question": "Tính đặc hiệu của mã di truyền thể hiện ở chỗ:",
     "options": [
-      "ADN polymerase",
-      "ARN polymerase",
-      "Restrictase",
-      "Pepsin"
+      "Nhiều bộ ba cùng mã hóa cho một loại amino acid",
+      "Mã di truyền được đọc liên tục theo từng cụm 3 nucleotide",
+      "Một bộ ba chỉ mã hóa cho một loại amino acid",
+      "Mọi loài sinh vật đều dùng chung một bộ mã di truyền"
     ],
-    "correctIndex": 0,
-    "hint": "Chỉ tổng hợp mạch mới theo chiều 5' → 3'.",
-    "explanation": "ADN polymerase lắp ghép các nuclêôtit tự do theo nguyên tắc bổ sung với mạch khuôn."
+    "correctIndex": 2,
+    "hint": "Đặc hiệu nghĩa là mỗi codon ứng với duy nhất một amino acid.",
+    "explanation": "Tính đặc hiệu của mã di truyền: một bộ ba chỉ mã hóa cho một loại amino acid (ví dụ UUU chỉ mã hóa phenylalanine). Nhiều bộ ba cùng mã hóa một amino acid là tính thoái hóa; đọc liên tục theo cụm 3 nucleotide, không gối lên nhau là tính liên tục; dùng chung cho mọi loài là tính phổ biến. Cần phân biệt bốn tính chất này vì đề thi thường hỏi dưới dạng nhận biết."
   },
   {
     "id": "B12_34_02",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Sinh vật tiêu thụ bậc 1",
     "category": "exam",
     "difficulty": "easy",
-    "question": "Ở sinh vật nhân thực, quá trình dịch mã tổng hợp chuỗi pôlipeptit diễn ra tại đâu?",
+    "question": "Trong một hệ sinh thái đồng cỏ, nhóm sinh vật nào sau đây thuộc sinh vật tiêu thụ bậc 1?",
     "options": [
-      "Trong ti thể duy nhất",
-      "Trên ribôxôm ở tế bào chất",
-      "Trên màng sinh chất",
-      "Trong nhân tế bào"
+      "Ếch ăn châu chấu",
+      "Cỏ",
+      "Châu chấu ăn cỏ",
+      "Nấm hoại sinh"
     ],
-    "correctIndex": 1,
-    "hint": "mARN rời nhân ra tế bào chất để gặp ribôxôm.",
-    "explanation": "Dịch mã diễn ra ở tế bào chất với sự tham gia của mARN, tARN và ribôxôm."
+    "correctIndex": 2,
+    "hint": "Sinh vật tiêu thụ bậc 1 ăn trực tiếp sinh vật sản xuất.",
+    "explanation": "Cỏ là sinh vật sản xuất. Châu chấu ăn cỏ là sinh vật tiêu thụ bậc 1. Ếch ăn châu chấu là sinh vật tiêu thụ bậc 2. Nấm hoại sinh là sinh vật phân giải, không thuộc bậc tiêu thụ trong chuỗi thức ăn. Cần xác định đúng sinh vật nào ăn trực tiếp sinh vật sản xuất để chọn đáp án."
   },
   {
     "id": "B12_34_03",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Thể tam bội",
     "category": "exam",
-    "difficulty": "medium",
-    "question": "Cơ thể có kiểu gen AaBb tự thụ phấn (các gen phân li độc lập). Tỉ lệ kiểu gen dị hợp cả 2 cặp (AaBb) ở đời con F₁ là:",
+    "difficulty": "easy",
+    "question": "Vì sao thể tam bội (3n) thường bất thụ?",
     "options": [
-      "1/4 (25%)",
-      "9/16",
-      "1/16",
-      "1/2"
+      "Thể tam bội không có khả năng quang hợp",
+      "Các NST không thể phân li đều ở giảm phân vì thiếu cặp tương đồng đầy đủ, nên không tạo được giao tử bình thường",
+      "Thể tam bội có quá ít NST",
+      "Thể tam bội luôn không có cơ quan sinh sản"
     ],
-    "correctIndex": 0,
-    "hint": "Tách riêng từng cặp: Aa × Aa cho 1/2 Aa; Bb × Bb cho 1/2 Bb.",
-    "explanation": "Tỉ lệ AaBb = (1/2) × (1/2) = 1/4 = 25%."
+    "correctIndex": 1,
+    "hint": "Ở giảm phân, các NST tương đồng phải bắt cặp để phân chia đều.",
+    "explanation": "Ở thể tam bội, mỗi loại NST có 3 chiếc, ở kì đầu giảm phân I không thể bắt cặp đồng đều (có thể 2 chiếc bắt cặp, 1 chiếc lẻ loi hoặc cả 3 liên kết), nên sự phân li NST về các cực rối loạn, tạo giao tử mất cân bằng về NST, hầu hết không có khả năng sống. Vì vậy thể tam bội thường bất thụ, được ứng dụng để tạo giống không hạt như dưa hấu, nho. Các phương án khác không đúng bản chất."
   },
   {
     "id": "B12_34_04",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Hoán vị gene ở phép lai phân tích",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Đột biến thay thế một cặp nuclêôtit ở vùng mã hóa của gene nhưng không làm thay đổi axit amin nào trong chuỗi pôlipeptit là dạng đột biến:",
+    "question": "Lai phân tích cơ thể AB/ab (A, B trội hoàn toàn) có tần số hoán vị gene 24%. Tỉ lệ cá thể mang kiểu hình trội cả hai tính trạng (A-B-) ở đời con là:",
     "options": [
-      "Đột biến dịch khung",
-      "Đột biến vô nghĩa (tạo bộ ba kết thúc)",
-      "Đột biến đồng nghĩa (đột biến câm)",
-      "Đột biến mất đoạn NST"
+      "12%",
+      "76%",
+      "24%",
+      "38%"
     ],
-    "correctIndex": 2,
-    "hint": "Nhờ tính thoái hóa của mã di truyền (nhiều bộ ba cùng mã hóa một axit amin).",
-    "explanation": "Đột biến đồng nghĩa không làm thay đổi cấu trúc và chức năng protein."
+    "correctIndex": 3,
+    "hint": "A-B- ở đời con là AB/ab; giao tử AB là giao tử liên kết có tỉ lệ (1 − f)/2.",
+    "explanation": "Giao tử liên kết AB = ab = (1 − 0,24)/2 = 38%; giao tử hoán vị Ab = aB = 12%. Cơ thể ab/ab chỉ cho giao tử ab nên đời con A-B- (AB/ab) = 38%. Phương án 12% là tỉ lệ A-bb hoặc aaB-. Phương án 24% là tần số hoán vị tổng. Phương án 76% là tổng hai kiểu hình giống bố mẹ (A-B- và aabb)."
   },
   {
     "id": "B12_34_05",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Tỉ lệ kiểu hình trội trong quần thể cân bằng",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Ở người, bệnh mù màu đỏ – lục do alen lặn nằm trên vùng không tương đồng của NST X quy định. Bố bị mù màu (XᵃY) và mẹ bình thường (XᴬXᴬ) sinh con gái. Xác suất con gái bị bệnh là:",
+    "question": "Quần thể ngẫu phối cân bằng di truyền, tần số allele lặn a là 0,4. Tỉ lệ cá thể mang kiểu hình trội (A trội hoàn toàn) là:",
     "options": [
-      "100%",
-      "0%",
-      "50%",
-      "25%"
+      "36%",
+      "60%",
+      "84%",
+      "96%"
     ],
-    "correctIndex": 1,
-    "hint": "Con gái luôn nhận 1 NST Xᴬ bình thường từ mẹ.",
-    "explanation": "Tất cả con gái có kiểu gen XᴬXᵃ nên 100% không biểu hiện bệnh (chỉ mang alen gây bệnh)."
+    "correctIndex": 2,
+    "hint": "Kiểu hình lặn = q²; kiểu hình trội = 1 − q².",
+    "explanation": "aa = q² = 0,4² = 0,16. Kiểu hình trội = 1 − 0,16 = 0,84 = 84% (gồm AA = 0,36 và Aa = 0,48). Phương án 60% là tần số allele A. Phương án 36% là tỉ lệ AA. Phương án 96% là kết quả sai khi lấy 1 − 0,04 (nhầm q² = 0,04 do bình phương 0,2 thay vì 0,4). Kiến thức nền: trong quần thể cân bằng, kiểu hình lặn aa chỉ gồm một kiểu gene nên bằng q²; phần còn lại 1 − q² là toàn bộ kiểu hình trội (AA và Aa). Các bước: q = 0,4 → q² = 0,16 → trội = 0,84."
   },
   {
     "id": "B12_34_06",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Gene liên kết X ở ruồi giấm",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Theo mô hình Operon Lac của Jacob và Monod ở vi khuẩn E. coli, khi môi trường KHÔNG có đường lactose thì:",
+    "question": "Ở ruồi giấm, allele W (mắt đỏ) trội so với w (mắt trắng), nằm trên NST X. Cho ruồi cái mắt đỏ dị hợp (XWXw) giao phối với ruồi đực mắt trắng (XwY). Tỉ lệ ruồi cái mắt trắng trong tổng số cá thể đời con là:",
     "options": [
-      "Protein ức chế bám vào vùng vận hành (Operator - O) làm ARN polymerase không trượt qua được, các gen cấu trúc không phiên mã",
-      "Các gen cấu trúc Z, Y, A phiên mã liên tục",
-      "Gen điều hòa lacI bị phá hủy",
-      "Lactose bám vào protein ức chế làm nó mất hoạt tính"
+      "50%",
+      "25%",
+      "12,5%",
+      "75%"
     ],
-    "correctIndex": 0,
-    "hint": "Cơ chế tiết kiệm năng lượng khi không có cơ chất cảm ứng.",
-    "explanation": "Khi không có lactose, operon ở trạng thái đóng (ức chế phiên mã)."
+    "correctIndex": 1,
+    "hint": "Viết sơ đồ lai: XWXw × XwY cho bốn kiểu gene con.",
+    "explanation": "XWXw × XwY cho 1 XWXw (cái mắt đỏ) : 1 XwXw (cái mắt trắng) : 1 XWY (đực mắt đỏ) : 1 XwY (đực mắt trắng), mỗi loại 25%. Vậy ruồi cái mắt trắng XwXw chiếm 25% tổng số. Phương án 50% là tỉ lệ ruồi mắt trắng chung (cả đực và cái) hoặc tỉ lệ cái mắt trắng trong số cái. Phương án 12,5% và 75% không ứng với số liệu."
   },
   {
     "id": "B12_34_07",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Kích thước quần thể",
     "category": "exam",
-    "difficulty": "hard",
-    "question": "Một phân tử ADN mạch kép có tổng số 3.000 nuclêôtit, trong đó số nuclêôtit loại A chiếm 20%. Số liên kết hiđrô của phân tử ADN này là:",
+    "difficulty": "medium",
+    "question": "Một quần thể có 2000 cá thể ở đầu năm. Trong năm có 120 cá thể được sinh ra, 60 cá thể chết, 30 cá thể nhập cư và 50 cá thể xuất cư. Kích thước quần thể cuối năm là:",
     "options": [
-      "3.000",
-      "3.900",
-      "3.600",
-      "4.200"
+      "2060",
+      "2140",
+      "2040",
+      "1920"
     ],
-    "correctIndex": 1,
-    "hint": "A = T = 20% × 3.000 = 600; G = X = 30% × 3.000 = 900. H = 2A + 3G.",
-    "explanation": "H = 2(600) + 3(900) = 1.200 + 2.700 = 3.900 liên kết hiđrô."
+    "correctIndex": 2,
+    "hint": "N = N₀ + sinh − tử + nhập cư − xuất cư.",
+    "explanation": "N = 2000 + 120 − 60 + 30 − 50 = 2040 cá thể. Phương án 2060 là kết quả khi bỏ qua cả nhập cư lẫn xuất cư (2000 + 120 − 60). Phương án 2140 do cộng cả số xuất cư (+50) thay vì trừ. Phương án 1920 do đảo dấu sinh và tử (2000 − 120 + 60 + 30 − 50). Các biến số làm tăng kích thước là sinh và nhập cư, làm giảm là tử và xuất cư."
   },
   {
     "id": "B12_34_08",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Xác suất kiểu hình một tính trạng trội",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Trong một quần thể cây đậu Hà Lan (tự thụ phấn), có tỉ lệ kiểu gen ban đầu: 0,4 AA : 0,4 Aa : 0,2 aa. Sau 2 thế hệ tự thụ phấn, tỉ lệ kiểu gen đồng hợp lặn aa là:",
+    "question": "Cho phép lai AaBbDd × AaBbDd (các gene phân li độc lập, trội hoàn toàn). Tỉ lệ cá thể có đúng một tính trạng trội và hai tính trạng lặn ở đời con là:",
     "options": [
-      "0,30 (30%)",
-      "0,35 (35%)",
-      "0,40 (40%)",
-      "0,20 (20%)"
+      "3/64",
+      "3/8",
+      "9/64",
+      "27/64"
     ],
-    "correctIndex": 1,
-    "hint": "Ở F₂, Aa giảm từ 0,4 xuống 0,4 × (1/2)² = 0,1. Phần giảm đi (0,3) chia đôi cho AA và aa.",
-    "explanation": "aa = 0,2 + (0,4 - 0,1)/2 = 0,2 + 0,15 = 0,35 (35%)."
+    "correctIndex": 2,
+    "hint": "Có 3 cách chọn tính trạng trội; mỗi cách có xác suất (3/4)(1/4)(1/4).",
+    "explanation": "Xác suất một tính trạng trội là 3/4, lặn là 1/4. Một tính trạng trội và hai tính trạng lặn có 3 trường hợp (A-bbdd, aaB-dd, aabbD-), mỗi trường hợp có xác suất 3/4 × 1/4 × 1/4 = 3/64. Tổng = 3 × 3/64 = 9/64. Phương án 27/64 là tỉ lệ ba tính trạng đều trội. Phương án 3/64 chỉ là một trường hợp. Phương án 3/8 không ứng với phép tính nào."
   },
   {
     "id": "B12_34_09",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Phả hệ: sinh con gái bị bệnh",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Thể tam bội (3n) ở thực vật (như dưa hấu không hạt, chuối nhà) thường không có hạt vì:",
+    "question": "Bệnh do allele lặn a nằm trên NST thường. Người vợ bình thường có bố mẹ bình thường và em trai bị bệnh; người chồng bình thường có bố mẹ bình thường và chị gái bị bệnh. Xác suất cặp vợ chồng này sinh con đầu lòng là con gái bị bệnh là:",
     "options": [
-      "Hạt bị thối ngay khi thụ tinh",
-      "Trong giảm phân, bộ 3 NST tương đồng phân li không đều tạo giao tử lệch bội bất thụ",
-      "Hoa không có nhị và nhụy",
-      "Cây không ra hoa"
+      "1/6",
+      "1/9",
+      "1/36",
+      "1/18"
     ],
-    "correctIndex": 1,
-    "hint": "Số NST lẻ (3n) gây rối loạn bắt cặp và phân li ở kì sau I giảm phân.",
-    "explanation": "Giao tử bất thụ không tạo được hợp tử nên quả phát triển không có hạt."
+    "correctIndex": 3,
+    "hint": "Mỗi người đều là Aa với xác suất 2/3; nhân với 1/4 (aa) và 1/2 (con gái).",
+    "explanation": "Vợ có bố mẹ bình thường và em trai bị bệnh nên bố mẹ vợ đều Aa; vợ là AA hoặc Aa với tỉ lệ 1 : 2, tức Aa với xác suất 2/3. Tương tự chồng có chị gái bị bệnh nên Aa với xác suất 2/3. Con bị bệnh khi cả hai cùng Aa và con là aa: 2/3 × 2/3 × 1/4 = 1/9. Xác suất con gái bị bệnh = 1/9 × 1/2 = 1/18. Phương án 1/9 là xác suất con bị bệnh chưa xét giới tính. Phương án 1/36 do nhân thêm 1/2 một lần nữa. Phương án 1/6 là kết quả khi coi một người chắc chắn Aa, không đúng với dữ kiện. Mẹo: người bình thường có anh, chị hoặc em bị bệnh lặn (bố mẹ bình thường) là Aa với xác suất 2/3."
   },
   {
     "id": "B12_34_10",
     "week": 34,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 1",
+    "topic": "Năng lượng qua chuỗi thức ăn",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Trong lưới thức ăn rừng ngập mặn, nếu người ta đánh bắt quá mức cua biển (ăn ốc và giun), sự biến động nào có thể xảy ra đối với các loài là thức ăn trực tiếp của cua?",
+    "question": "Chuỗi thức ăn: cỏ → châu chấu → ếch → rắn. Năng lượng tích lũy ở cỏ là 1,2 × 10⁸ kcal. Hiệu suất chuyển hóa từ cỏ sang châu chấu là 8%, từ châu chấu sang ếch là 10%, từ ếch sang rắn là 12,5%. Năng lượng tích lũy ở rắn là:",
     "options": [
-      "Không có loài nào thay đổi",
-      "Cây đước biến mất ngay",
-      "Ốc và giun tuyệt chủng ngay",
-      "Số lượng ốc và giun có xu hướng tăng lên tạm thời"
+      "9,6 × 10⁵ kcal",
+      "9,6 × 10⁶ kcal",
+      "1,2 × 10⁶ kcal",
+      "1,2 × 10⁵ kcal"
     ],
     "correctIndex": 3,
-    "hint": "Giảm áp lực từ vật ăn thịt.",
-    "explanation": "Khi loài tiêu thụ bậc cao hơn giảm mạnh, con mồi trực tiếp của nó được giải phóng khỏi áp lực săn bắt nên tăng số lượng."
+    "hint": "Nhân năng lượng của cỏ lần lượt với 0,08; 0,1; 0,125.",
+    "explanation": "Châu chấu: 1,2 × 10⁸ × 0,08 = 9,6 × 10⁶ kcal. Ếch: 9,6 × 10⁶ × 0,1 = 9,6 × 10⁵ kcal. Rắn: 9,6 × 10⁵ × 0,125 = 1,2 × 10⁵ kcal. Phương án 9,6 × 10⁵ kcal là năng lượng ở ếch. Phương án 9,6 × 10⁶ kcal là năng lượng ở châu chấu. Phương án 1,2 × 10⁶ kcal sai bậc 10 khi nhân."
   },
   {
     "id": "B12_35_01",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Số NST thể tam bội",
     "category": "exam",
     "difficulty": "easy",
-    "question": "Dạng đột biến cấu trúc NST nào thường được ứng dụng để loại bỏ các gene có hại không mong muốn ra khỏi NST ở cây trồng?",
+    "question": "Loài thực vật có bộ NST lưỡng bội 2n = 20. Số NST trong tế bào sinh dưỡng của thể tam bội là:",
     "options": [
-      "Chuyển đoạn lớn NST",
-      "Mất đoạn nhỏ NST",
-      "Lặp đoạn NST",
-      "Đảo đoạn NST"
+      "30",
+      "21",
+      "40",
+      "60"
     ],
-    "correctIndex": 1,
-    "hint": "Làm mất đi đoạn mang gen xấu.",
-    "explanation": "Mất đoạn nhỏ thường không gây chết mà giúp loại bỏ gen bất lợi khỏi giống cây."
+    "correctIndex": 0,
+    "hint": "Thể tam bội có 3n NST, với n là số NST trong bộ đơn bội.",
+    "explanation": "Với 2n = 20 thì n = 10. Thể tam bội có 3n = 30 NST. Phương án 40 là thể tứ bội (4n). Phương án 21 là thể ba (2n + 1). Phương án 60 là thể lục bội (6n). Cần phân biệt đa bội (bội của n) với lệch bội (thêm hoặc bớt một vài NST). Các bước: 2n = 20 → n = 10 → 3n = 30. Thể tam bội thường bất thụ do các NST không bắt cặp và phân li đều trong giảm phân, được ứng dụng tạo giống không hạt."
   },
   {
     "id": "B12_35_02",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Hiệu suất sinh thái",
     "category": "exam",
     "difficulty": "easy",
-    "question": "Ví dụ nào sau đây minh họa cho hiện tượng 'thường biến' (sự mềm dẻo kiểu hình)?",
+    "question": "Trong hệ sinh thái, hiệu suất sinh thái giữa hai bậc dinh dưỡng liên tiếp trung bình khoảng:",
     "options": [
-      "Người bị bạch tạng có da và tóc màu trắng",
-      "Dưa hấu tam bội không hạt",
-      "Cây rau mác mọc trên cạn có lá hình mũi mác, mọc ngập nước có lá hình dải dài",
-      "Bò có 6 chân do đột biến gen"
+      "10%",
+      "50%",
+      "1%",
+      "90%"
     ],
-    "correctIndex": 2,
-    "hint": "Cùng một kiểu gen phản ứng tạo các kiểu hình khác nhau trước các điều kiện môi trường khác nhau.",
-    "explanation": "Thường biến giúp sinh vật thích nghi linh hoạt với môi trường và không di truyền cho đời sau."
+    "correctIndex": 0,
+    "hint": "Phần lớn năng lượng bị mất do hô hấp, tỏa nhiệt, chất thải.",
+    "explanation": "Trung bình chỉ khoảng 10% năng lượng của bậc dinh dưỡng trước được chuyển lên bậc dinh dưỡng sau (quy tắc 10%), phần lớn (khoảng 90%) bị mất qua hô hấp, nhiệt, chất thải và phần không tiêu hóa được. Vì vậy chuỗi thức ăn thường chỉ có 4 - 5 bậc dinh dưỡng và tháp năng lượng luôn có đáy rộng."
   },
   {
     "id": "B12_35_03",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Vai trò của chọn lọc tự nhiên",
     "category": "exam",
-    "difficulty": "medium",
-    "question": "Hoán vị gene (trao đổi chéo giữa hai crômatit khác nguồn gốc trong cặp NST kép tương đồng) xảy ra ở kì nào của giảm phân?",
+    "difficulty": "easy",
+    "question": "Theo thuyết tiến hóa tổng hợp hiện đại, nhân tố tiến hóa có vai trò định hướng quá trình tiến hóa là:",
     "options": [
-      "Kì cuối I giảm phân",
-      "Kì đầu I giảm phân",
-      "Kì sau nguyên phân",
-      "Kì giữa II giảm phân"
+      "Đột biến",
+      "Di - nhập gene",
+      "Phiêu bạt di truyền",
+      "Chọn lọc tự nhiên"
     ],
-    "correctIndex": 1,
-    "hint": "Khi các cặp NST kép tương đồng tiếp hợp thành cặp bốn.",
-    "explanation": "Trao đổi chéo ở kì đầu I tạo ra các giao tử tái tổ hợp, làm tăng biến dị tổ hợp."
+    "correctIndex": 3,
+    "hint": "Nhân tố này làm tăng tần số allele thích nghi theo hướng xác định.",
+    "explanation": "Chọn lọc tự nhiên quy định chiều hướng và nhịp độ tiến hóa vì nó phân hóa khả năng sống sót và sinh sản của các kiểu gene, làm tăng tần số allele thích nghi theo một hướng xác định. Đột biến cung cấp nguyên liệu sơ cấp, di - nhập gene và phiêu bạt di truyền làm thay đổi tần số allele một cách vô hướng."
   },
   {
     "id": "B12_35_04",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Xác suất cá thể thuần chủng trong quần thể cân bằng",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Tần số hoán vị gene (f) giữa hai gene liên kết trên một NST không bao giờ vượt quá bao nhiêu phần trăm?",
+    "question": "Quần thể ngẫu phối cân bằng di truyền có 25% cá thể mang kiểu hình lặn (aa). Lấy ngẫu nhiên một cá thể có kiểu hình trội, xác suất để cá thể đó có kiểu gene thuần chủng (AA) là:",
     "options": [
-      "50%",
-      "75%",
-      "25%",
-      "100%"
+      "1/4",
+      "1/3",
+      "2/3",
+      "1/2"
     ],
-    "correctIndex": 0,
-    "hint": "Khi mỗi tế bào giảm phân chỉ có tối đa 2 trong 4 crômatit trao đổi chéo.",
-    "explanation": "0% ≤ f ≤ 50%; nếu f = 50% thì hai gene phân li giống như phân li độc lập."
+    "correctIndex": 1,
+    "hint": "aa = 0,25 nên q = 0,5; tính tỉ lệ AA trong số cá thể trội.",
+    "explanation": "aa = q² = 0,25 ⇒ q = 0,5, p = 0,5. AA = p² = 0,25; Aa = 2pq = 0,5; kiểu hình trội = 0,75. Xác suất cá thể trội là AA = 0,25/0,75 = 1/3. Phương án 2/3 là xác suất cá thể trội là Aa. Phương án 1/4 là tỉ lệ AA trong toàn quần thể. Phương án 1/2 là tỉ lệ Aa trong toàn quần thể."
   },
   {
     "id": "B12_35_05",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Hoán vị gene trong phép lai phân tích dị hợp chéo",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Cơ thể có kiểu gen AB/ab (hai gene liên kết hoàn toàn) giảm phân bình thường cho tối đa mấy loại giao tử và tỉ lệ là bao nhiêu?",
+    "question": "Lai phân tích cây Ab/aB với cây ab/ab, tần số hoán vị gene 40% xảy ra ở cây Ab/aB. Tỉ lệ cây có kiểu hình A-bb ở đời con là:",
     "options": [
-      "2 loại giao tử: 50% AB và 50% ab",
-      "1 loại giao tử duy nhất",
-      "4 loại giao tử bằng nhau 25%",
-      "2 loại giao tử: 50% Ab và 50% aB"
+      "30%",
+      "10%",
+      "40%",
+      "20%"
     ],
     "correctIndex": 0,
-    "hint": "Liên kết hoàn toàn không có hoán vị gene.",
-    "explanation": "Hai NST trong cặp phân li về hai cực tạo 2 loại giao tử liên kết AB và ab với tỉ lệ 1:1."
+    "hint": "A-bb ở đời con là Ab/ab, hình thành từ giao tử Ab (giao tử liên kết) của cây dị hợp chéo.",
+    "explanation": "Cây Ab/aB (dị hợp chéo) có giao tử liên kết Ab = aB = (1 − 0,4)/2 = 30% và giao tử hoán vị AB = ab = 0,4/2 = 20%. Cây ab/ab chỉ cho giao tử ab nên A-bb (Ab/ab) = 30%. Phương án 20% là tỉ lệ A-B- (hoặc aabb). Phương án 40% là tần số hoán vị tổng. Phương án 10% do chia sai (f/4)."
   },
   {
     "id": "B12_35_06",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Xác suất kiểu hình A-B- từ AaBb × aaBb",
     "category": "exam",
     "difficulty": "medium",
-    "question": "Sự di truyền gene nằm trong ti thể hoặc lục lạp (di truyền ngoài nhân) có đặc điểm nổi bật nào?",
+    "question": "Cho phép lai AaBb × aaBb (hai cặp gene phân li độc lập, trội hoàn toàn). Tỉ lệ cá thể mang kiểu hình trội cả hai tính trạng (A-B-) ở đời con là:",
     "options": [
-      "Chỉ truyền từ bố cho con trai",
-      "Chỉ tồn tại ở động vật có vú",
-      "Kết quả phép lai thuận và lai nghịch khác nhau; tính trạng của đời con luôn biểu hiện giống mẹ (di truyền theo dòng mẹ)",
-      "Luôn tuân theo tỉ lệ 3:1 của Mendel"
+      "3/8",
+      "3/4",
+      "9/16",
+      "1/2"
     ],
-    "correctIndex": 2,
-    "hint": "Hợp tử nhận hầu hết tế bào chất từ trứng của mẹ.",
-    "explanation": "Tinh trùng hầu như không đóng góp tế bào chất nên gen ti thể, lục lạp di truyền theo dòng mẹ."
+    "correctIndex": 0,
+    "hint": "Aa × aa cho A- = 1/2; Bb × Bb cho B- = 3/4; nhân hai xác suất.",
+    "explanation": "Aa × aa cho đời con 1/2 Aa : 1/2 aa nên A- = 1/2. Bb × Bb cho 3/4 B- : 1/4 bb. Do phân li độc lập nên A-B- = 1/2 × 3/4 = 3/8. Phương án 3/4 là tỉ lệ B- (bỏ qua cặp Aa). Phương án 1/2 là tỉ lệ A-. Phương án 9/16 là tỉ lệ A-B- của phép lai AaBb × AaBb."
   },
   {
     "id": "B12_35_07",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Tốc độ tăng trưởng logistic",
     "category": "exam",
-    "difficulty": "hard",
-    "question": "Ở một loài thực vật, cơ thể có kiểu gen Ab/aB với tần số hoán vị gene f = 20%. Tỉ lệ loại giao tử mang hai alen lặn (ab) tạo ra là:",
+    "difficulty": "medium",
+    "question": "Một quần thể tăng trưởng theo mô hình logistic dN/dt = r·N·(K − N)/K, với r = 0,2/năm, K = 1000 và N hiện tại là 500. Tốc độ tăng trưởng tức thời là:",
     "options": [
-      "40%",
-      "5%",
-      "10%",
-      "20%"
+      "40 cá thể/năm",
+      "25 cá thể/năm",
+      "100 cá thể/năm",
+      "50 cá thể/năm"
     ],
-    "correctIndex": 2,
-    "hint": "Với kiểu gen dị hợp chéo Ab/aB, ab là giao tử hoán vị nên có tỉ lệ = f/2.",
-    "explanation": "ab = f/2 = 20%/2 = 10% (AB = ab = 10%; Ab = aB = 40%)."
+    "correctIndex": 3,
+    "hint": "Thay giá trị vào công thức; (K − N)/K = 0,5.",
+    "explanation": "dN/dt = 0,2 × 500 × (1000 − 500)/1000 = 0,2 × 500 × 0,5 = 50 cá thể/năm. Phương án 100 cá thể/năm = r·N là tốc độ theo tiềm năng sinh học (bỏ hệ số hạn chế 0,5). Phương án 40 và 25 là kết quả nhân sai hệ số. Ở N = K/2 tốc độ tăng trưởng của quần thể logistic đạt cực đại."
   },
   {
     "id": "B12_35_08",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Hoán vị gene kết hợp liên kết X",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Một đột biến điểm xảy ra ở giữa vùng mã hóa của một gene làm xuất hiện sớm một bộ ba kết thúc (UAA). Chuỗi pôlipeptit do gene đột biến tổng hợp sẽ thay đổi thế nào?",
+    "question": "Ở ruồi giấm, hai gene A và B cùng nằm trên NST X (vùng không tương đồng). Cho ruồi cái dị hợp chéo XAbXaB, tần số hoán vị gene 20%, giao phối với ruồi đực XABY. Tỉ lệ ruồi đực có kiểu hình lặn cả hai tính trạng (XabY) trong tổng số cá thể F1 là:",
     "options": [
-      "Chỉ thay đổi đúng 1 axit amin cuối cùng",
-      "Không hề thay đổi",
-      "Dài ra gấp đôi bình thường",
-      "Bị ngắn lại bất thường và thường mất chức năng sinh học"
+      "5%",
+      "10%",
+      "20%",
+      "2,5%"
     ],
-    "correctIndex": 3,
-    "hint": "Đột biến vô nghĩa (Nonsense mutation).",
-    "explanation": "Quá trình dịch mã dừng lại ngay khi ribôxôm gặp bộ ba kết thúc sớm."
+    "correctIndex": 0,
+    "hint": "Với dị hợp chéo, giao tử Xab là giao tử hoán vị, có tỉ lệ f/2; ruồi đực cho giao tử Y với tỉ lệ 1/2.",
+    "explanation": "Ruồi cái XAbXaB dị hợp chéo có giao tử liên kết XAb = XaB = (1 − 0,2)/2 = 40% và giao tử hoán vị XAB = Xab = 0,2/2 = 10%. Ruồi đực XABY cho 50% XAB và 50% Y. Ruồi đực XabY là kết hợp giữa giao tử Xab của cái (10%) và giao tử Y của đực (50%): 0,1 × 0,5 = 0,05 = 5%. Phương án 10% là tỉ lệ giao tử Xab ở cái. Phương án 20% là kết quả nếu nhầm giao tử Xab là giao tử liên kết (40%). Phương án 2,5% do chia thêm 2."
   },
   {
     "id": "B12_35_09",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Số kiểu gene tối đa trong quần thể",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Trong một hệ sinh thái, tỉ lệ sản lượng thứ cấp của động vật ăn cỏ tích lũy được là 1.200 kcal. Biết năng lượng tiêu hao qua hô hấp và chất thải của chúng là 10.800 kcal. Hiệu suất sử dụng năng lượng từ thức ăn thực vật (12.000 kcal) để tích lũy thành sinh khối động vật ăn cỏ là:",
+    "question": "Một gene có 3 allele nằm trên NST thường; một gene khác có 2 allele nằm trên NST X ở vùng không tương đồng với Y. Số kiểu gene tối đa trong quần thể về hai gene này là:",
     "options": [
-      "20%",
-      "5%",
-      "15%",
-      "10%"
+      "18",
+      "15",
+      "30",
+      "36"
     ],
-    "correctIndex": 3,
-    "hint": "Hiệu suất = (1.200 / 12.000) × 100%.",
-    "explanation": "H = (1.200 / 12.000) × 100% = 10%."
+    "correctIndex": 2,
+    "hint": "Gene thường 3 allele: 3 × 4/2 kiểu gene. Gene trên X 2 allele: XX có 3 kiểu gene, XY có 2 kiểu gene.",
+    "explanation": "Gene thường có 3 allele cho 3 × (3 + 1)/2 = 6 kiểu gene. Gene trên X có 2 allele: giới XX có 2 × (2 + 1)/2 = 3 kiểu gene, giới XY có 2 kiểu gene, tổng 5. Số kiểu gene tối đa về hai gene = 6 × 5 = 30. Phương án 18 = 6 × 3 chỉ tính giới XX. Phương án 15 và 36 là sai khi nhầm số kiểu gene ở giới XY hoặc dùng công thức khác."
   },
   {
     "id": "B12_35_10",
     "week": 35,
     "semester": 2,
     "stage": 4,
-    "topic": "Luyện đề tốt nghiệp THPT 2026 - Đề 2",
+    "topic": "Xác suất sinh con trai bệnh trong quần thể cân bằng",
     "category": "exam",
     "difficulty": "hard",
-    "question": "Khi làm bài thi Sinh học theo cấu trúc THPT mới (trắc nghiệm nhiều lựa chọn, Đúng/Sai và Trả lời ngắn), chiến thuật tránh mất điểm ở câu Đúng/Sai phả hệ hoặc di truyền quần thể là:",
+    "question": "Một bệnh do allele lặn nằm trên NST X (không có allele trên Y). Quần thể người cân bằng di truyền có 10% nam bị bệnh. Một người nam bình thường kết hôn với một người nữ bình thường chọn ngẫu nhiên trong quần thể. Xác suất họ sinh con đầu lòng là con trai bị bệnh là:",
     "options": [
-      "Bỏ qua bước kiểm tra cân bằng quần thể",
-      "Mặc định mọi bệnh di truyền đều nằm trên NST X",
-      "Xác định chắc chắn quy luật di truyền (trội/lặn, trên NST thường hay giới tính) và kiểm tra cân bằng Hardy - Weinberg trước khi tính từng ý a, b, c, d",
-      "Tính xác suất mà không nhân với xác suất giới tính khi đề hỏi 'con trai/con gái'"
+      "1/22",
+      "1/8",
+      "1/40",
+      "1/11"
     ],
-    "correctIndex": 2,
-    "hint": "Đọc kỹ đề xem quần thể đã cân bằng di truyền hay chưa trước khi áp dụng p² + 2pq + q².",
-    "explanation": "Xác định đúng bản chất di truyền và kiểm tra điều kiện áp dụng công thức giúp giải chính xác trọn vẹn các ý."
+    "correctIndex": 0,
+    "hint": "q = 0,1 nên nữ bình thường là XAXa với xác suất 2pq/(p² + 2pq); nếu người mẹ XAXa thì con trai bị bệnh với xác suất 1/4.",
+    "explanation": "Tỉ lệ nam bệnh = q = 0,1, p = 0,9. Ở nữ: XAXA = 0,81, XAXa = 0,18, XaXa = 0,01. Nữ bình thường chiếm 0,99, trong đó xác suất là XAXa = 0,18/0,99 = 2/11. Chồng bình thường là XAY. Nếu vợ XAXa thì con trai bị bệnh XaY chiếm 1/4 tổng số con. Xác suất = 2/11 × 1/4 = 1/22. Phương án 1/11 = 2/11 × 1/2 là kết quả khi dùng 1/2 thay vì 1/4 cho xác suất con trai bị bệnh. Phương án 1/8 = 1/2 × 1/4 xuất hiện khi lấy xác suất vợ dị hợp là 1/2 (bỏ qua số liệu quần thể). Phương án 1/40 không có cơ sở tính toán."
   }
 ];
 
