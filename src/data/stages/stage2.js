@@ -522,7 +522,7 @@ export const STAGE_2_QUESTIONS = [
     "topic": "Tổng và Hiệu",
     "category": "word_problems",
     "difficulty": "hard",
-    "question": "Hai số có tổng bằng 186. Biết giữa chúng có 5 số chẵn liên tiếp. Tìm số lớn.",
+    "question": "Hai số chẵn có tổng bằng 186. Biết giữa chúng có 4 số chẵn khác. Tìm số lớn.",
     "options": [
       "96",
       "98",
@@ -530,8 +530,8 @@ export const STAGE_2_QUESTIONS = [
       "88"
     ],
     "correctIndex": 1,
-    "hint": "Giữa chúng có 5 số chẵn nên hiệu của hai số là: 5 × 2 = 10 (hoặc xét tính chẵn lẻ: Hiệu = 10). Số lớn = (186 + 10) : 2 = 98.",
-    "explanation": "Bước 1: Theo cách giải quen thuộc của đề bài, giữa hai số có 5 số chẵn thì đề tính hiệu là 5 × 2 = 10.\nBước 2: Áp dụng công thức Tổng − Hiệu: Số lớn = (186 + 10) : 2 = 98 (số bé là 88).\nBước 3: Lưu ý kiểm tra lại: giữa 88 và 98 thực tế chỉ có 4 số chẵn (90, 92, 94, 96); đề bài bị lệch chẵn lẻ nên đáp án chọn theo ý đề là 98."
+    "hint": "Hai số chẵn có 4 số chẵn ở giữa nên hiệu của chúng là (4 + 1) × 2 = 10. Áp dụng công thức Tìm hai số khi biết tổng và hiệu.",
+    "explanation": "Bước 1: Hai số cần tìm đều là số chẵn và ở giữa chúng có 4 số chẵn khác nên hiệu của hai số là: (4 + 1) × 2 = 10.\nBước 2: Áp dụng công thức Tổng − Hiệu, tìm số lớn: (186 + 10) : 2 = 98 (số bé là 98 − 10 = 88).\nBước 3: Thử lại: 88 + 98 = 186 và giữa 88 với 98 có đúng 4 số chẵn là 90, 92, 94, 96. Vậy số lớn là 98."
   },
   {
     "id": "T12_09",
@@ -1100,7 +1100,7 @@ export const STAGE_2_QUESTIONS = [
       "10 196"
     ],
     "correctIndex": 1,
-    "hint": "Số bé nhất có 3 chữ số khác nhau là 102. Số lớn nhất có 2 chữ số khác nhau là 98. 102 × 98 = 9 996 (chú ý: 102 × 98 = 9 996).",
+    "hint": "Số bé nhất có 3 chữ số khác nhau là 102; số lớn nhất có 2 chữ số khác nhau là 98. Tách 102 = 100 + 2 để nhân nhẩm.",
     "explanation": "Bước 1: Số bé nhất có 3 chữ số khác nhau là 102; số lớn nhất có 2 chữ số khác nhau là 98.\nBước 2: Tách 102 = 100 + 2 để tính nhẩm: (100 + 2) × 98 = 9 800 + 196.\nBước 3: Cộng lại: 9 800 + 196 = 9 996."
   },
   {

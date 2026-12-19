@@ -378,7 +378,7 @@ export const STAGE_4_QUESTIONS = [
       "40 viên"
     ],
     "correctIndex": 1,
-    "hint": "Tổng số bi không đổi. Ban đầu An = 2/5 tổng số. Sau đó An = 1/3 tổng số. 2/5 - 1/3 = 1/15 tổng số = 4 viên -> Tổng số = 4 × 15 = 60 (hoặc 2/5-1/3 = 1/15 -> 60 viên). Thử lại: An 24, Bình 36 (24/36 = 2/3). An cho 4 còn 20, Bình có 40 (20/40 = 1/2). Tổng = 60.",
+    "hint": "Tổng số bi không đổi. So sánh phần số bi của An trước (2/5 tổng) và sau khi cho (1/3 tổng) để tìm phân số ứng với 4 viên bi.",
     "explanation": "Bước 1: Tổng số bi của hai bạn không đổi. Ban đầu An có 2/(2 + 3) = 2/5 tổng số bi; sau khi cho, An có 1/(1 + 2) = 1/3 tổng số bi.\nBước 2: Phân số chỉ 4 viên bi An đã cho: 2/5 − 1/3 = 6/15 − 5/15 = 1/15 tổng số bi.\nBước 3: Tổng số bi ban đầu của cả hai bạn là: 4 : 1/15 = 4 × 15 = 60 viên (thử: 24 và 36 → 20 và 40)."
   },
   {
@@ -522,16 +522,16 @@ export const STAGE_4_QUESTIONS = [
     "topic": "Tổng và Tỉ số",
     "category": "word_problems",
     "difficulty": "hard",
-    "question": "Hai số có tổng bằng 216. Nếu viết thêm chữ số 0 vào bên phải số bé thì được số lớn. Tìm số lớn.",
+    "question": "Hai số có tổng bằng 220. Nếu viết thêm chữ số 0 vào bên phải số bé thì được số lớn. Tìm số lớn.",
     "options": [
       "200",
-      "196",
+      "190",
       "180",
       "210"
     ],
-    "correctIndex": 1,
-    "hint": "Viết thêm số 0 vào bên phải nghĩa là số lớn gấp 10 lần số bé (Tỉ số 1/10). Tổng số phần: 1 + 10 = 11? Lưu ý: 216 không chia hết cho 11. Nếu tổng là 220: bé 20, lớn 200. Xét tổng 209: bé 19, lớn 190. Nếu số lớn gấp 9 lần hoặc tổng = 198: 198 : 11 = 18 -> lớn 180.",
-    "explanation": "Bước 1: Viết thêm chữ số 0 vào bên phải số bé được số lớn, nghĩa là số lớn gấp 10 lần số bé → tổng số phần là: 1 + 10 = 11 phần.\nBước 2: Theo cách tính Tổng − Tỉ: số bé ≈ 216 : 11 ≈ 19,636; số lớn ≈ 19,636 × 10 ≈ 196,36.\nBước 3: Lưu ý đề bài: 216 không chia hết cho 11 nên không có cặp số tự nhiên thỏa mãn đúng; làm tròn gần nhất là 196."
+    "correctIndex": 0,
+    "hint": "Viết thêm chữ số 0 vào bên phải số bé nghĩa là số lớn gấp 10 lần số bé (tỉ số 1/10). Tổng số phần bằng nhau là 1 + 10 = 11 phần.",
+    "explanation": "Bước 1: Viết thêm chữ số 0 vào bên phải số bé được số lớn, nghĩa là số lớn gấp 10 lần số bé → tổng số phần bằng nhau là: 1 + 10 = 11 phần.\nBước 2: Giá trị 1 phần (số bé) là: 220 : 11 = 20.\nBước 3: Số lớn là: 20 × 10 = 200 (thử lại: 20 + 200 = 220)."
   },
   {
     "id": "T30_09",
@@ -568,7 +568,7 @@ export const STAGE_4_QUESTIONS = [
       "5 năm"
     ],
     "correctIndex": 1,
-    "hint": "Hiện nay: cháu 9 tuổi, bà 63 tuổi (bà hơn cháu 54 tuổi). Khi cháu = 1/4 bà thì hiệu số phần là 3 phần = 54 -> cháu lúc đó = 54 : 3 = 18 tuổi. Sau số năm: 18 - 9 = 9 năm (hoặc 6 năm nếu bà hơn 54). Tính kỹ: 18 - 9 = 9 năm.",
+    "hint": "Tính tuổi cháu và tuổi bà hiện nay để tìm hiệu số tuổi không đổi, rồi giải bài toán Hiệu − Tỉ khi tuổi cháu bằng 1/4 tuổi bà.",
     "explanation": "Bước 1: Hiện nay: tổng số phần là 1 + 7 = 8 phần → tuổi cháu = 72 : 8 = 9 tuổi, tuổi bà = 63 tuổi. Hiệu tuổi không đổi là: 63 − 9 = 54 tuổi.\nBước 2: Khi tuổi cháu bằng 1/4 tuổi bà, hiệu số phần là: 4 − 1 = 3 phần ứng với 54 tuổi → tuổi cháu lúc đó = 54 : 3 = 18 tuổi.\nBước 3: Số năm nữa cần tìm: 18 − 9 = 9 năm (thử lại: 18 và 72, đúng tỉ lệ 1/4)."
   },
   {
@@ -693,16 +693,16 @@ export const STAGE_4_QUESTIONS = [
     "topic": "Hiệu và Tỉ số",
     "category": "word_problems",
     "difficulty": "hard",
-    "question": "Tìm hai số có hiệu bằng 165, biết rằng nếu xóa chữ số 0 ở tận cùng của số lớn thì ta được số bé.",
+    "question": "Tìm hai số có hiệu bằng 162, biết rằng nếu xóa chữ số 0 ở tận cùng của số lớn thì ta được số bé.",
     "options": [
-      "183 và 18",
-      "190 và 25",
-      "165 và 0",
+      "180 và 18",
+      "190 và 28",
+      "162 và 0",
       "180 và 15"
     ],
     "correctIndex": 0,
-    "hint": "Xóa chữ số 0 ở tận cùng nghĩa là số lớn gấp 10 lần số bé. Hiệu số phần: 10 - 1 = 9. Nhưng 165 : 9 không nguyên? Nếu hiệu bằng 162: 162:9 = 18 -> lớn 180, bé 18 (180 - 18 = 162).",
-    "explanation": "Bước 1: Xóa chữ số 0 ở tận cùng số lớn được số bé nghĩa là số lớn gấp 10 lần số bé → hiệu số phần là: 10 − 1 = 9 phần.\nBước 2: Kiểm tra phép chia: 165 : 9 = 18 (dư 3), không chia hết → đề bài bị lệch số (183 − 18 = 165 nhưng 183 không tận cùng bằng 0).\nBước 3: Lưu ý: theo đáp án gần nhất của đề chọn 183 và 18 (nếu sửa hiệu thành 162 thì hai số đúng là 180 và 18)."
+    "hint": "Xóa chữ số 0 ở tận cùng của số lớn được số bé nghĩa là số lớn gấp 10 lần số bé. Hiệu số phần bằng nhau là 10 − 1 = 9 phần.",
+    "explanation": "Bước 1: Xóa chữ số 0 ở tận cùng của số lớn được số bé, nghĩa là số lớn gấp 10 lần số bé → hiệu số phần bằng nhau là: 10 − 1 = 9 phần.\nBước 2: Giá trị 1 phần (số bé) là: 162 : 9 = 18.\nBước 3: Số lớn là: 18 × 10 = 180 (thử lại: 180 − 18 = 162). Vậy hai số cần tìm là 180 và 18."
   },
   {
     "id": "T31_08",

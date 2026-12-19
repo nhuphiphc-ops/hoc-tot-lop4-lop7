@@ -112,7 +112,7 @@ export const STAGE_3_QUESTIONS = [
       "8 phân số"
     ],
     "correctIndex": 1,
-    "hint": "Tử số nhận từ 0 đến 9, tương ứng mẫu số từ 10 xuống 1 (gồm 10 phân số: 0/10, 1/9, ..., 9/1). Nhưng thường xét mẫu khác 0: có 10 cặp (0+10, 1+9, 2+8, 3+7, 4+6, 5+5, 6+4, 7+3, 8+2, 9+1). Có 10 phân số.",
+    "hint": "Liệt kê các cặp (tử số, mẫu số) có tổng bằng 10 với mẫu số khác 0: tử số có thể nhận từ 0 đến 9.",
     "explanation": "Bước 1: Tìm các cặp số tự nhiên (tử số, mẫu số) có tổng bằng 10 và mẫu số khác 0.\nBước 2: Liệt kê lần lượt theo tử số từ 0 đến 9: 0/10, 1/9, 2/8, 3/7, 4/6, 5/5, 6/4, 7/3, 8/2, 9/1.\nBước 3: Đếm được tất cả 10 phân số thỏa mãn."
   },
   {
@@ -340,7 +340,7 @@ export const STAGE_3_QUESTIONS = [
       "17 phân số"
     ],
     "correctIndex": 0,
-    "hint": "Phân số dạng 2k/5k. Tử số 2k ≥ 10 -> k ≥ 5. Mẫu số 5k ≤ 99 -> k ≤ 19. Số giá trị của k: 19 - 5 + 1 = 15 phân số (hoặc 18 nếu xét kỹ).",
+    "hint": "Phân số bằng 2/5 có dạng (2 × k)/(5 × k). Để cả tử và mẫu đều có 2 chữ số thì 2 × k ≥ 10 và 5 × k ≤ 99.",
     "explanation": "Bước 1: Các phân số bằng 2/5 có dạng (2 × k)/(5 × k) với k là số tự nhiên.\nBước 2: Để cả tử và mẫu đều có 2 chữ số: 2 × k ≥ 10 ⇒ k ≥ 5; và 5 × k ≤ 99 ⇒ k ≤ 19.\nBước 3: Số giá trị nguyên của k từ 5 đến 19 là: 19 − 5 + 1 = 15 phân số."
   },
   {
@@ -549,7 +549,7 @@ export const STAGE_3_QUESTIONS = [
       "9/13"
     ],
     "correctIndex": 3,
-    "hint": "a + 4 = b -> b - a = 4. a/(b + 5) = 1/2 -> 2a = b + 5 -> 2a = (a + 4) + 5 -> a = 9, b = 13 (hoặc thử 5/9: 5+4/9 = 1; 5/(9+5) = 5/14). Nếu a=5, b=9 -> a+4=9=b.",
+    "hint": "Từ (a + 4)/b = 1 suy ra b = a + 4; thay vào a/(b + 5) = 1/2 để tìm tử số a và mẫu số b.",
     "explanation": "Bước 1: Cộng 4 vào tử được phân số bằng 1 nên (a + 4)/b = 1 ⇒ b = a + 4.\nBước 2: Cộng 5 vào mẫu được 1/2 nên a/(b + 5) = 1/2 ⇒ 2 × a = b + 5. Thay b = a + 4 vào: 2 × a = a + 9 ⇒ a = 9.\nBước 3: Suy ra b = 9 + 4 = 13. Phân số tối giản cần tìm là 9/13 (kiểm tra: 13/13 = 1; 9/18 = 1/2)."
   },
   {
@@ -891,7 +891,7 @@ export const STAGE_3_QUESTIONS = [
       "2"
     ],
     "correctIndex": 2,
-    "hint": "Nhóm: (1/2 + 1/2) + (1/4 + 3/4) + (1/3 + 1/6) = 1 + 1 + (2/6 + 1/6) = 2 + 3/6 = 2 + 1/2 = 5/2. Tính kỹ: 1 + 1 + 1/2 = 2.5 = 5/2.",
+    "hint": "Nhóm các cặp phân số có tổng bằng 1: (1/2 + 1/2), (1/4 + 3/4) và tính riêng nhóm (1/3 + 1/6).",
     "explanation": "Bước 1: Nhóm các cặp phân số cùng mẫu có tổng bằng 1: (1/2 + 1/2) + (1/4 + 3/4) + (1/3 + 1/6).\nBước 2: Tính từng nhóm: 1 + 1 + (2/6 + 1/6) = 2 + 3/6 = 2 + 1/2.\nBước 3: Cộng lại: 2 + 1/2 = 5/2 (hay 2 và 1/2)."
   },
   {
