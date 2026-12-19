@@ -19,7 +19,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Số vô tỉ là số không thể viết thành phân số, có dạng thập phân vô hạn không tuần hoàn (ví dụ pi, căn 2).",
-    "explanation": "Định nghĩa: Số vô tỉ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn. Tập hợp các số vô tỉ kí hiệu là 𝕀."
+    "explanation": "Bước 1: Phân biệt hai loại số thập phân vô hạn:\n  • Số thập phân hữu hạn và vô hạn tuần hoàn đều là số hữu tỉ (viết được dưới dạng phân số a/b).\n  • Số thập phân vô hạn KHÔNG tuần hoàn không thể viết thành phân số.\nBước 2: Theo định nghĩa, số vô tỉ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn (ví dụ: π ≈ 3,14159…, √2 ≈ 1,41421…).\nBước 3: Tập hợp các số vô tỉ kí hiệu là 𝕀. Vậy chọn \"Số thập phân vô hạn không tuần hoàn\"."
   },
   {
     "id": "M7_10_02",
@@ -38,7 +38,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Căn bậc hai số học của a >= 0 luôn là số KHÔNG ÂM.",
-    "explanation": "Căn bậc hai số học của 25 là √25 = 5 (vì 5 ≥ 0 và 5^2 = 25)."
+    "explanation": "Bước 1: Nhắc lại định nghĩa: căn bậc hai số học của số không âm a (kí hiệu √a) là số x KHÔNG ÂM sao cho x² = a.\nBước 2: Tìm x ≥ 0 sao cho x² = 25. Ta có 5 ≥ 0 và 5² = 25, nên √25 = 5.\nBước 3: Lưu ý tránh nhầm với \"căn bậc hai của 25\" (là ±5); kí hiệu √25 chỉ căn bậc hai số học nên luôn không âm (= 5)."
   },
   {
     "id": "M7_10_03",
@@ -57,7 +57,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "√4 = 2 (số hữu tỉ), 3/7 và -0.25 là số hữu tỉ. √2 là số vô tỉ.",
-    "explanation": "√2 là số thập phân vô hạn không tuần hoàn nên √2 là số vô tỉ. Còn √4 = 2 ∈ ℚ."
+    "explanation": "Bước 1: Kiểm tra từng phương án xem có viết được dưới dạng phân số a/b (a, b ∈ ℤ, b ≠ 0) hay không:\n  • 3/7 là số hữu tỉ.\n  • -0,25 = -1/4 là số hữu tỉ.\n  • √4 = 2 = 2/1 là số hữu tỉ.\nBước 2: Riêng √2 ≈ 1,41421356… là số thập phân vô hạn không tuần hoàn nên không viết được thành phân số.\nBước 3: Vậy số vô tỉ duy nhất trong các đáp án là √2."
   },
   {
     "id": "M7_10_04",
@@ -76,7 +76,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "8 - 6 + 9 = 11.",
-    "explanation": "A = 8 - 6 + 9 = 11."
+    "explanation": "Bước 1: Tính từng căn bậc hai số học:\n  • √64 = 8 (vì 8² = 64)\n  • √36 = 6 (vì 6² = 36)\n  • √81 = 9 (vì 9² = 81)\nBước 2: Thay vào biểu thức A = √64 - √36 + √81 = 8 - 6 + 9.\nBước 3: Thực hiện từ trái sang phải: 8 - 6 = 2; 2 + 9 = 11. Vậy A = 11."
   },
   {
     "id": "M7_10_05",
@@ -95,7 +95,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Bình phương hai vế: x = 7^2 = 49.",
-    "explanation": "√x = 7 => x = 7^2 = 49 (thỏa mãn x ≥ 0)."
+    "explanation": "Bước 1: Điều kiện xác định của √x là x ≥ 0.\nBước 2: Vì cả hai vế đều không âm, bình phương hai vế của √x = 7: (√x)² = 7² ⇒ x = 49.\nBước 3: Đối chiếu điều kiện 49 ≥ 0 (thỏa mãn). Kiểm tra lại: √49 = 7 (đúng). Lưu ý x không thể bằng -49 vì căn số âm không xác định."
   },
   {
     "id": "M7_10_06",
@@ -114,7 +114,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "5 = √25. Vì 26 > 25 nên √26 > √25 => √26 > 5.",
-    "explanation": "Ta có: 5 = √25. Vì 26 > 25 nên √26 > √25 => √26 > 5 => A > B."
+    "explanation": "Bước 1: Đưa cả hai số về cùng dạng căn bậc hai số học để so sánh: B = 5 = √25.\nBước 2: Áp dụng tính chất: với hai số không âm a, b, nếu a > b thì √a > √b.\nBước 3: Vì 26 > 25 nên √26 > √25, tức √26 > 5. Vậy A > B."
   },
   {
     "id": "M7_10_07",
@@ -133,7 +133,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "ĐK: x - 1 >= 0 => x >= 1. x - 1 = 3^2 = 9 => x = 10.",
-    "explanation": "Điều kiện: x - 1 ≥ 0 => x ≥ 1. Ta có: x - 1 = 3^2 = 9 => x = 10 (thỏa mãn)."
+    "explanation": "Bước 1: Đặt điều kiện xác định dưới dấu căn: x - 1 ≥ 0 ⇔ x ≥ 1.\nBước 2: Bình phương hai vế của √(x - 1) = 3: x - 1 = 3² = 9 ⇒ x = 10.\nBước 3: So sánh điều kiện: 10 ≥ 1 (thỏa mãn). Kiểm tra lại: √(10 - 1) = √9 = 3 (đúng). Vậy x = 10."
   },
   {
     "id": "M7_10_08",
@@ -152,7 +152,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "√(x + 2) >= 0 với mọi x >= -2 nên P = 5 - √(x + 2) <= 5.",
-    "explanation": "Với x ≥ -2 thì √(x + 2) ≥ 0 => -√(x + 2) ≤ 0 => P = 5 - √(x + 2) ≤ 5. Dấu '=' xảy ra khi x + 2 = 0 => x = -2. Vậy GTLN là 5."
+    "explanation": "Bước 1: Điều kiện xác định: x + 2 ≥ 0 ⇔ x ≥ -2.\nBước 2: Với mọi x ≥ -2, căn bậc hai số học luôn không âm: √(x + 2) ≥ 0 ⇒ -√(x + 2) ≤ 0.\nBước 3: Cộng 5 vào hai vế: P = 5 - √(x + 2) ≤ 5. Dấu \"=\" xảy ra khi √(x + 2) = 0 ⇔ x + 2 = 0 ⇔ x = -2. Vậy GTLN của P là 5 khi x = -2."
   },
   {
     "id": "M7_10_09",
@@ -171,7 +171,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Cạnh = √Diện tích = √169 = 13 m.",
-    "explanation": "Độ dài cạnh hình vuông bằng căn bậc hai số học của diện tích: a = √169 = 13 m."
+    "explanation": "Bước 1: Gọi độ dài cạnh mảnh đất hình vuông là a (m, a > 0). Công thức diện tích hình vuông là S = a².\nBước 2: Theo đề bài a² = 169. Vì a > 0 nên a là căn bậc hai số học của 169: a = √169.\nBước 3: Ta có 13² = 169 ⇒ a = 13 (m). Kiểm tra: 13 · 13 = 169 m² (đúng)."
   },
   {
     "id": "M7_10_10",
@@ -188,9 +188,9 @@ export const STAGE_2_MATH7_QUESTIONS = [
       "2√2 + 1",
       "-1"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "√A^2 = |A| = |1 - √2|. Vì 1 < √2 nên |1 - √2| = √2 - 1. M = (√2 - 1) + √2 = 2√2 - 1? Chú ý: M = (√2 - 1) + √2 = 2√2 - 1? Nếu M = √(1-√2)^2 + 1-√2 = 0.",
-    "explanation": "√(1 - √2)^2 = |1 - √2|. Vì 1 < √2 nên |1 - √2| = √2 - 1. Khi đó M = (√2 - 1) + √2 = 2√2 - 1."
+    "explanation": "Bước 1: Áp dụng hằng đẳng thức căn bậc hai: √(A²) = |A|. Với A = 1 - √2, ta có M = |1 - √2| + √2.\nBước 2: Xét dấu biểu thức trong giá trị tuyệt đối: vì 1 = √1 < √2 nên 1 - √2 < 0 ⇒ |1 - √2| = -(1 - √2) = √2 - 1.\nBước 3: Thay vào M: M = (√2 - 1) + √2 = 2√2 - 1. (Lưu ý: đáp án đúng đã được hiệu chỉnh từ 1 sang 2√2 - 1 cho khớp phép tính.)"
   },
   {
     "id": "M7_11_01",
@@ -209,7 +209,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Số thực = Số hữu tỉ hợp với Số vô tỉ.",
-    "explanation": "Tập hợp số thực ℝ gồm toàn bộ các số hữu tỉ ℚ và các số vô tỉ 𝕀 (ℝ = ℚ ∪ 𝕀)."
+    "explanation": "Bước 1: Nhắc lại cấu trúc hệ thống số lớp 7: tập số hữu tỉ ℚ (gồm ℕ, ℤ, phân số, thập phân hữu hạn và vô hạn tuần hoàn) và tập số vô tỉ 𝕀 (thập phân vô hạn không tuần hoàn) rời nhau.\nBước 2: Hợp của hai tập hợp số hữu tỉ và số vô tỉ tạo thành tập hợp số thực, kí hiệu là ℝ.\nBước 3: Công thức: ℝ = ℚ ∪ 𝕀. Vậy chọn \"Cả số hữu tỉ và số vô tỉ (R = Q ∪ I)\"."
   },
   {
     "id": "M7_11_02",
@@ -228,7 +228,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Định nghĩa hình học của giá trị tuyệt đối.",
-    "explanation": "Giá trị tuyệt đối của số thực x là khoảng cách từ điểm x đến điểm 0 trên trục số (kí hiệu |x| ≥ 0)."
+    "explanation": "Bước 1: Trên trục số thực, mỗi số thực x được biểu diễn bởi một điểm.\nBước 2: Định nghĩa hình học: giá trị tuyệt đối của số thực x (kí hiệu |x|) là khoảng cách từ điểm x đến gốc 0 trên trục số.\nBước 3: Vì là khoảng cách nên |x| ≥ 0 với mọi x ∈ ℝ (cụ thể |x| = x nếu x ≥ 0, và |x| = -x nếu x < 0). Vậy chọn \"Khoảng cách từ điểm x đến gốc 0 trên trục số\"."
   },
   {
     "id": "M7_11_03",
@@ -247,7 +247,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "3.5 + 2.5 - 1 = 6 - 1 = 5.",
-    "explanation": "3.5 + 2.5 - 1 = 5."
+    "explanation": "Bước 1: Tính từng giá trị tuyệt đối:\n  • |-3,5| = 3,5\n  • |2,5| = 2,5\n  • |-1| = 1\nBước 2: Thay vào biểu thức: 3,5 + 2,5 - 1.\nBước 3: Thực hiện từ trái sang phải: 3,5 + 2,5 = 6; 6 - 1 = 5."
   },
   {
     "id": "M7_11_04",
@@ -266,7 +266,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Khoảng cách đến 0 bằng 4.2 có hai điểm đối xứng nhau qua 0.",
-    "explanation": "|x| = 4.2 => x = 4.2 hoặc x = -4.2."
+    "explanation": "Bước 1: Dựa vào định nghĩa |x| là khoảng cách từ điểm x đến gốc 0 trên trục số.\nBước 2: Có hai điểm trên trục số cách gốc 0 một khoảng 4,2 đơn vị: một điểm ở bên phải (4,2) và một điểm ở bên trái (-4,2).\nBước 3: Do đó |x| = 4,2 ⇔ x = 4,2 hoặc x = -4,2."
   },
   {
     "id": "M7_11_05",
@@ -285,7 +285,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "√5 là một phần tử thuộc tập số thực R.",
-    "explanation": "Vì √5 là số vô tỉ nên √5 ∈ ℝ."
+    "explanation": "Bước 1: Xác định quan hệ giữa một phần tử và một tập hợp: ta dùng kí hiệu \"∈\" (thuộc) hoặc \"∉\" (không thuộc), còn \"⊂\", \"⊄\" dùng cho quan hệ giữa hai tập hợp.\nBước 2: Số √5 là số vô tỉ (√5 ∈ 𝕀). Mà 𝕀 ⊂ ℝ nên √5 là một phần tử của tập số thực ℝ.\nBước 3: Vì vậy điền kí hiệu \"∈\": √5 ∈ ℝ."
   },
   {
     "id": "M7_11_06",
@@ -304,7 +304,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "ĐK: x + 1 >= 0 => x >= -1. TH1: 2x - 3 = x + 1 => x = 4. TH2: 2x - 3 = -(x + 1) => 3x = 2 => x = 2/3.",
-    "explanation": "ĐK: x ≥ -1.\nTH1: 2x - 3 = x + 1 => x = 4 (nhận).\nTH2: 2x - 3 = -x - 1 => 3x = 2 => x = 2/3 (nhận).\nVậy x ∈ {4; 2/3}."
+    "explanation": "Bước 1: Vì |2x - 3| ≥ 0 nên vế phải phải không âm: điều kiện x + 1 ≥ 0 ⇔ x ≥ -1.\nBước 2: Với x ≥ -1, phương trình |2x - 3| = x + 1 tách thành 2 trường hợp:\n  • TH1: 2x - 3 = x + 1 ⇒ x = 4 (thỏa mãn x ≥ -1).\n  • TH2: 2x - 3 = -(x + 1) = -x - 1 ⇒ 3x = 2 ⇒ x = 2/3 (thỏa mãn x ≥ -1).\nBước 3: Kiểm tra: x = 4 cho |5| = 5; x = 2/3 cho |-5/3| = 5/3 (đều đúng). Vậy x = 4 hoặc x = 2/3."
   },
   {
     "id": "M7_11_07",
@@ -323,7 +323,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng bất đẳng thức |a| + |b| >= |a + b|: |x - 2024| + |1 - x| >= |x - 2024 + 1 - x| = |-2023| = 2023.",
-    "explanation": "Ta có: A = |x - 2024| + |1 - x| ≥ |x - 2024 + 1 - x| = |-2023| = 2023. Dấu '=' xảy ra khi 1 ≤ x ≤ 2024. Vậy GTNN là 2023."
+    "explanation": "Bước 1: Vì |x - 1| = |1 - x|, ta viết lại A = |x - 2024| + |1 - x|.\nBước 2: Áp dụng bất đẳng thức giá trị tuyệt đối |a| + |b| ≥ |a + b|:\n  A = |x - 2024| + |1 - x| ≥ |(x - 2024) + (1 - x)| = |-2023| = 2023.\nBước 3: Dấu \"=\" xảy ra khi (x - 2024)(1 - x) ≥ 0 ⇔ 1 ≤ x ≤ 2024 (ví dụ x = 1 cho A = 2023). Vậy GTNN của A là 2023."
   },
   {
     "id": "M7_11_08",
@@ -342,7 +342,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Tổng các số không âm bằng 0 khi từng số hạng đều bằng 0.",
-    "explanation": "Vì |x - 1/3| ≥ 0; |y + 2/5| ≥ 0; (z - 1)^2 ≥ 0 nên tổng bằng 0 khi và chỉ khi:\nx - 1/3 = 0 => x = 1/3\ny + 2/5 = 0 => y = -2/5\nz - 1 = 0 => z = 1."
+    "explanation": "Bước 1: Đánh giá từng số hạng ở vế trái với mọi số thực x, y, z:\n  |x - 1/3| ≥ 0;   |y + 2/5| ≥ 0;   (z - 1)² ≥ 0.\nBước 2: Tổng của các số không âm bằng 0 khi và chỉ khi từng số hạng đồng thời bằng 0:\n  • x - 1/3 = 0 ⇒ x = 1/3\n  • y + 2/5 = 0 ⇒ y = -2/5\n  • z - 1 = 0 ⇒ z = 1\nBước 3: Kiểm tra lại: 0 + 0 + 0 = 0 (đúng). Vậy x = 1/3, y = -2/5, z = 1."
   },
   {
     "id": "M7_11_09",
@@ -361,7 +361,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "|x| < 4 tương đương -4 < x < 4.",
-    "explanation": "|x| < 4 <=> -4 < x < 4. Vì x ∈ ℤ nên x ∈ {-3, -2, -1, 0, 1, 2, 3} (gồm 7 số nguyên)."
+    "explanation": "Bước 1: Bất đẳng thức |x| < 4 nghĩa là khoảng cách từ điểm x đến gốc 0 nhỏ hơn 4, tương đương -4 < x < 4.\nBước 2: Vì x ∈ ℤ và lấy bất đẳng thức ngặt (không gồm -4 và 4) nên x ∈ {-3, -2, -1, 0, 1, 2, 3}.\nBước 3: Đếm số phần tử: 3 số âm + số 0 + 3 số dương = 7 số nguyên."
   },
   {
     "id": "M7_11_10",
@@ -380,7 +380,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "|x - 3| >= 0 => Mẫu số >= 2. B <= 2026 / 2 = 1013.",
-    "explanation": "Ta có |x - 3| ≥ 0 => |x - 3| + 2 ≥ 2 => B ≤ 2026 / 2 = 1013. Dấu '=' xảy ra khi x = 3. Vậy GTLN của B là 1013."
+    "explanation": "Bước 1: Xét mẫu số: với mọi x ∈ ℝ, ta có |x - 3| ≥ 0 ⇒ |x - 3| + 2 ≥ 2 > 0.\nBước 2: Vì tử số 2026 dương nên mẫu càng nhỏ thì phân số càng lớn:\n  B = 2026 / (|x - 3| + 2) ≤ 2026 / 2 = 1013.\nBước 3: Dấu \"=\" xảy ra khi |x - 3| = 0 ⇔ x = 3. Vậy GTLN của B là 1013 (khi x = 3)."
   },
   {
     "id": "M7_12_01",
@@ -399,7 +399,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Chữ số ngay sau hàng phần mười là 5 (>= 5) nên cộng thêm 1: 12.4.",
-    "explanation": "Chữ số sau hàng phần mười là 5 (≥ 5) nên ta cộng thêm 1 vào chữ số hàng làm tròn: 12.4."
+    "explanation": "Bước 1: Hàng phần mười là chữ số thập phân thứ nhất; trong số 12,357 chữ số đó là 3.\nBước 2: Nhìn chữ số ngay bên phải hàng làm tròn (hàng phần trăm): đó là chữ số 5.\nBước 3: Vì 5 ≥ 5 nên ta cộng thêm 1 vào chữ số 3 (thành 4) và bỏ các chữ số phía sau ⇒ kết quả là 12,4."
   },
   {
     "id": "M7_12_02",
@@ -418,7 +418,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Chữ số sau hàng trăm là 7 (>= 5) nên làm tròn lên 9900.",
-    "explanation": "Chữ số hàng chục là 7 ≥ 5 nên làm tròn lên thành 9900."
+    "explanation": "Bước 1: Trong số 9876, chữ số hàng trăm là 8.\nBước 2: Chữ số ngay sau hàng trăm (hàng chục) là 7.\nBước 3: Vì 7 ≥ 5 nên ta tăng chữ số hàng trăm lên 1 (8 → 9) và thay các chữ số bên phải bằng 0 ⇒ kết quả là 9900."
   },
   {
     "id": "M7_12_03",
@@ -437,7 +437,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Độ chính xác d = 0.05 ở hàng phần trăm nên ta làm tròn đến hàng phần mười (hàng đứng trước).",
-    "explanation": "Quy tắc: Với độ chính xác d = 0.05, ta làm tròn số đến hàng phần mười (hàng lớn hơn bậc của d một bậc)."
+    "explanation": "Bước 1: Quy tắc làm tròn với độ chính xác d: ta làm tròn số đến hàng có giá trị lớn hơn bậc của d một bậc (sao cho nửa đơn vị của hàng đó bằng d).\nBước 2: Ta có d = 0,05 = (1/2) · 0,1 (thuộc hàng phần trăm), nên hàng đứng ngay trước nó là hàng phần mười (0,1).\nBước 3: Vậy với độ chính xác d = 0,05 ta làm tròn đến hàng phần mười (0,1)."
   },
   {
     "id": "M7_12_04",
@@ -456,7 +456,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "d = 0.005 -> làm tròn đến hàng phần trăm (2 chữ số sau dấu phẩy): 3.14.",
-    "explanation": "Độ chính xác d = 0.005 => làm tròn đến hàng phần trăm: 3.14."
+    "explanation": "Bước 1: Độ chính xác d = 0,005 = (1/2) · 0,01 nên ta làm tròn số π ≈ 3,14159265… đến hàng phần trăm (chữ số thập phân thứ hai).\nBước 2: Chữ số hàng phần trăm là 4; chữ số ngay sau nó (hàng phần nghìn) là 1.\nBước 3: Vì 1 < 5 nên giữ nguyên chữ số hàng phần trăm và bỏ phần sau ⇒ kết quả là 3,14."
   },
   {
     "id": "M7_12_05",
@@ -475,7 +475,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "21.4 ≈ 21 và 9.8 ≈ 10. Diện tích ≈ 21 * 10 = 210 m².",
-    "explanation": "21.4 ≈ 21 và 9.8 ≈ 10. Diện tích ước lượng = 21 * 10 = 210 m²."
+    "explanation": "Bước 1: Làm tròn chiều dài và chiều rộng đến hàng đơn vị:\n  • 21,4 m → 21 m (vì 4 < 5)\n  • 9,8 m → 10 m (vì 8 ≥ 5)\nBước 2: Tính diện tích ước lượng của hình chữ nhật: S ≈ 21 · 10 = 210 (m²).\nBước 3: Đối chiếu thực tế: 21,4 · 9,8 = 209,72 m², rất gần 210 m². Vậy chọn 210 m²."
   },
   {
     "id": "M7_12_06",
@@ -494,7 +494,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "149 000 ≈ 150 000; 2.85 kg ≈ 3 kg. Tiền ≈ 150 000 * 3 = 450 000 đồng.",
-    "explanation": "149 000 làm tròn đến hàng chục nghìn là 150 000. 2.85 kg làm tròn đến hàng đơn vị là 3 kg. Tiền ước lượng = 150 000 * 3 = 450 000 đồng."
+    "explanation": "Bước 1: Làm tròn từng đại lượng theo đúng yêu cầu:\n  • Giá 149 000 đồng làm tròn đến hàng chục nghìn: chữ số hàng nghìn là 9 ≥ 5 ⇒ 150 000 đồng.\n  • Khối lượng 2,85 kg làm tròn đến hàng đơn vị: chữ số hàng phần mười là 8 ≥ 5 ⇒ 3 kg.\nBước 2: Tính số tiền ước lượng: 150 000 · 3 = 450 000 đồng.\nBước 3: Kiểm tra thực tế: 149 000 · 2,85 = 424 650 đồng (gần 450 000 đồng nhất trong các cách làm tròn đã yêu cầu). Vậy chọn 450 000 đồng."
   },
   {
     "id": "M7_12_07",
@@ -513,7 +513,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "55 * 2.54 = 139.7 cm ≈ 140 cm.",
-    "explanation": "Độ dài đường chéo: 55 * 2.54 = 139.7 cm. Làm tròn đến hàng đơn vị ta được 140 cm."
+    "explanation": "Bước 1: Đổi đường chéo từ inch sang cm: 55 · 2,54 = 139,7 (cm).\nBước 2: Làm tròn 139,7 đến hàng đơn vị: chữ số hàng phần mười là 7 ≥ 5 nên ta cộng 1 vào 139.\nBước 3: Ta được 139 + 1 = 140 (cm). Vậy đường chéo tivi 55 inch xấp xỉ 140 cm."
   },
   {
     "id": "M7_12_08",
@@ -532,7 +532,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "√17 = 4.1231056... Số tiếp theo là 1 < 5 nên giữ nguyên 4.123.",
-    "explanation": "Ta có √17 = 4.123105... Làm tròn đến chữ số thập phân thứ ba ta được 4.123."
+    "explanation": "Bước 1: Bấm máy tính ta được √17 ≈ 4,1231056…\nBước 2: Cần làm tròn đến chữ số thập phân thứ ba (chữ số 3); chữ số ngay sau nó (thứ tư) là 1.\nBước 3: Vì 1 < 5 nên giữ nguyên chữ số 3 ⇒ √17 ≈ 4,123."
   },
   {
     "id": "M7_12_09",
@@ -551,7 +551,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Nửa đơn vị hàng làm tròn là 0.005. 5.68 - 0.005 = 5.675 đến 5.68 + 0.005 = 5.685.",
-    "explanation": "Quy tắc làm tròn: Để kết quả là 5.68 thì số a phải thỏa mãn: 5.675 ≤ a < 5.685."
+    "explanation": "Bước 1: Hàng phần trăm có đơn vị là 0,01 nên nửa đơn vị hàng làm tròn là 0,01 : 2 = 0,005.\nBước 2: Xét hai biên:\n  • Biên dưới: 5,68 - 0,005 = 5,675 (vì chữ số sau là 5 ≥ 5 nên 5,675 làm tròn LÊN thành 5,68 → lấy dấu \"≤\").\n  • Biên trên: 5,68 + 0,005 = 5,685 (bản thân 5,685 sẽ làm tròn LÊN thành 5,69 → lấy dấu \"<\").\nBước 3: Kết luận khoảng giá trị của a là: 5,675 ≤ a < 5,685."
   },
   {
     "id": "M7_12_10",
@@ -570,7 +570,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "d = 500 ở hàng trăm -> làm tròn đến hàng nghìn (1 846 000).",
-    "explanation": "Độ chính xác d = 500 thuộc hàng trăm, do đó làm tròn đến hàng nghìn. Chữ số hàng trăm là 6 ≥ 5 nên làm tròn thành 1 846 000 người."
+    "explanation": "Bước 1: Độ chính xác d = 500 = (1/2) · 1 000 (thuộc hàng trăm), nên ta làm tròn số 1 845 620 đến hàng nghìn.\nBước 2: Chữ số hàng nghìn là 5; chữ số ngay sau nó (hàng trăm) là 6.\nBước 3: Vì 6 ≥ 5 nên ta cộng 1 vào chữ số hàng nghìn (5 → 6) và thay ba chữ số cuối bằng 0 ⇒ 1 846 000 người."
   },
   {
     "id": "M7_13_01",
@@ -589,7 +589,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Khái niệm 2 tam giác bằng nhau.",
-    "explanation": "Hai tam giác bằng nhau là hai tam giác có các cạnh tương ứng bằng nhau và các góc tương ứng bằng nhau."
+    "explanation": "Bước 1: Nhắc lại định nghĩa hai tam giác bằng nhau: khi đặt chồng lên nhau chúng trùng khít hoàn toàn.\nBước 2: Do đó mọi cặp cạnh tương ứng đều bằng nhau và mọi cặp góc tương ứng đều bằng nhau.\nBước 3: Các điều kiện như \"chu vi bằng nhau\", \"diện tích bằng nhau\" hay \"ba góc bằng nhau\" đều CHƯA đủ để kết luận hai tam giác bằng nhau. Vậy chọn \"Các cạnh tương ứng bằng nhau và các góc tương ứng bằng nhau\"."
   },
   {
     "id": "M7_13_02",
@@ -608,7 +608,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Vị trí đỉnh tương ứng: A <-> D, B <-> E, C <-> F => AC <-> DF.",
-    "explanation": "Vì ΔABC = ΔDEF nên các đỉnh tương ứng là A ↔ D, B ↔ E, C ↔ F. Do đó cạnh AC tương ứng với cạnh DF."
+    "explanation": "Bước 1: Khi viết ΔABC = ΔDEF, thứ tự các đỉnh được ghi đúng theo cặp tương ứng:\n  A ↔ D;   B ↔ E;   C ↔ F.\nBước 2: Cạnh AC nối đỉnh thứ nhất (A) với đỉnh thứ ba (C).\nBước 3: Do đó cạnh tương ứng trong ΔDEF nối đỉnh thứ nhất (D) với đỉnh thứ ba (F), chính là cạnh DF."
   },
   {
     "id": "M7_13_03",
@@ -627,7 +627,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Ba cặp cạnh tương ứng bằng nhau.",
-    "explanation": "Định lí (c-c-c): Nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau."
+    "explanation": "Bước 1: Trường hợp bằng nhau thứ nhất của tam giác là Cạnh – Cạnh – Cạnh (c-c-c).\nBước 2: Nội dung định lí: nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau.\nBước 3: Lưu ý \"ba góc bằng nhau\" (g-g-g) KHÔNG suy ra hai tam giác bằng nhau. Vậy chọn phát biểu đúng về ba cạnh."
   },
   {
     "id": "M7_13_04",
@@ -646,7 +646,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "MN = AB = 5 cm, NP = BC = 7 cm, MP = 6 cm. Chu vi = 5 + 7 + 6 = 18 cm.",
-    "explanation": "Vì ΔABC = ΔMNP nên MN = AB = 5 cm; NP = BC = 7 cm; MP = AC = 6 cm. Chu vi ΔMNP = 5 + 7 + 6 = 18 cm."
+    "explanation": "Bước 1: Từ ΔABC = ΔMNP ta ghép các đỉnh tương ứng: A ↔ M, B ↔ N, C ↔ P ⇒ các cạnh tương ứng bằng nhau:\n  MN = AB = 5 cm;   NP = BC = 7 cm.\nBước 2: Đề bài cho sẵn cạnh thứ ba của ΔMNP là MP = 6 cm.\nBước 3: Tính chu vi ΔMNP: MN + NP + MP = 5 + 7 + 6 = 18 (cm)."
   },
   {
     "id": "M7_13_05",
@@ -665,7 +665,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "AC = BC = R và AD = BD = R, cạnh CD chung => ΔACD = ΔBCD.",
-    "explanation": "Ta có AC = BC = R; AD = BD = R; CD là cạnh chung. Vậy ΔACD = ΔBCD (c-c-c)."
+    "explanation": "Bước 1: Vì C và D cùng nằm trên cung tròn tâm A bán kính R và cung tròn tâm B bán kính R nên:\n  AC = BC = R   và   AD = BD = R.\nBước 2: Xét ΔACD và ΔBCD có: AC = BC (= R); AD = BD (= R); CD là cạnh chung.\nBước 3: Vậy ΔACD = ΔBCD theo trường hợp c-c-c. (Các khẳng định còn lại không luôn đúng với mọi R > AB/2.)"
   },
   {
     "id": "M7_13_06",
@@ -684,7 +684,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "AB = AC (gt), MB = MC (M là trung điểm), AM là cạnh chung.",
-    "explanation": "Xét ΔABM và ΔACM có: AB = AC (gt), MB = MC (M là trung điểm), AM chung => ΔABM = ΔACM (c-c-c)."
+    "explanation": "Bước 1: Xét ΔABM và ΔACM, liệt kê các yếu tố bằng nhau đã có:\n  • AB = AC (giả thiết)\n  • MB = MC (vì M là trung điểm của BC)\n  • AM là cạnh chung\nBước 2: Ta có đủ 3 cặp cạnh tương ứng bằng nhau.\nBước 3: Vậy ΔABM = ΔACM theo trường hợp c-c-c."
   },
   {
     "id": "M7_13_07",
@@ -703,7 +703,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "^AMB = ^AMC (2 góc tương ứng). Mà ^AMB + ^AMC = 180° (kề bù) => ^AMB = 90°.",
-    "explanation": "Vì ΔABM = ΔACM nên ^AMB = ^AMC. Lại có ^AMB + ^AMC = 180° (kề bù) => ^AMB = ^AMC = 90°. Vậy AM ⊥ BC."
+    "explanation": "Bước 1: Từ kết quả ΔABM = ΔACM ở câu trên, ta suy ra hai góc tương ứng bằng nhau: ∠AMB = ∠AMC.\nBước 2: Mặt khác, vì M nằm giữa B và C nên ∠AMB và ∠AMC là hai góc kề bù: ∠AMB + ∠AMC = 180°.\nBước 3: Do đó ∠AMB = ∠AMC = 180° : 2 = 90° (tức AM ⊥ BC)."
   },
   {
     "id": "M7_13_08",
@@ -722,7 +722,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "AB = CD, BC = DA, AC là cạnh chung => ΔABC = ΔCDA (c-c-c).",
-    "explanation": "Xét ΔABC và ΔCDA có: AB = CD; BC = DA; AC chung => ΔABC = ΔCDA (c-c-c)."
+    "explanation": "Bước 1: Xét ΔABC và ΔCDA, liệt kê ba cặp cạnh tương ứng bằng nhau:\n  • AB = CD (giả thiết)\n  • BC = DA (giả thiết)\n  • AC là cạnh chung\nBước 2: Chú ý thứ tự đỉnh tương ứng: A ↔ C, B ↔ D, C ↔ A (không được viết ΔABC = ΔADC vì AB đối diện CD chứ không phải AD).\nBước 3: Vậy ΔABC = ΔCDA theo trường hợp c-c-c."
   },
   {
     "id": "M7_13_09",
@@ -741,7 +741,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "^BAC = ^DCA => AB // CD (so le trong); ^BCA = ^DAC => AD // BC.",
-    "explanation": "Do ΔABC = ΔCDA nên ^BAC = ^DCA (2 góc so le trong bằng nhau => AB // CD) và ^BCA = ^DAC (so le trong => AD // BC)."
+    "explanation": "Bước 1: Từ ΔABC = ΔCDA (c-c-c), suy ra các cặp góc tương ứng bằng nhau:\n  • ∠BAC = ∠DCA\n  • ∠BCA = ∠DAC\nBước 2: Nhận xét vị trí góc:\n  • ∠BAC và ∠DCA ở vị trí so le trong (cát tuyến AC) ⇒ AB ∥ CD.\n  • ∠BCA và ∠DAC ở vị trí so le trong (cát tuyến AC) ⇒ AD ∥ BC.\nBước 3: Vậy AB ∥ CD và AD ∥ BC (tứ giác ABCD là hình bình hành)."
   },
   {
     "id": "M7_13_10",
@@ -760,7 +760,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "AD = AE (gt), AC = AB (gt), CD = BE (gt) => 3 cặp cạnh bằng nhau.",
-    "explanation": "Xét ΔADC và ΔAEB có: AD = AE (gt); AC = AB (gt); CD = BE (gt) => ΔADC = ΔAEB (c-c-c)."
+    "explanation": "Bước 1: Xét hai tam giác ΔADC và ΔAEB, kiểm tra các cặp cạnh tương ứng:\n  • AD = AE (giả thiết)\n  • AC = AB (giả thiết)\n  • CD = BE (giả thiết)\nBước 2: Đề bài cho trực tiếp đủ 3 cặp cạnh bằng nhau, không cần dùng đến góc.\nBước 3: Vậy ΔADC = ΔAEB theo trường hợp c-c-c."
   },
   {
     "id": "M7_14_01",
@@ -779,7 +779,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Góc bắt buộc phải nằm xen giữa hai cạnh.",
-    "explanation": "Quy tắc quan trọng: Góc bằng nhau trong định lí c-g-c bắt buộc phải là góc xen giữa hai cạnh tương ứng."
+    "explanation": "Bước 1: Nhắc lại định lí Cạnh – Góc – Cạnh (c-g-c): nếu hai cạnh và góc XEN GIỮA của tam giác này bằng hai cạnh và góc xen giữa của tam giác kia thì hai tam giác đó bằng nhau.\nBước 2: Góc xen giữa là góc được tạo bởi chính hai cạnh đã cho (có đỉnh là giao điểm của hai cạnh đó).\nBước 3: Nếu góc không xen giữa hai cạnh (dạng c-c-g), hai tam giác chưa chắc bằng nhau. Vậy chọn \"Góc XEN GIỮA hai cạnh đã cho\"."
   },
   {
     "id": "M7_14_02",
@@ -798,7 +798,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Đỉnh chung của hai cạnh AB và AC là A.",
-    "explanation": "Hai cạnh AB và AC có chung đỉnh A nên góc xen giữa chính là góc A (^BAC)."
+    "explanation": "Bước 1: Trong ΔABC, xét hai cạnh AB và AC.\nBước 2: Đỉnh chung của hai đoạn thẳng AB và AC là đỉnh A.\nBước 3: Do đó góc tạo bởi hai cạnh AB và AC (góc xen giữa chúng) là góc A (hay ∠BAC)."
   },
   {
     "id": "M7_14_03",
@@ -817,7 +817,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Góc B xen giữa AB và BC. Góc E xen giữa DE và EF. Cần BC = EF.",
-    "explanation": "Để góc B xen giữa hai cạnh thì hai cạnh kề là AB và BC; góc E kề DE và EF. Vậy cần thêm điều kiện BC = EF."
+    "explanation": "Bước 1: Đã có AB = DE và ∠B = ∠E. Muốn áp dụng trường hợp c-g-c thì ∠B phải là góc xen giữa hai cạnh và ∠E phải là góc xen giữa hai cạnh tương ứng.\nBước 2: Trong ΔABC, ∠B kề với hai cạnh AB và BC. Trong ΔDEF, ∠E kề với hai cạnh DE và EF.\nBước 3: Đã có AB = DE nên điều kiện còn thiếu bắt buộc là BC = EF. (Nếu chọn AC = DF sẽ rơi vào c-c-g, không suy ra bằng nhau.)"
   },
   {
     "id": "M7_14_04",
@@ -836,7 +836,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Góc vuông 90° là góc xen giữa hai cạnh góc vuông.",
-    "explanation": "Trong tam giác vuông, góc vuông là góc xen giữa hai cạnh góc vuông. Do đó nếu hai cạnh góc vuông của tam giác vuông này bằng hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau."
+    "explanation": "Bước 1: Trong mỗi tam giác vuông, góc vuông (90°) luôn bằng nhau và nằm xen giữa hai cạnh góc vuông.\nBước 2: Áp dụng trường hợp c-g-c với góc xen giữa là góc vuông 90°, hai cạnh tạo nên góc đó chính là hai cạnh góc vuông.\nBước 3: Vậy trong tam giác vuông, trường hợp c-g-c trở thành trường hợp \"Hai cạnh góc vuông bằng nhau\"."
   },
   {
     "id": "M7_14_05",
@@ -855,7 +855,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "ΔAIM = ΔBIM (c-g-c: IA = IB, góc AIM = BIM = 90°, IM chung) => MA = MB.",
-    "explanation": "Xét ΔAIM và ΔBIM vuông tại I có: IA = IB (I là trung điểm), IM chung => ΔAIM = ΔBIM (hai cạnh góc vuông) => MA = MB."
+    "explanation": "Bước 1: Xét hai tam giác vuông ΔAIM và ΔBIM (vuông tại I vì d ⊥ AB):\n  • IA = IB (vì I là trung điểm của AB)\n  • ∠AIM = ∠BIM = 90°\n  • IM là cạnh chung\nBước 2: Suy ra ΔAIM = ΔBIM theo trường hợp c-g-c (hay hai cạnh góc vuông).\nBước 3: Hai cạnh tương ứng bằng nhau ⇒ MA = MB. (Đây chính là tính chất điểm thuộc đường trung trực.)"
   },
   {
     "id": "M7_14_06",
@@ -874,7 +874,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "OA = OB, ^AOC = ^BOC (Oz là phân giác), OC chung => c-g-c.",
-    "explanation": "Xét ΔOAC và ΔOBC có: OA = OB (gt); ^AOC = ^BOC (Oz là phân giác); OC chung => ΔOAC = ΔOBC (c-g-c) => CA = CB."
+    "explanation": "Bước 1: Xét ΔOAC và ΔOBC, liệt kê các yếu tố đã biết:\n  • OA = OB (giả thiết)\n  • ∠AOC = ∠BOC (vì Oz là tia phân giác của ∠xOy, C ∈ Oz)\n  • OC là cạnh chung\nBước 2: Hai góc bằng nhau đều xen giữa hai cặp cạnh bằng nhau ⇒ ΔOAC = ΔOBC (c-g-c).\nBước 3: Suy ra hai cạnh tương ứng CA = CB. (Không có dữ kiện để kết luận CA ⊥ Ox hay CB ⊥ Oy.)"
   },
   {
     "id": "M7_14_07",
@@ -893,7 +893,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "AB = AD, AC = AE, ^BAC = ^DAE (đối đỉnh) => ΔABC = ΔADE (c-g-c) => ^B = ^D => BC // DE (so le trong).",
-    "explanation": "Xét ΔABC và ΔADE có: AB = AD (gt); ^BAC = ^DAE (đối đỉnh); AC = AE (gt) => ΔABC = ΔADE (c-g-c) => BC = DE và ^ABC = ^ADE (2 góc so le trong bằng nhau => BC // DE)."
+    "explanation": "Bước 1: Vì D thuộc tia đối tia AB và E thuộc tia đối tia AC nên hai đường thẳng BD và CE cắt nhau tại A, tạo hai góc đối đỉnh ∠BAC = ∠DAE.\nBước 2: Xét ΔABC và ΔADE có: AB = AD (gt); ∠BAC = ∠DAE (đối đỉnh); AC = AE (gt) ⇒ ΔABC = ΔADE (c-g-c).\nBước 3: Suy ra hai góc tương ứng ∠ABC = ∠ADE. Mà hai góc này ở vị trí so le trong (cát tuyến BD) nên BC ∥ DE. (Ngoài ra BC = DE.)"
   },
   {
     "id": "M7_14_08",
@@ -912,7 +912,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "AB = AC (gt), góc A chung, AN = AM (gt) => ΔABN = ΔACM (c-g-c).",
-    "explanation": "Xét ΔABN và ΔACM có: AB = AC (gt); Góc A chung; AN = AM (gt) => ΔABN = ΔACM (c-g-c)."
+    "explanation": "Bước 1: Xét ΔABN và ΔACM, liệt kê các yếu tố bằng nhau:\n  • AB = AC (giả thiết)\n  • ∠A là góc chung (xen giữa AB, AN và xen giữa AC, AM)\n  • AN = AM (giả thiết)\nBước 2: Đúng thứ tự hai cạnh kề và góc xen giữa (cạnh – góc – cạnh).\nBước 3: Vậy ΔABN = ΔACM theo trường hợp c-g-c."
   },
   {
     "id": "M7_14_09",
@@ -931,7 +931,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Hai tam giác bằng nhau có các góc tương ứng bằng nhau.",
-    "explanation": "Do ΔABN = ΔACM nên ^ABN = ^ACM và ^ANB = ^AMC (các cặp góc tương ứng bằng nhau)."
+    "explanation": "Bước 1: Từ ΔABN = ΔACM (đã chứng minh ở câu trên), ghép các đỉnh tương ứng: A ↔ A, B ↔ C, N ↔ M.\nBước 2: Các cặp góc tương ứng bằng nhau gồm:\n  • ∠ABN = ∠ACM\n  • ∠ANB = ∠AMC\n  • ∠BAN = ∠CAM (góc A chung)\nBước 3: Đối chiếu đáp án: chọn \"Góc ABN = Góc ACM và Góc ANB = Góc AMC\"."
   },
   {
     "id": "M7_14_10",
@@ -950,7 +950,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "ΔOAC = ΔOBD (c-g-c: OA = OB, ^AOC = ^BOD đối đỉnh, OC = OD) => AC = BD và ^OAC = ^OBD => AC // BD.",
-    "explanation": "Xét ΔOAC và ΔOBD có: OA = OB (O là trung điểm AB); ^AOC = ^BOD (đối đỉnh); OC = OD (O là trung điểm CD) => ΔOAC = ΔOBD (c-g-c) => AC = BD và ^OAC = ^OBD => AC // BD."
+    "explanation": "Bước 1: Vì O là trung điểm của cả AB và CD nên OA = OB và OC = OD. Lại có ∠AOC = ∠BOD (hai góc đối đỉnh).\nBước 2: Xét ΔOAC và ΔOBD có: OA = OB; ∠AOC = ∠BOD; OC = OD ⇒ ΔOAC = ΔOBD (c-g-c).\nBước 3: Suy ra AC = BD (cạnh tương ứng) và ∠OAC = ∠OBD (góc tương ứng, ở vị trí so le trong) ⇒ AC ∥ BD. Vậy AC = BD và AC ∥ BD."
   },
   {
     "id": "M7_15_01",
@@ -969,7 +969,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Cạnh phải là cạnh kề nằm giữa hai góc.",
-    "explanation": "Định lí (g-c-g): Nếu một cạnh và hai góc kề của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác đó bằng nhau."
+    "explanation": "Bước 1: Nhắc lại định lí Góc – Cạnh – Góc (g-c-g): nếu một cạnh và hai góc kề của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác đó bằng nhau.\nBước 2: Hai góc kề với một cạnh có đỉnh chính là hai đầu mút của cạnh đó (cạnh nằm giữa hai góc).\nBước 3: Vậy cạnh bằng nhau phải là \"Cạnh KỀ giữa hai góc đó\"."
   },
   {
     "id": "M7_15_02",
@@ -988,7 +988,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Hai đầu mút của đoạn BC là đỉnh B và C.",
-    "explanation": "Hai góc kề cạnh BC là góc B và góc C."
+    "explanation": "Bước 1: Hai đầu mút của đoạn thẳng BC là đỉnh B và đỉnh C.\nBước 2: Góc kề với cạnh BC là hai góc nhận BC làm một cạnh, tức là ∠B (∠ABC) và ∠C (∠ACB).\nBước 3: Còn ∠A là góc đối diện cạnh BC. Vậy hai góc kề cạnh BC là Góc B và Góc C."
   },
   {
     "id": "M7_15_03",
@@ -1007,7 +1007,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Cạnh BC có 2 góc kề là B và C. Cạnh NP có 2 góc kề là N và P. Đã có góc B = N nên cần thêm góc C = P.",
-    "explanation": "Để hai tam giác bằng nhau theo trường hợp g-c-g với cạnh BC = NP và góc B = N, ta cần thêm góc kề còn lại là góc C = góc P."
+    "explanation": "Bước 1: Đã có cạnh BC = NP và một cặp góc kề ∠B = ∠N.\nBước 2: Để áp dụng trường hợp g-c-g, cần thêm cặp góc kề còn lại ở hai đầu mút kia của cạnh BC và NP.\nBước 3: Hai đầu mút còn lại là C (ứng với P) nên điều kiện cần thêm là ∠C = ∠P."
   },
   {
     "id": "M7_15_04",
@@ -1026,7 +1026,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Góc vuông + cạnh góc vuông + góc nhọn kề.",
-    "explanation": "Hệ quả 1 của g-c-g: Nếu một cạnh góc vuông và một góc nhọn kề cạnh ấy của tam giác vuông này bằng một cạnh góc vuông và một góc nhọn kề cạnh ấy của tam giác vuông kia thì hai tam giác vuông đó bằng nhau."
+    "explanation": "Bước 1: Trong hai tam giác vuông đã có sẵn một cặp góc bằng nhau là hai góc vuông (cùng bằng 90°).\nBước 2: Xét một cạnh góc vuông: hai góc kề của nó chính là góc vuông 90° và góc nhọn kề cạnh góc vuông đó.\nBước 3: Vì có đủ 2 góc kề và cạnh ở giữa nên trường hợp \"Cạnh góc vuông – góc nhọn kề\" là hệ quả trực tiếp của g-c-g."
   },
   {
     "id": "M7_15_05",
@@ -1045,7 +1045,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Hệ quả đặc biệt quan trọng dành cho tam giác vuông.",
-    "explanation": "Hệ quả 2: Nếu cạnh huyền và một góc nhọn của tam giác vuông này bằng cạnh huyền và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau."
+    "explanation": "Bước 1: Trong tam giác vuông, hai góc nhọn phụ nhau nên nếu một góc nhọn bằng nhau thì góc nhọn còn lại cũng bằng nhau; khi đó cả hai góc kề với cạnh huyền đều bằng nhau.\nBước 2: Áp dụng trường hợp g-c-g (cho cạnh huyền và hai góc nhọn kề nó), hai tam giác vuông bằng nhau.\nBước 3: Do đó phát biểu đúng là: \"Nếu cạnh huyền và một góc nhọn của tam giác vuông này bằng cạnh huyền và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau\"."
   },
   {
     "id": "M7_15_06",
@@ -1064,7 +1064,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Tính chất tia phân giác: Δ vuông cạnh huyền góc nhọn => d1 = d2.",
-    "explanation": "Định lí: Điểm nằm trên tia phân giác của một góc thì cách đều hai cạnh của góc đó (chứng minh bằng Δ vuông trường hợp Cạnh huyền - Góc nhọn)."
+    "explanation": "Bước 1: Lấy điểm M trên tia phân giác Oz của ∠xOy. Kẻ MH ⊥ Ox (H ∈ Ox) và MK ⊥ Oy (K ∈ Oy). Khoảng cách từ M đến hai cạnh góc là MH và MK.\nBước 2: Xét hai tam giác vuông ΔOHM và ΔOKM: cạnh huyền OM chung; ∠HOM = ∠KOM (Oz là tia phân giác).\nBước 3: Suy ra ΔOHM = ΔOKM (cạnh huyền – góc nhọn) ⇒ MH = MK. Vậy điểm nằm trên tia phân giác của một góc cách đều hai cạnh của góc đó."
   },
   {
     "id": "M7_15_07",
@@ -1083,7 +1083,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Góc A chung, góc D = E = 90°, AB = AC => Cạnh huyền - Góc nhọn.",
-    "explanation": "Xét ΔABD và ΔACE vuông tại D và E có: AB = AC (do ^B = ^C => ΔABC cân tại A); Góc A chung => ΔABD = ΔACE (Cạnh huyền - Góc nhọn)."
+    "explanation": "Bước 1: Vì ΔABC có ∠B = ∠C nên ΔABC cân tại A, suy ra hai cạnh bên bằng nhau: AB = AC.\nBước 2: Xét ΔABD (vuông tại D) và ΔACE (vuông tại E):\n  • Cạnh huyền AB = AC\n  • ∠A là góc nhọn chung\nBước 3: Vậy ΔABD = ΔACE theo trường hợp Cạnh huyền – góc nhọn (cũng là hệ quả của g-c-g)."
   },
   {
     "id": "M7_15_08",
@@ -1102,7 +1102,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Hai tam giác bằng nhau có các cạnh tương ứng bằng nhau.",
-    "explanation": "Vì ΔABD = ΔACE nên BD = CE (hai cạnh tương ứng là hai đường cao bằng nhau)."
+    "explanation": "Bước 1: Từ ΔABD = ΔACE đã chứng minh ở câu trên, ghép đúng thứ tự đỉnh: A ↔ A, B ↔ C, D ↔ E.\nBước 2: Hai cạnh tương ứng là BD và CE (đồng thời là hai đường cao ứng với hai cạnh bên AC, AB).\nBước 3: Do đó BD = CE (hai đường cao tương ứng bằng nhau)."
   },
   {
     "id": "M7_15_09",
@@ -1121,7 +1121,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "OI chính là tia phân giác của góc xOy chứ không thể vuông góc với phân giác.",
-    "explanation": "Khẳng định A SAI vì OI chính là tia phân giác của góc xOy (do ΔOIK = ΔOIH cạnh huyền - cạnh góc vuông => ^KOI = ^HOI)."
+    "explanation": "Bước 1: Xét ΔOAH và ΔOBK vuông tại H, K: OA = OB (gt), ∠O chung ⇒ ΔOAH = ΔOBK (cạnh huyền – góc nhọn) ⇒ OH = OK (nên khẳng định B đúng).\nBước 2: Xét hai tam giác vuông ΔOIK và ΔOIH (vuông tại K, H vì BK ⊥ Ox, AH ⊥ Oy): cạnh huyền OI chung, cạnh góc vuông OK = OH ⇒ ΔOIK = ΔOIH (cạnh huyền – cạnh góc vuông).\nBước 3: Suy ra ∠KOI = ∠HOI (tức OI LÀ tia phân giác ∠xOy, D đúng) và IK = IH ⇒ IA = AH - IH = BK - IK = IB (C đúng). Vậy khẳng định SAI là \"OI vuông góc với phân giác góc xOy\"."
   },
   {
     "id": "M7_15_10",
@@ -1140,7 +1140,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Dựng đoạn thẳng và 2 góc vuông/bằng nhau để tạo 2 tam giác bằng nhau theo g-c-g.",
-    "explanation": "Người ta dựng đoạn OC = OA, tạo các góc vuông bằng nhau tại A và C, xác định điểm D thẳng hàng với B và O. Khi đó ΔOAB = ΔOCD (g-c-g) => AB = CD (đo được trên bờ)."
+    "explanation": "Bước 1: Để đo AB không thể băng qua sông, người ta dựng đoạn OC = OA trên tia đối của tia OA, dựng hai góc vuông (hoặc hai góc bằng nhau) tại A và C, rồi xác định D sao cho O, B, D thẳng hàng.\nBước 2: Xét ΔOAB và ΔOCD có: ∠OAB = ∠OCD (= 90°); OA = OC; ∠AOB = ∠COD (đối đỉnh).\nBước 3: Suy ra ΔOAB = ΔOCD theo trường hợp g-c-g ⇒ AB = CD (đo trực tiếp CD trên bờ)."
   },
   {
     "id": "M7_16_01",
@@ -1159,7 +1159,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Định nghĩa tam giác cân.",
-    "explanation": "Định nghĩa: Tam giác cân là tam giác có hai cạnh bằng nhau (hai cạnh bằng nhau gọi là hai cạnh bên, cạnh còn lại là cạnh đáy)."
+    "explanation": "Bước 1: Nhắc lại định nghĩa: tam giác cân là tam giác có hai cạnh bằng nhau.\nBước 2: Hai cạnh bằng nhau gọi là hai cạnh bên, cạnh còn lại là cạnh đáy; đỉnh chung của hai cạnh bên gọi là đỉnh của tam giác cân.\nBước 3: (Tam giác có ba cạnh bằng nhau là tam giác đều — trường hợp đặc biệt.) Vậy chọn \"Hai cạnh bằng nhau\"."
   },
   {
     "id": "M7_16_02",
@@ -1178,7 +1178,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tính chất: Hai góc ở đáy của tam giác cân thì bằng nhau.",
-    "explanation": "Tính chất 1: Trong một tam giác cân, hai góc ở đáy luôn bằng nhau (^B = ^C)."
+    "explanation": "Bước 1: Xét ΔABC cân tại A (AB = AC). Kẻ tia phân giác AD của ∠A (D ∈ BC).\nBước 2: Xét ΔABD và ΔACD có: AB = AC; ∠BAD = ∠CAD; AD chung ⇒ ΔABD = ΔACD (c-g-c).\nBước 3: Suy ra hai góc tương ứng ở đáy bằng nhau: ∠B = ∠C."
   },
   {
     "id": "M7_16_03",
@@ -1197,7 +1197,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tam giác có 3 cạnh bằng nhau, 3 góc bằng nhau = 180°/3 = 60°.",
-    "explanation": "Định nghĩa & Tính chất: Tam giác đều có ba cạnh bằng nhau và ba góc bằng nhau, mỗi góc bằng 60°."
+    "explanation": "Bước 1: Định nghĩa: tam giác đều là tam giác có ba cạnh bằng nhau.\nBước 2: Áp dụng tính chất tam giác cân cho từng cặp cạnh: ∠A = ∠B và ∠B = ∠C ⇒ ∠A = ∠B = ∠C.\nBước 3: Vì ∠A + ∠B + ∠C = 180° nên mỗi góc bằng 180° : 3 = 60°. Vậy chọn \"Ba cạnh bằng nhau và ba góc bằng nhau (cùng bằng 60°)\"."
   },
   {
     "id": "M7_16_04",
@@ -1216,7 +1216,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "(180° - 80°) / 2 = 100° / 2 = 50°.",
-    "explanation": "^B = ^C = (180° - ^A) : 2 = (180° - 80°) : 2 = 50°."
+    "explanation": "Bước 1: Vì ΔABC cân tại A nên hai góc ở đáy bằng nhau: ∠B = ∠C.\nBước 2: Áp dụng định lí tổng ba góc: ∠B + ∠C = 180° - ∠A = 180° - 80° = 100°.\nBước 3: Do ∠B = ∠C nên ∠B = ∠C = 100° : 2 = 50°."
   },
   {
     "id": "M7_16_05",
@@ -1235,7 +1235,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Trung (trung điểm) + Trực (vuông góc).",
-    "explanation": "Định nghĩa: Đường thẳng vuông góc với một đoạn thẳng tại trung điểm của nó được gọi là đường trung trực của đoạn thẳng đó."
+    "explanation": "Bước 1: Tách nghĩa cụm từ:\n  • \"Trung\": đi qua trung điểm của đoạn thẳng.\n  • \"Trực\": vuông góc với đoạn thẳng.\nBước 2: Theo định nghĩa, đường thẳng vuông góc với một đoạn thẳng tại trung điểm của nó gọi là đường trung trực của đoạn thẳng đó.\nBước 3: Lưu ý không nhầm với trung tuyến (chỉ qua trung điểm), đường cao (chỉ vuông góc) hay phân giác (chia đôi góc)."
   },
   {
     "id": "M7_16_06",
@@ -1254,7 +1254,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Định lí tính chất điểm thuộc đường trung trực.",
-    "explanation": "Định lí 1: Điểm nằm trên đường trung trực của một đoạn thẳng thì cách đều hai đầu mút của đoạn thẳng đó (MA = MB)."
+    "explanation": "Bước 1: Gọi d là đường trung trực của đoạn thẳng AB tại trung điểm I, lấy M ∈ d (nếu M ≡ I thì MA = MB hiển nhiên).\nBước 2: Nếu M ≠ I, xét ΔAIM và ΔBIM vuông tại I: IA = IB (I là trung điểm), IM chung ⇒ ΔAIM = ΔBIM (hai cạnh góc vuông).\nBước 3: Suy ra MA = MB. Vậy mọi điểm nằm trên đường trung trực của một đoạn thẳng đều cách đều hai đầu mút của đoạn thẳng đó."
   },
   {
     "id": "M7_16_07",
@@ -1273,7 +1273,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Dấu hiệu nhận biết tam giác đều: Tam giác cân có 1 góc = 60° là tam giác đều.",
-    "explanation": "Dấu hiệu nhận biết: Tam giác cân có một góc bằng 60° (dù là góc ở đỉnh hay góc ở đáy) thì đều là tam giác đều."
+    "explanation": "Bước 1: Xét hai trường hợp của tam giác cân có một góc bằng 60°:\n  • TH1 (góc ở đỉnh bằng 60°): mỗi góc ở đáy bằng (180° - 60°)/2 = 60° ⇒ cả 3 góc đều bằng 60°.\n  • TH2 (một góc ở đáy bằng 60°): góc đáy kia cũng bằng 60° ⇒ góc ở đỉnh bằng 180° - 60° - 60° = 60°.\nBước 2: Trong cả hai trường hợp, tam giác có cả ba góc đều bằng 60°.\nBước 3: Kết luận: tam giác cân có một góc bằng 60° là tam giác đều."
   },
   {
     "id": "M7_16_08",
@@ -1292,7 +1292,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Vừa vuông (90°) vừa cân (2 góc nhọn = 90°/2 = 45°).",
-    "explanation": "Tam giác vuông cân có hai cạnh góc vuông bằng nhau, hai góc nhọn ở đáy bằng nhau và cùng bằng 45°."
+    "explanation": "Bước 1: Tam giác vuông cân là tam giác vừa vuông (có một góc bằng 90°) vừa cân (hai cạnh góc vuông bằng nhau — vì cạnh huyền luôn lớn hơn cạnh góc vuông).\nBước 2: Hai góc nhọn là hai góc ở đáy nên bằng nhau và có tổng bằng 90°.\nBước 3: Vậy mỗi góc nhọn bằng 90° : 2 = 45°. Chọn \"Hai cạnh góc vuông bằng nhau và hai góc nhọn bằng 45°\"."
   },
   {
     "id": "M7_16_09",
@@ -1311,7 +1311,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Bốn đường trùng nhau xuất phát từ đỉnh của tam giác cân.",
-    "explanation": "Tính chất đặc biệt của tam giác cân: Trong tam giác cân, đường phân giác của góc ở đỉnh đồng thời là đường trung tuyến, đường cao và đường trung trực ứng với cạnh đáy."
+    "explanation": "Bước 1: Gọi ΔABC cân tại A, AD là tia phân giác góc ở đỉnh A (D ∈ BC). Khi đó ΔABD = ΔACD (c-g-c).\nBước 2: Suy ra:\n  • DB = DC ⇒ AD là đường trung tuyến.\n  • ∠ADB = ∠ADC = 180°/2 = 90° ⇒ AD ⊥ BC ⇒ AD là đường cao.\nBước 3: Vừa vuông góc tại BC vừa qua trung điểm D của BC ⇒ AD đồng thời là đường trung trực của cạnh đáy BC."
   },
   {
     "id": "M7_16_10",
@@ -1330,7 +1330,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "^B = (180° - 120°)/2 = 30°. BA = BD => ΔABD cân tại B. Góc đáy = (180° - 30°)/2 = 75°.",
-    "explanation": "Trong ΔABC cân tại A có ^A = 120° => ^B = ^C = (180° - 120°)/2 = 30°. Do BA = BD nên ΔABD cân tại B với góc ở đỉnh ^B = 30°. Hai góc ở đáy bằng (180° - 30°)/2 = 75°."
+    "explanation": "Bước 1: Trong ΔABC cân tại A có ∠A = 120°, hai góc ở đáy bằng nhau:\n  ∠B = ∠C = (180° - 120°)/2 = 30°.\nBước 2: Vì BD = BA (gt) nên ΔABD là tam giác cân tại B, với góc ở đỉnh ∠ABD = ∠B = 30°.\nBước 3: Hai góc ở đáy của ΔABD bằng: ∠BAD = ∠BDA = (180° - 30°)/2 = 75°. Vậy chọn \"Tam giác cân tại B có góc đáy bằng 75°\"."
   },
   {
     "id": "M7_17_01",
@@ -1349,7 +1349,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Định tính (chất lượng, tên gọi) và Định lượng (số lượng, đo đạc).",
-    "explanation": "Dữ liệu thống kê gồm 2 loại: Dữ liệu định tính (không phải là số, ví dụ màu sắc, sở thích) và Dữ liệu định lượng (là số thực, ví dụ chiều cao, điểm số)."
+    "explanation": "Bước 1: Trong thống kê, dữ liệu thu thập được chia thành hai nhóm dựa vào bản chất giá trị:\n  • Dữ liệu định tính (không phải là số): tên gọi, màu sắc, sở thích, xếp loại…\n  • Dữ liệu định lượng (là số): điểm số, chiều cao, nhiệt độ, số lượng…\nBước 2: Hai nhóm này giúp chọn đúng loại bảng thống kê và biểu đồ phù hợp.\nBước 3: Vậy chọn \"Dữ liệu định tính (chữ, phân loại) và Dữ liệu định lượng (số)\"."
   },
   {
     "id": "M7_17_02",
@@ -1368,7 +1368,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Hình tròn biểu thị 100% tổng thể, chia thành các hình quạt.",
-    "explanation": "Biểu đồ hình quạt tròn dùng để biểu diễn tỉ lệ phần trăm của từng đối tượng so với toàn thể (tổng các hình quạt bằng 100% ứng với góc 360°)."
+    "explanation": "Bước 1: Biểu đồ hình quạt tròn chia toàn bộ hình tròn (tương ứng 100% và góc ở tâm 360°) thành các hình quạt.\nBước 2: Mỗi hình quạt biểu diễn một thành phần, có diện tích và góc ở tâm tỉ lệ thuận với tỉ lệ phần trăm của thành phần đó.\nBước 3: Do đó biểu đồ hình quạt tròn thường dùng để biểu diễn \"Tỉ lệ phần trăm (%) của từng phần trong tổng thể\"."
   },
   {
     "id": "M7_17_03",
@@ -1387,7 +1387,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Đoạn thẳng nối các điểm thể hiện sự tăng trưởng/thay đổi theo dòng thời gian.",
-    "explanation": "Biểu đồ đoạn thẳng (Line graph) dùng để biểu diễn sự thay đổi của dữ liệu theo thời gian (xu hướng tăng/giảm qua các mốc thời gian)."
+    "explanation": "Bước 1: So sánh công dụng các loại biểu đồ:\n  • Biểu đồ quạt tròn: cơ cấu, tỉ lệ phần trăm.\n  • Biểu đồ cột: so sánh số lượng giữa các đối tượng.\n  • Biểu đồ đoạn thẳng: nối các điểm theo mốc thời gian (năm, tháng, ngày, giờ).\nBước 2: Đường gấp khúc tạo bởi các đoạn thẳng giúp thấy rõ xu hướng tăng, giảm hay ổn định qua thời gian.\nBước 3: Vậy chọn \"Xu hướng thay đổi, tăng giảm của dữ liệu theo thời gian (năm, tháng, ngày)\"."
   },
   {
     "id": "M7_17_04",
@@ -1406,7 +1406,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "25% của 360° = 360° * 0.25 = 90°.",
-    "explanation": "Góc ở tâm của hình tròn là 360°. Hình quạt 25% tương ứng với góc: 360° * 25% = 90°."
+    "explanation": "Bước 1: Cả hình tròn (100%) ứng với góc ở tâm bằng 360°.\nBước 2: Tính góc ở tâm ứng với 25% hình tròn: 360° · 25% = 360° · (25/100) = 360° / 4.\nBước 3: Kết quả: 90° (góc vuông)."
   },
   {
     "id": "M7_17_05",
@@ -1425,7 +1425,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tỉ lệ Đạt = 100% - (40% + 50%) = 10%. Số học sinh = 40 * 10% = 4.",
-    "explanation": "Tỉ lệ học sinh Đạt: 100% - 40% - 50% = 10%. Số học sinh Đạt: 40 * 10% = 4 học sinh."
+    "explanation": "Bước 1: Tổng tỉ lệ phần trăm cả lớp là 100%. Tính tỉ lệ học sinh Đạt:\n  100% - (40% + 50%) = 100% - 90% = 10%.\nBước 2: Tính số học sinh Đạt trên tổng 40 học sinh:\n  40 · 10% = 40 · 0,1 = 4 (học sinh).\nBước 3: Kiểm tra lại: Giỏi 16 + Khá 20 + Đạt 4 = 40 học sinh (đúng). Vậy có 4 học sinh Đạt (10%)."
   },
   {
     "id": "M7_17_06",
@@ -1444,7 +1444,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Số người, số vật thể là số nguyên đếm được (rời rạc); chiều cao, nhiệt độ là dữ liệu liên tục.",
-    "explanation": "Số anh chị em là số nguyên không âm {0, 1, 2, 3...} nên là dữ liệu định lượng rời rạc. Chiều cao và nhiệt độ là dữ liệu định lượng liên tục."
+    "explanation": "Bước 1: Phân loại từng phương án:\n  • Màu sắc yêu thích: dữ liệu định tính (không phải số).\n  • Chiều cao (cm), nhiệt độ (°C): dữ liệu định lượng liên tục (nhận giá trị thực bất kì trong một khoảng).\nBước 2: Số anh chị em ruột chỉ nhận các giá trị nguyên không âm đếm được {0; 1; 2; 3; …}.\nBước 3: Vì vậy \"Số anh chị em ruột trong gia đình của học sinh\" là dữ liệu định lượng rời rạc."
   },
   {
     "id": "M7_17_07",
@@ -1463,7 +1463,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Học sinh đi học hàng ngày không thể dùng phương tiện máy bay.",
-    "explanation": "Phương tiện 'Máy bay' là không hợp lý đối với học sinh đi học hàng ngày trong bối cảnh trường THCS."
+    "explanation": "Bước 1: Xem xét ngữ cảnh thực tế của cuộc điều tra: phương tiện đi học hằng ngày của học sinh THCS.\nBước 2: Các phương tiện xe đạp, xe đạp điện, đi bộ, xe buýt, bố mẹ đưa đón đều phù hợp và phổ biến.\nBước 3: \"Máy bay\" hoàn toàn phi thực tế cho việc đi học hằng ngày, nên đây là giá trị dữ liệu không hợp lý."
   },
   {
     "id": "M7_17_08",
@@ -1482,7 +1482,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "(26 + 27 + 29 + 31 + 30 + 28 + 25) / 7 = 196 / 7 = 28°C.",
-    "explanation": "Tổng nhiệt độ = 26 + 27 + 29 + 31 + 30 + 28 + 25 = 196°C. Nhiệt độ trung bình = 196 : 7 = 28°C."
+    "explanation": "Bước 1: Tính tổng nhiệt độ 7 ngày trong tuần:\n  26 + 27 + 29 + 31 + 30 + 28 + 25 = 196 (°C).\nBước 2: Áp dụng công thức số trung bình cộng: tổng các giá trị chia cho số ngày (7).\nBước 3: Nhiệt độ trung bình là: 196 : 7 = 28 (°C)."
   },
   {
     "id": "M7_17_09",
@@ -1501,7 +1501,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "144° / 360° = 0.4 = 40%.",
-    "explanation": "Tỉ lệ phần trăm: (144° : 360°) * 100% = 0.4 * 100% = 40%."
+    "explanation": "Bước 1: Cả hình tròn ứng với góc ở tâm 360° tương đương 100% ngân sách.\nBước 2: Tỉ lệ phần trăm tương ứng với góc ở tâm 144° là: (144° / 360°) · 100%.\nBước 3: Rút gọn 144/360 = 2/5 = 0,4 ⇒ 0,4 · 100% = 40%."
   },
   {
     "id": "M7_17_10",
@@ -1520,7 +1520,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tỉ lệ chưa hoàn thành = 100% - (30% + 45% + 20%) = 5%. Số người = 120 * 5% = 6.",
-    "explanation": "Tỉ lệ Chưa hoàn thành = 100% - 30% - 45% - 20% = 5%. Số nhân viên = 120 * 5% = 6 nhân viên."
+    "explanation": "Bước 1: Tổng tỉ lệ nhân viên là 100%. Tính tỉ lệ nhân viên Chưa hoàn thành nhiệm vụ:\n  100% - (30% + 45% + 20%) = 100% - 95% = 5%.\nBước 2: Tính số nhân viên tương ứng trên tổng 120 người:\n  120 · 5% = 120 · 0,05 = 6 (nhân viên).\nBước 3: Kiểm tra: 36 + 54 + 24 + 6 = 120 (đúng). Vậy có 6 nhân viên (5%)."
   },
   {
     "id": "M7_18_01",
@@ -1539,7 +1539,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "1/9 + 2/3 = 1/9 + 6/9 = 7/9.",
-    "explanation": "(-1/3)^2 = 1/9; √(4/9) = 2/3 = 6/9. Tổng = 1/9 + 6/9 = 7/9."
+    "explanation": "Bước 1: Tính từng hạng tử (chú ý dấu ngoặc biểu thức căn hiểu là √(4/9)):\n  • (-1/3)² = 1/9\n  • √(4/9) = 2/3\nBước 2: Quy đồng về mẫu chung 9: 2/3 = 6/9.\nBước 3: Cộng hai phân số: 1/9 + 6/9 = 7/9."
   },
   {
     "id": "M7_18_02",
@@ -1558,7 +1558,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "^A = 180° - 2 * 65° = 180° - 130° = 50°.",
-    "explanation": "Vì tam giác ABC cân tại A nên ^C = ^B = 65°. Do đó ^A = 180° - (65° + 65°) = 50°."
+    "explanation": "Bước 1: Vì ΔABC cân tại A nên hai góc ở đáy bằng nhau: ∠C = ∠B = 65°.\nBước 2: Áp dụng định lí tổng ba góc trong ΔABC: ∠A + ∠B + ∠C = 180°.\nBước 3: Tính góc ở đỉnh: ∠A = 180° - (65° + 65°) = 180° - 130° = 50°."
   },
   {
     "id": "M7_18_03",
@@ -1577,7 +1577,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "x - 2.5 = 1.5 => x = 4; x - 2.5 = -1.5 => x = 1.",
-    "explanation": "TH1: x - 2.5 = 1.5 => x = 4.\nTH2: x - 2.5 = -1.5 => x = 1.\nVậy x ∈ {4; 1}."
+    "explanation": "Bước 1: Áp dụng quy tắc |A| = k (k > 0) ⇔ A = k hoặc A = -k.\nBước 2: Giải hai trường hợp của |x - 2,5| = 1,5:\n  • TH1: x - 2,5 = 1,5 ⇒ x = 1,5 + 2,5 = 4.\n  • TH2: x - 2,5 = -1,5 ⇒ x = -1,5 + 2,5 = 1.\nBước 3: Kiểm tra: |4 - 2,5| = 1,5 và |1 - 2,5| = |-1,5| = 1,5 (đúng). Vậy x = 4 hoặc x = 1."
   },
   {
     "id": "M7_18_04",
@@ -1596,7 +1596,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Hai góc trong cùng phía có tổng = 180°. Tổng hai nửa góc = 90° => Tam giác AIB vuông tại I.",
-    "explanation": "^xAB + ^yBA = 180° (trong cùng phía). Hai góc phân giác có tổng: ^IAB + ^IBA = 180°/2 = 90°. Trong ΔAIB: ^AIB = 180° - 90° = 90°."
+    "explanation": "Bước 1: Vì xx' ∥ yy', hai góc trong cùng phía ∠xAB và ∠yBA bù nhau: ∠xAB + ∠yBA = 180°.\nBước 2: Vì AI và BI lần lượt là tia phân giác của ∠xAB và ∠yBA nên trong ΔAIB:\n  ∠IAB + ∠IBA = ∠xAB/2 + ∠yBA/2 = (∠xAB + ∠yBA)/2 = 180°/2 = 90°.\nBước 3: Suy ra góc thứ ba của ΔAIB: ∠AIB = 180° - 90° = 90°."
   },
   {
     "id": "M7_18_05",
@@ -1615,7 +1615,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Mẫu = 2 * Tử => P = 1/2.",
-    "explanation": "Mẫu số = 2 * (2/3 - 5/7 + 9/11) = 2 * Tử số. Do đó P = 1/2."
+    "explanation": "Bước 1: Quan sát mẫu số: 4/3 - 10/7 + 18/11 có từng phân số đều gấp 2 lần phân số tương ứng ở tử số.\nBước 2: Đặt nhân tử chung 2 ở mẫu số: mẫu = 2·(2/3 - 5/7 + 9/11) (tử khác 0 vì 2/3 - 5/7 + 9/11 = -1/21 + 9/11 > 0).\nBước 3: Rút gọn thừa số chung (2/3 - 5/7 + 9/11) ⇒ P = 1/2."
   },
   {
     "id": "M7_18_06",
@@ -1634,7 +1634,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "2^x * 3^x * (2 - 3) = -216 => 6^x * (-1) = -216 => 6^x = 216 = 6^3 => x = 3.",
-    "explanation": "2^x * 3^x * (2 - 3) = -216 => 6^x * (-1) = -216 => 6^x = 216 => 6^x = 6^3 => x = 3."
+    "explanation": "Bước 1: Tách 2^(x+1) = 2·2ˣ và 3^(x+1) = 3·3ˣ rồi đặt thừa số chung 2ˣ·3ˣ:\n  2ˣ·3ˣ·(2 - 3) = -216.\nBước 2: Dùng quy tắc 2ˣ·3ˣ = (2·3)ˣ = 6ˣ và 2 - 3 = -1:\n  6ˣ·(-1) = -216 ⇒ 6ˣ = 216.\nBước 3: Nhận thấy 216 = 6³ ⇒ 6ˣ = 6³ ⇒ x = 3. Kiểm tra: 2⁴·3³ - 2³·3⁴ = 432 - 648 = -216 (đúng)."
   },
   {
     "id": "M7_18_07",
@@ -1653,7 +1653,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "ΔADE chỉ là tam giác cân tại A chứ không nhất thiết vuông.",
-    "explanation": "Khẳng định A SAI. Ta có ΔABD = ΔACE (c-g-c) => AD = AE => ΔADE là tam giác cân tại A chứ không có căn cứ nào là tam giác vuông."
+    "explanation": "Bước 1: Vì AB = AC nên ΔABC cân tại A ⇒ ∠B = ∠C.\nBước 2: Xét ΔABD và ΔACE có: AB = AC (gt); ∠B = ∠C; BD = CE (gt) ⇒ ΔABD = ΔACE (c-g-c) (B đúng).\nBước 3: Suy ra AD = AE nên ΔADE cân tại A (C đúng) và ∠ADB = ∠AEC (D đúng). Không có dữ kiện nào suy ra ∠ADE hay ∠DAE bằng 90°, nên khẳng định SAI là \"ΔADE là tam giác vuông\"."
   },
   {
     "id": "M7_18_08",
@@ -1672,7 +1672,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "|x - 1| + |3 - x| >= |x - 1 + 3 - x| = 2. |x - 2| >= 0. Q >= 2 + 0 = 2 tại x = 2.",
-    "explanation": "Ta có: |x - 1| + |x - 3| = |x - 1| + |3 - x| ≥ |x - 1 + 3 - x| = 2. Lại có |x - 2| ≥ 0. Do đó Q ≥ 2 + 0 = 2. Dấu '=' xảy ra khi x = 2. Vậy GTNN của Q là 2."
+    "explanation": "Bước 1: Ghép số hạng đầu và cuối, dùng |x - 3| = |3 - x| và bất đẳng thức |a| + |b| ≥ |a + b|:\n  |x - 1| + |x - 3| = |x - 1| + |3 - x| ≥ |(x - 1) + (3 - x)| = 2.\nBước 2: Số hạng ở giữa luôn không âm: |x - 2| ≥ 0. Cộng lại: Q ≥ 2 + 0 = 2.\nBước 3: Dấu \"=\" xảy ra đồng thời khi 1 ≤ x ≤ 3 và x = 2 ⇔ x = 2 (thử lại Q(2) = 1 + 0 + 1 = 2). Vậy GTNN của Q là 2 khi x = 2."
   },
   {
     "id": "M7_18_09",
@@ -1691,7 +1691,7 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "ΔABD và ΔEBD vuông, BD chung, ^ABD = ^EBD (phân giác) => Cạnh huyền - Góc nhọn.",
-    "explanation": "Xét ΔABD và ΔEBD vuông tại A và E có: BD chung; ^ABD = ^EBD (BD là phân giác) => ΔABD = ΔEBD (Cạnh huyền - Góc nhọn) => AD = DE."
+    "explanation": "Bước 1: Xét hai tam giác vuông ΔABD (vuông tại A) và ΔEBD (vuông tại E vì DE ⊥ BC):\n  • Cạnh huyền BD chung\n  • ∠ABD = ∠EBD (vì BD là tia phân giác góc B)\nBước 2: Suy ra ΔABD = ΔEBD theo trường hợp Cạnh huyền – góc nhọn.\nBước 3: Từ đó AD = DE (hai cạnh tương ứng). (Kiểm tra loại trừ: trong ΔCDE vuông tại E có ∠C = 30° nên ΔCDE là nửa tam giác đều, không phải tam giác đều.) Vậy chọn \"ΔABD = ΔEBD (Cạnh huyền - góc nhọn) và AD = DE\"."
   },
   {
     "id": "M7_18_10",
@@ -1710,6 +1710,6 @@ export const STAGE_2_MATH7_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "1 + a/b = (b + a)/b = -c/b. Tương tự (c+b)/c = -a/c và (a+c)/a = -b/a. Tích = (-c/b)*(-a/c)*(-b/a) = - (abc)/(abc) = -1.",
-    "explanation": "Từ a + b + c = 0 suy ra: a + b = -c; b + c = -a; c + a = -b.\nTa có: 1 + a/b = (b + a)/b = -c/b\n1 + b/c = (c + b)/c = -a/c\n1 + c/a = (a + c)/a = -b/a\nNhân lại: M = (-c/b) * (-a/c) * (-b/a) = - (a*b*c)/(a*b*c) = -1."
+    "explanation": "Bước 1: Giả thiết ngầm định a, b, c ≠ 0 để các phân thức xác định. Từ a + b + c = 0 suy ra:\n  a + b = -c;   b + c = -a;   c + a = -b.\nBước 2: Quy đồng từng thừa số trong M:\n  • 1 + a/b = (b + a)/b = -c/b\n  • 1 + b/c = (c + b)/c = -a/c\n  • 1 + c/a = (a + c)/a = -b/a\nBước 3: Nhân ba thừa số lại (tích của 3 dấu âm là dấu âm):\n  M = (-c/b)·(-a/c)·(-b/a) = -(abc)/(abc) = -1."
   }
 ];

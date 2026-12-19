@@ -1946,17 +1946,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khổ giấy A4 có kích thước là",
+    "question": "Tỉ lệ ghi trên khung tên bản vẽ kĩ thuật là 1:2 thuộc loại tỉ lệ nào?",
     "options": [
-      "100 x 100 mm",
-      "500 x 500 mm",
-      "1000 x 1000 mm",
-      "210 x 297 mm"
+      "Tỉ lệ phóng to",
+      "Tỉ lệ quy ước",
+      "Tỉ lệ thu nhỏ",
+      "Tỉ lệ nguyên hình"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "210 x 297 mm",
-    "hint": "Khổ giấy A4 có kích thước là 210 x 297 mm.",
-    "explanation": "Khổ giấy A4 là một trong những khổ giấy tiêu chuẩn phổ biến nhất trong bản vẽ kĩ thuật, có kích thước 210 x 297 mm."
+    "correctIndex": 2,
+    "correctAnswer": "Tỉ lệ thu nhỏ",
+    "hint": "So sánh kích thước trên bản vẽ (1) với kích thước thật của vật thể (2).",
+    "explanation": "Tỉ lệ 1:2 nghĩa là kích thước trên bản vẽ bằng một nửa kích thước thật của vật thể, nên đây là tỉ lệ thu nhỏ."
   },
   {
     "id": "Tech8_W9_Q2",
@@ -1967,17 +1967,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
+    "question": "Trên bản vẽ kĩ thuật, kí hiệu Ø đặt trước con số kích thước (ví dụ Ø24) dùng để biểu thị",
     "options": [
-      "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác",
-      "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
-      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng"
+      "Đường kính của hình tròn hoặc mặt trụ",
+      "Bán kính của cung tròn",
+      "Độ dài cạnh hình vuông",
+      "Chiều cao của vật thể"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-    "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
-    "explanation": "Ba hình chiếu cơ bản của một vật thể là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh, giúp thể hiện đầy đủ hình dạng ba chiều của vật thể."
+    "correctIndex": 0,
+    "correctAnswer": "Đường kính của hình tròn hoặc mặt trụ",
+    "hint": "Nhớ lại kí hiệu dùng cho kích thước của lỗ tròn hoặc trục trụ tròn.",
+    "explanation": "Theo tiêu chuẩn bản vẽ kĩ thuật, kí hiệu Ø đứng trước con số chỉ đường kính; còn bán kính dùng kí hiệu R và cạnh hình vuông dùng kí hiệu □."
   },
   {
     "id": "Tech8_W9_Q3",
@@ -1988,17 +1988,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản vẽ lắp là",
+    "question": "Hình chiếu đứng của một khối hộp chữ nhật đặt song song với các mặt phẳng chiếu thể hiện hai kích thước nào?",
     "options": [
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản, chỉ gồm một chi tiết",
-      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào",
-      "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
-      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau"
+      "Chiều rộng và đường chéo",
+      "Chiều rộng và chiều cao",
+      "Chiều dài và chiều rộng",
+      "Chiều dài và chiều cao"
     ],
     "correctIndex": 3,
-    "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
-    "hint": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau.",
-    "explanation": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan giữa các chi tiết khi được lắp ráp với nhau thành một sản phẩm hoàn chỉnh."
+    "correctAnswer": "Chiều dài và chiều cao",
+    "hint": "Hình chiếu đứng thu được khi nhìn vật thể từ phía trước tới.",
+    "explanation": "Khi nhìn từ trước vào vật thể (hình chiếu đứng), ta thấy được chiều dài và chiều cao; chiều rộng được thể hiện trên hình chiếu bằng và hình chiếu cạnh."
   },
   {
     "id": "Tech8_W9_Q4",
@@ -2009,17 +2009,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mặt bằng trong bản vẽ nhà thể hiện",
+    "question": "Trình tự đọc bản vẽ chi tiết đúng tiêu chuẩn gồm các bước nào?",
     "options": [
-      "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian",
-      "chỉ hình ảnh phối cảnh ba chiều của toàn bộ công trình",
-      "chỉ thông tin về vật liệu xây dựng mà không có bất kì hình vẽ nào",
-      "chỉ hình dáng bên ngoài của ngôi nhà nhìn từ xa"
+      "Hình biểu diễn → Khung tên → Yêu cầu kĩ thuật → Kích thước",
+      "Khung tên → Hình biểu diễn → Kích thước → Yêu cầu kĩ thuật",
+      "Kích thước → Khung tên → Yêu cầu kĩ thuật → Hình biểu diễn",
+      "Yêu cầu kĩ thuật → Kích thước → Hình biểu diễn → Khung tên"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian",
-    "hint": "Mặt bằng thể hiện hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian.",
-    "explanation": "Mặt bằng thể hiện hình cắt ngang theo mặt phẳng nằm ngang, giúp thể hiện rõ cách bố trí, phân chia các phòng, không gian bên trong ngôi nhà."
+    "correctIndex": 1,
+    "correctAnswer": "Khung tên → Hình biểu diễn → Kích thước → Yêu cầu kĩ thuật",
+    "hint": "Bắt đầu từ thông tin chung về tên gọi, vật liệu rồi mới đến hình dáng, kích thước và yêu cầu chế tạo.",
+    "explanation": "Khi đọc bản vẽ chi tiết, ta đọc lần lượt từ tổng quát đến cụ thể: khung tên, hình biểu diễn, kích thước và cuối cùng là yêu cầu kĩ thuật."
   },
   {
     "id": "Tech8_W9_Q5",
@@ -2114,17 +2114,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản vẽ chi tiết là",
+    "question": "Trong bản vẽ kĩ thuật, nét liền mảnh thường được dùng để vẽ yếu tố nào sau đây?",
     "options": [
-      "bản vẽ thể hiện đầy đủ hình dạng, kích thước và các yêu cầu kĩ thuật của một chi tiết máy cụ thể",
-      "bản vẽ chỉ thể hiện toàn bộ một sản phẩm hoàn chỉnh, gồm nhiều chi tiết lắp ghép",
-      "bản vẽ hoàn toàn không có bất kì thông tin về kích thước nào",
-      "bản vẽ chỉ dùng để trang trí, không có bất kì giá trị kĩ thuật thực tế"
+      "Đường tâm và trục đối xứng của vật thể",
+      "Cạnh thấy và đường bao thấy của vật thể",
+      "Cạnh khuất và đường bao khuất bên trong vật thể",
+      "Đường gióng, đường kích thước và đường gạch gạch trên mặt cắt"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "bản vẽ thể hiện đầy đủ hình dạng, kích thước và các yêu cầu kĩ thuật của một chi tiết máy cụ thể",
-    "hint": "Bản vẽ chi tiết thể hiện đầy đủ hình dạng, kích thước và các yêu cầu kĩ thuật của một chi tiết máy cụ thể.",
-    "explanation": "Bản vẽ chi tiết là bản vẽ thể hiện đầy đủ hình dạng, kích thước và các yêu cầu kĩ thuật cần thiết của một chi tiết máy cụ thể, dùng để chế tạo, kiểm tra chi tiết đó."
+    "correctIndex": 3,
+    "correctAnswer": "Đường gióng, đường kích thước và đường gạch gạch trên mặt cắt",
+    "hint": "Nét liền mảnh giúp bản vẽ rõ ràng hơn, tránh lấn át đường bao chính của vật thể.",
+    "explanation": "Theo TCVN, nét liền mảnh dùng vẽ đường gióng, đường kích thước và đường gạch gạch mặt cắt; nét liền đậm vẽ cạnh thấy, nét đứt vẽ cạnh khuất và nét gạch chấm mảnh vẽ đường tâm."
   },
   {
     "id": "Tech8_W9_Q10",
@@ -3626,17 +3626,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khổ giấy A4 có kích thước là",
+    "question": "Mặt cắt trên bản vẽ kĩ thuật được tạo ra nhằm mục đích chính là biểu diễn",
     "options": [
-      "500 x 500 mm",
-      "210 x 297 mm",
-      "1000 x 1000 mm",
-      "100 x 100 mm"
+      "Màu sắc và độ bóng bề mặt sau khi sơn phủ sản phẩm",
+      "Hình dáng phối cảnh ba chiều bên ngoài của vật thể",
+      "Hình dạng tiết diện bên trong vật thể tại mặt phẳng cắt tưởng tượng",
+      "Trình tự lắp ghép giữa các chi tiết trong một cụm máy"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "210 x 297 mm",
-    "hint": "Khổ giấy A4 có kích thước là 210 x 297 mm.",
-    "explanation": "Khổ giấy A4 là khổ giấy tiêu chuẩn phổ biến nhất trong bản vẽ kĩ thuật, có kích thước 210 x 297 mm."
+    "correctIndex": 2,
+    "correctAnswer": "Hình dạng tiết diện bên trong vật thể tại mặt phẳng cắt tưởng tượng",
+    "hint": "Mặt cắt giống như hình ta nhìn thấy khi dùng một mặt phẳng cắt ngang qua vật thể.",
+    "explanation": "Mặt cắt giúp làm rõ hình dạng và kết cấu phần đặc, phần rỗng ngay trên mặt phẳng cắt, nhờ đó hạn chế phải dùng quá nhiều nét đứt khó đọc."
   },
   {
     "id": "Tech8_W17_Q2",
@@ -3647,17 +3647,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản vẽ lắp là",
+    "question": "Khổ giấy A3 có kích thước 420 × 297 mm, gấp đôi diện tích của khổ giấy tiêu chuẩn nào?",
     "options": [
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản",
-      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
-      "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
-      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào"
+      "Khổ giấy A2",
+      "Khổ giấy A5",
+      "Khổ giấy A4",
+      "Khổ giấy A1"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
-    "hint": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau.",
-    "explanation": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan giữa các chi tiết khi được lắp ráp với nhau thành một sản phẩm hoàn chỉnh."
+    "correctIndex": 2,
+    "correctAnswer": "Khổ giấy A4",
+    "hint": "Trong dãy khổ giấy A, chỉ số càng lớn thì kích thước khổ giấy càng nhỏ đi một nửa.",
+    "explanation": "Khổ giấy A4 có kích thước 297 × 210 mm; khi ghép hai tờ A4 cạnh nhau theo cạnh dài 297 mm ta được một tờ A3 kích thước 420 × 297 mm."
   },
   {
     "id": "Tech8_W17_Q3",
@@ -3668,17 +3668,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thép là hợp kim của sắt với",
+    "question": "Trong phân loại vật liệu cơ khí, chất dẻo nhiệt như nhựa PVC và PE thuộc nhóm vật liệu nào?",
     "options": [
-      "chỉ duy nhất oxy, không có bất kì nguyên tố nào khác",
-      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác",
-      "cacbon và một số nguyên tố khác",
-      "nước và không khí"
+      "Kim loại màu",
+      "Hợp kim sắt – cacbon",
+      "Vật liệu phi kim loại",
+      "Kim loại đen"
     ],
     "correctIndex": 2,
-    "correctAnswer": "cacbon và một số nguyên tố khác",
-    "hint": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác.",
-    "explanation": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác, là vật liệu kim loại phổ biến nhất trong chế tạo cơ khí."
+    "correctAnswer": "Vật liệu phi kim loại",
+    "hint": "Các loại nhựa, cao su không có ánh kim và thường cách điện tốt.",
+    "explanation": "Chất dẻo nhiệt (PVC, PE, PP…) cùng với chất dẻo nhiệt rắn và cao su thuộc nhóm vật liệu phi kim loại."
   },
   {
     "id": "Tech8_W17_Q4",
@@ -3689,17 +3689,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ truyền động bánh răng gồm các bộ phận chính là",
+    "question": "Với bộ truyền động đai gồm bánh dẫn đường kính D₁ và bánh bị dẫn đường kính D₂, công thức tính tỉ số truyền i là",
     "options": [
-      "dây đai và bánh đai, không liên quan đến bánh răng",
-      "chỉ duy nhất một bánh răng, không cần bánh răng thứ hai",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào",
-      "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau"
+      "i = D₁ / D₂",
+      "i = D₂ / D₁",
+      "i = D₁ + D₂",
+      "i = D₁ × D₂"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau",
-    "hint": "Bộ truyền động bánh răng gồm bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau.",
-    "explanation": "Bộ truyền động bánh răng gồm bánh răng chủ động và bánh răng bị động, hai bánh răng ăn khớp trực tiếp thông qua các răng để truyền chuyển động."
+    "correctIndex": 1,
+    "correctAnswer": "i = D₂ / D₁",
+    "hint": "Tỉ số truyền i = n₁ / n₂, mà đường kính bánh đai tỉ lệ nghịch với tốc độ quay.",
+    "explanation": "Khi bỏ qua sự trượt đai, tốc độ dài tại hai bánh bằng nhau nên n₁ · D₁ = n₂ · D₂, suy ra tỉ số truyền i = n₁ / n₂ = D₂ / D₁."
   },
   {
     "id": "Tech8_W17_Q5",
@@ -3710,17 +3710,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao bản vẽ kĩ thuật cần được trình bày theo những tiêu chuẩn thống nhất thay vì mỗi người tự do vẽ theo cách riêng của mình?",
+    "question": "Vì sao khi vẽ ba hình chiếu vuông góc, hình chiếu bằng phải đặt ngay dưới hình chiếu đứng sao cho chiều dài của vật thể gióng thẳng hàng với nhau?",
     "options": [
-      "Vì bản vẽ kĩ thuật chỉ được sử dụng bởi duy nhất một cá nhân, không cần trao đổi với bất kì ai khác",
-      "Vì mỗi người nên tự do vẽ bản vẽ kĩ thuật theo cách riêng của mình mà không cần tuân theo bất kì quy tắc chung nào",
-      "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
-      "Vì việc tuân theo tiêu chuẩn thống nhất hoàn toàn không mang lại bất kì lợi ích nào cho việc trao đổi thông tin kĩ thuật"
+      "Vì cả hai hình chiếu cùng thể hiện chiều dài của vật thể, gióng thẳng hàng giúp dễ đối chiếu kích thước và tưởng tượng hình dạng",
+      "Vì quy định thẩm mĩ yêu cầu đặt các hình vẽ thành hàng dọc mà không liên quan đến kích thước",
+      "Vì hình chiếu bằng luôn có diện tích lớn hơn hình chiếu đứng nên phải đặt bên dưới để tiết kiệm giấy",
+      "Vì hình chiếu bằng chỉ thể hiện chiều cao nên cần gióng thẳng với chiều cao của hình chiếu đứng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
-    "hint": "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu khác nhau, gây sai sót nghiêm trọng.",
-    "explanation": "Việc thống nhất tiêu chuẩn đảm bảo mọi người, dù ở bất kì đâu, đều có thể đọc hiểu bản vẽ theo cùng một cách chính xác, tránh sai sót trong quá trình sản xuất, chế tạo."
+    "correctIndex": 0,
+    "correctAnswer": "Vì cả hai hình chiếu cùng thể hiện chiều dài của vật thể, gióng thẳng hàng giúp dễ đối chiếu kích thước và tưởng tượng hình dạng",
+    "hint": "Hãy đối chiếu xem hình chiếu đứng (dài × cao) và hình chiếu bằng (dài × rộng) dùng chung kích thước nào.",
+    "explanation": "Hình chiếu đứng và hình chiếu bằng có chung kích thước chiều dài, nên việc đặt thẳng hàng dọc giúp người đọc liên kết các nét tương ứng để suy ra cấu tạo 3D chính xác."
   },
   {
     "id": "Tech8_W17_Q6",
@@ -3731,17 +3731,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc lựa chọn đúng loại vật liệu phù hợp với yêu cầu, mục đích sử dụng cụ thể của từng chi tiết máy lại có ý nghĩa quan trọng đối với chất lượng, chi phí của sản phẩm cơ khí?",
+    "question": "Một bộ truyền động đai có bánh dẫn đường kính D₁ = 100 mm quay với tốc độ n₁ = 1200 vòng/phút, kéo bánh bị dẫn có đường kính D₂ = 200 mm. Tốc độ quay của bánh bị dẫn n₂ là",
     "options": [
-      "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí",
-      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm",
-      "Vì mọi loại vật liệu cơ khí đều hoàn toàn có đặc tính giống hệt nhau, không cần cân nhắc lựa chọn phù hợp",
-      "Vì việc lựa chọn vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến chất lượng hay chi phí của sản phẩm cơ khí"
+      "2400 vòng/phút",
+      "600 vòng/phút",
+      "1200 vòng/phút",
+      "300 vòng/phút"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí",
-    "hint": "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí.",
-    "explanation": "Lựa chọn sai vật liệu có thể dẫn đến sản phẩm không đạt yêu cầu (quá yếu, dễ hỏng) hoặc lãng phí chi phí không cần thiết (sử dụng vật liệu quá tốt, đắt tiền cho yêu cầu không cao)."
+    "correctIndex": 1,
+    "correctAnswer": "600 vòng/phút",
+    "hint": "Tính tỉ số truyền i = D₂ / D₁ rồi suy ra n₂ = n₁ / i.",
+    "explanation": "Ta có i = D₂ / D₁ = 200 / 100 = 2. Do đó tốc độ quay bánh bị dẫn là n₂ = n₁ / i = 1200 / 2 = 600 vòng/phút."
   },
   {
     "id": "Tech8_W17_Q7",
@@ -3752,17 +3752,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều trên bản vẽ lại là một năng lực tư duy quan trọng, cần được rèn luyện có hệ thống.",
+    "question": "Một kĩ sư thiết kế hộp giảm tốc cần truyền chuyển động giữa hai trục song song đặt gần nhau, yêu cầu tỉ số truyền hoàn toàn chính xác, không bị trượt và làm việc bền bỉ. Phương án phù hợp nhất là",
     "options": [
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào",
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
-      "Khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều là một khả năng tự nhiên, bẩm sinh mà mọi người đều có sẵn ở mức độ hoàn toàn giống nhau",
-      "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào"
+      "Sử dụng dây đai vải không căng để giảm ma sát giữa hai bánh đai",
+      "Sử dụng bộ truyền động bánh răng ăn khớp đặt trong vỏ hộp kín có bôi trơn",
+      "Sử dụng cơ cấu tay quay – con trượt nối trực tiếp hai trục quay",
+      "Sử dụng bộ truyền động đai dẹt bằng cao su chạy hở ngoài trời"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
-    "hint": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù.",
-    "explanation": "Đây không phải khả năng bẩm sinh mà mọi người đều sở hữu sẵn ở mức độ thành thạo như nhau, cần được rèn luyện, phát triển thông qua học tập, thực hành thường xuyên."
+    "correctAnswer": "Sử dụng bộ truyền động bánh răng ăn khớp đặt trong vỏ hộp kín có bôi trơn",
+    "hint": "So sánh khả năng chống trượt, khoảng cách trục và độ chính xác giữa đai, xích và bánh răng.",
+    "explanation": "Bộ truyền động bánh răng truyền lực bằng ăn khớp trực tiếp nên không có hiện tượng trượt, đảm bảo tỉ số truyền ổn định, kích thước gọn phù hợp khoảng cách trục ngắn trong hộp kín có dầu bôi trơn."
   },
   {
     "id": "Tech8_W17_Q8",
@@ -3836,17 +3836,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
+    "question": "Trên bản vẽ kĩ thuật, kí hiệu chữ R đứng trước con số kích thước (ví dụ R15) biểu thị thông tin gì?",
     "options": [
-      "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác",
-      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-      "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
-      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng"
+      "Độ dày của chi tiết là 15 mm",
+      "Bán kính của cung tròn là 15 mm",
+      "Chiều sâu của rãnh là 15 mm",
+      "Đường kính của lỗ tròn là 15 mm"
     ],
     "correctIndex": 1,
-    "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-    "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
-    "explanation": "Ba hình chiếu cơ bản của một vật thể là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh, thể hiện đầy đủ hình dạng ba chiều của vật thể."
+    "correctAnswer": "Bán kính của cung tròn là 15 mm",
+    "hint": "Phân biệt giữa kí hiệu đường kính (Ø) và kí hiệu bán kính (R).",
+    "explanation": "Trong bản vẽ kĩ thuật cơ khí, đơn vị mặc định là milimét (mm) và chữ R đứng trước số chỉ bán kính của cung tròn, nên R15 nghĩa là bán kính 15 mm."
   },
   {
     "id": "Tech8_W18_Q2",
@@ -3857,17 +3857,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Độ bền của vật liệu thể hiện",
+    "question": "Vật liệu phi kim loại nào có tính đàn hồi cao, cách điện và giảm chấn tốt, thường dùng chế tạo lốp xe và dây đai?",
     "options": [
-      "khối lượng riêng của vật liệu đó",
-      "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
-      "giá thành sản xuất ra vật liệu đó",
-      "màu sắc bên ngoài của vật liệu"
+      "Cao su",
+      "Thép cacbon",
+      "Gang xám",
+      "Nhựa bakelit cứng"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
-    "hint": "Độ bền thể hiện khả năng chịu được tác động của ngoại lực mà không bị phá huỷ.",
-    "explanation": "Độ bền của vật liệu thể hiện khả năng chịu được tác động của ngoại lực mà không bị biến dạng quá mức hoặc phá huỷ."
+    "correctIndex": 0,
+    "correctAnswer": "Cao su",
+    "hint": "Nghĩ đến vật liệu chịu kéo giãn rồi trở lại hình dạng ban đầu rất tốt.",
+    "explanation": "Cao su nổi bật với độ đàn hồi cao, khả năng cách điện, cách âm và giảm chấn tốt nên rất phù hợp làm lốp xe, gioăng kín và dây đai truyền động."
   },
   {
     "id": "Tech8_W18_Q3",
@@ -3878,17 +3878,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cơ cấu tay quay - con trượt gồm các bộ phận chính là",
+    "question": "Trong bộ truyền động bánh răng gồm bánh dẫn Z₁ răng và bánh bị dẫn Z₂ răng, để tăng tốc độ quay của trục bị dẫn (tạo bộ tăng tốc) cần chọn điều kiện nào?",
     "options": [
-      "hoàn toàn không có bất kì bộ phận cụ thể nào",
-      "chỉ duy nhất tay quay, không có bất kì bộ phận nào khác",
-      "tay quay, thanh truyền, con trượt",
-      "chỉ con trượt, không cần tay quay hay thanh truyền"
+      "Z₁ = Z₂ (hai bánh răng có cùng số răng)",
+      "Z₁ < Z₂ (bánh dẫn có số răng ít hơn bánh bị dẫn)",
+      "Z₁ > Z₂ (bánh dẫn có số răng lớn hơn bánh bị dẫn)",
+      "Z₂ gấp đôi Z₁ (bánh bị dẫn có số răng gấp hai lần bánh dẫn)"
     ],
     "correctIndex": 2,
-    "correctAnswer": "tay quay, thanh truyền, con trượt",
-    "hint": "Cơ cấu tay quay - con trượt gồm tay quay, thanh truyền, con trượt.",
-    "explanation": "Cơ cấu tay quay - con trượt gồm tay quay, thanh truyền, con trượt, biến đổi chuyển động quay thành chuyển động tịnh tiến (hoặc ngược lại)."
+    "correctAnswer": "Z₁ > Z₂ (bánh dẫn có số răng lớn hơn bánh bị dẫn)",
+    "hint": "Ta có n₂ = n₁ × (Z₁ / Z₂), muốn n₂ > n₁ thì phân số Z₁ / Z₂ phải lớn hơn 1.",
+    "explanation": "Vì n₂ = n₁ · Z₁ / Z₂ nên khi Z₁ > Z₂ (tỉ số truyền i = Z₂ / Z₁ < 1), bánh bị dẫn sẽ quay nhanh hơn bánh dẫn."
   },
   {
     "id": "Tech8_W18_Q4",
@@ -3899,17 +3899,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trong bối cảnh công nghiệp hiện đại, ngành cơ khí ngày càng gắn liền với",
+    "question": "Vị trí việc làm nào trong lĩnh vực cơ khí trực tiếp sử dụng máy tiện, máy phay, máy bào để gia công chi tiết máy theo bản vẽ?",
     "options": [
-      "hoàn toàn không liên quan đến bất kì công nghệ hiện đại nào",
-      "việc hoàn toàn loại bỏ mọi ứng dụng công nghệ hiện đại",
-      "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
-      "chỉ duy trì phương pháp sản xuất thủ công truyền thống"
+      "Chuyên viên kiểm toán tài chính",
+      "Kiến trúc sư quy hoạch đô thị",
+      "Kĩ thuật viên thiết kế mạch điện tử",
+      "Thợ gia công cơ khí (thợ cắt gọt kim loại)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
-    "hint": "Ngành cơ khí ngày càng gắn liền với việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất.",
-    "explanation": "Ngành cơ khí hiện đại ngày càng ứng dụng rộng rãi tự động hoá, công nghệ số như robot công nghiệp, máy CNC vào quy trình sản xuất."
+    "correctIndex": 3,
+    "correctAnswer": "Thợ gia công cơ khí (thợ cắt gọt kim loại)",
+    "hint": "Tiện, phay, bào là các phương pháp gia công cắt gọt kim loại trong xưởng cơ khí.",
+    "explanation": "Thợ gia công cơ khí (vận hành máy tiện, phay, bào, khoan…) đảm nhận việc tạo hình chi tiết từ phôi kim loại đạt đúng kích thước và yêu cầu trên bản vẽ kĩ thuật."
   },
   {
     "id": "Tech8_W18_Q5",
@@ -3920,17 +3920,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao chỉ dùng một hình chiếu duy nhất thường không đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của một vật thể phức tạp?",
+    "question": "Hai bánh răng ăn khớp có số răng bánh dẫn Z₁ = 20 răng và bánh bị dẫn Z₂ = 60 răng. Khi bánh dẫn quay với tốc độ n₁ = 900 vòng/phút, tỉ số truyền i và tốc độ bánh bị dẫn n₂ lần lượt là",
     "options": [
-      "Vì vật thể trong thực tế hoàn toàn không có hình dạng ba chiều, chỉ có hình dạng hai chiều đơn giản",
-      "Vì một hình chiếu duy nhất luôn luôn đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của bất kì vật thể nào",
-      "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, không thể hiện đầy đủ thông tin về chiều sâu, chi tiết ẩn khuất theo hướng khác, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều",
-      "Vì việc sử dụng nhiều hình chiếu khác nhau hoàn toàn không mang lại bất kì thông tin bổ sung nào về hình dạng vật thể"
+      "i = 3 và n₂ = 2700 vòng/phút",
+      "i = 2 và n₂ = 450 vòng/phút",
+      "i = 3 và n₂ = 300 vòng/phút",
+      "i = 1/3 và n₂ = 2700 vòng/phút"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, không thể hiện đầy đủ thông tin về chiều sâu, chi tiết ẩn khuất theo hướng khác, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều",
-    "hint": "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều thực sự.",
-    "explanation": "Cần kết hợp thông tin từ nhiều hình chiếu khác nhau (đứng, bằng, cạnh) mới có thể tổng hợp, hình dung được đầy đủ hình dạng không gian ba chiều thực sự của vật thể."
+    "correctAnswer": "i = 3 và n₂ = 300 vòng/phút",
+    "hint": "Áp dụng i = Z₂ / Z₁ và n₂ = n₁ / i.",
+    "explanation": "Tỉ số truyền là i = Z₂ / Z₁ = 60 / 20 = 3. Vì vậy tốc độ quay của bánh bị dẫn là n₂ = n₁ / i = 900 / 3 = 300 vòng/phút (bộ truyền giảm tốc)."
   },
   {
     "id": "Tech8_W18_Q6",
@@ -5726,17 +5726,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mạch điện gồm các thành phần cơ bản là",
+    "question": "Thiết bị có nhiệm vụ đóng, cắt dòng điện bằng tay trong mạch chiếu sáng gia đình là",
     "options": [
-      "chỉ duy nhất nguồn điện, không cần bất kì thành phần nào khác",
-      "chỉ dây dẫn, không cần nguồn điện hay phụ tải",
-      "hoàn toàn không có bất kì thành phần cụ thể nào",
-      "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ"
+      "Cầu chì ống",
+      "Cảm biến nhiệt độ",
+      "Công tắc điện",
+      "Bóng đèn LED"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ",
-    "hint": "Mạch điện gồm nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ.",
-    "explanation": "Mạch điện gồm các thành phần cơ bản là nguồn điện, dây dẫn, phụ tải, và thiết bị đóng cắt/bảo vệ, mỗi thành phần đảm nhận một chức năng riêng biệt."
+    "correctIndex": 2,
+    "correctAnswer": "Công tắc điện",
+    "hint": "Thiết bị này được gắn trên tường để người dùng bật hoặc tắt đèn.",
+    "explanation": "Công tắc là thiết bị đóng cắt bằng tay dùng để điều khiển việc cấp hoặc ngắt dòng điện tới phụ tải (như bóng đèn, quạt điện)."
   },
   {
     "id": "Tech8_W27_Q2",
@@ -5747,17 +5747,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Sơ đồ nguyên lí mạch điện thể hiện",
+    "question": "Trong sơ đồ nguyên lí mạch điện, kí hiệu gồm một hình chữ nhật nhỏ nằm trên đường dây dẫn có đoạn dây mảnh đi xuyên qua giữa thường biểu diễn",
     "options": [
-      "chỉ thể hiện vị trí lắp đặt thực tế của các thiết bị, không thể hiện mối liên hệ về điện",
-      "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
-      "chỉ dùng để trang trí, không có giá trị kĩ thuật thực tế",
-      "hoàn toàn không có bất kì thông tin kĩ thuật nào về mạch điện"
+      "Động cơ điện",
+      "Bóng đèn chiếu sáng",
+      "Ổ cắm điện",
+      "Cầu chì"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
-    "hint": "Sơ đồ nguyên lí thể hiện mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế.",
-    "explanation": "Sơ đồ nguyên lí tập trung thể hiện mối liên hệ về điện thuần tuý, giúp phân tích nguyên lí hoạt động của mạch điện rõ ràng, dễ hiểu hơn."
+    "correctIndex": 3,
+    "correctAnswer": "Cầu chì",
+    "hint": "Hình dạng kí hiệu mô phỏng dây chảy bảo vệ nằm bên trong thân thiết bị.",
+    "explanation": "Theo kí hiệu quy ước trong sơ đồ mạch điện Công nghệ 8, cầu chì được biểu diễn bằng hình chữ nhật có đường dây dẫn xuyên suốt ở giữa tượng trưng cho dây chảy."
   },
   {
     "id": "Tech8_W27_Q3",
@@ -5768,17 +5768,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Rơ le trong mạch điện điều khiển có chức năng",
+    "question": "Trong mạch đèn hành lang tự động bật khi trời tối và tắt khi trời sáng, bộ phận phát hiện mức độ chiếu sáng của môi trường là",
     "options": [
-      "chỉ dùng để tiêu thụ điện năng như một loại phụ tải thông thường",
-      "hoàn toàn không có bất kì chức năng đóng ngắt tự động nào",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường",
-      "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển"
+      "Cảm biến ánh sáng (quang điện trở)",
+      "Dây chảy cầu chì",
+      "Cầu dao chống rò ELCB",
+      "Cảm biến độ ẩm không khí"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
-    "hint": "Rơ le có chức năng đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển.",
-    "explanation": "Rơ le đóng vai trò công tắc trung gian, cho phép tín hiệu nhỏ từ cảm biến gián tiếp điều khiển được cả những phụ tải có công suất lớn hơn nhiều."
+    "correctIndex": 0,
+    "correctAnswer": "Cảm biến ánh sáng (quang điện trở)",
+    "hint": "Bộ phận đầu vào của mạch điều khiển này biến đổi tín hiệu ánh sáng thành tín hiệu điện.",
+    "explanation": "Cảm biến ánh sáng có nhiệm vụ nhận biết cường độ ánh sáng xung quanh và gửi tín hiệu tới mạch xử lí/rơ le để đóng hoặc cắt nguồn cấp cho đèn."
   },
   {
     "id": "Tech8_W27_Q4",
@@ -5789,17 +5789,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khi phát hiện người bị điện giật, việc đầu tiên cần làm là",
+    "question": "Trong trường hợp chưa thể ngắt cầu dao ngay khi có người bị điện giật, vật dụng nào sau đây an toàn để tách dây điện ra khỏi nạn nhân?",
     "options": [
-      "nhanh chóng ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn điện bằng vật cách điện",
-      "chạm trực tiếp vào nạn nhân để kéo ra ngay lập tức mà không cần ngắt điện trước",
-      "chờ đợi một thời gian dài trước khi thực hiện bất kì hành động nào",
-      "hoàn toàn không cần thực hiện bất kì biện pháp cấp cứu nào"
+      "Ống nước bằng đồng hoặc nhôm",
+      "Cành cây tươi còn ẩm nhựa",
+      "Thanh gỗ khô hoặc gậy nhựa khô",
+      "Thanh sắt dài cầm trực tiếp bằng tay"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "nhanh chóng ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn điện bằng vật cách điện",
-    "hint": "Việc đầu tiên cần làm là nhanh chóng ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn điện bằng vật cách điện.",
-    "explanation": "Nguyên tắc này giúp bảo vệ chính người thực hiện cấp cứu khỏi nguy cơ trở thành nạn nhân thứ hai khi chạm trực tiếp vào nạn nhân trong khi mạch điện vẫn còn nối."
+    "correctIndex": 2,
+    "correctAnswer": "Thanh gỗ khô hoặc gậy nhựa khô",
+    "hint": "Chỉ được sử dụng vật liệu cách điện tốt và ở trạng thái khô ráo.",
+    "explanation": "Gỗ khô và nhựa khô là chất cách điện giúp người cứu tránh bị điện giật theo. Kim loại và cây tươi ẩm dẫn điện nên rất nguy hiểm."
   },
   {
     "id": "Tech8_W27_Q5",
@@ -6776,17 +6776,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phụ tải trong mạch điện là",
+    "question": "Dây dẫn điện trong nhà thường được cấu tạo gồm lõi đồng bên trong và lớp vỏ nhựa PVC bên ngoài nhằm mục đích",
     "options": [
-      "chỉ là dây dẫn kết nối, không có chức năng tiêu thụ điện",
-      "chỉ dùng để cung cấp điện năng cho mạch, không tiêu thụ điện",
-      "hoàn toàn không có bất kì vai trò nào trong mạch điện",
-      "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)"
+      "Vừa giữ nhiệt cho dây điện, vừa tăng điện trở của mạch",
+      "Làm dây dẫn có thể uốn cong cố định thành khung chịu lực",
+      "Ngăn hoàn toàn dòng điện chạy qua lõi đồng bên trong",
+      "Vừa dẫn điện tốt ở lõi, vừa cách điện an toàn ở lớp vỏ ngoài"
     ],
     "correctIndex": 3,
-    "correctAnswer": "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)",
-    "hint": "Phụ tải là các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể.",
-    "explanation": "Phụ tải trong mạch điện là các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể như đèn, quạt, động cơ."
+    "correctAnswer": "Vừa dẫn điện tốt ở lõi, vừa cách điện an toàn ở lớp vỏ ngoài",
+    "hint": "Liên hệ tính dẫn điện của kim loại đồng và tính cách điện của nhựa PVC.",
+    "explanation": "Đồng dẫn điện rất tốt giúp giảm tổn hao trên đường dây, còn lớp nhựa PVC bao bọc bên ngoài cách điện an toàn, bảo vệ người sử dụng và chống ẩm, va đập."
   },
   {
     "id": "Tech8_W32_Q2",
@@ -6797,17 +6797,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thiết bị chống rò điện (ELCB/RCD) có chức năng",
+    "question": "Trước khi thay bóng đèn hoặc kiểm tra ổ cắm bị lỏng trong gia đình, thao tác an toàn bắt buộc phải làm đầu tiên là",
     "options": [
-      "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
-      "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện gia đình",
-      "hoàn toàn không có bất kì chức năng bảo vệ an toàn nào"
+      "Ngắt nguồn điện cấp cho nhánh mạch đó (tắt aptomat hoặc rút phích cắm)",
+      "Dùng tay ẩm chạm nhẹ kiểm tra xem có điện hay không",
+      "Bật thêm nhiều thiết bị khác để chia bớt dòng điện trong nhà",
+      "Đeo kính mát rồi tiến hành tháo thiết bị ngay khi đang có điện"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
-    "hint": "Thiết bị này tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật.",
-    "explanation": "Thiết bị chống rò điện có chức năng tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi nguy cơ điện giật."
+    "correctIndex": 0,
+    "correctAnswer": "Ngắt nguồn điện cấp cho nhánh mạch đó (tắt aptomat hoặc rút phích cắm)",
+    "hint": "Loại bỏ hoàn toàn nguồn điện tại vị trí thao tác là biện pháp bảo vệ gốc rễ.",
+    "explanation": "Luôn ngắt nguồn điện (và kiểm tra lại bằng bút thử điện nếu cần) trước khi sửa chữa là nguyên tắc sống còn giúp phòng tránh tai nạn điện giật."
   },
   {
     "id": "Tech8_W32_Q3",
@@ -6818,17 +6818,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc sử dụng đèn LED thay cho đèn sợi đốt truyền thống giúp",
+    "question": "Đơn vị đo điện năng tiêu thụ được ghi trên công tơ điện gia đình là",
     "options": [
-      "hoàn toàn không mang lại bất kì lợi ích nào về tiết kiệm điện năng",
-      "tiêu thụ điện năng nhiều hơn nhiều so với đèn sợi đốt truyền thống",
-      "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
-      "chỉ có tác dụng về mặt thẩm mĩ, không liên quan đến tiêu thụ điện năng"
+      "Ampe (A)",
+      "Vôn (V)",
+      "Kilôoát giờ (kWh)",
+      "Ôm (Ω)"
     ],
     "correctIndex": 2,
-    "correctAnswer": "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
-    "hint": "Việc này giúp tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn.",
-    "explanation": "Việc sử dụng đèn LED thay cho đèn sợi đốt truyền thống giúp tiết kiệm điện năng đáng kể do hiệu suất chuyển đổi cao hơn, ít lãng phí năng lượng dưới dạng nhiệt."
+    "correctAnswer": "Kilôoát giờ (kWh)",
+    "hint": "Nhớ lại hoá đơn tiền điện hằng tháng tính theo số điện tiêu thụ.",
+    "explanation": "Công tơ điện đo lượng điện năng tiêu thụ theo đơn vị kilôoát giờ (kWh), trong đó 1 kWh thường được gọi là 1 số điện. Ampe đo cường độ dòng điện, Vôn đo điện áp và Ôm đo điện trở."
   },
   {
     "id": "Tech8_W32_Q4",
@@ -6839,17 +6839,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Yêu cầu quan trọng đối với người làm việc trong lĩnh vực kĩ thuật điện là",
+    "question": "Trong quy trình lắp đặt bảng điện gia đình cơ bản, bước khoan lỗ bắt vít thiết bị và lỗ luồn dây điện được thực hiện ngay sau bước nào?",
     "options": [
-      "nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc",
-      "hoàn toàn không cần quan tâm đến bất kì quy định an toàn nào khi làm việc",
-      "chỉ cần biết cách sử dụng các thiết bị điện gia dụng thông thường",
-      "chỉ cần có sức khoẻ tốt, không cần bất kì kiến thức chuyên môn nào về điện"
+      "Cấp điện thử nghiệm hoạt động của toàn bộ mạch chiếu sáng",
+      "Vạch dấu vị trí các thiết bị điện và lỗ luồn dây trên bảng điện",
+      "Bắt chặt công tắc, cầu chì và ổ cắm cố định vào bảng điện",
+      "Bọc băng keo cách điện cho các mối nối dây dẫn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc",
-    "hint": "Yêu cầu quan trọng là nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc.",
-    "explanation": "Yêu cầu quan trọng đối với người làm việc trong lĩnh vực kĩ thuật điện là nắm vững kiến thức về an toàn điện do lĩnh vực này tiềm ẩn nhiều nguy cơ mất an toàn nếu không cẩn thận."
+    "correctIndex": 1,
+    "correctAnswer": "Vạch dấu vị trí các thiết bị điện và lỗ luồn dây trên bảng điện",
+    "hint": "Cần xác định chính xác tâm lỗ trước khi đưa mũi khoan vào bảng điện.",
+    "explanation": "Quy trình chuẩn khi lắp đặt bảng điện là: Vạch dấu → Khoan lỗ → Lắp thiết bị điện vào bảng điện → Nối dây → Kiểm tra và thử nghiệm."
   },
   {
     "id": "Tech8_W32_Q5",
@@ -6902,17 +6902,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc rèn luyện tư duy nhận diện nguy cơ tiềm ẩn trong bối cảnh học tập về an toàn điện lại có giá trị chuyển giao sang nhiều lĩnh vực an toàn khác trong cuộc sống.",
+    "question": "Khi đề xuất phương án chiếu sáng tiết kiệm điện bền vững cho một phòng học có nhiều cửa sổ, giải pháp kết hợp nào hiệu quả nhất?",
     "options": [
-      "Năng lực nhận diện nguy cơ tiềm ẩn hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, giáo dục nào",
-      "Tư duy nhận diện nguy cơ tiềm ẩn hoàn toàn chỉ có giá trị duy nhất trong lĩnh vực an toàn điện, không có bất kì khả năng chuyển giao nào sang các lĩnh vực an toàn khác",
-      "Việc chỉ phản ứng sau khi sự cố xảy ra luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc chủ động nhận diện nguy cơ tiềm ẩn trước",
-      "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác"
+      "Dùng toàn bộ đèn sợi đốt công suất lớn nối chung vào một công tắc tổng để tiện bật tắt",
+      "Đóng kín rèm cửa suốt cả ngày và bật tất cả đèn ở mức sáng tối đa kể cả giờ ra chơi",
+      "Dùng đèn LED hiệu suất cao, chia nhiều nhánh công tắc theo dãy bàn và tận dụng tối đa ánh sáng tự nhiên",
+      "Lắp đèn có công suất thật lớn ở giữa phòng rồi không bao giờ tắt trong giờ học"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác",
-    "hint": "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, có thể chuyển giao sang nhiều lĩnh vực khác.",
-    "explanation": "Các thành tố như quan sát tỉ mỉ, phân tích nhân quả, chủ động đề xuất biện pháp phòng ngừa có thể được vận dụng sang nhiều lĩnh vực an toàn khác trong cuộc sống."
+    "correctIndex": 2,
+    "correctAnswer": "Dùng đèn LED hiệu suất cao, chia nhiều nhánh công tắc theo dãy bàn và tận dụng tối đa ánh sáng tự nhiên",
+    "hint": "Phối hợp cả giải pháp thiết bị (hiệu suất), thiết kế điều khiển (phân nhánh) và thói quen sử dụng.",
+    "explanation": "Đèn LED tiêu thụ điện thấp, tuổi thọ cao; việc phân nhánh công tắc theo dãy bàn kết hợp lấy sáng tự nhiên giúp chỉ bật đèn ở khu vực thực sự thiếu sáng, tối ưu hoá tiết kiệm năng lượng."
   },
   {
     "id": "Tech8_W32_Q8",
@@ -6944,17 +6944,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nguồn điện có chức năng",
+    "question": "Thiết bị nào dưới đây vừa có thể đóng, cắt mạch điện bằng tay, vừa tự động ngắt mạch khi xảy ra quá tải hoặc ngắn mạch?",
     "options": [
-      "chỉ dùng để tiêu thụ điện năng, không cung cấp điện",
-      "cung cấp năng lượng điện cho mạch điện hoạt động",
-      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện",
-      "chỉ dùng để ngắt mạch điện khi cần thiết"
+      "Aptomat (CB)",
+      "Công tắc bật đèn hai cực",
+      "Ổ cắm điện thông thường",
+      "Đui đèn xoáy"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "cung cấp năng lượng điện cho mạch điện hoạt động",
-    "hint": "Nguồn điện cung cấp năng lượng điện cho mạch điện hoạt động.",
-    "explanation": "Nguồn điện có chức năng cung cấp năng lượng điện cho mạch điện hoạt động, có thể là pin, ắc quy, hoặc nguồn điện lưới."
+    "correctIndex": 0,
+    "correctAnswer": "Aptomat (CB)",
+    "hint": "Thiết bị này được lắp ở bảng điện tổng và có cần gạt bật/tắt tự nhảy xuống khi sự cố.",
+    "explanation": "Aptomat (cầu dao tự động) tích hợp cả chức năng đóng cắt thủ công và bảo vệ tự động ngắt mạch khi dòng điện vượt quá mức cho phép do quá tải hoặc ngắn mạch."
   },
   {
     "id": "Tech8_W32_Q10",
@@ -6986,17 +6986,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
+    "question": "Trên bản vẽ kĩ thuật, nét gạch chấm mảnh được quy định dùng để biểu diễn",
     "options": [
-      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng",
-      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-      "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
-      "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác"
+      "Đường bao thấy và cạnh thấy ở mặt ngoài",
+      "Đường bao khuất và cạnh khuất phía sau",
+      "Đường tâm và đường trục đối xứng của vật thể",
+      "Đường gióng và đường kích thước"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-    "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
-    "explanation": "Ba hình chiếu cơ bản của một vật thể là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh, thể hiện đầy đủ hình dạng ba chiều của vật thể."
+    "correctIndex": 2,
+    "correctAnswer": "Đường tâm và đường trục đối xứng của vật thể",
+    "hint": "Loại nét gồm các gạch dài xen kẽ dấu chấm nhỏ.",
+    "explanation": "Theo tiêu chuẩn TCVN, nét gạch chấm mảnh dùng vẽ đường tâm hình tròn và trục đối xứng giúp người đọc xác định vị trí hình học chính xác của chi tiết."
   },
   {
     "id": "Tech8_W33_Q2",
@@ -7007,17 +7007,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nhôm là kim loại có đặc điểm nổi bật là",
+    "question": "Vì sao chất dẻo nhiệt rắn (như nhựa bakelit, epoxy) thường được chọn để chế tạo vỏ ổ cắm điện và tay cầm nồi?",
     "options": [
-      "dễ bị ăn mòn, gỉ sét hơn nhiều so với thép",
-      "nhẹ, có khả năng chống ăn mòn tốt",
-      "hoàn toàn không có bất kì ứng dụng nào trong chế tạo cơ khí",
-      "nặng nhất trong số các kim loại phổ biến"
+      "Vì có khối lượng riêng lớn hơn thép nên giúp sản phẩm nặng chắc hơn",
+      "Vì dẫn điện tốt và có thể uốn cong dễ dàng khi nung nóng nhẹ",
+      "Vì cách điện, cách nhiệt tốt và không bị nóng chảy biến dạng lại khi gặp nhiệt độ cao",
+      "Vì tan nhanh trong nước giúp dễ tái chế khi bị nứt vỡ"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "nhẹ, có khả năng chống ăn mòn tốt",
-    "hint": "Nhôm là kim loại nhẹ, có khả năng chống ăn mòn tốt.",
-    "explanation": "Nhôm là kim loại có đặc điểm nổi bật là nhẹ, có khả năng chống ăn mòn tốt, được sử dụng rộng rãi trong nhiều ngành công nghiệp."
+    "correctIndex": 2,
+    "correctAnswer": "Vì cách điện, cách nhiệt tốt và không bị nóng chảy biến dạng lại khi gặp nhiệt độ cao",
+    "hint": "Phân biệt đặc tính khi gia nhiệt của chất dẻo nhiệt rắn với chất dẻo nhiệt.",
+    "explanation": "Chất dẻo nhiệt rắn sau khi định hình không bị chảy mềm lại khi đun nóng, đồng thời cách điện và cách nhiệt tốt nên an toàn khi làm vỏ ổ cắm, công tắc và tay cầm dụng cụ bếp."
   },
   {
     "id": "Tech8_W33_Q3",
@@ -7028,17 +7028,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cơ cấu tay quay - con trượt có chức năng",
+    "question": "Trên chiếc xe đạp phổ thông, cơ cấu nào truyền chuyển động quay từ đĩa xích ở bàn đạp ra líp xích ở bánh xe sau?",
     "options": [
-      "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
-      "chỉ dùng để dừng hoàn toàn mọi chuyển động trong hệ thống",
-      "hoàn toàn không có bất kì chức năng thực tế nào trong máy móc",
-      "chỉ dùng để duy trì nguyên vẹn chuyển động quay mà không biến đổi"
+      "Cơ cấu tay quay – con trượt",
+      "Bộ truyền động bánh răng trụ ăn khớp trực tiếp",
+      "Bộ truyền động xích",
+      "Bộ truyền động đai cao su"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
-    "hint": "Cơ cấu này biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại).",
-    "explanation": "Cơ cấu tay quay - con trượt có chức năng biến đổi chuyển động quay tròn liên tục thành chuyển động tịnh tiến qua lại (hoặc ngược lại)."
+    "correctIndex": 2,
+    "correctAnswer": "Bộ truyền động xích",
+    "hint": "Quan sát bộ phận gồm hai bánh có răng nối với nhau qua dải mắt kim loại.",
+    "explanation": "Xe đạp dùng bộ truyền động xích (đĩa xích, líp xích và dây xích) để truyền chuyển động quay ở khoảng cách trục tương đối lớn mà không bị trượt."
   },
   {
     "id": "Tech8_W33_Q4",
@@ -7049,17 +7049,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Rơ le trong mạch điện điều khiển có chức năng",
+    "question": "Khi kiểm tra an toàn ổ cắm điện xoay chiều 220 V trong nhà bằng bút thử điện đạt chuẩn, đèn báo trong bút sáng lên khi đầu bút chạm vào lỗ chứa",
     "options": [
-      "chỉ dùng để tiêu thụ điện năng như một loại phụ tải thông thường",
-      "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường",
-      "hoàn toàn không có bất kì chức năng đóng ngắt tự động nào"
+      "Lớp vỏ nhựa bảo vệ bên ngoài ổ cắm",
+      "Dây pha (dây nóng)",
+      "Dây trung tính (dây nguội)",
+      "Thanh gỗ khô đặt cạnh ổ cắm"
     ],
     "correctIndex": 1,
-    "correctAnswer": "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
-    "hint": "Rơ le có chức năng đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển.",
-    "explanation": "Rơ le đóng vai trò công tắc trung gian, cho phép tín hiệu nhỏ từ cảm biến gián tiếp điều khiển được cả những phụ tải có công suất lớn hơn nhiều."
+    "correctAnswer": "Dây pha (dây nóng)",
+    "hint": "Dây nào có điện áp cao so với đất khi mạch hoạt động bình thường?",
+    "explanation": "Khi chạm đúng cách vào dây pha (dây nóng), có dòng điện rất nhỏ đi qua điện trở bảo vệ lớn của bút làm đèn báo sáng; dây trung tính bình thường có điện áp gần bằng 0 so với đất nên đèn không sáng."
   },
   {
     "id": "Tech8_W33_Q5",
@@ -7070,17 +7070,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao bộ truyền động bánh răng lại có độ chính xác cao hơn đáng kể so với bộ truyền động đai?",
+    "question": "Vì sao bộ truyền động đai có thể xảy ra hiện tượng trượt đai khi tải trọng tăng đột ngột, và đặc tính này mang lại lợi ích gì trong một số máy móc?",
     "options": [
-      "Bánh răng truyền động qua sự ăn khớp trực tiếp, khít chặt giữa các răng, không có khâu trung gian gây độ trễ, sai lệch, trong khi đai dựa vào ma sát nên dễ xảy ra hiện tượng trượt",
-      "Vì bộ truyền động bánh răng hoàn toàn không có bất kì sự khác biệt nào về độ chính xác so với bộ truyền động đai",
-      "Vì bộ truyền động đai luôn luôn có độ chính xác cao hơn nhiều so với bộ truyền động bánh răng trong mọi trường hợp",
-      "Vì cơ chế truyền động của cả hai loại cơ cấu này hoàn toàn giống hệt nhau, không có bất kì sự khác biệt nào"
+      "Vì hai bánh đai nối trực tiếp bằng khớp ren nên chỉ trượt khi máy chạy không tải",
+      "Vì dây đai làm bằng kim loại cứng nên tự động tách răng khi quay nhanh để giảm tiếng ồn",
+      "Vì lực truyền nhờ ma sát giữa đai và bánh đai; khi quá tải, đai trượt giúp hạn chế gãy trục hoặc cháy động cơ",
+      "Vì lực truyền nhờ lực hút từ trường nên không phụ thuộc vào độ căng của dây đai"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Bánh răng truyền động qua sự ăn khớp trực tiếp, khít chặt giữa các răng, không có khâu trung gian gây độ trễ, sai lệch, trong khi đai dựa vào ma sát nên dễ xảy ra hiện tượng trượt",
-    "hint": "Bánh răng truyền động qua sự ăn khớp trực tiếp, khít chặt, không có khâu trung gian gây độ trễ, sai lệch, trong khi đai dựa vào ma sát nên dễ trượt.",
-    "explanation": "Sự tiếp xúc, ăn khớp trực tiếp giữa các răng của bánh răng giúp loại bỏ nguồn gây sai số tiềm ẩn mà cơ cấu dựa vào ma sát như đai không thể tránh khỏi."
+    "correctIndex": 2,
+    "correctAnswer": "Vì lực truyền nhờ ma sát giữa đai và bánh đai; khi quá tải, đai trượt giúp hạn chế gãy trục hoặc cháy động cơ",
+    "hint": "Nghĩ đến bản chất lực truyền động ở bộ truyền đai và tình huống máy bị kẹt cứng đột ngột.",
+    "explanation": "Bộ truyền động đai truyền chuyển động nhờ lực ma sát. Khi tải vượt quá giới hạn ma sát, đai bị trượt giúp đóng vai trò như một cơ cấu bảo vệ quá tải tự nhiên cho động cơ và chi tiết máy."
   },
   {
     "id": "Tech8_W33_Q6",
@@ -7091,17 +7091,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc lắp công tắc nối tiếp trên dây pha (thay vì dây trung tính) lại là một nguyên tắc an toàn quan trọng khi lắp đặt mạch điện chiếu sáng?",
+    "question": "Một ổ cắm kéo dài ghi thông số định mức 10 A – 220 V (công suất tối đa 2200 W). Vì sao việc cắm đồng thời một bàn là 1200 W và một ấm siêu tốc 1800 W vào ổ cắm này lại gây nguy cơ mất an toàn?",
     "options": [
-      "Vì việc lắp công tắc trên dây pha hay dây trung tính hoàn toàn không có bất kì sự khác biệt nào về mức độ an toàn",
-      "Vì công tắc luôn luôn nên được lắp trên dây trung tính, không nên lắp trên dây pha trong bất kì trường hợp nào",
-      "Vì dây trung tính luôn luôn có điện áp cao hơn nhiều so với dây pha trong mọi mạch điện chiếu sáng",
-      "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm"
+      "Vì bàn là và ấm siêu tốc phải luôn nối tiếp với nhau thì mới hoạt động bình thường",
+      "Vì tổng công suất đạt 3000 W, vượt mức 2200 W làm dòng điện quá tải, dây nóng chảy cách điện và dễ gây cháy",
+      "Vì hai thiết bị nhiệt cùng hoạt động sẽ tự động tạo ra điện năng ngược lại nguồn điện",
+      "Vì tổng công suất nhỏ hơn định mức nên điện áp sụt về 0 làm hỏng bóng đèn trong nhà"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm",
-    "hint": "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm.",
-    "explanation": "Nguyên tắc này được thiết kế nhằm đảm bảo an toàn tối đa cho người sử dụng khi cần thao tác với bóng đèn sau khi đã ngắt công tắc."
+    "correctIndex": 1,
+    "correctAnswer": "Vì tổng công suất đạt 3000 W, vượt mức 2200 W làm dòng điện quá tải, dây nóng chảy cách điện và dễ gây cháy",
+    "hint": "Cộng công suất của hai thiết bị (1200 W + 1800 W) rồi so sánh với công suất tối đa 2200 W.",
+    "explanation": "Tổng công suất tiêu thụ là 3000 W (dòng điện khoảng 13,6 A), vượt xa định mức 2200 W (10 A) của ổ cắm gây phát nhiệt mạnh, hỏng lớp cách điện và tiềm ẩn nguy cơ chập cháy."
   },
   {
     "id": "Tech8_W33_Q7",
@@ -7112,17 +7112,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc hiểu biết về đặc tính đa dạng của các loại vật liệu cơ khí khác nhau lại là nền tảng quan trọng cho tư duy thiết kế kĩ thuật hiệu quả.",
+    "question": "Khi lập quy trình gia công một chi tiết trục thép có bề mặt làm việc cần chống mài mòn và có lỗ then bên trong, người thợ cơ khí cần khai thác nhóm thông tin nào trên bản vẽ chi tiết?",
     "options": [
-      "Tư duy thiết kế kĩ thuật hiệu quả chỉ cần dựa vào việc ghi nhớ chính xác tên gọi, phân loại của từng loại vật liệu",
-      "Mọi bài toán thiết kế kĩ thuật đều hoàn toàn không cần cân nhắc, đánh đổi giữa các yếu tố như độ bền, trọng lượng, chi phí của vật liệu",
-      "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
-      "Việc hiểu biết về đặc tính của các loại vật liệu cơ khí hoàn toàn không có bất kì giá trị nào đối với tư duy thiết kế kĩ thuật"
+      "Hình chiếu và hình cắt, kích thước kèm dung sai, độ nhám bề mặt, vật liệu thép và các yêu cầu nhiệt luyện",
+      "Chỉ cần xem bảng kê số lượng các chi tiết lân cận mà không cần quan tâm dung sai kích thước",
+      "Chỉ cần kiểm tra kích thước tổng thể dài nhất của vật thể mà bỏ qua lỗ then bên trong",
+      "Chỉ cần đọc tên chi tiết trong khung tên rồi ước lượng kích thước theo hình vẽ trên giấy"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
-    "hint": "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu.",
-    "explanation": "Việc chỉ ghi nhớ máy móc tên gọi, phân loại vật liệu mà không hiểu sâu về đặc tính, sự đánh đổi giữa các đặc tính sẽ không giúp ích được nhiều cho việc đưa ra quyết định thiết kế thực tế, hiệu quả."
+    "correctIndex": 0,
+    "correctAnswer": "Hình chiếu và hình cắt, kích thước kèm dung sai, độ nhám bề mặt, vật liệu thép và các yêu cầu nhiệt luyện",
+    "hint": "Một bản vẽ chi tiết cung cấp đủ 4 nhóm nội dung để chế tạo và kiểm tra sản phẩm.",
+    "explanation": "Để gia công chính xác chi tiết trục, thợ cơ khí phải đọc tổng hợp hình biểu diễn (làm rõ cả lỗ then bên trong), kích thước dung sai, vật liệu trong khung tên và yêu cầu kĩ thuật (độ nhám, nhiệt luyện)."
   },
   {
     "id": "Tech8_W33_Q8",
@@ -7133,17 +7133,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc hiểu rõ chức năng cụ thể của từng thành phần trong mạch điện lại là nền tảng quan trọng cho việc chẩn đoán, khắc phục sự cố điện một cách an toàn, hiệu quả.",
+    "question": "Một gia đình nhận thấy hoá đơn tiền điện tăng đột biến dù không mua thêm thiết bị mới. Quy trình kiểm tra nguyên nhân an toàn và khoa học nhất là",
     "options": [
-      "Mọi sự cố điện đều hoàn toàn có thể được khắc phục mà không cần bất kì kiến thức nào về chức năng của các thành phần trong mạch",
-      "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
-      "Việc hiểu chức năng của các thành phần trong mạch điện hoàn toàn không có bất kì giá trị nào đối với việc chẩn đoán, khắc phục sự cố điện",
-      "Việc chẩn đoán, khắc phục sự cố điện chỉ cần dựa vào việc ghi nhớ chính xác tên gọi của các thành phần, không cần hiểu chức năng cụ thể"
+      "Ngắt cầu chì bảo vệ rồi cắm trực tiếp thêm thiết bị công suất lớn xem dây có phát sáng hay không",
+      "Theo dõi chỉ số công tơ, tắt lần lượt từng nhánh aptomat để khoanh vùng khu vực tiêu thụ bất thường, kiểm tra thiết bị cũ và nhờ thợ điện xử lí nếu nghi rò điện",
+      "Dùng tay trần sờ dọc theo toàn bộ các đường dây điện âm tường để tìm chỗ nóng bất thường",
+      "Tự ý tháo tung công tơ điện và đấu tắt qua dây đồng lớn để giảm chỉ số điện năng"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
-    "hint": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn.",
-    "explanation": "Người có kiến thức vững về chức năng từng thành phần có thể suy luận giả thuyết hợp lí về nguyên nhân sự cố, kiểm tra có định hướng, an toàn thay vì kiểm tra ngẫu nhiên toàn bộ mạch điện."
+    "correctAnswer": "Theo dõi chỉ số công tơ, tắt lần lượt từng nhánh aptomat để khoanh vùng khu vực tiêu thụ bất thường, kiểm tra thiết bị cũ và nhờ thợ điện xử lí nếu nghi rò điện",
+    "hint": "Ưu tiên phương pháp khoanh vùng có hệ thống và đảm bảo an toàn điện tuyệt đối.",
+    "explanation": "Việc theo dõi công tơ và ngắt thử từng nhánh aptomat giúp cô lập chính xác mạch hoặc thiết bị gây tốn điện/rò điện một cách an toàn; nếu có dấu hiệu rò cách điện cần gọi thợ điện có chuyên môn."
   },
   {
     "id": "Tech8_W33_Q9",
@@ -7154,17 +7154,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Gang là hợp kim của sắt với hàm lượng cacbon",
+    "question": "Trên bản vẽ kĩ thuật, tỉ lệ ghi là 2:1 có nghĩa là kích thước vẽ trên bản vẽ như thế nào so với kích thước thật của vật thể?",
     "options": [
-      "bằng đúng với hàm lượng cacbon có trong nhôm",
-      "cao hơn so với thép, thường giòn hơn thép",
-      "hoàn toàn không chứa bất kì cacbon nào",
-      "thấp hơn nhiều so với nhôm"
+      "Bằng đúng kích thước thật (tỉ lệ nguyên hình)",
+      "Nhỏ hơn kích thước thật 2 mm ở mọi cạnh",
+      "Bằng một nửa kích thước thật (tỉ lệ thu nhỏ)",
+      "Lớn gấp 2 lần kích thước thật (tỉ lệ phóng to)"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "cao hơn so với thép, thường giòn hơn thép",
-    "hint": "Gang là hợp kim của sắt với hàm lượng cacbon cao hơn so với thép, thường giòn hơn thép.",
-    "explanation": "Gang là hợp kim của sắt với hàm lượng cacbon cao hơn so với thép, do đó thường giòn hơn thép nhưng có giá thành sản xuất thấp hơn."
+    "correctIndex": 3,
+    "correctAnswer": "Lớn gấp 2 lần kích thước thật (tỉ lệ phóng to)",
+    "hint": "Số đầu tiên trong tỉ lệ biểu thị kích thước trên bản vẽ, số thứ hai biểu thị kích thước thật.",
+    "explanation": "Tỉ lệ 2:1 là tỉ lệ phóng to, thường dùng để vẽ rõ các chi tiết nhỏ (như linh kiện đồng hồ, chi tiết máy tinh vi) giúp người đọc dễ quan sát hình dạng và kích thước."
   },
   {
     "id": "Tech8_W33_Q10",
@@ -7196,17 +7196,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản vẽ lắp là",
+    "question": "Nội dung nào thường có đầy đủ trong bản vẽ chi tiết nhưng KHÔNG cần trình bày riêng cho từng chi tiết trên bản vẽ lắp?",
     "options": [
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản",
-      "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
-      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào",
-      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau"
+      "Yêu cầu kĩ thuật gia công riêng (như độ nhám bề mặt, dung sai chế tạo từng chi tiết đơn lẻ)",
+      "Các hình biểu diễn cơ bản thể hiện cấu tạo",
+      "Tên sản phẩm trong khung tên của bản vẽ",
+      "Các kích thước tổng thể xác định phạm vi chiếm chỗ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
-    "hint": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau.",
-    "explanation": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan giữa các chi tiết khi được lắp ráp với nhau thành một sản phẩm hoàn chỉnh."
+    "correctIndex": 0,
+    "correctAnswer": "Yêu cầu kĩ thuật gia công riêng (như độ nhám bề mặt, dung sai chế tạo từng chi tiết đơn lẻ)",
+    "hint": "Bản vẽ lắp dùng để lắp ráp sản phẩm hoàn chỉnh, không dùng để trực tiếp gia công phôi từng chi tiết.",
+    "explanation": "Bản vẽ chi tiết phục vụ chế tạo từng chi tiết nên ghi đầy đủ kích thước và yêu cầu gia công riêng; còn bản vẽ lắp tập trung vào mối quan hệ lắp ghép, bảng kê và kích thước lắp đặt tổng thể."
   },
   {
     "id": "Tech8_W34_Q2",
@@ -7217,17 +7217,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tính dẻo của vật liệu thể hiện",
+    "question": "Điểm khác biệt cơ bản dễ nhầm lẫn giữa gang và thép là",
     "options": [
-      "khả năng bị ăn mòn nhanh chóng trong môi trường ẩm ướt",
-      "khả năng chống lại hoàn toàn mọi sự biến dạng dưới bất kì tác động nào",
-      "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
-      "khối lượng riêng của vật liệu đó"
+      "Thép hoàn toàn không chứa cacbon, còn gang chỉ gồm đồng và thiếc",
+      "Gang là kim loại màu không chứa sắt, còn thép là hợp kim hoàn toàn của nhôm",
+      "Gang luôn mềm dẻo hơn thép nên được ưu tiên uốn dập thành dây mảnh",
+      "Gang có hàm lượng cacbon cao hơn thép (trên 2,14%), giòn hơn và khó rèn hơn thép"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
-    "hint": "Tính dẻo thể hiện khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực.",
-    "explanation": "Tính dẻo của vật liệu thể hiện khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực, quan trọng khi cần gia công bằng phương pháp biến dạng."
+    "correctIndex": 3,
+    "correctAnswer": "Gang có hàm lượng cacbon cao hơn thép (trên 2,14%), giòn hơn và khó rèn hơn thép",
+    "hint": "Cả gang và thép đều là hợp kim của sắt với cacbon, chỉ khác nhau về tỉ lệ cacbon.",
+    "explanation": "Ranh giới phân biệt gang và thép là hàm lượng cacbon: thép có hàm lượng cacbon nhỏ hơn hoặc bằng 2,14% (dẻo, bền hơn), còn gang lớn hơn 2,14% (cứng nhưng giòn, dễ đúc)."
   },
   {
     "id": "Tech8_W34_Q3",
@@ -7238,17 +7238,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ truyền động xích gồm các bộ phận chính là",
+    "question": "Khi hai bánh răng trụ ăn khớp ngoài với nhau, chiều quay của bánh bị dẫn so với bánh dẫn sẽ như thế nào?",
     "options": [
-      "đĩa xích chủ động, đĩa xích bị động, dây xích truyền động",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào",
-      "chỉ duy nhất một đĩa xích, không cần dây xích truyền động",
-      "chỉ dây xích truyền động, không có bất kì đĩa xích nào"
+      "Chuyển động tịnh tiến qua lại thay vì quay tròn",
+      "Đứng yên cho đến khi bánh dẫn đảo chiều",
+      "Quay ngược chiều với bánh dẫn",
+      "Luôn quay cùng chiều với bánh dẫn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "đĩa xích chủ động, đĩa xích bị động, dây xích truyền động",
-    "hint": "Bộ truyền động xích gồm đĩa xích chủ động, đĩa xích bị động, dây xích truyền động.",
-    "explanation": "Bộ truyền động xích gồm đĩa xích chủ động, đĩa xích bị động, và dây xích truyền động, ăn khớp với nhau để truyền chuyển động chính xác."
+    "correctIndex": 2,
+    "correctAnswer": "Quay ngược chiều với bánh dẫn",
+    "hint": "Khi răng của bánh dẫn đi xuống đẩy vào răng bánh bị dẫn thì cạnh tương ứng của bánh bị dẫn chuyển động theo hướng nào?",
+    "explanation": "Trong cặp bánh răng ăn khớp ngoài, điểm tiếp xúc ăn khớp đi xuống ở bánh này sẽ kéo cạnh đối diện đi lên ở bánh kia nên hai bánh luôn quay ngược chiều nhau (khác với truyền động xích/đai thẳng là cùng chiều)."
   },
   {
     "id": "Tech8_W34_Q4",
@@ -7259,17 +7259,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cầu chì trong mạch điện có chức năng",
+    "question": "So với sơ đồ nguyên lí mạch điện, sơ đồ lắp đặt mạch điện cho người đọc biết thêm thông tin nào?",
     "options": [
-      "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
-      "chỉ dùng để trang trí bên ngoài mạch điện",
-      "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
-      "hoàn toàn không có bất kì chức năng bảo vệ nào"
+      "Vị trí lắp đặt thực tế của các phần tử và cách đi dây nối giữa chúng",
+      "Mức tiêu thụ điện năng trung bình của cả khu phố trong một năm",
+      "Giá bán lẻ của từng bóng đèn và công tắc tại cửa hàng",
+      "Nguyên lí hoạt động điện từ bên trong mỗi thiết bị điện"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
-    "hint": "Cầu chì bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép.",
-    "explanation": "Cầu chì bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự động ngắt mạch, tránh gây cháy nổ, hư hỏng thiết bị."
+    "correctIndex": 0,
+    "correctAnswer": "Vị trí lắp đặt thực tế của các phần tử và cách đi dây nối giữa chúng",
+    "hint": "Một sơ đồ giúp hiểu mạch hoạt động ra sao, sơ đồ kia giúp thợ điện biết đặt thiết bị ở đâu và kéo dây thế nào.",
+    "explanation": "Sơ đồ nguyên lí chỉ thể hiện mối liên hệ điện để hiểu cách mạch hoạt động; sơ đồ lắp đặt biểu thị thêm vị trí thực tế, cách bố trí thiết bị và đường đi dây để tiến hành thi công, sửa chữa."
   },
   {
     "id": "Tech8_W34_Q5",
@@ -7301,17 +7301,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc kết hợp cảm biến với rơ le trong mạch điện điều khiển lại cho phép điều khiển được cả những phụ tải có công suất lớn?",
+    "question": "Vì sao cầu chì bắt buộc phải mắc nối tiếp trên dây pha trước phụ tải cần bảo vệ thay vì mắc song song với phụ tải?",
     "options": [
-      "Vì cảm biến hoàn toàn có khả năng trực tiếp điều khiển được mọi loại phụ tải có công suất bất kì mà không cần bất kì thiết bị trung gian nào",
-      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển",
-      "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
-      "Vì rơ le hoàn toàn không có bất kì chức năng trung gian nào trong việc điều khiển mạch điện có công suất lớn"
+      "Vì mắc song song làm cầu chì không có dòng điện đi qua nhưng vẫn giảm được tiền điện",
+      "Vì mắc nối tiếp làm tăng gấp đôi điện áp cấp cho bóng đèn chiếu sáng",
+      "Vì mắc nối tiếp giúp toàn bộ dòng điện vào phụ tải đều đi qua cầu chì để tự ngắt khi quá dòng, còn mắc song song sẽ gây ngắn mạch",
+      "Vì dây trung tính luôn có điện áp cao hơn dây pha nên không được cắt dây pha"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
-    "hint": "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt mạch điện công suất lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn.",
-    "explanation": "Giải pháp kĩ thuật này khắc phục hạn chế cố hữu của cảm biến bằng cách sử dụng rơ le làm cầu nối chuyển tiếp, khuếch đại đến mạch có công suất lớn hơn."
+    "correctAnswer": "Vì mắc nối tiếp giúp toàn bộ dòng điện vào phụ tải đều đi qua cầu chì để tự ngắt khi quá dòng, còn mắc song song sẽ gây ngắn mạch",
+    "hint": "Hãy hình dung đường đi của dòng điện nếu cầu chì (điện trở rất nhỏ) nối thẳng hai cực nguồn song song với đèn.",
+    "explanation": "Cầu chì mắc nối tiếp trên dây pha đảm bảo khi dây chảy đứt sẽ ngắt hoàn toàn điện áp khỏi thiết bị. Nếu mắc song song với nguồn/phụ tải, cầu chì tạo ra đường dẫn điện trở gần bằng 0 gây ngắn mạch nguy hiểm."
   },
   {
     "id": "Tech8_W34_Q7",
@@ -7322,17 +7322,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc so sánh, đối chiếu ưu nhược điểm giữa bộ truyền động đai và bộ truyền động xích lại giúp học sinh phát triển năng lực tư duy phản biện, đánh giá đa chiều.",
+    "question": "Một máy nghiền nông sản cần truyền chuyển động quay giữa hai trục song song cách nhau khoảng 1,5 m, làm việc êm, ít tiếng ồn và không đòi hỏi tỉ số truyền tuyệt đối chính xác. Học sinh nên đề xuất giải pháp nào?",
     "options": [
-      "Việc so sánh giữa các giải pháp kĩ thuật khác nhau hoàn toàn không mang lại bất kì giá trị tư duy nào",
-      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các cơ cấu cơ khí cụ thể",
-      "Luôn luôn tồn tại một giải pháp kĩ thuật duy nhất, hoàn hảo tuyệt đối, phù hợp với mọi tình huống ứng dụng",
-      "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn"
+      "Cơ cấu tay quay – con trượt vì nó chỉ giữ nguyên chuyển động quay đều giữa hai trục",
+      "Bộ truyền động đai vì làm việc êm, không cần bôi trơn, phù hợp khoảng cách trục lớn và chi phí bảo trì thấp",
+      "Cặp bánh răng trụ ăn khớp trực tiếp vì khoảng cách 1,5 m vẫn giúp giảm kích thước máy gọn nhất",
+      "Mắc nối tiếp thêm năm cặp bánh răng nhỏ liên tiếp để thay cho việc đặt hai trục gần nhau"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn",
-    "hint": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn.",
-    "explanation": "Học sinh được dẫn dắt để nhận ra rằng mỗi giải pháp kĩ thuật thường có ưu điểm nổi bật đi kèm hạn chế, đánh đổi nhất định ở khía cạnh khác, cần cân nhắc đa chiều khi lựa chọn."
+    "correctIndex": 1,
+    "correctAnswer": "Bộ truyền động đai vì làm việc êm, không cần bôi trơn, phù hợp khoảng cách trục lớn và chi phí bảo trì thấp",
+    "hint": "Đối chiếu các tiêu chí: khoảng cách trục lớn (1,5 m), độ êm ái, chi phí và không yêu cầu chính xác tuyệt đối.",
+    "explanation": "Với khoảng cách trục lớn và ưu tiên chạy êm, giảm chấn động, bộ truyền động đai vượt trội hơn bánh răng (cồng kềnh, đắt nếu trục xa) và xích (ồn, cần bôi trơn định kì)."
   },
   {
     "id": "Tech8_W34_Q8",
@@ -7364,17 +7364,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đồng là kim loại có đặc điểm nổi bật là",
+    "question": "Hai hiện tượng sự cố điện dễ bị nhầm lẫn là ngắn mạch (chập mạch) và quá tải. Điểm đặc trưng riêng của ngắn mạch là",
     "options": [
-      "nhẹ hơn nhiều so với nhôm",
-      "chỉ được dùng trong ngành thực phẩm, không liên quan đến cơ khí",
-      "hoàn toàn không dẫn điện, không dẫn nhiệt",
-      "dẫn điện, dẫn nhiệt tốt"
+      "Dây pha tiếp xúc trực tiếp với dây trung tính khiến điện trở mạch rất nhỏ và dòng điện tăng vọt đột ngột",
+      "Bóng đèn bị cháy dây tóc làm dòng điện trong mạch giảm ngay về bằng 0",
+      "Nguồn điện gia đình bị mất hoàn toàn do công ty điện lực cắt điện bảo trì",
+      "Người dùng cắm thêm một bóng đèn LED công suất nhỏ vào ổ cắm đang dùng quạt"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "dẫn điện, dẫn nhiệt tốt",
-    "hint": "Đồng là kim loại dẫn điện, dẫn nhiệt tốt.",
-    "explanation": "Đồng là kim loại có đặc điểm nổi bật là dẫn điện, dẫn nhiệt tốt, được sử dụng phổ biến trong chế tạo dây dẫn điện."
+    "correctIndex": 0,
+    "correctAnswer": "Dây pha tiếp xúc trực tiếp với dây trung tính khiến điện trở mạch rất nhỏ và dòng điện tăng vọt đột ngột",
+    "hint": "So sánh nguyên nhân dòng điện tăng ở hai tình huống: cắm quá nhiều tải vs hai dây dẫn trần chạm nhau.",
+    "explanation": "Quá tải xảy ra khi tổng công suất các phụ tải vượt quá định mức dây dẫn/ổ cắm. Ngắn mạch (chập mạch) là sự cố dây pha chạm trực tiếp vào dây trung tính (không qua phụ tải) làm dòng điện tăng đột biến cực lớn."
   },
   {
     "id": "Tech8_W34_Q10",
@@ -7406,17 +7406,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khổ giấy A4 có kích thước là",
+    "question": "Theo quy tắc ghi kích thước trên bản vẽ kĩ thuật cơ khí, đối với đường kích thước nằm ngang thì con số kích thước được ghi ở đâu?",
     "options": [
-      "210 x 297 mm",
-      "100 x 100 mm",
-      "500 x 500 mm",
-      "1000 x 1000 mm"
+      "Ghi tập trung thành một hàng ở mép dưới khung tên",
+      "Phía dưới và lệch hẳn sang sát đầu mũi tên bên phải",
+      "Phía trên và ở chính giữa đường kích thước",
+      "Ghi xoay dọc 90° ngay bên trong thân vật thể"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "210 x 297 mm",
-    "hint": "Khổ giấy A4 có kích thước là 210 x 297 mm.",
-    "explanation": "Khổ giấy A4 là khổ giấy tiêu chuẩn phổ biến nhất trong bản vẽ kĩ thuật, có kích thước 210 x 297 mm."
+    "correctIndex": 2,
+    "correctAnswer": "Phía trên và ở chính giữa đường kích thước",
+    "hint": "Cách ghi chuẩn giúp đọc số rõ ràng, không bị đường nét khác cắt ngang.",
+    "explanation": "Theo TCVN về ghi kích thước, với đường kích thước nằm ngang, con số kích thước được đặt ở phía trên và chính giữa đường kích thước (đường thẳng đứng thì ghi bên trái và xoay theo chiều đọc từ phải sang)."
   },
   {
     "id": "Tech8_W35_Q2",
@@ -7427,17 +7427,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Độ cứng của vật liệu thể hiện",
+    "question": "Đặc tính nổi bật nào khiến thép không gỉ (inox) được ưu tiên chế tạo dụng cụ y tế, nồi nấu và thiết bị nhà bếp?",
     "options": [
-      "khả năng dẫn điện của vật liệu đó",
-      "khối lượng của vật liệu tính trên một đơn vị thể tích",
-      "màu sắc của vật liệu khi quan sát bằng mắt thường",
-      "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào"
+      "Độ giòn rất cao giúp dễ vỡ vụn thành mảnh khi có va chạm nhẹ",
+      "Tính cách điện hoàn toàn tương đương cao su hoặc gốm sứ",
+      "Khả năng chống ăn mòn, chống gỉ tốt và bề mặt sáng bóng dễ vệ sinh",
+      "Trọng lượng siêu nhẹ như xốp và dễ tan chảy ở nhiệt độ nước sôi"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào",
-    "hint": "Độ cứng thể hiện khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào.",
-    "explanation": "Độ cứng của vật liệu thể hiện khả năng chống lại sự biến dạng bề mặt khi có vật khác cứng hơn tác động vào."
+    "correctIndex": 2,
+    "correctAnswer": "Khả năng chống ăn mòn, chống gỉ tốt và bề mặt sáng bóng dễ vệ sinh",
+    "hint": "Dụng cụ y tế và nhà bếp thường xuyên tiếp xúc với nước, nhiệt, muối hoặc hoá chất tẩy rửa.",
+    "explanation": "Thép không gỉ (inox) có hàm lượng crôm cao tạo lớp màng ôxit bảo vệ bền vững, giúp chống gỉ sét, chịu nhiệt tốt và an toàn vệ sinh cho thực phẩm, y tế."
   },
   {
     "id": "Tech8_W35_Q3",
@@ -7448,17 +7448,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục",
+    "question": "Trong cơ cấu tay quay – thanh lắc (ví dụ cơ cấu cần gạt nước ô tô), chuyển động quay liên tục của tay quay được biến đổi thành",
     "options": [
-      "cắt nhau, thường vuông góc với nhau",
-      "chỉ áp dụng cho hai trục song song và cùng phương",
-      "trùng nhau hoàn toàn, không có bất kì góc lệch nào",
-      "song song với nhau, không bao giờ cắt nhau"
+      "Chuyển động quay nhanh gấp đôi của trục chính cùng chiều",
+      "Chuyển động đứng yên tuyệt đối của toàn bộ khung máy",
+      "Chuyển động lắc qua lại quanh trục cố định của thanh lắc",
+      "Chuyển động tịnh tiến thẳng đều vô hạn theo một chiều"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "cắt nhau, thường vuông góc với nhau",
-    "hint": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục cắt nhau, thường vuông góc với nhau.",
-    "explanation": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục cắt nhau, thường vuông góc với nhau, khác với bánh răng trụ chỉ dùng cho hai trục song song."
+    "correctIndex": 2,
+    "correctAnswer": "Chuyển động lắc qua lại quanh trục cố định của thanh lắc",
+    "hint": "Quan sát quỹ đạo chuyển động của cần gạt nước trên kính ô tô.",
+    "explanation": "Cơ cấu tay quay – thanh lắc dùng để biến đổi chuyển động quay thành chuyển động lắc qua lại (hoặc ngược lại), ứng dụng phổ biến trong máy dệt, máy khâu đạp chân và cần gạt nước kính chắn gió."
   },
   {
     "id": "Tech8_W35_Q4",
@@ -7469,17 +7469,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Sơ đồ lắp đặt mạch điện thể hiện",
+    "question": "Khi đấu nối dây dẫn vào cực của phích cắm hoặc ổ cắm điện, việc giữ lớp vỏ cách điện sát gần đầu vít nối và siết chặt vít có tác dụng",
     "options": [
-      "chỉ thể hiện mối liên hệ về điện một cách trừu tượng, không quan tâm đến vị trí thực tế",
-      "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
-      "hoàn toàn không có bất kì thông tin về vị trí lắp đặt nào",
-      "chỉ dùng cho những mạch điện có công suất cực lớn, không áp dụng cho mạch đơn giản"
+      "Tăng điện trở mối nối để hạn chế dòng điện qua bóng đèn",
+      "Giúp phích cắm tự động chuyển đổi điện áp từ 220 V xuống 12 V",
+      "Làm tăng chiều dài dây điện thêm vài mét để kéo xa nguồn điện hơn",
+      "Tránh hở lõi đồng gây điện giật, chập mạch và giảm phát nhiệt do mối nối tiếp xúc lỏng"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
-    "hint": "Sơ đồ lắp đặt thể hiện vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện.",
-    "explanation": "Sơ đồ lắp đặt phục vụ cho quá trình thi công, lắp đặt mạch điện trong thực tế, khác với sơ đồ nguyên lí."
+    "correctIndex": 3,
+    "correctAnswer": "Tránh hở lõi đồng gây điện giật, chập mạch và giảm phát nhiệt do mối nối tiếp xúc lỏng",
+    "hint": "Lõi đồng thò ra quá dài có thể chạm sang cực kia; vít lỏng khiến điện trở tiếp xúc tăng mạnh.",
+    "explanation": "Mối nối gọn, kín cách điện giúp ngăn ngừa chập mạch giữa hai cực và tránh chạm tay vào phần mang điện; vít siết chặt đảm bảo tiếp xúc tốt, không phát sinh tia lửa và nhiệt gây cháy ổ cắm."
   },
   {
     "id": "Tech8_W35_Q5",
@@ -7490,17 +7490,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao khi lựa chọn vật liệu chế tạo vỏ máy cần cân nhắc đến khả năng chống ăn mòn của vật liệu bên cạnh độ bền cơ học?",
+    "question": "Một xe máy dùng bộ truyền động xích gồm đĩa xích dẫn Z₁ = 15 răng và đĩa xích bị dẫn Z₂ = 45 răng. Nếu trục động cơ kéo đĩa dẫn quay với tốc độ n₁ = 1500 vòng/phút thì tốc độ quay của bánh xe sau n₂ là",
     "options": [
-      "Vì khả năng chống ăn mòn hoàn toàn không liên quan đến tuổi thọ của vỏ máy",
-      "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
-      "Vì vỏ máy không bao giờ tiếp xúc với môi trường bên ngoài nên không cần quan tâm đến ăn mòn",
-      "Vì mọi vật liệu đều có khả năng chống ăn mòn hoàn toàn giống nhau, không cần cân nhắc"
+      "1500 vòng/phút",
+      "500 vòng/phút",
+      "4500 vòng/phút",
+      "300 vòng/phút"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
-    "hint": "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian.",
-    "explanation": "Việc cân nhắc khả năng chống ăn mòn cùng với độ bền cơ học giúp đảm bảo vỏ máy duy trì được chất lượng, an toàn trong suốt thời gian sử dụng lâu dài."
+    "correctAnswer": "500 vòng/phút",
+    "hint": "Tính tỉ số truyền i = Z₂ / Z₁, sau đó tính n₂ = n₁ / i.",
+    "explanation": "Tỉ số truyền là i = Z₂ / Z₁ = 45 / 15 = 3. Do đó tốc độ quay của đĩa bị dẫn (bánh xe sau) là n₂ = n₁ / i = 1500 / 3 = 500 vòng/phút."
   },
   {
     "id": "Tech8_W35_Q6",
@@ -7532,17 +7532,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều trên bản vẽ lại là một năng lực tư duy quan trọng, cần được rèn luyện có hệ thống.",
+    "question": "Để thiết kế và hoàn thiện một bộ đèn hành lang tự động bật khi trời tối, phương án nào thể hiện sự phối hợp toàn diện nhất cả ba mảng kiến thức Vẽ kĩ thuật, Cơ khí và Kĩ thuật điện?",
     "options": [
-      "Khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều là một khả năng tự nhiên, bẩm sinh mà mọi người đều có sẵn ở mức độ hoàn toàn giống nhau",
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
-      "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào",
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào"
+      "Chỉ vẽ phác thảo bên ngoài chiếc đèn trên giấy mà không quan tâm vật liệu vỏ hay cách đi dây điện",
+      "Vẽ bản vẽ vỏ hộp và sơ đồ mạch, chọn vật liệu cách điện bền cho vỏ rồi lắp đặt và thử nghiệm an toàn mạch cảm biến ánh sáng – rơ le – đèn LED",
+      "Nối trực tiếp cảm biến ánh sáng vào ổ điện 220 V mà bỏ qua rơ le trung gian và vỏ bảo vệ cách điện",
+      "Chỉ tìm hiểu thông số cơ khí của vít lắp tường mà không vẽ sơ đồ mạch hay kiểm tra an toàn điện"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
-    "hint": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù.",
-    "explanation": "Đây không phải khả năng bẩm sinh mà mọi người đều sở hữu sẵn ở mức độ thành thạo như nhau, cần được rèn luyện, phát triển thông qua học tập, thực hành thường xuyên."
+    "correctAnswer": "Vẽ bản vẽ vỏ hộp và sơ đồ mạch, chọn vật liệu cách điện bền cho vỏ rồi lắp đặt và thử nghiệm an toàn mạch cảm biến ánh sáng – rơ le – đèn LED",
+    "hint": "Một sản phẩm kĩ thuật hoàn chỉnh cần đủ: hồ sơ bản vẽ, vật liệu/gia công vỏ cơ khí và mạch điện hoạt động an toàn.",
+    "explanation": "Dự án đèn tự động tích hợp Vẽ kĩ thuật (bản vẽ hộp bảo vệ, sơ đồ nguyên lí/lắp đặt), Cơ khí (chọn vật liệu bền, cách điện, lắp ghép gọn) và Kĩ thuật điện (phối hợp cảm biến, rơ le, đèn LED và kiểm tra an toàn)."
   },
   {
     "id": "Tech8_W35_Q8",
@@ -7574,17 +7574,17 @@ export const QUESTION_BANK_TECH8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thép là hợp kim của sắt với",
+    "question": "Khi định hướng nghề nghiệp trong lĩnh vực cơ khí và kĩ thuật điện, nhóm phẩm chất nào sau đây phù hợp và cần thiết cho cả hai lĩnh vực?",
     "options": [
-      "chỉ duy nhất oxy, không có bất kì nguyên tố nào khác",
-      "nước và không khí",
-      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác",
-      "cacbon và một số nguyên tố khác"
+      "Chỉ thích làm việc hoàn toàn bằng lời nói và tuyệt đối tránh sử dụng dụng cụ đo hay máy móc",
+      "Làm việc theo cảm tính, thường xuyên bỏ qua bản vẽ và các bước kiểm tra an toàn để tiết kiệm thời gian",
+      "Tư duy logic, tính cẩn thận và ý thức tuân thủ nghiêm ngặt quy trình an toàn, yêu cầu kĩ thuật",
+      "Chỉ chú trọng trang trí màu sắc bề ngoài mà không cần quan tâm đến độ bền hay chức năng vận hành"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "cacbon và một số nguyên tố khác",
-    "hint": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác.",
-    "explanation": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác, là vật liệu kim loại phổ biến nhất trong chế tạo cơ khí."
+    "correctIndex": 2,
+    "correctAnswer": "Tư duy logic, tính cẩn thận và ý thức tuân thủ nghiêm ngặt quy trình an toàn, yêu cầu kĩ thuật",
+    "hint": "Cả cơ khí lẫn điện đều gắn liền với thông số kĩ thuật chính xác và an toàn lao động.",
+    "explanation": "Người làm việc trong cả lĩnh vực cơ khí và kĩ thuật điện đều cần tư duy phân tích logic, sự tỉ mỉ chính xác, tinh thần trách nhiệm và tuân thủ nghiêm ngặt tiêu chuẩn kĩ thuật, an toàn lao động."
   },
   {
     "id": "Tech8_W35_Q10",

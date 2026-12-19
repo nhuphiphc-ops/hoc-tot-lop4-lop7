@@ -17,7 +17,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Từ đề xuất vấn đề đến viết báo cáo.",
-    "explanation": "Phương pháp tìm hiểu tự nhiên gồm 5 bước: đề xuất vấn đề → đưa ra dự đoán → lập kế hoạch kiểm tra → thực hiện kế hoạch → viết báo cáo, thảo luận."
+    "explanation": "Bước 1: Nhớ lại quy trình chung của phương pháp tìm hiểu tự nhiên trong môn KHTN.\nBước 2: Năm bước tuần tự gồm: đề xuất vấn đề → đưa ra dự đoán → lập kế hoạch kiểm tra → thực hiện kế hoạch → viết báo cáo và thảo luận.\nBước 3: Đối chiếu các đáp án, phương pháp tìm hiểu tự nhiên gồm 5 bước."
   },
   {
     "id": "SCI7_01_02",
@@ -36,7 +36,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Phải biết mình muốn tìm hiểu điều gì trước.",
-    "explanation": "Bước đầu tiên là quan sát và đề xuất vấn đề cần tìm hiểu, tức đặt ra câu hỏi nghiên cứu."
+    "explanation": "Bước 1: Xác định điểm khởi đầu của một quá trình nghiên cứu khoa học.\nBước 2: Trước khi dự đoán hay làm thí nghiệm, ta phải quan sát và đặt ra câu hỏi nghiên cứu (đề xuất vấn đề cần tìm hiểu).\nBước 3: Kết luận bước đầu tiên là đề xuất vấn đề cần tìm hiểu."
   },
   {
     "id": "SCI7_01_03",
@@ -55,7 +55,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đo khoảng thời gian ngắn.",
-    "explanation": "Đồng hồ bấm giây dùng để đo khoảng thời gian, thường chính xác tới phần trăm giây."
+    "explanation": "Bước 1: Đối chiếu chức năng từng dụng cụ thí nghiệm KHTN.\nBước 2: Ống đong đo thể tích, cân điện tử đo khối lượng, thước cuộn đo chiều dài; còn đồng hồ bấm giây đo khoảng thời gian (thường chính xác tới 0,01 s).\nBước 3: Chọn đồng hồ bấm giây."
   },
   {
     "id": "SCI7_01_04",
@@ -74,7 +74,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cho ta \"thấy\" được sóng.",
-    "explanation": "Dao động kí hiển thị đồ thị dao động của tín hiệu theo thời gian, giúp quan sát được dạng sóng âm, sóng điện."
+    "explanation": "Bước 1: Xác định công dụng của dao động kí trong phòng thí nghiệm Vật lí/KHTN.\nBước 2: Dao động kí thu tín hiệu điện (hoặc tín hiệu âm thanh qua micrô) và hiển thị đồ thị dao động theo thời gian trên màn hình.\nBước 3: Vì vậy, dao động kí dùng để hiển thị đồ thị dao động của tín hiệu, ví dụ sóng âm."
   },
   {
     "id": "SCI7_01_05",
@@ -93,7 +93,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nếu không kiểm tra được thì làm sao biết đúng sai?",
-    "explanation": "Giả thuyết phải phát biểu rõ ràng và có thể kiểm tra được bằng thí nghiệm hoặc quan sát; nếu không kiểm tra được thì không có giá trị khoa học."
+    "explanation": "Bước 1: Phân tích vai trò của giả thuyết (dự đoán) trong phương pháp tìm hiểu tự nhiên.\nBước 2: Giả thuyết là câu trả lời dự kiến cho vấn đề nghiên cứu; muốn xác định đúng hay sai thì giả thuyết bắt buộc phải kiểm tra được qua thí nghiệm hoặc quan sát.\nBước 3: Chọn đáp án giả thuyết có thể kiểm tra được bằng thí nghiệm hoặc quan sát."
   },
   {
     "id": "SCI7_01_06",
@@ -112,7 +112,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Yếu tố đang muốn kiểm tra ảnh hưởng.",
-    "explanation": "Chỉ thay đổi yếu tố đang nghiên cứu (điều kiện chiếu sáng) và giữ nguyên các yếu tố khác để kết luận được chính xác."
+    "explanation": "Bước 1: Xác định mục tiêu thí nghiệm: kiểm tra ảnh hưởng của ánh sáng đến sự nảy mầm của hạt.\nBước 2: Nguyên tắc thí nghiệm đối chứng yêu cầu chỉ thay đổi yếu tố đang nghiên cứu (điều kiện chiếu sáng) và giữ nguyên nhiệt độ, loại hạt, lượng nước tưới.\nBước 3: Yếu tố cần thay đổi là điều kiện chiếu sáng."
   },
   {
     "id": "SCI7_01_07",
@@ -131,7 +131,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nếu thay đổi nhiều thứ thì biết do đâu?",
-    "explanation": "Nếu thay đổi nhiều yếu tố cùng lúc, ta không biết kết quả do yếu tố nào gây ra; giữ nguyên các yếu tố khác giúp kết luận chính xác."
+    "explanation": "Bước 1: Nhớ lại nguyên tắc kiểm soát biến số trong thí nghiệm khoa học.\nBước 2: Nếu thay đổi đồng thời nhiều yếu tố, ta không thể phân biệt kết quả thay đổi do yếu tố nào gây ra.\nBước 3: Do đó phải giữ nguyên các yếu tố khác để chắc chắn kết quả thay đổi là do chính yếu tố đang xét gây ra."
   },
   {
     "id": "SCI7_01_08",
@@ -150,7 +150,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Chọn cách học không phù hợp với môn khoa học.",
-    "explanation": "Các kĩ năng học tập KHTN gồm quan sát, phân loại, liên kết, đo, dự đoán, viết báo cáo và thuyết trình; học thuộc lòng máy móc không phải kĩ năng khoa học."
+    "explanation": "Bước 1: Liệt kê các kĩ năng học tập môn KHTN: quan sát, phân loại, liên kết, đo, dự đoán, viết báo cáo và thuyết trình.\nBước 2: Học thuộc lòng máy móc toàn bộ sách mà không hiểu không giúp tìm hiểu bản chất tự nhiên.\nBước 3: Đáp án KHÔNG thuộc kĩ năng học tập môn KHTN là học thuộc lòng toàn bộ sách mà không hiểu."
   },
   {
     "id": "SCI7_01_09",
@@ -169,7 +169,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Lấy trung bình của các lần đo.",
-    "explanation": "Kết quả đo nên lấy giá trị trung bình: (120,2 + 120,4 + 120,3) : 3 = 120,3 cm. Đo nhiều lần rồi lấy trung bình giúp giảm sai số."
+    "explanation": "Bước 1: Với nhiều lần đo cùng một đại lượng, giá trị báo cáo là giá trị trung bình để giảm sai số ngẫu nhiên.\nBước 2: Tính trung bình: (120,2 + 120,4 + 120,3) : 3 = 360,9 : 3 = 120,3 cm.\nBước 3: Kết quả nên báo cáo là 120,3 cm (giá trị trung bình)."
   },
   {
     "id": "SCI7_01_10",
@@ -188,7 +188,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Khoa học cần kiểm chứng được.",
-    "explanation": "Nêu rõ phương pháp và số liệu giúp người khác lặp lại thí nghiệm để kiểm tra; tính kiểm chứng được là yêu cầu cơ bản của tri thức khoa học."
+    "explanation": "Bước 1: Xét đặc trưng cốt lõi của tri thức khoa học là tính kiểm chứng và khả năng lặp lại.\nBước 2: Nếu chỉ nêu kết luận mà thiếu phương pháp và số liệu, người khác không thể lặp lại thí nghiệm hay đánh giá sai số.\nBước 3: Vì vậy phải nêu cả phương pháp và số liệu để người khác có thể kiểm tra lại, lặp lại thí nghiệm và đánh giá độ tin cậy của kết luận."
   },
   {
     "id": "SCI7_02_01",
@@ -207,7 +207,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Ba loại hạt cơ bản.",
-    "explanation": "Nguyên tử gồm hạt nhân (chứa proton và neutron) và lớp vỏ (chứa electron)."
+    "explanation": "Bước 1: Nhớ lại mô hình cấu tạo nguyên tử gồm hai phần: hạt nhân và lớp vỏ electron.\nBước 2: Trong hạt nhân có hạt proton (p) và neutron (n); lớp vỏ chứa các hạt electron (e) chuyển động xung quanh.\nBước 3: Vậy nguyên tử được cấu tạo từ proton, neutron và electron."
   },
   {
     "id": "SCI7_02_02",
@@ -226,7 +226,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nằm trong hạt nhân, mang điện dương.",
-    "explanation": "Proton mang điện tích dương (+1), nằm trong hạt nhân nguyên tử."
+    "explanation": "Bước 1: Xét điện tích của ba loại hạt cơ bản trong nguyên tử.\nBước 2: Proton mang điện tích dương (+1), electron mang điện tích âm (−1), còn neutron không mang điện (0).\nBước 3: Hạt mang điện tích dương trong nguyên tử là proton."
   },
   {
     "id": "SCI7_02_03",
@@ -245,7 +245,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chuyển động quanh hạt nhân.",
-    "explanation": "Electron mang điện tích âm (−1) và chuyển động rất nhanh quanh hạt nhân."
+    "explanation": "Bước 1: Xét điện tích của ba loại hạt cơ bản trong nguyên tử.\nBước 2: Electron nằm ở lớp vỏ, chuyển động rất nhanh quanh hạt nhân và mang điện tích âm (−1).\nBước 3: Hạt mang điện tích âm trong nguyên tử là electron."
   },
   {
     "id": "SCI7_02_04",
@@ -264,7 +264,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Tên gọi \"neutron\" gợi sự trung hoà.",
-    "explanation": "Neutron không mang điện, nằm trong hạt nhân cùng với proton."
+    "explanation": "Bước 1: Nhớ lại vị trí và đặc điểm điện tích của hạt neutron.\nBước 2: Neutron nằm trong hạt nhân cùng proton và đúng như tên gọi (“neutral”), nó không mang điện tích.\nBước 3: Chọn không mang điện (trung hoà)."
   },
   {
     "id": "SCI7_02_05",
@@ -283,7 +283,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "So sánh số proton và số electron.",
-    "explanation": "Trong nguyên tử trung hoà, số proton (điện dương) bằng số electron (điện âm) nên tổng điện tích bằng 0."
+    "explanation": "Bước 1: Xác định tổng điện tích của nguyên tử bằng tổng điện tích dương (từ proton) và âm (từ electron).\nBước 2: Ở nguyên tử bình thường, số proton luôn bằng số electron nên tổng điện tích dương và tổng điện tích âm cân bằng nhau (tổng bằng 0).\nBước 3: Vậy nguyên tử trung hoà về điện vì số proton bằng số electron nên điện tích dương và âm triệt tiêu nhau."
   },
   {
     "id": "SCI7_02_06",
@@ -302,7 +302,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Electron nhẹ hơn proton khoảng 1836 lần.",
-    "explanation": "Proton và neutron có khối lượng gần bằng nhau và lớn hơn electron khoảng 1836 lần, nên khối lượng nguyên tử tập trung ở hạt nhân."
+    "explanation": "Bước 1: So sánh khối lượng của proton, neutron và electron.\nBước 2: Mỗi proton và neutron nặng xấp xỉ 1 amu, trong khi electron nhẹ hơn proton khoảng 1836 lần (gần 0,00055 amu).\nBước 3: Vì thế khối lượng của nguyên tử tập trung chủ yếu ở hạt nhân."
   },
   {
     "id": "SCI7_02_07",
@@ -321,7 +321,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nguyên tử trung hoà thì số proton bằng số electron.",
-    "explanation": "Nguyên tử trung hoà về điện nên số electron bằng số proton, tức 11 electron."
+    "explanation": "Bước 1: Áp dụng tính chất trung hoà về điện của nguyên tử: số e = số p.\nBước 2: Nguyên tử đã cho có 11 proton nên số electron tương ứng cũng bằng 11.\nBước 3: Đáp án đúng là 11."
   },
   {
     "id": "SCI7_02_08",
@@ -340,7 +340,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cộng số proton và số neutron.",
-    "explanation": "Khối lượng nguyên tử ≈ số proton + số neutron = 8 + 8 = 16 amu (khối lượng electron không đáng kể)."
+    "explanation": "Bước 1: Do khối lượng electron rất nhỏ nên khối lượng nguyên tử xấp xỉ tổng số proton và số neutron (theo đơn vị amu).\nBước 2: Tính toán với oxygen: m ≈ p + n = 8 + 8 = 16 amu.\nBước 3: Khối lượng nguyên tử oxygen xấp xỉ 16 amu."
   },
   {
     "id": "SCI7_02_09",
@@ -359,7 +359,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Lấy khối lượng trừ số proton.",
-    "explanation": "Số neutron = khối lượng nguyên tử − số proton = 23 − 11 = 12 neutron."
+    "explanation": "Bước 1: Dùng hệ thức gần đúng: khối lượng nguyên tử (amu) ≈ số proton + số neutron.\nBước 2: Suy ra số neutron = 23 − 11 = 12.\nBước 3: Trong hạt nhân nguyên tử sodium có 12 neutron."
   },
   {
     "id": "SCI7_02_10",
@@ -378,7 +378,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "So sánh kích thước hạt nhân với cả nguyên tử.",
-    "explanation": "Đường kính hạt nhân nhỏ hơn đường kính nguyên tử khoảng 10 000 lần, nên phần lớn thể tích nguyên tử là khoảng không gian mà electron chuyển động - vì thế nói nguyên tử có cấu tạo rỗng."
+    "explanation": "Bước 1: So sánh kích thước của hạt nhân với kích thước toàn nguyên tử.\nBước 2: Đường kính hạt nhân nhỏ hơn đường kính nguyên tử khoảng 10 000 lần; phần thể tích còn lại là khoảng không gian electron chuyển động.\nBước 3: Vì vậy nói nguyên tử có cấu tạo rỗng."
   },
   {
     "id": "SCI7_03_01",
@@ -397,7 +397,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Điều gì quyết định một nguyên tố?",
-    "explanation": "Nguyên tố hoá học là tập hợp những nguyên tử có cùng số proton trong hạt nhân; số proton là đặc trưng của nguyên tố."
+    "explanation": "Bước 1: Nhớ lại định nghĩa nguyên tố hoá học theo chương trình KHTN 7.\nBước 2: Số proton trong hạt nhân là đại lượng đặc trưng không đổi của mỗi nguyên tố (số neutron có thể khác nhau).\nBước 3: Nguyên tố hoá học là tập hợp những nguyên tử có cùng số proton trong hạt nhân."
   },
   {
     "id": "SCI7_03_02",
@@ -416,7 +416,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chỉ một chữ cái.",
-    "explanation": "Kí hiệu hoá học của hydrogen là H (He là helium)."
+    "explanation": "Bước 1: Nhớ lại kí hiệu hoá học các nguyên tố phổ biến đầu bảng tuần hoàn.\nBước 2: Hydrogen có kí hiệu gồm một chữ cái in hoa là H (còn He là helium).\nBước 3: Chọn H."
   },
   {
     "id": "SCI7_03_03",
@@ -435,7 +435,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Chỉ một chữ cái.",
-    "explanation": "Kí hiệu hoá học của oxygen là O."
+    "explanation": "Bước 1: Nhớ lại kí hiệu hoá học của nguyên tố oxygen.\nBước 2: Oxygen được kí hiệu bằng chữ cái in hoa đầu tiên trong tên gọi là O (Os là osmium, Og là oganesson).\nBước 3: Chọn O."
   },
   {
     "id": "SCI7_03_04",
@@ -454,7 +454,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Ví dụ: Na, Ca, Fe.",
-    "explanation": "Kí hiệu hoá học gồm một hoặc hai chữ cái, trong đó chữ cái đầu viết hoa, chữ thứ hai (nếu có) viết thường: Na, Ca, Fe."
+    "explanation": "Bước 1: Xem lại quy tắc viết kí hiệu hoá học quốc tế (IUPAC).\nBước 2: Kí hiệu gồm 1 hoặc 2 chữ cái Latin: chữ cái đầu luôn viết hoa, nếu có chữ thứ hai thì viết thường (ví dụ: Na, Ca, Fe).\nBước 3: Chọn chữ cái đầu viết hoa, nếu có chữ thứ hai thì viết thường."
   },
   {
     "id": "SCI7_03_05",
@@ -473,7 +473,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Bắt nguồn từ tên Latin \"natrium\".",
-    "explanation": "Kí hiệu của sodium là Na, bắt nguồn từ tên Latin \"natrium\"; N là nitrogen."
+    "explanation": "Bước 1: Phân biệt kí hiệu của sodium (natri) và nitrogen (nitơ).\nBước 2: Tên Latin của sodium là “natrium” nên kí hiệu là Na (còn N là nitrogen).\nBước 3: Chọn Na."
   },
   {
     "id": "SCI7_03_06",
@@ -492,7 +492,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Từ tên Latin \"ferrum\".",
-    "explanation": "Kí hiệu của iron (sắt) là Fe, từ tên Latin \"ferrum\"."
+    "explanation": "Bước 1: Nhớ lại nguồn gốc Latin của kí hiệu hoá học nguyên tố sắt (iron).\nBước 2: Iron có tên Latin là “ferrum” nên kí hiệu hoá học là Fe (Ir là iridium, Fr là francium, I là iodine).\nBước 3: Chọn Fe."
   },
   {
     "id": "SCI7_03_07",
@@ -511,7 +511,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Số proton quyết định nguyên tố.",
-    "explanation": "Vì có cùng 6 proton nên cả hai đều thuộc nguyên tố carbon; chúng chỉ khác nhau về số neutron (là hai đồng vị của carbon)."
+    "explanation": "Bước 1: Dựa vào tiêu chí phân loại nguyên tố hoá học là số proton trong hạt nhân.\nBước 2: Cả hai nguyên tử đều có 6 proton (dù số neutron là 6 và 8 khác nhau — đây là các đồng vị của carbon).\nBước 3: Vậy chúng cùng thuộc một nguyên tố hoá học (carbon)."
   },
   {
     "id": "SCI7_03_08",
@@ -530,7 +530,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Có trong hầu hết các khoáng vật.",
-    "explanation": "Oxygen chiếm khoảng 46% khối lượng vỏ Trái Đất - nhiều nhất, vì có trong hầu hết các khoáng vật."
+    "explanation": "Bước 1: Xem lại thành phần các nguyên tố phổ biến trong vỏ Trái Đất.\nBước 2: Oxygen chiếm tỉ lệ khối lượng lớn nhất (khoảng 46%), tiếp theo là silicon (~28%), aluminium (~8%), iron (~5%).\nBước 3: Chọn oxygen."
   },
   {
     "id": "SCI7_03_09",
@@ -549,7 +549,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Điều gì quyết định tính chất hoá học?",
-    "explanation": "Số proton quyết định điện tích hạt nhân, do đó quyết định số electron và cách nguyên tử liên kết - tức quyết định tính chất hoá học. Số neutron có thể khác nhau mà tính chất hoá học gần như không đổi."
+    "explanation": "Bước 1: Liên hệ giữa cấu tạo nguyên tử và tính chất hoá học của nguyên tố.\nBước 2: Số proton quyết định điện tích hạt nhân và kéo theo số electron ở lớp vỏ — yếu tố trực tiếp chi phối khả năng liên kết và tính chất hoá học.\nBước 3: Vì vậy số proton được dùng để xác định nguyên tố hoá học."
   },
   {
     "id": "SCI7_03_10",
@@ -568,7 +568,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cộng khối lượng carbon và hai oxygen.",
-    "explanation": "Khối lượng phân tử CO₂ = 12 + 16 × 2 = 12 + 32 = 44 amu."
+    "explanation": "Bước 1: Xác định số nguyên tử trong 1 phân tử CO₂: gồm 1 nguyên tử C (12 amu) và 2 nguyên tử O (16 amu mỗi nguyên tử).\nBước 2: Tính tổng khối lượng phân tử: 12 + 16 × 2 = 12 + 32 = 44 amu.\nBước 3: Chọn 44 amu."
   },
   {
     "id": "SCI7_04_01",
@@ -587,7 +587,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhà hoá học người Nga.",
-    "explanation": "Nhà hoá học người Nga Mendeleev đã xây dựng bảng tuần hoàn các nguyên tố hoá học đầu tiên (năm 1869)."
+    "explanation": "Bước 1: Nhớ lại lịch sử ra đời của bảng tuần hoàn các nguyên tố hoá học.\nBước 2: Năm 1869, nhà hoá học người Nga D. I. Mendeleev là người đầu tiên xây dựng bảng tuần hoàn (Darwin, Einstein, Newton không phải tác giả bảng này).\nBước 3: Chọn Mendeleev."
   },
   {
     "id": "SCI7_04_02",
@@ -606,7 +606,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Số hiệu nguyên tử là gì?",
-    "explanation": "Các nguyên tố được sắp xếp theo chiều tăng dần của số proton (số hiệu nguyên tử)."
+    "explanation": "Bước 1: Nhớ lại nguyên tắc sắp xếp các nguyên tố trong bảng tuần hoàn hiện đại.\nBước 2: Các nguyên tố được xếp theo chiều tăng dần điện tích hạt nhân (tức chiều tăng dần số proton / số hiệu nguyên tử).\nBước 3: Chọn theo chiều tăng dần của số proton (số hiệu nguyên tử)."
   },
   {
     "id": "SCI7_04_03",
@@ -625,7 +625,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chính là số proton.",
-    "explanation": "Số hiệu nguyên tử bằng số proton trong hạt nhân, đồng thời bằng số electron trong nguyên tử trung hoà."
+    "explanation": "Bước 1: Xác định ý nghĩa của số hiệu nguyên tử (Z) ghi trong ô nguyên tố.\nBước 2: Số hiệu nguyên tử bằng đúng số đơn vị điện tích hạt nhân (số proton), đồng thời bằng số electron của nguyên tử trung hoà.\nBước 3: Chọn đáp án số proton trong hạt nhân (và cũng là số electron của nguyên tử trung hoà)."
   },
   {
     "id": "SCI7_04_04",
@@ -644,7 +644,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Hàng ngang và cột dọc có tên khác nhau.",
-    "explanation": "Trong bảng tuần hoàn, hàng ngang gọi là chu kì, cột dọc gọi là nhóm."
+    "explanation": "Bước 1: Nhớ lại cấu trúc lưới gồm hàng ngang và cột dọc của bảng tuần hoàn.\nBước 2: Theo quy ước, các hàng ngang gọi là chu kì (có 7 chu kì), còn các cột dọc gọi là nhóm.\nBước 3: Chọn hàng là chu kì, cột là nhóm."
   },
   {
     "id": "SCI7_04_05",
@@ -663,7 +663,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Vì sao chúng có tính chất giống nhau?",
-    "explanation": "Các nguyên tố cùng nhóm có số electron ở lớp ngoài cùng giống nhau, nên có tính chất hoá học tương tự nhau."
+    "explanation": "Bước 1: Liên hệ vị trí nhóm trong bảng tuần hoàn với cấu tạo lớp vỏ electron.\nBước 2: Các nguyên tố cùng nhóm (nhóm A) có cùng số electron ở lớp ngoài cùng, dẫn đến tính chất hoá học tương tự nhau.\nBước 3: Chọn đáp án có số electron ở lớp ngoài cùng giống nhau nên tính chất hoá học tương tự nhau."
   },
   {
     "id": "SCI7_04_06",
@@ -682,7 +682,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Xét số lớp electron.",
-    "explanation": "Các nguyên tố trong cùng một chu kì có cùng số lớp electron."
+    "explanation": "Bước 1: Liên hệ vị trí chu kì trong bảng tuần hoàn với cấu tạo lớp vỏ electron.\nBước 2: Số thứ tự của chu kì đúng bằng số lớp electron trong nguyên tử của các nguyên tố thuộc chu kì đó.\nBước 3: Chọn có cùng số lớp electron."
   },
   {
     "id": "SCI7_04_07",
@@ -701,7 +701,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nhóm ở cột cuối cùng bên phải.",
-    "explanation": "Nhóm VIIIA gồm các khí hiếm (He, Ne, Ar, Kr...); lớp electron ngoài cùng đã bền vững nên rất ít tham gia phản ứng hoá học."
+    "explanation": "Bước 1: Xác định vị trí của nhóm khí hiếm ở cột tận cùng bên phải bảng tuần hoàn.\nBước 2: Nhóm VIIIA gồm các khí hiếm (He, Ne, Ar, Kr...) có lớp electron ngoài cùng bền vững nên rất ít tham gia phản ứng hoá học.\nBước 3: Chọn nhóm VIIIA."
   },
   {
     "id": "SCI7_04_08",
@@ -720,7 +720,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Số nhóm gợi số electron lớp ngoài cùng.",
-    "explanation": "Nguyên tố nhóm IA có 1 electron ở lớp ngoài cùng, dễ nhường electron nên là kim loại hoạt động mạnh."
+    "explanation": "Bước 1: Xét vị trí và cấu tạo vỏ electron của các nguyên tố nhóm IA (kim loại kiềm như Li, Na, K).\nBước 2: Thuộc nhóm IA nên chúng có 1 electron ở lớp ngoài cùng, dễ nhường electron để đạt cấu hình bền nên là kim loại hoạt động mạnh.\nBước 3: Chọn có 1 electron ở lớp ngoài cùng, là kim loại hoạt động mạnh."
   },
   {
     "id": "SCI7_04_09",
@@ -739,7 +739,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chu kì cho biết số lớp, nhóm A cho biết electron ngoài cùng.",
-    "explanation": "Chu kì 3 nghĩa là có 3 lớp electron; nhóm IIA nghĩa là có 2 electron ở lớp ngoài cùng. (X là magnesium, Mg.)"
+    "explanation": "Bước 1: Áp dụng quy tắc xác định cấu tạo nguyên tử từ chu kì và nhóm A.\nBước 2: Chu kì 3 cho biết nguyên tử có 3 lớp electron; nhóm IIA cho biết có 2 electron ở lớp ngoài cùng (với Z = 12 là magnesium, Mg).\nBước 3: Chọn 3 lớp electron, 2 electron lớp ngoài cùng."
   },
   {
     "id": "SCI7_04_10",
@@ -758,7 +758,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Tính chất lặp lại theo chu kì.",
-    "explanation": "Khi số proton tăng dần, tính chất của các nguyên tố biến đổi rồi lặp lại một cách có quy luật sau mỗi chu kì - đó là tính tuần hoàn, nên gọi là bảng tuần hoàn."
+    "explanation": "Bước 1: Giải thích ý nghĩa từ “tuần hoàn” trong khoa học tự nhiên (lặp lại có quy luật).\nBước 2: Khi số proton tăng dần, tính chất hoá học và vật lí của các nguyên tố biến đổi rồi lặp lại đều đặn sau mỗi chu kì.\nBước 3: Chọn đáp án tính chất các nguyên tố biến đổi và lặp lại một cách có quy luật theo từng chu kì."
   },
   {
     "id": "SCI7_05_01",
@@ -777,7 +777,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Hạt đại diện cho chất.",
-    "explanation": "Phân tử là hạt đại diện cho chất, gồm một số nguyên tử liên kết với nhau và thể hiện đầy đủ tính chất hoá học của chất."
+    "explanation": "Bước 1: Nhớ lại định nghĩa phân tử trong KHTN 7.\nBước 2: Phân tử là hạt đại diện cho chất, gồm một số nguyên tử liên kết với nhau và thể hiện đầy đủ tính chất hoá học của chất đó.\nBước 3: Chọn định nghĩa tương ứng ở đáp án đúng."
   },
   {
     "id": "SCI7_05_02",
@@ -796,7 +796,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "\"Đơn\" nghĩa là một.",
-    "explanation": "Đơn chất là chất được tạo nên từ một nguyên tố hoá học, ví dụ O₂, H₂, Fe, Cu."
+    "explanation": "Bước 1: Căn cứ vào tiền tố “đơn” (một) để nhận biết khái niệm đơn chất.\nBước 2: Đơn chất là chất được tạo nên từ chỉ một nguyên tố hoá học (ví dụ: O₂, H₂, Fe, Cu).\nBước 3: Chọn một nguyên tố."
   },
   {
     "id": "SCI7_05_03",
@@ -815,7 +815,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "\"Hợp\" nghĩa là kết hợp.",
-    "explanation": "Hợp chất là chất được tạo nên từ hai hoặc nhiều nguyên tố hoá học, ví dụ H₂O, CO₂, NaCl."
+    "explanation": "Bước 1: Căn cứ vào tiền tố “hợp” (kết hợp nhiều loại) để nhận biết khái niệm hợp chất.\nBước 2: Hợp chất là chất được tạo nên từ hai nguyên tố hoá học trở lên (ví dụ: H₂O, CO₂, NaCl, H₂SO₄).\nBước 3: Chọn hai hoặc nhiều nguyên tố."
   },
   {
     "id": "SCI7_05_04",
@@ -834,7 +834,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Chỉ chứa một loại nguyên tố.",
-    "explanation": "O₂ chỉ gồm nguyên tố oxygen nên là đơn chất; H₂O, CO₂, NaCl đều gồm nhiều nguyên tố nên là hợp chất."
+    "explanation": "Bước 1: Đếm số nguyên tố hoá học cấu tạo nên từng chất: NaCl (Na, Cl), H₂O (H, O), CO₂ (C, O), O₂ (chỉ O).\nBước 2: Chỉ có O₂ được tạo nên từ một nguyên tố hoá học nên là đơn chất; các chất còn lại đều là hợp chất.\nBước 3: Chọn O₂."
   },
   {
     "id": "SCI7_05_05",
@@ -853,7 +853,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Chứa nhiều loại nguyên tố.",
-    "explanation": "H₂SO₄ gồm ba nguyên tố H, S, O nên là hợp chất; N₂, Cu, S đều là đơn chất."
+    "explanation": "Bước 1: Phân tích số nguyên tố hoá học trong mỗi chất: N₂ (N), Cu (Cu), S (S), H₂SO₄ (H, S, O).\nBước 2: N₂, Cu và S chỉ gồm 1 nguyên tố (đơn chất); H₂SO₄ gồm 3 nguyên tố khác nhau nên là hợp chất.\nBước 3: Chọn H₂SO₄."
   },
   {
     "id": "SCI7_05_06",
@@ -872,7 +872,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Chỉ số nhỏ cho biết số nguyên tử.",
-    "explanation": "Công thức H₂O cho biết phân tử nước gồm 2 nguyên tử hydrogen liên kết với 1 nguyên tử oxygen."
+    "explanation": "Bước 1: Đọc các chỉ số dưới mỗi kí hiệu nguyên tố trong công thức H₂O.\nBước 2: Chỉ số của H là 2, của O là 1 (không ghi số 1).\nBước 3: Vậy phân tử nước H₂O gồm 2 nguyên tử hydrogen và 1 nguyên tử oxygen."
   },
   {
     "id": "SCI7_05_07",
@@ -891,7 +891,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cộng khối lượng các nguyên tử.",
-    "explanation": "Khối lượng phân tử H₂O = 1 × 2 + 16 = 18 amu."
+    "explanation": "Bước 1: Liệt kê số nguyên tử và khối lượng mỗi loại trong H₂O: 2 nguyên tử H (1 amu) và 1 nguyên tử O (16 amu).\nBước 2: Tính tổng: 1 × 2 + 16 = 2 + 16 = 18 amu.\nBước 3: Chọn 18 amu."
   },
   {
     "id": "SCI7_05_08",
@@ -910,7 +910,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cộng khối lượng carbon và bốn hydrogen.",
-    "explanation": "Khối lượng phân tử CH₄ = 12 + 1 × 4 = 16 amu."
+    "explanation": "Bước 1: Liệt kê thành phần phân tử methane CH₄: 1 nguyên tử C (12 amu) và 4 nguyên tử H (1 amu).\nBước 2: Tính khối lượng phân tử: 12 + 1 × 4 = 12 + 4 = 16 amu.\nBước 3: Chọn 16 amu."
   },
   {
     "id": "SCI7_05_09",
@@ -929,7 +929,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đếm 2 H, 1 S, 4 O rồi tính khối lượng.",
-    "explanation": "Số nguyên tử = 2 + 1 + 4 = 7. Khối lượng phân tử = 1 × 2 + 32 + 16 × 4 = 2 + 32 + 64 = 98 amu."
+    "explanation": "Bước 1: Đếm tổng số nguyên tử trong H₂SO₄: 2 (H) + 1 (S) + 4 (O) = 7 nguyên tử.\nBước 2: Tính khối lượng phân tử: 1 × 2 + 32 + 16 × 4 = 2 + 32 + 64 = 98 amu.\nBước 3: Chọn 7 nguyên tử, 98 amu."
   },
   {
     "id": "SCI7_05_10",
@@ -948,7 +948,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đơn chất hay hợp chất xét theo số nguyên tố.",
-    "explanation": "Đơn chất hay hợp chất được xác định theo số NGUYÊN TỐ tạo nên chất. Phân tử O₂ có hai nguyên tử nhưng cùng thuộc một nguyên tố oxygen nên O₂ là đơn chất."
+    "explanation": "Bước 1: Nhớ tiêu chí phân biệt đơn chất và hợp chất là số NGUYÊN TỐ, không phải số nguyên tử.\nBước 2: Phân tử O₂ tuy có 2 nguyên tử nhưng cả hai đều thuộc cùng một nguyên tố oxygen.\nBước 3: Do đó khí oxygen O₂ vẫn được xếp vào đơn chất."
   },
   {
     "id": "SCI7_06_01",
@@ -967,7 +967,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Liên quan tới khả năng liên kết.",
-    "explanation": "Hoá trị là con số biểu thị khả năng liên kết của nguyên tử nguyên tố này với nguyên tử nguyên tố khác."
+    "explanation": "Bước 1: Nhớ lại khái niệm hoá trị của nguyên tố hoá học.\nBước 2: Hoá trị là con số biểu thị khả năng liên kết của nguyên tử nguyên tố này với nguyên tử nguyên tố khác trong phân tử.\nBước 3: Chọn đáp án khả năng liên kết của nguyên tử nguyên tố đó với nguyên tử nguyên tố khác."
   },
   {
     "id": "SCI7_06_02",
@@ -986,7 +986,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nguyên tố nhẹ nhất.",
-    "explanation": "Hydrogen được chọn làm đơn vị hoá trị, có hoá trị I."
+    "explanation": "Bước 1: Xác định nguyên tố được chọn làm mốc chuẩn để xác định hoá trị.\nBước 2: Trong hoá học phổ thông, người ta quy ước hydrogen (H) luôn có hoá trị I làm đơn vị.\nBước 3: Chọn hydrogen (hoá trị I)."
   },
   {
     "id": "SCI7_06_03",
@@ -1005,7 +1005,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Oxygen liên kết với 2 hydrogen.",
-    "explanation": "Một nguyên tử oxygen liên kết với 2 nguyên tử hydrogen (mỗi H hoá trị I) nên oxygen có hoá trị II."
+    "explanation": "Bước 1: Dựa vào công thức H₂O và quy ước H có hoá trị I.\nBước 2: Áp dụng quy tắc hoá trị: 2 · I = 1 · b ⇒ b = II.\nBước 3: Vậy trong H₂O, oxygen có hoá trị II."
   },
   {
     "id": "SCI7_06_04",
@@ -1024,7 +1024,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Na liên kết với 1 Cl hoá trị I.",
-    "explanation": "Sodium liên kết với 1 nguyên tử chlorine (hoá trị I) nên Na có hoá trị I."
+    "explanation": "Bước 1: Dựa vào công thức NaCl và biết Cl có hoá trị I.\nBước 2: Áp dụng quy tắc hoá trị: 1 · a = 1 · I ⇒ a = I.\nBước 3: Vậy trong NaCl, sodium (Na) có hoá trị I."
   },
   {
     "id": "SCI7_06_05",
@@ -1043,7 +1043,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Tích chỉ số với hoá trị của hai nguyên tố bằng nhau.",
-    "explanation": "Quy tắc hoá trị: trong hợp chất AxBy, ta có x · a = y · b, với a và b là hoá trị của A và B."
+    "explanation": "Bước 1: Xét hợp chất hai nguyên tố dạng AₓBᵧ với hoá trị tương ứng của A là a, của B là b.\nBước 2: Quy tắc hoá trị phát biểu: tích giữa chỉ số và hoá trị của nguyên tố này bằng tích giữa chỉ số và hoá trị của nguyên tố kia.\nBước 3: Viết thành công thức: x · a = y · b."
   },
   {
     "id": "SCI7_06_06",
@@ -1062,7 +1062,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng quy tắc x · III = y · II.",
-    "explanation": "Theo quy tắc hoá trị: x · III = y · II, chọn x = 2, y = 3. Vậy công thức là Al₂O₃."
+    "explanation": "Bước 1: Đặt công thức chung là AlₓOᵧ, biết Al hoá trị III và O hoá trị II.\nBước 2: Theo quy tắc hoá trị: x · III = y · II ⇒ tỉ lệ x : y = 2 : 3 (tối giản).\nBước 3: Chọn x = 2, y = 3, được công thức Al₂O₃."
   },
   {
     "id": "SCI7_06_07",
@@ -1081,7 +1081,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng x · II = y · I.",
-    "explanation": "Theo quy tắc hoá trị: x · II = y · I, chọn x = 1, y = 2. Vậy công thức là CaCl₂."
+    "explanation": "Bước 1: Đặt công thức chung là CaₓClᵧ, biết Ca hoá trị II và Cl hoá trị I.\nBước 2: Theo quy tắc hoá trị: x · II = y · I ⇒ tỉ lệ x : y = 1 : 2 (tối giản).\nBước 3: Chọn x = 1, y = 2, được công thức CaCl₂."
   },
   {
     "id": "SCI7_06_08",
@@ -1100,7 +1100,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng 2 · a = 3 · II.",
-    "explanation": "Theo quy tắc hoá trị: 2 · a = 3 · II = 6, suy ra a = III. Vậy Fe có hoá trị III."
+    "explanation": "Bước 1: Đặt hoá trị của Fe trong Fe₂O₃ là a, biết O có hoá trị II.\nBước 2: Áp dụng quy tắc hoá trị: 2 · a = 3 · II = 6 ⇒ a = 6 : 2 = III.\nBước 3: Vậy iron (Fe) có hoá trị III."
   },
   {
     "id": "SCI7_06_09",
@@ -1119,7 +1119,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Coi nhóm SO₄ như một \"nguyên tố\" hoá trị II.",
-    "explanation": "Theo quy tắc hoá trị: x · III = y · II, chọn x = 2, y = 3. Vậy công thức là Al₂(SO₄)₃."
+    "explanation": "Bước 1: Coi nhóm (SO₄) như một đơn vị hoá trị II; đặt công thức Alₓ(SO₄)ᵧ với Al hoá trị III.\nBước 2: Theo quy tắc hoá trị: x · III = y · II ⇒ chọn cặp số nguyên tối giản x = 2, y = 3.\nBước 3: Công thức hoá học đúng là Al₂(SO₄)₃."
   },
   {
     "id": "SCI7_06_10",
@@ -1138,7 +1138,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Thử các trường hợp và tính khối lượng.",
-    "explanation": "Thử NO₂: 14 + 16 × 2 = 46 amu - đúng. (NO = 30; N₂O = 44; N₂O₃ = 76.) Vậy công thức là NO₂."
+    "explanation": "Bước 1: Tính khối lượng phân tử của từng đáp án với N = 14 amu, O = 16 amu.\nBước 2: NO = 14 + 16 = 30; N₂O = 28 + 16 = 44; NO₂ = 14 + 16 × 2 = 46; N₂O₃ = 28 + 48 = 76 amu.\nBước 3: Đối chiếu đề bài (46 amu), công thức đúng là NO₂."
   },
   {
     "id": "SCI7_07_01",
@@ -1157,7 +1157,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Quãng đường chia thời gian.",
-    "explanation": "Tốc độ v = s : t, trong đó s là quãng đường đi được và t là thời gian đi hết quãng đường đó."
+    "explanation": "Bước 1: Nhớ định nghĩa tốc độ chuyển động là quãng đường vật đi được trong một đơn vị thời gian.\nBước 2: Với s là quãng đường và t là thời gian, ta lấy quãng đường chia cho thời gian.\nBước 3: Công thức đúng là v = s : t."
   },
   {
     "id": "SCI7_07_02",
@@ -1176,7 +1176,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Mét trên giây.",
-    "explanation": "Đơn vị đo tốc độ trong hệ SI là mét trên giây (m/s)."
+    "explanation": "Bước 1: Xét đơn vị chuẩn của quãng đường (m) và thời gian (s) trong hệ SI.\nBước 2: Từ công thức v = s : t, đơn vị tốc độ tương ứng là mét trên giây.\nBước 3: Chọn m/s."
   },
   {
     "id": "SCI7_07_03",
@@ -1195,7 +1195,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Lấy 100 chia 20.",
-    "explanation": "v = s : t = 100 : 20 = 5 m/s."
+    "explanation": "Bước 1: Tóm tắt đề bài: s = 100 m, t = 20 s.\nBước 2: Áp dụng công thức v = s : t = 100 : 20 = 5 m/s.\nBước 3: Tốc độ của xe là 5 m/s."
   },
   {
     "id": "SCI7_07_04",
@@ -1214,7 +1214,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nhanh hay chậm.",
-    "explanation": "Tốc độ cho biết mức độ nhanh hay chậm của chuyển động: tốc độ càng lớn thì vật chuyển động càng nhanh."
+    "explanation": "Bước 1: Phân tích ý nghĩa vật lí của đại lượng tốc độ v = s : t.\nBước 2: Tốc độ càng lớn thì vật đi được quãng đường càng dài trong cùng một khoảng thời gian (chuyển động càng nhanh).\nBước 3: Vậy tốc độ cho biết mức độ nhanh hay chậm của chuyển động."
   },
   {
     "id": "SCI7_07_05",
@@ -1233,7 +1233,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chia cho 3,6.",
-    "explanation": "72 km/h = 72 000 m : 3 600 s = 20 m/s. (Chia cho 3,6 để đổi km/h sang m/s.)"
+    "explanation": "Bước 1: Áp dụng quy tắc đổi đơn vị: 1 km = 1000 m, 1 h = 3600 s nên chia giá trị km/h cho 3,6.\nBước 2: Tính toán: 72 km/h = 72 000 m : 3 600 s = 72 : 3,6 = 20 m/s.\nBước 3: Kết quả là 20 m/s."
   },
   {
     "id": "SCI7_07_06",
@@ -1252,7 +1252,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Nhân với 3,6.",
-    "explanation": "15 m/s = 15 × 3,6 = 54 km/h."
+    "explanation": "Bước 1: Muốn đổi từ m/s sang km/h, ta nhân tốc độ với 3,6.\nBước 2: Tính toán: 15 m/s = 15 × 3,6 = 54 km/h.\nBước 3: Kết quả là 54 km/h."
   },
   {
     "id": "SCI7_07_07",
@@ -1271,7 +1271,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đổi 30 phút thành 0,5 giờ.",
-    "explanation": "30 phút = 0,5 giờ. v = 3 : 0,5 = 6 km/h."
+    "explanation": "Bước 1: Đổi thời gian về đơn vị giờ để cùng hệ với km/h: 30 phút = 30 : 60 = 0,5 giờ.\nBước 2: Áp dụng v = s : t = 3 : 0,5 = 6 km/h.\nBước 3: Chọn 6 km/h."
   },
   {
     "id": "SCI7_07_08",
@@ -1290,7 +1290,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Tính tốc độ từng xe.",
-    "explanation": "Xe A: 60 : 1,5 = 40 km/h. Xe B: 90 : 2 = 45 km/h. Vậy xe B nhanh hơn."
+    "explanation": "Bước 1: Tính tốc độ của từng xe: v(A) = 60 : 1,5 = 40 km/h; v(B) = 90 : 2 = 45 km/h.\nBước 2: So sánh hai giá trị: 45 km/h > 40 km/h.\nBước 3: Kết luận xe B (45 km/h) nhanh hơn xe A (40 km/h)."
   },
   {
     "id": "SCI7_07_09",
@@ -1309,7 +1309,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Tốc độ trung bình = tổng quãng đường : tổng thời gian, không phải trung bình cộng hai tốc độ.",
-    "explanation": "Gọi cả quãng đường là 2s. Thời gian = s/40 + s/60 = (3s + 2s)/120 = 5s/120. Tốc độ trung bình = 2s : (5s/120) = 240/5 = 48 km/h. Lưu ý không lấy trung bình cộng (50 km/h)."
+    "explanation": "Bước 1: Gọi tổng quãng đường là 2s (mỗi nửa dài s). Thời gian đi hai nửa lần lượt là t₁ = s : 40 và t₂ = s : 60.\nBước 2: Tổng thời gian: t = s : 40 + s : 60 = (3s + 2s) : 120 = 5s : 120 = s : 24.\nBước 3: Tốc độ trung bình v(tb) = 2s : (s : 24) = 48 km/h (không phải trung bình cộng 50 km/h)."
   },
   {
     "id": "SCI7_07_10",
@@ -1328,7 +1328,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Tàu phải đi hết chiều dài cầu cộng chiều dài tàu.",
-    "explanation": "Để qua hết cầu, tàu đi được quãng đường = 800 + 200 = 1000 m. Tốc độ = 1000 : 50 = 20 m/s."
+    "explanation": "Bước 1: Để đi qua hết cây cầu, đầu tàu đi hết chiều dài cầu (800 m) rồi thêm chiều dài của chính đoàn tàu (200 m).\nBước 2: Tổng quãng đường tàu đi được: s = 800 + 200 = 1000 m.\nBước 3: Tốc độ của tàu: v = s : t = 1000 : 50 = 20 m/s."
   },
   {
     "id": "SCI7_08_01",
@@ -1347,7 +1347,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Trục ngang là trục thời gian.",
-    "explanation": "Theo quy ước, trục hoành biểu diễn thời gian t, trục tung biểu diễn quãng đường s."
+    "explanation": "Bước 1: Nhớ quy ước vẽ đồ thị quãng đường – thời gian (s–t) trong Vật lí/KHTN 7.\nBước 2: Trục nằm ngang (trục hoành) biểu diễn thời gian t; trục thẳng đứng (trục tung) biểu diễn quãng đường s.\nBước 3: Chọn thời gian."
   },
   {
     "id": "SCI7_08_02",
@@ -1366,7 +1366,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Quãng đường tăng đều theo thời gian.",
-    "explanation": "Khi tốc độ không đổi, quãng đường tăng đều theo thời gian nên đồ thị là một đường thẳng đi lên (xuất phát từ gốc nếu bắt đầu từ mốc 0)."
+    "explanation": "Bước 1: Khi tốc độ v không đổi, quãng đường s = v × t tăng tỉ lệ thuận với thời gian t.\nBước 2: Đồ thị biểu diễn mối quan hệ tỉ lệ thuận luôn là một đường thẳng đi lên.\nBước 3: Chọn đường thẳng đi lên."
   },
   {
     "id": "SCI7_08_03",
@@ -1385,7 +1385,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Quãng đường không tăng nghĩa là gì?",
-    "explanation": "Đoạn nằm ngang nghĩa là quãng đường không thay đổi dù thời gian tăng, tức vật đang đứng yên."
+    "explanation": "Bước 1: Đọc ý nghĩa hình học của đoạn thẳng nằm ngang trên đồ thị s–t.\nBước 2: Dù thời gian t vẫn tiếp tục tăng, giá trị quãng đường s giữ nguyên không đổi.\nBước 3: Điều đó chứng tỏ vật đang đứng yên."
   },
   {
     "id": "SCI7_08_04",
@@ -1404,7 +1404,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Dốc hơn nghĩa là đi được xa hơn trong cùng thời gian.",
-    "explanation": "Đồ thị càng dốc nghĩa là trong cùng khoảng thời gian vật đi được quãng đường càng lớn, tức tốc độ càng lớn."
+    "explanation": "Bước 1: Liên hệ độ dốc của đồ thị s–t với tỉ số v = s : t.\nBước 2: Độ dốc càng lớn nghĩa là trong cùng một khoảng thời gian, vật đi được quãng đường càng dài.\nBước 3: Vậy tốc độ của vật càng lớn."
   },
   {
     "id": "SCI7_08_05",
@@ -1423,7 +1423,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Lấy 20 chia 4.",
-    "explanation": "v = s : t = 20 : 4 = 5 m/s."
+    "explanation": "Bước 1: Đọc số liệu từ đồ thị: s = 20 m, t = 4 s.\nBước 2: Áp dụng công thức v = s : t = 20 : 4 = 5 m/s.\nBước 3: Tốc độ của vật là 5 m/s."
   },
   {
     "id": "SCI7_08_06",
@@ -1442,7 +1442,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Đoạn nằm ngang nghĩa là gì?",
-    "explanation": "Đoạn dốc cho biết vật đang chuyển động; đoạn nằm ngang cho biết quãng đường không đổi, tức vật đã dừng lại."
+    "explanation": "Bước 1: Phân tích ý nghĩa từng đoạn trên đồ thị s–t.\nBước 2: Đoạn 1 dốc cho thấy quãng đường tăng (vật đang chuyển động); đoạn 2 nằm ngang cho thấy quãng đường không đổi (vật dừng lại).\nBước 3: Chọn vật chuyển động một thời gian rồi dừng lại."
   },
   {
     "id": "SCI7_08_07",
@@ -1461,7 +1461,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Dốc hơn thì tốc độ lớn hơn.",
-    "explanation": "Đường của A dốc hơn nghĩa là trong cùng thời gian A đi được quãng đường lớn hơn, nên A chuyển động nhanh hơn B."
+    "explanation": "Bước 1: So sánh độ dốc của hai đường thẳng biểu diễn chuyển động A và B.\nBước 2: Đường của A dốc hơn nên trong cùng khoảng thời gian, quãng đường A đi lớn hơn B.\nBước 3: Kết luận A chuyển động nhanh hơn B."
   },
   {
     "id": "SCI7_08_08",
@@ -1480,7 +1480,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đồ thị cho ta thấy gì mà bảng số không thấy ngay?",
-    "explanation": "Đồ thị trực quan hoá chuyển động: chỉ cần nhìn độ dốc là biết vật nhanh, chậm hay đứng yên ở từng khoảng thời gian."
+    "explanation": "Bước 1: So sánh cách đọc thông tin từ bảng số liệu và từ đồ thị s–t.\nBước 2: Đồ thị trực quan hoá toàn bộ quá trình: độ dốc lớn là nhanh, ít dốc là chậm, nằm ngang là đứng yên.\nBước 3: Chọn đáp án nhìn vào đồ thị có thể biết ngay vật chuyển động nhanh, chậm hay đứng yên ở từng khoảng thời gian."
   },
   {
     "id": "SCI7_08_09",
@@ -1499,7 +1499,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Tổng quãng đường chia tổng thời gian, tính cả lúc đứng yên.",
-    "explanation": "Tổng quãng đường = 10 + 0 + 30 = 40 m. Tổng thời gian = 8 s. Tốc độ trung bình = 40 : 8 = 5 m/s."
+    "explanation": "Bước 1: Tính tổng quãng đường vật đi được qua ba giai đoạn: s = 10 + 0 + 30 = 40 m.\nBước 2: Tổng thời gian chuyển động (tính cả thời gian nghỉ): t = 8 s.\nBước 3: Tốc độ trung bình: v(tb) = 40 : 8 = 5 m/s."
   },
   {
     "id": "SCI7_08_10",
@@ -1518,7 +1518,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Tính tốc độ từng giai đoạn.",
-    "explanation": "Giai đoạn 1: 10 : 2 = 5 m/s. Giai đoạn 2: đứng yên (0 m/s). Giai đoạn 3: 30 : 3 = 10 m/s. Vậy vật nhanh nhất ở giai đoạn từ 5 s đến 8 s."
+    "explanation": "Bước 1: Tính tốc độ của vật trong từng giai đoạn: 0→2 s là 10 : 2 = 5 m/s; 2→5 s là 0 m/s; 5→8 s là 30 : 3 = 10 m/s.\nBước 2: So sánh tốc độ: 10 m/s lớn nhất (đoạn đồ thị dốc nhất).\nBước 3: Chọn từ 5 s đến 8 s (10 m/s)."
   },
   {
     "id": "SCI7_09_01",
@@ -1537,7 +1537,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Từ công thức v = s : t.",
-    "explanation": "Muốn tính tốc độ theo v = s : t, ta cần đo quãng đường s và thời gian t đi hết quãng đường đó."
+    "explanation": "Bước 1: Xuất phát từ công thức tính tốc độ v = s : t.\nBước 2: Muốn xác định v thì cần đo trực tiếp hai đại lượng là quãng đường s và thời gian t.\nBước 3: Chọn quãng đường và thời gian."
   },
   {
     "id": "SCI7_09_02",
@@ -1556,7 +1556,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Cảnh sát giao thông dùng thiết bị này.",
-    "explanation": "Súng bắn tốc độ (dùng sóng radar hoặc laser) được cảnh sát giao thông dùng để đo tốc độ của xe."
+    "explanation": "Bước 1: Phân biệt công dụng các dụng cụ: cân đo khối lượng, ampe kế đo dòng điện, nhiệt kế đo nhiệt độ.\nBước 2: Để đo tốc độ phương tiện lưu thông trên đường, cảnh sát giao thông dùng súng bắn tốc độ (dùng sóng radar hoặc laser).\nBước 3: Chọn súng bắn tốc độ (thiết bị bắn tốc độ)."
   },
   {
     "id": "SCI7_09_03",
@@ -1575,7 +1575,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Đồng hồ có kim chỉ số km/h.",
-    "explanation": "Tốc kế (speedometer) là dụng cụ trên xe chỉ tốc độ tức thời của xe, thường theo đơn vị km/h."
+    "explanation": "Bước 1: Quan sát các đồng hồ gắn trên bảng điều khiển của xe máy và ô tô.\nBước 2: Tốc kế (speedometer) là đồng hồ có kim hoặc số hiển thị trực tiếp tốc độ tức thời của xe theo km/h.\nBước 3: Chọn tốc kế (đồng hồ đo tốc độ)."
   },
   {
     "id": "SCI7_09_04",
@@ -1594,7 +1594,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Liên quan tới khả năng dừng xe kịp.",
-    "explanation": "Tốc độ càng lớn thì quãng đường phanh càng dài, người lái càng khó xử lí kịp tình huống và mức độ thiệt hại khi tai nạn càng nghiêm trọng."
+    "explanation": "Bước 1: Liên hệ tốc độ xe với khả năng xử lí tình huống và quãng đường phanh.\nBước 2: Xe chạy càng nhanh thì quãng đường phanh càng dài, lực va chạm càng mạnh và hậu quả tai nạn càng nghiêm trọng.\nBước 3: Chọn đáp án tốc độ càng lớn thì quãng đường phanh càng dài và mức độ nguy hiểm khi tai nạn càng cao."
   },
   {
     "id": "SCI7_09_05",
@@ -1613,7 +1613,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Bấm tay có nhược điểm gì?",
-    "explanation": "Cổng quang điện tự động ghi thời điểm vật đi qua nên loại bỏ được sai số do phản xạ chậm của tay người bấm đồng hồ."
+    "explanation": "Bước 1: So sánh phép đo bấm tay thủ công và phép đo dùng cổng quang điện nối đồng hồ hiện số.\nBước 2: Cổng quang điện tự động ngắt/mở mạch đếm thời gian khi vật đi qua, loại bỏ sai số do phản xạ chậm của tay người.\nBước 3: Chọn đo thời gian rất chính xác, không phụ thuộc phản xạ tay người bấm."
   },
   {
     "id": "SCI7_09_06",
@@ -1632,7 +1632,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Lấy 0,5 chia 0,05.",
-    "explanation": "v = 0,5 : 0,05 = 10 m/s."
+    "explanation": "Bước 1: Tóm tắt dữ kiện: quãng đường giữa hai cổng s = 0,5 m; thời gian t = 0,05 s.\nBước 2: Tính tốc độ: v = s : t = 0,5 : 0,05 = 10 m/s.\nBước 3: Chọn 10 m/s."
   },
   {
     "id": "SCI7_09_07",
@@ -1651,7 +1651,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Yếu tố nào ảnh hưởng tới việc dừng xe?",
-    "explanation": "Quãng đường phanh phụ thuộc tốc độ xe (chủ yếu), tình trạng mặt đường (ướt, trơn), tình trạng phanh và lốp xe."
+    "explanation": "Bước 1: Phân tích các yếu tố vật lí tác động tới quá trình hãm phanh của xe.\nBước 2: Quãng đường phanh phụ thuộc tốc độ ban đầu, độ nhám/trơn của mặt đường, chất lượng hệ thống phanh và độ mòn của lốp xe.\nBước 3: Chọn đáp án tốc độ xe, tình trạng mặt đường, tình trạng phanh và lốp xe."
   },
   {
     "id": "SCI7_09_08",
@@ -1670,7 +1670,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Ma sát giữa lốp và đường thay đổi thế nào?",
-    "explanation": "Nước làm giảm lực ma sát giữa lốp và mặt đường nên quãng đường phanh dài hơn nhiều; vì thế phải giảm tốc độ và giữ khoảng cách xa hơn."
+    "explanation": "Bước 1: Xét tác động của nước mưa lên ma sát giữa lốp xe và mặt đường.\nBước 2: Mặt đường trơn ướt làm lực ma sát giảm đi rõ rệt, khiến quãng đường phanh kéo dài và dễ trượt bánh.\nBước 3: Vì vậy phải giảm tốc độ và giữ khoảng cách an toàn xa hơn."
   },
   {
     "id": "SCI7_09_09",
@@ -1689,7 +1689,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Đổi 54 km/h sang m/s rồi nhân với 0,8 s.",
-    "explanation": "54 km/h = 15 m/s. Quãng đường trong thời gian phản ứng = 15 × 0,8 = 12 m. Đây là quãng đường xe đi trước khi phanh bắt đầu có tác dụng."
+    "explanation": "Bước 1: Đổi tốc độ sang m/s để đồng nhất với thời gian (s): 54 km/h = 54 : 3,6 = 15 m/s.\nBước 2: Trong 0,8 s phản ứng, xe đi thêm quãng đường: s = v × t = 15 × 0,8 = 12 m.\nBước 3: Chọn 12 m."
   },
   {
     "id": "SCI7_09_10",
@@ -1708,7 +1708,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Xét mật độ người và tình huống bất ngờ.",
-    "explanation": "Trong khu dân cư có nhiều người đi bộ, xe đạp và tình huống bất ngờ (trẻ em chạy ra đường); tốc độ thấp giúp người lái kịp phản ứng, quãng đường phanh ngắn và giảm thiệt hại nếu xảy ra va chạm."
+    "explanation": "Bước 1: So sánh đặc điểm giao thông trong khu dân cư và trên đường cao tốc.\nBước 2: Khu dân cư có nhiều người đi bộ, xe thô sơ và tình huống bất ngờ nên tốc độ thấp giúp kịp phản ứng, rút ngắn quãng đường phanh.\nBước 3: Chọn đáp án đảm bảo an toàn và giảm thiệt hại khi có tình huống bất ngờ."
   },
   {
     "id": "SCI7_10_01",
@@ -1727,7 +1727,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Vật nào tạo ra âm?",
-    "explanation": "Nguồn âm là vật phát ra âm thanh; mọi nguồn âm đều dao động."
+    "explanation": "Bước 1: Nhớ lại định nghĩa nguồn âm trong KHTN 7.\nBước 2: Nguồn âm là mọi vật trực tiếp phát ra âm thanh (ví dụ: dây đàn rung, mặt trống gõ, thanh quản).\nBước 3: Chọn vật phát ra âm thanh."
   },
   {
     "id": "SCI7_10_02",
@@ -1746,7 +1746,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Sờ vào loa đang phát nhạc sẽ cảm thấy gì?",
-    "explanation": "Đặc điểm chung của mọi nguồn âm là chúng đều dao động."
+    "explanation": "Bước 1: Quan sát các nguồn âm quen thuộc (màng loa rung, thước thép bật, dây đàn gảy).\nBước 2: Mọi nguồn âm khi phát ra âm thanh đều có một đặc điểm chung là đều dao động.\nBước 3: Chọn đều dao động."
   },
   {
     "id": "SCI7_10_03",
@@ -1765,7 +1765,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Cần môi trường vật chất để truyền.",
-    "explanation": "Âm truyền được trong chất rắn, chất lỏng và chất khí, nhưng KHÔNG truyền được trong chân không."
+    "explanation": "Bước 1: Xác định điều kiện để sóng âm có thể lan truyền.\nBước 2: Âm truyền được qua các môi trường vật chất (rắn, lỏng, khí) và không truyền được qua chân không.\nBước 3: Chọn chất rắn, chất lỏng và chất khí."
   },
   {
     "id": "SCI7_10_04",
@@ -1784,7 +1784,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Số lần dao động mỗi giây.",
-    "explanation": "Tần số là số dao động thực hiện được trong 1 giây, đơn vị là héc (Hz)."
+    "explanation": "Bước 1: Phân biệt các đại lượng đặc trưng của dao động âm.\nBước 2: Tần số dao động được định nghĩa là số dao động mà vật thực hiện được trong 1 giây.\nBước 3: Chọn số dao động thực hiện được trong 1 giây."
   },
   {
     "id": "SCI7_10_05",
@@ -1803,7 +1803,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đơn vị mang tên nhà vật lí người Đức.",
-    "explanation": "Đơn vị đo tần số là héc (Hz); 1 Hz nghĩa là 1 dao động trong 1 giây."
+    "explanation": "Bước 1: Đối chiếu đơn vị các đại lượng vật lí: dB đo độ to, m đo độ dài, s đo thời gian.\nBước 2: Đơn vị chuẩn đo tần số dao động là héc, kí hiệu Hz (1 Hz = 1 dao động/giây).\nBước 3: Chọn héc (Hz)."
   },
   {
     "id": "SCI7_10_06",
@@ -1822,7 +1822,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Lấy số dao động chia thời gian.",
-    "explanation": "Tần số = 600 : 10 = 60 Hz."
+    "explanation": "Bước 1: Áp dụng công thức tần số: f = (số dao động) : (thời gian).\nBước 2: Thay số: f = 600 : 10 = 60 Hz.\nBước 3: Tần số dao động là 60 Hz."
   },
   {
     "id": "SCI7_10_07",
@@ -1841,7 +1841,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Khoảng 20 Hz đến 20 kHz.",
-    "explanation": "Tai người bình thường nghe được âm có tần số từ khoảng 20 Hz đến 20 000 Hz."
+    "explanation": "Bước 1: Nhớ giới hạn nghe được của tai người bình thường.\nBước 2: Dưới 20 Hz là hạ âm, trên 20 000 Hz là siêu âm; tai người chỉ nghe được dải ở giữa.\nBước 3: Chọn từ 20 Hz đến 20 000 Hz."
   },
   {
     "id": "SCI7_10_08",
@@ -1860,7 +1860,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Âm truyền bằng cách nào?",
-    "explanation": "Âm truyền đi nhờ dao động lan truyền qua các hạt của môi trường; chân không không có hạt vật chất nên âm không truyền được."
+    "explanation": "Bước 1: Hiểu cơ chế lan truyền sóng âm là sự truyền dao động giữa các hạt vật chất kế tiếp nhau.\nBước 2: Chân không hoàn toàn không chứa các hạt vật chất (khí, lỏng, rắn) nên không có môi trường truyền dao động.\nBước 3: Do đó âm không truyền được trong chân không."
   },
   {
     "id": "SCI7_10_09",
@@ -1879,7 +1879,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhân tốc độ âm với thời gian.",
-    "explanation": "Ánh sáng truyền gần như tức thời, còn âm mất 3 s. Khoảng cách ≈ 340 × 3 = 1020 m."
+    "explanation": "Bước 1: Do tốc độ ánh sáng rất lớn nên ta thấy tia chớp gần như tức thời; tiếng sấm mất 3 s để truyền tới tai.\nBước 2: Khoảng cách s ≈ v × t = 340 × 3 = 1020 m.\nBước 3: Chọn khoảng 1020 m."
   },
   {
     "id": "SCI7_10_10",
@@ -1898,7 +1898,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Xét khoảng cách và liên kết giữa các hạt.",
-    "explanation": "Trong chất rắn, các hạt ở gần nhau và liên kết chặt chẽ nên dao động được truyền từ hạt này sang hạt khác nhanh hơn; vì thế tốc độ truyền âm trong chất rắn lớn hơn trong chất lỏng và chất khí."
+    "explanation": "Bước 1: So sánh cấu trúc sắp xếp hạt trong chất rắn và chất khí.\nBước 2: Các hạt trong chất rắn nằm sát nhau và liên kết chặt hơn hẳn chất khí nên dao động được truyền tiếp nhanh hơn.\nBước 3: Vì thế tốc độ truyền âm trong chất rắn lớn hơn trong chất khí."
   },
   {
     "id": "SCI7_11_01",
@@ -1917,7 +1917,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Liên quan tới số dao động mỗi giây.",
-    "explanation": "Độ cao của âm phụ thuộc vào tần số dao động: tần số càng lớn thì âm càng cao (càng bổng)."
+    "explanation": "Bước 1: Phân biệt hai yếu tố sinh lí cơ bản của âm: độ cao (bổng/trầm) và độ to (mạnh/nhẹ).\nBước 2: Độ cao phụ thuộc tần số dao động: tần số càng lớn âm càng cao, tần số càng nhỏ âm càng thấp.\nBước 3: Chọn tần số dao động."
   },
   {
     "id": "SCI7_11_02",
@@ -1936,7 +1936,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Liên quan tới độ lớn của dao động.",
-    "explanation": "Độ to của âm phụ thuộc vào biên độ dao động: biên độ càng lớn thì âm càng to."
+    "explanation": "Bước 1: Nhớ lại mối liên hệ giữa độ to của âm và dao động của nguồn âm.\nBước 2: Độ to của âm phụ thuộc biên độ dao động: biên độ càng lớn thì âm nghe càng to.\nBước 3: Chọn biên độ dao động."
   },
   {
     "id": "SCI7_11_03",
@@ -1955,7 +1955,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Dao động \"rộng\" bao nhiêu.",
-    "explanation": "Biên độ dao động là độ lệch lớn nhất của vật dao động so với vị trí cân bằng."
+    "explanation": "Bước 1: Quan sát một vật dao động quanh vị trí cân bằng ban đầu.\nBước 2: Độ lệch lớn nhất của vật so với vị trí cân bằng được gọi là biên độ dao động.\nBước 3: Chọn độ lệch lớn nhất của vật so với vị trí cân bằng."
   },
   {
     "id": "SCI7_11_04",
@@ -1974,7 +1974,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Đơn vị thường thấy khi nói về tiếng ồn.",
-    "explanation": "Độ to của âm được đo bằng đơn vị đêxiben (dB)."
+    "explanation": "Bước 1: Rà soát đơn vị: N đo lực, m đo chiều dài, Hz đo tần số.\nBước 2: Độ to của âm (mức cường độ âm) được đo bằng đơn vị đêxiben, kí hiệu dB.\nBước 3: Chọn đêxiben (dB)."
   },
   {
     "id": "SCI7_11_05",
@@ -1993,7 +1993,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Tần số lớn hơn thì âm cao hơn.",
-    "explanation": "Tần số càng lớn thì âm càng cao, nên âm 1000 Hz cao hơn âm 500 Hz."
+    "explanation": "Bước 1: Dùng quy tắc: tần số dao động lớn hơn → âm phát ra cao (bổng) hơn.\nBước 2: So sánh: 1000 Hz > 500 Hz.\nBước 3: Kết luận âm 1000 Hz cao hơn."
   },
   {
     "id": "SCI7_11_06",
@@ -2012,7 +2012,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Gõ mạnh làm thay đổi biên độ hay tần số?",
-    "explanation": "Gõ mạnh hơn làm biên độ dao động tăng nên âm to hơn; tần số dao động của mặt trống gần như không đổi nên độ cao của âm không đổi."
+    "explanation": "Bước 1: Phân tích tác động khi gõ mạnh hơn vào cùng một mặt trống.\nBước 2: Lực gõ mạnh làm mặt trống rung lệch xa hơn (biên độ tăng → âm to hơn), còn tần số riêng của mặt trống gần như không đổi.\nBước 3: Chọn âm to hơn (biên độ tăng) nhưng độ cao gần như không đổi."
   },
   {
     "id": "SCI7_11_07",
@@ -2031,7 +2031,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Dây ngắn dao động nhanh hay chậm hơn?",
-    "explanation": "Dây ngắn dao động với tần số lớn hơn nên phát ra âm cao hơn (bổng hơn)."
+    "explanation": "Bước 1: Liên hệ chiều dài dây đàn với tần số dao động của nó.\nBước 2: Khi bấm dây ngắn lại, phần dây dao động ngắn hơn nên rung nhanh hơn (tần số lớn hơn).\nBước 3: Do đó âm phát ra cao hơn."
   },
   {
     "id": "SCI7_11_08",
@@ -2050,7 +2050,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Mức âm gây đau tai.",
-    "explanation": "Ngưỡng đau của tai người vào khoảng 130 dB; âm trên mức này có thể gây đau và tổn thương tai."
+    "explanation": "Bước 1: Nhớ thang độ to của âm (dB): nói chuyện bình thường ~50 dB, xe cộ ồn ào ~80–90 dB.\nBước 2: Âm khoảng 130 dB đạt ngưỡng đau, có thể gây tổn thương màng nhĩ.\nBước 3: Chọn khoảng 130 dB."
   },
   {
     "id": "SCI7_11_09",
@@ -2069,7 +2069,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cùng tần số thì cùng độ cao, khác nhau ở đâu?",
-    "explanation": "Cùng tần số 440 Hz nên hai âm có cùng độ cao; âm nghe to hơn là do biên độ dao động lớn hơn."
+    "explanation": "Bước 1: Xét thông tin hai âm có cùng tần số 440 Hz → có cùng độ cao.\nBước 2: Sự khác biệt về độ to được quyết định bởi biên độ dao động.\nBước 3: Vậy âm nghe to hơn có biên độ dao động lớn hơn."
   },
   {
     "id": "SCI7_11_10",
@@ -2088,7 +2088,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "So sánh chiều dài cột không khí dao động trong mỗi ống.",
-    "explanation": "Khi thổi trên miệng ống, cột không khí trong ống dao động. Ống A chứa nhiều nước nên cột không khí ngắn hơn, dao động với tần số lớn hơn nên phát ra âm cao hơn."
+    "explanation": "Bước 1: Khi thổi trên miệng ống nghiệm, vật phát ra âm chính là cột không khí bên trong ống.\nBước 2: Ống A chứa nhiều nước nên cột không khí ngắn hơn ống B, do đó dao động với tần số lớn hơn.\nBước 3: Kết luận ống A phát ra âm cao hơn."
   },
   {
     "id": "SCI7_12_01",
@@ -2107,7 +2107,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Âm \"dội lại\".",
-    "explanation": "Phản xạ âm là hiện tượng âm truyền tới mặt chắn và bị dội trở lại."
+    "explanation": "Bước 1: Hiểu hiện tượng phản xạ tương tự như quả bóng ném vào tường.\nBước 2: Khi sóng âm gặp mặt chắn (tường, vách núi) và bị dội ngược trở lại, hiện tượng đó gọi là phản xạ âm.\nBước 3: Chọn âm truyền tới một mặt chắn và bị dội trở lại."
   },
   {
     "id": "SCI7_12_02",
@@ -2126,7 +2126,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nghe tách rời khỏi âm gốc.",
-    "explanation": "Tiếng vang là âm phản xạ nghe được cách âm trực tiếp ít nhất khoảng 1/15 giây, nhờ đó tai phân biệt được hai âm."
+    "explanation": "Bước 1: Xét điều kiện để tai người phân biệt được âm phản xạ tách rời khỏi âm trực tiếp.\nBước 2: Hai âm phải tới tai cách nhau tối thiểu khoảng 1/15 giây (≈ 0,067 s).\nBước 3: Đó chính là định nghĩa tiếng vang."
   },
   {
     "id": "SCI7_12_03",
@@ -2145,7 +2145,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Bề mặt cứng và nhẵn.",
-    "explanation": "Các vật có bề mặt cứng, nhẵn như tường gạch, tấm kim loại, mặt nước phản xạ âm tốt."
+    "explanation": "Bước 1: Nhớ đặc điểm của vật phản xạ âm tốt: bề mặt cứng và nhẵn.\nBước 2: Miếng xốp, áo bông, rèm nhung đều mềm và xốp nên hấp thụ âm tốt (phản xạ kém).\nBước 3: Chọn mặt tường gạch nhẵn, tấm kim loại, mặt nước."
   },
   {
     "id": "SCI7_12_04",
@@ -2164,7 +2164,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Bề mặt mềm, xốp, gồ ghề.",
-    "explanation": "Các vật mềm, xốp, bề mặt gồ ghề như rèm nhung, xốp, thảm dày hấp thụ âm tốt nên phản xạ âm kém."
+    "explanation": "Bước 1: Nhớ đặc điểm của vật hấp thụ âm tốt: bề mặt mềm, xốp, gồ ghề.\nBước 2: Tường gạch nhẵn, tấm kim loại và mặt kính đều cứng nhẵn (phản xạ âm tốt).\nBước 3: Chọn rèm nhung, miếng xốp, thảm dày."
   },
   {
     "id": "SCI7_12_05",
@@ -2183,7 +2183,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Tiếng vang ảnh hưởng thế nào tới chất lượng âm?",
-    "explanation": "Rèm dày và vật liệu xốp hấp thụ âm, giảm phản xạ và tiếng vang, giúp âm thanh nghe rõ ràng, không bị nhoè."
+    "explanation": "Bước 1: Xét tính chất của rèm dày và vật liệu xốp là hấp thụ âm tốt.\nBước 2: Trong phòng thu âm/rạp hát, nếu tường cứng nhẵn sẽ tạo nhiều phản xạ và tiếng vang làm nhoè âm.\nBước 3: Do đó treo rèm và ốp xốp để hấp thụ âm, giảm phản xạ và tiếng vang giúp âm nghe rõ hơn."
   },
   {
     "id": "SCI7_12_06",
@@ -2202,7 +2202,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cần cả độ to và tính kéo dài.",
-    "explanation": "Ô nhiễm tiếng ồn xảy ra khi tiếng ồn to và kéo dài, gây ảnh hưởng xấu tới sức khoẻ và hoạt động bình thường của con người."
+    "explanation": "Bước 1: Xác định hai yếu tố tạo nên ô nhiễm tiếng ồn.\nBước 2: Tiếng ồn phải vừa đủ to vừa kéo dài mới gây hại tới thính giác, giấc ngủ và sinh hoạt của con người.\nBước 3: Chọn đáp án tiếng ồn to và kéo dài, gây ảnh hưởng xấu tới sức khoẻ và sinh hoạt của con người."
   },
   {
     "id": "SCI7_12_07",
@@ -2221,7 +2221,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Ba hướng: tại nguồn, trên đường truyền, tại người nghe.",
-    "explanation": "Ba nhóm biện pháp: giảm độ to của nguồn âm (cấm bấm còi), ngăn chặn đường truyền âm (tường chắn, trồng cây) và phân tán âm bằng vật liệu hấp thụ."
+    "explanation": "Bước 1: Nhớ ba hướng chính để chống ô nhiễm tiếng ồn: tác động vào nguồn âm, ngăn đường truyền và làm phân tán/hấp thụ âm.\nBước 2: Đối chiếu các phương án: chỉ có đáp án kết hợp đủ cả giảm nguồn, ngăn đường truyền và phân tán âm là đúng.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_12_08",
@@ -2240,7 +2240,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Bề mặt lá gồ ghề có tác dụng gì?",
-    "explanation": "Tán lá và cành cây có bề mặt gồ ghề nên phân tán và hấp thụ một phần âm truyền qua, giúp giảm tiếng ồn đến khu dân cư."
+    "explanation": "Bước 1: Xét đặc điểm bề mặt của cành và tán lá cây (nhiều lớp, gồ ghề).\nBước 2: Khi sóng âm đi qua dải cây xanh, tán lá phân tán âm theo nhiều hướng và hấp thụ bớt năng lượng âm.\nBước 3: Nhờ đó tiếng ồn truyền vào khu dân cư giảm đi."
   },
   {
     "id": "SCI7_12_09",
@@ -2259,7 +2259,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Âm phải đi cả đi và về.",
-    "explanation": "Âm đi từ người tới vách rồi dội lại, tổng quãng đường = 85 × 2 = 170 m. Thời gian = 170 : 340 = 0,5 s."
+    "explanation": "Bước 1: Âm phải đi từ người tới vách núi (85 m) rồi dội lại tai người (85 m), tổng quãng đường s = 85 × 2 = 170 m.\nBước 2: Áp dụng công thức thời gian: t = s : v = 170 : 340 = 0,5 s.\nBước 3: Sau 0,5 s người đó nghe được tiếng vang."
   },
   {
     "id": "SCI7_12_10",
@@ -2278,7 +2278,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Tính quãng đường âm đi trong 1/15 giây.",
-    "explanation": "Trong 1/15 s, âm đi được 340 : 15 ≈ 22,7 m (cả đi và về), nên khoảng cách tới mặt chắn phải lớn hơn khoảng 11,3 m để tai phân biệt được âm phản xạ với âm trực tiếp."
+    "explanation": "Bước 1: Để nghe rõ tiếng vang, thời gian âm đi và về tối thiểu là t = 1/15 s.\nBước 2: Quãng đường cả đi lẫn về: s = 340 × (1/15) ≈ 22,7 m.\nBước 3: Khoảng cách tối thiểu tới mặt chắn bằng một nửa: d ≈ 22,7 : 2 ≈ 11,3 m (lớn hơn khoảng 11 m)."
   },
   {
     "id": "SCI7_13_01",
@@ -2297,7 +2297,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Ánh sáng làm nóng vật, làm pin mặt trời hoạt động.",
-    "explanation": "Ánh sáng mang năng lượng (quang năng); năng lượng này có thể làm nóng vật hoặc chuyển thành điện năng trong pin mặt trời."
+    "explanation": "Bước 1: Quan sát tác dụng của ánh sáng (làm nóng vật, tạo điện trong pin mặt trời, giúp cây quang hợp).\nBước 2: Mọi khả năng sinh công hay biến đổi dạng năng lượng đó đều xuất phát từ năng lượng ánh sáng (quang năng).\nBước 3: Chọn năng lượng ánh sáng (quang năng)."
   },
   {
     "id": "SCI7_13_02",
@@ -2316,7 +2316,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Các tia luôn cách nhau một khoảng như nhau.",
-    "explanation": "Chùm sáng song song gồm các tia sáng không giao nhau trên đường truyền của chúng."
+    "explanation": "Bước 1: Phân biệt 3 dạng chùm sáng cơ bản: song song, hội tụ và phân kì.\nBước 2: Chùm sáng song song gồm các tia luôn giữ khoảng cách đều nhau và không giao nhau trên đường truyền.\nBước 3: Chọn các tia sáng không giao nhau trên đường truyền."
   },
   {
     "id": "SCI7_13_03",
@@ -2335,7 +2335,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Không nhận được ánh sáng nào.",
-    "explanation": "Vùng tối là vùng ở phía sau vật cản, hoàn toàn không nhận được ánh sáng từ nguồn sáng."
+    "explanation": "Bước 1: Xét đường truyền thẳng của ánh sáng khi gặp vật cản không trong suốt.\nBước 2: Phần không gian phía sau vật cản bị chắn hoàn toàn tia sáng từ nguồn gọi là vùng tối.\nBước 3: Chọn vùng ở phía sau vật cản, hoàn toàn không nhận được ánh sáng từ nguồn."
   },
   {
     "id": "SCI7_13_04",
@@ -2354,7 +2354,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhận được một phần ánh sáng.",
-    "explanation": "Vùng nửa tối là vùng chỉ nhận được một phần ánh sáng từ nguồn sáng rộng nên sáng mờ hơn vùng được chiếu sáng đầy đủ."
+    "explanation": "Bước 1: Xét bóng của vật cản khi được chiếu bởi nguồn sáng rộng.\nBước 2: Quanh vùng tối có vùng chỉ bị che mất một phần ánh sáng (nhận được một phần ánh sáng từ nguồn).\nBước 3: Vùng đó gọi là vùng nửa tối."
   },
   {
     "id": "SCI7_13_05",
@@ -2373,7 +2373,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nguồn điểm thì tia sáng đi từ đâu?",
-    "explanation": "Với nguồn sáng điểm, mọi tia đều xuất phát từ một điểm nên phía sau vật cản chỉ có vùng hoàn toàn không nhận được ánh sáng - vùng tối rõ nét, không có vùng nửa tối."
+    "explanation": "Bước 1: Với nguồn sáng điểm (hẹp), mọi tia sáng đều đi ra từ một điểm duy nhất.\nBước 2: Sau vật cản, bất kì điểm nào cũng hoặc nhận tia sáng trực tiếp, hoặc bị chắn hoàn toàn — không có vùng nhận một phần sáng.\nBước 3: Do đó chỉ tạo ra vùng tối rõ nét, không có vùng nửa tối."
   },
   {
     "id": "SCI7_13_06",
@@ -2392,7 +2392,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Vật nào chắn ánh sáng?",
-    "explanation": "Nhật thực xảy ra khi Mặt Trăng nằm giữa Mặt Trời và Trái Đất, che ánh sáng Mặt Trời chiếu tới Trái Đất."
+    "explanation": "Bước 1: Xét vị trí tương đối giữa Mặt Trời, Mặt Trăng và Trái Đất khi xảy ra nhật thực.\nBước 2: Ban ngày, Mặt Trăng di chuyển vào giữa Mặt Trời và Trái Đất nên che khuất ánh sáng Mặt Trời chiếu xuống một vùng trên Trái Đất.\nBước 3: Chọn đáp án Mặt Trăng nằm giữa Mặt Trời và Trái Đất."
   },
   {
     "id": "SCI7_13_07",
@@ -2411,7 +2411,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Mặt Trăng đi vào bóng của ai?",
-    "explanation": "Nguyệt thực xảy ra khi Trái Đất nằm giữa Mặt Trời và Mặt Trăng, khiến Mặt Trăng đi vào vùng tối do Trái Đất tạo ra."
+    "explanation": "Bước 1: Xét vị trí ba thiên thể khi xảy ra nguyệt thực.\nBước 2: Trái Đất nằm giữa Mặt Trời và Mặt Trăng, khiến Mặt Trăng đi vào vùng tối (bóng) do Trái Đất tạo ra.\nBước 3: Chọn đáp án Trái Đất nằm giữa Mặt Trời và Mặt Trăng, Mặt Trăng đi vào vùng tối của Trái Đất."
   },
   {
     "id": "SCI7_13_08",
@@ -2430,7 +2430,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Thiết bị biến quang năng thành dạng khác.",
-    "explanation": "Pin mặt trời biến quang năng thành điện năng; bình nước nóng mặt trời biến quang năng thành nhiệt năng - đều dùng trực tiếp năng lượng ánh sáng."
+    "explanation": "Bước 1: Xét dạng năng lượng đầu vào của từng thiết bị.\nBước 2: Pin mặt trời chuyển quang năng thành điện năng; bình nước nóng mặt trời chuyển quang năng thành nhiệt năng (các thiết bị kia dùng điện lưới hoặc pin hoá học).\nBước 3: Chọn pin mặt trời và bình nước nóng năng lượng mặt trời."
   },
   {
     "id": "SCI7_13_09",
@@ -2449,7 +2449,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Dùng tỉ lệ: chiều cao vùng tối / chiều cao vật = khoảng cách màn / khoảng cách vật.",
-    "explanation": "Theo tỉ lệ đồng dạng: h_tối / 10 = 60 / 20 = 3, suy ra h_tối = 30 cm."
+    "explanation": "Bước 1: Dựa vào tính chất hai tam giác đồng dạng tạo bởi nguồn sáng điểm, vật cản và vùng tối trên màn.\nBước 2: Tỉ lệ: h(tối) : h(vật) = d(màn) : d(vật) ⇒ h(tối) : 10 = 60 : 20 = 3.\nBước 3: Suy ra h(tối) = 10 × 3 = 30 cm."
   },
   {
     "id": "SCI7_13_10",
@@ -2468,7 +2468,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Mặt Trời là nguồn sáng điểm hay nguồn rộng?",
-    "explanation": "Mặt Trời là nguồn sáng rộng nên phía sau vật cản có cả vùng tối (không nhận sáng) và vùng nửa tối (nhận một phần sáng); vùng nửa tối tạo thành viền mờ quanh bóng."
+    "explanation": "Bước 1: Xác định Mặt Trời đối với Trái Đất là một nguồn sáng rộng (có đường kính góc đáng kể).\nBước 2: Sau vật cản (tán cây) xuất hiện cả vùng tối ở giữa và vùng nửa tối bao quanh.\nBước 3: Chính vùng nửa tối làm viền bóng cây trên mặt đất mờ đi, không sắc nét hoàn toàn."
   },
   {
     "id": "SCI7_14_01",
@@ -2487,7 +2487,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Hai góc bằng nhau.",
-    "explanation": "Định luật phản xạ ánh sáng: góc phản xạ bằng góc tới (i' = i)."
+    "explanation": "Bước 1: Nhớ lại hai nội dung của định luật phản xạ ánh sáng.\nBước 2: Tia phản xạ nằm trong mặt phẳng tới và góc phản xạ luôn bằng góc tới (i' = i).\nBước 3: Chọn góc phản xạ bằng góc tới."
   },
   {
     "id": "SCI7_14_02",
@@ -2506,7 +2506,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Đường vuông góc với mặt gương tại điểm tới.",
-    "explanation": "Góc tới là góc giữa tia tới và pháp tuyến (đường vuông góc với mặt gương) tại điểm tới."
+    "explanation": "Bước 1: Xác định các đường quy ước tại điểm tới I trên mặt gương.\nBước 2: Pháp tuyến là đường thẳng vuông góc với mặt gương tại điểm tới I; góc tới i được đo giữa tia tới và pháp tuyến.\nBước 3: Chọn pháp tuyến tại điểm tới."
   },
   {
     "id": "SCI7_14_03",
@@ -2525,7 +2525,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Không hứng được trên màn.",
-    "explanation": "Ảnh tạo bởi gương phẳng là ảnh ảo (không hứng được trên màn), lớn bằng vật và cách gương một khoảng bằng khoảng cách từ vật tới gương."
+    "explanation": "Bước 1: Nhớ tính chất ảnh của vật tạo bởi gương phẳng.\nBước 2: Ảnh không hứng được trên màn (ảnh ảo), có độ lớn bằng vật và đối xứng với vật qua mặt gương.\nBước 3: Chọn ảnh ảo, không hứng được trên màn, lớn bằng vật."
   },
   {
     "id": "SCI7_14_04",
@@ -2544,7 +2544,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Hai khoảng cách bằng nhau.",
-    "explanation": "Khoảng cách từ ảnh tới gương bằng khoảng cách từ vật tới gương."
+    "explanation": "Bước 1: Dựa vào tính chất đối xứng giữa vật và ảnh qua gương phẳng.\nBước 2: Khoảng cách từ ảnh tới gương phẳng luôn bằng khoảng cách từ vật tới gương phẳng.\nBước 3: Chọn bằng nhau."
   },
   {
     "id": "SCI7_14_05",
@@ -2563,7 +2563,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Góc tới tính với pháp tuyến, không tính với mặt gương.",
-    "explanation": "Pháp tuyến vuông góc với mặt gương nên góc tới = 90° − 30° = 60°."
+    "explanation": "Bước 1: Pháp tuyến luôn vuông góc với mặt gương (tạo góc 90° với mặt gương).\nBước 2: Vì tia tới hợp với mặt gương góc 30° nên góc tới i = 90° − 30° = 60°.\nBước 3: Chọn 60°."
   },
   {
     "id": "SCI7_14_06",
@@ -2582,7 +2582,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Góc phản xạ bằng góc tới.",
-    "explanation": "Góc tới = 90° − 30° = 60°; theo định luật phản xạ, góc phản xạ cũng bằng 60°."
+    "explanation": "Bước 1: Tính góc tới dựa vào pháp tuyến: i = 90° − 30° = 60°.\nBước 2: Áp dụng định luật phản xạ ánh sáng: i' = i = 60°.\nBước 3: Góc phản xạ bằng 60°."
   },
   {
     "id": "SCI7_14_07",
@@ -2601,7 +2601,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Góc tới bằng 0 thì góc phản xạ bằng bao nhiêu?",
-    "explanation": "Khi tia tới trùng pháp tuyến, góc tới = 0° nên góc phản xạ cũng = 0°: tia phản xạ dội trở lại theo đúng đường tia tới."
+    "explanation": "Bước 1: Tia tới vuông góc với mặt gương nên trùng với pháp tuyến → góc tới i = 0°.\nBước 2: Theo định luật phản xạ ánh sáng, góc phản xạ i' = i = 0°.\nBước 3: Vì thế tia phản xạ dội ngược lại theo đúng đường tia tới."
   },
   {
     "id": "SCI7_14_08",
@@ -2620,7 +2620,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Bề mặt nhẵn và bề mặt gồ ghề phản xạ khác nhau.",
-    "explanation": "Gương có bề mặt rất nhẵn nên phản xạ đều theo một hướng xác định, tạo được ảnh; tường gồ ghề phản xạ khuếch tán theo mọi hướng nên không tạo ảnh."
+    "explanation": "Bước 1: So sánh độ nhẵn bề mặt giữa gương phẳng và tường.\nBước 2: Gương rất nhẵn nên phản xạ đều theo hướng xác định (tạo ảnh rõ); tường gồ ghề nên phản xạ khuếch tán theo mọi hướng (không tạo ảnh).\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_14_09",
@@ -2639,7 +2639,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Ảnh bằng vật; khoảng cách ảnh - gương bằng khoảng cách vật - gương.",
-    "explanation": "Ảnh qua gương phẳng lớn bằng vật nên cao 1,6 m. Ảnh cách gương 1 m nên khoảng cách từ người tới ảnh = 1 + 1 = 2 m."
+    "explanation": "Bước 1: Ảnh qua gương phẳng lớn bằng vật → ảnh cao 1,6 m.\nBước 2: Người cách gương 1 m nên ảnh cũng cách gương 1 m về phía sau.\nBước 3: Khoảng cách từ người tới ảnh là 1 + 1 = 2 m. Chọn cao 1,6 m, cách người 2 m."
   },
   {
     "id": "SCI7_14_10",
@@ -2658,7 +2658,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Kết quả này không phụ thuộc khoảng cách tới gương.",
-    "explanation": "Theo định luật phản xạ, chiều cao gương tối thiểu bằng một nửa chiều cao người: 1,7 : 2 = 0,85 m, và không phụ thuộc khoảng cách người đứng cách gương."
+    "explanation": "Bước 1: Vẽ tia sáng từ đỉnh đầu và từ chân tới mắt sau khi phản xạ trên gương; dùng đường trung bình tam giác.\nBước 2: Chiều cao gương tối thiểu luôn bằng đúng một nửa chiều cao người (không phụ thuộc khoảng cách tới gương).\nBước 3: Tính: 1,7 : 2 = 0,85 m."
   },
   {
     "id": "SCI7_15_01",
@@ -2677,7 +2677,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Số proton là đặc trưng của nguyên tố.",
-    "explanation": "Nguyên tố hoá học được xác định bởi số proton trong hạt nhân."
+    "explanation": "Bước 1: Nhớ định nghĩa nguyên tố hoá học: tập hợp những nguyên tử có cùng số proton trong hạt nhân.\nBước 2: Số neutron có thể khác nhau (đồng vị) và số lớp electron thay đổi theo chu kì/ion, chỉ số proton là đặc trưng cố định.\nBước 3: Chọn số proton trong hạt nhân."
   },
   {
     "id": "SCI7_15_02",
@@ -2687,16 +2687,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Ôn tập giữa Học kỳ 1: Hoá học và Vật lí đại cương",
     "category": "chemistry",
     "difficulty": "easy",
-    "question": "Chất nào sau đây là hợp chất?",
+    "question": "Kí hiệu hoá học của nguyên tố carbon là gì?",
     "options": [
-      "N₂",
-      "Fe",
-      "NaCl",
-      "O₂"
+      "Ca",
+      "Co",
+      "C",
+      "Cu"
     ],
     "correctIndex": 2,
-    "hint": "Gồm nhiều nguyên tố.",
-    "explanation": "NaCl gồm hai nguyên tố Na và Cl nên là hợp chất; O₂, Fe, N₂ đều là đơn chất."
+    "hint": "Chỉ gồm một chữ cái in hoa duy nhất.",
+    "explanation": "Bước 1: Phân biệt kí hiệu các nguyên tố dễ nhầm bắt đầu bằng chữ C: Ca (calcium), Co (cobalt), Cu (copper).\nBước 2: Nguyên tố carbon có kí hiệu gồm một chữ cái in hoa duy nhất là C.\nBước 3: Chọn C."
   },
   {
     "id": "SCI7_15_03",
@@ -2715,7 +2715,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Quãng đường chia thời gian.",
-    "explanation": "Tốc độ v = s : t."
+    "explanation": "Bước 1: Nhớ định nghĩa tốc độ là quãng đường đi được trong một đơn vị thời gian.\nBước 2: Lấy quãng đường s chia cho thời gian t đi hết quãng đường đó.\nBước 3: Công thức đúng là v = s : t."
   },
   {
     "id": "SCI7_15_04",
@@ -2734,7 +2734,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Hàng ngang và cột dọc có tên khác nhau.",
-    "explanation": "Trong bảng tuần hoàn, hàng ngang gọi là chu kì, cột dọc gọi là nhóm."
+    "explanation": "Bước 1: Nhớ cấu trúc bảng tuần hoàn gồm các hàng ngang và cột dọc.\nBước 2: Theo quy ước, hàng ngang gọi là chu kì (cho biết số lớp electron), còn cột dọc gọi là nhóm.\nBước 3: Chọn chu kì."
   },
   {
     "id": "SCI7_15_05",
@@ -2753,7 +2753,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cộng số proton và số neutron.",
-    "explanation": "Khối lượng nguyên tử ≈ 17 + 18 = 35 amu (X là chlorine)."
+    "explanation": "Bước 1: Do khối lượng electron rất nhỏ, khối lượng nguyên tử xấp xỉ tổng số proton và neutron (amu).\nBước 2: Tính toán: 17 + 18 = 35 amu (đây là nguyên tố chlorine, Cl).\nBước 3: Chọn 35 amu."
   },
   {
     "id": "SCI7_15_06",
@@ -2772,7 +2772,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Áp dụng quy tắc x · II = y · I.",
-    "explanation": "Theo quy tắc hoá trị: x · II = y · I, chọn x = 1, y = 2. Công thức là MgCl₂."
+    "explanation": "Bước 1: Đặt công thức chung là MgₓClᵧ với Mg hoá trị II và Cl hoá trị I.\nBước 2: Áp dụng quy tắc hoá trị: x · II = y · I ⇒ tỉ lệ tối giản x = 1, y = 2.\nBước 3: Công thức hoá học là MgCl₂."
   },
   {
     "id": "SCI7_15_07",
@@ -2791,7 +2791,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Chia cho 3,6.",
-    "explanation": "90 km/h = 90 : 3,6 = 25 m/s."
+    "explanation": "Bước 1: Áp dụng quy tắc đổi km/h sang m/s bằng cách chia cho 3,6.\nBước 2: Tính toán: 90 : 3,6 = 25 m/s (kiểm tra: 90 000 m : 3 600 s = 25 m/s).\nBước 3: Chọn 25 m/s."
   },
   {
     "id": "SCI7_15_08",
@@ -2810,7 +2810,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Nhớ nhân đôi cả nhóm OH.",
-    "explanation": "Khối lượng = 40 + (16 + 1) × 2 = 40 + 34 = 74 amu."
+    "explanation": "Bước 1: Xác định khối lượng nhóm (OH): 16 + 1 = 17 amu; trong Ca(OH)₂ có 2 nhóm (OH) và 1 nguyên tử Ca (40 amu).\nBước 2: Tính tổng: 40 + 17 × 2 = 40 + 34 = 74 amu.\nBước 3: Chọn 74 amu."
   },
   {
     "id": "SCI7_15_09",
@@ -2829,7 +2829,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Ở đây hai giai đoạn có THỜI GIAN bằng nhau nên lấy trung bình cộng được.",
-    "explanation": "Quãng đường = 40 × 0,5 + 60 × 0,5 = 20 + 30 = 50 km trong 1 giờ, nên tốc độ trung bình = 50 km/h. (Chỉ khi thời gian hai giai đoạn bằng nhau thì mới trùng với trung bình cộng.)"
+    "explanation": "Bước 1: Đổi 30 phút = 0,5 giờ; tính quãng đường từng chặng: s₁ = 40 × 0,5 = 20 km; s₂ = 60 × 0,5 = 30 km.\nBước 2: Tổng quãng đường s = 20 + 30 = 50 km; tổng thời gian t = 0,5 + 0,5 = 1 giờ.\nBước 3: Tốc độ trung bình v(tb) = 50 : 1 = 50 km/h (bằng trung bình cộng vì hai khoảng thời gian bằng nhau)."
   },
   {
     "id": "SCI7_15_10",
@@ -2848,7 +2848,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chu kì cho biết số lớp; nhóm A cho biết electron ngoài cùng.",
-    "explanation": "Chu kì 2 → 2 lớp electron; nhóm VIA → 6 electron lớp ngoài cùng. Nguyên tố có 2 lớp và 6 electron ngoài cùng là oxygen (Z = 8)."
+    "explanation": "Bước 1: Đọc vị trí chu kì 2 ⇒ nguyên tử có 2 lớp electron; nhóm VIA ⇒ có 6 electron ở lớp ngoài cùng.\nBước 2: Lớp trong cùng chứa tối đa 2 electron, thêm 6 electron lớp ngoài ⇒ tổng 8 electron (Z = 8).\nBước 3: Nguyên tố có Z = 8 là oxygen (O). Chọn 2 lớp, 6 electron ngoài cùng, là oxygen."
   },
   {
     "id": "SCI7_16_01",
@@ -2867,7 +2867,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nằm trong hạt nhân.",
-    "explanation": "Proton mang điện tích dương, nằm trong hạt nhân nguyên tử."
+    "explanation": "Bước 1: Xét điện tích ba hạt cơ bản của nguyên tử: proton (+1), neutron (0), electron (−1).\nBước 2: Hạt nằm trong hạt nhân và mang điện tích dương chính là proton.\nBước 3: Chọn proton."
   },
   {
     "id": "SCI7_16_02",
@@ -2877,16 +2877,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 1 KHTN 7 (Đề số 1)",
     "category": "physics",
     "difficulty": "easy",
-    "question": "Đơn vị đo tần số là gì?",
+    "question": "Trên xe máy hoặc ô tô, tốc kế cho biết đại lượng nào?",
     "options": [
-      "Mét trên giây (m/s)",
-      "Héc (Hz)",
-      "Đêxiben (dB)",
-      "Niutơn (N)"
+      "Khối lượng toàn bộ của xe",
+      "Thời gian xe đã chạy",
+      "Khoảng cách đến nơi đến",
+      "Tốc độ tức thời của xe"
     ],
-    "correctIndex": 1,
-    "hint": "Số dao động mỗi giây.",
-    "explanation": "Đơn vị đo tần số là héc (Hz)."
+    "correctIndex": 3,
+    "hint": "Đồng hồ có đơn vị km/h ngay trước tay lái.",
+    "explanation": "Bước 1: Phân biệt các đồng hồ trên xe máy/ô tô: đồng hồ xăng, đồng hồ đo quãng đường (công-tơ-mét) và tốc kế.\nBước 2: Tốc kế (kim hoặc màn hình số km/h) cho biết tốc độ tức thời của xe ngay tại thời điểm quan sát.\nBước 3: Chọn tốc độ tức thời của xe."
   },
   {
     "id": "SCI7_16_03",
@@ -2905,7 +2905,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Độ lớn của dao động.",
-    "explanation": "Độ to của âm phụ thuộc vào biên độ dao động."
+    "explanation": "Bước 1: Phân biệt độ cao (phụ thuộc tần số) và độ to của âm.\nBước 2: Độ to của âm phụ thuộc biên độ dao động của nguồn âm: biên độ càng lớn âm càng to.\nBước 3: Chọn biên độ dao động."
   },
   {
     "id": "SCI7_16_04",
@@ -2924,7 +2924,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Không hứng được trên màn.",
-    "explanation": "Ảnh qua gương phẳng là ảnh ảo, lớn bằng vật, không hứng được trên màn."
+    "explanation": "Bước 1: Nhớ tính chất ảnh tạo bởi gương phẳng.\nBước 2: Ảnh không hứng được trên màn (ảnh ảo) và luôn có kích thước bằng vật.\nBước 3: Chọn ảnh ảo, lớn bằng vật."
   },
   {
     "id": "SCI7_16_05",
@@ -2943,7 +2943,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Lấy 150 chia 2,5.",
-    "explanation": "v = 150 : 2,5 = 60 km/h."
+    "explanation": "Bước 1: Tóm tắt dữ kiện: quãng đường s = 150 km, thời gian t = 2,5 giờ.\nBước 2: Áp dụng công thức v = s : t = 150 : 2,5 = 60 km/h.\nBước 3: Chọn 60 km/h."
   },
   {
     "id": "SCI7_16_06",
@@ -2962,7 +2962,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng 1 · a = 2 · II.",
-    "explanation": "Theo quy tắc hoá trị: 1 · a = 2 · II = 4, suy ra a = IV. Vậy S có hoá trị IV."
+    "explanation": "Bước 1: Đặt hoá trị của sulfur (S) trong SO₂ là a, biết O hoá trị II.\nBước 2: Áp dụng quy tắc hoá trị: 1 · a = 2 · II = 4 ⇒ a = IV.\nBước 3: Chọn IV."
   },
   {
     "id": "SCI7_16_07",
@@ -2981,7 +2981,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Lấy số dao động chia thời gian.",
-    "explanation": "Tần số = 1200 : 4 = 300 Hz."
+    "explanation": "Bước 1: Áp dụng công thức tần số f = (số dao động) : (thời gian).\nBước 2: Thay số: f = 1200 : 4 = 300 Hz.\nBước 3: Chọn 300 Hz."
   },
   {
     "id": "SCI7_16_08",
@@ -2991,16 +2991,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 1 KHTN 7 (Đề số 1)",
     "category": "physics",
     "difficulty": "medium",
-    "question": "Vì sao âm không truyền được trong chân không?",
+    "question": "Một ô tô đi quãng đường 45 km với tốc độ không đổi 60 km/h thì mất thời gian bao lâu?",
     "options": [
-      "Vì âm bị hấp thụ",
-      "Vì chân không phản xạ hết âm",
-      "Vì chân không quá lạnh",
-      "Vì không có hạt vật chất để truyền dao động"
+      "30 phút",
+      "45 phút",
+      "40 phút",
+      "50 phút"
     ],
-    "correctIndex": 3,
-    "hint": "Âm truyền nhờ gì?",
-    "explanation": "Âm truyền nhờ dao động lan truyền qua các hạt của môi trường; chân không không có hạt vật chất nên âm không truyền được."
+    "correctIndex": 1,
+    "hint": "Dùng t = s : v rồi đổi từ giờ sang phút.",
+    "explanation": "Bước 1: Tóm tắt dữ kiện: quãng đường s = 45 km, tốc độ v = 60 km/h.\nBước 2: Tính thời gian theo giờ: t = s : v = 45 : 60 = 0,75 giờ.\nBước 3: Đổi sang phút: 0,75 × 60 = 45 phút."
   },
   {
     "id": "SCI7_16_09",
@@ -3019,7 +3019,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Tìm số proton trước, rồi tra vị trí.",
-    "explanation": "Số proton = 40 − 20 = 20, đó là calcium (Ca). Ca có 4 lớp electron và 2 electron lớp ngoài cùng nên thuộc chu kì 4, nhóm IIA."
+    "explanation": "Bước 1: Tìm số proton (Z) từ khối lượng nguyên tử và số neutron: Z = 40 − 20 = 20.\nBước 2: Nguyên tố có Z = 20 là calcium (Ca), phân bố electron theo lớp là 2, 8, 8, 2 (4 lớp, 2 electron ngoài cùng).\nBước 3: Vậy Z thuộc chu kì 4, nhóm IIA (là calcium)."
   },
   {
     "id": "SCI7_16_10",
@@ -3038,7 +3038,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Âm đi cả đi và về; so với 1/15 giây.",
-    "explanation": "Quãng đường âm đi = 170 × 2 = 340 m; thời gian = 340 : 340 = 1 s. Vì 1 s lớn hơn 1/15 s ≈ 0,067 s nên tai phân biệt được và nghe rõ tiếng vang."
+    "explanation": "Bước 1: Âm truyền cả đi và về nên tổng quãng đường s = 170 × 2 = 340 m.\nBước 2: Thời gian nghe lại âm phản xạ: t = s : v = 340 : 340 = 1 s.\nBước 3: Vì 1 s > 1/15 s (≈ 0,067 s) nên tai phân biệt được và nghe rõ tiếng vang."
   },
   {
     "id": "SCI7_17_01",
@@ -3057,7 +3057,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Từ đề xuất vấn đề tới viết báo cáo.",
-    "explanation": "Phương pháp tìm hiểu tự nhiên gồm 5 bước."
+    "explanation": "Bước 1: Nhớ quy trình tìm hiểu tự nhiên: đề xuất vấn đề → dự đoán → lập kế hoạch kiểm tra → thực hiện kế hoạch → viết báo cáo, thảo luận.\nBước 2: Đếm tổng cộng gồm 5 bước nối tiếp nhau.\nBước 3: Chọn 5 bước."
   },
   {
     "id": "SCI7_17_02",
@@ -3076,7 +3076,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "\"Đơn\" là một.",
-    "explanation": "Đơn chất được tạo nên từ một nguyên tố hoá học."
+    "explanation": "Bước 1: Nhớ định nghĩa đơn chất trong hoá học KHTN 7.\nBước 2: Đơn chất được tạo nên từ chỉ một nguyên tố hoá học (ví dụ: Fe, O₂, N₂).\nBước 3: Chọn một nguyên tố."
   },
   {
     "id": "SCI7_17_03",
@@ -3095,7 +3095,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Quãng đường không đổi.",
-    "explanation": "Đoạn nằm ngang nghĩa là quãng đường không thay đổi, tức vật đang đứng yên."
+    "explanation": "Bước 1: Đọc giá trị trên trục tung (quãng đường s) tương ứng đoạn đồ thị nằm ngang.\nBước 2: Thời gian vẫn tăng nhưng quãng đường s giữ nguyên không đổi.\nBước 3: Kết luận vật đứng yên."
   },
   {
     "id": "SCI7_17_04",
@@ -3105,16 +3105,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 1 KHTN 7 (Đề số 2)",
     "category": "biology",
     "difficulty": "easy",
-    "question": "Vật nào phản xạ âm tốt?",
+    "question": "Vật liệu nào sau đây hấp thụ âm tốt để dùng làm tấm cách âm trong phòng thu?",
     "options": [
-      "Thảm dày",
-      "Tấm kim loại nhẵn",
-      "Rèm nhung",
-      "Miếng xốp"
+      "Tấm kính phẳng",
+      "Mặt gạch men nhẵn",
+      "Tấm mút xốp dày",
+      "Tấm tôn kim loại"
     ],
-    "correctIndex": 1,
-    "hint": "Bề mặt cứng, nhẵn.",
-    "explanation": "Vật có bề mặt cứng, nhẵn như tấm kim loại phản xạ âm tốt."
+    "correctIndex": 2,
+    "hint": "Chọn vật liệu mềm, xốp, nhiều lỗ khí.",
+    "explanation": "Bước 1: Nhớ đặc điểm của vật liệu hấp thụ âm tốt: bề mặt mềm, xốp, nhiều lỗ nhỏ chứa không khí.\nBước 2: Tấm kính, gạch men nhẵn và tấm tôn kim loại đều cứng nhẵn nên phản xạ âm tốt, gây vang.\nBước 3: Chọn tấm mút xốp dày."
   },
   {
     "id": "SCI7_17_05",
@@ -3133,7 +3133,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Cộng khối lượng carbon và hai oxygen.",
-    "explanation": "Khối lượng CO₂ = 12 + 16 × 2 = 44 amu."
+    "explanation": "Bước 1: Xác định phân tử CO₂ gồm 1 nguyên tử C (12 amu) và 2 nguyên tử O (16 amu).\nBước 2: Tính khối lượng phân tử: 12 + 16 × 2 = 12 + 32 = 44 amu.\nBước 3: Chọn 44 amu."
   },
   {
     "id": "SCI7_17_06",
@@ -3152,7 +3152,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Tính góc tới với pháp tuyến trước.",
-    "explanation": "Góc tới = 90° − 40° = 50°; theo định luật phản xạ, góc phản xạ = 50°."
+    "explanation": "Bước 1: Pháp tuyến vuông góc mặt gương nên góc tới i = 90° − 40° = 50°.\nBước 2: Áp dụng định luật phản xạ ánh sáng: i' = i = 50°.\nBước 3: Chọn 50°."
   },
   {
     "id": "SCI7_17_07",
@@ -3171,7 +3171,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nhân với 3,6.",
-    "explanation": "20 m/s = 20 × 3,6 = 72 km/h."
+    "explanation": "Bước 1: Muốn đổi tốc độ từ m/s sang km/h, ta nhân với 3,6.\nBước 2: Tính toán: 20 × 3,6 = 72 km/h.\nBước 3: Chọn 72 km/h."
   },
   {
     "id": "SCI7_17_08",
@@ -3190,7 +3190,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Vì sao tính chất giống nhau?",
-    "explanation": "Các nguyên tố cùng nhóm có cùng số electron ở lớp ngoài cùng nên có tính chất hoá học tương tự nhau."
+    "explanation": "Bước 1: Xem lại ý nghĩa cột dọc (nhóm A) trong bảng tuần hoàn.\nBước 2: Các nguyên tố trong cùng một nhóm có số electron ở lớp ngoài cùng bằng nhau, nên có tính chất hoá học tương tự nhau.\nBước 3: Chọn cùng số electron ở lớp ngoài cùng nên tính chất hoá học tương tự."
   },
   {
     "id": "SCI7_17_09",
@@ -3209,7 +3209,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Tính khối lượng nhóm SO₄ rồi nhân 3.",
-    "explanation": "Khối lượng SO₄ = 32 + 16 × 4 = 96. Khối lượng phân tử = 56 × 2 + 96 × 3 = 112 + 288 = 400 amu."
+    "explanation": "Bước 1: Tính khối lượng một nhóm (SO₄): 32 + 16 × 4 = 32 + 64 = 96 amu.\nBước 2: Tính tổng khối lượng Fe₂(SO₄)₃ (2 nguyên tử Fe và 3 nhóm SO₄): 56 × 2 + 96 × 3 = 112 + 288 = 400 amu.\nBước 3: Chọn 400 amu."
   },
   {
     "id": "SCI7_17_10",
@@ -3228,7 +3228,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Tổng quãng đường chia tổng thời gian.",
-    "explanation": "Quãng đường = 50 × 2 + 70 × 3 = 100 + 210 = 310 km. Thời gian = 5 giờ. Tốc độ trung bình = 310 : 5 = 62 km/h."
+    "explanation": "Bước 1: Tính tổng quãng đường: s = 50 × 2 + 70 × 3 = 100 + 210 = 310 km.\nBước 2: Tổng thời gian: t = 2 + 3 = 5 giờ.\nBước 3: Tốc độ trung bình: v(tb) = 310 : 5 = 62 km/h."
   },
   {
     "id": "SCI7_18_01",
@@ -3247,7 +3247,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "So sánh số proton và electron.",
-    "explanation": "Nguyên tử trung hoà vì số proton (điện dương) bằng số electron (điện âm)."
+    "explanation": "Bước 1: Xét hai loại hạt mang điện trong nguyên tử là proton (+) và electron (−).\nBước 2: Vì số proton bằng số electron nên tổng điện tích dương và âm cân bằng nhau (tổng bằng 0).\nBước 3: Chọn vì số proton bằng số electron."
   },
   {
     "id": "SCI7_18_02",
@@ -3266,7 +3266,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Khoảng 20 Hz tới 20 kHz.",
-    "explanation": "Tai người bình thường nghe được âm có tần số từ khoảng 20 Hz đến 20 000 Hz."
+    "explanation": "Bước 1: Nhớ dải tần số âm thanh nghe được của tai người bình thường.\nBước 2: Giới hạn dưới là 20 Hz (dưới mức này là hạ âm), giới hạn trên là 20 000 Hz (trên mức này là siêu âm).\nBước 3: Chọn từ 20 Hz đến 20 000 Hz."
   },
   {
     "id": "SCI7_18_03",
@@ -3285,7 +3285,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Không nhận ánh sáng nào.",
-    "explanation": "Vùng tối hoàn toàn không nhận được ánh sáng từ nguồn sáng."
+    "explanation": "Bước 1: Phân biệt vùng tối và vùng nửa tối phía sau vật cản.\nBước 2: Vùng tối không nhận được bất kì tia sáng nào từ nguồn sáng; vùng nửa tối nhận được một phần.\nBước 3: Chọn hoàn toàn không nhận được ánh sáng từ nguồn."
   },
   {
     "id": "SCI7_18_04",
@@ -3304,7 +3304,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Hydrogen là đơn vị hoá trị.",
-    "explanation": "Hydrogen được chọn làm đơn vị hoá trị, có hoá trị I."
+    "explanation": "Bước 1: Nhớ quy ước chọn nguyên tố chuẩn trong quy tắc hoá trị.\nBước 2: Hydrogen được chọn làm đơn vị hoá trị và luôn có hoá trị I.\nBước 3: Chọn I."
   },
   {
     "id": "SCI7_18_05",
@@ -3323,7 +3323,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Chính là số proton.",
-    "explanation": "Số hiệu nguyên tử bằng số proton trong hạt nhân và cũng bằng số electron của nguyên tử trung hoà."
+    "explanation": "Bước 1: Nhớ định nghĩa số hiệu nguyên tử (Z) trong ô nguyên tố bảng tuần hoàn.\nBước 2: Z bằng đúng số proton trong hạt nhân và bằng số electron của nguyên tử trung hoà về điện.\nBước 3: Chọn số proton, đồng thời là số electron của nguyên tử trung hoà."
   },
   {
     "id": "SCI7_18_06",
@@ -3342,7 +3342,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Đổi 1 phút thành 60 giây.",
-    "explanation": "s = v × t = 15 × 60 = 900 m."
+    "explanation": "Bước 1: Đổi thời gian về đơn vị giây để đồng nhất với m/s: 1 phút = 60 s.\nBước 2: Tính quãng đường: s = v × t = 15 × 60 = 900 m.\nBước 3: Chọn 900 m."
   },
   {
     "id": "SCI7_18_07",
@@ -3361,7 +3361,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Áp dụng 2 · a = 5 · II.",
-    "explanation": "Theo quy tắc hoá trị: 2 · a = 5 · II = 10, suy ra a = V. Vậy P có hoá trị V."
+    "explanation": "Bước 1: Đặt hoá trị của phosphorus (P) trong P₂O₅ là a, biết O hoá trị II.\nBước 2: Áp dụng quy tắc hoá trị: 2 · a = 5 · II = 10 ⇒ a = 10 : 2 = V.\nBước 3: Chọn V."
   },
   {
     "id": "SCI7_18_08",
@@ -3371,16 +3371,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề kiểm tra đánh giá cuối Học kỳ 1 KHTN 7",
     "category": "physics",
     "difficulty": "medium",
-    "question": "Biện pháp nào giúp chống ô nhiễm tiếng ồn?",
+    "question": "Một tia sáng chiếu tới gương phẳng hợp với pháp tuyến một góc 35°. Góc hợp bởi tia tới và tia phản xạ bằng bao nhiêu?",
     "options": [
-      "Bỏ hết cây xanh",
-      "Mở loa to hơn",
-      "Dùng tường kính nhẵn",
-      "Trồng cây xanh, xây tường chắn và dùng vật liệu hấp thụ âm"
+      "35°",
+      "55°",
+      "110°",
+      "70°"
     ],
     "correctIndex": 3,
-    "hint": "Ngăn hoặc phân tán âm trên đường truyền.",
-    "explanation": "Trồng cây xanh, xây tường chắn, dùng vật liệu hấp thụ âm đều giúp ngăn hoặc phân tán âm trên đường truyền, giảm tiếng ồn."
+    "hint": "Góc giữa tia tới và tia phản xạ bằng tổng góc tới và góc phản xạ.",
+    "explanation": "Bước 1: Đề bài cho tia tới hợp với pháp tuyến góc 35°, tức góc tới i = 35°.\nBước 2: Theo định luật phản xạ ánh sáng, góc phản xạ i' = i = 35°.\nBước 3: Vì tia tới và tia phản xạ nằm ở hai phía của pháp tuyến nên góc hợp bởi chúng là i + i' = 35° + 35° = 70°."
   },
   {
     "id": "SCI7_18_09",
@@ -3399,7 +3399,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Số lớp cho chu kì, electron ngoài cùng cho nhóm A.",
-    "explanation": "3 lớp electron → chu kì 3; 7 electron lớp ngoài cùng → nhóm VIIA. (M là chlorine, Cl.)"
+    "explanation": "Bước 1: Số lớp electron bằng số thứ tự chu kì → 3 lớp tương ứng chu kì 3.\nBước 2: Số electron ở lớp ngoài cùng bằng số thứ tự nhóm A → 7 electron tương ứng nhóm VIIA (nguyên tố chlorine, Cl).\nBước 3: Chọn chu kì 3, nhóm VIIA."
   },
   {
     "id": "SCI7_18_10",
@@ -3418,7 +3418,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Dùng tỉ lệ đồng dạng.",
-    "explanation": "h_tối / 5 = 45 / 15 = 3, suy ra h_tối = 15 cm."
+    "explanation": "Bước 1: Dùng tỉ lệ hai tam giác đồng dạng giữa vật chắn sáng và vùng tối trên màn.\nBước 2: h(tối) : 5 = 45 : 15 = 3.\nBước 3: Suy ra h(tối) = 5 × 3 = 15 cm."
   },
   {
     "id": "SCI7_19_01",
@@ -3437,7 +3437,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Bắc và Nam.",
-    "explanation": "Mọi nam châm đều có hai cực: cực Bắc (N) và cực Nam (S)."
+    "explanation": "Bước 1: Nhớ cấu tạo từ tính cơ bản của mọi thanh nam châm (dù cắt nhỏ thành nhiều mẩu).\nBước 2: Luôn tồn tại cặp hai cực ngược nhau là cực Bắc (N – North) và cực Nam (S – South).\nBước 3: Chọn hai cực: cực Bắc (N) và cực Nam (S)."
   },
   {
     "id": "SCI7_19_02",
@@ -3456,7 +3456,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Cùng dấu thì đẩy.",
-    "explanation": "Hai cực cùng tên (Bắc - Bắc hoặc Nam - Nam) thì đẩy nhau; hai cực khác tên thì hút nhau."
+    "explanation": "Bước 1: Nhớ quy tắc tương tác từ giữa các cực nam châm.\nBước 2: Hai cực cùng tên (N–N hoặc S–S) đẩy nhau; hai cực khác tên (N–S) hút nhau.\nBước 3: Chọn đẩy nhau."
   },
   {
     "id": "SCI7_19_03",
@@ -3475,7 +3475,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Vật liệu có từ tính.",
-    "explanation": "Nam châm hút được các vật liệu có từ tính như sắt, thép, nickel, cobalt; nhôm, đồng, nhựa không bị hút."
+    "explanation": "Bước 1: Phân biệt vật liệu có từ tính và không có từ tính.\nBước 2: Nhựa, nhôm, đồng không bị nam châm hút; chỉ các vật liệu sắt từ như sắt, thép, nickel, cobalt mới bị hút.\nBước 3: Chọn sắt, thép, nickel, cobalt."
   },
   {
     "id": "SCI7_19_04",
@@ -3494,7 +3494,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nơi có lực từ tác dụng.",
-    "explanation": "Từ trường là không gian xung quanh nam châm hoặc dòng điện, trong đó có khả năng tác dụng lực từ lên kim nam châm đặt trong nó."
+    "explanation": "Bước 1: Xác định khái niệm từ trường trong Vật lí/KHTN 7.\nBước 2: Xung quanh nam châm hoặc dòng điện có một vùng không gian đặc biệt tác dụng được lực từ lên kim nam châm khác đặt trong nó.\nBước 3: Chọn đáp án không gian xung quanh nam châm hoặc dòng điện, có khả năng tác dụng lực từ."
   },
   {
     "id": "SCI7_19_05",
@@ -3513,7 +3513,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Kim sẽ bị lệch hướng.",
-    "explanation": "Kim nam châm (trong la bàn) dùng để phát hiện từ trường: nếu có từ trường, kim sẽ bị lệch và định hướng theo từ trường đó."
+    "explanation": "Bước 1: Xét tác dụng của từ trường lên một vật thử đặc trưng.\nBước 2: Kim nam châm nhỏ (như trong la bàn) quay và định hướng rõ rệt khi đặt vào vùng có từ trường.\nBước 3: Chọn kim nam châm (la bàn)."
   },
   {
     "id": "SCI7_19_06",
@@ -3532,7 +3532,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Do từ trường Trái Đất.",
-    "explanation": "Do tác dụng của từ trường Trái Đất, kim nam châm để tự do luôn định hướng theo phương Bắc - Nam."
+    "explanation": "Bước 1: Trái Đất đóng vai trò như một nam châm khổng lồ có từ trường bao quanh.\nBước 2: Khi đặt tự do (như kim la bàn), kim nam châm luôn chịu tác dụng lực từ và quay dọc theo phương Bắc – Nam địa lí.\nBước 3: Chọn phương Bắc - Nam địa lí."
   },
   {
     "id": "SCI7_19_07",
@@ -3551,7 +3551,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Ra Bắc vào Nam.",
-    "explanation": "Bên ngoài nam châm, đường sức từ đi ra từ cực Bắc và đi vào cực Nam."
+    "explanation": "Bước 1: Nhớ quy ước vẽ chiều đường sức từ của nam châm (quy tắc “ra Bắc, vào Nam”).\nBước 2: Ở phía ngoài thanh nam châm, mũi tên đường sức từ luôn hướng đi ra từ cực Bắc (N) và đi vào cực Nam (S).\nBước 3: Chọn đi ra từ cực Bắc và đi vào cực Nam."
   },
   {
     "id": "SCI7_19_08",
@@ -3570,7 +3570,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nguồn gốc nằm ở nhân Trái Đất.",
-    "explanation": "Từ trường Trái Đất được cho là sinh ra từ chuyển động của các dòng vật chất dẫn điện (sắt, nickel nóng chảy) ở nhân ngoài Trái Đất."
+    "explanation": "Bước 1: Xét cấu trúc bên trong lòng Trái Đất gồm vỏ, manti và nhân (nhân ngoài lỏng giàu sắt, nickel).\nBước 2: Chuyển động đối lưu và tự quay tạo ra các dòng vật chất dẫn điện ở nhân ngoài sinh nên từ trường Trái Đất.\nBước 3: Chọn đáp án dòng vật chất dẫn điện chuyển động ở nhân ngoài."
   },
   {
     "id": "SCI7_19_09",
@@ -3589,7 +3589,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Hai cực khác tên thì hút nhau.",
-    "explanation": "Gần cực Bắc địa lí của Trái Đất có cực từ mang tính chất cực Nam từ; vì hai cực khác tên hút nhau nên cực Bắc của kim la bàn bị hút và chỉ về phía Bắc địa lí."
+    "explanation": "Bước 1: Áp dụng quy tắc tương tác từ: cực Bắc của kim nam châm chỉ bị hút bởi cực Nam từ.\nBước 2: Vì cực Bắc kim la bàn luôn hướng về phía Bắc địa lí nên gần cực Bắc địa lí phải là cực từ mang tính chất cực Nam từ.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_19_10",
@@ -3608,7 +3608,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nghĩ tới \"lá chắn\" quanh Trái Đất.",
-    "explanation": "Từ trường Trái Đất tạo thành lá chắn làm lệch hướng phần lớn các hạt mang điện năng lượng cao từ Mặt Trời (gió mặt trời), bảo vệ khí quyển và sinh vật khỏi bị tổn hại."
+    "explanation": "Bước 1: Xét dòng gió mặt trời chứa nhiều hạt mang điện năng lượng cao lao về phía Trái Đất.\nBước 2: Từ trường Trái Đất tạo lớp từ quyển giống như “lá chắn”, làm lệch hướng phần lớn các hạt này.\nBước 3: Nhờ đó bảo vệ khí quyển và sự sống trên Trái Đất."
   },
   {
     "id": "SCI7_20_01",
@@ -3627,7 +3627,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cần dòng điện và lõi sắt.",
-    "explanation": "Nam châm điện được tạo ra bằng cách cho dòng điện chạy qua ống dây dẫn có lõi sắt non bên trong."
+    "explanation": "Bước 1: Nhớ lại cấu tạo của nam châm điện đơn giản trong phòng thí nghiệm.\nBước 2: Gồm một ống dây dẫn quấn nhiều vòng, bên trong lồng lõi sắt non và được nối với nguồn điện.\nBước 3: Chọn cho dòng điện chạy qua ống dây có lõi sắt non."
   },
   {
     "id": "SCI7_20_02",
@@ -3646,7 +3646,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Sắt non không giữ được từ tính lâu.",
-    "explanation": "Lõi sắt non không giữ được từ tính lâu, nên khi ngắt dòng điện nam châm điện mất gần hết từ tính."
+    "explanation": "Bước 1: Xét đặc tính từ của lõi sắt non (vật liệu từ mềm).\nBước 2: Sắt non nhiễm từ mạnh khi có dòng điện nhưng không giữ được từ tính lâu khi mất dòng điện.\nBước 3: Do đó khi ngắt dòng điện, nam châm điện mất gần hết từ tính."
   },
   {
     "id": "SCI7_20_03",
@@ -3665,7 +3665,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Dòng lớn hơn, nhiều vòng hơn.",
-    "explanation": "Lực từ của nam châm điện tăng khi tăng cường độ dòng điện qua ống dây hoặc tăng số vòng dây."
+    "explanation": "Bước 1: Liệt kê các yếu tố quyết định độ mạnh lực từ của nam châm điện: cường độ dòng điện, số vòng dây và vật liệu lõi.\nBước 2: Bỏ lõi sắt hay giảm dòng/vòng dây đều làm lực từ yếu đi.\nBước 3: Chọn tăng cường độ dòng điện hoặc tăng số vòng dây."
   },
   {
     "id": "SCI7_20_04",
@@ -3684,7 +3684,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Thiết bị cần điều khiển lực từ.",
-    "explanation": "Nam châm điện được dùng trong cần cẩu điện nâng sắt vụn, loa điện, chuông điện, rơ-le điện."
+    "explanation": "Bước 1: Xét các thiết bị cần tạo lực từ điều khiển được bằng điện.\nBước 2: Thước gỗ, bút chì, cốc thuỷ tinh không có tính từ; cần cẩu điện nâng sắt vụn, loa điện và chuông điện đều hoạt động nhờ nam châm điện.\nBước 3: Chọn cần cẩu điện nâng sắt vụn, loa điện, chuông điện."
   },
   {
     "id": "SCI7_20_05",
@@ -3703,7 +3703,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Điều khiển được bằng dòng điện.",
-    "explanation": "Nam châm điện có thể bật/tắt và điều chỉnh độ mạnh của lực từ bằng cách thay đổi dòng điện - điều nam châm vĩnh cửu không làm được."
+    "explanation": "Bước 1: So sánh đặc điểm làm việc của nam châm điện và nam châm vĩnh cửu.\nBước 2: Nam châm vĩnh cửu luôn có từ tính cố định; nam châm điện có thể bật/tắt, đổi cực và thay đổi độ mạnh lực từ qua dòng điện.\nBước 3: Chọn có thể bật/tắt từ tính và điều chỉnh được độ mạnh của lực từ."
   },
   {
     "id": "SCI7_20_06",
@@ -3722,7 +3722,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Làm sao nhả được vật đã hút?",
-    "explanation": "Cần cẩu phải hút vật lên rồi nhả xuống; chỉ nam châm điện cho phép tắt từ tính bằng cách ngắt dòng điện, nên nhả được vật."
+    "explanation": "Bước 1: Xét quy trình làm việc của cần cẩu bãi phế liệu: hút đống sắt vụn lên rồi thả xuống đúng vị trí.\nBước 2: Nếu dùng nam châm vĩnh cửu thì không thể ngắt từ tính để nhả sắt vụn ra được.\nBước 3: Do đó phải dùng nam châm điện để có thể ngắt dòng điện khi cần nhả vật."
   },
   {
     "id": "SCI7_20_07",
@@ -3741,7 +3741,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Màng loa phải dao động mới có âm.",
-    "explanation": "Dòng điện biến đổi chạy qua cuộn dây tương tác với từ trường của nam châm, làm cuộn dây và màng loa dao động theo, tạo ra sóng âm."
+    "explanation": "Bước 1: Hiểu âm thanh được phát ra khi màng loa dao động làm không khí rung theo.\nBước 2: Trong loa điện, dòng điện âm tần biến đổi đi qua cuộn dây đặt trong từ trường nam châm tạo lực từ biến đổi liên tục.\nBước 3: Lực này kéo đẩy cuộn dây gắn màng loa dao động, phát ra âm thanh."
   },
   {
     "id": "SCI7_20_08",
@@ -3760,7 +3760,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cần vật liệu mất từ tính nhanh.",
-    "explanation": "Sắt non nhiễm từ mạnh khi có dòng điện nhưng mất từ tính gần như ngay khi ngắt điện, phù hợp với yêu cầu bật/tắt của nam châm điện; thép giữ từ tính lâu nên không phù hợp."
+    "explanation": "Bước 1: So sánh tính giữ từ của sắt non và thép sau khi ngắt điện.\nBước 2: Thép giữ từ tính lâu (phù hợp làm nam châm vĩnh cửu); sắt non nhiễm từ mạnh nhưng mất từ tính rất nhanh khi ngắt điện.\nBước 3: Chọn đáp án sắt non nhiễm từ mạnh nhưng mất từ tính nhanh khi ngắt điện."
   },
   {
     "id": "SCI7_20_09",
@@ -3779,7 +3779,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Số vòng dây ảnh hưởng thế nào?",
-    "explanation": "Với cùng cường độ dòng điện, số vòng dây càng nhiều thì từ trường trong ống dây càng mạnh, nên nam châm 400 vòng có lực từ mạnh hơn."
+    "explanation": "Bước 1: So sánh hai yếu tố: cường độ dòng điện như nhau, số vòng dây là 200 vòng và 400 vòng.\nBước 2: Với cùng dòng điện, số vòng dây càng nhiều thì từ trường trong ống dây càng mạnh.\nBước 3: Kết luận nam châm 400 vòng có lực từ mạnh hơn."
   },
   {
     "id": "SCI7_20_10",
@@ -3798,7 +3798,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Thông tin trên thẻ được lưu bằng cách nào?",
-    "explanation": "Dải từ trên thẻ lưu thông tin bằng cách từ hoá các hạt từ tính; từ trường mạnh có thể làm thay đổi trạng thái từ hoá đó, khiến thẻ mất hoặc sai dữ liệu."
+    "explanation": "Bước 1: Xác định cách lưu trữ dữ liệu trên dải từ của thẻ ATM/thẻ từ (bằng trạng thái từ hoá của các hạt từ tính siêu nhỏ).\nBước 2: Đặt gần nam châm mạnh có thể làm đảo lộn hoặc xoá bỏ trạng thái từ hoá đó.\nBước 3: Kết quả là thẻ có thể bị mất hoặc sai dữ liệu."
   },
   {
     "id": "SCI7_21_01",
@@ -3817,7 +3817,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Lấy vào, biến đổi, thải ra.",
-    "explanation": "Trao đổi chất là quá trình sinh vật lấy các chất từ môi trường, biến đổi chúng thành chất cần thiết cho cơ thể và thải các chất không cần thiết ra ngoài."
+    "explanation": "Bước 1: Nhớ khái niệm trao đổi chất gắn liền với ba khâu: lấy vào – biến đổi – thải ra.\nBước 2: Sinh vật lấy các chất từ môi trường, biến đổi thành chất cấu tạo cơ thể/tạo năng lượng, rồi thải chất dư thừa ra ngoài.\nBước 3: Chọn đáp án mô tả đầy đủ cả ba khâu này."
   },
   {
     "id": "SCI7_21_02",
@@ -3836,7 +3836,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Năng lượng chỉ chuyển dạng.",
-    "explanation": "Chuyển hoá năng lượng là sự biến đổi năng lượng từ dạng này sang dạng khác trong cơ thể sinh vật, ví dụ hoá năng trong thức ăn thành năng lượng cho hoạt động."
+    "explanation": "Bước 1: Nhớ định luật bảo toàn năng lượng áp dụng cho cơ thể sống: năng lượng không tự sinh ra hay mất đi.\nBước 2: Trong cơ thể, năng lượng chỉ biến đổi từ dạng này sang dạng khác (ví dụ: hoá năng thức ăn → cơ năng, nhiệt năng).\nBước 3: Chọn sự biến đổi năng lượng từ dạng này sang dạng khác trong cơ thể."
   },
   {
     "id": "SCI7_21_03",
@@ -3855,7 +3855,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nhờ quá trình quang hợp.",
-    "explanation": "Thực vật là sinh vật tự dưỡng: nhờ quang hợp, chúng tự tổng hợp chất hữu cơ từ nước và carbon dioxide dưới ánh sáng."
+    "explanation": "Bước 1: Phân biệt sinh vật tự dưỡng (tự tạo chất hữu cơ) và dị dưỡng (lấy sẵn chất hữu cơ).\nBước 2: Thực vật có lục lạp thực hiện quang hợp, tự tổng hợp chất hữu cơ từ CO₂ và nước nhờ ánh sáng.\nBước 3: Chọn thực vật (sinh vật tự dưỡng)."
   },
   {
     "id": "SCI7_21_04",
@@ -3874,7 +3874,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Động vật có tự tổng hợp chất hữu cơ được không?",
-    "explanation": "Động vật là sinh vật dị dưỡng: chúng không tự tổng hợp được chất hữu cơ mà phải lấy từ sinh vật khác qua thức ăn."
+    "explanation": "Bước 1: Xét khả năng tự tổng hợp chất hữu cơ của động vật.\nBước 2: Động vật không có diệp lục để quang hợp, phải lấy chất hữu cơ có sẵn từ thực vật hoặc động vật khác qua thức ăn.\nBước 3: Chọn sinh vật dị dưỡng."
   },
   {
     "id": "SCI7_21_05",
@@ -3893,7 +3893,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Không có hai quá trình này thì sao?",
-    "explanation": "Hai quá trình này cung cấp vật chất và năng lượng cho mọi hoạt động sống: sinh trưởng, phát triển, cảm ứng, sinh sản; nếu ngừng thì sinh vật sẽ chết."
+    "explanation": "Bước 1: Xem xét vai trò nền tảng của trao đổi chất và chuyển hoá năng lượng đối với mọi sinh vật sống.\nBước 2: Hai quá trình này cung cấp vật chất (để xây dựng cơ thể) và năng lượng (cho sinh trưởng, phát triển, cảm ứng, sinh sản).\nBước 3: Chọn đáp án cung cấp vật chất và năng lượng cho mọi hoạt động sống."
   },
   {
     "id": "SCI7_21_06",
@@ -3912,7 +3912,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Qua rễ và qua lá.",
-    "explanation": "Thực vật lấy nước và muối khoáng qua rễ; lấy carbon dioxide (cho quang hợp) và oxygen (cho hô hấp) qua khí khổng ở lá."
+    "explanation": "Bước 1: Xét các cơ quan tiếp nhận chất từ môi trường ở thực vật: rễ và lá.\nBước 2: Rễ hút nước và muối khoáng từ đất; khí khổng ở lá lấy CO₂ (cho quang hợp) và O₂ (cho hô hấp).\nBước 3: Chọn nước, muối khoáng qua rễ và carbon dioxide, oxygen qua khí khổng."
   },
   {
     "id": "SCI7_21_07",
@@ -3931,7 +3931,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cả quang hợp và hô hấp đều có sản phẩm thải.",
-    "explanation": "Thực vật thải oxygen từ quang hợp; thải carbon dioxide từ hô hấp và hơi nước qua quá trình thoát hơi nước."
+    "explanation": "Bước 1: Liệt kê các chất thải/sản phẩm thoát ra ngoài từ ba quá trình sinh lí ở thực vật.\nBước 2: Quang hợp thải oxygen (O₂), hô hấp thải carbon dioxide (CO₂), thoát hơi nước giải phóng hơi nước qua khí khổng.\nBước 3: Chọn đáp án liệt kê đủ cả O₂, CO₂ và hơi nước."
   },
   {
     "id": "SCI7_21_08",
@@ -3950,7 +3950,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Biến đổi chất có kèm biến đổi năng lượng không?",
-    "explanation": "Mọi phản ứng biến đổi chất trong cơ thể đều kèm theo sự hấp thụ hoặc giải phóng năng lượng, nên hai quá trình luôn diễn ra đồng thời và gắn bó chặt chẽ."
+    "explanation": "Bước 1: Phân tích mối quan hệ giữa phản ứng biến đổi chất và năng lượng ở mức độ tế bào.\nBước 2: Mọi quá trình tổng hợp đều cần thu năng lượng, mọi quá trình phân giải đều giải phóng năng lượng.\nBước 3: Do đó trao đổi chất và chuyển hoá năng lượng luôn diễn ra đồng thời và gắn bó chặt chẽ với nhau."
   },
   {
     "id": "SCI7_21_09",
@@ -3969,7 +3969,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Một bên nạp, một bên dùng.",
-    "explanation": "Quang hợp chuyển quang năng thành hoá năng tích luỹ trong chất hữu cơ; hô hấp tế bào phân giải chất hữu cơ để giải phóng năng lượng cho các hoạt động sống. Hai quá trình bổ sung cho nhau."
+    "explanation": "Bước 1: Xét chiều biến đổi năng lượng của quang hợp (tích luỹ) và hô hấp tế bào (giải phóng).\nBước 2: Quang hợp chuyển quang năng thành hoá năng dự trữ trong glucose; hô hấp phân giải glucose để giải phóng năng lượng cho tế bào sử dụng.\nBước 3: Chọn đáp án nêu đúng sự đối lập bổ sung giữa hai quá trình."
   },
   {
     "id": "SCI7_21_10",
@@ -3988,7 +3988,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Vận động mạnh cần gì nhiều hơn?",
-    "explanation": "Vận động mạnh làm cơ cần nhiều năng lượng nên hô hấp tế bào tăng; cơ thể phải tăng nhịp thở để lấy thêm oxygen và tăng nhịp tim để vận chuyển oxygen, thải carbon dioxide nhanh hơn."
+    "explanation": "Bước 1: Khi vận động mạnh, các tế bào cơ tiêu thụ năng lượng nhiều hơn bình thường nên hô hấp tế bào tăng mạnh.\nBước 2: Để đáp ứng, cơ thể cần thêm oxygen (O₂) và thải nhanh lượng carbon dioxide (CO₂) sinh ra.\nBước 3: Vì vậy phổi phải tăng nhịp thở và tim phải tăng nhịp đập để vận chuyển khí nhanh hơn."
   },
   {
     "id": "SCI7_22_01",
@@ -4007,7 +4007,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Tổng hợp chất hữu cơ nhờ ánh sáng.",
-    "explanation": "Quang hợp là quá trình lá cây dùng năng lượng ánh sáng, với chất diệp lục, tổng hợp chất hữu cơ (glucose) từ nước và carbon dioxide, đồng thời thải ra oxygen."
+    "explanation": "Bước 1: Nhớ bản chất quang hợp là quá trình tổng hợp chất hữu cơ nhờ ánh sáng ở lá cây.\nBước 2: Cây dùng năng lượng ánh sáng và diệp lục biến nước + carbon dioxide thành chất hữu cơ (glucose), thải oxygen.\nBước 3: Chọn định nghĩa tương ứng ở đáp án đúng."
   },
   {
     "id": "SCI7_22_02",
@@ -4026,7 +4026,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Bào quan chứa chất diệp lục.",
-    "explanation": "Lục lạp chứa chất diệp lục là bào quan thực hiện quá trình quang hợp."
+    "explanation": "Bước 1: Phân biệt chức năng các bào quan trong tế bào thực vật: ti thể (hô hấp), nhân (chứa vật chất di truyền), không bào (dự trữ).\nBước 2: Lục lạp là bào quan chứa sắc tố diệp lục hấp thụ ánh sáng.\nBước 3: Chọn lục lạp."
   },
   {
     "id": "SCI7_22_03",
@@ -4045,7 +4045,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Chất lấy vào để tổng hợp.",
-    "explanation": "Nguyên liệu của quang hợp là nước, carbon dioxide và năng lượng ánh sáng (cùng chất diệp lục làm chất xúc tác)."
+    "explanation": "Bước 1: Xác định các chất và điều kiện đầu vào của quá trình quang hợp.\nBước 2: Cây cần nước (hút qua rễ), carbon dioxide (lấy qua khí khổng) và năng lượng ánh sáng (cùng diệp lục).\nBước 3: Chọn nước, carbon dioxide và năng lượng ánh sáng."
   },
   {
     "id": "SCI7_22_04",
@@ -4064,7 +4064,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Chất tạo ra sau quang hợp.",
-    "explanation": "Sản phẩm của quang hợp là glucose (chất hữu cơ) và oxygen."
+    "explanation": "Bước 1: Xác định các chất được tạo thành ở vế phải phương trình quang hợp.\nBước 2: Sau phản ứng quang hợp, cây tạo ra chất hữu cơ (glucose) và giải phóng khí oxygen (O₂).\nBước 3: Chọn glucose (chất hữu cơ) và oxygen."
   },
   {
     "id": "SCI7_22_05",
@@ -4083,7 +4083,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nguyên liệu ở bên trái, sản phẩm ở bên phải.",
-    "explanation": "Phương trình tổng quát: Nước + Carbon dioxide → (ánh sáng, chất diệp lục) → Glucose + Oxygen."
+    "explanation": "Bước 1: Đặt nguyên liệu ở bên trái mũi tên, sản phẩm ở bên phải mũi tên, điều kiện trên mũi tên.\nBước 2: Phương trình tổng quát quang hợp là: Nước + Carbon dioxide → (ánh sáng, diệp lục) → Glucose + Oxygen.\nBước 3: Chọn phương trình đúng (tránh nhầm với phương trình ngược lại của hô hấp)."
   },
   {
     "id": "SCI7_22_06",
@@ -4102,7 +4102,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Xét cấu tạo phù hợp chức năng.",
-    "explanation": "Lá có phiến rộng và mỏng để nhận nhiều ánh sáng, chứa nhiều lục lạp và có hệ khí khổng để trao đổi khí, mạch dẫn để vận chuyển nước - cấu tạo phù hợp với chức năng quang hợp."
+    "explanation": "Bước 1: Áp dụng nguyên lí cấu tạo phù hợp với chức năng của lá cây.\nBước 2: Lá có phiến rộng và mỏng (đón nhiều sáng), nhiều lục lạp (chứa diệp lục) và khí khổng (trao đổi CO₂, O₂).\nBước 3: Chọn đáp án mô tả đầy đủ các đặc điểm cấu tạo đó."
   },
   {
     "id": "SCI7_22_07",
@@ -4121,7 +4121,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nó \"thu\" ánh sáng.",
-    "explanation": "Chất diệp lục hấp thụ năng lượng ánh sáng và chuyển năng lượng đó cho quá trình tổng hợp chất hữu cơ."
+    "explanation": "Bước 1: Xác định chức năng sinh học của sắc tố diệp lục trong lục lạp.\nBước 2: Chất diệp lục có khả năng hấp thụ năng lượng ánh sáng mặt trời để cung cấp cho việc tổng hợp chất hữu cơ.\nBước 3: Chọn hấp thụ năng lượng ánh sáng để cung cấp cho quá trình tổng hợp chất hữu cơ."
   },
   {
     "id": "SCI7_22_08",
@@ -4140,7 +4140,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nguồn thức ăn và oxygen của sinh giới.",
-    "explanation": "Quang hợp tạo ra chất hữu cơ - nguồn thức ăn cho hầu hết sinh vật - và oxygen cho hô hấp, đồng thời hấp thụ carbon dioxide giúp điều hoà khí quyển."
+    "explanation": "Bước 1: Đánh giá vai trò của quang hợp không chỉ với cây mà với toàn bộ sinh giới và bầu khí quyển.\nBước 2: Quang hợp tạo thức ăn (chất hữu cơ) và khí oxygen cho hầu hết sinh vật, đồng thời hấp thụ CO₂ giúp điều hoà khí quyển.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_22_09",
@@ -4159,7 +4159,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Làm sao \"thấy\" được oxygen?",
-    "explanation": "Dùng cây thuỷ sinh trong nước để oxygen thải ra tạo thành các bọt khí, dễ quan sát, thu lại và thử bằng que đóm còn tàn đỏ."
+    "explanation": "Bước 1: Xét khó khăn khi muốn chứng minh khí oxygen thoát ra trong không khí (vì khí O₂ không màu, khó thấy).\nBước 2: Khi đặt cây thuỷ sinh (như rong đuôi chó) trong nước, khí oxygen thoát ra tạo thành các bọt khí nổi lên dễ quan sát và thu vào ống nghiệm.\nBước 3: Chọn đáp án vì oxygen thải ra tạo thành bọt khí dễ quan sát và thu được trong nước."
   },
   {
     "id": "SCI7_22_10",
@@ -4178,7 +4178,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Iod nhận biết tinh bột như thế nào?",
-    "explanation": "Iod làm tinh bột chuyển màu xanh tím. Phần lá bị che không có ánh sáng nên không quang hợp, không tạo tinh bột, do đó không chuyển màu - chứng minh quang hợp cần ánh sáng."
+    "explanation": "Bước 1: Nhớ phản ứng màu đặc trưng của dung dịch iod với tinh bột: chuyển sang màu xanh tím.\nBước 2: Phần lá bị che kín giấy đen không nhận được ánh sáng nên không quang hợp và không tạo tinh bột.\nBước 3: Vì thế phần bị che không chuyển màu xanh tím, chứng minh quang hợp cần ánh sáng để tạo tinh bột."
   },
   {
     "id": "SCI7_23_01",
@@ -4197,7 +4197,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhiều yếu tố cùng tác động.",
-    "explanation": "Quang hợp chịu ảnh hưởng của ánh sáng, nước, hàm lượng carbon dioxide và nhiệt độ."
+    "explanation": "Bước 1: Xét cả nguyên liệu, nguồn năng lượng và xúc tác enzyme trong quang hợp.\nBước 2: Do đó quang hợp chịu ảnh hưởng đồng thời của ánh sáng, nước, hàm lượng CO₂ và nhiệt độ.\nBước 3: Chọn đáp án liệt kê đủ bốn yếu tố."
   },
   {
     "id": "SCI7_23_02",
@@ -4216,7 +4216,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nhiều ánh sáng hơn thì sao?",
-    "explanation": "Trong giới hạn nhất định, cường độ ánh sáng tăng thì cường độ quang hợp tăng."
+    "explanation": "Bước 1: Xét vai trò cung cấp năng lượng của ánh sáng cho phản ứng quang hợp.\nBước 2: Trong giới hạn cho phép (chưa tới ngưỡng gây hại), khi cường độ ánh sáng tăng thì cây nhận nhiều năng lượng hơn.\nBước 3: Kết luận cường độ quang hợp tăng lên."
   },
   {
     "id": "SCI7_23_03",
@@ -4235,7 +4235,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Nước là nguyên liệu quang hợp.",
-    "explanation": "Thiếu nước làm giảm nguyên liệu quang hợp, đồng thời khí khổng đóng lại để giữ nước nên carbon dioxide không vào được; quang hợp giảm mạnh."
+    "explanation": "Bước 1: Xét hai tác động khi cây thiếu nước kéo dài: thiếu nguyên liệu và mất cân bằng nước.\nBước 2: Khi đó khí khổng đóng lại để hạn chế thoát hơi nước khiến CO₂ không khuếch tán vào lá được.\nBước 3: Kết luận quang hợp giảm mạnh."
   },
   {
     "id": "SCI7_23_04",
@@ -4254,7 +4254,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhu cầu ánh sáng khác nhau.",
-    "explanation": "Cây ưa sáng (như phi lao, bạch đàn) quang hợp tốt ở cường độ ánh sáng cao; cây ưa bóng (như lá lốt, trầu không) quang hợp tốt ở ánh sáng yếu."
+    "explanation": "Bước 1: Phân biệt đặc điểm sinh thái của nhóm cây ưa sáng (phi lao, bạch đàn) và cây ưa bóng (lá lốt, trầu không).\nBước 2: Cây ưa sáng quang hợp hiệu quả ở ánh sáng mạnh; cây ưa bóng thích nghi quang hợp tốt ở ánh sáng yếu.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_23_05",
@@ -4273,7 +4273,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Enzyme hoạt động tốt ở nhiệt độ thích hợp.",
-    "explanation": "Các phản ứng quang hợp cần enzyme; nhiệt độ quá cao làm biến đổi cấu trúc enzyme, khiến chúng mất hoạt tính nên quang hợp giảm mạnh."
+    "explanation": "Bước 1: Các phản ứng hoá sinh trong quang hợp đều cần enzyme xúc tác.\nBước 2: Khi nhiệt độ quá cao (trên khoảng 40 °C), cấu trúc protein của enzyme bị biến đổi dẫn đến mất hoạt tính.\nBước 3: Vì thế cường độ quang hợp giảm mạnh."
   },
   {
     "id": "SCI7_23_06",
@@ -4292,7 +4292,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Cây trồng quá dày thì sao?",
-    "explanation": "Trồng quá dày làm cây che khuất nhau, thiếu ánh sáng; mật độ hợp lí giúp mỗi cây nhận đủ ánh sáng nên quang hợp hiệu quả hơn."
+    "explanation": "Bước 1: Phân tích hậu quả nếu trồng cây quá dày trong nông nghiệp.\nBước 2: Cây che khuất nhau khiến các lá phía dưới thiếu ánh sáng, làm giảm quang hợp và năng suất.\nBước 3: Trồng mật độ hợp lí giúp mỗi cây nhận đủ ánh sáng nên quang hợp hiệu quả hơn."
   },
   {
     "id": "SCI7_23_07",
@@ -4311,7 +4311,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "CO₂ có vai trò gì trong quang hợp?",
-    "explanation": "Carbon dioxide là nguyên liệu của quang hợp; trong giới hạn nhất định, tăng hàm lượng CO₂ sẽ làm tăng cường độ quang hợp, từ đó tăng năng suất."
+    "explanation": "Bước 1: Xác định vai trò của khí CO₂ là nguyên liệu trực tiếp của quá trình quang hợp.\nBước 2: Trong nhà kính kín, tăng hàm lượng CO₂ (trong giới hạn an toàn) giúp phản ứng quang hợp diễn ra mạnh hơn.\nBước 3: Từ đó cây tích luỹ nhiều chất hữu cơ hơn và tăng năng suất."
   },
   {
     "id": "SCI7_23_08",
@@ -4330,7 +4330,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đây là sự thích nghi với điều kiện chiếu sáng.",
-    "explanation": "Lá ngoài tán nhận nhiều ánh sáng nên dày, nhỏ để giảm mất nước; lá trong tán nhận ít sáng nên phiến rộng, mỏng để tăng diện tích hấp thụ ánh sáng - đó là sự thích nghi."
+    "explanation": "Bước 1: So sánh điều kiện chiếu sáng và mất nước của lá ngoài tán và lá trong tán.\nBước 2: Lá ngoài tán nhận nắng gắt nên dày, nhỏ để giảm mất nước; lá trong tán thiếu sáng nên phiến rộng, mỏng để tăng diện tích đón sáng.\nBước 3: Chọn đáp án thể hiện sự thích nghi này."
   },
   {
     "id": "SCI7_23_09",
@@ -4349,7 +4349,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Khí khổng đóng thì chuyện gì xảy ra?",
-    "explanation": "Buổi trưa nắng gắt, nhiệt độ cao làm cây mất nước nhiều nên khí khổng đóng lại để giữ nước; khi đó carbon dioxide không vào được lá, thiếu nguyên liệu nên quang hợp giảm dù ánh sáng mạnh."
+    "explanation": "Bước 1: Vào buổi trưa nắng gắt, nhiệt độ cao làm cây thoát hơi nước mạnh và có nguy cơ héo.\nBước 2: Để tự bảo vệ, khí khổng khép lại nhằm giữ nước — kéo theo lượng CO₂ đi vào lá giảm mạnh.\nBước 3: Thiếu nguyên liệu CO₂ khiến cường độ quang hợp giảm dù ánh sáng rất mạnh."
   },
   {
     "id": "SCI7_23_10",
@@ -4368,7 +4368,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nước vôi trong đã lấy đi chất gì?",
-    "explanation": "Nước vôi trong hấp thụ CO₂ trong bình, làm cây thiếu nguyên liệu quang hợp nên sinh trưởng kém; điều đó chứng minh CO₂ là nguyên liệu cần thiết cho quang hợp."
+    "explanation": "Bước 1: Xác định tác dụng của nước vôi trong (Ca(OH)₂) trong thí nghiệm: hấp thụ hết khí CO₂ trong bình kín.\nBước 2: Cây đặt trong bình thiếu CO₂ quang hợp kém nên sinh trưởng yếu hơn cây đối chứng.\nBước 3: Điều này chứng minh CO₂ là nguyên liệu cần thiết cho quang hợp."
   },
   {
     "id": "SCI7_24_01",
@@ -4387,7 +4387,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Phân giải để lấy năng lượng.",
-    "explanation": "Hô hấp tế bào là quá trình phân giải chất hữu cơ (glucose), giải phóng năng lượng cung cấp cho các hoạt động sống của tế bào."
+    "explanation": "Bước 1: Phân biệt quang hợp (tổng hợp chất hữu cơ) và hô hấp tế bào (phân giải chất hữu cơ).\nBước 2: Hô hấp tế bào phân giải glucose để giải phóng năng lượng (ATP và nhiệt) cung cấp cho các hoạt động sống.\nBước 3: Chọn đáp án quá trình phân giải chất hữu cơ, giải phóng năng lượng cho hoạt động sống."
   },
   {
     "id": "SCI7_24_02",
@@ -4406,7 +4406,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "\"Nhà máy năng lượng\" của tế bào.",
-    "explanation": "Ti thể là bào quan thực hiện hô hấp tế bào, được gọi là \"nhà máy năng lượng\" của tế bào."
+    "explanation": "Bước 1: Xác định bào quan đảm nhiệm chức năng tạo năng lượng cho tế bào.\nBước 2: Ti thể thực hiện hô hấp tế bào, được ví như “nhà máy năng lượng” của tế bào (còn lục lạp thực hiện quang hợp).\nBước 3: Chọn ti thể."
   },
   {
     "id": "SCI7_24_03",
@@ -4425,7 +4425,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Chất bị phân giải và chất oxy hoá.",
-    "explanation": "Nguyên liệu của hô hấp tế bào là glucose (chất hữu cơ) và oxygen."
+    "explanation": "Bước 1: Xác định các chất đầu vào cần cho phản ứng hô hấp tế bào.\nBước 2: Tế bào dùng chất hữu cơ (glucose) và oxygen (O₂) để phân giải tạo năng lượng.\nBước 3: Chọn glucose và oxygen."
   },
   {
     "id": "SCI7_24_04",
@@ -4444,7 +4444,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Chất thải và năng lượng.",
-    "explanation": "Sản phẩm của hô hấp tế bào là carbon dioxide, nước và năng lượng (một phần dưới dạng nhiệt)."
+    "explanation": "Bước 1: Xác định các chất tạo thành ở vế phải phương trình hô hấp tế bào.\nBước 2: Khi glucose bị phân giải với oxygen, sản phẩm thu được là khí carbon dioxide (CO₂), nước (H₂O) và năng lượng.\nBước 3: Chọn carbon dioxide, nước và năng lượng."
   },
   {
     "id": "SCI7_24_05",
@@ -4463,7 +4463,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Ngược với quang hợp.",
-    "explanation": "Phương trình tổng quát: Glucose + Oxygen → Carbon dioxide + Nước + Năng lượng."
+    "explanation": "Bước 1: Xếp nguyên liệu (glucose, oxygen) ở bên trái và sản phẩm (CO₂, nước, năng lượng) ở bên phải.\nBước 2: Phương trình tổng quát: Glucose + Oxygen → Carbon dioxide + Nước + Năng lượng.\nBước 3: Chọn phương trình đúng (ngược chiều quang hợp)."
   },
   {
     "id": "SCI7_24_06",
@@ -4482,7 +4482,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Hai quá trình ngược chiều nhau.",
-    "explanation": "Quang hợp lấy nước, CO₂ tạo glucose và O₂; hô hấp lấy glucose, O₂ tạo CO₂ và nước. Nguyên liệu của quá trình này chính là sản phẩm của quá trình kia."
+    "explanation": "Bước 1: So sánh hai phương trình: quang hợp (H₂O + CO₂ → Glucose + O₂) và hô hấp (Glucose + O₂ → CO₂ + H₂O).\nBước 2: Dễ thấy chất tham gia của quá trình này chính là chất tạo thành của quá trình kia.\nBước 3: Chọn nguyên liệu của quá trình này là sản phẩm của quá trình kia và ngược lại."
   },
   {
     "id": "SCI7_24_07",
@@ -4501,7 +4501,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Hoạt động sống có ngừng vào ban đêm không?",
-    "explanation": "Mọi tế bào sống luôn cần năng lượng cho các hoạt động sống (vận chuyển chất, tổng hợp chất, phân chia), nên hô hấp tế bào diễn ra liên tục cả ngày và đêm."
+    "explanation": "Bước 1: Xét nhu cầu năng lượng của mọi tế bào sống trong cả ngày lẫn đêm.\nBước 2: Dù ban đêm hay ban ngày, tế bào luôn cần năng lượng để trao đổi chất, tổng hợp chất và phân chia.\nBước 3: Vì thế hô hấp tế bào diễn ra liên tục cả ngày lẫn đêm ở mọi tế bào sống."
   },
   {
     "id": "SCI7_24_08",
@@ -4520,7 +4520,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Hô hấp tiêu hao chất gì?",
-    "explanation": "Hô hấp phân giải chất hữu cơ dự trữ trong nông sản, làm giảm khối lượng và chất lượng; nên khi bảo quản cần giảm cường độ hô hấp (hạ nhiệt độ, giảm oxygen)."
+    "explanation": "Bước 1: Xác định tác động của hô hấp tới lượng chất hữu cơ dự trữ trong hạt, củ, quả sau thu hoạch.\nBước 2: Hô hấp càng mạnh thì chất hữu cơ càng bị tiêu hao nhanh, làm nông sản sụt cân, héo và giảm dinh dưỡng.\nBước 3: Vì vậy khi bảo quản cần tìm cách giảm cường độ hô hấp."
   },
   {
     "id": "SCI7_24_09",
@@ -4539,7 +4539,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nhiệt độ ảnh hưởng tới enzyme thế nào?",
-    "explanation": "Nhiệt độ thấp làm giảm hoạt động của enzyme, do đó cường độ hô hấp giảm và chất hữu cơ trong rau quả ít bị phân giải; nhờ đó rau quả giữ được lâu hơn."
+    "explanation": "Bước 1: Xét ảnh hưởng của nhiệt độ thấp trong tủ lạnh tới các enzyme hô hấp ở rau quả.\nBước 2: Nhiệt độ thấp làm chậm hoạt động của enzyme nên cường độ hô hấp giảm đáng kể.\nBước 3: Chất hữu cơ ít bị phân giải giúp rau quả tươi và giữ được lâu hơn."
   },
   {
     "id": "SCI7_24_10",
@@ -4558,7 +4558,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Ban đêm cây thực hiện quá trình nào?",
-    "explanation": "Ban đêm không có ánh sáng nên cây không quang hợp, nhưng hô hấp vẫn diễn ra: cây lấy oxygen và thải carbon dioxide. Trong phòng kín, điều này làm không khí ngột ngạt, không tốt cho giấc ngủ."
+    "explanation": "Bước 1: Vào ban đêm không có ánh sáng nên cây ngừng quang hợp, nhưng vẫn tiếp tục hô hấp tế bào.\nBước 2: Khi hô hấp, cây lấy khí oxygen (O₂) và thải ra khí carbon dioxide (CO₂).\nBước 3: Để nhiều cây trong phòng ngủ đóng kín làm giảm O₂, tăng CO₂ khiến không khí ngột ngạt, hại sức khoẻ."
   },
   {
     "id": "SCI7_25_01",
@@ -4577,7 +4577,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Lỗ nhỏ trên biểu bì lá.",
-    "explanation": "Trao đổi khí ở thực vật diễn ra chủ yếu qua khí khổng - các lỗ nhỏ trên biểu bì lá, nhiều nhất ở mặt dưới lá."
+    "explanation": "Bước 1: Xét cấu tạo cơ quan đảm nhiệm trao đổi khí ở thực vật trên cạn.\nBước 2: Trao đổi khí (CO₂, O₂) diễn ra chủ yếu qua các lỗ khí nhỏ gọi là khí khổng nằm trên biểu bì lá.\nBước 3: Chọn khí khổng ở lá."
   },
   {
     "id": "SCI7_25_02",
@@ -4596,7 +4596,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Hai tế bào hình hạt đậu.",
-    "explanation": "Khí khổng gồm hai tế bào hình hạt đậu úp vào nhau, tạo thành một lỗ khí có thể đóng hoặc mở."
+    "explanation": "Bước 1: Quan sát cấu tạo hiển vi của một khí khổng trên lá cây.\nBước 2: Mỗi khí khổng gồm hai tế bào hình hạt đậu xếp úp vào nhau, tạo khe hở ở giữa có thể đóng mở linh hoạt.\nBước 3: Chọn hai tế bào hình hạt đậu tạo thành lỗ khí có thể đóng mở."
   },
   {
     "id": "SCI7_25_03",
@@ -4615,7 +4615,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Nơi máu nhận oxygen.",
-    "explanation": "Ở người, phổi là cơ quan trao đổi khí: máu nhận oxygen và thải carbon dioxide tại các phế nang trong phổi."
+    "explanation": "Bước 1: Phân biệt chức năng các cơ quan trong cơ thể người: dạ dày (tiêu hoá), thận (bài tiết), gan (tiêu hoá/chuyển hoá).\nBước 2: Phổi là cơ quan chuyên trách trao đổi khí giữa cơ thể với môi trường ngoài.\nBước 3: Chọn phổi."
   },
   {
     "id": "SCI7_25_04",
@@ -4634,7 +4634,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Túi khí nhỏ có mao mạch bao quanh.",
-    "explanation": "Phế nang (túi khí) là đơn vị trao đổi khí trong phổi; xung quanh phế nang có mạng mao mạch dày đặc."
+    "explanation": "Bước 1: Đi theo đường dẫn khí vào phổi: mũi → khí quản → phế quản → các túi khí nhỏ.\nBước 2: Phế nang (túi khí) được bao quanh bởi mạng mao mạch dày đặc là đơn vị trực tiếp trao đổi khí.\nBước 3: Chọn phế nang (túi khí)."
   },
   {
     "id": "SCI7_25_05",
@@ -4653,7 +4653,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Chất khí tự di chuyển theo chênh lệch nồng độ.",
-    "explanation": "Trao đổi khí diễn ra theo cơ chế khuếch tán: chất khí di chuyển từ nơi có nồng độ cao tới nơi có nồng độ thấp, không cần tiêu tốn năng lượng."
+    "explanation": "Bước 1: Hiểu động lực làm các chất khí O₂ và CO₂ tự đi qua màng phế nang hoặc khí khổng.\nBước 2: Chất khí tự khuếch tán thụ động từ nơi có nồng độ cao sang nơi có nồng độ thấp mà không tốn năng lượng.\nBước 3: Chọn đáp án khuếch tán."
   },
   {
     "id": "SCI7_25_06",
@@ -4672,7 +4672,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Diện tích lớn và khoảng cách khuếch tán ngắn.",
-    "explanation": "Số lượng lớn phế nang tạo diện tích trao đổi khí rất lớn (khoảng 70-80 m² ở người); thành phế nang rất mỏng giúp khí khuếch tán nhanh qua."
+    "explanation": "Bước 1: Liên hệ đặc điểm cấu tạo của phế nang với hiệu quả khuếch tán khí.\nBước 2: Số lượng phế nang khổng lồ làm tăng diện tích bề mặt trao đổi khí (~70–80 m²); thành cực mỏng rút ngắn quãng đường khuếch tán.\nBước 3: Nhờ đó khí O₂ và CO₂ trao đổi rất nhanh chóng."
   },
   {
     "id": "SCI7_25_07",
@@ -4691,7 +4691,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Mặt nào ít bị nắng chiếu hơn?",
-    "explanation": "Mặt dưới lá ít bị ánh nắng chiếu trực tiếp nên nhiệt độ thấp hơn; đặt khí khổng ở đây giúp cây trao đổi khí mà giảm được sự mất nước do bay hơi."
+    "explanation": "Bước 1: So sánh lượng ánh nắng chiếu trực tiếp lên mặt trên và mặt dưới lá cây.\nBước 2: Mặt dưới ít bị nắng chiếu trực tiếp nên nhiệt độ thấp hơn, giảm tốc độ bay hơi nước.\nBước 3: Bố trí nhiều khí khổng ở mặt dưới giúp cây vẫn trao đổi khí mà hạn chế mất nước."
   },
   {
     "id": "SCI7_25_08",
@@ -4710,7 +4710,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cả khí cho quang hợp, hô hấp và hơi nước.",
-    "explanation": "Khi khí khổng mở, carbon dioxide và oxygen được trao đổi giữa lá và không khí, đồng thời hơi nước thoát ra ngoài (thoát hơi nước)."
+    "explanation": "Bước 1: Liệt kê các chất đi qua khí khổng khi lỗ khí mở ra.\nBước 2: Khí CO₂ và O₂ đi vào – ra phục vụ quang hợp và hô hấp; đồng thời hơi nước thoát ra ngoài.\nBước 3: Chọn đáp án carbon dioxide và oxygen đi vào – ra, cùng với hơi nước thoát ra."
   },
   {
     "id": "SCI7_25_09",
@@ -4729,7 +4729,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "So sánh cường độ quang hợp và hô hấp theo thời gian.",
-    "explanation": "Ban ngày có ánh sáng, quang hợp diễn ra mạnh hơn hô hấp nên tổng thể lá hút CO₂ và thải O₂. Ban đêm không quang hợp, chỉ còn hô hấp nên lá hút O₂ và thải CO₂."
+    "explanation": "Bước 1: So sánh cường độ quang hợp và hô hấp của lá ở ban ngày và ban đêm.\nBước 2: Ban ngày quang hợp mạnh hơn hô hấp nên kết quả chung là hút CO₂, thải O₂.\nBước 3: Ban đêm không quang hợp, chỉ còn hô hấp nên lá hút O₂ và thải CO₂."
   },
   {
     "id": "SCI7_25_10",
@@ -4748,7 +4748,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Diện tích trao đổi khí ảnh hưởng gì?",
-    "explanation": "Diện tích phế nang giảm làm giảm diện tích trao đổi khí, nên lượng oxygen khuếch tán vào máu ít; tế bào thiếu oxygen cho hô hấp tế bào nên người bệnh khó thở và dễ mệt."
+    "explanation": "Bước 1: Xét hậu quả khi diện tích các phế nang trong phổi bị thu hẹp do bệnh lí.\nBước 2: Lượng khí oxygen khuếch tán từ phế nang vào máu bị giảm sút.\nBước 3: Các tế bào thiếu oxygen để hô hấp tạo năng lượng nên người bệnh thấy khó thở, dễ mệt."
   },
   {
     "id": "SCI7_26_01",
@@ -4767,7 +4767,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhiều vai trò trong cơ thể.",
-    "explanation": "Nước là dung môi hoà tan các chất, tham gia trực tiếp vào các phản ứng, vận chuyển chất trong cơ thể và điều hoà nhiệt độ."
+    "explanation": "Bước 1: Tổng hợp các chức năng sinh học cơ bản của nước trong tế bào và cơ thể sống.\nBước 2: Nước là dung môi hoà tan chất, trực tiếp tham gia phản ứng sinh hoá, vận chuyển chất và điều hoà thân nhiệt.\nBước 3: Chọn đáp án nêu đầy đủ các vai trò này."
   },
   {
     "id": "SCI7_26_02",
@@ -4786,7 +4786,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Hơn một nửa cơ thể.",
-    "explanation": "Nước chiếm khoảng 60-70% khối lượng cơ thể người trưởng thành."
+    "explanation": "Bước 1: Nhớ số liệu sinh học cơ bản về thành phần nước ở cơ thể người trưởng thành.\nBước 2: Nước chiếm hơn một nửa tổng khối lượng cơ thể, cụ thể vào khoảng 60–70%.\nBước 3: Chọn khoảng 60-70%."
   },
   {
     "id": "SCI7_26_03",
@@ -4805,7 +4805,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Phần nhỏ mọc ra từ rễ.",
-    "explanation": "Thực vật hấp thụ nước và muối khoáng chủ yếu qua lông hút của rễ."
+    "explanation": "Bước 1: Xác định bộ phận tiếp xúc trực tiếp với đất và có diện tích hút nước lớn nhất ở thực vật.\nBước 2: Các tế bào lông hút của rễ đảm nhiệm chủ yếu việc hấp thụ nước và muối khoáng.\nBước 3: Chọn lông hút của rễ."
   },
   {
     "id": "SCI7_26_04",
@@ -4824,7 +4824,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cơm, bánh, khoai giàu chất này.",
-    "explanation": "Carbohydrate (chất bột đường) là nguồn cung cấp năng lượng chính cho cơ thể."
+    "explanation": "Bước 1: Phân biệt vai trò các nhóm chất dinh dưỡng: nước/khoáng/vitamin không sinh năng lượng trực tiếp.\nBước 2: Carbohydrate (chất bột đường như cơm, khoai, bánh mì) là nguồn cung cấp năng lượng chính và nhanh nhất cho cơ thể.\nBước 3: Chọn carbohydrate (chất bột đường)."
   },
   {
     "id": "SCI7_26_05",
@@ -4843,7 +4843,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nguyên tố nằm ở tâm phân tử diệp lục.",
-    "explanation": "Magnesium (Mg) là nguyên tố nằm ở tâm phân tử chất diệp lục, cần thiết cho sự tổng hợp diệp lục; thiếu Mg lá bị vàng."
+    "explanation": "Bước 1: Nhớ thành phần cấu tạo hoá học của phân tử chất diệp lục.\nBước 2: Nguyên tố khoáng Magnesium (Mg) nằm ngay ở tâm phân tử diệp lục nên thiết yếu để tạo sắc tố xanh (thiếu Mg lá bị vàng).\nBước 3: Chọn Magnesium (Mg)."
   },
   {
     "id": "SCI7_26_06",
@@ -4862,7 +4862,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Nguyên tố chính trong phân đạm.",
-    "explanation": "Nitrogen (N) cần cho sự tổng hợp protein và phát triển thân, lá; đây là nguyên tố chính trong phân đạm."
+    "explanation": "Bước 1: Liên hệ các loại phân bón chính (N – đạm, P – lân, K – kali) với chức năng đối với cây.\nBước 2: Nitrogen (N, thành phần chính phân đạm) cần để tổng hợp protein và giúp phát triển thân, lá xanh tốt.\nBước 3: Chọn Nitrogen (N)."
   },
   {
     "id": "SCI7_26_07",
@@ -4881,7 +4881,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Thừa một chất ảnh hưởng gì?",
-    "explanation": "Mỗi nguyên tố có vai trò riêng; thừa một loại có thể gây độc cho cây, làm mất cân bằng và cản trở việc hấp thụ các nguyên tố khác, đồng thời gây ô nhiễm đất và nước."
+    "explanation": "Bước 1: Đánh giá tác động của việc bón dư thừa một loại phân khoáng cho cây trồng.\nBước 2: Mỗi nguyên tố giữ vai trò riêng; thừa một loại dễ gây ngộ độc, cản trở hút các chất khác và gây ô nhiễm đất nước.\nBước 3: Do đó cần bón phân cân đối, đúng liều lượng."
   },
   {
     "id": "SCI7_26_08",
@@ -4900,7 +4900,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Sốt làm cơ thể mất gì?",
-    "explanation": "Sốt cao làm cơ thể mất nhiều nước và muối khoáng qua mồ hôi và hơi thở; nếu không bù đủ sẽ dẫn tới mất nước, rối loạn điện giải, ảnh hưởng hoạt động của tế bào."
+    "explanation": "Bước 1: Xét sự thất thoát vật chất khi cơ thể bị sốt cao kéo dài.\nBước 2: Cơ thể đổ nhiều mồ hôi và tăng nhịp thở làm mất nhanh nước cùng các muối khoáng (điện giải).\nBước 3: Cần bù đủ nước và điện giải để tránh rối loạn hoạt động tế bào."
   },
   {
     "id": "SCI7_26_09",
@@ -4919,7 +4919,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nguyên tố nào có thể di chuyển trong cây?",
-    "explanation": "Nitrogen là nguyên tố di động trong cây; khi thiếu, cây vận chuyển nitrogen từ lá già lên lá non đang phát triển, nên lá già biểu hiện vàng trước."
+    "explanation": "Bước 1: Nhớ tính chất di động của các nguyên tố khoáng trong cây: nitrogen (N) rất dễ di động từ bộ phận già sang non.\nBước 2: Khi thiếu nitrogen, cây ưu tiên rút nitrogen từ các lá già chuyển lên nuôi lá non đang phát triển.\nBước 3: Vì thế triệu chứng vàng lá biểu hiện ở các lá già trước."
   },
   {
     "id": "SCI7_26_10",
@@ -4938,7 +4938,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Rễ cũng cần hô hấp.",
-    "explanation": "Nước ngập chiếm hết khe hở trong đất làm đất thiếu oxygen; rễ không hô hấp được nên không có năng lượng để hấp thụ nước và muối khoáng, lâu dài rễ bị thối và cây chết."
+    "explanation": "Bước 1: Nhớ tế bào rễ cây cũng phải hô hấp (cần oxygen từ các khe khí trong đất) để hút nước và khoáng.\nBước 2: Tưới ngập nước đẩy hết không khí ra khỏi đất làm rễ bị thiếu oxygen, không hô hấp được.\nBước 3: Lâu dần rễ mất khả năng hút nước, bị thối và khiến cây chết."
   },
   {
     "id": "SCI7_27_01",
@@ -4957,7 +4957,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Dòng đi lên.",
-    "explanation": "Mạch gỗ vận chuyển nước và muối khoáng từ rễ lên thân, lá (dòng đi lên)."
+    "explanation": "Bước 1: Phân biệt hai hệ mạch dẫn trong thân cây: mạch gỗ và mạch rây.\nBước 2: Mạch gỗ đảm nhiệm dòng vận chuyển đi lên: đưa nước và muối khoáng từ rễ lên thân và lá.\nBước 3: Chọn vận chuyển nước và muối khoáng từ rễ lên lá."
   },
   {
     "id": "SCI7_27_02",
@@ -4976,7 +4976,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Dòng đi từ lá.",
-    "explanation": "Mạch rây vận chuyển chất hữu cơ (sản phẩm quang hợp) từ lá đến các bộ phận khác của cây."
+    "explanation": "Bước 1: Đối chiếu chức năng mạch rây với mạch gỗ.\nBước 2: Mạch rây vận chuyển dòng chất hữu cơ (sản phẩm quang hợp tạo ra tại lá) đi nuôi thân, rễ, hoa, quả.\nBước 3: Chọn vận chuyển chất hữu cơ từ lá đến các bộ phận khác của cây."
   },
   {
     "id": "SCI7_27_03",
@@ -4995,7 +4995,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Cùng lỗ với trao đổi khí.",
-    "explanation": "Thoát hơi nước diễn ra chủ yếu qua khí khổng ở lá."
+    "explanation": "Bước 1: Xác định nơi hơi nước thoát ra khỏi cơ thể thực vật nhiều nhất.\nBước 2: Thoát hơi nước chủ yếu diễn ra qua các khí khổng ở biểu bì lá (cùng lỗ với trao đổi khí).\nBước 3: Chọn khí khổng ở lá."
   },
   {
     "id": "SCI7_27_04",
@@ -5014,7 +5014,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Không chỉ là mất nước.",
-    "explanation": "Thoát hơi nước tạo lực hút giúp nước di chuyển từ rễ lên lá, làm mát lá vào ngày nắng và giúp khí khổng mở để trao đổi khí."
+    "explanation": "Bước 1: Đánh giá cả ba vai trò sinh lí tích cực của quá trình thoát hơi nước ở cây.\nBước 2: Nó tạo lực hút kéo nước từ rễ lên ngọn, hạ nhiệt độ làm mát lá khi trời nắng và giúp mở khí khổng trao đổi khí.\nBước 3: Chọn đáp án đầy đủ các vai trò trên."
   },
   {
     "id": "SCI7_27_05",
@@ -5033,7 +5033,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nhiều lực phối hợp, chủ yếu là lực hút từ lá.",
-    "explanation": "Nước lên cao nhờ lực hút rất lớn do thoát hơi nước ở lá, kết hợp với lực đẩy của rễ và lực liên kết giữa các phân tử nước trong mạch gỗ."
+    "explanation": "Bước 1: Phân tích ba lực phối hợp đẩy và kéo cột nước trong mạch gỗ.\nBước 2: Động lực chính là lực hút do thoát hơi nước ở lá, kết hợp với lực đẩy của rễ và lực liên kết giữa các phân tử nước (và thành mạch).\nBước 3: Chọn đáp án nêu đủ ba lực phối hợp."
   },
   {
     "id": "SCI7_27_06",
@@ -5052,7 +5052,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Rễ cây mới trồng còn yếu.",
-    "explanation": "Cây mới trồng có rễ bị tổn thương, hút nước kém; tỉa bớt lá hoặc che nắng giúp giảm thoát hơi nước, tránh cây bị mất nước và chết."
+    "explanation": "Bước 1: Xét tình trạng bộ rễ khi cây con mới được bứng trồng sang chỗ khác (rễ thường bị đứt, chưa hồi phục).\nBước 2: Nếu giữ nguyên tán lá dày, cây sẽ thoát hơi nước nhanh hơn lượng nước rễ hút được dẫn tới héo chết.\nBước 3: Tỉa bớt lá hoặc che nắng giúp giảm thoát hơi nước cho tới khi rễ khoẻ lại."
   },
   {
     "id": "SCI7_27_07",
@@ -5071,7 +5071,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Đường đi của nước trong cây.",
-    "explanation": "Mực đỏ theo nước đi lên qua mạch gỗ tới cánh hoa, chứng minh nước và chất tan được vận chuyển từ thân lên các bộ phận trên qua mạch gỗ."
+    "explanation": "Bước 1: Quan sát hiện tượng mực đỏ theo nước di chuyển từ cốc đi thẳng lên tới cánh hoa trắng.\nBước 2: Điều này chứng tỏ có dòng vận chuyển nước và các chất hoà tan đi từ dưới lên trên.\nBước 3: Con đường vận chuyển đó chính là hệ thống mạch gỗ trong thân cây."
   },
   {
     "id": "SCI7_27_08",
@@ -5090,7 +5090,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Mạch rây bị cắt thì chất hữu cơ đi đâu?",
-    "explanation": "Mạch rây nằm ở vỏ; khi bị cắt, chất hữu cơ từ lá không xuống được phía dưới nên ứ lại làm phần thân phía trên khoanh bóc phình to."
+    "explanation": "Bước 1: Xác định vị trí của mạch rây trong thân cây gỗ: nằm ở phần vỏ phía ngoài.\nBước 2: Khi khoanh bóc một vòng vỏ, mạch rây bị cắt đứt nên dòng chất hữu cơ từ lá đi xuống bị chặn lại.\nBước 3: Chất hữu cơ ứ đọng ở phía trên vết khoanh làm phần thân phía trên phình to lên."
   },
   {
     "id": "SCI7_27_09",
@@ -5109,7 +5109,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "So sánh tốc độ mất nước và hút nước.",
-    "explanation": "Ngày nắng nóng, hanh khô làm thoát hơi nước ở lá rất mạnh, vượt tốc độ rễ hút nước; cây tạm thời mất cân bằng nước nên bị héo dù đất còn ẩm. Khi trời mát, cây có thể hồi phục."
+    "explanation": "Bước 1: So sánh tốc độ thoát hơi nước ở lá và tốc độ hút nước của rễ vào ngày nắng nóng, hanh khô.\nBước 2: Lượng nước bốc hơi qua lá quá nhanh, vượt quá khả năng hút và vận chuyển của rễ dù đất vẫn ẩm.\nBước 3: Cây tạm thời bị mất cân bằng nước nên héo rũ (có thể hồi phục vào chiều tối mát)."
   },
   {
     "id": "SCI7_27_10",
@@ -5128,7 +5128,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nước lấy từ đâu, chất hữu cơ tạo ở đâu?",
-    "explanation": "Nước và muối khoáng được hấp thụ ở rễ nên cần mạch gỗ đưa lên lá; chất hữu cơ được tạo ra ở lá nên cần mạch rây đưa tới rễ, thân, quả. Hai nơi này ở hai đầu đối diện nên cây cần cả hai hệ mạch."
+    "explanation": "Bước 1: Xác định vị trí nguồn lấy nước (rễ ở dưới đất) và nơi tổng hợp chất hữu cơ (lá ở trên cao).\nBước 2: Hai nơi này nằm ở hai đầu đối diện nên cần hai dòng vận chuyển ngược chiều nhau.\nBước 3: Mạch gỗ đưa nước – khoáng đi lên; mạch rây đưa chất hữu cơ từ lá đi khắp cây."
   },
   {
     "id": "SCI7_28_01",
@@ -5147,7 +5147,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Nhận kích thích và phản ứng.",
-    "explanation": "Cảm ứng là khả năng tiếp nhận kích thích từ môi trường và phản ứng lại các kích thích đó, giúp sinh vật tồn tại và phát triển."
+    "explanation": "Bước 1: Nhớ khái niệm cảm ứng là đặc trưng cơ bản của mọi sinh vật sống.\nBước 2: Cảm ứng gồm khả năng tiếp nhận kích thích từ môi trường và phản ứng lại kích thích đó để thích nghi, tồn tại.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_28_02",
@@ -5166,7 +5166,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Hướng về ánh sáng.",
-    "explanation": "Hiện tượng thân cây hướng về phía có ánh sáng gọi là tính hướng sáng (hướng sáng dương)."
+    "explanation": "Bước 1: Xác định tác nhân kích thích gây ra chuyển động hướng về phía sáng của thân cây.\nBước 2: Phản ứng sinh trưởng hướng về nguồn ánh sáng gọi là tính hướng sáng (hướng sáng dương).\nBước 3: Chọn tính hướng sáng."
   },
   {
     "id": "SCI7_28_03",
@@ -5185,7 +5185,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Theo chiều trọng lực.",
-    "explanation": "Rễ mọc hướng xuống đất theo chiều trọng lực - đó là tính hướng đất (hướng trọng lực dương)."
+    "explanation": "Bước 1: Xác định tác nhân kích thích khiến rễ cây luôn mọc cắm sâu xuống lòng đất.\nBước 2: Chiều cắm xuống của rễ trùng với chiều tác dụng của trọng lực Trái Đất.\nBước 3: Chọn tính hướng đất (hướng trọng lực)."
   },
   {
     "id": "SCI7_28_04",
@@ -5204,7 +5204,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Phản ứng khi tiếp xúc vật rắn.",
-    "explanation": "Tua cuốn bám vào giàn khi tiếp xúc với vật rắn là biểu hiện của tính hướng tiếp xúc."
+    "explanation": "Bước 1: Quan sát điều kiện kích thích tua cuốn cây mướp quấn chặt vào giàn: phải chạm vào vật rắn.\nBước 2: Phản ứng uốn quấn quanh giá thể khi chạm vào gọi là tính hướng tiếp xúc.\nBước 3: Chọn tính hướng tiếp xúc."
   },
   {
     "id": "SCI7_28_05",
@@ -5223,7 +5223,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Chuỗi phản ứng có ý nghĩa thích nghi.",
-    "explanation": "Tập tính là chuỗi phản ứng của động vật trả lời kích thích từ môi trường, nhờ đó chúng thích nghi và tồn tại."
+    "explanation": "Bước 1: Nhớ định nghĩa tập tính ở động vật theo chương trình KHTN 7.\nBước 2: Tập tính là chuỗi các phản ứng liên tiếp của động vật trả lời kích thích môi trường, giúp chúng tồn tại và thích nghi.\nBước 3: Chọn đáp án chuỗi phản ứng của động vật trả lời kích thích từ môi trường."
   },
   {
     "id": "SCI7_28_06",
@@ -5242,7 +5242,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Có sẵn khi sinh ra.",
-    "explanation": "Tập tính bẩm sinh sinh ra đã có, mang tính bản năng, được di truyền và đặc trưng cho loài, ví dụ nhện dệt tơ, ve sầu kêu."
+    "explanation": "Bước 1: Phân biệt hai loại tập tính: bẩm sinh và học được.\nBước 2: Tập tính bẩm sinh sinh ra đã có, mang tính bản năng, di truyền được và đặc trưng cho từng loài.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_28_07",
@@ -5261,7 +5261,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Phải trải nghiệm mới có.",
-    "explanation": "Tập tính học được hình thành trong đời sống cá thể nhờ học tập và rút kinh nghiệm; nó có thể thay đổi và thường gặp ở động vật có hệ thần kinh phát triển."
+    "explanation": "Bước 1: Xét nguồn gốc của tập tính học được ở động vật (đặc biệt động vật có hệ thần kinh phát triển).\nBước 2: Tập tính này không có sẵn khi sinh mà hình thành qua quá trình học tập, rút kinh nghiệm và có thể thay đổi.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_28_08",
@@ -5280,7 +5280,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Lợi dụng phản ứng tự nhiên của sinh vật.",
-    "explanation": "Người ta lợi dụng cảm ứng và tập tính: làm giàn cho cây leo (hướng tiếp xúc), dùng đèn bẫy sâu (tính hướng sáng của sâu), huấn luyện vật nuôi, dùng âm thanh gọi đàn."
+    "explanation": "Bước 1: Rà soát các ứng dụng thực tiễn dựa trên tính hướng và tập tính của sinh vật.\nBước 2: Làm giàn cho cây leo (hướng tiếp xúc), bẫy đèn diệt sâu (hướng sáng), huấn luyện vật nuôi, dùng âm thanh gọi đàn đều là ứng dụng đúng.\nBước 3: Chọn đáp án liệt kê đầy đủ các ứng dụng này."
   },
   {
     "id": "SCI7_28_09",
@@ -5299,7 +5299,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Tế bào hai phía thân dài không đều nhau.",
-    "explanation": "Ánh sáng làm hormone auxin phân bố nhiều hơn về phía tối; tế bào phía tối dài nhanh hơn phía sáng nên thân uốn cong về phía có ánh sáng - đó là tính hướng sáng."
+    "explanation": "Bước 1: Xét tác dụng của ánh sáng chiếu một phía lên sự phân bố hormone thực vật (auxin) ở thân cây.\nBước 2: Auxin dồn nhiều hơn sang phía tối, kích thích các tế bào phía tối dãn dài nhanh hơn phía được chiếu sáng.\nBước 3: Kết quả là thân cây uốn cong nghiêng về phía cửa sổ có ánh sáng."
   },
   {
     "id": "SCI7_28_10",
@@ -5318,7 +5318,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cái nào cần trải nghiệm, cái nào không?",
-    "explanation": "Nhện dệt tơ đúng kiểu mẫu ngay lần đầu mà không cần học - tập tính bẩm sinh. Chó làm theo hiệu lệnh phải qua huấn luyện, hình thành trong đời sống cá thể - tập tính học được."
+    "explanation": "Bước 1: Xét ví dụ 1: nhện dệt tơ đúng kiểu mẫu ngay lần đầu không cần ai dạy → tập tính bẩm sinh.\nBước 2: Xét ví dụ 2: chó nghe và làm theo hiệu lệnh phải trải qua quá trình huấn luyện, ghi nhớ → tập tính học được.\nBước 3: Chọn đáp án phân loại chính xác cả hai ví dụ."
   },
   {
     "id": "SCI7_29_01",
@@ -5337,7 +5337,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Tăng về lượng.",
-    "explanation": "Sinh trưởng là sự tăng lên về kích thước và khối lượng của cơ thể do tăng số lượng và kích thước tế bào."
+    "explanation": "Bước 1: Phân biệt hai khái niệm: sinh trưởng (tăng về lượng) và phát triển (biến đổi về chất).\nBước 2: Sinh trưởng là sự tăng lên về kích thước và khối lượng cơ thể nhờ tăng số lượng và kích thước tế bào.\nBước 3: Chọn sự tăng lên về kích thước và khối lượng của cơ thể."
   },
   {
     "id": "SCI7_29_02",
@@ -5356,7 +5356,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Biến đổi về chất.",
-    "explanation": "Phát triển là những biến đổi về hình thái, cấu tạo và chức năng sinh lí của cơ thể trong quá trình sống, ví dụ nòng nọc biến thành ếch."
+    "explanation": "Bước 1: Xét khái niệm phát triển khác với sinh trưởng ở chỗ biến đổi về hình thái và chức năng.\nBước 2: Ví dụ nòng nọc biến thành ếch hay cây ra hoa, kết quả đều là biến đổi về cấu tạo và sinh lí cơ thể.\nBước 3: Chọn đáp án những biến đổi về hình thái, cấu tạo và chức năng của cơ thể trong quá trình sống."
   },
   {
     "id": "SCI7_29_03",
@@ -5375,7 +5375,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Mô ở đầu ngọn và đầu rễ.",
-    "explanation": "Sinh trưởng chiều dài của thân và rễ do hoạt động phân chia của mô phân sinh đỉnh (ở chồi ngọn và đầu rễ)."
+    "explanation": "Bước 1: Xác định vị trí mô phân sinh giúp thân cây cao lên và rễ mọc dài ra.\nBước 2: Mô phân sinh đỉnh nằm ở đỉnh chồi ngọn và chóp rễ liên tục phân chia tạo tế bào mới kéo dài thân, rễ.\nBước 3: Chọn do hoạt động của mô phân sinh đỉnh."
   },
   {
     "id": "SCI7_29_04",
@@ -5394,7 +5394,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Mô phân sinh nằm ở bên.",
-    "explanation": "Cây gỗ to ra nhờ hoạt động của mô phân sinh bên (tầng sinh trụ và tầng sinh bì), tạo nên các vòng gỗ hằng năm."
+    "explanation": "Bước 1: Phân biệt mô phân sinh đỉnh (tăng chiều dài) và mô phân sinh bên (tăng bề ngang).\nBước 2: Ở cây thân gỗ, tầng sinh trụ và tầng sinh bì (mô phân sinh bên) tạo thêm lớp gỗ và vỏ làm thân cây to ra.\nBước 3: Chọn do hoạt động của mô phân sinh bên (tầng sinh trụ, tầng sinh bì)."
   },
   {
     "id": "SCI7_29_05",
@@ -5413,7 +5413,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Mỗi năm một vòng.",
-    "explanation": "Mỗi năm mô phân sinh bên tạo một vòng gỗ; đếm số vòng biết được tuổi cây, độ dày mỗi vòng phản ánh điều kiện môi trường năm đó."
+    "explanation": "Bước 1: Quan sát lát cắt ngang thân cây gỗ thấy các vòng sáng – tối đồng tâm nối tiếp nhau.\nBước 2: Mỗi năm mô phân sinh bên tạo thành một vòng gỗ hằng năm; độ dày vòng gỗ phản ánh thuận lợi/bất lợi của thời tiết năm đó.\nBước 3: Chọn tuổi của cây và điều kiện môi trường từng năm."
   },
   {
     "id": "SCI7_29_06",
@@ -5432,7 +5432,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Có biến đổi hình thái rõ rệt.",
-    "explanation": "Vòng đời của ếch: trứng → nòng nọc (có đuôi, hô hấp bằng mang) → nòng nọc có chân → ếch con → ếch trưởng thành - thể hiện rõ sự phát triển qua biến thái."
+    "explanation": "Bước 1: Nhớ trình tự các giai đoạn trong vòng đời phát triển qua biến thái của ếch.\nBước 2: Trứng nở thành nòng nọc (sống dưới nước, thở bằng mang), mọc chân sau rồi chân trước thành ếch con rồi ếch trưởng thành.\nBước 3: Chọn trứng → nòng nọc → nòng nọc có chân → ếch con → ếch trưởng thành."
   },
   {
     "id": "SCI7_29_07",
@@ -5451,7 +5451,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Hai quá trình xen kẽ, hỗ trợ nhau.",
-    "explanation": "Sinh trưởng và phát triển gắn bó chặt chẽ và xen kẽ: sinh trưởng (tăng về lượng) tạo tiền đề cho phát triển (biến đổi về chất), và ngược lại phát triển lại thúc đẩy sinh trưởng."
+    "explanation": "Bước 1: Phân tích mối liên hệ giữa tăng về lượng (sinh trưởng) và biến đổi về chất (phát triển).\nBước 2: Sinh trưởng tạo tiền đề vật chất cho phát triển diễn ra; ngược lại, phát triển hoàn thiện cơ quan giúp thúc đẩy sinh trưởng.\nBước 3: Chọn đáp án hai quá trình gắn bó chặt chẽ, xen kẽ nhau."
   },
   {
     "id": "SCI7_29_08",
@@ -5470,7 +5470,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Biến đổi đột ngột về hình thái.",
-    "explanation": "Biến thái là sự biến đổi đột ngột về hình thái, cấu tạo và sinh lí của động vật trong quá trình phát triển, ví dụ ở bướm, ếch."
+    "explanation": "Bước 1: So sánh sự phát triển đều đặn (như người, mèo) với sự lột xác/biến đổi rõ rệt (như sâu thành bướm, nòng nọc thành ếch).\nBước 2: Biến thái là sự thay đổi đột ngột về hình thái, cấu tạo và sinh lí sau khi sinh ra hoặc nở từ trứng.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_29_09",
@@ -5489,7 +5489,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Có giai đoạn nhộng và hình thái ấu trùng khác hẳn con trưởng thành.",
-    "explanation": "Vòng đời bướm: trứng → ấu trùng (sâu) → nhộng → bướm trưởng thành. Vì ấu trùng khác hẳn con trưởng thành và có giai đoạn nhộng, đây là biến thái hoàn toàn."
+    "explanation": "Bước 1: Nhớ các giai đoạn vòng đời của bướm: trứng → sâu (ấu trùng) → nhộng → bướm trưởng thành.\nBước 2: Vì ấu trùng có hình thái khác hẳn bướm trưởng thành và trải qua giai đoạn nhộng nên thuộc biến thái hoàn toàn.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_29_10",
@@ -5508,7 +5508,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Ưu thế ngọn là gì?",
-    "explanation": "Chồi ngọn tạo hormone ức chế chồi bên (ưu thế ngọn); bấm ngọn loại bỏ mô phân sinh đỉnh nên mất ức chế đó, các chồi bên phát triển mạnh thành nhiều cành, cho nhiều hoa và quả hơn."
+    "explanation": "Bước 1: Hiểu hiện tượng ưu thế ngọn: chồi ngọn tiết hormone ức chế sự phát triển của các chồi bên.\nBước 2: Khi bấm ngọn (loại bỏ mô phân sinh đỉnh), sự ức chế đó mất đi.\nBước 3: Các chồi bên vươn mạnh thành nhiều cành nhánh, giúp cây ra nhiều hoa và quả hơn."
   },
   {
     "id": "SCI7_30_01",
@@ -5527,7 +5527,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cả yếu tố bên trong và bên ngoài.",
-    "explanation": "Sinh trưởng và phát triển chịu ảnh hưởng của yếu tố bên trong (di truyền, hormone) và yếu tố bên ngoài (nhiệt độ, ánh sáng, nước, chất dinh dưỡng)."
+    "explanation": "Bước 1: Phân loại yếu tố ảnh hưởng sinh trưởng thành yếu tố bên trong (di truyền, hormone) và bên ngoài (môi trường).\nBước 2: Các yếu tố bên ngoài gồm nhiệt độ, ánh sáng, nước, chất dinh dưỡng.\nBước 3: Chọn đáp án liệt kê đầy đủ nhiệt độ, ánh sáng, nước, chất dinh dưỡng và yếu tố di truyền."
   },
   {
     "id": "SCI7_30_02",
@@ -5546,7 +5546,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Muốn lớn phải có nguyên liệu.",
-    "explanation": "Chất dinh dưỡng cung cấp nguyên liệu và năng lượng để tế bào phân chia, lớn lên; thiếu dinh dưỡng thì sinh vật sinh trưởng chậm hoặc còi cọc."
+    "explanation": "Bước 1: Xét điều kiện vật chất để tế bào có thể phân chia và lớn lên (tạo nên sinh trưởng).\nBước 2: Chất dinh dưỡng vừa là nguyên liệu cấu tạo tế bào mới, vừa là nguồn năng lượng cho quá trình sinh tổng hợp.\nBước 3: Chọn vì chất dinh dưỡng là nguyên liệu và nguồn năng lượng để tạo nên tế bào mới."
   },
   {
     "id": "SCI7_30_03",
@@ -5565,7 +5565,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Enzyme hoạt động tốt trong khoảng nhiệt độ thích hợp.",
-    "explanation": "Enzyme chỉ hoạt động tốt trong khoảng nhiệt độ thích hợp; nhiệt độ quá thấp làm enzyme hoạt động kém, quá cao làm enzyme biến đổi mất hoạt tính, nên sinh trưởng chậm hoặc ngừng."
+    "explanation": "Bước 1: Nhớ quy luật ảnh hưởng của nhiệt độ lên hoạt tính của các enzyme trong cơ thể sống.\nBước 2: Nhiệt độ quá thấp làm enzyme hoạt động chậm; quá cao làm biến tính enzyme mất hoạt tính.\nBước 3: Do đó cả hai trường hợp đều làm chậm hoặc ngừng sinh trưởng."
   },
   {
     "id": "SCI7_30_04",
@@ -5584,7 +5584,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Liên quan tới calcium.",
-    "explanation": "Vitamin D giúp cơ thể hấp thụ calcium từ thức ăn; thiếu vitamin D dẫn tới thiếu calcium, gây bệnh còi xương ở trẻ."
+    "explanation": "Bước 1: Xác định vai trò dinh dưỡng của vitamin D đối với hệ xương (nhất là ở trẻ đang lớn).\nBước 2: Vitamin D hỗ trợ ruột hấp thụ calcium từ thức ăn để bồi đắp cho xương răng chắc khoẻ (thiếu gây còi xương).\nBước 3: Chọn giúp cơ thể hấp thụ calcium để xương chắc khoẻ."
   },
   {
     "id": "SCI7_30_05",
@@ -5603,7 +5603,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Da tổng hợp chất gì dưới ánh nắng?",
-    "explanation": "Dưới tác dụng của tia cực tím trong ánh nắng, da tổng hợp được vitamin D - chất cần cho việc hấp thụ calcium và phát triển xương."
+    "explanation": "Bước 1: Xét phản ứng sinh hoá diễn ra dưới da khi tiếp xúc ánh nắng sáng sớm dịu nhẹ.\nBước 2: Tia cực tím (UV) trong nắng giúp da tự tổng hợp vitamin D từ tiền chất.\nBước 3: Vitamin D giúp cơ thể hấp thụ calcium tốt hơn để phát triển xương."
   },
   {
     "id": "SCI7_30_06",
@@ -5622,7 +5622,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nhu cầu dinh dưỡng thay đổi theo giai đoạn.",
-    "explanation": "Mỗi giai đoạn sinh trưởng, phát triển có nhu cầu dinh dưỡng khác nhau (con non cần nhiều đạm để lớn, con trưởng thành cần khẩu phần khác); cho ăn đúng giúp vật nuôi phát triển tốt và giảm chi phí thức ăn."
+    "explanation": "Bước 1: Xét nhu cầu dinh dưỡng của vật nuôi ở từng độ tuổi (con non, trưởng thành, sinh sản).\nBước 2: Con non cần tỉ lệ chất đạm cao để lớn nhanh, con trưởng thành có nhu cầu khác nên khẩu phần phải điều chỉnh phù hợp.\nBước 3: Cho ăn đúng khẩu phần giúp vật nuôi lớn tốt và tiết kiệm chi phí."
   },
   {
     "id": "SCI7_30_07",
@@ -5641,7 +5641,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Độ dài ngày ảnh hưởng tới sự ra hoa.",
-    "explanation": "Sự ra hoa của một số cây phụ thuộc độ dài ngày; thắp đèn ban đêm kéo dài thời gian chiếu sáng, kích thích thanh long ra hoa trái vụ để bán được giá cao."
+    "explanation": "Bước 1: Xác định yếu tố kích thích sự ra hoa ở thanh long (cây ngày dài — phản ứng với thời gian chiếu sáng).\nBước 2: Vào mùa đông ngày ngắn, người trồng thắp đèn ban đêm để kéo dài thời gian chiếu sáng.\nBước 3: Điều này kích thích cây thanh long ra hoa và cho quả trái vụ."
   },
   {
     "id": "SCI7_30_08",
@@ -5660,7 +5660,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Di truyền quyết định tiềm năng, môi trường quyết định mức thực hiện.",
-    "explanation": "Yếu tố di truyền quyết định tiềm năng năng suất, nhưng mức đạt được thực tế phụ thuộc điều kiện môi trường (đất, nước, nhiệt độ, ánh sáng, chăm sóc) nên cùng giống có thể cho năng suất khác nhau."
+    "explanation": "Bước 1: Phân biệt vai trò của yếu tố di truyền (quy định giới hạn/tiềm năng) và môi trường (quy định mức biểu hiện).\nBước 2: Cùng một giống lúa nhưng điều kiện đất, nước, nhiệt độ, ánh sáng khác nhau sẽ ảnh hưởng trực tiếp tới quang hợp và sinh trưởng.\nBước 3: Vì thế năng suất thu được ở hai nơi khác nhau."
   },
   {
     "id": "SCI7_30_09",
@@ -5679,7 +5679,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Rụng lá là thích nghi hay bị động?",
-    "explanation": "Mùa đông nhiệt độ thấp, nước trong đất khó hút; rụng lá giúp cây giảm mạnh thoát hơi nước và giảm tiêu hao năng lượng - đó là sự thích nghi chủ động để tồn tại qua mùa đông."
+    "explanation": "Bước 1: Xét điều kiện khắc nghiệt mùa đông ôn đới: nhiệt độ lạnh, đất khô hạn hoặc đóng băng khiến rễ khó hút nước.\nBước 2: Nếu giữ lá, cây sẽ tiếp tục thoát hơi nước dẫn đến khô héo chết.\nBước 3: Rụng lá là cơ chế thích nghi chủ động giúp cây giảm thoát hơi nước và tiết kiệm năng lượng qua đông."
   },
   {
     "id": "SCI7_30_10",
@@ -5698,7 +5698,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nhà kính cho phép kiểm soát điều gì?",
-    "explanation": "Nhà kính cho phép chủ động điều khiển nhiệt độ, ánh sáng, độ ẩm, dinh dưỡng và hạn chế sâu bệnh; nhờ cây luôn ở gần điều kiện tối ưu nên năng suất cao và ổn định, ít phụ thuộc thời tiết."
+    "explanation": "Bước 1: So sánh môi trường tự nhiên ngoài trời với môi trường khép kín trong nhà kính.\nBước 2: Trong nhà kính, người trồng chủ động điều chỉnh được nhiệt độ, ánh sáng, độ ẩm, dinh dưỡng và ngăn sâu bệnh.\nBước 3: Cây luôn phát triển gần điều kiện tối ưu nên năng suất cao và ổn định."
   },
   {
     "id": "SCI7_31_01",
@@ -5717,7 +5717,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Không cần giao tử kết hợp.",
-    "explanation": "Sinh sản vô tính không có sự kết hợp của giao tử đực và giao tử cái; con sinh ra có đặc điểm di truyền giống hệt cơ thể mẹ."
+    "explanation": "Bước 1: Xét tiêu chí phân biệt sinh sản vô tính và sinh sản hữu tính.\nBước 2: Sinh sản vô tính chỉ từ một cơ thể mẹ, không có sự kết hợp giao tử đực và giao tử cái.\nBước 3: Vì thế con sinh ra có đặc điểm di truyền giống hệt cơ thể mẹ."
   },
   {
     "id": "SCI7_31_02",
@@ -5736,7 +5736,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Một tế bào chia thành hai.",
-    "explanation": "Trùng roi, trùng biến hình sinh sản vô tính bằng cách phân đôi: cơ thể mẹ phân chia thành hai cơ thể con."
+    "explanation": "Bước 1: Nhớ hình thức sinh sản vô tính đặc trưng của các động vật đơn bào (trùng roi, trùng biến hình).\nBước 2: Tế bào mẹ phân chia nhân và tế bào chất thành hai cơ thể con giống hệt nhau.\nBước 3: Chọn phân đôi."
   },
   {
     "id": "SCI7_31_03",
@@ -5755,7 +5755,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Mọc từ bộ phận sinh dưỡng.",
-    "explanation": "Cây mới mọc từ củ (bộ phận sinh dưỡng) là sinh sản sinh dưỡng - một hình thức sinh sản vô tính ở thực vật."
+    "explanation": "Bước 1: Xác định bộ phận tạo thành cây mới ở khoai lang (củ — cơ quan sinh dưỡng, không phải hạt).\nBước 2: Sinh sản tạo cây mới từ rễ, thân, lá hoặc củ gọi là sinh sản sinh dưỡng.\nBước 3: Chọn sinh sản sinh dưỡng (một dạng sinh sản vô tính)."
   },
   {
     "id": "SCI7_31_04",
@@ -5774,7 +5774,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Chồi con mọc ra từ thân mẹ.",
-    "explanation": "Thuỷ tức sinh sản vô tính bằng cách nảy chồi: chồi con mọc ra từ thân mẹ, lớn lên rồi tách ra thành cơ thể độc lập."
+    "explanation": "Bước 1: Nhớ hình thức sinh sản vô tính của thuỷ tức (động vật ruột khoang).\nBước 2: Trên thân thuỷ tức mẹ mọc ra chồi con; chồi lớn dần rồi tách ra thành cá thể độc lập.\nBước 3: Chọn nảy chồi."
   },
   {
     "id": "SCI7_31_05",
@@ -5793,7 +5793,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhanh và giữ nguyên đặc tính.",
-    "explanation": "Sinh sản vô tính tạo ra nhiều cá thể nhanh, con giữ nguyên đặc tính tốt của cây mẹ và không cần cá thể khác - rất có lợi trong nhân giống cây trồng."
+    "explanation": "Bước 1: Xét lợi thế khi nhân giống mà không cần sự giao phối hay thụ phấn.\nBước 2: Sinh sản vô tính tạo số lượng lớn cá thể nhanh chóng và giữ nguyên toàn bộ đặc tính tốt của cây/con mẹ.\nBước 3: Chọn đáp án tạo ra nhiều cá thể nhanh, giữ nguyên đặc tính tốt của cây mẹ, không cần cá thể khác."
   },
   {
     "id": "SCI7_31_06",
@@ -5812,7 +5812,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Không có sự đa dạng thì sao?",
-    "explanation": "Vì con giống hệt mẹ nên quần thể kém đa dạng về di truyền; khi môi trường thay đổi hoặc có dịch bệnh, cả quần thể dễ bị ảnh hưởng cùng lúc."
+    "explanation": "Bước 1: Xét hệ quả di truyền khi mọi cá thể con đều giống hệt cơ thể mẹ.\nBước 2: Quần thể sẽ kém đa dạng về mặt di truyền, thiếu cá thể mang đặc điểm thích nghi mới.\nBước 3: Khi môi trường biến đổi hoặc xuất hiện dịch bệnh, loài khó thích nghi và dễ tổn thất."
   },
   {
     "id": "SCI7_31_07",
@@ -5831,7 +5831,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Có kết hợp giao tử không?",
-    "explanation": "Đây là các phương pháp nhân giống vô tính; chúng giúp nhân giống nhanh, giữ nguyên đặc tính tốt của cây mẹ và cây con thường sớm cho quả hơn trồng từ hạt."
+    "explanation": "Bước 1: Kiểm tra xem giâm cành, chiết cành, ghép cành có sự kết hợp giao tử đực – cái hay không → không có.\nBước 2: Do đó chúng thuộc phương pháp nhân giống vô tính.\nBước 3: Lợi ích là nhân giống nhanh, giữ nguyên đặc tính tốt và cây sớm cho quả."
   },
   {
     "id": "SCI7_31_08",
@@ -5850,7 +5850,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Một tế bào có thể tạo cả cây.",
-    "explanation": "Nuôi cấy tế bào, mô dựa trên khả năng phân chia và biệt hoá của tế bào thực vật để tạo thành cơ thể hoàn chỉnh - đây là hình thức sinh sản vô tính trong ống nghiệm."
+    "explanation": "Bước 1: Xác định đặc tính sinh học của tế bào thực vật được khai thác trong nuôi cấy mô.\nBước 2: Một tế bào/mô thực vật nuôi trong môi trường vô trùng thích hợp có thể phân chia và biệt hoá thành một cây hoàn chỉnh (tính toàn năng).\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_31_09",
@@ -5869,7 +5869,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Cây trồng từ hạt có giống mẹ không?",
-    "explanation": "Cây từ hạt là kết quả sinh sản hữu tính nên có thể mang đặc tính khác cây mẹ, chất lượng quả không ổn định và lâu cho quả. Nhân giống vô tính giữ nguyên đặc tính tốt và cây sớm cho quả."
+    "explanation": "Bước 1: So sánh cây trồng từ hạt (sinh sản hữu tính) và cây nhân giống vô tính (chiết, ghép, giâm).\nBước 2: Cây từ hạt có sự tổ hợp gen mới nên chất lượng quả không đồng đều và thời gian cho quả lâu.\nBước 3: Nhân giống vô tính giúp giữ nguyên đặc tính tốt của cây mẹ và thu hoạch sớm hơn."
   },
   {
     "id": "SCI7_31_10",
@@ -5888,7 +5888,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đa dạng di truyền có tác dụng gì?",
-    "explanation": "Nhân giống vô tính tạo ra các cây giống hệt nhau về di truyền; nếu loại bệnh mới tấn công được một cây thì mọi cây khác đều mẫn cảm như nhau, nên cả vườn có thể bị thiệt hại nặng cùng lúc."
+    "explanation": "Bước 1: Xét đặc điểm di truyền của vườn chuối nhân giống vô tính từ cùng một cây mẹ (giống hệt nhau).\nBước 2: Vì thiếu đa dạng di truyền nên không có cá thể nào mang gen kháng bệnh khác biệt.\nBước 3: Nếu một cây mắc bệnh mới thì toàn bộ vườn đều mẫn cảm và dễ bị thiệt hại nặng."
   },
   {
     "id": "SCI7_32_01",
@@ -5907,7 +5907,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cần sự kết hợp hai loại giao tử.",
-    "explanation": "Sinh sản hữu tính là hình thức sinh sản có sự kết hợp của giao tử đực và giao tử cái tạo thành hợp tử, hợp tử phát triển thành cơ thể mới."
+    "explanation": "Bước 1: Nhớ bản chất cốt lõi của sinh sản hữu tính.\nBước 2: Quá trình này có sự kết hợp (thụ tinh) giữa giao tử đực và giao tử cái để tạo thành hợp tử.\nBước 3: Hợp tử sau đó phân chia phát triển thành cơ thể mới."
   },
   {
     "id": "SCI7_32_02",
@@ -5926,7 +5926,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Bộ phận chứa nhị và nhuỵ.",
-    "explanation": "Ở thực vật có hoa, hoa là cơ quan sinh sản: nhị mang hạt phấn (giao tử đực), nhuỵ mang noãn (giao tử cái)."
+    "explanation": "Bước 1: Xác định cơ quan mang nhị (chứa hạt phấn) và nhuỵ (chứa noãn) ở thực vật hạt kín.\nBước 2: Rễ, thân, lá là cơ quan sinh dưỡng; hoa là cơ quan sinh sản.\nBước 3: Chọn hoa."
   },
   {
     "id": "SCI7_32_03",
@@ -5945,7 +5945,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cơ quan sinh sản đực của hoa.",
-    "explanation": "Nhị là cơ quan sinh sản đực, mang hạt phấn chứa giao tử đực."
+    "explanation": "Bước 1: Phân biệt cấu tạo cơ quan sinh sản đực (nhị) và cái (nhuỵ) của hoa.\nBước 2: Nhị gồm chỉ nhị và bao phấn, bên trong bao phấn chứa các hạt phấn mang giao tử đực.\nBước 3: Chọn hạt phấn chứa giao tử đực."
   },
   {
     "id": "SCI7_32_04",
@@ -5964,7 +5964,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Hạt phấn di chuyển tới nhuỵ.",
-    "explanation": "Thụ phấn là hiện tượng hạt phấn được chuyển từ nhị đến đầu nhuỵ của hoa (nhờ gió, nước, côn trùng hoặc con người)."
+    "explanation": "Bước 1: Phân biệt rõ hai bước: thụ phấn (chuyển hạt phấn) và thụ tinh (kết hợp giao tử).\nBước 2: Thụ phấn là quá trình hạt phấn từ nhị được đưa tới bám trên đầu nhuỵ nhờ gió, nước, côn trùng hoặc con người.\nBước 3: Chọn hạt phấn được chuyển từ nhị đến đầu nhuỵ."
   },
   {
     "id": "SCI7_32_05",
@@ -5983,7 +5983,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Khác với thụ phấn.",
-    "explanation": "Thụ tinh là sự kết hợp của giao tử đực (từ hạt phấn) với giao tử cái (trong noãn) tạo thành hợp tử; thụ phấn chỉ là bước chuyển hạt phấn tới nhuỵ trước đó."
+    "explanation": "Bước 1: Sau khi thụ phấn, hạt phấn nảy mầm ống phấn đưa giao tử đực xuống gặp giao tử cái trong noãn.\nBước 2: Sự kết hợp giữa giao tử đực và giao tử cái tạo thành hợp tử gọi là sự thụ tinh.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_32_06",
@@ -6002,7 +6002,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Hạt nằm trong quả.",
-    "explanation": "Sau thụ tinh, noãn phát triển thành hạt và bầu nhuỵ phát triển thành quả bao bọc hạt."
+    "explanation": "Bước 1: Theo dõi sự biến đổi của các bộ phận bầu nhuỵ sau khi thụ tinh thành công.\nBước 2: Noãn đã thụ tinh phát triển thành hạt (chứa phôi); còn bầu nhuỵ lớn lên thành quả bao bọc bảo vệ hạt.\nBước 3: Chọn noãn thành hạt, bầu nhuỵ thành quả."
   },
   {
     "id": "SCI7_32_07",
@@ -6021,7 +6021,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Đa dạng di truyền mang lại lợi ích gì?",
-    "explanation": "Sinh sản hữu tính tạo ra con có tổ hợp đặc điểm di truyền của cả bố và mẹ nên đa dạng về di truyền, giúp loài thích nghi tốt hơn khi môi trường thay đổi."
+    "explanation": "Bước 1: Xét kết quả di truyền khi hợp tử nhận một nửa vật chất di truyền từ bố và một nửa từ mẹ.\nBước 2: Con sinh ra có sự tổ hợp mới, tạo nên sự đa dạng di truyền trong quần thể.\nBước 3: Nhờ đa dạng, loài có khả năng thích nghi tốt hơn khi môi trường thay đổi."
   },
   {
     "id": "SCI7_32_08",
@@ -6040,7 +6040,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Nhóm sống trong nước hoặc gần nước.",
-    "explanation": "Thụ tinh ngoài thường gặp ở cá, ếch: trứng và tinh trùng gặp nhau trong môi trường nước bên ngoài cơ thể."
+    "explanation": "Bước 1: Xác định môi trường cần cho thụ tinh ngoài (tinh trùng phải bơi tới gặp trứng ngoài cơ thể).\nBước 2: Chim, bò sát và thú đều thụ tinh trong; các loài sống hoặc sinh sản dưới nước như cá, ếch thường thụ tinh ngoài.\nBước 3: Chọn cá, ếch (thụ tinh trong nước)."
   },
   {
     "id": "SCI7_32_09",
@@ -6059,7 +6059,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "So sánh tỉ lệ sống sót của con non.",
-    "explanation": "Thụ tinh ngoài phụ thuộc môi trường nước, tỉ lệ trứng được thụ tinh và con non sống sót rất thấp nên cá phải đẻ hàng nghìn trứng. Thú thụ tinh trong, mang thai và nuôi con bằng sữa nên tỉ lệ sống sót cao, chỉ cần sinh ít con."
+    "explanation": "Bước 1: Xét nguy cơ hao hụt trứng và con non ở hai hình thức thụ tinh.\nBước 2: Cá thụ tinh ngoài chịu dòng chảy, kẻ thù nên tỉ lệ sống sót thấp → phải đẻ rất nhiều trứng để bù đắp.\nBước 3: Thú thụ tinh trong, mang thai và nuôi con bằng sữa nên tỉ lệ sống sót cao → chỉ cần sinh ít con."
   },
   {
     "id": "SCI7_32_10",
@@ -6078,7 +6078,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Ong đóng vai trò gì với hoa?",
-    "explanation": "Ong là tác nhân thụ phấn quan trọng: khi hút mật, ong mang hạt phấn từ hoa này sang hoa khác, làm tăng tỉ lệ thụ phấn, đậu quả và năng suất; ngoài ra còn cho mật ong."
+    "explanation": "Bước 1: Xác định mối quan hệ có lợi hai bên giữa ong và hoa cây ăn quả.\nBước 2: Khi ong bay từ hoa này sang hoa khác hút mật, phấn hoa bám vào thân ong giúp thụ phấn hiệu quả.\nBước 3: Nhờ đó tăng tỉ lệ đậu quả, nâng cao năng suất cây trồng và đồng thời thu được mật ong."
   },
   {
     "id": "SCI7_33_01",
@@ -6097,7 +6097,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Các cơ quan phối hợp với nhau.",
-    "explanation": "Cơ thể sinh vật là một thể thống nhất vì các hoạt động sống (trao đổi chất, sinh trưởng, cảm ứng, sinh sản) và các cơ quan trong cơ thể liên quan, phối hợp chặt chẽ với nhau."
+    "explanation": "Bước 1: Quan sát hoạt động đồng bộ của các cơ quan (ví dụ ở cây: rễ hút nước, thân dẫn truyền, lá quang hợp).\nBước 2: Không một cơ quan hay hoạt động sống nào có thể tồn tại hoàn toàn độc lập.\nBước 3: Vì chúng liên quan, phối hợp chặt chẽ nên cơ thể sinh vật là một thể thống nhất."
   },
   {
     "id": "SCI7_33_02",
@@ -6116,7 +6116,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Bốn nhóm hoạt động sống.",
-    "explanation": "Các hoạt động sống cơ bản gồm: trao đổi chất và chuyển hoá năng lượng, sinh trưởng và phát triển, cảm ứng, sinh sản."
+    "explanation": "Bước 1: Nhớ lại bốn nhóm hoạt động sống nền tảng của sinh vật.\nBước 2: Gồm: trao đổi chất – chuyển hoá năng lượng, sinh trưởng – phát triển, cảm ứng và sinh sản.\nBước 3: Chọn đáp án liệt kê đủ cả bốn nhóm."
   },
   {
     "id": "SCI7_33_03",
@@ -6135,7 +6135,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Cung cấp vật chất và năng lượng cho mọi hoạt động.",
-    "explanation": "Trao đổi chất và chuyển hoá năng lượng cung cấp vật chất và năng lượng cho mọi hoạt động sống khác nên là cơ sở của tất cả."
+    "explanation": "Bước 1: Xác định hoạt động cung cấp nguyên liệu và năng lượng cho mọi quá trình còn lại.\nBước 2: Không có trao đổi chất và chuyển hoá năng lượng thì sinh trưởng, cảm ứng và sinh sản đều không thể thực hiện.\nBước 3: Chọn trao đổi chất và chuyển hoá năng lượng."
   },
   {
     "id": "SCI7_33_04",
@@ -6154,7 +6154,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Nguyên liệu quang hợp đến từ đâu?",
-    "explanation": "Quang hợp ở lá cần nước do rễ hút và được thân vận chuyển lên; điều đó cho thấy các cơ quan phối hợp chặt chẽ với nhau."
+    "explanation": "Bước 1: Xét nguồn cung cấp nguyên liệu nước cho phản ứng quang hợp tại lá.\nBước 2: Nước và muối khoáng được rễ hút từ đất rồi theo mạch gỗ ở thân vận chuyển lên lá.\nBước 3: Chọn rễ (hút nước, muối khoáng) và thân (vận chuyển nước lên lá)."
   },
   {
     "id": "SCI7_33_05",
@@ -6173,7 +6173,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Muốn lớn lên cần gì?",
-    "explanation": "Trao đổi chất cung cấp vật chất làm nguyên liệu và năng lượng cho tế bào phân chia, lớn lên; nhờ đó cơ thể sinh trưởng. Ngược lại, cơ thể lớn lên thì nhu cầu trao đổi chất cũng tăng."
+    "explanation": "Bước 1: Xét chiều tác động qua lại giữa trao đổi chất và sinh trưởng.\nBước 2: Muốn tế bào phân chia và lớn lên (sinh trưởng), bắt buộc phải có vật chất và năng lượng từ trao đổi chất.\nBước 3: Chọn đáp án tương ứng."
   },
   {
     "id": "SCI7_33_06",
@@ -6192,7 +6192,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Dinh dưỡng đi tới đâu?",
-    "explanation": "Hệ tiêu hoá cung cấp chất dinh dưỡng cho toàn bộ cơ thể; nếu bị bệnh nặng, mọi cơ quan đều thiếu nguyên liệu và năng lượng nên hoạt động kém - cho thấy tính thống nhất của cơ thể."
+    "explanation": "Bước 1: Xác định vai trò của hệ tiêu hoá là phân giải thức ăn, hấp thụ chất dinh dưỡng đưa vào máu.\nBước 2: Nếu hệ tiêu hoá suy giảm, mọi tế bào và cơ quan khác đều thiếu hụt nguyên liệu và năng lượng.\nBước 3: Do đó toàn bộ các hệ cơ quan khác cũng bị ảnh hưởng theo."
   },
   {
     "id": "SCI7_33_07",
@@ -6211,7 +6211,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Cảm ứng giúp sinh vật tìm gì và tránh gì?",
-    "explanation": "Nhờ cảm ứng, sinh vật phản ứng phù hợp với môi trường: tìm được nguồn thức ăn, nước, ánh sáng và tránh được yếu tố gây hại, nhờ đó trao đổi chất, sinh trưởng và sinh sản diễn ra tốt hơn."
+    "explanation": "Bước 1: Liên hệ ý nghĩa sinh học của cảm ứng (nhận biết kích thích) với các hoạt động sống khác.\nBước 2: Cảm ứng giúp sinh vật hướng tới nguồn thức ăn, nước, ánh sáng và né tránh kẻ thù hay điều kiện nguy hại.\nBước 3: Nhờ đó trao đổi chất, sinh trưởng và sinh sản diễn ra thuận lợi hơn."
   },
   {
     "id": "SCI7_33_08",
@@ -6230,7 +6230,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Xét ở cấp độ loài.",
-    "explanation": "Sinh sản không cần cho sự sống của từng cá thể nhưng bảo đảm sự tồn tại và duy trì nòi giống của loài qua các thế hệ."
+    "explanation": "Bước 1: Phân biệt vai trò của sinh sản ở cấp độ cá thể và cấp độ loài.\nBước 2: Một cá thể không sinh sản vẫn có thể sống bình thường, nhưng nếu cả loài ngừng sinh sản thì loài sẽ tuyệt chủng.\nBước 3: Vì vậy sinh sản bảo đảm sự tồn tại và duy trì nòi giống của loài qua các thế hệ."
   },
   {
     "id": "SCI7_33_09",
@@ -6249,7 +6249,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chuỗi ảnh hưởng từ rễ tới lá.",
-    "explanation": "Ngập nước làm đất thiếu oxygen → rễ không hô hấp được → không hút được nước và muối khoáng → quang hợp ở lá giảm do thiếu nguyên liệu và Mg cho diệp lục → lá vàng, cây thiếu chất hữu cơ và chết. Chuỗi này thể hiện rõ tính thống nhất của cơ thể."
+    "explanation": "Bước 1: Lần theo chuỗi nhân quả từ rễ tới lá khi cây bị ngập úng kéo dài.\nBước 2: Đất ngập thiếu oxygen → rễ không hô hấp và hút nước, khoáng được → lá thiếu nước và Mg để quang hợp tạo diệp lục.\nBước 3: Kết quả lá vàng, cây thiếu chất hữu cơ và chết — thể hiện tính thống nhất giữa rễ và lá."
   },
   {
     "id": "SCI7_33_10",
@@ -6268,7 +6268,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Các hoạt động sống liên kết qua điều gì?",
-    "explanation": "Các hoạt động sống liên kết chặt chẽ qua dòng vật chất và năng lượng, tạo thành một hệ thống thống nhất; khi một mắt xích bị rối loạn, dòng vật chất - năng lượng bị gián đoạn nên các hoạt động khác cũng bị ảnh hưởng."
+    "explanation": "Bước 1: Xem cơ thể sinh vật như một hệ thống liên kết bởi dòng vật chất và dòng năng lượng.\nBước 2: Khi một mắt xích (một hoạt động sống) bị rối loạn, dòng vật chất – năng lượng bị gián đoạn.\nBước 3: Hệ quả là sự rối loạn lan truyền sang các hoạt động sống khác."
   },
   {
     "id": "SCI7_34_01",
@@ -6278,16 +6278,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 2 KHTN 7 (Tổng hợp Sinh - Lí - Hoá)",
     "category": "biology",
     "difficulty": "easy",
-    "question": "Bào quan nào thực hiện quang hợp?",
+    "question": "Ở người, quá trình trao đổi khí giữa không khí và máu diễn ra trực tiếp tại bộ phận nào?",
     "options": [
-      "Ti thể",
-      "Không bào",
-      "Nhân",
-      "Lục lạp"
+      "Thanh quản",
+      "Phế nang",
+      "Khí quản",
+      "Khoang mũi"
     ],
-    "correctIndex": 3,
-    "hint": "Chứa chất diệp lục.",
-    "explanation": "Lục lạp chứa chất diệp lục là bào quan thực hiện quang hợp."
+    "correctIndex": 1,
+    "hint": "Các túi khí nhỏ có mao mạch bao quanh trong phổi.",
+    "explanation": "Bước 1: Lần theo đường đi của không khí khi hít vào: mũi → hầu → thanh quản → khí quản → phế quản → phế nang.\nBước 2: Các cơ quan phía trên chủ yếu làm nhiệm vụ dẫn khí; phế nang có thành mỏng và lưới mao mạch dày đặc.\nBước 3: Quá trình trao đổi khí giữa không khí và máu diễn ra trực tiếp tại phế nang."
   },
   {
     "id": "SCI7_34_02",
@@ -6297,16 +6297,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 2 KHTN 7 (Tổng hợp Sinh - Lí - Hoá)",
     "category": "biology",
     "difficulty": "easy",
-    "question": "Bào quan nào thực hiện hô hấp tế bào?",
+    "question": "Chất hữu cơ do lá cây tổng hợp được vận chuyển tới thân, rễ và quả nhờ loại mạch nào?",
     "options": [
-      "Màng tế bào",
-      "Ti thể",
-      "Lục lạp",
-      "Nhân"
+      "Mạch gỗ",
+      "Biểu bì thân",
+      "Mô phân sinh đỉnh",
+      "Mạch rây"
     ],
-    "correctIndex": 1,
-    "hint": "\"Nhà máy năng lượng\" của tế bào.",
-    "explanation": "Ti thể là bào quan thực hiện hô hấp tế bào."
+    "correctIndex": 3,
+    "hint": "Loại mạch nằm ở lớp vỏ thân cây.",
+    "explanation": "Bước 1: Phân biệt chức năng hai loại mạch dẫn trong thân cây: mạch gỗ và mạch rây.\nBước 2: Mạch gỗ dẫn nước – muối khoáng từ rễ lên lá; mạch rây dẫn chất hữu cơ từ lá tới thân, rễ, hoa, quả.\nBước 3: Chọn mạch rây."
   },
   {
     "id": "SCI7_34_03",
@@ -6316,16 +6316,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 2 KHTN 7 (Tổng hợp Sinh - Lí - Hoá)",
     "category": "biology",
     "difficulty": "easy",
-    "question": "Nam châm có mấy cực?",
+    "question": "Bộ phận nào ở hoa có chứa noãn phát triển thành hạt sau khi thụ tinh?",
     "options": [
-      "Hai cực",
-      "Một cực",
-      "Ba cực",
-      "Bốn cực"
+      "Đài hoa",
+      "Cánh hoa",
+      "Bầu nhuỵ",
+      "Bao phấn"
     ],
-    "correctIndex": 0,
-    "hint": "Bắc và Nam.",
-    "explanation": "Mọi nam châm đều có hai cực: cực Bắc và cực Nam."
+    "correctIndex": 2,
+    "hint": "Phần phình to nằm ở đáy nhuỵ hoa.",
+    "explanation": "Bước 1: Xác định vị trí chứa noãn ở hoa của thực vật hạt kín.\nBước 2: Bầu nhuỵ (phần phình to ở đáy nhuỵ) chứa các noãn bên trong; sau thụ tinh noãn phát triển thành hạt còn bầu nhuỵ thành quả.\nBước 3: Chọn bầu nhuỵ."
   },
   {
     "id": "SCI7_34_04",
@@ -6344,7 +6344,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Dòng đi lên.",
-    "explanation": "Mạch gỗ vận chuyển nước và muối khoáng từ rễ lên thân, lá."
+    "explanation": "Bước 1: Nhớ chiều và chất vận chuyển của mạch gỗ trong thực vật.\nBước 2: Mạch gỗ tạo dòng đi lên từ rễ lên thân và lá để cung cấp nước và muối khoáng.\nBước 3: Chọn nước và muối khoáng từ rễ lên lá."
   },
   {
     "id": "SCI7_34_05",
@@ -6354,16 +6354,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 2 KHTN 7 (Tổng hợp Sinh - Lí - Hoá)",
     "category": "biology",
     "difficulty": "medium",
-    "question": "Nguyên liệu của quang hợp là gì?",
+    "question": "Khi rễ cây bị úng nước kéo dài, vì sao cây vẫn có biểu hiện héo lá?",
     "options": [
-      "Chỉ nước",
-      "Glucose và oxygen",
-      "Chỉ oxygen",
-      "Nước, carbon dioxide và năng lượng ánh sáng"
+      "Lá cây bị mất hết chất diệp lục",
+      "Rễ thiếu oxygen nên hô hấp yếu và giảm khả năng hút nước",
+      "Thân cây bị cắt đứt toàn bộ mạch rây",
+      "Ánh sáng mặt trời không thể chiếu tới lá"
     ],
-    "correctIndex": 3,
-    "hint": "Chất lấy vào để tổng hợp.",
-    "explanation": "Nguyên liệu của quang hợp là nước, carbon dioxide và năng lượng ánh sáng."
+    "correctIndex": 1,
+    "hint": "Rễ cần oxygen trong khe đất để hô hấp và hút nước.",
+    "explanation": "Bước 1: Xét điều kiện để tế bào lông hút của rễ hoạt động hút nước bình thường: cần năng lượng từ hô hấp tế bào.\nBước 2: Khi đất bị úng nước, oxygen trong khe đất bị đẩy ra hết làm rễ thiếu oxygen nên hô hấp yếu và giảm hút nước.\nBước 3: Do thiếu nước chuyển lên lá, cây vẫn biểu hiện héo lá dù đang ngập nước."
   },
   {
     "id": "SCI7_34_06",
@@ -6373,16 +6373,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 2 KHTN 7 (Tổng hợp Sinh - Lí - Hoá)",
     "category": "biology",
     "difficulty": "medium",
-    "question": "Rễ cây mọc hướng xuống đất là biểu hiện của tính gì?",
+    "question": "Hành vi nào sau đây là ví dụ điển hình về tập tính học được ở động vật?",
     "options": [
-      "Tính hướng tiếp xúc",
-      "Tính hướng sáng",
-      "Tính hướng đất (hướng trọng lực)",
-      "Tính hướng hoá"
+      "Chim non vừa nở đã biết há miệng đòi ăn",
+      "Nhện con tự biết giăng tơ theo mẫu của loài",
+      "Gà con mới nở đi theo vật chuyển động đầu tiên",
+      "Khỉ biết dùng que khều thức ăn sau nhiều lần thử"
     ],
-    "correctIndex": 2,
-    "hint": "Theo chiều trọng lực.",
-    "explanation": "Rễ mọc hướng xuống theo chiều trọng lực là tính hướng đất."
+    "correctIndex": 3,
+    "hint": "Tìm hành vi hình thành nhờ trải nghiệm và rút kinh nghiệm.",
+    "explanation": "Bước 1: Phân loại các hành vi: chim non há miệng, nhện giăng tơ và gà con đi theo vật chuyển động (in vết) đều có tính bẩm sinh/bản năng.\nBước 2: Khỉ dùng que khều thức ăn sau nhiều lần thử là hành vi rút kinh nghiệm trong đời sống cá thể.\nBước 3: Đó là ví dụ điển hình về tập tính học được."
   },
   {
     "id": "SCI7_34_07",
@@ -6392,16 +6392,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề thi thử Học kỳ 2 KHTN 7 (Tổng hợp Sinh - Lí - Hoá)",
     "category": "biology",
     "difficulty": "medium",
-    "question": "Cách nào làm tăng lực từ của nam châm điện?",
+    "question": "Trong nông nghiệp, mục đích chính của việc ghép cành cây ăn quả là gì?",
     "options": [
-      "Tăng cường độ dòng điện hoặc tăng số vòng dây",
-      "Giảm dòng điện",
-      "Bỏ lõi sắt",
-      "Giảm số vòng dây"
+      "Tăng sự biến dị di truyền giữa các cây con",
+      "Kết hợp đặc tính tốt của cành ghép với gốc ghép khoẻ mạnh",
+      "Làm cho cây hoàn toàn không cần tưới nước",
+      "Biến cây sinh sản vô tính thành sinh sản hữu tính"
     ],
-    "correctIndex": 0,
-    "hint": "Dòng lớn hơn, nhiều vòng hơn.",
-    "explanation": "Lực từ tăng khi tăng cường độ dòng điện hoặc tăng số vòng dây của ống dây."
+    "correctIndex": 1,
+    "hint": "Lấy ưu điểm của cả phần gốc và phần cành giống.",
+    "explanation": "Bước 1: Xác định bản chất của ghép cành: lấy chồi/cành của cây giống tốt gắn lên gốc ghép khoẻ, chịu bệnh tốt.\nBước 2: Ghép cành là nhân giống vô tính nên không tạo biến dị di truyền như gieo hạt.\nBước 3: Mục đích chính là kết hợp đặc tính tốt của cành ghép với gốc ghép khoẻ mạnh."
   },
   {
     "id": "SCI7_34_08",
@@ -6420,7 +6420,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Có kết hợp giao tử không?",
-    "explanation": "Giâm cành, chiết cành không có sự kết hợp giao tử nên là sinh sản vô tính, giúp giữ nguyên đặc tính của cây mẹ."
+    "explanation": "Bước 1: Kiểm tra xem giâm cành, chiết cành có sự kết hợp giữa giao tử đực và giao tử cái hay không → không có.\nBước 2: Cây con được tạo ra trực tiếp từ bộ phận sinh dưỡng của cây mẹ.\nBước 3: Chọn sinh sản vô tính."
   },
   {
     "id": "SCI7_34_09",
@@ -6439,7 +6439,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "So sánh quang hợp và hô hấp theo thời gian.",
-    "explanation": "Ban đêm không có ánh sáng nên cây chỉ hô hấp: hút O₂, thải CO₂. Ban ngày quang hợp diễn ra mạnh hơn hô hấp nên tổng thể cây hút CO₂ và thải O₂."
+    "explanation": "Bước 1: Ban ngày có ánh sáng, quang hợp diễn ra mạnh hơn hô hấp → tổng thể cây lấy CO₂ và thải O₂.\nBước 2: Ban đêm không có ánh sáng, cây ngừng quang hợp nhưng vẫn hô hấp → cây lấy O₂ và thải CO₂.\nBước 3: Chọn đáp án mô tả đúng sự chênh lệch này theo ngày – đêm."
   },
   {
     "id": "SCI7_34_10",
@@ -6458,7 +6458,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Nguyên tố di động biểu hiện thiếu ở lá già trước.",
-    "explanation": "Nitrogen di động trong cây nên khi thiếu, cây rút nitrogen từ lá già lên lá non, làm lá già vàng trước. Cách xử lí là bón bổ sung phân đạm với lượng hợp lí, tránh bón quá nhiều gây độc và ô nhiễm."
+    "explanation": "Bước 1: Dựa vào tính di động của nitrogen (N): khi thiếu, cây rút N từ lá già lên nuôi lá non nên lá già vàng trước.\nBước 2: Nguyên tố nitrogen là thành phần chính trong phân đạm.\nBước 3: Cách xử lí hợp lí là bón bổ sung phân đạm với lượng vừa phải (tránh bón thừa gây độc và ô nhiễm)."
   },
   {
     "id": "SCI7_35_01",
@@ -6468,16 +6468,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề kiểm tra đánh giá chất lượng cuối năm KHTN 7",
     "category": "physics",
     "difficulty": "easy",
-    "question": "Nguyên tố hoá học được xác định bởi đại lượng nào?",
+    "question": "Khi đặt hai kim nam châm nhỏ thẳng hàng gần nhau, nếu cực Bắc kim thứ nhất hút cực kia của kim thứ hai thì đó là cực nào?",
     "options": [
-      "Khối lượng nguyên tử",
-      "Số proton trong hạt nhân",
-      "Số neutron",
-      "Số lớp electron"
+      "Cực Bắc (N)",
+      "Cả hai cực cùng lúc",
+      "Phần trung tâm không cực",
+      "Cực Nam (S)"
     ],
-    "correctIndex": 1,
-    "hint": "Số proton là đặc trưng.",
-    "explanation": "Nguyên tố hoá học được xác định bởi số proton trong hạt nhân."
+    "correctIndex": 3,
+    "hint": "Hai cực khác tên của nam châm thì hút nhau.",
+    "explanation": "Bước 1: Áp dụng quy tắc tương tác giữa hai cực nam châm: cùng tên đẩy nhau, khác tên hút nhau.\nBước 2: Vì cực Bắc (N) của kim thứ nhất đang HÚT cực đối diện của kim thứ hai nên đó phải là cực khác tên với cực Bắc.\nBước 3: Chọn cực Nam (S)."
   },
   {
     "id": "SCI7_35_02",
@@ -6487,16 +6487,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề kiểm tra đánh giá chất lượng cuối năm KHTN 7",
     "category": "physics",
     "difficulty": "easy",
-    "question": "Công thức tính tốc độ là gì?",
+    "question": "Một người đi bộ đều với tốc độ 1,5 m/s. Sau 10 giây, người đó đi được quãng đường bao nhiêu?",
     "options": [
-      "v = s × t",
-      "v = t : s",
-      "v = s : t",
-      "v = s + t"
+      "6,7 m",
+      "11,5 m",
+      "15 m",
+      "150 m"
     ],
     "correctIndex": 2,
-    "hint": "Quãng đường chia thời gian.",
-    "explanation": "Tốc độ v = s : t."
+    "hint": "Áp dụng công thức s = v × t.",
+    "explanation": "Bước 1: Tóm tắt dữ kiện: tốc độ v = 1,5 m/s, thời gian t = 10 s.\nBước 2: Áp dụng công thức quãng đường: s = v × t = 1,5 × 10 = 15 m.\nBước 3: Chọn 15 m."
   },
   {
     "id": "SCI7_35_03",
@@ -6515,7 +6515,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 3,
     "hint": "Số dao động mỗi giây.",
-    "explanation": "Độ cao của âm phụ thuộc vào tần số dao động: tần số càng lớn thì âm càng cao."
+    "explanation": "Bước 1: Phân biệt độ cao (bổng/trầm) và độ to (mạnh/nhẹ) của âm thanh.\nBước 2: Độ cao phụ thuộc tần số dao động: tần số càng lớn âm nghe càng cao.\nBước 3: Chọn tần số dao động."
   },
   {
     "id": "SCI7_35_04",
@@ -6525,16 +6525,16 @@ export const QUESTION_BANK_SCI7 = [
     "topic": "Đề kiểm tra đánh giá chất lượng cuối năm KHTN 7",
     "category": "physics",
     "difficulty": "easy",
-    "question": "Sản phẩm của hô hấp tế bào là gì?",
+    "question": "Chùm sáng gồm các tia sáng ngày càng loe rộng ra trên đường truyền gọi là chùm sáng gì?",
     "options": [
-      "Chỉ glucose",
-      "Chỉ oxygen",
-      "Glucose và oxygen",
-      "Carbon dioxide, nước và năng lượng"
+      "Chùm sáng song song",
+      "Chùm sáng phân kì",
+      "Chùm sáng hội tụ",
+      "Chùm sáng phản xạ"
     ],
-    "correctIndex": 3,
-    "hint": "Ngược với quang hợp.",
-    "explanation": "Sản phẩm của hô hấp tế bào là carbon dioxide, nước và năng lượng."
+    "correctIndex": 1,
+    "hint": "Giống chùm sáng phát ra từ bóng đèn pin.",
+    "explanation": "Bước 1: Phân biệt ba dạng chùm sáng cơ bản: song song (không giao nhau), hội tụ (gặp nhau tại một điểm) và phân kì (loe rộng ra).\nBước 2: Chùm sáng ngày càng loe rộng ra trên đường truyền (như đèn pin chiếu rộng) là chùm sáng phân kì.\nBước 3: Chọn chùm sáng phân kì."
   },
   {
     "id": "SCI7_35_05",
@@ -6553,7 +6553,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Chia cho 3,6.",
-    "explanation": "108 km/h = 108 : 3,6 = 30 m/s."
+    "explanation": "Bước 1: Áp dụng quy tắc đổi km/h sang m/s bằng cách chia cho 3,6.\nBước 2: Tính toán: 108 : 3,6 = 30 m/s.\nBước 3: Chọn 30 m/s."
   },
   {
     "id": "SCI7_35_06",
@@ -6572,7 +6572,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Áp dụng 2 · a = 3 · II.",
-    "explanation": "Theo quy tắc hoá trị: 2 · a = 3 · II = 6, suy ra a = III."
+    "explanation": "Bước 1: Đặt hoá trị của aluminium (Al) trong Al₂O₃ là a, biết O có hoá trị II.\nBước 2: Áp dụng quy tắc hoá trị: 2 · a = 3 · II = 6 ⇒ a = 6 : 2 = III.\nBước 3: Chọn III."
   },
   {
     "id": "SCI7_35_07",
@@ -6591,7 +6591,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 1,
     "hint": "Tính góc tới với pháp tuyến trước.",
-    "explanation": "Góc tới = 90° − 25° = 65°; theo định luật phản xạ, góc phản xạ = 65°."
+    "explanation": "Bước 1: Pháp tuyến vuông góc mặt gương nên góc tới i = 90° − 25° = 65°.\nBước 2: Áp dụng định luật phản xạ ánh sáng: góc phản xạ i' = i = 65°.\nBước 3: Chọn 65°."
   },
   {
     "id": "SCI7_35_08",
@@ -6610,7 +6610,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 0,
     "hint": "Đa dạng di truyền có lợi gì?",
-    "explanation": "Sinh sản hữu tính tạo con có tổ hợp di truyền của cả bố và mẹ nên đa dạng, giúp loài thích nghi tốt hơn khi môi trường thay đổi."
+    "explanation": "Bước 1: So sánh đặc điểm di truyền của con sinh ra từ sinh sản hữu tính và vô tính.\nBước 2: Sinh sản hữu tính kết hợp vật chất di truyền từ bố và mẹ nên tạo đời con đa dạng.\nBước 3: Sự đa dạng di truyền giúp quần thể thích nghi tốt hơn khi môi trường thay đổi."
   },
   {
     "id": "SCI7_35_09",
@@ -6629,7 +6629,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Âm đi cả đi và về.",
-    "explanation": "Quãng đường âm đi = 340 × 2 = 680 m. Thời gian = 680 : 340 = 2 s."
+    "explanation": "Bước 1: Âm đi từ người tới vách núi rồi dội ngược lại nên tổng quãng đường s = 340 × 2 = 680 m.\nBước 2: Áp dụng công thức thời gian: t = s : v = 680 : 340 = 2 s.\nBước 3: Chọn 2 s."
   },
   {
     "id": "SCI7_35_10",
@@ -6648,7 +6648,7 @@ export const QUESTION_BANK_SCI7 = [
     ],
     "correctIndex": 2,
     "hint": "Tìm số proton trước rồi tra vị trí.",
-    "explanation": "Số proton = 24 − 12 = 12, đó là magnesium (Mg). Mg có 3 lớp electron và 2 electron lớp ngoài cùng nên thuộc chu kì 3, nhóm IIA."
+    "explanation": "Bước 1: Tính số proton (Z) = khối lượng nguyên tử − số neutron = 24 − 12 = 12 (nguyên tố magnesium, Mg).\nBước 2: Phân bố 12 electron theo các lớp: 2, 8, 2 (gồm 3 lớp electron và 2 electron lớp ngoài cùng).\nBước 3: Vậy T thuộc chu kì 3, nhóm IIA (là magnesium)."
   }
 ];
 

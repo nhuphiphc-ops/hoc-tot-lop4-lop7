@@ -1936,17 +1936,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Truyền thống dân tộc là",
+    "question": "Hành vi nào dưới đây thể hiện thiết thực lòng tự hào về truyền thống hiếu học của dân tộc Việt Nam?",
     "options": [
-      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại",
-      "những quy định pháp luật mới được ban hành gần đây",
-      "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-      "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào"
+      "Chỉ khoe khoang thành tích của ông cha trên mạng xã hội nhưng bản thân thường xuyên bỏ học",
+      "Coi thường các môn học xã hội vì cho rằng chỉ cần tập trung vào một vài môn để đi thi",
+      "Chủ động tìm tòi kiến thức mới, giúp đỡ bạn cùng tiến và tham gia các câu lạc bộ học tập",
+      "Học tủ theo đề cương để đạt điểm cao tạm thời rồi quên hết kiến thức sau kì kiểm tra"
     ],
     "correctIndex": 2,
-    "correctAnswer": "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-    "hint": "Truyền thống dân tộc là những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ.",
-    "explanation": "Truyền thống dân tộc là những giá trị tốt đẹp về tư tưởng, đạo đức, lối sống được hình thành, lưu truyền qua nhiều thế hệ, trở thành bản sắc riêng của dân tộc."
+    "correctAnswer": "Chủ động tìm tòi kiến thức mới, giúp đỡ bạn cùng tiến và tham gia các câu lạc bộ học tập",
+    "hint": "Hãy nghĩ đến hành động cụ thể thể hiện tinh thần ham học hỏi và tiếp nối truyền thống hiếu học.",
+    "explanation": "Tự hào về truyền thống hiếu học không chỉ dừng ở lời nói mà phải được cụ thể hoá bằng ý thức tự học, khám phá tri thức, hỗ trợ bạn bè cùng tiến bộ và trân trọng giá trị của việc học tập lâu dài."
   },
   {
     "id": "Civ8_W9_Q2",
@@ -1957,17 +1957,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lao động sáng tạo là",
+    "question": "Khi thực hiện một dự án thuyết trình nhóm, cách làm nào sau đây thể hiện rõ tinh thần lao động sáng tạo?",
     "options": [
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
-      "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi",
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn"
+      "Kết hợp sơ đồ tư duy, tiểu phẩm ngắn và câu hỏi tương tác để nội dung bài học sinh động hơn",
+      "Sao chép nguyên văn nội dung từ sách giáo khoa lên trang chiếu rồi đọc lại từ đầu đến cuối",
+      "Nhờ người thân làm toàn bộ bài thuyết trình để đảm bảo cả nhóm nhận được điểm tối đa",
+      "Lặp lại y nguyên cách trình bày cũ của các nhóm trước vì sợ thay đổi sẽ dễ gặp sai sót"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-    "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
-    "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, cải tiến phương pháp, cách thức làm việc để đạt hiệu quả, năng suất cao hơn."
+    "correctIndex": 0,
+    "correctAnswer": "Kết hợp sơ đồ tư duy, tiểu phẩm ngắn và câu hỏi tương tác để nội dung bài học sinh động hơn",
+    "hint": "Lao động sáng tạo gắn liền với việc tìm tòi cách làm mới mẻ, hiệu quả và phù hợp thực tế.",
+    "explanation": "Đổi mới hình thức trình bày bằng sơ đồ tư duy, tình huống minh hoạ và tương tác giúp người nghe dễ hiểu, nhớ lâu hơn, đồng thời rèn luyện tư duy cải tiến trong học tập."
   },
   {
     "id": "Civ8_W9_Q3",
@@ -1978,17 +1978,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bảo vệ lẽ phải là",
+    "question": "Nếu phát hiện một bạn thân trong lớp cố tình quay cóp tài liệu trong giờ kiểm tra, học sinh biết bảo vệ lẽ phải nên xử lí như thế nào?",
     "options": [
-      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân",
-      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-      "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
-      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện"
+      "Đăng ảnh bạn quay cóp lên nhóm mạng xã hội để mọi người cùng chế giễu, chỉ trích",
+      "Hỏi mượn tài liệu của bạn để chép theo nhằm giữ điểm số ngang bằng nhau",
+      "Nhắm mắt làm ngơ vì sợ làm mất tình bạn lâu năm giữa hai người trong tập thể lớp",
+      "Khuyên nhủ bạn chấm dứt hành vi gian lận và góp ý thẳng thắn hoặc báo giáo viên nếu bạn vẫn tiếp diễn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-    "hint": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, đấu tranh chống lại điều sai trái.",
-    "explanation": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo điều đúng đắn, dũng cảm đấu tranh, phê phán những việc làm sai trái."
+    "correctIndex": 3,
+    "correctAnswer": "Khuyên nhủ bạn chấm dứt hành vi gian lận và góp ý thẳng thắn hoặc báo giáo viên nếu bạn vẫn tiếp diễn",
+    "hint": "Bảo vệ lẽ phải đòi hỏi tôn trọng sự trung thực, công bằng và ứng xử văn minh, đúng mực.",
+    "explanation": "Che giấu gian lận làm tổn hại tính công bằng học đường và khiến bạn tiếp tục sai phạm. Cách xử lí đúng là nhắc nhở chân thành, giữ thái độ thẳng thắn và nhờ thầy cô hỗ trợ đúng kênh khi cần thiết."
   },
   {
     "id": "Civ8_W9_Q4",
@@ -1999,17 +1999,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực gia đình là",
+    "question": "Số điện thoại tổng đài quốc gia bảo vệ trẻ em hoạt động miễn phí 24/7 tại Việt Nam để hỗ trợ khẩn cấp khi trẻ em bị bạo lực gia đình là số nào?",
     "options": [
-      "hành vi hoàn toàn không gây ra bất kì tổn hại nào cho các thành viên trong gia đình",
-      "chỉ là những xung đột, tranh cãi nhỏ hoàn toàn bình thường trong mọi gia đình",
-      "hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình",
-      "chỉ xảy ra giữa những người không có bất kì quan hệ gia đình nào với nhau"
+      "114",
+      "111",
+      "115",
+      "113"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình",
-    "hint": "Bạo lực gia đình là hành vi cố ý gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình.",
-    "explanation": "Bạo lực gia đình là hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình."
+    "correctIndex": 1,
+    "correctAnswer": "111",
+    "hint": "Đây là đường dây nóng riêng dành cho việc tiếp nhận thông tin, tư vấn và bảo vệ trẻ em.",
+    "explanation": "Tổng đài quốc gia bảo vệ trẻ em 111 hoạt động miễn phí 24/7 để tiếp nhận phản ánh, tư vấn tâm lí và kết nối hỗ trợ khẩn cấp cho trẻ em bị bạo lực, xâm hại; còn 113 là cảnh sát, 114 là cứu hoả, 115 là cấp cứu y tế."
   },
   {
     "id": "Civ8_W9_Q5",
@@ -2020,17 +2020,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc bảo vệ môi trường lại được coi là trách nhiệm chung của toàn xã hội, chứ không chỉ là trách nhiệm riêng của các cơ quan quản lí nhà nước?",
+    "question": "Vì sao việc phân loại rác thải ngay tại nguồn ở mỗi hộ gia đình lại mang lại hiệu quả bảo vệ môi trường cao hơn so với thu gom chung một chỗ rồi mới xử lí?",
     "options": [
-      "Tình trạng ô nhiễm, suy thoái môi trường thường bắt nguồn từ hành vi, thói quen của rất nhiều cá nhân, tổ chức khác nhau, việc khắc phục hiệu quả đòi hỏi sự chung tay từ tất cả các thành viên trong xã hội",
-      "Vì các cơ quan quản lí nhà nước hoàn toàn không có bất kì trách nhiệm nào liên quan đến việc bảo vệ môi trường",
-      "Vì tình trạng ô nhiễm môi trường hoàn toàn không liên quan gì đến hành vi, thói quen của các cá nhân trong xã hội",
-      "Vì việc bảo vệ môi trường chỉ cần một số ít cá nhân thực hiện là đã đủ hiệu quả cho toàn xã hội"
+      "Giúp thay đổi hoàn toàn thành phần hoá học độc hại của pin cũ và rác thải điện tử thành chất vô hại",
+      "Giúp các hộ gia đình không cần đóng phí vệ sinh môi trường định kì cho đơn vị thu gom tại địa phương",
+      "Làm cho toàn bộ rác thải sinh hoạt tự phân huỷ hoàn toàn trong vòng vài giờ mà không cần bất kì nhà máy xử lí nào",
+      "Giúp tái chế hiệu quả nhóm rác nhựa, giấy, kim loại, tận dụng rác hữu cơ làm phân bón và giảm lượng rác phải chôn lấp, đốt bỏ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tình trạng ô nhiễm, suy thoái môi trường thường bắt nguồn từ hành vi, thói quen của rất nhiều cá nhân, tổ chức khác nhau, việc khắc phục hiệu quả đòi hỏi sự chung tay từ tất cả các thành viên trong xã hội",
-    "hint": "Tình trạng ô nhiễm thường bắt nguồn từ hành vi của rất nhiều cá nhân, tổ chức khác nhau, việc khắc phục đòi hỏi sự chung tay từ tất cả mọi thành viên trong xã hội.",
-    "explanation": "Ô nhiễm môi trường bắt nguồn từ vô số hành vi tiêu dùng, sản xuất, sinh hoạt hằng ngày, việc ngăn ngừa hiệu quả cần sự thay đổi tự giác từ tất cả mọi người, không chỉ dựa vào nhà nước."
+    "correctIndex": 3,
+    "correctAnswer": "Giúp tái chế hiệu quả nhóm rác nhựa, giấy, kim loại, tận dụng rác hữu cơ làm phân bón và giảm lượng rác phải chôn lấp, đốt bỏ",
+    "hint": "Hãy nghĩ đến khả năng tái chế, làm phân hữu cơ và giảm tải cho bãi chôn lấp khi rác không bị lẫn tạp.",
+    "explanation": "Khi rác được phân loại từ đầu (hữu cơ, tái chế, rác còn lại/nguy hại), nguồn nguyên liệu tái chế không bị nhiễm bẩn, rác hữu cơ có thể ủ phân vi sinh và rác nguy hại được xử lí riêng, giảm ô nhiễm đất, nước, không khí."
   },
   {
     "id": "Civ8_W9_Q6",
@@ -2062,17 +2062,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc giáo dục ý thức bảo vệ môi trường cho học sinh cần chú trọng cả về nhận thức lẫn hành động thực tế cụ thể, thay vì chỉ dừng lại ở việc truyền đạt kiến thức lí thuyết.",
+    "question": "Đánh giá vì sao một học sinh muốn duy trì lối sống xanh bền vững cần kết hợp việc đặt mục tiêu cá nhân cụ thể với tinh thần dũng cảm bảo vệ lẽ phải trước hành vi gây ô nhiễm.",
     "options": [
-      "Nhận thức đúng đắn là điều kiện cần nhưng chưa đủ; nếu chỉ có kiến thức lí thuyết mà không thực hành, rèn luyện thói quen hành động cụ thể, khoảng cách giữa nhận thức và hành vi thực tế vẫn có thể tồn tại",
-      "Việc giáo dục ý thức bảo vệ môi trường chỉ cần tập trung hoàn toàn vào kiến thức lí thuyết là đã đủ hiệu quả, không cần bất kì hoạt động thực hành nào",
-      "Nhận thức về tầm quan trọng của bảo vệ môi trường luôn luôn tự động chuyển hoá thành hành động thực tế mà không cần bất kì sự rèn luyện, thực hành nào thêm",
-      "Việc rèn luyện thói quen hành động cụ thể bảo vệ môi trường hoàn toàn không có bất kì giá trị giáo dục nào so với việc chỉ học lí thuyết"
+      "Chỉ cần tự đặt mục tiêu riêng cho cá nhân vì các hành vi xả rác của người xung quanh không ảnh hưởng đến không gian sống chung",
+      "Chỉ cần nhắc nhở người khác giữ vệ sinh môi trường là đủ, bản thân không nhất thiết phải thay đổi thói quen sinh hoạt hằng ngày",
+      "Mục tiêu cá nhân giúp duy trì kỉ luật hành động lâu dài ở bản thân, còn bảo vệ lẽ phải giúp lan toả chuẩn mực đúng đắn và ngăn chặn hành vi gây hại chung",
+      "Mục tiêu cá nhân và việc bảo vệ lẽ phải là hai phẩm chất đối lập nhau nên khó có thể rèn luyện song song trong môi trường học đường"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nhận thức đúng đắn là điều kiện cần nhưng chưa đủ; nếu chỉ có kiến thức lí thuyết mà không thực hành, rèn luyện thói quen hành động cụ thể, khoảng cách giữa nhận thức và hành vi thực tế vẫn có thể tồn tại",
-    "hint": "Nhận thức đúng đắn là điều kiện cần nhưng chưa đủ; nếu chỉ có kiến thức lí thuyết mà không thực hành, khoảng cách giữa nhận thức và hành vi thực tế vẫn có thể tồn tại.",
-    "explanation": "Có khoảng cách thường gặp giữa hiểu biết lí thuyết và hành vi thực tế, chỉ khi kết hợp cả kiến thức và thực hành cụ thể, kiến thức đã học mới thực sự chuyển hoá thành hành động bảo vệ môi trường bền vững."
+    "correctIndex": 2,
+    "correctAnswer": "Mục tiêu cá nhân giúp duy trì kỉ luật hành động lâu dài ở bản thân, còn bảo vệ lẽ phải giúp lan toả chuẩn mực đúng đắn và ngăn chặn hành vi gây hại chung",
+    "hint": "Cân nhắc vai trò của sự tự giác bên trong bản thân kết hợp với tác động tích cực đến cộng đồng xung quanh.",
+    "explanation": "Lối sống xanh không thể bền vững nếu thiếu tự giác thực hành đều đặn theo mục tiêu rõ ràng. Đồng thời, khi mạnh dạn lên tiếng góp ý văn minh trước hành vi xả rác hay phá hoại môi trường, học sinh góp phần bảo vệ lợi ích cộng đồng và xây dựng nếp sống chung tích cực."
   },
   {
     "id": "Civ8_W9_Q8",
@@ -2104,17 +2104,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lao động cần cù là",
+    "question": "Biểu hiện nào dưới đây phản ánh rõ nhất đức tính lao động cần cù của học sinh lớp 8 trong sinh hoạt hằng ngày?",
     "options": [
-      "hoàn toàn không quan tâm đến kết quả công việc",
-      "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
-      "chỉ làm việc khi có người khác giám sát, nhắc nhở",
-      "sự lười biếng, trốn tránh công việc được giao"
+      "Chỉ làm việc nhà khi có khách đến chơi hoặc khi cha mẹ hứa sẽ thưởng tiền mặt",
+      "Làm thật nhanh cho xong việc trực nhật rồi bỏ dở khi lớp vẫn còn nhiều rác chưa quét",
+      "Chủ động dọn dẹp góc học tập, phụ giúp việc nhà đều đặn mỗi ngày và kiên trì hoàn thành bài tập khó",
+      "Thường xuyên trì hoãn bài tập về nhà đến sát giờ đi học mới vội vàng chép của bạn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
-    "hint": "Lao động cần cù là sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc.",
-    "explanation": "Lao động cần cù là sự chăm chỉ, chịu khó, kiên trì, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ được giao."
+    "correctIndex": 2,
+    "correctAnswer": "Chủ động dọn dẹp góc học tập, phụ giúp việc nhà đều đặn mỗi ngày và kiên trì hoàn thành bài tập khó",
+    "hint": "Đức tính cần cù gắn liền với sự chăm chỉ, bền bỉ, đều đặn và tự giác.",
+    "explanation": "Lao động cần cù là làm việc siêng năng, kiên trì, đều đặn và có trách nhiệm đến cùng, ngay cả với những công việc nhỏ nhặt hằng ngày mà không cần nhắc nhở hay đổi lấy phần thưởng tức thời."
   },
   {
     "id": "Civ8_W9_Q10",
@@ -3196,17 +3196,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Truyền thống dân tộc là",
+    "question": "Việc làm nào dưới đây thể hiện thiết thực việc kế thừa truyền thống \"uống nước nhớ nguồn\" của dân tộc Việt Nam?",
     "options": [
-      "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại",
-      "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào",
-      "những quy định pháp luật mới được ban hành gần đây"
+      "Cho rằng công lao của thế hệ đi trước chỉ có giá trị trong quá khứ, không liên quan đến hiện tại",
+      "Tặng quà thật đắt tiền cho thầy cô để mong được ưu ái điểm số cao hơn các bạn cùng lớp",
+      "Kính trọng, biết ơn công lao của ông bà, cha mẹ, thầy cô và tích cực tham gia tri ân người có công với đất nước",
+      "Chỉ bày tỏ lòng biết ơn bằng những lời chúc sáo rỗng trên mạng khi đến dịp lễ lớn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-    "hint": "Truyền thống dân tộc là những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ.",
-    "explanation": "Truyền thống dân tộc là những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc, trở thành bản sắc riêng."
+    "correctIndex": 2,
+    "correctAnswer": "Kính trọng, biết ơn công lao của ông bà, cha mẹ, thầy cô và tích cực tham gia tri ân người có công với đất nước",
+    "hint": "Truyền thống \"uống nước nhớ nguồn\" đề cao lòng biết ơn chân thành và hành động tri ân thiết thực.",
+    "explanation": "Biết ơn ông bà, cha mẹ, thầy cô và những người có công là cốt lõi của đạo lí \"uống nước nhớ nguồn\", được thể hiện qua thái độ lễ phép, chăm sóc, học tập tốt và hành động tri ân chân thành, trong sáng."
   },
   {
     "id": "Civ8_W15_Q2",
@@ -3217,17 +3217,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực tinh thần trong gia đình có thể bao gồm hành vi",
+    "question": "Trong gia đình, tình huống nào sau đây là biểu hiện rõ nét của hành vi bạo lực tinh thần đối với trẻ em?",
     "options": [
-      "chửi mắng, xúc phạm, đe doạ, cô lập thành viên khác trong gia đình",
-      "chỉ những hành vi gây tổn thương về mặt thể chất, không liên quan đến tinh thần",
-      "hoàn toàn không gây ra bất kì ảnh hưởng nào đến tâm lí của người bị bạo hành",
-      "chỉ xảy ra khi có sự chứng kiến trực tiếp của người ngoài"
+      "Nhắc nhở con giữ gìn vệ sinh phòng ở và đi ngủ đúng giờ để bảo vệ sức khoẻ",
+      "Liên tục mắng mỏ, hạ nhục và so sánh con kém cỏi trước mặt bạn bè, họ hàng khiến con tự ti, sợ hãi",
+      "Trao đổi nhẹ nhàng về điểm kiểm tra chưa tốt để cùng con tìm phương pháp học phù hợp hơn",
+      "Thống nhất với con quy định giới hạn thời gian chơi trò chơi điện tử vào các buổi tối trong tuần"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "chửi mắng, xúc phạm, đe doạ, cô lập thành viên khác trong gia đình",
-    "hint": "Bạo lực tinh thần bao gồm hành vi chửi mắng, xúc phạm, đe doạ, cô lập thành viên khác trong gia đình.",
-    "explanation": "Bạo lực tinh thần bao gồm các hành vi như chửi mắng, xúc phạm, đe doạ, cô lập, gây tổn thương nghiêm trọng về mặt tâm lí."
+    "correctIndex": 1,
+    "correctAnswer": "Liên tục mắng mỏ, hạ nhục và so sánh con kém cỏi trước mặt bạn bè, họ hàng khiến con tự ti, sợ hãi",
+    "hint": "Bạo lực tinh thần gây tổn thương tâm lí, xúc phạm danh dự, nhân phẩm và tạo cảm giác sợ hãi kéo dài.",
+    "explanation": "Lăng mạ, chê bai hạ thấp nhân phẩm, so sánh xúc phạm trước đám đông gây tổn thương nghiêm trọng đến sức khoẻ tinh thần của trẻ và thuộc hành vi bạo lực tinh thần bị pháp luật nghiêm cấm."
   },
   {
     "id": "Civ8_W15_Q3",
@@ -3238,17 +3238,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Một mục tiêu tốt cần đảm bảo tính chất",
+    "question": "Trong các mục tiêu học tập sau đây, mục tiêu nào được xác định rõ ràng, cụ thể và khả thi nhất đối với học sinh lớp 8?",
     "options": [
-      "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-      "không thể đo lường, đánh giá được mức độ hoàn thành",
-      "không có bất kì thời hạn hay giới hạn thời gian nào",
-      "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào"
+      "Ôn luyện 20 phút từ vựng tiếng Anh mỗi tối để nâng điểm kiểm tra giữa kì từ 7,0 lên 8,0 trong 6 tuần tới",
+      "Đạt điểm tuyệt đối tất cả các môn học mà không cần thay đổi thời gian biểu hay cách học hiện tại",
+      "Cố gắng trở thành học sinh giỏi nhất toàn trường ngay trong tuần học đầu tiên của năm mới",
+      "Từ ngày mai sẽ học tốt hơn trước thật nhiều nhưng chưa rõ môn nào và thực hiện ra sao"
     ],
     "correctIndex": 0,
-    "correctAnswer": "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-    "hint": "Một mục tiêu tốt cần cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng.",
-    "explanation": "Một mục tiêu tốt cần cụ thể, có thể đo lường được, có thời hạn rõ ràng để theo dõi, đánh giá quá trình thực hiện."
+    "correctAnswer": "Ôn luyện 20 phút từ vựng tiếng Anh mỗi tối để nâng điểm kiểm tra giữa kì từ 7,0 lên 8,0 trong 6 tuần tới",
+    "hint": "Một mục tiêu tốt cần cụ thể, đo lường được, vừa sức, gắn với hành động và có thời hạn rõ ràng.",
+    "explanation": "Mục tiêu ôn 20 phút mỗi tối trong 6 tuần để tăng từ 7,0 lên 8,0 có đầy đủ tính cụ thể, đo lường được, khả thi, thiết thực và xác định rõ mốc thời gian hoàn thành."
   },
   {
     "id": "Civ8_W15_Q4",
@@ -3259,17 +3259,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lập kế hoạch chi tiêu là",
+    "question": "Khi nhận được một khoản tiền tiêu vặt hằng tuần, bước hợp lí đầu tiên học sinh nên thực hiện để lập kế hoạch chi tiêu hiệu quả là gì?",
     "options": [
-      "việc chi tiêu ngẫu nhiên, không có bất kì sự tính toán trước nào",
-      "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
-      "việc tiêu hết toàn bộ số tiền có được ngay lập tức",
-      "chỉ dành cho người trưởng thành, không liên quan đến học sinh"
+      "Mua ngay những món đồ yêu thích khi còn nhiều tiền rồi cuối tuần còn bao nhiêu thì tính sau",
+      "Xác định tổng số tiền hiện có và liệt kê trước các khoản chi thiết yếu kèm mục tiết kiệm dự phòng",
+      "Vay thêm tiền của bạn bè để mua đồ đắt tiền trước rồi trả dần bằng tiền tiêu vặt tháng sau",
+      "Dùng toàn bộ số tiền để tham gia trò chơi quay thưởng may mắn với hi vọng nhận được số tiền lớn hơn"
     ],
     "correctIndex": 1,
-    "correctAnswer": "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
-    "hint": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả.",
-    "explanation": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu nhập, chi tiêu dự kiến để sử dụng tiền hợp lí, tránh lãng phí hay thiếu hụt."
+    "correctAnswer": "Xác định tổng số tiền hiện có và liệt kê trước các khoản chi thiết yếu kèm mục tiết kiệm dự phòng",
+    "hint": "Muốn phân bổ tiền hợp lí cần biết rõ nguồn thu và ưu tiên các nhu cầu bắt buộc trước.",
+    "explanation": "Nắm rõ tổng nguồn tiền đang có, ưu tiên các khoản chi thiết yếu (ăn sáng, dụng cụ học tập...) và dành riêng một phần tiết kiệm giúp học sinh chủ động tài chính, tránh rơi vào thiếu hụt."
   },
   {
     "id": "Civ8_W15_Q5",
@@ -3301,17 +3301,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc phân biệt giữa nhu cầu thiết yếu và mong muốn không thiết yếu lại là bước quan trọng đầu tiên khi lập kế hoạch chi tiêu?",
+    "question": "Vì sao việc ghi chép lại các khoản thu và chi hằng ngày lại giúp học sinh kiểm soát tốt hơn thói quen chi tiêu theo cảm xúc?",
     "options": [
-      "Vì mọi khoản chi tiêu đều có mức độ quan trọng hoàn toàn giống hệt nhau, không cần phân biệt thứ tự ưu tiên",
-      "Vì nên ưu tiên chi tiêu cho những mong muốn không thiết yếu trước, sau đó mới quan tâm đến nhu cầu thiết yếu",
-      "Vì việc phân biệt nhu cầu thiết yếu và mong muốn không thiết yếu hoàn toàn không có bất kì ý nghĩa nào trong việc lập kế hoạch chi tiêu",
-      "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho mong muốn không thiết yếu nếu còn dư nguồn lực"
+      "Làm biến mất hoàn toàn nhu cầu mua sắm dụng cụ học tập và sách vở trong suốt năm học",
+      "Giúp nhìn thấy rõ số tiền đã chi cho những món đồ không thật sự cần thiết để kịp thời điều chỉnh và tránh vượt ngân sách",
+      "Giúp học sinh được phép chi tiêu thoải mái mọi mong muốn mà không cần cân nhắc giá cả",
+      "Giúp số tiền tiêu vặt tự động tăng gấp đôi sau mỗi tháng mà không cần tiết kiệm thêm"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho mong muốn không thiết yếu nếu còn dư nguồn lực",
-    "hint": "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước.",
-    "explanation": "Nhu cầu thiết yếu cần được ưu tiên đáp ứng trước, chỉ khi còn dư nguồn lực mới nên cân nhắc chi tiêu cho mong muốn không thiết yếu, tránh thiếu hụt cho những nhu cầu cơ bản."
+    "correctIndex": 1,
+    "correctAnswer": "Giúp nhìn thấy rõ số tiền đã chi cho những món đồ không thật sự cần thiết để kịp thời điều chỉnh và tránh vượt ngân sách",
+    "hint": "Nhật kí chi tiêu phản ánh trung thực dòng tiền thực tế thay vì chỉ ước lượng theo cảm tính.",
+    "explanation": "Ghi chép thu – chi tạo dữ liệu trực quan giúp nhận diện các khoản \"rò rỉ\" nhỏ nhặt mua theo hứng thú nhất thời, từ đó rèn luyện tính kỉ luật và điều chỉnh kế hoạch chi tiêu kịp thời."
   },
   {
     "id": "Civ8_W15_Q7",
@@ -3322,17 +3322,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc trang bị kiến thức, kĩ năng phòng ngừa tai nạn vũ khí, chất nổ cho học sinh không chỉ mang tính chất bảo vệ cá nhân mà còn có ý nghĩa lan toả, góp phần xây dựng một cộng đồng an toàn hơn.",
+    "question": "Đánh giá mối liên hệ giữa việc tuân thủ quy định cấm chế tạo, sử dụng pháo nổ tự chế với ý thức bảo vệ lẽ phải và trách nhiệm công dân của học sinh.",
     "options": [
-      "Việc trang bị kiến thức phòng ngừa tai nạn vũ khí, chất nổ cho học sinh chỉ có ý nghĩa bảo vệ cá nhân, hoàn toàn không có bất kì tác động lan toả nào đến cộng đồng",
-      "Học sinh được trang bị kiến thức không chỉ tự bảo vệ bản thân mà còn có thể chia sẻ, nhắc nhở kiến thức này với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng",
-      "Việc nâng cao nhận thức của cộng đồng về nguy cơ tai nạn vũ khí, chất nổ hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với sự an toàn chung",
-      "Học sinh hoàn toàn không có khả năng chia sẻ, truyền đạt lại bất kì kiến thức nào đã học được cho người khác trong gia đình, cộng đồng"
+      "Việc làm theo số đông khi bạn bè rủ đốt pháo nổ tự chế giúp gắn kết tình bạn và không ảnh hưởng đến trật tự công cộng",
+      "Không chỉ bảo vệ an toàn tính mạng cho bản thân mà còn thể hiện sự tôn trọng pháp luật, bảo vệ cộng đồng và dám từ chối sự rủ rê sai trái",
+      "Chỉ cần giữ bí mật nơi cất giữ pháo nổ tự chế để người lớn không phát hiện là có thể đảm bảo an toàn tuyệt đối",
+      "Chỉ là yêu cầu mang tính hình thức trong dịp Tết vì pháo tự chế với kích thước nhỏ không thể gây thương tích nghiêm trọng"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Học sinh được trang bị kiến thức không chỉ tự bảo vệ bản thân mà còn có thể chia sẻ, nhắc nhở kiến thức này với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng",
-    "hint": "Học sinh được trang bị kiến thức có thể chia sẻ, nhắc nhở với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng.",
-    "explanation": "Việc chia sẻ tự nhiên trong đời sống hằng ngày giúp phạm vi tác động của giáo dục an toàn vượt ra ngoài phạm vi cá nhân, góp phần xây dựng môi trường sống an toàn hơn cho cả cộng đồng."
+    "correctAnswer": "Không chỉ bảo vệ an toàn tính mạng cho bản thân mà còn thể hiện sự tôn trọng pháp luật, bảo vệ cộng đồng và dám từ chối sự rủ rê sai trái",
+    "hint": "Liên hệ giữa nguy cơ thương tích nghiêm trọng, quy định pháp luật và bản lĩnh từ chối hành vi sai trái.",
+    "explanation": "Pháo nổ tự chế tiềm ẩn nguy cơ gây bỏng nặng, mất chi, cháy nổ và vi phạm pháp luật. Từ chối chế tạo, tàng trữ và khuyên ngăn bạn bè thể hiện rõ bản lĩnh bảo vệ lẽ phải, tuân thủ pháp luật và trách nhiệm với cộng đồng."
   },
   {
     "id": "Civ8_W15_Q8",
@@ -3364,17 +3364,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tài nguyên thiên nhiên bao gồm",
+    "question": "Nhóm nào dưới đây gồm toàn các tài nguyên thiên nhiên có khả năng tái tạo nếu con người khai thác và phục hồi hợp lí?",
     "options": [
-      "chỉ các loại tiền tệ được lưu hành trong nền kinh tế",
-      "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
-      "chỉ những công trình xây dựng nhân tạo của con người",
-      "chỉ những sản phẩm do con người tạo ra trong nhà máy"
+      "Rừng tự nhiên, nguồn nước ngọt, năng lượng gió và năng lượng mặt trời",
+      "Dầu mỏ, quặng bauxite, năng lượng gió và nguồn nước ngọt",
+      "Than đá, dầu mỏ, khí đốt thiên nhiên và quặng sắt",
+      "Khí đốt tự nhiên, than đá, vàng khoáng sản và đá vôi"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
-    "hint": "Tài nguyên thiên nhiên bao gồm đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên.",
-    "explanation": "Tài nguyên thiên nhiên bao gồm đất, nước, rừng, khoáng sản, không khí và các nguồn tài nguyên khác có sẵn trong tự nhiên."
+    "correctIndex": 0,
+    "correctAnswer": "Rừng tự nhiên, nguồn nước ngọt, năng lượng gió và năng lượng mặt trời",
+    "hint": "Phân biệt tài nguyên tái tạo (có thể bổ sung theo chu trình tự nhiên) với khoáng sản, nhiên liệu hoá thạch.",
+    "explanation": "Rừng, nước ngọt, gió và ánh sáng mặt trời là các tài nguyên tái tạo có thể phục hồi theo thời gian nếu được bảo vệ hợp lí; còn than đá, dầu mỏ, khí đốt và kim loại là tài nguyên không tái tạo."
   },
   {
     "id": "Civ8_W15_Q10",
@@ -3616,17 +3616,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lao động sáng tạo là",
+    "question": "An tự thiết kế bộ thẻ ghi nhớ kết hợp hình vẽ minh hoạ vui nhộn để ôn tập kiến thức Lịch sử nhanh thuộc hơn thay vì chỉ chép đi chép lại. Việc làm của An thể hiện phẩm chất nào?",
     "options": [
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
-      "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi"
+      "Tôn trọng sự đa dạng văn hoá giữa các dân tộc",
+      "Lao động cầm chừng để đối phó kiểm tra",
+      "Lao động sáng tạo trong học tập",
+      "Lập kế hoạch chi tiêu cá nhân hợp lí"
     ],
     "correctIndex": 2,
-    "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-    "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
-    "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả, năng suất cao hơn."
+    "correctAnswer": "Lao động sáng tạo trong học tập",
+    "hint": "An chủ động tìm phương pháp học mới mẻ, trực quan và mang lại hiệu quả cao hơn.",
+    "explanation": "Chủ động cải tiến phương pháp học tập bằng thẻ ghi nhớ và hình ảnh minh hoạ giúp tăng hiệu suất tiếp thu kiến thức, đó là biểu hiện rõ nét của lao động sáng tạo."
   },
   {
     "id": "Civ8_W17_Q2",
@@ -3637,17 +3637,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bảo vệ lẽ phải là",
+    "question": "Khi thấy một tin đồn chưa được kiểm chứng làm xấu danh dự một bạn học sinh xuất hiện trên nhóm mạng xã hội, cách ứng xử đúng đắn của người bảo vệ lẽ phải là gì?",
     "options": [
-      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện",
-      "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
-      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân"
+      "Chụp màn hình gửi riêng cho từng bạn để thể hiện mình là người nắm bắt thông tin nhanh nhất",
+      "Bình luận chỉ trích bạn đó ngay lập tức vì tin rằng có nhiều người thích bài viết nghĩa là sự thật",
+      "Chia sẻ lại vào nhóm lớp để mọi người cùng bàn tán xem tin đồn đó đúng hay sai",
+      "Không chia sẻ, không bình luận ác ý, đồng thời kiểm chứng thông tin và báo giáo viên chủ nhiệm nếu cần hỗ trợ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-    "hint": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, đấu tranh chống lại điều sai trái.",
-    "explanation": "Bảo vệ lẽ phải là công nhận, ủng hộ điều đúng đắn, dũng cảm đấu tranh, phê phán việc làm sai trái."
+    "correctIndex": 3,
+    "correctAnswer": "Không chia sẻ, không bình luận ác ý, đồng thời kiểm chứng thông tin và báo giáo viên chủ nhiệm nếu cần hỗ trợ",
+    "hint": "Người bảo vệ lẽ phải hành động dựa trên sự thật, bằng chứng và tinh thần tôn trọng danh dự người khác.",
+    "explanation": "Lan truyền tin đồn vô căn cứ gây tổn hại nghiêm trọng đến tinh thần và uy tín của nạn nhân. Giữ tỉnh táo không tiếp tay phát tán thông tin sai lệch và tìm sự hỗ trợ từ thầy cô là cách bảo vệ lẽ phải văn minh."
   },
   {
     "id": "Civ8_W17_Q3",
@@ -3658,17 +3658,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực gia đình có thể biểu hiện dưới các hình thức",
+    "question": "Một người anh bắt em gái đang học lớp 8 nghỉ học để đi làm và tịch thu toàn bộ tiền lương không cho em giữ lại để mua sách vở hay đồ dùng thiết yếu. Hành vi này kết hợp những dạng bạo lực gia đình nào?",
     "options": [
-      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình",
-      "chỉ duy nhất dưới hình thức bạo lực thể chất, không có hình thức nào khác",
-      "hoàn toàn không có bất kì hình thức biểu hiện cụ thể nào",
-      "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục"
+      "Bạo lực thể xác và tai nạn lao động tại nơi làm việc",
+      "Chỉ là biện pháp tiết kiệm tiền giúp em gái tránh tiêu xài lãng phí",
+      "Bạo lực tinh thần và bạo lực kinh tế",
+      "Chỉ là mâu thuẫn sinh hoạt thông thường, chưa vi phạm pháp luật gia đình"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
-    "hint": "Bạo lực gia đình có thể biểu hiện dưới các hình thức bạo lực thể chất, tinh thần, kinh tế, tình dục.",
-    "explanation": "Bạo lực gia đình biểu hiện dưới nhiều hình thức như bạo lực thể chất, tinh thần, kinh tế, tình dục."
+    "correctIndex": 2,
+    "correctAnswer": "Bạo lực tinh thần và bạo lực kinh tế",
+    "hint": "Xét hai tác động: cản trở quyền học tập (áp bức tinh thần) và chiếm đoạt, kiểm soát thu nhập (kinh tế).",
+    "explanation": "Cưỡng ép nghỉ học xâm phạm quyền được học tập và gây áp lực tinh thần, còn tịch thu toàn bộ thu nhập là hành vi kiểm soát, chiếm đoạt tài chính (bạo lực kinh tế) theo Luật Phòng, chống bạo lực gia đình."
   },
   {
     "id": "Civ8_W17_Q4",
@@ -3679,17 +3679,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là",
+    "question": "Khi phát hiện mùi khí gas rò rỉ nồng nặc trong khu vực bếp gia đình, thao tác an toàn đầu tiên cần thực hiện là gì?",
     "options": [
-      "115",
-      "113",
-      "114",
-      "111"
+      "Dùng bật lửa soi dọc theo dây dẫn gas để nhanh chóng tìm ra chỗ đang xì khí",
+      "Đóng kín toàn bộ cửa sổ và cửa ra vào để giữ cho mùi gas không lan sang phòng khách",
+      "Khoá van bình gas, mở toang cửa thông gió, tuyệt đối không bật công tắc điện hay bật lửa rồi rời ra ngoài báo người lớn",
+      "Bật ngay quạt điện và đèn chiếu sáng trong bếp để nhìn rõ vị trí ống dẫn gas bị hở"
     ],
     "correctIndex": 2,
-    "correctAnswer": "114",
-    "hint": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là 114.",
-    "explanation": "Số 114 là số điện thoại của lực lượng cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ tại Việt Nam."
+    "correctAnswer": "Khoá van bình gas, mở toang cửa thông gió, tuyệt đối không bật công tắc điện hay bật lửa rồi rời ra ngoài báo người lớn",
+    "hint": "Khí gas gặp tia lửa điện hoặc ngọn lửa trần có thể phát nổ ngay lập tức.",
+    "explanation": "Công tắc điện, quạt máy hay bật lửa đều có thể tạo tia lửa gây cháy nổ khi có khí gas tích tụ. Cần khoá van, thông thoáng tự nhiên, tránh mọi nguồn tia lửa và sơ tán an toàn để báo người lớn hoặc lực lượng chức năng."
   },
   {
     "id": "Civ8_W17_Q5",
@@ -3700,17 +3700,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc tôn trọng sự đa dạng của các dân tộc lại có ý nghĩa quan trọng đối với sự ổn định, phát triển hài hoà của một quốc gia đa dân tộc như Việt Nam?",
+    "question": "Vì sao việc bảo tồn tiếng nói, chữ viết, lễ hội và trang phục truyền thống của các dân tộc thiểu số lại góp phần làm giàu bản sắc văn hoá chung của Việt Nam?",
     "options": [
-      "Vì các dân tộc khác nhau trong cùng một quốc gia nên hoàn toàn tách biệt, không cần đoàn kết với nhau",
-      "Vì sự phân biệt đối xử giữa các dân tộc luôn luôn giúp tăng cường sự ổn định, đoàn kết của quốc gia",
-      "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại phân biệt đối xử có thể gây mâu thuẫn, chia rẽ",
-      "Vì việc tôn trọng sự đa dạng của các dân tộc hoàn toàn không có bất kì ảnh hưởng nào đến sự ổn định của quốc gia"
+      "Vì trang phục truyền thống là yếu tố duy nhất quyết định tốc độ tăng trưởng kinh tế của một địa phương",
+      "Vì các dân tộc khác nhau không cần giao lưu hay học hỏi văn hoá của nhau trong đời sống hiện đại",
+      "Vì việc giữ gìn truyền thống giúp thay thế hoàn toàn nhu cầu học tập kiến thức khoa học và công nghệ mới",
+      "Vì mỗi dân tộc sở hữu những giá trị độc đáo tạo nên bức tranh văn hoá thống nhất trong đa dạng, củng cố sức mạnh đoàn kết quốc gia"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại phân biệt đối xử có thể gây mâu thuẫn, chia rẽ",
-    "hint": "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung.",
-    "explanation": "Sự tôn trọng bản sắc văn hoá riêng của mỗi dân tộc góp phần xây dựng tinh thần đoàn kết, tránh mâu thuẫn, chia rẽ có thể phát sinh từ kì thị."
+    "correctIndex": 3,
+    "correctAnswer": "Vì mỗi dân tộc sở hữu những giá trị độc đáo tạo nên bức tranh văn hoá thống nhất trong đa dạng, củng cố sức mạnh đoàn kết quốc gia",
+    "hint": "Nền văn hoá Việt Nam là nền văn hoá thống nhất trong đa dạng của 54 dân tộc anh em.",
+    "explanation": "Bản sắc văn hoá riêng của từng dân tộc (ngôn ngữ, nghệ thuật, ẩm thực, lễ hội...) làm phong phú di sản chung của đất nước, đồng thời nuôi dưỡng niềm tự hào, sự tôn trọng lẫn nhau và khối đại đoàn kết dân tộc."
   },
   {
     "id": "Civ8_W17_Q6",
@@ -3763,17 +3763,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc phòng ngừa tai nạn liên quan đến chất độc hại đòi hỏi sự phối hợp chặt chẽ giữa trách nhiệm quản lí của gia đình, nhà trường và ý thức tự giác của chính học sinh.",
+    "question": "Đánh giá vì sao việc dán nhãn rõ ràng, đọc kĩ cảnh báo và cất giữ hoá chất độc hại xa tầm tay trẻ em lại mang ý nghĩa phòng ngừa hiệu quả hơn nhiều so với chỉ tập trung xử lí khi ngộ độc đã xảy ra.",
     "options": [
-      "Việc phối hợp giữa các yếu tố khác nhau trong công tác phòng ngừa tai nạn hoàn toàn không mang lại bất kì hiệu quả bổ sung nào",
-      "Chỉ cần một trong ba yếu tố là đã đủ để đảm bảo phòng ngừa hiệu quả tai nạn chất độc hại, không cần sự phối hợp của các yếu tố còn lại",
-      "Gia đình, nhà trường và ý thức tự giác của học sinh hoàn toàn không có bất kì vai trò khác biệt nào trong việc phòng ngừa tai nạn chất độc hại",
-      "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp"
+      "Vì ngộ độc hoá chất thường diễn biến rất nhanh, có thể gây tổn thương vĩnh viễn hoặc đe doạ tính mạng nên ngăn chặn từ gốc giúp tránh hậu quả đáng tiếc",
+      "Vì chỉ cần đọc tên hoá chất một lần khi mua là không bao giờ xảy ra nhầm lẫn với chai nước uống",
+      "Vì mọi loại hoá chất tẩy rửa sinh hoạt đều không có bất kì độc tính nào đối với đường tiêu hoá của con người",
+      "Vì hiện nay các bệnh viện không cần trang bị thuốc giải độc nếu mọi gia đình đều cất giữ hoá chất cẩn thận"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp",
-    "hint": "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau trong việc phòng ngừa tai nạn chất độc hại.",
-    "explanation": "Nếu thiếu sự phối hợp đồng bộ giữa gia đình, nhà trường, và ý thức tự giác của học sinh, sẽ luôn tồn tại những khoảng trống rủi ro mà chỉ riêng một yếu tố không thể bao quát hết."
+    "correctIndex": 0,
+    "correctAnswer": "Vì ngộ độc hoá chất thường diễn biến rất nhanh, có thể gây tổn thương vĩnh viễn hoặc đe doạ tính mạng nên ngăn chặn từ gốc giúp tránh hậu quả đáng tiếc",
+    "hint": "So sánh thiệt hại không thể phục hồi khi bị ngộ độc với chi phí rất thấp của việc phòng ngừa chủ động.",
+    "explanation": "Nhiều sự cố ngộ độc xảy ra do đựng hoá chất vào chai nước ngọt cũ hoặc trẻ nhỏ vô tình tiếp xúc. Phòng ngừa từ khâu bảo quản và cảnh báo giúp chặn đứng nguy cơ ngay từ đầu, bảo vệ sức khoẻ và tính mạng an toàn."
   },
   {
     "id": "Civ8_W17_Q9",
@@ -3784,17 +3784,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực kinh tế trong gia đình có thể biểu hiện qua hành vi",
+    "question": "Tình huống nào sau đây thể hiện rõ hành vi bạo lực kinh tế trong gia đình?",
     "options": [
-      "kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết",
-      "chỉ xảy ra ở những gia đình có điều kiện kinh tế đặc biệt khó khăn",
-      "chia sẻ, quản lí tài chính gia đình một cách công bằng, hợp lí giữa các thành viên",
-      "hoàn toàn không có bất kì ảnh hưởng nào đến đời sống của các thành viên trong gia đình"
+      "Các thành viên cùng thống nhất cắt giảm mua sắm đồ xa xỉ khi thu nhập gia đình tạm thời giảm sút",
+      "Cha mẹ hướng dẫn con cách ghi chép tiền tiêu vặt để rèn luyện thói quen tiết kiệm từ nhỏ",
+      "Cố tình kiểm soát chi tiêu khắc nghiệt, không cho người thân có tiền đáp ứng các nhu cầu sinh hoạt tối thiểu như ăn uống, khám chữa bệnh",
+      "Vợ chồng cùng bàn bạc minh bạch để dành một phần thu nhập hàng tháng vào quỹ dự phòng cho gia đình"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết",
-    "hint": "Bạo lực kinh tế có thể biểu hiện qua việc kiểm soát tài chính bất hợp lí.",
-    "explanation": "Bạo lực kinh tế biểu hiện qua hành vi kiểm soát tài chính bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết."
+    "correctIndex": 2,
+    "correctAnswer": "Cố tình kiểm soát chi tiêu khắc nghiệt, không cho người thân có tiền đáp ứng các nhu cầu sinh hoạt tối thiểu như ăn uống, khám chữa bệnh",
+    "hint": "Phân biệt giữa quản lí tài chính minh bạch, đồng thuận với sự cưỡng ép, tước đoạt khiến người thân lệ thuộc.",
+    "explanation": "Bạo lực kinh tế xảy ra khi một thành viên lạm quyền kiểm soát tài chính, cấm đoán làm việc hoặc cắt nguồn chi tối thiểu gây khó khăn, lệ thuộc và tổn hại đời sống của người thân."
   },
   {
     "id": "Civ8_W17_Q10",
@@ -3805,17 +3805,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc chia nhỏ một mục tiêu lớn, dài hạn thành nhiều mục tiêu nhỏ hơn, ngắn hạn lại giúp tăng khả năng thực hiện thành công mục tiêu tổng thể?",
+    "question": "Vì sao học sinh cần định kì xem xét lại tiến độ và điều chỉnh kế hoạch thực hiện mục tiêu cá nhân khi hoàn cảnh thực tế thay đổi?",
     "options": [
-      "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực, thay vì cảm thấy choáng ngợp, dễ nản lòng khi chỉ nhìn vào mục tiêu lớn, xa vời",
-      "Vì mục tiêu lớn, dài hạn luôn luôn dễ thực hiện hơn nhiều so với các mục tiêu nhỏ, ngắn hạn",
-      "Vì việc chia nhỏ mục tiêu lớn thành nhiều mục tiêu nhỏ hơn hoàn toàn không mang lại bất kì lợi ích nào",
-      "Vì việc duy trì động lực trong quá trình thực hiện mục tiêu hoàn toàn không liên quan gì đến cách thức chia nhỏ mục tiêu"
+      "Để có lí do chính đáng trì hoãn hoàn toàn việc học tập và vui chơi tự do không cần kỉ luật",
+      "Để chứng minh rằng việc lập kế hoạch ban đầu luôn mang lại tác hại cho kết quả học tập",
+      "Vì một kế hoạch đã lập ra cần phải thay đổi hoàn toàn mục tiêu gốc sau mỗi hai ngày thực hiện",
+      "Giúp kế hoạch luôn phù hợp với năng lực, thời gian và điều kiện mới, tránh tâm lí chán nản hoặc bỏ cuộc giữa chừng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực, thay vì cảm thấy choáng ngợp, dễ nản lòng khi chỉ nhìn vào mục tiêu lớn, xa vời",
-    "hint": "Các mục tiêu nhỏ, ngắn hạn dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực trong suốt quá trình dài.",
-    "explanation": "Hoàn thành từng mục tiêu nhỏ tạo cảm giác tiến bộ cụ thể, giúp duy trì động lực, tránh cảm giác choáng ngợp khi chỉ nhìn vào một mục tiêu lớn, xa vời ngay từ đầu."
+    "correctIndex": 3,
+    "correctAnswer": "Giúp kế hoạch luôn phù hợp với năng lực, thời gian và điều kiện mới, tránh tâm lí chán nản hoặc bỏ cuộc giữa chừng",
+    "hint": "Tính linh hoạt trong điều chỉnh cách làm giúp giữ vững hướng đi đến đích thay vì cứng nhắc thất bại.",
+    "explanation": "Hoàn cảnh sức khoẻ, lịch thi hay nguồn lực có thể biến động. Tự đánh giá định kì giúp nhận ra điểm chưa hợp lí để kịp thời chỉnh sửa phương pháp và phân bổ lại thời gian, giữ vững động lực vươn tới mục tiêu."
   },
   {
     "id": "Civ8_W18_Q1",
@@ -3826,17 +3826,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việt Nam là quốc gia có bao nhiêu dân tộc anh em cùng sinh sống?",
+    "question": "Khi đón một bạn học sinh chuyển trường từ vùng dân tộc thiểu số với giọng nói và trang phục truyền thống khác biệt, hành vi nào dưới đây thể hiện thái độ tôn trọng sự đa dạng văn hoá?",
     "options": [
-      "Chỉ có 1 dân tộc duy nhất",
-      "Hơn 200 dân tộc",
-      "2 dân tộc",
-      "54 dân tộc"
+      "Niềm nở làm quen, lắng nghe tôn trọng giọng nói của bạn và hào hứng tìm hiểu phong tục đẹp của dân tộc bạn",
+      "Nhại lại giọng địa phương của bạn để trêu đùa cùng các bạn khác trong giờ ra chơi",
+      "Tách biệt bạn khỏi các hoạt động nhóm vì cho rằng khác biệt văn hoá sẽ khó phối hợp",
+      "Yêu cầu bạn không được mặc trang phục truyền thống vào ngày hội văn hoá của trường"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "54 dân tộc",
-    "hint": "Việt Nam là quốc gia có 54 dân tộc anh em cùng sinh sống.",
-    "explanation": "Việt Nam có 54 dân tộc anh em cùng sinh sống, mỗi dân tộc có những nét văn hoá, phong tục riêng."
+    "correctIndex": 0,
+    "correctAnswer": "Niềm nở làm quen, lắng nghe tôn trọng giọng nói của bạn và hào hứng tìm hiểu phong tục đẹp của dân tộc bạn",
+    "hint": "Tôn trọng đa dạng dân tộc thể hiện ở sự cởi mở, bình đẳng và không kì thị trước khác biệt.",
+    "explanation": "Thái độ thân thiện, tôn trọng nét riêng và chủ động tìm hiểu văn hoá của nhau giúp bạn mới hoà nhập nhanh, đồng thời xây dựng môi trường học đường đoàn kết, giàu tính nhân văn."
   },
   {
     "id": "Civ8_W18_Q2",
@@ -3847,17 +3847,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Một mục tiêu tốt cần đảm bảo tính chất",
+    "question": "Sau khi hoàn thành xuất sắc một mục tiêu ngắn hạn, việc làm nào dưới đây giúp học sinh tiếp tục phát triển bản thân bền vững?",
     "options": [
-      "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-      "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào",
-      "không có bất kì thời hạn hay giới hạn thời gian nào",
-      "không thể đo lường, đánh giá được mức độ hoàn thành"
+      "Tự mãn nghỉ ngơi hoàn toàn và ngừng duy trì mọi thói quen học tập tốt đã xây dựng",
+      "So sánh hạ thấp những bạn chưa hoàn thành được mục tiêu giống mình để tự khẳng định bản thân",
+      "Tự ghi nhận nỗ lực, rút ra bài học kinh nghiệm và đặt ra mục tiêu tiếp theo phù hợp hơn",
+      "Bỏ qua việc xem lại quá trình thực hiện vì cho rằng kết quả cuối cùng đã là may mắn ngẫu nhiên"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-    "hint": "Một mục tiêu tốt cần cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng.",
-    "explanation": "Một mục tiêu tốt cần cụ thể, có thể đo lường được và có thời hạn rõ ràng để theo dõi, đánh giá."
+    "correctIndex": 2,
+    "correctAnswer": "Tự ghi nhận nỗ lực, rút ra bài học kinh nghiệm và đặt ra mục tiêu tiếp theo phù hợp hơn",
+    "hint": "Thành công ở một chặng nhỏ là bàn đạp để rút kinh nghiệm và vươn tới chặng tiếp theo.",
+    "explanation": "Đúc kết bài học giúp phát huy phương pháp hiệu quả, ghi nhận sự tiến bộ giúp duy trì động lực nội tại, từ đó tự tin chinh phục các mục tiêu cao hơn."
   },
   {
     "id": "Civ8_W18_Q3",
@@ -3910,17 +3910,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao sự im lặng, thờ ơ trước hành vi sai trái đôi khi lại được coi là một hình thức gián tiếp tiếp tay, dung túng cho hành vi đó tiếp diễn?",
+    "question": "Vì sao khi lên tiếng phản ánh một hành vi sai trái để bảo vệ lẽ phải, chúng ta cần dựa trên bằng chứng khách quan và thái độ văn minh, tránh công kích cá nhân?",
     "options": [
-      "Vì sự im lặng, thờ ơ trước hành vi sai trái hoàn toàn không có bất kì ảnh hưởng nào đến việc hành vi đó có tiếp diễn hay không",
-      "Khi một người chứng kiến hành vi sai trái nhưng im lặng, không can thiệp, sự im lặng đó có thể gửi tín hiệu ngầm rằng hành vi đó được chấp nhận, khiến người thực hiện hành vi sai trái cảm thấy được khuyến khích tiếp tục",
-      "Vì người thực hiện hành vi sai trái hoàn toàn không bị ảnh hưởng bởi phản ứng của những người xung quanh",
-      "Vì việc lên tiếng, can thiệp trước hành vi sai trái luôn luôn khiến tình hình trở nên tồi tệ hơn so với việc im lặng"
+      "Vì dùng lời lẽ gay gắt, xúc phạm sẽ khiến người sai cảm thấy thích thú hơn khi sửa chữa khuyết điểm",
+      "Giúp sự việc được giải quyết công bằng, thuyết phục đúng người đúng việc và tránh biến việc bảo vệ lẽ phải thành mâu thuẫn hay vu khống",
+      "Vì phản ánh dựa trên cảm xúc cá nhân luôn chính xác tuyệt đối hơn so với việc tìm hiểu bằng chứng thực tế",
+      "Vì không cần bất kì sự tôn trọng nhân phẩm nào đối với người bị nghi ngờ mắc lỗi"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Khi một người chứng kiến hành vi sai trái nhưng im lặng, không can thiệp, sự im lặng đó có thể gửi tín hiệu ngầm rằng hành vi đó được chấp nhận, khiến người thực hiện hành vi sai trái cảm thấy được khuyến khích tiếp tục",
-    "hint": "Sự im lặng có thể gửi tín hiệu ngầm rằng hành vi sai trái đó được chấp nhận, khiến người thực hiện cảm thấy được khuyến khích tiếp tục.",
-    "explanation": "Không có phản ứng, sự can thiệp nào có thể vô tình tạo cảm giác an toàn để người gây ra hành vi sai trái tiếp tục thực hiện mà không lo sợ bị ngăn chặn."
+    "correctAnswer": "Giúp sự việc được giải quyết công bằng, thuyết phục đúng người đúng việc và tránh biến việc bảo vệ lẽ phải thành mâu thuẫn hay vu khống",
+    "hint": "Mục tiêu của bảo vệ lẽ phải là làm sáng tỏ sự thật và sửa chữa sai phạm một cách công tâm.",
+    "explanation": "Phản ánh khách quan, có căn cứ rõ ràng và giữ chuẩn mực ứng xử giúp bảo vệ uy tín của chính người góp ý, ngăn ngừa oan sai và tạo cơ hội để người mắc lỗi nhận thức đúng, sửa đổi tích cực."
   },
   {
     "id": "Civ8_W18_Q6",
@@ -3931,17 +3931,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc để nhiều thiết bị điện cùng cắm chung vào một ổ cắm điện duy nhất lại tiềm ẩn nguy cơ gây chập cháy?",
+    "question": "Vì sao khi xảy ra hoả hoạn trong toà nhà cao tầng, người thoát nạn tuyệt đối không được sử dụng thang máy mà phải đi theo cầu thang bộ thoát hiểm?",
     "options": [
-      "Vì hiện tượng quá tải điện hoàn toàn không có bất kì mối liên hệ nào với nguy cơ cháy nổ",
-      "Vì ổ cắm điện luôn luôn có khả năng chịu tải vô hạn, không có bất kì giới hạn công suất nào",
-      "Khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ",
-      "Vì việc cắm nhiều thiết bị điện vào cùng một ổ cắm hoàn toàn không gây ra bất kì nguy cơ nào về chập cháy"
+      "Vì thang máy luôn di chuyển chậm hơn rất nhiều so với việc chạy bộ từ tầng cao xuống mặt đất",
+      "Vì lực lượng cứu hoả chỉ kiểm tra những người đứng chờ tại khu vực cầu thang bộ bên ngoài toà nhà",
+      "Hệ thống điện có thể bị ngắt đột ngột khiến người bên trong bị mắc kẹt, đồng thời giếng thang máy dễ trở thành ống dẫn khói độc và lửa lan nhanh",
+      "Vì cửa thang máy được thiết kế bằng vật liệu dễ bị đóng băng ngay khi nhiệt độ trong nhà tăng cao"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ",
-    "hint": "Tổng công suất tiêu thụ có thể vượt quá khả năng chịu tải an toàn, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ.",
-    "explanation": "Mỗi ổ cắm có giới hạn công suất chịu tải nhất định, vượt quá giới hạn đó dễ gây sinh nhiệt quá mức tại điểm tiếp xúc, dẫn đến chập cháy."
+    "correctAnswer": "Hệ thống điện có thể bị ngắt đột ngột khiến người bên trong bị mắc kẹt, đồng thời giếng thang máy dễ trở thành ống dẫn khói độc và lửa lan nhanh",
+    "hint": "Hãy nghĩ đến rủi ro mất điện và hiện tượng khói độc, khí nóng bốc lên theo trục đứng của giếng thang.",
+    "explanation": "Trong đám cháy, mất điện dễ làm thang máy dừng kẹt giữa tầng; hơn nữa trục thang máy hoạt động như một ống khói hút khí độc và lửa bốc thẳng lên cao, cực kì nguy hiểm cho tính mạng người sử dụng."
   },
   {
     "id": "Civ8_W18_Q7",
@@ -3952,17 +3952,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc giáo dục ý thức bảo vệ môi trường cho học sinh cần chú trọng cả về nhận thức lẫn hành động thực tế cụ thể, thay vì chỉ dừng lại ở việc truyền đạt kiến thức lí thuyết.",
+    "question": "Đánh giá vì sao thói quen hạn chế mua sắm đồ nhựa dùng một lần và mang bình nước cá nhân khi đi học lại mang lại lợi ích kép về cả chi tiêu lẫn môi trường.",
     "options": [
-      "Nhận thức đúng đắn là điều kiện cần nhưng chưa đủ; nếu chỉ có kiến thức lí thuyết mà không thực hành, rèn luyện thói quen hành động cụ thể, khoảng cách giữa nhận thức và hành vi thực tế vẫn có thể tồn tại",
-      "Việc giáo dục ý thức bảo vệ môi trường chỉ cần tập trung hoàn toàn vào kiến thức lí thuyết là đã đủ hiệu quả, không cần bất kì hoạt động thực hành nào",
-      "Nhận thức về tầm quan trọng của bảo vệ môi trường luôn luôn tự động chuyển hoá thành hành động thực tế mà không cần bất kì sự rèn luyện, thực hành nào thêm",
-      "Việc rèn luyện thói quen hành động cụ thể bảo vệ môi trường hoàn toàn không có bất kì giá trị giáo dục nào so với việc chỉ học lí thuyết"
+      "Vừa tiết kiệm được khoản tiền mua nước đóng chai, túi dùng một lần hằng ngày, vừa giảm trực tiếp lượng rác thải nhựa khó phân huỷ thải ra thiên nhiên",
+      "Chỉ giúp giảm chi phí mua sắm cá nhân chứ hoàn toàn không có tác động nào đến lượng rác thải nhựa tại trường học",
+      "Gây tốn kém gấp nhiều lần so với việc mua nước đóng chai mỗi ngày vì bình nước cá nhân chỉ dùng được một lần",
+      "Khiến các cửa hàng buộc phải ngừng bán toàn bộ thực phẩm thiết yếu cho học sinh trong khuôn viên trường"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Nhận thức đúng đắn là điều kiện cần nhưng chưa đủ; nếu chỉ có kiến thức lí thuyết mà không thực hành, rèn luyện thói quen hành động cụ thể, khoảng cách giữa nhận thức và hành vi thực tế vẫn có thể tồn tại",
-    "hint": "Nhận thức đúng đắn là điều kiện cần nhưng chưa đủ, cần kết hợp thực hành, rèn luyện thói quen hành động cụ thể mới chuyển hoá được thành hành vi bền vững.",
-    "explanation": "Có khoảng cách thường gặp giữa hiểu biết lí thuyết và hành vi thực tế, chỉ khi kết hợp cả hai, kiến thức đã học mới thực sự chuyển hoá thành hành động bảo vệ môi trường."
+    "correctAnswer": "Vừa tiết kiệm được khoản tiền mua nước đóng chai, túi dùng một lần hằng ngày, vừa giảm trực tiếp lượng rác thải nhựa khó phân huỷ thải ra thiên nhiên",
+    "hint": "Kết nối lợi ích tài chính tích luỹ hằng ngày với việc giảm phát sinh rác thải nhựa tại nguồn.",
+    "explanation": "Một khoản tiết kiệm nhỏ mỗi ngày từ việc mang bình nước cá nhân tích luỹ thành số tiền đáng kể cho các mục tiêu học tập, đồng thời giảm mạnh số vỏ chai, ống hút nhựa khó phân huỷ gây ô nhiễm môi trường."
   },
   {
     "id": "Civ8_W18_Q8",
@@ -3994,17 +3994,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc tổ chức các buổi tuyên truyền, giáo dục về phòng, chống bạo lực gia đình tại trường học có ý nghĩa",
+    "question": "Khi chứng kiến một vụ bạo lực gia đình nghiêm trọng đang xảy ra tại nhà hàng xóm, học sinh nên ưu tiên thực hiện việc nào sau đây để đảm bảo an toàn và hỗ trợ kịp thời?",
     "options": [
-      "khiến học sinh trở nên hoang mang, lo sợ một cách không cần thiết",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho học sinh",
-      "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
-      "chỉ nên thực hiện khi có trường hợp bạo lực gia đình xảy ra ngay tại lớp học"
+      "Một mình xông vào can ngăn giữa hai người lớn đang nóng giận để tự giải quyết mâu thuẫn",
+      "Quay video chi tiết rồi đăng lên mạng xã hội câu lượt xem mà không báo cho bất kì cơ quan chức năng nào",
+      "Giữ khoảng cách an toàn, nhanh chóng báo cho người lớn đáng tin cậy hoặc gọi công an (113) và chính quyền địa phương",
+      "Đóng cửa bỏ đi coi như chuyện riêng nhà người khác không liên quan đến mình"
     ],
     "correctIndex": 2,
-    "correctAnswer": "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
-    "hint": "Việc này nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp.",
-    "explanation": "Việc tuyên truyền, giáo dục nâng cao nhận thức của học sinh, giúp các em biết cách nhận biết dấu hiệu, ứng phó phù hợp khi cần thiết."
+    "correctAnswer": "Giữ khoảng cách an toàn, nhanh chóng báo cho người lớn đáng tin cậy hoặc gọi công an (113) và chính quyền địa phương",
+    "hint": "Cần đặt sự an toàn của bản thân lên hàng đầu đồng thời kịp thời huy động người có thẩm quyền can thiệp.",
+    "explanation": "Học sinh không nên tự mình đối đầu trực tiếp với người đang có hành vi bạo lực vì dễ bị thương tích. Báo ngay cho người lớn tin cậy, công an 113 hoặc chính quyền địa phương giúp bảo vệ nạn nhân kịp thời và an toàn."
   },
   {
     "id": "Civ8_W18_Q10",
@@ -5716,17 +5716,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền lao động của công dân là",
+    "question": "Theo quy định pháp luật Việt Nam, nội dung nào dưới đây thuộc quyền lao động của công dân?",
     "options": [
-      "quyền chỉ áp dụng đối với những công dân đã đủ 18 tuổi trở lên",
-      "quyền chỉ dành cho một số ít cá nhân trong xã hội, không áp dụng cho mọi công dân",
-      "quyền hoàn toàn không được pháp luật bảo vệ dưới bất kì hình thức nào",
-      "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử"
+      "Được phép yêu cầu người sử dụng lao động trả lương ngay cả khi cố tình không thực hiện nhiệm vụ được giao",
+      "Được quyền tự ý bỏ việc không cần báo trước và không phải bàn giao công việc đã nhận theo hợp đồng",
+      "Tự do lựa chọn việc làm, nghề nghiệp, nơi làm việc phù hợp khả năng và được trả lương, bảo đảm an toàn lao động",
+      "Được miễn toàn bộ việc tuân thủ nội quy an toàn vệ sinh lao động tại nơi làm việc"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
-    "hint": "Quyền lao động là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử.",
-    "explanation": "Quyền lao động của công dân là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử."
+    "correctIndex": 2,
+    "correctAnswer": "Tự do lựa chọn việc làm, nghề nghiệp, nơi làm việc phù hợp khả năng và được trả lương, bảo đảm an toàn lao động",
+    "hint": "Phân biệt giữa quyền lợi hợp pháp của người lao động với hành vi vi phạm kỉ luật hoặc trốn tránh nghĩa vụ.",
+    "explanation": "Công dân có quyền tự do lựa chọn việc làm, làm việc trong điều kiện an toàn, vệ sinh, hưởng lương tương xứng với sức lao động và nghỉ ngơi theo đúng quy định của Bộ luật Lao động."
   },
   {
     "id": "Civ8_W27_Q2",
@@ -5758,17 +5758,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hợp đồng lao động là",
+    "question": "Theo Bộ luật Lao động 2019, trường hợp nào sau đây hai bên có thể giao kết hợp đồng lao động bằng lời nói (trừ một số công việc đặc thù)?",
     "options": [
-      "chỉ là một lời hứa miệng, không cần bất kì văn bản ghi nhận nào",
-      "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
-      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước",
-      "văn bản hoàn toàn không có bất kì giá trị pháp lí nào"
+      "Hợp đồng tuyển dụng lao động chưa thành niên dưới 15 tuổi",
+      "Hợp đồng lao động không xác định thời hạn tại các doanh nghiệp lớn",
+      "Hợp đồng lao động có thời hạn dưới 1 tháng",
+      "Hợp đồng lao động có thời hạn từ 12 tháng đến 36 tháng"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
-    "hint": "Hợp đồng lao động là thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc.",
-    "explanation": "Hợp đồng lao động là sự thoả thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động."
+    "correctIndex": 2,
+    "correctAnswer": "Hợp đồng lao động có thời hạn dưới 1 tháng",
+    "hint": "Pháp luật chỉ cho phép giao kết bằng lời nói với công việc ngắn hạn rất ngắn, còn lại bắt buộc lập văn bản.",
+    "explanation": "Theo Điều 14 Bộ luật Lao động 2019, hợp đồng có thời hạn dưới 1 tháng có thể giao kết bằng lời nói (trừ trường hợp sử dụng người chưa đủ 15 tuổi, giúp việc gia đình hoặc nhóm lao động uỷ quyền theo luật)."
   },
   {
     "id": "Civ8_W27_Q4",
@@ -5779,17 +5779,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là",
+    "question": "Theo Luật Hôn nhân và Gia đình năm 2014, độ tuổi tối thiểu được phép kết hôn đối với nữ là bao nhiêu?",
     "options": [
-      "không có quy định về độ tuổi tối thiểu",
-      "đủ 20 tuổi",
-      "đủ 12 tuổi",
-      "đủ 15 tuổi"
+      "Từ đủ 20 tuổi trở lên",
+      "Từ đủ 18 tuổi trở lên",
+      "Từ đủ 16 tuổi trở lên",
+      "Từ đủ 22 tuổi trở lên"
     ],
     "correctIndex": 1,
-    "correctAnswer": "đủ 20 tuổi",
-    "hint": "Pháp luật quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi.",
-    "explanation": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi, đối với nữ là đủ 18 tuổi."
+    "correctAnswer": "Từ đủ 18 tuổi trở lên",
+    "hint": "Luật Hôn nhân và Gia đình 2014 quy định tuổi kết hôn của nữ thấp hơn nam 2 tuổi (nam từ đủ 20 tuổi).",
+    "explanation": "Điểm a khoản 1 Điều 8 Luật Hôn nhân và Gia đình 2014 quy định điều kiện kết hôn là nam từ đủ 20 tuổi trở lên và nữ từ đủ 18 tuổi trở lên, bảo đảm sự trưởng thành về thể chất, tâm lí và trách nhiệm pháp lí."
   },
   {
     "id": "Civ8_W27_Q5",
@@ -5800,17 +5800,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật lại quy định độ tuổi tối thiểu được phép tham gia lao động thay vì cho phép trẻ em ở mọi độ tuổi được tự do lao động?",
+    "question": "Vì sao Bộ luật Lao động 2019 giới hạn thời giờ làm việc của người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi không quá 8 giờ/ngày và 40 giờ/tuần?",
     "options": [
-      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi cho phép công dân tham gia lao động",
-      "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định độ tuổi tối thiểu nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
-      "Vì việc quy định độ tuổi tối thiểu tham gia lao động hoàn toàn không có bất kì mục đích bảo vệ nào đối với trẻ em",
-      "Vì trẻ em ở mọi độ tuổi đều có đầy đủ khả năng thể chất, tâm lí để tham gia lao động như người trưởng thành"
+      "Để buộc người sử dụng lao động phải giảm một nửa tiền lương theo giờ so với người trưởng thành",
+      "Vì người dưới 18 tuổi không được phép kí bất kì loại hợp đồng lao động hợp pháp nào tại Việt Nam",
+      "Nhằm bảo vệ sự phát triển thể chất, sức khoẻ và tạo điều kiện để người chưa thành niên tiếp tục học tập, rèn luyện nhân cách",
+      "Vì người chưa thành niên không cần tham gia các hoạt động học tập văn hoá hay vui chơi giải trí"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định độ tuổi tối thiểu nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
-    "hint": "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động.",
-    "explanation": "Việc quy định độ tuổi tối thiểu nhằm đảm bảo trẻ em có đủ thời gian, điều kiện để phát triển toàn diện về thể chất, học tập trước khi tham gia vào thị trường lao động."
+    "correctIndex": 2,
+    "correctAnswer": "Nhằm bảo vệ sự phát triển thể chất, sức khoẻ và tạo điều kiện để người chưa thành niên tiếp tục học tập, rèn luyện nhân cách",
+    "hint": "Tuổi từ 15 đến dưới 18 vẫn đang trong giai đoạn hoàn thiện cơ thể và học tập.",
+    "explanation": "Giới hạn giờ làm tối đa 8 giờ/ngày và 40 giờ/tuần (Điều 146 BLLĐ 2019) giúp ngăn ngừa tình trạng bóc lột sức lao động, bảo đảm sức khoẻ phát triển toàn diện và giữ thời gian cho việc học tập, nghỉ ngơi."
   },
   {
     "id": "Civ8_W27_Q6",
@@ -5821,17 +5821,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật quy định độ tuổi tối thiểu được phép kết hôn thay vì cho phép mọi người tự do kết hôn ở bất kì độ tuổi nào?",
+    "question": "Vì sao Luật Hôn nhân và Gia đình 2014 quy định việc kết hôn phải được đăng kí tại cơ quan nhà nước có thẩm quyền thay vì chỉ tổ chức tiệc cưới theo phong tục?",
     "options": [
-      "Vì mọi độ tuổi đều hoàn toàn có đủ khả năng đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái như nhau",
-      "Vì việc kết hôn hoàn toàn không đòi hỏi bất kì sự trưởng thành nào về thể chất hay tâm lí",
-      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi quy định về việc kết hôn",
-      "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển"
+      "Vì tổ chức lễ cưới truyền thống theo phong tục bị pháp luật Việt Nam nghiêm cấm hoàn toàn",
+      "Để Nhà nước xác nhận tính hợp pháp của quan hệ hôn nhân, kiểm tra các điều kiện luật định và bảo vệ quyền, nghĩa vụ chính đáng của vợ, chồng và con cái",
+      "Để hạn chế quyền tự do tìm hiểu nhau giữa nam và nữ trước khi quyết định lập gia đình",
+      "Để bắt buộc mọi cặp đôi phải chi tiêu số tiền thật lớn cho việc tổ chức lễ cưới công khai"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển",
-    "hint": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển.",
-    "explanation": "Quy định độ tuổi tối thiểu nhằm đảm bảo những người bước vào hôn nhân đã đạt đến mức độ trưởng thành nhất định, có đủ khả năng đảm nhận trách nhiệm quan trọng này."
+    "correctIndex": 1,
+    "correctAnswer": "Để Nhà nước xác nhận tính hợp pháp của quan hệ hôn nhân, kiểm tra các điều kiện luật định và bảo vệ quyền, nghĩa vụ chính đáng của vợ, chồng và con cái",
+    "hint": "Đăng kí kết hôn là căn cứ pháp lí để phát sinh quyền và nghĩa vụ giữa vợ chồng được pháp luật bảo vệ.",
+    "explanation": "Việc đăng kí kết hôn tại UBND có thẩm quyền giúp ngăn chặn tảo hôn, cưỡng ép kết hôn, kết hôn trùng lặp và là cơ sở pháp lí bảo vệ quyền tài sản, nhân thân, nuôi dưỡng con chung của vợ chồng."
   },
   {
     "id": "Civ8_W27_Q7",
@@ -5863,17 +5863,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái trong gia đình lại mang tính chất \"hai chiều, luân phiên theo thời gian\" thay vì chỉ là một chiều cố định.",
+    "question": "Phân tích vì sao cha mẹ dù chu cấp đầy đủ vật chất nhưng lại áp đặt mọi quyết định và không lắng nghe tâm tư chính đáng của con tuổi dậy thì thì vẫn chưa thực hiện đầy đủ nghĩa vụ đối với con cái.",
     "options": [
-      "Mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái luôn luôn cố định, một chiều duy nhất trong suốt cả cuộc đời, không có bất kì sự thay đổi nào theo thời gian",
-      "Cha mẹ luôn luôn là bên duy nhất thực hiện nghĩa vụ, con cái luôn luôn chỉ là bên được hưởng quyền lợi trong mọi giai đoạn của cuộc đời",
-      "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng, chăm sóc; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
-      "Con cái luôn luôn là bên duy nhất thực hiện nghĩa vụ ngay từ khi còn nhỏ tuổi, cha mẹ hoàn toàn không có bất kì nghĩa vụ nào đối với con cái"
+      "Vì nghĩa vụ của cha mẹ theo pháp luật và đạo đức còn bao gồm việc tôn trọng ý kiến, chăm lo đời sống tinh thần và định hướng con phát triển lành mạnh, tự chủ",
+      "Vì pháp luật chỉ quy định nghĩa vụ nuôi dưỡng vật chất, hoàn toàn không đề cập đến việc tôn trọng ý kiến của con",
+      "Vì trẻ em đang ở lứa tuổi học sinh lớp 8 không nên được tham gia bất kì cuộc trao đổi nào về việc học hay sở thích cá nhân",
+      "Vì chỉ cần chu cấp đủ tiền học và ăn mặc là con cái tự động hình thành đầy đủ nhân cách mà không cần sự đồng hành tinh thần"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng, chăm sóc; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
-    "hint": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều tự nhiên theo thời gian.",
-    "explanation": "Sự luân phiên vai trò theo từng giai đoạn của cuộc đời phản ánh chu trình tự nhiên, hợp lí của mối quan hệ gia đình, khác biệt so với một mối quan hệ quyền, nghĩa vụ cố định."
+    "correctIndex": 0,
+    "correctAnswer": "Vì nghĩa vụ của cha mẹ theo pháp luật và đạo đức còn bao gồm việc tôn trọng ý kiến, chăm lo đời sống tinh thần và định hướng con phát triển lành mạnh, tự chủ",
+    "hint": "Theo Luật Hôn nhân và Gia đình, cha mẹ có cả nghĩa vụ thương yêu, chăm sóc, giáo dục lẫn tôn trọng ý kiến của con.",
+    "explanation": "Bên cạnh nuôi dưỡng vật chất, cha mẹ cần lắng nghe, tôn trọng quyền được phát biểu ý kiến của con và định hướng phù hợp lứa tuổi (Điều 69 Luật HN&GĐ 2014). Áp đặt cứng nhắc dễ gây rạn nứt tình cảm và ảnh hưởng tâm lí tuổi vị thành niên."
   },
   {
     "id": "Civ8_W27_Q9",
@@ -5905,17 +5905,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc trả lương công bằng, tương xứng với công sức lao động là nghĩa vụ của",
+    "question": "Hành vi nào dưới đây thể hiện người lao động đang thực hiện nghiêm túc nghĩa vụ của mình theo hợp đồng lao động?",
     "options": [
-      "chỉ áp dụng khi người sử dụng lao động có đủ điều kiện tài chính",
-      "người sử dụng lao động đối với người lao động theo quy định pháp luật",
-      "chỉ là một hành động tự nguyện, không có bất kì ràng buộc pháp lí nào",
-      "hoàn toàn không cần thiết trong quan hệ lao động"
+      "Cố tình tháo bỏ thiết bị bảo hộ lao động khi vận hành máy móc nguy hiểm để làm cho nhanh",
+      "Đi làm đúng giờ, hoàn thành công việc đảm bảo chất lượng và chấp hành quy định an toàn lao động",
+      "Thường xuyên nghỉ việc không xin phép và không thông báo lí do cho người quản lí trực tiếp",
+      "Tự ý tiết lộ bí mật kinh doanh của doanh nghiệp cho đối thủ cạnh tranh để kiếm thêm thu nhập"
     ],
     "correctIndex": 1,
-    "correctAnswer": "người sử dụng lao động đối với người lao động theo quy định pháp luật",
-    "hint": "Đây là nghĩa vụ của người sử dụng lao động đối với người lao động theo quy định pháp luật.",
-    "explanation": "Việc trả lương công bằng, tương xứng với công sức lao động là nghĩa vụ bắt buộc của người sử dụng lao động theo quy định của pháp luật lao động."
+    "correctAnswer": "Đi làm đúng giờ, hoàn thành công việc đảm bảo chất lượng và chấp hành quy định an toàn lao động",
+    "hint": "Nghĩa vụ lao động bao gồm tuân thủ kỉ luật, thời giờ, quy trình an toàn và hoàn thành công việc cam kết.",
+    "explanation": "Thực hiện đầy đủ nhiệm vụ chuyên môn, giữ đúng giờ giấc, tuân thủ nội quy an toàn và bảo mật thông tin hợp pháp là những nghĩa vụ cơ bản của người lao động theo Bộ luật Lao động."
   },
   {
     "id": "Civ8_W28_Q1",
@@ -6766,17 +6766,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền lao động của công dân là",
+    "question": "Khi bị người sử dụng lao động chậm trả lương kéo dài nhiều tháng mà không có lí do chính đáng, người lao động có quyền thực hiện biện pháp hợp pháp nào?",
     "options": [
-      "quyền hoàn toàn không được pháp luật bảo vệ dưới bất kì hình thức nào",
-      "quyền chỉ dành cho một số ít cá nhân trong xã hội, không áp dụng cho mọi công dân",
-      "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
-      "quyền chỉ áp dụng đối với những công dân đã đủ 18 tuổi trở lên"
+      "Kêu gọi bạn bè phá hỏng hệ thống sản xuất của doanh nghiệp nhằm gây áp lực buộc trả lương",
+      "Đăng thông tin sai sự thật bôi nhọ người thân của chủ doanh nghiệp lên mạng xã hội",
+      "Tự ý lấy tài sản, máy móc của công ty mang về nhà bán để bù lại khoản tiền lương bị nợ",
+      "Yêu cầu đối thoại trực tiếp, nhờ tổ chức công đoàn hỗ trợ hoặc gửi đơn đề nghị cơ quan có thẩm quyền hoà giải, giải quyết tranh chấp"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
-    "hint": "Quyền lao động là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử.",
-    "explanation": "Quyền lao động của công dân là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử về giới tính, dân tộc, tôn giáo."
+    "correctIndex": 3,
+    "correctAnswer": "Yêu cầu đối thoại trực tiếp, nhờ tổ chức công đoàn hỗ trợ hoặc gửi đơn đề nghị cơ quan có thẩm quyền hoà giải, giải quyết tranh chấp",
+    "hint": "Bảo vệ quyền lợi lao động phải thông qua con đường pháp lí và đối thoại văn minh, không tự ý vi phạm pháp luật.",
+    "explanation": "Khi quyền lợi hợp pháp bị xâm phạm, người lao động cần giải quyết qua đối thoại, công đoàn, hoà giải viên lao động hoặc cơ quan nhà nước có thẩm quyền; tuyệt đối không tự ý chiếm đoạt hay huỷ hoại tài sản."
   },
   {
     "id": "Civ8_W32_Q2",
@@ -6787,17 +6787,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là",
+    "question": "Hành vi nào dưới đây bị Luật Hôn nhân và Gia đình năm 2014 nghiêm cấm?",
     "options": [
-      "đủ 12 tuổi",
-      "đủ 15 tuổi",
-      "không có quy định về độ tuổi tối thiểu",
-      "đủ 20 tuổi"
+      "Cưỡng ép kết hôn, tảo hôn hoặc người đang có vợ, có chồng mà kết hôn với người khác",
+      "Vợ chồng bình đẳng bàn bạc kế hoạch tài chính và cùng chăm sóc, nuôi dưỡng con cái",
+      "Nam từ đủ 20 tuổi và nữ từ đủ 18 tuổi tự nguyện đăng kí kết hôn tại uỷ ban nhân dân có thẩm quyền",
+      "Các thành viên trong gia đình quan tâm, hỗ trợ ông bà khi ốm đau, tuổi già"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "đủ 20 tuổi",
-    "hint": "Pháp luật quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi.",
-    "explanation": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi."
+    "correctIndex": 0,
+    "correctAnswer": "Cưỡng ép kết hôn, tảo hôn hoặc người đang có vợ, có chồng mà kết hôn với người khác",
+    "hint": "Điều 5 Luật Hôn nhân và Gia đình liệt kê các hành vi bị cấm nhằm bảo vệ chế độ hôn nhân tự nguyện, một vợ một chồng.",
+    "explanation": "Luật Hôn nhân và Gia đình 2014 nghiêm cấm tảo hôn, cưỡng ép/lừa dối kết hôn, kết hôn giả tạo, vi phạm chế độ một vợ một chồng nhằm bảo vệ quyền tự do và hạnh phúc gia đình."
   },
   {
     "id": "Civ8_W32_Q3",
@@ -6808,17 +6808,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trách nhiệm công dân với cộng đồng là",
+    "question": "Hoạt động nào dưới đây thể hiện trách nhiệm công dân với cộng đồng phù hợp nhất với lứa tuổi học sinh lớp 8?",
     "options": [
-      "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
-      "chỉ quan tâm đến lợi ích cá nhân, hoàn toàn bỏ qua lợi ích chung",
-      "chỉ áp dụng đối với những người có chức vụ, quyền hạn trong xã hội",
-      "hoàn toàn không cần thiết đối với mỗi cá nhân trong xã hội"
+      "Chỉ tập trung vào việc cá nhân và từ chối mọi hoạt động thiện nguyện, vệ sinh chung của lớp",
+      "Tự ý lái xe máy phân khối lớn ra đường phố để thể hiện sự trưởng thành trước bạn bè",
+      "Rút toàn bộ tiền tiết kiệm của cha mẹ không xin phép để đem đi ủng hộ từ thiện qua mạng",
+      "Tham gia giữ gìn vệ sinh khu dân cư, quyên góp sách vở cũ ủng hộ học sinh vùng khó khăn và chấp hành luật giao thông"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
-    "hint": "Trách nhiệm công dân với cộng đồng là ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội.",
-    "explanation": "Trách nhiệm công dân với cộng đồng là ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội."
+    "correctIndex": 3,
+    "correctAnswer": "Tham gia giữ gìn vệ sinh khu dân cư, quyên góp sách vở cũ ủng hộ học sinh vùng khó khăn và chấp hành luật giao thông",
+    "hint": "Trách nhiệm cộng đồng của học sinh bắt đầu từ những việc thiết thực, đúng pháp luật và phù hợp khả năng.",
+    "explanation": "Học sinh lớp 8 thể hiện trách nhiệm với cộng đồng bằng cách tuân thủ pháp luật, tham gia bảo vệ môi trường khu phố, sẻ chia đúng khả năng với người khó khăn thông qua các chương trình uy tín của trường, lớp."
   },
   {
     "id": "Civ8_W32_Q4",
@@ -6829,17 +6829,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực học đường là",
+    "question": "Tình huống nào sau đây là biểu hiện của bạo lực học đường trên không gian mạng?",
     "options": [
-      "chỉ là những trò đùa vui vẻ, hoàn toàn không gây ra bất kì tổn hại nào",
-      "chỉ xảy ra khi có sự chứng kiến của giáo viên",
-      "hoàn toàn không tồn tại trong môi trường học đường hiện đại",
-      "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác"
+      "Chia sẻ tài liệu ôn thi cuối kì miễn phí cho các bạn trong lớp cùng tham khảo",
+      "Bình luận chúc mừng khi một bạn cùng khối đoạt giải trong cuộc thi khoa học kĩ thuật",
+      "Lập nhóm kín trên mạng xã hội để chế ảnh xúc phạm, bịa đặt tin đồn xấu và kêu gọi cả lớp tẩy chay một bạn học",
+      "Góp ý lịch sự trong nhóm học tập trực tuyến khi bạn gửi nhầm bài tập của tuần trước"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác",
-    "hint": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác.",
-    "explanation": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, gây tổn hại nghiêm trọng đến nạn nhân."
+    "correctIndex": 2,
+    "correctAnswer": "Lập nhóm kín trên mạng xã hội để chế ảnh xúc phạm, bịa đặt tin đồn xấu và kêu gọi cả lớp tẩy chay một bạn học",
+    "hint": "Bạo lực học đường không chỉ là đánh đập trực tiếp mà còn diễn ra dưới dạng xúc phạm, tẩy chay trên mạng.",
+    "explanation": "Lập nhóm bôi nhọ, chế ảnh xúc phạm, bịa đặt và kêu gọi cô lập bạn là bạo lực học đường trên không gian mạng, gây tổn thương tâm lí nặng nề không kém bạo lực thể xác."
   },
   {
     "id": "Civ8_W32_Q5",
@@ -6850,17 +6850,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật lại quy định độ tuổi tối thiểu được phép tham gia lao động thay vì cho phép trẻ em ở mọi độ tuổi được tự do lao động?",
+    "question": "Vì sao khi tuyển dụng người từ đủ 13 tuổi đến chưa đủ 15 tuổi làm các công việc nhẹ theo danh mục cho phép, người sử dụng lao động bắt buộc phải có sự đồng ý của cha mẹ hoặc người đại diện theo pháp luật?",
     "options": [
-      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi cho phép công dân tham gia lao động",
-      "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
-      "Vì trẻ em ở mọi độ tuổi đều có đầy đủ khả năng thể chất, tâm lí để tham gia lao động như người trưởng thành",
-      "Vì việc quy định độ tuổi tối thiểu tham gia lao động hoàn toàn không có bất kì mục đích bảo vệ nào đối với trẻ em"
+      "Vì ở độ tuổi này các em chưa đầy đủ năng lực tự bảo vệ trước rủi ro lao động nên cần người giám hộ kiểm tra điều kiện an toàn, thời gian học và hợp đồng",
+      "Vì người từ đủ 13 đến chưa đủ 15 tuổi được phép làm thêm giờ ban đêm tương tự người trưởng thành",
+      "Để người sử dụng lao động được miễn toàn bộ trách nhiệm bảo đảm an toàn nếu xảy ra sự cố",
+      "Để cha mẹ có quyền giữ toàn bộ tiền công và không cần báo cho con biết về công việc sẽ làm"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
-    "hint": "Trẻ em chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ khỏi bị bóc lột sức lao động.",
-    "explanation": "Quy định độ tuổi tối thiểu đảm bảo trẻ em có đủ thời gian, điều kiện phát triển toàn diện, học tập trước khi tham gia lao động."
+    "correctIndex": 0,
+    "correctAnswer": "Vì ở độ tuổi này các em chưa đầy đủ năng lực tự bảo vệ trước rủi ro lao động nên cần người giám hộ kiểm tra điều kiện an toàn, thời gian học và hợp đồng",
+    "hint": "Vai trò giám sát của cha mẹ giúp bảo vệ trẻ em khỏi nguy cơ bóc lột sức lao động và ảnh hưởng việc học.",
+    "explanation": "Theo Điều 145 BLLĐ 2019, phải giao kết hợp đồng bằng văn bản với người dưới 15 tuổi và người đại diện theo pháp luật nhằm bảo đảm công việc nhẹ nhàng, không hại sức khoẻ và không gián đoạn việc học tập."
   },
   {
     "id": "Civ8_W32_Q6",
@@ -6871,17 +6871,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc chứng kiến bạo lực học đường mà không báo cáo lại có thể góp phần khiến tình trạng này tiếp tục kéo dài, thậm chí trở nên nghiêm trọng hơn?",
+    "question": "Vì sao hành vi đứng quay phim và phát trực tiếp cảnh bạn bị đánh để câu tương tác trên mạng xã hội lại khiến hậu quả của bạo lực học đường nghiêm trọng hơn?",
     "options": [
-      "Vì người gây ra hành vi bắt nạt hoàn toàn không bị ảnh hưởng bởi phản ứng của những người chứng kiến xung quanh",
-      "Nếu người chứng kiến im lặng, không báo cáo, người gây ra bắt nạt sẽ không phải đối mặt với bất kì hậu quả nào, khiến họ cảm thấy hành vi được dung túng, có thể tiếp tục hoặc gia tăng mức độ nghiêm trọng",
-      "Vì việc báo cáo bạo lực học đường cho người lớn luôn luôn khiến tình trạng đó trở nên nghiêm trọng hơn so với việc im lặng",
-      "Vì việc chứng kiến bạo lực học đường mà không báo cáo hoàn toàn không có bất kì ảnh hưởng nào đến việc tình trạng đó có tiếp diễn hay không"
+      "Vì việc phát trực tiếp giúp giải quyết triệt để mâu thuẫn giữa hai học sinh ngay trong vài phút",
+      "Vì video bạo lực học đường luôn tự động biến mất khỏi mạng xã hội sau một ngày đăng tải",
+      "Vừa không giúp ngăn chặn kịp thời nguy cơ thương tích, vừa khiến nạn nhân bị làm nhục lặp lại lâu dài trên không gian mạng và cổ suý cho bạo lực",
+      "Vì quay phim cổ vũ là cách thể hiện sự dũng cảm và bảo vệ lẽ phải của học sinh hiện đại"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Nếu người chứng kiến im lặng, không báo cáo, người gây ra bắt nạt sẽ không phải đối mặt với bất kì hậu quả nào, khiến họ cảm thấy hành vi được dung túng, có thể tiếp tục hoặc gia tăng mức độ nghiêm trọng",
-    "hint": "Nếu người chứng kiến im lặng, người gây ra bắt nạt không phải đối mặt với hậu quả, cảm thấy hành vi được dung túng, có thể tiếp tục hoặc gia tăng mức độ nghiêm trọng.",
-    "explanation": "Việc báo cáo kịp thời giúp nhà trường can thiệp sớm, xử lí phù hợp, ngăn chặn tình trạng bắt nạt tiếp tục kéo dài, leo thang nghiêm trọng hơn."
+    "correctIndex": 2,
+    "correctAnswer": "Vừa không giúp ngăn chặn kịp thời nguy cơ thương tích, vừa khiến nạn nhân bị làm nhục lặp lại lâu dài trên không gian mạng và cổ suý cho bạo lực",
+    "hint": "Cân nhắc cả tổn hại tức thời (không cứu giúp bạn) lẫn vết thương tinh thần kéo dài do lan truyền hình ảnh.",
+    "explanation": "Quay phim câu tương tác biến nỗi đau của nạn nhân thành công cụ giải trí, kéo dài sự xấu hổ, ám ảnh tâm lí ngay cả khi vụ đánh nhau đã kết thúc, đồng thời kích thích hành vi bạo lực tiếp diễn."
   },
   {
     "id": "Civ8_W32_Q7",
@@ -6892,17 +6892,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái trong gia đình lại mang tính chất \"hai chiều, luân phiên theo thời gian\" thay vì chỉ là một chiều cố định.",
+    "question": "Đánh giá vai trò của việc tôn trọng, lắng nghe và chia sẻ việc nhà giữa ông bà, cha mẹ, anh chị em đối với việc phòng ngừa xung đột trong gia đình.",
     "options": [
-      "Cha mẹ luôn luôn là bên duy nhất thực hiện nghĩa vụ, con cái luôn luôn chỉ là bên được hưởng quyền lợi trong mọi giai đoạn của cuộc đời",
-      "Mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái luôn luôn cố định, một chiều duy nhất trong suốt cả cuộc đời, không có bất kì sự thay đổi nào theo thời gian",
-      "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
-      "Con cái luôn luôn là bên duy nhất thực hiện nghĩa vụ ngay từ khi còn nhỏ tuổi, cha mẹ hoàn toàn không có bất kì nghĩa vụ nào đối với con cái"
+      "Không có tác dụng gì trong việc giảm căng thẳng vì mâu thuẫn gia đình chỉ phát sinh từ yếu tố bên ngoài",
+      "Xây dựng không khí yêu thương, công bằng và thấu hiểu lẫn nhau, từ đó hoá giải sớm các bất đồng nhỏ trước khi bùng phát thành mâu thuẫn hay bạo lực",
+      "Chỉ làm mất thêm thời gian sinh hoạt riêng vì mọi việc trong nhà nên giao trọn cho một người đảm nhận",
+      "Khiến vai trò của cha mẹ bị giảm sút vì con cái không nên tham gia đóng góp ý kiến trong gia đình"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
-    "hint": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều một cách tự nhiên.",
-    "explanation": "Sự luân phiên vai trò theo từng giai đoạn cuộc đời phản ánh chu trình tự nhiên của mối quan hệ gia đình, khác với mối quan hệ quyền, nghĩa vụ cố định một chiều."
+    "correctIndex": 1,
+    "correctAnswer": "Xây dựng không khí yêu thương, công bằng và thấu hiểu lẫn nhau, từ đó hoá giải sớm các bất đồng nhỏ trước khi bùng phát thành mâu thuẫn hay bạo lực",
+    "hint": "Gia đình gắn kết và bình đẳng là \"lá chắn\" phòng ngừa mâu thuẫn từ sớm.",
+    "explanation": "Khi mỗi thành viên biết chia sẻ trách nhiệm, lắng nghe khác biệt thế hệ và tôn trọng lẫn nhau, cảm giác bất công và căng thẳng giảm xuống rõ rệt, góp phần xây dựng mái ấm hoà thuận, bền vững."
   },
   {
     "id": "Civ8_W32_Q8",
@@ -6976,17 +6976,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Truyền thống dân tộc là",
+    "question": "Hoạt động học sinh cùng đoàn trường dọn dẹp, dâng hương chăm sóc nghĩa trang liệt sĩ địa phương thể hiện rõ nhất truyền thống quý báu nào của dân tộc Việt Nam?",
     "options": [
-      "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-      "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào",
-      "những quy định pháp luật mới được ban hành gần đây",
-      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại"
+      "Đền ơn đáp nghĩa và lòng biết ơn thế hệ đi trước",
+      "Quản lí chi tiêu cá nhân hợp lí, tiết kiệm",
+      "Cạnh tranh thương mại tự do giữa các địa phương",
+      "Cần cù, sáng tạo trong nghiên cứu khoa học"
     ],
     "correctIndex": 0,
-    "correctAnswer": "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-    "hint": "Truyền thống dân tộc là những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ.",
-    "explanation": "Truyền thống dân tộc là những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ, trở thành bản sắc riêng của dân tộc."
+    "correctAnswer": "Đền ơn đáp nghĩa và lòng biết ơn thế hệ đi trước",
+    "hint": "Hoạt động này tưởng nhớ và tri ân những anh hùng liệt sĩ đã hi sinh vì độc lập dân tộc.",
+    "explanation": "Chăm sóc nghĩa trang liệt sĩ là biểu hiện cụ thể của truyền thống yêu nước, \"uống nước nhớ nguồn\" và \"đền ơn đáp nghĩa\" tốt đẹp của nhân dân Việt Nam."
   },
   {
     "id": "Civ8_W33_Q2",
@@ -6997,17 +6997,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lập kế hoạch chi tiêu là",
+    "question": "Nguyên tắc nào dưới đây giúp học sinh tránh chi tiêu quá tay khi thấy nhiều chương trình giảm giá hấp dẫn trên sàn thương mại điện tử?",
     "options": [
-      "việc tiêu hết toàn bộ số tiền có được ngay lập tức",
-      "chỉ dành cho người trưởng thành, không liên quan đến học sinh",
-      "việc chi tiêu ngẫu nhiên, không có bất kì sự tính toán trước nào",
-      "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả"
+      "Ưu tiên mua đồ đang được người nổi tiếng quảng cáo dù bản thân chưa biết dùng vào việc gì",
+      "Mua ngay lập tức càng nhiều càng tốt vì giá giảm hôm nay nghĩa là không bao giờ phải tốn tiền nữa",
+      "Chờ tối thiểu 24 giờ để cân nhắc món đồ có thật sự cần thiết và nằm trong hạn mức ngân sách đã lập hay không",
+      "Mượn tiền của nhiều bạn cùng lúc để kịp săn hết các mã giảm giá trước khi hết giờ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
-    "hint": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả.",
-    "explanation": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu nhập, chi tiêu dự kiến để sử dụng tiền hợp lí."
+    "correctIndex": 2,
+    "correctAnswer": "Chờ tối thiểu 24 giờ để cân nhắc món đồ có thật sự cần thiết và nằm trong hạn mức ngân sách đã lập hay không",
+    "hint": "Chiến lược trì hoãn quyết định giúp tách biệt nhu cầu thực tế khỏi cảm xúc mua sắm bốc đồng.",
+    "explanation": "Đặt ra khoảng dừng suy nghĩ và đối chiếu với kế hoạch chi tiêu giúp học sinh nhận ra món đồ giảm giá vẫn gây lãng phí nếu không thật sự cần dùng."
   },
   {
     "id": "Civ8_W33_Q3",
@@ -7018,17 +7018,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hợp đồng lao động là",
+    "question": "Nội dung chủ yếu nào sau đây bắt buộc phải được ghi rõ trong một bản hợp đồng lao động hợp pháp?",
     "options": [
-      "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
-      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước",
-      "văn bản hoàn toàn không có bất kì giá trị pháp lí nào",
-      "chỉ là một lời hứa miệng, không cần bất kì văn bản ghi nhận nào"
+      "Lời hứa miệng về việc thưởng Tết mà không cần ghi nhận bất kì trách nhiệm trả lương nào",
+      "Cam kết người lao động không bao giờ được đề nghị tăng lương hay nghỉ ốm",
+      "Công việc và địa điểm làm việc, thời hạn hợp đồng, mức lương, thời giờ làm việc và chế độ bảo hộ an toàn",
+      "Sở thích ăn uống hằng ngày và danh sách bạn bè thân thiết của người lao động"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
-    "hint": "Hợp đồng lao động là thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc.",
-    "explanation": "Hợp đồng lao động là sự thoả thuận giữa người lao động và người sử dụng lao động về việc làm có trả công."
+    "correctIndex": 2,
+    "correctAnswer": "Công việc và địa điểm làm việc, thời hạn hợp đồng, mức lương, thời giờ làm việc và chế độ bảo hộ an toàn",
+    "hint": "Điều 21 Bộ luật Lao động 2019 quy định rõ những điều khoản cốt lõi xác định quyền và nghĩa vụ hai bên.",
+    "explanation": "Hợp đồng lao động phải thể hiện minh bạch thông tin hai bên, công việc, địa điểm, thời hạn, mức lương, cách trả lương, thời giờ làm việc – nghỉ ngơi, trang bị bảo hộ và bảo hiểm xã hội theo luật định."
   },
   {
     "id": "Civ8_W33_Q4",
@@ -7039,17 +7039,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực học đường là",
+    "question": "Khi nhận được tin nhắn đe doạ, xúc phạm từ một tài khoản lạ trong nhóm trò chuyện của lớp, học sinh nên ưu tiên xử lí như thế nào để bảo vệ bản thân an toàn?",
     "options": [
-      "hoàn toàn không tồn tại trong môi trường học đường hiện đại",
-      "chỉ là những trò đùa vui vẻ, hoàn toàn không gây ra bất kì tổn hại nào",
-      "chỉ xảy ra khi có sự chứng kiến của giáo viên",
-      "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác"
+      "Xoá hết tin nhắn, âm thầm chịu đựng một mình để không ai biết chuyện xảy ra",
+      "Hẹn gặp riêng chủ tài khoản lạ tại nơi vắng người để tự mình giải quyết dứt điểm",
+      "Không đôi co cãi vã, lưu lại bằng chứng chụp màn hình, chặn tài khoản lạ và báo ngay cho cha mẹ hoặc giáo viên chủ nhiệm",
+      "Chửi bới lại bằng lời lẽ nặng nề hơn và rủ bạn bè nhắn tin công kích ngược lại tài khoản đó"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác",
-    "hint": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, gây tổn hại đến nạn nhân.",
-    "explanation": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác."
+    "correctIndex": 2,
+    "correctAnswer": "Không đôi co cãi vã, lưu lại bằng chứng chụp màn hình, chặn tài khoản lạ và báo ngay cho cha mẹ hoặc giáo viên chủ nhiệm",
+    "hint": "Bình tĩnh lưu bằng chứng và tìm sự bảo vệ từ người lớn, thầy cô là bước an toàn nhất.",
+    "explanation": "Đôi co trên mạng dễ khiến xung đột leo thang và lộ thêm thông tin cá nhân; hẹn gặp riêng lại tiềm ẩn nguy hiểm thể chất. Lưu chứng cứ và nhờ cha mẹ, nhà trường hỗ trợ giúp xử lí đúng đắn, an toàn."
   },
   {
     "id": "Civ8_W33_Q5",
@@ -7060,17 +7060,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc bảo vệ môi trường lại được coi là trách nhiệm chung của toàn xã hội?",
+    "question": "Vì sao việc tắt thiết bị điện khi không sử dụng và ưu tiên đi bộ hoặc xe đạp cho quãng đường ngắn lại góp phần giảm phát thải khí nhà kính?",
     "options": [
-      "Tình trạng ô nhiễm thường bắt nguồn từ hành vi của rất nhiều cá nhân, việc khắc phục đòi hỏi sự chung tay từ tất cả các thành viên trong xã hội",
-      "Vì các cơ quan quản lí nhà nước hoàn toàn không có bất kì trách nhiệm nào liên quan đến việc bảo vệ môi trường",
-      "Vì tình trạng ô nhiễm môi trường hoàn toàn không liên quan gì đến hành vi, thói quen của các cá nhân trong xã hội",
-      "Vì việc bảo vệ môi trường chỉ cần một số ít cá nhân thực hiện là đã đủ hiệu quả cho toàn xã hội"
+      "Vì giảm dùng điện giúp làm ngừng hoàn toàn hiện tượng mưa bão và biến đổi khí hậu ngay lập tức",
+      "Vì các thiết bị điện khi cắm chờ liên tục sẽ thải trực tiếp khói đen dày đặc ra không khí trong nhà",
+      "Vì xe đạp và đi bộ tự động hấp thụ toàn bộ khí độc từ các nhà máy công nghiệp xung quanh",
+      "Vì giúp giảm nhu cầu tiêu thụ điện năng và nhiên liệu hoá thạch vốn là nguồn phát thải lớn khí CO₂ gây biến đổi khí hậu"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tình trạng ô nhiễm thường bắt nguồn từ hành vi của rất nhiều cá nhân, việc khắc phục đòi hỏi sự chung tay từ tất cả các thành viên trong xã hội",
-    "hint": "Tình trạng ô nhiễm bắt nguồn từ hành vi của rất nhiều cá nhân, việc khắc phục hiệu quả đòi hỏi sự chung tay từ tất cả mọi thành viên trong xã hội.",
-    "explanation": "Ô nhiễm bắt nguồn từ vô số hành vi tiêu dùng, sinh hoạt hằng ngày, việc ngăn ngừa hiệu quả cần sự thay đổi tự giác từ tất cả mọi người."
+    "correctIndex": 3,
+    "correctAnswer": "Vì giúp giảm nhu cầu tiêu thụ điện năng và nhiên liệu hoá thạch vốn là nguồn phát thải lớn khí CO₂ gây biến đổi khí hậu",
+    "hint": "Liên hệ lượng điện, xăng tiêu thụ với quá trình đốt nhiên liệu hoá thạch tại nhà máy điện và động cơ xe.",
+    "explanation": "Phần lớn điện năng và nhiên liệu giao thông vẫn dựa vào đốt than, dầu, khí đốt sinh khí nhà kính. Tiết kiệm điện và đi lại xanh giúp giảm lượng nhiên liệu phải tiêu thụ, hạn chế phát thải ngay từ nguồn."
   },
   {
     "id": "Civ8_W33_Q6",
@@ -7081,17 +7081,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật quy định độ tuổi tối thiểu được phép kết hôn thay vì cho phép mọi người tự do kết hôn ở bất kì độ tuổi nào?",
+    "question": "Vì sao Luật Hôn nhân và Gia đình Việt Nam nghiêm cấm việc kết hôn giữa những người cùng dòng máu về trực hệ hoặc có họ trong phạm vi ba đời?",
     "options": [
-      "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp",
-      "Vì việc kết hôn hoàn toàn không đòi hỏi bất kì sự trưởng thành nào về thể chất hay tâm lí",
-      "Vì mọi độ tuổi đều hoàn toàn có đủ khả năng đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái như nhau",
-      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi quy định về việc kết hôn"
+      "Để buộc mọi công dân chỉ được kết hôn với người sinh sống ở các tỉnh, thành phố hoàn toàn khác nhau",
+      "Nhằm bảo vệ sức khoẻ giống nòi, giảm nguy cơ bệnh di truyền cho thế hệ sau và giữ gìn thuần phong mĩ tục, trật tự đạo đức gia đình",
+      "Vì những người có quan hệ họ hàng không bao giờ có thể trò chuyện hoặc giúp đỡ nhau trong đời sống",
+      "Vì pháp luật muốn tăng chi phí tổ chức đám cưới cho các gia đình ở vùng nông thôn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp",
-    "hint": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí, nhận thức, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển.",
-    "explanation": "Quy định độ tuổi tối thiểu nhằm đảm bảo những người bước vào hôn nhân đã đạt đến mức độ trưởng thành nhất định."
+    "correctIndex": 1,
+    "correctAnswer": "Nhằm bảo vệ sức khoẻ giống nòi, giảm nguy cơ bệnh di truyền cho thế hệ sau và giữ gìn thuần phong mĩ tục, trật tự đạo đức gia đình",
+    "hint": "Nghĩ đến hai yếu tố cốt lõi: cơ sở khoa học di truyền và chuẩn mực đạo đức gia đình xã hội.",
+    "explanation": "Kết hôn cận huyết làm tăng nguy cơ xuất hiện dị tật, bệnh di truyền nặng cho con cái và phá vỡ chuẩn mực tôn ti, đạo lí gia đình Việt Nam."
   },
   {
     "id": "Civ8_W33_Q7",
@@ -7102,17 +7102,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc bảo vệ quyền lao động của công dân lại cần được thực hiện song song với việc yêu cầu công dân thực hiện đầy đủ nghĩa vụ lao động tương ứng.",
+    "question": "Đánh giá vì sao việc giao kết hợp đồng lao động bằng văn bản rõ ràng trước khi bắt đầu làm việc lại giúp bảo vệ công bằng lợi ích của cả người lao động lẫn người sử dụng lao động.",
     "options": [
-      "Quyền và nghĩa vụ lao động hoàn toàn không có bất kì mối liên hệ nào với nhau, có thể xem xét hoàn toàn độc lập",
-      "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
-      "Việc yêu cầu công dân thực hiện nghĩa vụ lao động sẽ luôn luôn làm giảm đi quyền lợi mà họ được hưởng",
-      "Chỉ cần nhấn mạnh quyền lợi của người lao động là đã đủ, hoàn toàn không cần yêu cầu bất kì nghĩa vụ tương ứng nào"
+      "Chỉ bảo vệ riêng phía doanh nghiệp vì người lao động không có quyền đọc lại hợp đồng trước khi kí kết",
+      "Tạo cơ sở pháp lí minh bạch ghi nhận cam kết hai bên, ngăn ngừa hiểu lầm và làm căn cứ khách quan để giải quyết tranh chấp khi phát sinh",
+      "Giúp hai bên được phép tự ý thay đổi mức lương và công việc bất kì lúc nào mà không cần thoả thuận lại",
+      "Loại bỏ hoàn toàn nhu cầu đóng bảo hiểm xã hội và thực hiện quy định an toàn lao động theo pháp luật"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
-    "hint": "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, quyền lao động chỉ được đảm bảo bền vững khi thực hiện đầy đủ nghĩa vụ tương ứng.",
-    "explanation": "Nếu chỉ nhấn mạnh quyền lợi mà bỏ qua nghĩa vụ, có nguy cơ dẫn đến lạm dụng quyền lợi, gây mất cân bằng, bất công trong quan hệ lao động."
+    "correctAnswer": "Tạo cơ sở pháp lí minh bạch ghi nhận cam kết hai bên, ngăn ngừa hiểu lầm và làm căn cứ khách quan để giải quyết tranh chấp khi phát sinh",
+    "hint": "Văn bản minh bạch giúp chuyển lời hứa mơ hồ thành bằng chứng rõ ràng, công bằng cho cả hai phía.",
+    "explanation": "Hợp đồng bằng văn bản buộc cả hai phía thống nhất rõ quyền lợi và nghĩa vụ từ đầu: người lao động yên tâm về lương, bảo hiểm, giờ làm; người sử dụng lao động có căn cứ quản lí kỉ luật và trách nhiệm công việc."
   },
   {
     "id": "Civ8_W33_Q8",
@@ -7123,17 +7123,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc giải quyết vấn đề bạo lực học đường đòi hỏi một cách tiếp cận toàn diện, kết hợp nhiều biện pháp thay vì chỉ dựa vào một biện pháp duy nhất.",
+    "question": "Phân tích vì sao việc xây dựng văn hoá tôn trọng sự khác biệt và tinh thần đoàn kết trong tập thể lớp lại là giải pháp phòng ngừa bền vững đối với nạn cô lập, bắt nạt học đường.",
     "options": [
-      "Việc kết hợp nhiều biện pháp khác nhau hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với chỉ áp dụng một biện pháp duy nhất",
-      "Chỉ cần áp dụng biện pháp kỉ luật nghiêm khắc là đã đủ để giải quyết triệt để vấn đề bạo lực học đường",
-      "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
-      "Bạo lực học đường hoàn toàn chỉ có một nguyên nhân duy nhất, đơn giản, không có bất kì sự đan xen phức tạp nào"
+      "Vì xây dựng văn hoá lớp học giúp nhà trường không cần ban hành nội quy hay phối hợp với phụ huynh nữa",
+      "Vì trong một tập thể đoàn kết sẽ không bao giờ còn bất kì sự khác biệt nào về sở thích hay học lực giữa học sinh",
+      "Khi các thành viên biết cảm thông và lên tiếng bảo vệ bạn yếu thế, hành vi bắt nạt không còn môi trường dung túng và các em có điểm tựa tinh thần an toàn",
+      "Vì nạn bắt nạt chỉ xảy ra bên ngoài cổng trường và hoàn toàn không liên quan đến bầu không khí trong lớp học"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
-    "hint": "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh của toàn bộ vấn đề.",
-    "explanation": "Chỉ khi kết hợp đồng bộ giáo dục, hỗ trợ tâm lí và kỉ luật mới có thể giải quyết vấn đề một cách toàn diện, bền vững hơn."
+    "correctAnswer": "Khi các thành viên biết cảm thông và lên tiếng bảo vệ bạn yếu thế, hành vi bắt nạt không còn môi trường dung túng và các em có điểm tựa tinh thần an toàn",
+    "hint": "Nghĩ đến môi trường tâm lí tập thể: khi đa số tôn trọng nhau và không thờ ơ, hành vi bắt nạt khó tồn tại.",
+    "explanation": "Văn hoá tôn trọng và đoàn kết tạo ra chuẩn mực ứng xử tích cực trong chính nhóm bạn cùng lứa, xoá bỏ tâm lí kì thị khác biệt và giảm sự thờ ơ — những yếu tố gốc rễ khiến bắt nạt, cô lập dễ nảy sinh."
   },
   {
     "id": "Civ8_W33_Q9",
@@ -7186,17 +7186,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bảo vệ lẽ phải là",
+    "question": "Trong cuộc họp lớp bàn kế hoạch dã ngoại, dù đa số chọn địa điểm quá xa, tốn kém và thiếu an toàn, Minh vẫn thẳng thắn nêu ý kiến góp ý kèm đề xuất địa điểm phù hợp hơn. Việc làm của Minh thể hiện điều gì?",
     "options": [
-      "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
-      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện",
-      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân"
+      "Tính bảo thủ, cố tình phá hỏng niềm vui của các bạn trong lớp",
+      "Bản lĩnh bảo vệ lẽ phải và tinh thần trách nhiệm với an toàn chung của tập thể",
+      "Hành vi phân biệt đối xử với các bạn có hoàn cảnh kinh tế khác nhau",
+      "Thái độ ba phải, hùa theo số đông dù biết có nguy cơ mất an toàn"
     ],
     "correctIndex": 1,
-    "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-    "hint": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, đấu tranh chống lại điều sai trái.",
-    "explanation": "Bảo vệ lẽ phải là công nhận, ủng hộ điều đúng đắn, dũng cảm đấu tranh, phê phán việc làm sai trái."
+    "correctAnswer": "Bản lĩnh bảo vệ lẽ phải và tinh thần trách nhiệm với an toàn chung của tập thể",
+    "hint": "Dũng cảm nói lên điều đúng đắn, an toàn ngay cả khi đối lập ý kiến số đông.",
+    "explanation": "Bảo vệ lẽ phải đòi hỏi sự dũng cảm nêu quan điểm đúng đắn dựa trên lí lẽ thuyết phục và giải pháp xây dựng, đặt lợi ích và sự an toàn chung lên trên tâm lí ngại va chạm."
   },
   {
     "id": "Civ8_W34_Q2",
@@ -7207,17 +7207,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Một mục tiêu tốt cần đảm bảo tính chất",
+    "question": "Yếu tố nào dưới đây thường là nguyên nhân phổ biến khiến kế hoạch thực hiện mục tiêu cá nhân của học sinh dễ bị bỏ dở giữa chừng?",
     "options": [
-      "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-      "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào",
-      "không thể đo lường, đánh giá được mức độ hoàn thành",
-      "không có bất kì thời hạn hay giới hạn thời gian nào"
+      "Chia nhỏ mục tiêu lớn thành từng bước rõ ràng vừa sức theo mỗi tuần học",
+      "Tự thưởng hợp lí về tinh thần mỗi khi hoàn thành tốt một cột mốc quan trọng",
+      "Nhờ thầy cô hoặc cha mẹ góp ý để kế hoạch học tập thực tế và cân bằng hơn",
+      "Đặt mục tiêu quá tham vọng so với năng lực hiện tại, thiếu lịch trình cụ thể và dễ nản lòng khi gặp khó khăn đầu tiên"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-    "hint": "Một mục tiêu tốt cần cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng.",
-    "explanation": "Một mục tiêu tốt cần cụ thể, có thể đo lường và có thời hạn rõ ràng để theo dõi, đánh giá."
+    "correctIndex": 3,
+    "correctAnswer": "Đặt mục tiêu quá tham vọng so với năng lực hiện tại, thiếu lịch trình cụ thể và dễ nản lòng khi gặp khó khăn đầu tiên",
+    "hint": "Ngược lại với mục tiêu rõ ràng, khả thi là mục tiêu phi thực tế và thiếu tính kiên trì.",
+    "explanation": "Khi mục tiêu vượt xa khả năng hoặc quá mơ hồ, học sinh nhanh rơi vào quá tải và mất động lực khi vấp phải trở ngại đầu tiên, dẫn tới từ bỏ kế hoạch."
   },
   {
     "id": "Civ8_W34_Q3",
@@ -7228,17 +7228,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là",
+    "question": "Trang thiết bị nào sau đây cần được bố trí ở vị trí dễ nhìn, dễ lấy tại hành lang trường học và khu chung cư để kịp thời khống chế đám cháy nhỏ mới phát sinh?",
     "options": [
-      "114",
-      "113",
-      "111",
-      "115"
+      "Ổ cắm điện nối tiếp nhiều tầng đặt sát nguồn nước sinh hoạt ngoài hành lang",
+      "Bình chữa cháy xách tay còn hạn sử dụng kèm bảng hướng dẫn thao tác rõ ràng",
+      "Tủ khoá kín chứa nhiều thùng giấy carton cũ và vật liệu dễ bén lửa",
+      "Thùng đựng xăng dầu dự phòng để gần cầu thang bộ thoát hiểm"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "114",
-    "hint": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là 114.",
-    "explanation": "Số 114 là số điện thoại của lực lượng cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ."
+    "correctIndex": 1,
+    "correctAnswer": "Bình chữa cháy xách tay còn hạn sử dụng kèm bảng hướng dẫn thao tác rõ ràng",
+    "hint": "Chọn thiết bị chuyên dụng để dập tắt đám cháy ban đầu khi lửa mới bùng phát.",
+    "explanation": "Bình chữa cháy xách tay đạt chuẩn, đặt nơi thông thoáng kèm hướng dẫn sử dụng giúp xử lí hiệu quả đám cháy nhỏ ngay từ giai đoạn đầu, ngăn lửa lan rộng."
   },
   {
     "id": "Civ8_W34_Q4",
@@ -7249,17 +7249,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lao động chưa thành niên là",
+    "question": "Theo Bộ luật Lao động năm 2019, người lao động chưa thành niên từ đủ 15 tuổi đến chưa đủ 18 tuổi bị nghiêm cấm làm công việc nào sau đây?",
     "options": [
-      "người hoàn toàn không được phép tham gia bất kì hoạt động lao động nào",
-      "chỉ áp dụng đối với người lao động làm việc trong lĩnh vực nông nghiệp",
-      "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
-      "người lao động đã đủ 18 tuổi trở lên, không có bất kì quy định đặc biệt nào"
+      "Tham gia biểu diễn nghệ thuật hoặc thi đấu thể thao có lịch trình bảo đảm việc học",
+      "Làm việc trong hầm mỏ, tiếp xúc hoá chất độc hại hoặc nơi mang vác vật nặng quá thể trạng",
+      "Phụ việc bán thời gian nhẹ nhàng vào ban ngày tại hiệu sách với hợp đồng hợp pháp",
+      "Học nghề, tập nghề phù hợp lứa tuổi dưới sự hướng dẫn và bảo hộ an toàn đúng quy định"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
-    "hint": "Lao động chưa thành niên là người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt.",
-    "explanation": "Lao động chưa thành niên là người lao động dưới 18 tuổi, được pháp luật bảo vệ bằng các quy định đặc biệt."
+    "correctIndex": 1,
+    "correctAnswer": "Làm việc trong hầm mỏ, tiếp xúc hoá chất độc hại hoặc nơi mang vác vật nặng quá thể trạng",
+    "hint": "Điều 147 Bộ luật Lao động 2019 cấm các công việc nặng nhọc, độc hại, nguy hiểm đối với người chưa đủ 18 tuổi.",
+    "explanation": "Nhằm bảo vệ sức khoẻ và sự phát triển bình thường của người chưa đủ 18 tuổi, pháp luật nghiêm cấm sử dụng họ làm việc trong hầm lò, môi trường hoá chất độc hại, tiếp xúc nguồn phóng xạ hoặc mang vác quá sức."
   },
   {
     "id": "Civ8_W34_Q5",
@@ -7291,17 +7291,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật lại quy định chế tài xử lí nghiêm khắc đối với hành vi cưỡng ép kết hôn, thay vì chỉ coi đây là vấn đề riêng tư của mỗi gia đình?",
+    "question": "Vì sao Luật Hôn nhân và Gia đình quy định tài sản chung của vợ chồng phải dựa trên nguyên tắc bình đẳng, ngay cả khi mức thu nhập bằng tiền của hai người khác nhau?",
     "options": [
-      "Vì hôn nhân hoàn toàn chỉ là vấn đề riêng tư của mỗi gia đình, không cần bất kì sự can thiệp nào từ pháp luật",
-      "Hôn nhân là quyết định có ảnh hưởng sâu sắc, lâu dài đến cuộc đời một cá nhân, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản, gây hậu quả tiêu cực lâu dài",
-      "Vì quyền tự do, tự quyết trong việc kết hôn hoàn toàn không phải là một quyền con người cơ bản cần được bảo vệ",
-      "Vì hành vi cưỡng ép kết hôn hoàn toàn không gây ra bất kì hậu quả tiêu cực nào đối với người bị cưỡng ép"
+      "Vì pháp luật cấm hoàn toàn việc vợ hoặc chồng có thu nhập cao hơn người còn lại",
+      "Vì chỉ có người kiếm nhiều tiền hơn mới cần có trách nhiệm chăm lo giáo dục con cái",
+      "Vì công sức đóng góp vào gia đình còn bao gồm cả lao động nội trợ, chăm sóc con cái, người thân chứ không chỉ tính riêng tiền lương bên ngoài",
+      "Vì mọi tài sản cá nhân có trước khi kết hôn đều bị tịch thu nộp vào ngân sách địa phương"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Hôn nhân là quyết định có ảnh hưởng sâu sắc, lâu dài đến cuộc đời một cá nhân, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản, gây hậu quả tiêu cực lâu dài",
-    "hint": "Hôn nhân là quyết định có ảnh hưởng sâu sắc đến cuộc đời một người, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản.",
-    "explanation": "Đây là vấn đề liên quan đến bảo vệ quyền con người cơ bản, không thể chỉ coi là vấn đề riêng tư nội bộ gia đình."
+    "correctIndex": 2,
+    "correctAnswer": "Vì công sức đóng góp vào gia đình còn bao gồm cả lao động nội trợ, chăm sóc con cái, người thân chứ không chỉ tính riêng tiền lương bên ngoài",
+    "hint": "Luật coi lao động trong gia đình có giá trị ngang với lao động có thu nhập bên ngoài.",
+    "explanation": "Điều 29 và Điều 59 Luật HN&GĐ 2014 ghi nhận lao động trong gia đình (nội trợ, nuôi dạy con, chăm sóc gia đình) là lao động có thu nhập, qua đó bảo đảm sự bình đẳng thực chất và tôn trọng lẫn nhau giữa vợ và chồng."
   },
   {
     "id": "Civ8_W34_Q7",
@@ -7333,17 +7333,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc bảo vệ lao động chưa thành niên không chỉ là trách nhiệm của riêng người sử dụng lao động mà còn cần sự giám sát chặt chẽ từ gia đình, nhà trường và toàn xã hội.",
+    "question": "Đánh giá tác động tiêu cực lâu dài khi một thiếu niên 14 tuổi bỏ học hoàn toàn để đi làm thuê trái quy định vì lợi ích tài chính trước mắt.",
     "options": [
-      "Gia đình, nhà trường và xã hội hoàn toàn không có bất kì vai trò nào trong việc giám sát, bảo vệ quyền lợi của lao động chưa thành niên",
-      "Nguy cơ vi phạm quyền lợi có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động; cần sự giám sát, phối hợp đồng bộ từ gia đình, nhà trường và toàn xã hội để bảo vệ hiệu quả",
-      "Nguy cơ vi phạm quyền lợi của lao động chưa thành niên hoàn toàn chỉ xuất phát từ phía người sử dụng lao động",
-      "Việc bảo vệ lao động chưa thành niên hoàn toàn chỉ là trách nhiệm của người sử dụng lao động, không cần bất kì sự giám sát nào từ gia đình, nhà trường hay xã hội"
+      "Cơ hội phát triển tri thức và nghề nghiệp bền vững bị thu hẹp nghiêm trọng, sức khoẻ dễ tổn hại sớm và tăng nguy cơ bị bóc lột sức lao động",
+      "Giúp thiếu niên nhanh chóng trở thành chuyên gia tay nghề cao vượt trội so với những người hoàn thành đầy đủ bậc học phổ thông",
+      "Không gây bất kì ảnh hưởng nào đến tương lai vì bằng cấp và kiến thức nền tảng hoàn toàn không cần thiết trong xã hội hiện đại",
+      "Chỉ mang lại lợi ích kinh tế lâu dài và giúp giảm toàn bộ gánh nặng an sinh xã hội cho cộng đồng"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Nguy cơ vi phạm quyền lợi có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động; cần sự giám sát, phối hợp đồng bộ từ gia đình, nhà trường và toàn xã hội để bảo vệ hiệu quả",
-    "hint": "Nguy cơ vi phạm có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động, cần sự giám sát, phối hợp đồng bộ từ nhiều bên.",
-    "explanation": "Nếu thiếu sự phối hợp đồng bộ, sẽ luôn tồn tại những khoảng trống rủi ro mà chỉ riêng một bên không thể bao quát hết được."
+    "correctIndex": 0,
+    "correctAnswer": "Cơ hội phát triển tri thức và nghề nghiệp bền vững bị thu hẹp nghiêm trọng, sức khoẻ dễ tổn hại sớm và tăng nguy cơ bị bóc lột sức lao động",
+    "hint": "So sánh khoản tiền công ngắn hạn với cái giá phải trả về sức khoẻ, trình độ học vấn và cơ hội nghề nghiệp cả đời.",
+    "explanation": "Rời bỏ trường học ở tuổi 14 khiến thiếu niên mất nền tảng kiến thức và kĩ năng nghề nghiệp vững chắc, dễ rơi vào vòng luẩn quẩn công việc thu nhập thấp, bấp bênh và đối mặt rủi ro mất an toàn lao động."
   },
   {
     "id": "Civ8_W34_Q9",
@@ -7396,17 +7396,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lao động sáng tạo là",
+    "question": "Hà đề xuất tái chế vỏ chai nhựa sạch thành chậu cây tự tưới tham gia ngày hội STEM của trường, giúp giảm rác thải và tiết kiệm chi phí. Việc làm của Hà thể hiện rõ nhất phẩm chất nào?",
     "options": [
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
-      "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi"
+      "Ứng phó với bạo lực học đường trên không gian mạng",
+      "Thực hiện nghĩa vụ trong hợp đồng lao động doanh nghiệp",
+      "Giải quyết tranh chấp quyền lợi trong gia đình",
+      "Lao động sáng tạo gắn với ý thức bảo vệ môi trường"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-    "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
-    "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả, năng suất cao hơn."
+    "correctIndex": 3,
+    "correctAnswer": "Lao động sáng tạo gắn với ý thức bảo vệ môi trường",
+    "hint": "Hà nghĩ ra cách tận dụng phế liệu thành sản phẩm hữu ích, mới mẻ và thân thiện với môi trường.",
+    "explanation": "Sáng tạo ra giải pháp tái chế chai nhựa thành chậu cây tự tưới vừa phát huy tư duy cải tiến (lao động sáng tạo) vừa góp phần giảm rác thải nhựa bảo vệ môi trường."
   },
   {
     "id": "Civ8_W35_Q2",
@@ -7417,17 +7417,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực gia đình có thể biểu hiện dưới các hình thức",
+    "question": "Nếu bất ngờ chứng kiến người lớn trong nhà cãi vã rất căng thẳng và có dấu hiệu sắp xảy ra xô xát, hành động ưu tiên hàng đầu của học sinh để đảm bảo an toàn là gì?",
     "options": [
-      "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
-      "chỉ duy nhất dưới hình thức bạo lực thể chất, không có hình thức nào khác",
-      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình",
-      "hoàn toàn không có bất kì hình thức biểu hiện cụ thể nào"
+      "Cãi lại thật lớn tiếng để làm dịu không khí nóng giận trong gia đình ngay lập tức",
+      "Khoá trái cửa nhốt mình cạnh khu vực cãi vã để nghe rõ toàn bộ diễn biến sự việc",
+      "Lao vào đứng chen giữa hai người đang kích động để cố giữ tay họ lại bằng sức mình",
+      "Rời khỏi khu vực nguy hiểm đến nơi an toàn, giữ bình tĩnh và nhanh chóng gọi người thân đáng tin cậy hoặc số khẩn cấp 113, 111 để được giúp đỡ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
-    "hint": "Bạo lực gia đình có thể biểu hiện dưới các hình thức bạo lực thể chất, tinh thần, kinh tế, tình dục.",
-    "explanation": "Bạo lực gia đình biểu hiện dưới nhiều hình thức như bạo lực thể chất, tinh thần, kinh tế, tình dục."
+    "correctIndex": 3,
+    "correctAnswer": "Rời khỏi khu vực nguy hiểm đến nơi an toàn, giữ bình tĩnh và nhanh chóng gọi người thân đáng tin cậy hoặc số khẩn cấp 113, 111 để được giúp đỡ",
+    "hint": "Khi bạo lực có nguy cơ bùng phát, tự bảo vệ bản thân và gọi người lớn hỗ trợ là nguyên tắc sống còn.",
+    "explanation": "Học sinh không đủ sức lực để trực tiếp ngăn cản xô xát của người lớn. Rời tới vị trí an toàn và kết nối ngay với người thân tin cậy, hàng xóm hoặc tổng đài 111, cảnh sát 113 giúp giảm thiểu thương tích đáng tiếc."
   },
   {
     "id": "Civ8_W35_Q3",
@@ -7438,17 +7438,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động (trừ một số công việc đặc thù) là",
+    "question": "Theo Bộ luật Lao động năm 2019, thời hạn tối đa của một bản hợp đồng lao động xác định thời hạn là bao nhiêu tháng?",
     "options": [
-      "5 tuổi",
-      "25 tuổi",
-      "15 tuổi",
-      "10 tuổi"
+      "24 tháng",
+      "36 tháng",
+      "60 tháng",
+      "12 tháng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "15 tuổi",
-    "hint": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi.",
-    "explanation": "Pháp luật lao động Việt Nam quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi."
+    "correctIndex": 1,
+    "correctAnswer": "36 tháng",
+    "hint": "Hợp đồng xác định thời hạn tại Việt Nam có mức trần là 3 năm.",
+    "explanation": "Khoản 1 Điều 20 Bộ luật Lao động 2019 quy định hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng."
   },
   {
     "id": "Civ8_W35_Q4",
@@ -7459,17 +7459,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cha mẹ có nghĩa vụ đối với con cái là",
+    "question": "Theo Luật Hôn nhân và Gia đình năm 2014, hành vi nào dưới đây thể hiện con cái đang thực hiện tốt nghĩa vụ của mình đối với cha mẹ, ông bà?",
     "options": [
-      "chỉ cần nuôi dưỡng con về mặt vật chất, không cần quan tâm đến giáo dục",
-      "hoàn toàn không có bất kì nghĩa vụ nào đối với con cái",
-      "nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện",
-      "có quyền đối xử bất công, phân biệt giữa các con trong gia đình"
+      "Kính trọng, lễ phép, chăm lo học tập và quan tâm chăm sóc cha mẹ, ông bà lúc ốm đau, tuổi già",
+      "Chỉ vâng lời và chăm sóc ông bà khi được hứa tặng lại tài sản có giá trị lớn",
+      "Cho rằng trách nhiệm chăm sóc cha mẹ khi già yếu hoàn toàn thuộc về xã hội, không liên quan đến con cái",
+      "Thường xuyên to tiếng, trách móc khi cha mẹ không đáp ứng kịp các món đồ đắt tiền theo ý mình"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện",
-    "hint": "Cha mẹ có nghĩa vụ nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện.",
-    "explanation": "Cha mẹ có nghĩa vụ nuôi dưỡng, giáo dục, chăm sóc con cái về cả mặt vật chất lẫn tinh thần."
+    "correctIndex": 0,
+    "correctAnswer": "Kính trọng, lễ phép, chăm lo học tập và quan tâm chăm sóc cha mẹ, ông bà lúc ốm đau, tuổi già",
+    "hint": "Nghĩa vụ của con cái gắn liền với lòng hiếu thảo, kính trọng và phụng dưỡng.",
+    "explanation": "Điều 70 Luật Hôn nhân và Gia đình 2014 quy định con có bổn phận yêu quý, kính trọng, biết ơn, hiếu thảo, phụng dưỡng cha mẹ, giữ gìn danh dự và truyền thống tốt đẹp của gia đình."
   },
   {
     "id": "Civ8_W35_Q5",
@@ -7480,17 +7480,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc chia nhỏ một mục tiêu lớn, dài hạn thành nhiều mục tiêu nhỏ hơn, ngắn hạn lại giúp tăng khả năng thực hiện thành công mục tiêu tổng thể?",
+    "question": "Vì sao việc tiết kiệm tiền gắn với một mục tiêu rõ ràng (như mua sách tham khảo hoặc xe đạp đi học) lại giúp học sinh duy trì thói quen quản lí chi tiêu tốt hơn so với tiết kiệm không có mục đích?",
     "options": [
-      "Vì việc duy trì động lực trong quá trình thực hiện mục tiêu hoàn toàn không liên quan gì đến cách thức chia nhỏ mục tiêu",
-      "Vì mục tiêu lớn, dài hạn luôn luôn dễ thực hiện hơn nhiều so với các mục tiêu nhỏ, ngắn hạn",
-      "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực trong suốt quá trình dài",
-      "Vì việc chia nhỏ mục tiêu lớn thành nhiều mục tiêu nhỏ hơn hoàn toàn không mang lại bất kì lợi ích nào"
+      "Vì tiền tiết kiệm không có mục tiêu sẽ tự động mất giá trị sử dụng sau một tuần cất giữ",
+      "Vì đặt mục tiêu tiết kiệm khiến học sinh được phép chi tiêu thoải mái mà không cần cân nhắc thu nhập",
+      "Vì mục tiêu cụ thể tạo động lực tinh thần rõ nét và thước đo tiến độ thực tế, giúp học sinh dễ dàng từ chối các khoản chi tiêu nhất thời kém quan trọng",
+      "Vì khi có mục tiêu rõ ràng, học sinh không còn cần thực hiện các nhu cầu thiết yếu như ăn sáng hay học tập"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực trong suốt quá trình dài",
-    "hint": "Các mục tiêu nhỏ, ngắn hạn dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực.",
-    "explanation": "Hoàn thành từng mục tiêu nhỏ tạo cảm giác tiến bộ cụ thể, tránh cảm giác choáng ngợp khi chỉ nhìn vào mục tiêu lớn, xa vời."
+    "correctAnswer": "Vì mục tiêu cụ thể tạo động lực tinh thần rõ nét và thước đo tiến độ thực tế, giúp học sinh dễ dàng từ chối các khoản chi tiêu nhất thời kém quan trọng",
+    "hint": "Có đích đến cụ thể giúp bạn biết rõ mình đang đánh đổi niềm vui nhất thời để đạt được giá trị nào lớn hơn.",
+    "explanation": "Một đích đến ý nghĩa và có mốc thời gian cụ thể giúp học sinh hình dung rõ thành quả của sự kiềm chế hôm nay, dễ theo dõi số tiền đã tích luỹ và kiên trì tránh xa thói quen chi tiêu theo cảm hứng."
   },
   {
     "id": "Civ8_W35_Q6",
@@ -7522,17 +7522,17 @@ export const QUESTION_BANK_CIV8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc cân bằng giữa quyền tự do cá nhân và trách nhiệm đối với cộng đồng lại là một thách thức quan trọng trong việc xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết.",
+    "question": "Đánh giá vì sao một công dân biết tôn trọng sự đa dạng văn hoá, tuân thủ pháp luật và dũng cảm bảo vệ lẽ phải lại góp phần củng cố niềm tin xã hội và xây dựng cộng đồng văn minh.",
     "options": [
-      "Quyền tự do cá nhân và trách nhiệm với cộng đồng cần được cân bằng hài hoà: quá đề cao tự do cá nhân có nguy cơ gây tổn hại lợi ích chung, quá nhấn mạnh trách nhiệm tập thể có nguy cơ kìm hãm sự phát triển cá nhân",
-      "Một xã hội chỉ cần đề cao tuyệt đối quyền tự do cá nhân, hoàn toàn không cần quan tâm đến trách nhiệm với cộng đồng",
-      "Quyền tự do cá nhân và trách nhiệm với cộng đồng hoàn toàn không có bất kì mối liên hệ hay xung đột nào cần cân bằng",
-      "Một xã hội chỉ cần nhấn mạnh trách nhiệm tập thể, hoàn toàn không cần tôn trọng bất kì quyền tự do cá nhân nào"
+      "Ba phẩm chất này giúp giảm xung đột do định kiến, bảo đảm sự công bằng bằng luật pháp và tạo môi trường an toàn nơi mỗi người đều được tôn trọng",
+      "Vì chỉ cần tuân thủ pháp luật khi có cơ quan chức năng giám sát là đủ để xoá bỏ hoàn toàn mọi định kiến xã hội",
+      "Vì tôn trọng đa dạng văn hoá đồng nghĩa với việc phải đồng tình cả với những hành vi vi phạm pháp luật của người khác",
+      "Vì việc bảo vệ lẽ phải luôn gây chia rẽ cộng đồng nên không nên kết hợp cùng ý thức tôn trọng sự khác biệt"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Quyền tự do cá nhân và trách nhiệm với cộng đồng cần được cân bằng hài hoà: quá đề cao tự do cá nhân có nguy cơ gây tổn hại lợi ích chung, quá nhấn mạnh trách nhiệm tập thể có nguy cơ kìm hãm sự phát triển cá nhân",
-    "hint": "Quyền tự do cá nhân và trách nhiệm với cộng đồng cần được cân bằng hài hoà, tránh cả hai thái cực cực đoan.",
-    "explanation": "Tìm điểm cân bằng phù hợp là nền tảng quan trọng để xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết bền vững."
+    "correctAnswer": "Ba phẩm chất này giúp giảm xung đột do định kiến, bảo đảm sự công bằng bằng luật pháp và tạo môi trường an toàn nơi mỗi người đều được tôn trọng",
+    "hint": "Kết nối giá trị đạo đức (tôn trọng khác biệt, lẽ phải) với kỉ cương pháp luật đối với sự gắn kết bền vững của xã hội.",
+    "explanation": "Tôn trọng khác biệt giúp chung sống hoà hợp; tuân thủ pháp luật giữ vững trật tự công bằng chung; bảo vệ lẽ phải chặn đứng hành vi sai trái. Sự hội tụ của cả ba yếu tố này xây dựng nền tảng vững chắc cho một xã hội văn minh, nhân ái và đáng tin cậy."
   },
   {
     "id": "Civ8_W35_Q8",

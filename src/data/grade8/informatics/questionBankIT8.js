@@ -1941,17 +1941,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
+    "question": "Linh kiện điện tử đặc trưng giúp chế tạo máy tính cá nhân (PC) nhỏ gọn ở thế hệ máy tính thứ tư là gì?",
     "options": [
-      "âm thanh tự nhiên phát ra trực tiếp",
-      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-      "chữ viết tay trên giấy",
-      "hình vẽ trên bảng phấn"
+      "Bóng bán dẫn rời rạc nối dây thủ công",
+      "Đèn điện tử chân không cỡ lớn",
+      "Bộ vi xử lí (mạch tích hợp cỡ rất lớn VLSI)",
+      "Băng giấy đục lỗ và rơ-le cơ điện"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-    "hint": "Thông tin số hoá được biểu diễn dưới dạng dãy bit gồm hai kí hiệu 0 và 1.",
-    "explanation": "Thông tin số hoá là thông tin được biểu diễn dưới dạng dãy bit, chỉ gồm hai kí hiệu 0 và 1, đây là dạng duy nhất mà máy tính có thể lưu trữ, xử lí được."
+    "correctIndex": 2,
+    "correctAnswer": "Bộ vi xử lí (mạch tích hợp cỡ rất lớn VLSI)",
+    "hint": "Từ thập niên 1970, toàn bộ CPU được thu gọn trên một con chip duy nhất.",
+    "explanation": "Thế hệ máy tính thứ tư sử dụng bộ vi xử lí dựa trên công nghệ mạch tích hợp cỡ rất lớn (VLSI), giúp máy tính thu nhỏ kích thước, tăng tốc độ và phổ biến thành máy tính cá nhân."
   },
   {
     "id": "IT8_W9_Q2",
@@ -1962,17 +1962,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ định tuyến (router) có chức năng chính là",
+    "question": "Biểu tượng ổ khoá đi kèm giao thức https:// trên thanh địa chỉ trình duyệt cho biết điều gì?",
     "options": [
-      "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau",
-      "chỉ dùng để in tài liệu ra giấy",
-      "chỉ dùng để phát ra âm thanh từ máy tính",
-      "chỉ dùng để hiển thị hình ảnh trên màn hình"
+      "Mọi tệp tin tải từ trang web đó đều thuộc phạm vi công cộng",
+      "Dữ liệu trao đổi giữa trình duyệt và máy chủ web được mã hoá khi truyền tải",
+      "Máy tính của người dùng đã được miễn nhiễm hoàn toàn với virus",
+      "Trang web được cam kết không bao giờ chứa thông tin sai lệch"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau",
-    "hint": "Bộ định tuyến có chức năng định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau.",
-    "explanation": "Bộ định tuyến (router) định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau, ví dụ kết nối mạng gia đình với Internet toàn cầu."
+    "correctIndex": 1,
+    "correctAnswer": "Dữ liệu trao đổi giữa trình duyệt và máy chủ web được mã hoá khi truyền tải",
+    "hint": "Chữ \"s\" trong HTTPS viết tắt của từ Secure (bảo mật).",
+    "explanation": "HTTPS bổ sung lớp mã hoá TLS/SSL giúp bảo vệ dữ liệu (như mật khẩu, thông tin biểu mẫu) không bị đọc trộm khi truyền qua mạng. Tuy nhiên, HTTPS không tự đảm bảo nội dung trang web là đáng tin cậy."
   },
   {
     "id": "IT8_W9_Q3",
@@ -1983,17 +1983,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mật khẩu mạnh, an toàn nên có đặc điểm",
+    "question": "Cơ chế xác thực hai yếu tố (2FA) giúp tăng cường bảo mật tài khoản trực tuyến bằng cách nào?",
     "options": [
-      "chỉ gồm những con số đơn giản, dễ nhớ như ngày sinh",
-      "càng ngắn càng tốt để dễ gõ nhanh",
-      "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
-      "giống hệt với tên đăng nhập để dễ nhớ"
+      "Cho phép đăng nhập cùng lúc từ nhiều thiết bị mà không cần mật khẩu",
+      "Yêu cầu thêm một bước xác minh thứ hai (như mã OTP hoặc khoá bảo mật) ngoài mật khẩu",
+      "Lưu mật khẩu dưới dạng văn bản thường trên trang chủ để dễ nhớ",
+      "Tự động đăng xuất tài khoản ngay sau khi người dùng mở trang web"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
-    "hint": "Mật khẩu mạnh nên kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán.",
-    "explanation": "Mật khẩu mạnh nên kết hợp chữ hoa, chữ thường, số, kí tự đặc biệt, đủ dài, không dùng thông tin dễ đoán như ngày sinh."
+    "correctIndex": 1,
+    "correctAnswer": "Yêu cầu thêm một bước xác minh thứ hai (như mã OTP hoặc khoá bảo mật) ngoài mật khẩu",
+    "hint": "Ngay cả khi kẻ xấu biết mật khẩu, chúng vẫn thiếu yếu tố xác nhận do chủ tài khoản nắm giữ.",
+    "explanation": "Xác thực hai yếu tố (2FA) kết hợp hai lớp bảo vệ (thứ bạn biết như mật khẩu và thứ bạn có như mã OTP trên điện thoại), giảm đáng kể nguy cơ bị chiếm đoạt tài khoản."
   },
   {
     "id": "IT8_W9_Q4",
@@ -2004,17 +2004,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tin giả (fake news) là gì?",
+    "question": "Ưu điểm nổi bật của phần mềm mô phỏng (như PhET, GeoGebra) trong học tập khoa học là gì?",
     "options": [
-      "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
-      "Một loại thiết bị phần cứng dùng để kết nối mạng",
-      "Tên gọi khác của một loại phần mềm diệt virus"
+      "Chỉ hiển thị duy nhất hình ảnh tĩnh, không cho phép tương tác",
+      "Cho phép thay đổi tham số và quan sát trực quan các hiện tượng khó thí nghiệm trực tiếp",
+      "Thay thế hoàn toàn nhu cầu hiểu kiến thức nền tảng của học sinh",
+      "Tự động làm bài kiểm tra thay cho học sinh khi mất kết nối mạng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-    "hint": "Tin giả là thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc.",
-    "explanation": "Tin giả là thông tin sai sự thật, thường được cố ý tạo ra, lan truyền với mục đích lừa dối, gây hiểu lầm cho người đọc."
+    "correctIndex": 1,
+    "correctAnswer": "Cho phép thay đổi tham số và quan sát trực quan các hiện tượng khó thí nghiệm trực tiếp",
+    "hint": "Hãy nghĩ đến các thí nghiệm về nguyên tử, mạch điện hoặc hình học động trên máy tính.",
+    "explanation": "Phần mềm mô phỏng tái hiện hiện tượng tự nhiên và toán học một cách an toàn, trực quan và tiết kiệm chi phí, giúp học sinh tự thử nghiệm và khám phá quy luật."
   },
   {
     "id": "IT8_W9_Q5",
@@ -2025,17 +2025,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc sử dụng cùng một mật khẩu cho nhiều tài khoản trực tuyến khác nhau lại tiềm ẩn nguy cơ mất an toàn thông tin nghiêm trọng?",
+    "question": "Một học sinh lưu bài tập của nhiều môn suốt năm học. Vì sao tổ chức thư mục phân cấp kèm cách đặt tên tệp thống nhất lại hiệu quả hơn lưu chung ở Desktop?",
     "options": [
-      "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó, gây thiệt hại lan rộng",
-      "Vì việc sử dụng cùng một mật khẩu cho nhiều tài khoản hoàn toàn không có bất kì nguy cơ nào",
-      "Vì mỗi tài khoản trực tuyến luôn luôn có hệ thống bảo mật hoàn toàn độc lập, không liên quan đến nhau",
-      "Vì kẻ xấu hoàn toàn không thể sử dụng mật khẩu bị lộ để đăng nhập vào tài khoản khác"
+      "Giúp tăng dung lượng vật lí của ổ đĩa cứng lên gấp đôi so với ban đầu",
+      "Làm cho tốc độ đường truyền Internet tại gia đình luôn nhanh hơn đáng kể",
+      "Tự động chuyển mọi tệp văn bản thành tệp trình chiếu khi cần báo cáo",
+      "Giúp phân loại rõ ràng, tìm kiếm nhanh, tránh ghi đè trùng tên và dễ sao lưu theo từng môn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó, gây thiệt hại lan rộng",
-    "hint": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó, gây thiệt hại lan rộng.",
-    "explanation": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể thử dùng mật khẩu đó đăng nhập trái phép vào các tài khoản khác cùng dùng chung mật khẩu, khiến thiệt hại lan rộng ra nhiều dịch vụ."
+    "correctIndex": 3,
+    "correctAnswer": "Giúp phân loại rõ ràng, tìm kiếm nhanh, tránh ghi đè trùng tên và dễ sao lưu theo từng môn",
+    "hint": "Cây thư mục giống như tủ hồ sơ có ngăn nhãn rõ ràng theo môn và học kì.",
+    "explanation": "Cấu trúc thư mục phân cấp kết hợp quy ước đặt tên tệp nhất quán (ví dụ Môn_Ngày_TênBài) giúp quản lí dữ liệu khoa học, hạn chế thất lạc và tiết kiệm thời gian khi ôn tập."
   },
   {
     "id": "IT8_W9_Q6",
@@ -2046,17 +2046,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao tin giả trên mạng xã hội thường có khả năng lan truyền nhanh hơn nhiều so với thông tin chính xác, đã được kiểm chứng?",
+    "question": "Khi muốn tìm chính xác cụm từ \"năng lượng tái tạo\" chỉ trên các trang web thuộc tên miền giáo dục Việt Nam, truy vấn nào phù hợp nhất?",
     "options": [
-      "Vì người đọc luôn luôn có khả năng nhận diện, phân biệt chính xác tin giả ngay từ lần đọc đầu tiên",
-      "Vì tin giả luôn luôn có nội dung chính xác hơn nhiều so với thông tin đã được kiểm chứng",
-      "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng, trong khi thông tin chính xác thường khách quan, điềm tĩnh hơn",
-      "Vì tin giả hoàn toàn không có bất kì khả năng lan truyền nào trên mạng xã hội"
+      "filetype:edu.vn \"năng lượng tái tạo\"",
+      "\"năng lượng tái tạo\" site:edu.vn",
+      "năng lượng * tái tạo -edu.vn",
+      "năng lượng tái tạo + edu.vn"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng, trong khi thông tin chính xác thường khách quan, điềm tĩnh hơn",
-    "hint": "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng.",
-    "explanation": "Tin giả thường có tiêu đề, nội dung giật gân, đánh mạnh vào cảm xúc, khiến người đọc chia sẻ ngay theo bản năng mà không kiểm chứng, trong khi tin chính xác thường điềm tĩnh, khách quan hơn."
+    "correctIndex": 1,
+    "correctAnswer": "\"năng lượng tái tạo\" site:edu.vn",
+    "hint": "Cặp dấu ngoặc kép dùng để khớp chính xác cụm từ, toán tử site: dùng để giới hạn tên miền.",
+    "explanation": "Trên máy tìm kiếm, dấu ngoặc kép \"\" yêu cầu tìm đúng nguyên cụm từ và toán tử site:edu.vn giới hạn kết quả chỉ lấy từ các trang web thuộc tên miền giáo dục Việt Nam."
   },
   {
     "id": "IT8_W9_Q7",
@@ -2067,17 +2067,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc trang bị cho học sinh khả năng tư duy phản biện khi tiếp nhận thông tin trên mạng lại quan trọng hơn nhiều so với việc chỉ đơn thuần cấm đoán học sinh sử dụng mạng xã hội.",
+    "question": "Trong nhóm lớp trên mạng xã hội, một bạn đăng ảnh bài kiểm tra điểm kém của bạn khác kèm lời chế giễu. Cách xử lí phù hợp nhất theo chuẩn mực ứng xử số là gì?",
     "options": [
-      "Trong bối cảnh mạng xã hội đã là một phần đời sống hiện đại, cấm đoán hoàn toàn là không thực tế; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
-      "Việc cấm đoán hoàn toàn học sinh sử dụng mạng xã hội luôn luôn là giải pháp hiệu quả, bền vững nhất",
-      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại",
-      "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng"
+      "Bình luận gay gắt công khai ngay dưới bài viết để tranh cãi đúng sai",
+      "Rời khỏi nhóm lớp ngay lập tức và phớt lờ mọi sự việc đã xảy ra",
+      "Chụp màn hình gửi sang nhóm lớp khác để hỏi ý kiến thêm nhiều người",
+      "Không chia sẻ hay bình luận hùa theo, góp ý riêng bạn đăng ảnh gỡ bài và báo giáo viên nếu tái diễn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Trong bối cảnh mạng xã hội đã là một phần đời sống hiện đại, cấm đoán hoàn toàn là không thực tế; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
-    "hint": "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp của người lớn.",
-    "explanation": "Vì mạng xã hội là phần không thể tách rời của đời sống hiện đại, cấm đoán không khả thi lâu dài; tư duy phản biện giúp học sinh tự bảo vệ mình một cách chủ động, bền vững hơn nhiều so với chỉ dựa vào cấm đoán từ bên ngoài."
+    "correctIndex": 3,
+    "correctAnswer": "Không chia sẻ hay bình luận hùa theo, góp ý riêng bạn đăng ảnh gỡ bài và báo giáo viên nếu tái diễn",
+    "hint": "Cần vừa tôn trọng nạn nhân, vừa ngăn chặn lan truyền và giải quyết mang tính xây dựng.",
+    "explanation": "Hành vi chế giễu bạn trên mạng xâm phạm danh dự và gây tổn thương tâm lí. Cách ứng xử văn minh là không tiếp tay phát tán, khuyên bạn gỡ bài một cách riêng tư và nhờ giáo viên hỗ trợ khi cần."
   },
   {
     "id": "IT8_W9_Q8",
@@ -3621,17 +3621,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thế hệ máy tính điện tử đầu tiên sử dụng linh kiện gì?",
+    "question": "Khi một bức ảnh trên Internet gắn giấy phép Creative Commons dạng CC BY, người dùng được phép làm gì?",
     "options": [
-      "Vi mạch (IC)",
-      "Đèn điện tử chân không",
-      "Bóng bán dẫn (transistor)",
-      "Vi xử lý (microprocessor)"
+      "Xoá tên tác giả gốc để trình bày sản phẩm trông gọn gàng hơn",
+      "Đăng kí bản quyền bức ảnh đó hoàn toàn thành tài sản riêng của mình",
+      "Sử dụng, chia sẻ và chỉnh sửa bức ảnh miễn là ghi rõ tên tác giả gốc",
+      "Chỉ được xem trực tuyến, không bao giờ được lưu về để học tập"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Đèn điện tử chân không",
-    "hint": "Thế hệ thứ nhất sử dụng đèn điện tử chân không.",
-    "explanation": "Thế hệ máy tính điện tử đầu tiên (1945-1955) sử dụng đèn điện tử chân không làm linh kiện chính."
+    "correctIndex": 2,
+    "correctAnswer": "Sử dụng, chia sẻ và chỉnh sửa bức ảnh miễn là ghi rõ tên tác giả gốc",
+    "hint": "Chữ \"BY\" trong Creative Commons thể hiện yêu cầu ghi nhận nguồn gốc tác giả.",
+    "explanation": "Giấy phép CC BY (Attribution) cho phép sao chép, phân phối và chỉnh sửa tác phẩm ngay cả cho mục đích thương mại, với điều kiện bắt buộc phải ghi công tác giả gốc."
   },
   {
     "id": "IT8_W17_Q2",
@@ -3642,17 +3642,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm IF trong bảng tính được sử dụng để",
+    "question": "Giáo viên đã thiết lập định dạng có điều kiện tô nền đỏ cho các ô điểm nhỏ hơn 5. Khi sửa điểm của một học sinh từ 4 thành 7, màu nền ô đó sẽ ra sao?",
     "options": [
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
-      "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
-      "chỉ dùng để đếm số lượng ô trống trong bảng tính",
-      "chỉ dùng để định dạng màu sắc cho ô tính"
+      "Vẫn giữ nguyên nền đỏ cho tới khi giáo viên tạo lại toàn bộ quy tắc mới",
+      "Bị khoá không cho phép nhập số 7 vào ô đang áp dụng quy tắc định dạng",
+      "Tự động bỏ nền đỏ và trở về định dạng bình thường vì không còn thoả mãn điều kiện",
+      "Tự động xoá giá trị điểm cũ và chuyển toàn bộ hàng đó sang màu xám"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
-    "hint": "Hàm IF được sử dụng để kiểm tra một điều kiện và trả về một trong hai giá trị.",
-    "explanation": "Hàm IF kiểm tra một điều kiện logic, trả về một giá trị nếu đúng và một giá trị khác nếu sai."
+    "correctIndex": 2,
+    "correctAnswer": "Tự động bỏ nền đỏ và trở về định dạng bình thường vì không còn thoả mãn điều kiện",
+    "hint": "Định dạng có điều kiện luôn được tính toán lại theo giá trị hiện tại trong ô.",
+    "explanation": "Quy tắc định dạng có điều kiện hoạt động động (tự động cập nhật): khi giá trị trong ô thay đổi từ 4 lên 7 không còn nhỏ hơn 5, định dạng cảnh báo nền đỏ sẽ tự động được gỡ bỏ."
   },
   {
     "id": "IT8_W17_Q3",
@@ -3663,17 +3663,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tin giả (fake news) là gì?",
+    "question": "Điểm khác nhau cơ bản giữa hiệu ứng Transitions và Animations trong phần mềm trình chiếu là gì?",
     "options": [
-      "Tên gọi khác của một loại phần mềm diệt virus",
-      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
-      "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-      "Một loại thiết bị phần cứng dùng để kết nối mạng"
+      "Transitions chỉ dùng cho hình ảnh, còn Animations chỉ dùng cho văn bản",
+      "Transitions tạo âm thanh nền, còn Animations tạo siêu liên kết giữa các tệp",
+      "Transitions áp dụng khi chuyển trang chiếu, còn Animations áp dụng cho từng đối tượng trên trang chiếu",
+      "Transitions chỉ chạy ở chế độ chỉnh sửa, còn Animations chỉ chạy khi in ấn"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-    "hint": "Tin giả là thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc.",
-    "explanation": "Tin giả là thông tin sai sự thật, thường được cố ý tạo ra, lan truyền với mục đích lừa dối, gây hiểu lầm."
+    "correctAnswer": "Transitions áp dụng khi chuyển trang chiếu, còn Animations áp dụng cho từng đối tượng trên trang chiếu",
+    "hint": "Transition nghĩa là chuyển tiếp (giữa các slide); Animation nghĩa là hoạt ảnh (của vật thể trên slide).",
+    "explanation": "Transitions điều khiển cách cả trang chiếu xuất hiện thay thế trang trước đó; Animations điều khiển chuyển động xuất hiện, nhấn mạnh hoặc biến mất của từng văn bản, hình ảnh, biểu đồ trên trang."
   },
   {
     "id": "IT8_W17_Q4",
@@ -3684,17 +3684,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Biểu đồ tròn (pie chart) thường phù hợp để",
+    "question": "Trong công thức =SUMIF(A2:A20, \"Toán\", C2:C20), vùng C2:C20 có vai trò gì?",
     "options": [
-      "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
-      "chỉ dùng để thể hiện xu hướng biến đổi theo thời gian",
-      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
-      "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào"
+      "Vùng quy định số lượng chữ số thập phân hiển thị sau dấu phẩy",
+      "Vùng lưu kết quả đầu ra sau khi máy tính thực hiện phép cộng xong",
+      "Vùng dùng để kiểm tra xem tên môn học có bằng chữ \"Toán\" hay không",
+      "Vùng chứa các giá trị số cần cộng tổng ứng với các dòng thoả điều kiện \"Toán\""
     ],
-    "correctIndex": 2,
-    "correctAnswer": "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
-    "hint": "Biểu đồ tròn thường phù hợp để thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể.",
-    "explanation": "Biểu đồ tròn phù hợp thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể chung."
+    "correctIndex": 3,
+    "correctAnswer": "Vùng chứa các giá trị số cần cộng tổng ứng với các dòng thoả điều kiện \"Toán\"",
+    "hint": "Cú pháp của SUMIF là SUMIF(range, criteria, [sum_range]).",
+    "explanation": "Trong hàm SUMIF, đối số thứ nhất (A2:A20) là vùng xét điều kiện, đối số thứ hai (\"Toán\") là điều kiện lọc, còn đối số thứ ba (C2:C20) là vùng các ô số thực tế được đưa vào phép tính tổng."
   },
   {
     "id": "IT8_W17_Q5",
@@ -3705,17 +3705,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc chuyển từ đèn điện tử chân không sang bóng bán dẫn ở thế hệ máy tính thứ hai lại được coi là một bước tiến quan trọng?",
+    "question": "Ô B2 lưu điểm trung bình môn Tin học. Công thức nào trả về \"Đạt\" nếu điểm từ 5 trở lên và \"Chưa đạt\" nếu điểm dưới 5?",
     "options": [
-      "Vì việc chuyển đổi linh kiện không có bất kì ảnh hưởng nào đến hiệu năng máy tính",
-      "Vì bóng bán dẫn hoàn toàn không có bất kì ưu điểm nào so với đèn điện tử chân không",
-      "Vì bóng bán dẫn có kích thước lớn hơn nhiều so với đèn điện tử chân không",
-      "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không"
+      "=IF(B2>5, \"Đạt\", \"Chưa đạt\")",
+      "=IF(\"Đạt\", B2>=5, \"Chưa đạt\")",
+      "=COUNTIF(B2, \">=5\", \"Đạt\")",
+      "=IF(B2>=5, \"Đạt\", \"Chưa đạt\")"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không",
-    "hint": "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không.",
-    "explanation": "Bóng bán dẫn nhỏ gọn, tiêu thụ ít điện, toả ít nhiệt và bền hơn nhiều so với đèn điện tử chân không, giúp máy tính nhỏ gọn, ổn định hơn."
+    "correctAnswer": "=IF(B2>=5, \"Đạt\", \"Chưa đạt\")",
+    "hint": "Chú ý cụm \"từ 5 trở lên\" có bao gồm cả giá trị bằng 5.",
+    "explanation": "Điều kiện \"từ 5 trở lên\" được viết là B2>=5. Cú pháp IF(điều_kiện, giá_trị_khi_đúng, giá_trị_khi_sai) cho kết quả \"Đạt\" khi B2>=5 và \"Chưa đạt\" trong trường hợp còn lại."
   },
   {
     "id": "IT8_W17_Q6",
@@ -3789,17 +3789,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm AND trong bảng tính dùng để",
+    "question": "Sắp xếp danh sách học sinh theo cột \"Lớp\" (tăng dần), sau đó những học sinh cùng lớp lại xếp theo cột \"Điểm TB\" (giảm dần) gọi là gì?",
     "options": [
-      "kiểm tra xem tất cả các điều kiện đưa vào có đồng thời đúng hay không",
-      "chỉ kiểm tra duy nhất một điều kiện, không thể kết hợp nhiều điều kiện",
-      "chỉ dùng để tính tổng các giá trị trong bảng",
-      "chỉ dùng để sắp xếp dữ liệu theo thứ tự tăng dần"
+      "Gộp ô tiêu đề cho các nhóm lớp trùng nhau",
+      "Định dạng bảng tính có điều kiện hai màu",
+      "Sắp xếp dữ liệu theo nhiều cấp (nhiều tiêu chí)",
+      "Lọc dữ liệu tự động bằng điều kiện văn bản"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "kiểm tra xem tất cả các điều kiện đưa vào có đồng thời đúng hay không",
-    "hint": "Hàm AND kiểm tra xem tất cả các điều kiện đưa vào có đồng thời đúng hay không.",
-    "explanation": "Hàm AND kiểm tra tất cả các điều kiện có đồng thời đúng hay không, thường kết hợp với IF để kiểm tra nhiều điều kiện cùng lúc."
+    "correctIndex": 2,
+    "correctAnswer": "Sắp xếp dữ liệu theo nhiều cấp (nhiều tiêu chí)",
+    "hint": "Bạn thêm tiêu chí phụ (Add Level) trong hộp thoại Sort của bảng tính.",
+    "explanation": "Sắp xếp nhiều cấp giúp tổ chức bảng dữ liệu chặt chẽ: tiêu chí thứ nhất phân nhóm theo Lớp, tiêu chí thứ hai tiếp tục sắp xếp thứ tự trong phạm vi từng lớp."
   },
   {
     "id": "IT8_W17_Q10",
@@ -3831,17 +3831,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
+    "question": "Trong mạng cục bộ (LAN) ở phòng máy trường học, thiết bị chuyển mạch (Switch) có chức năng chính là gì?",
     "options": [
-      "âm thanh tự nhiên phát ra trực tiếp",
-      "chữ viết tay trên giấy",
-      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-      "hình vẽ trên bảng phấn"
+      "Cung cấp nguồn điện dự phòng khi toàn bộ trường bị mất điện lưới",
+      "Thay thế ổ đĩa cứng để lưu trữ toàn bộ bài tập của học sinh cả trường",
+      "Biến đổi tín hiệu hình ảnh số thành sóng âm thanh cho loa phòng học",
+      "Kết nối các thiết bị trong cùng mạng LAN và chuyển tiếp dữ liệu đến đúng máy đích"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-    "hint": "Thông tin số hoá được biểu diễn dưới dạng dãy bit gồm hai kí hiệu 0 và 1.",
-    "explanation": "Thông tin số hoá là thông tin được biểu diễn dưới dạng dãy bit, dạng duy nhất mà máy tính có thể lưu trữ, xử lí."
+    "correctIndex": 3,
+    "correctAnswer": "Kết nối các thiết bị trong cùng mạng LAN và chuyển tiếp dữ liệu đến đúng máy đích",
+    "hint": "Switch hoạt động bên trong một mạng LAN để nhiều máy tính giao tiếp trực tiếp với nhau.",
+    "explanation": "Switch đóng vai trò trung tâm kết nối có dây trong mạng LAN; nó đọc địa chỉ đích (địa chỉ MAC) của khung dữ liệu để gửi tới đúng cổng kết nối của máy nhận."
   },
   {
     "id": "IT8_W18_Q2",
@@ -3852,17 +3852,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm COUNTIF được sử dụng để",
+    "question": "Công thức =COUNTIF(D2:D40, \">=8\") trong bảng điểm của một lớp học sẽ trả về kết quả gì?",
     "options": [
-      "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể",
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
-      "chỉ dùng để tìm giá trị nhỏ nhất trong một dãy ô",
-      "chỉ dùng để sắp xếp dữ liệu theo thứ tự tăng dần"
+      "Tổng điểm của tất cả học sinh đạt từ 8 điểm trở lên",
+      "Số lượng ô trong vùng D2:D40 có giá trị lớn hơn hoặc bằng 8",
+      "Điểm trung bình cộng của những học sinh đạt từ 8 điểm",
+      "Vị trí dòng đầu tiên có học sinh đạt đúng điểm 8"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể",
-    "hint": "Hàm COUNTIF đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể.",
-    "explanation": "Hàm COUNTIF đếm số lượng ô trong một dãy dữ liệu thoả mãn một điều kiện cụ thể được chỉ định."
+    "correctIndex": 1,
+    "correctAnswer": "Số lượng ô trong vùng D2:D40 có giá trị lớn hơn hoặc bằng 8",
+    "hint": "COUNTIF nghĩa là đếm (COUNT) có điều kiện (IF), khác với SUMIF là tính tổng.",
+    "explanation": "Hàm COUNTIF đếm số ô thoả mãn tiêu chí đã cho. Với điều kiện \">=8\", công thức trả về số lượng học sinh đạt điểm từ 8 trở lên."
   },
   {
     "id": "IT8_W18_Q3",
@@ -3873,17 +3873,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chức năng lọc (filter) dữ liệu trong bảng tính dùng để",
+    "question": "Loại biểu đồ nào phù hợp nhất để theo dõi xu hướng thay đổi nhiệt độ trung bình của một thành phố qua 12 tháng liên tiếp?",
     "options": [
-      "xoá vĩnh viễn những dòng dữ liệu không thoả mãn điều kiện",
-      "chỉ dùng để tạo biểu đồ minh hoạ dữ liệu",
-      "chỉ dùng để tính trung bình cộng của một dãy giá trị",
-      "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại"
+      "Biểu đồ đường (Line chart)",
+      "Biểu đồ tròn (Pie chart)",
+      "Biểu đồ phân tách tỉ trọng phần trăm",
+      "Biểu đồ vành khuyên (Doughnut chart)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại",
-    "hint": "Chức năng lọc chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại.",
-    "explanation": "Chức năng lọc chỉ hiển thị dòng dữ liệu thoả mãn điều kiện được chọn, tạm ẩn các dòng không thoả mãn."
+    "correctIndex": 0,
+    "correctAnswer": "Biểu đồ đường (Line chart)",
+    "hint": "Dữ liệu thay đổi liên tục theo mốc thời gian cần làm nổi bật đường đi lên hoặc đi xuống.",
+    "explanation": "Biểu đồ đường nối các điểm dữ liệu theo thứ tự thời gian, giúp người xem dễ dàng nhận ra xu hướng tăng, giảm và các mốc cao nhất, thấp nhất qua từng tháng."
   },
   {
     "id": "IT8_W18_Q4",
@@ -3894,17 +3894,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản quyền phần mềm là gì?",
+    "question": "Dấu hiệu nào sau đây cảnh báo rõ nhất một email có nguy cơ là thư lừa đảo giả mạo (phishing)?",
     "options": [
-      "Quyền tự do sao chép, phân phối phần mềm cho bất kì ai không cần xin phép",
-      "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
-      "Một loại virus máy tính",
-      "Tên gọi khác của trình duyệt web"
+      "Tệp đính kèm là lịch kiểm tra do địa chỉ email chính thức của nhà trường gửi",
+      "Nội dung thúc giục khẩn cấp, tên miền người gửi lạ và yêu cầu bấm liên kết nhập mật khẩu",
+      "Email không chứa bất kì hình ảnh minh hoạ hay phông chữ màu sắc nào",
+      "Email có lời chào lịch sự và gửi đúng giờ hành chính trong tuần"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
-    "hint": "Bản quyền phần mềm là quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm.",
-    "explanation": "Bản quyền phần mềm là quyền sở hữu hợp pháp được pháp luật bảo hộ đối với sản phẩm phần mềm đã tạo ra."
+    "correctAnswer": "Nội dung thúc giục khẩn cấp, tên miền người gửi lạ và yêu cầu bấm liên kết nhập mật khẩu",
+    "hint": "Kẻ lừa đảo thường đánh vào tâm lí lo sợ bị khoá tài khoản để nạn nhân hành động vội vàng.",
+    "explanation": "Thư phishing thường mạo danh tổ chức uy tín bằng địa chỉ gần giống, tạo áp lực thời gian và dụ người nhận bấm liên kết giả mạo nhằm đánh cắp thông tin đăng nhập hoặc mã OTP."
   },
   {
     "id": "IT8_W18_Q5",
@@ -3915,17 +3915,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc sử dụng cùng một mật khẩu cho nhiều tài khoản trực tuyến khác nhau lại tiềm ẩn nguy cơ mất an toàn thông tin nghiêm trọng?",
+    "question": "Ô C2 chứa điểm số. Để xếp loại \"Giỏi\" (>=8), \"Khá\" (từ 6.5 đến dưới 8) và \"Trung bình\" (dưới 6.5), công thức nào viết đúng cú pháp?",
     "options": [
-      "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó, gây thiệt hại lan rộng",
-      "Vì việc sử dụng cùng một mật khẩu cho nhiều tài khoản hoàn toàn không có bất kì nguy cơ nào",
-      "Vì mỗi tài khoản trực tuyến luôn luôn có hệ thống bảo mật hoàn toàn độc lập, không liên quan đến nhau",
-      "Vì kẻ xấu hoàn toàn không thể sử dụng mật khẩu bị lộ để đăng nhập vào tài khoản khác"
+      "=IF(C2>=6.5, \"Khá\", IF(C2>=8, \"Giỏi\", \"Trung bình\"))",
+      "=IF(C2>=8, \"Giỏi\", C2>=6.5, \"Khá\", \"Trung bình\")",
+      "=IF(C2=8, \"Giỏi\", IF(C2=6.5, \"Khá\", \"Trung bình\"))",
+      "=IF(C2>=8, \"Giỏi\", IF(C2>=6.5, \"Khá\", \"Trung bình\"))"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó, gây thiệt hại lan rộng",
-    "hint": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng mật khẩu đó đăng nhập trái phép vào các tài khoản khác cùng dùng chung mật khẩu, gây thiệt hại lan rộng.",
-    "explanation": "Một sự cố rò rỉ mật khẩu đơn lẻ có thể lan rộng thành thiệt hại nghiêm trọng trên nhiều tài khoản khác nhau nếu chúng dùng chung mật khẩu."
+    "correctIndex": 3,
+    "correctAnswer": "=IF(C2>=8, \"Giỏi\", IF(C2>=6.5, \"Khá\", \"Trung bình\"))",
+    "hint": "Cần lồng hàm IF thứ hai vào tham số sai của hàm IF thứ nhất và xét mốc điểm cao trước.",
+    "explanation": "Khi xét C2>=8 trước, những ô vào nhánh sai chắc chắn có C2<8; lúc đó chỉ cần kiểm tra C2>=6.5 để tách \"Khá\" và \"Trung bình\". Nếu xét >=6.5 trước thì điểm >=8 sẽ bị gán nhầm là \"Khá\"."
   },
   {
     "id": "IT8_W18_Q6",
@@ -3936,17 +3936,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc lựa chọn sai loại biểu đồ (ví dụ dùng biểu đồ tròn để thể hiện xu hướng biến đổi theo thời gian) lại có thể khiến người xem hiểu sai hoặc khó nắm bắt thông tin?",
+    "question": "Khi dùng AutoFilter để chỉ hiển thị học sinh có quê ở \"Đà Nẵng\", các dòng dữ liệu có quê khác sẽ ra sao?",
     "options": [
-      "Mỗi loại biểu đồ phù hợp với một mục đích thể hiện dữ liệu cụ thể; nếu dùng sai loại biểu đồ so với bản chất dữ liệu, biểu đồ sẽ không thể hiện đúng, rõ ràng mối quan hệ muốn truyền đạt",
-      "Vì mọi loại biểu đồ đều hoàn toàn phù hợp để thể hiện bất kì loại dữ liệu nào, không cần cân nhắc lựa chọn",
-      "Vì việc lựa chọn loại biểu đồ hoàn toàn không có bất kì ảnh hưởng nào đến khả năng truyền đạt thông tin",
-      "Vì biểu đồ tròn luôn luôn là lựa chọn tốt nhất cho mọi loại dữ liệu, kể cả dữ liệu theo thời gian"
+      "Bị tạm ẩn trên màn hình hiển thị và hiện lại nguyên vẹn khi xoá bộ lọc",
+      "Bị xoá vĩnh viễn khỏi tệp bảng tính và không thể khôi phục",
+      "Tự động di chuyển sang một trang tính (Sheet) mới ở cuối tệp",
+      "Đổi màu chữ thành trắng nhưng vẫn giữ nguyên khoảng trống các dòng"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Mỗi loại biểu đồ phù hợp với một mục đích thể hiện dữ liệu cụ thể; nếu dùng sai loại biểu đồ so với bản chất dữ liệu, biểu đồ sẽ không thể hiện đúng, rõ ràng mối quan hệ muốn truyền đạt",
-    "hint": "Mỗi loại biểu đồ phù hợp với một mục đích thể hiện dữ liệu cụ thể; dùng sai loại biểu đồ khiến người xem khó nắm bắt hoặc hiểu sai thông tin.",
-    "explanation": "Biểu đồ tròn phù hợp cho tỉ lệ phần trăm, biểu đồ đường phù hợp cho xu hướng theo thời gian; sử dụng sai loại sẽ không thể hiện đúng mối quan hệ cần truyền đạt."
+    "correctAnswer": "Bị tạm ẩn trên màn hình hiển thị và hiện lại nguyên vẹn khi xoá bộ lọc",
+    "hint": "Lọc dữ liệu chỉ thay đổi phần hiển thị, không làm mất dữ liệu gốc.",
+    "explanation": "Chức năng lọc (Filter) tạm ẩn những bản ghi không thoả mãn điều kiện giúp người dùng tập trung phân tích nhóm dữ liệu cần xem; dữ liệu gốc vẫn an toàn trong bảng tính."
   },
   {
     "id": "IT8_W18_Q7",
@@ -3999,17 +3999,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm OR trong bảng tính dùng để",
+    "question": "Việc chỉnh sửa phông chữ tiêu đề và logo trường học trong Slide Master mang lại lợi ích nào?",
     "options": [
-      "kiểm tra xem có ít nhất một trong các điều kiện đưa vào là đúng hay không",
-      "chỉ trả về đúng khi tất cả các điều kiện đều đúng cùng lúc",
-      "chỉ dùng để đếm số lượng ô trong một dãy",
-      "hoàn toàn không thể kết hợp với hàm IF"
+      "Giảm số lượng trang chiếu trong bài xuống còn một trang duy nhất",
+      "Ngăn chặn người xem chụp màn hình khi trình chiếu trước lớp học",
+      "Áp dụng đồng bộ bố cục, phông chữ và logo cho toàn bộ các trang chiếu cùng kiểu",
+      "Chuyển đổi bài trình chiếu sang định dạng video chất lượng cao tự động"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "kiểm tra xem có ít nhất một trong các điều kiện đưa vào là đúng hay không",
-    "hint": "Hàm OR kiểm tra xem có ít nhất một trong các điều kiện đưa vào là đúng hay không.",
-    "explanation": "Hàm OR kiểm tra có ít nhất một trong các điều kiện là đúng hay không, trả về đúng nếu bất kì điều kiện nào thoả mãn."
+    "correctIndex": 2,
+    "correctAnswer": "Áp dụng đồng bộ bố cục, phông chữ và logo cho toàn bộ các trang chiếu cùng kiểu",
+    "hint": "Slide Master đóng vai trò bản thiết kế khuôn mẫu chung cho cả bài trình chiếu.",
+    "explanation": "Thay đổi trong Slide Master giúp đảm bảo tính nhất quán về thẩm mĩ cho toàn bộ bài trình chiếu và tiết kiệm nhiều thời gian so với chỉnh sửa thủ công từng slide."
   },
   {
     "id": "IT8_W18_Q10",
@@ -4020,17 +4020,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao biểu đồ cột chồng lại phù hợp hơn biểu đồ cột thông thường khi cần thể hiện đồng thời cả tổng giá trị và cơ cấu thành phần của tổng giá trị đó qua các mốc thời gian?",
+    "question": "Bảng theo dõi bán hàng ghi tên mặt hàng ở A2:A50 và số tiền ở B2:B50. Công thức nào tính tổng tiền của những hoá đơn lớn hơn 100000?",
     "options": [
-      "Biểu đồ cột chồng hiển thị các thành phần xếp chồng lên nhau trong cùng một cột, chiều cao tổng thể hiện tổng giá trị, độ cao từng phần thể hiện đóng góp của từng thành phần",
-      "Vì biểu đồ cột thông thường luôn luôn thể hiện được đầy đủ cả tổng giá trị lẫn cơ cấu thành phần tốt hơn biểu đồ cột chồng",
-      "Vì biểu đồ cột chồng hoàn toàn không có khả năng thể hiện được tổng giá trị của một cột dữ liệu",
-      "Vì việc thể hiện đồng thời tổng giá trị và cơ cấu thành phần hoàn toàn không cần thiết trong bất kì tình huống phân tích dữ liệu nào"
+      "=COUNTIF(B2:B50, \">100000\")",
+      "=SUMIF(A2:A50, \">100000\", B2:B50)",
+      "=SUMIF(B2:B50, \">100000\")",
+      "=SUM(B2:B50, \">100000\")"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Biểu đồ cột chồng hiển thị các thành phần xếp chồng lên nhau trong cùng một cột, chiều cao tổng thể hiện tổng giá trị, độ cao từng phần thể hiện đóng góp của từng thành phần",
-    "hint": "Biểu đồ cột chồng hiển thị các thành phần xếp chồng trong cùng một cột, cho phép quan sát cả tổng giá trị và cơ cấu đóng góp của từng thành phần trong một biểu đồ duy nhất.",
-    "explanation": "Cấu trúc xếp chồng cho phép quan sát đồng thời xu hướng của tổng giá trị và sự thay đổi trong cơ cấu đóng góp của từng thành phần chỉ qua một biểu đồ duy nhất, thay vì cần nhiều biểu đồ riêng biệt."
+    "correctIndex": 2,
+    "correctAnswer": "=SUMIF(B2:B50, \">100000\")",
+    "hint": "Khi vùng điều kiện trùng với vùng tính tổng, có thể bỏ qua đối số thứ ba của SUMIF.",
+    "explanation": "Vì điều kiện \">100000\" áp dụng trực tiếp trên cột số tiền B2:B50, công thức =SUMIF(B2:B50, \">100000\") sẽ cộng tất cả các ô trong B2:B50 có giá trị vượt quá 100000."
   },
   {
     "id": "IT8_W19_Q1",
@@ -5721,17 +5721,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán là gì?",
+    "question": "Trong sơ đồ khối (flowchart) biểu diễn thuật toán, kí hiệu hình thoi được dùng để thể hiện thao tác nào?",
     "options": [
-      "Một loại phần cứng máy tính",
-      "Một loại virus máy tính",
-      "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
-      "Một loại ngôn ngữ lập trình cụ thể"
+      "Thực hiện phép gán giá trị và tính toán số học",
+      "Nhập dữ liệu từ bàn phím hoặc xuất kết quả ra màn hình",
+      "Kiểm tra điều kiện rẽ nhánh (đúng hoặc sai)",
+      "Bắt đầu hoặc kết thúc thuật toán"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
-    "hint": "Thuật toán là một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể.",
-    "explanation": "Thuật toán là một dãy các bước hữu hạn, rõ ràng nhằm giải quyết một vấn đề cụ thể, là nền tảng của mọi chương trình máy tính."
+    "correctAnswer": "Kiểm tra điều kiện rẽ nhánh (đúng hoặc sai)",
+    "hint": "Từ hình thoi thường có hai mũi tên đi ra tương ứng với Đúng và Sai.",
+    "explanation": "Trong quy ước sơ đồ khối, hình bầu dục biểu diễn bắt đầu/kết thúc, hình bình hành là vào/ra, hình chữ nhật là xử lí, còn hình thoi là quyết định kiểm tra điều kiện."
   },
   {
     "id": "IT8_W27_Q2",
@@ -5742,17 +5742,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Biến (variable) trong lập trình là gì?",
+    "question": "Trong Scratch, biểu thức điều kiện nào kiểm tra đúng một số nguyên lưu trong biến n là số chẵn?",
     "options": [
-      "Một loại âm thanh được phát ra khi chạy chương trình",
-      "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
-      "Một loại lệnh chỉ dùng để vẽ hình trên sân khấu Scratch",
-      "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình"
+      "(n nhân 2) = 0",
+      "(n chia lấy dư 2) = 0",
+      "(n chia lấy dư 2) = 1",
+      "(n chia 2) = 0"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
-    "hint": "Biến là một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình.",
-    "explanation": "Biến là vùng nhớ được đặt tên riêng để lưu trữ giá trị có thể thay đổi trong quá trình chạy chương trình."
+    "correctAnswer": "(n chia lấy dư 2) = 0",
+    "hint": "Một số nguyên là số chẵn khi chia cho 2 không còn phần dư.",
+    "explanation": "Phép toán chia lấy dư (mod) trả về phần dư của phép chia. Nếu (n mod 2) = 0 thì n chia hết cho 2, tức là n là số chẵn."
   },
   {
     "id": "IT8_W27_Q3",
@@ -5763,17 +5763,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán tìm kiếm tuần tự (sequential search) hoạt động theo nguyên tắc",
+    "question": "Khi chạy thuật toán tìm kiếm tuần tự trên danh sách gồm 12 phần tử bất kì, số lần so sánh nhiều nhất có thể xảy ra là bao nhiêu?",
     "options": [
-      "chỉ hoạt động được với dãy dữ liệu đã được sắp xếp trước đó",
-      "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác",
-      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
-      "kiểm tra ngẫu nhiên các phần tử mà không theo bất kì thứ tự nào"
+      "1 lần",
+      "12 lần",
+      "24 lần",
+      "6 lần"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
-    "hint": "Thuật toán này lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy.",
-    "explanation": "Thuật toán tìm kiếm tuần tự kiểm tra lần lượt từng phần tử từ đầu đến cuối dãy cho đến khi tìm thấy hoặc hết dãy."
+    "correctIndex": 1,
+    "correctAnswer": "12 lần",
+    "hint": "Trường hợp xấu nhất xảy ra khi phần tử cần tìm nằm ở cuối dãy hoặc không có trong dãy.",
+    "explanation": "Tìm kiếm tuần tự kiểm tra lần lượt từ phần tử đầu đến phần tử cuối. Nếu không tìm thấy hoặc phần tử nằm ở vị trí thứ 12, thuật toán phải so sánh đủ 12 lần."
   },
   {
     "id": "IT8_W27_Q4",
@@ -5784,17 +5784,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán sắp xếp nổi bọt (bubble sort) hoạt động theo nguyên tắc",
+    "question": "Sau lượt duyệt đầu tiên của sắp xếp nổi bọt tăng dần trên dãy [5, 2, 4, 1], phần tử nào chắc chắn đã nằm đúng ở cuối dãy?",
     "options": [
-      "sắp xếp ngay lập tức mà không cần bất kì phép so sánh nào giữa các phần tử",
-      "chỉ hoạt động được với dãy dữ liệu có đúng hai phần tử",
-      "chỉ so sánh duy nhất một cặp phần tử trong toàn bộ dãy dữ liệu",
-      "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp"
+      "Số 2 (phần tử thứ hai ban đầu)",
+      "Số 4 (phần tử thứ ba ban đầu)",
+      "Số 1 (phần tử nhỏ nhất trong dãy)",
+      "Số 5 (phần tử lớn nhất trong dãy)"
     ],
     "correctIndex": 3,
-    "correctAnswer": "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp",
-    "hint": "Thuật toán này lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp.",
-    "explanation": "Sắp xếp nổi bọt lặp lại việc so sánh, đổi chỗ các phần tử liền kề sai thứ tự cho đến khi toàn dãy được sắp xếp."
+    "correctAnswer": "Số 5 (phần tử lớn nhất trong dãy)",
+    "hint": "Ở mỗi bước so sánh hai phần tử kề nhau, số lớn hơn sẽ liên tục được đẩy sang bên phải.",
+    "explanation": "Sau lượt 1, [5,2,4,1] lần lượt đổi thành [2,5,4,1] -> [2,4,5,1] -> [2,4,1,5]. Phần tử lớn nhất (số 5) nổi dần về vị trí cuối cùng của dãy."
   },
   {
     "id": "IT8_W27_Q5",
@@ -6771,17 +6771,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cấu trúc rẽ nhánh (if-else) trong thuật toán cho phép",
+    "question": "Trên sân khấu Scratch, khối lệnh nào đưa nhân vật quay về chính giữa màn hình ở gốc toạ độ ngay khi bắt đầu trò chơi?",
     "options": [
-      "chỉ có thể thực hiện chính xác một bước duy nhất trong mọi trường hợp",
-      "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
-      "luôn luôn thực hiện duy nhất một chuỗi các bước cố định, không có bất kì lựa chọn nào khác",
-      "hoàn toàn không kiểm tra bất kì điều kiện nào trước khi thực hiện"
+      "di chuyển [10] bước",
+      "thay đổi x một lượng [0]",
+      "đi tới điểm x: [0] y: [0]",
+      "đặt hướng bằng [90]"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
-    "hint": "Cấu trúc rẽ nhánh cho phép thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai.",
-    "explanation": "Cấu trúc rẽ nhánh cho phép chương trình kiểm tra một điều kiện, sau đó thực hiện các bước khác nhau tuỳ điều kiện đó đúng hay sai."
+    "correctIndex": 2,
+    "correctAnswer": "đi tới điểm x: [0] y: [0]",
+    "hint": "Gốc toạ độ của sân khấu Scratch nằm ở giao điểm trục ngang x và trục dọc y.",
+    "explanation": "Sân khấu Scratch có tâm tại toạ độ (0, 0), hoành độ x từ -240 đến 240 và tung độ y từ -180 đến 180. Khối lệnh \"đi tới điểm x: [0] y: [0]\" đặt nhân vật về đúng chính giữa."
   },
   {
     "id": "IT8_W32_Q2",
@@ -6792,17 +6792,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán sắp xếp chọn (selection sort) hoạt động theo nguyên tắc",
+    "question": "Trong trò chơi mê cung trên Scratch, khối \"nếu <đang chạm màu tường?> thì lùi lại\" đặt trong vòng lặp \"liên tục\" có tác dụng gì?",
     "options": [
-      "hoàn toàn không cần thực hiện bất kì phép so sánh nào giữa các phần tử",
-      "sắp xếp ngẫu nhiên các phần tử mà không theo bất kì quy tắc cụ thể nào",
-      "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
-      "chỉ so sánh duy nhất hai phần tử đầu tiên của dãy dữ liệu"
+      "Chỉ kiểm tra va chạm đúng một lần duy nhất ngay lúc nhấn cờ xanh",
+      "Kết thúc trò chơi ngay khi nhân vật chưa bắt đầu di chuyển",
+      "Tự động vẽ thêm các bức tường mới mỗi khi nhân vật di chuyển",
+      "Kiểm tra va chạm liên tục để chặn nhân vật ngay khi vừa chạm vào tường"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
-    "hint": "Thuật toán này lặp lại việc tìm phần tử nhỏ nhất trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí.",
-    "explanation": "Sắp xếp chọn lặp lại việc tìm phần tử nhỏ nhất trong phần dãy chưa sắp xếp, đưa nó về đúng vị trí."
+    "correctIndex": 3,
+    "correctAnswer": "Kiểm tra va chạm liên tục để chặn nhân vật ngay khi vừa chạm vào tường",
+    "hint": "Nếu không đặt trong vòng lặp, lệnh kiểm tra sẽ kết thúc tức thì ngay khi bắt đầu.",
+    "explanation": "Bao bọc khối điều kiện bằng vòng lặp \"liên tục\" giúp Scratch kiểm tra trạng thái va chạm xuyên suốt thời gian chơi, đảm bảo nhân vật không đi xuyên qua tường."
   },
   {
     "id": "IT8_W32_Q3",
@@ -6813,17 +6813,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Gỡ lỗi (debug) chương trình là quá trình",
+    "question": "Khi làm việc nhóm với dự án Scratch, vì sao nên lưu nhiều bản có gắn nhãn phiên bản (như DuAn_v1, DuAn_v2)?",
     "options": [
-      "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-      "chỉ dùng để xoá vĩnh viễn toàn bộ chương trình đã viết",
-      "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai",
-      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi"
+      "Cho phép nhiều máy tính tự động gộp tệp mà không cần kiểm tra lại mã lệnh",
+      "Bắt buộc phải có ít nhất năm bản sao thì Scratch mới cho phép lưu tệp",
+      "Giúp Scratch tự động tăng tốc độ khung hình của nhân vật lên gấp đôi",
+      "Dễ theo dõi lịch sử thay đổi và khôi phục lại bản chạy ổn định khi bản mới gặp lỗi"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-    "hint": "Gỡ lỗi là quá trình phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi.",
-    "explanation": "Gỡ lỗi là quá trình phát hiện, phân tích và sửa chữa các lỗi khiến chương trình hoạt động sai so với mong đợi."
+    "correctIndex": 3,
+    "correctAnswer": "Dễ theo dõi lịch sử thay đổi và khôi phục lại bản chạy ổn định khi bản mới gặp lỗi",
+    "hint": "Hãy nghĩ đến tình huống sửa một tính năng mới làm hỏng phần cũ đã chạy tốt.",
+    "explanation": "Quản lí phiên bản giúp bảo vệ thành quả của nhóm: khi bản mới phát sinh lỗi nghiêm trọng hoặc lỡ xoá nhầm khối lệnh, ta vẫn có bản sao ổn định trước đó để quay lại."
   },
   {
     "id": "IT8_W32_Q4",
@@ -6876,17 +6876,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc phân biệt rõ ràng giữa lỗi cú pháp và lỗi logic lại quan trọng khi tiến hành gỡ lỗi một chương trình?",
+    "question": "Chương trình Scratch tính tổng các số từ 1 đến 5 bị tăng dồn thêm 15 sau mỗi lần nhấn cờ xanh chạy lại. Nguyên nhân và cách sửa đúng là gì?",
     "options": [
-      "Vì lỗi cú pháp luôn luôn dễ phát hiện hơn nhiều so với lỗi logic trong mọi trường hợp mà không cần bất kì công cụ hỗ trợ nào",
-      "Vì việc phân biệt hai loại lỗi này hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình gỡ lỗi",
-      "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, chỉ rõ vị trí để sửa, trong khi lỗi logic đòi hỏi tự phân tích, suy luận",
-      "Vì hai loại lỗi này hoàn toàn giống hệt nhau về nguyên nhân và cách khắc phục, không cần phân biệt"
+      "Cần xoá hoàn toàn biến tổng và tạo lại biến mới sau mỗi lần chạy",
+      "Vòng lặp chạy sai số lần; cần thay đổi giá trị biến đếm thành số âm",
+      "Chưa đặt lại biến tổng về 0 ở đầu chương trình; thêm lệnh đặt [tổng] thành [0] trước vòng lặp",
+      "Scratch không thể lưu số lớn hơn 15 trong một biến thông thường"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, chỉ rõ vị trí để sửa, trong khi lỗi logic đòi hỏi tự phân tích, suy luận",
-    "hint": "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, lỗi logic đòi hỏi tự phân tích, suy luận.",
-    "explanation": "Lỗi cú pháp được phần mềm chỉ ra vị trí lỗi, trong khi lỗi logic không có thông báo lỗi, đòi hỏi người lập trình tự tìm ra sai sót trong thiết kế thuật toán."
+    "correctAnswer": "Chưa đặt lại biến tổng về 0 ở đầu chương trình; thêm lệnh đặt [tổng] thành [0] trước vòng lặp",
+    "hint": "Trong Scratch, giá trị biến cũ vẫn được giữ lại nếu không khởi tạo lại khi nhấn cờ xanh.",
+    "explanation": "Khi không khởi tạo lại biến tổng = 0 lúc bắt đầu, lần chạy sau tiếp tục cộng dồn vào kết quả lần trước. Thêm khối \"đặt [tổng] thành [0]\" ngay đầu kịch bản sẽ khắc phục triệt để."
   },
   {
     "id": "IT8_W32_Q7",
@@ -6981,17 +6981,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
+    "question": "Theo quy ước nhị phân thông dụng trong tin học, 1 Gigabyte (GB) tương đương bao nhiêu Megabyte (MB)?",
     "options": [
-      "âm thanh tự nhiên phát ra trực tiếp",
-      "hình vẽ trên bảng phấn",
-      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-      "chữ viết tay trên giấy"
+      "100 MB",
+      "1024 MB",
+      "512 MB",
+      "2048 MB"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-    "hint": "Thông tin số hoá được biểu diễn dưới dạng dãy bit gồm hai kí hiệu 0 và 1.",
-    "explanation": "Thông tin số hoá là thông tin được biểu diễn dưới dạng dãy bit, dạng duy nhất mà máy tính có thể xử lí."
+    "correctIndex": 1,
+    "correctAnswer": "1024 MB",
+    "hint": "Các đơn vị nhị phân liên tiếp hơn kém nhau 2^10 lần.",
+    "explanation": "Trong hệ nhị phân của máy tính, các đơn vị dung lượng bộ nhớ tăng theo lũy thừa của 2: 1 GB = 2^10 MB = 1024 MB."
   },
   {
     "id": "IT8_W33_Q2",
@@ -7002,17 +7002,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm IF trong bảng tính được sử dụng để",
+    "question": "Kí hiệu $ trong địa chỉ ô tuyệt đối $B$1 có tác dụng gì khi sao chép công thức sang ô khác trong bảng tính?",
     "options": [
-      "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
-      "chỉ dùng để đếm số lượng ô trống trong bảng tính",
-      "chỉ dùng để định dạng màu sắc cho ô tính"
+      "Ẩn hoàn toàn giá trị của ô B1 khỏi thanh công thức khi nhấp chọn",
+      "Giữ cố định cả tên cột B lẫn số hàng 1, không thay đổi theo vị trí ô đích",
+      "Định dạng con số bên trong ô B1 sang đơn vị tiền tệ đô la Mỹ",
+      "Tự động tăng giá trị ô B1 lên 1 đơn vị mỗi khi sao chép công thức"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
-    "hint": "Hàm IF kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai.",
-    "explanation": "Hàm IF kiểm tra một điều kiện logic, trả về giá trị tương ứng nếu điều kiện đúng hoặc sai."
+    "correctIndex": 1,
+    "correctAnswer": "Giữ cố định cả tên cột B lẫn số hàng 1, không thay đổi theo vị trí ô đích",
+    "hint": "Dấu $ đóng vai trò \"khoá\" phần địa chỉ đứng ngay phía sau nó.",
+    "explanation": "Địa chỉ tuyệt đối $B$1 giữ cố định tham chiếu tới đúng ô B1 dù công thức được sao chép sang bất kì hàng hay cột nào khác."
   },
   {
     "id": "IT8_W33_Q3",
@@ -7023,17 +7023,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán là gì?",
+    "question": "Trong thuật toán tìm giá trị lớn nhất (max) của một dãy số bất kì (có thể chứa số âm), giá trị khởi tạo an toàn nhất cho biến max là gì?",
     "options": [
-      "Một loại virus máy tính",
-      "Một loại ngôn ngữ lập trình cụ thể",
-      "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
-      "Một loại phần cứng máy tính"
+      "Phần tử đầu tiên của dãy số",
+      "Số lượng phần tử có trong dãy",
+      "Tổng của hai phần tử cuối cùng",
+      "Luôn cố định bằng số 0"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
-    "hint": "Thuật toán là một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể.",
-    "explanation": "Thuật toán là dãy các bước hữu hạn, rõ ràng nhằm giải quyết một vấn đề cụ thể."
+    "correctIndex": 0,
+    "correctAnswer": "Phần tử đầu tiên của dãy số",
+    "hint": "Hãy nghĩ xem chuyện gì xảy ra nếu khởi tạo max = 0 khi cả dãy toàn số âm như [-5, -2, -9].",
+    "explanation": "Nếu khởi tạo max bằng 0 thì với dãy toàn số âm, kết quả sai sẽ là 0. Gán max bằng phần tử đầu tiên đảm bảo kết quả luôn thuộc về dãy số cần xét."
   },
   {
     "id": "IT8_W33_Q4",
@@ -7044,17 +7044,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Biến (variable) trong lập trình là gì?",
+    "question": "Trong Scratch, khối lệnh \"nếu <điều kiện> thì ...\" (không có phần \"nếu không thì\") thể hiện cấu trúc điều khiển nào?",
     "options": [
-      "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
-      "Một loại lệnh chỉ dùng để vẽ hình trên sân khấu Scratch",
-      "Một loại âm thanh được phát ra khi chạy chương trình",
-      "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình"
+      "Cấu trúc tuần tự không có điều kiện",
+      "Cấu trúc rẽ nhánh dạng đủ",
+      "Cấu trúc rẽ nhánh dạng thiếu",
+      "Cấu trúc lặp với số lần chưa biết trước"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
-    "hint": "Biến là một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi.",
-    "explanation": "Biến là vùng nhớ được đặt tên riêng để lưu trữ giá trị có thể thay đổi trong quá trình chạy chương trình."
+    "correctIndex": 2,
+    "correctAnswer": "Cấu trúc rẽ nhánh dạng thiếu",
+    "hint": "Chương trình chỉ làm một nhánh công việc khi điều kiện đúng, còn sai thì bỏ qua.",
+    "explanation": "Cấu trúc rẽ nhánh dạng thiếu chỉ thực hiện khối lệnh bên trong khi điều kiện thoả mãn; nếu điều kiện sai, chương trình bỏ qua và chuyển thẳng sang lệnh tiếp theo."
   },
   {
     "id": "IT8_W33_Q5",
@@ -7065,17 +7065,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc sử dụng cùng một mật khẩu cho nhiều tài khoản trực tuyến khác nhau lại tiềm ẩn nguy cơ mất an toàn thông tin nghiêm trọng?",
+    "question": "Học sinh được khen thưởng nếu điểm Toán (B2) đạt từ 8 trở lên VÀ điểm Ngữ văn (C2) đạt từ 8 trở lên. Công thức nào viết đúng?",
     "options": [
-      "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó",
-      "Vì việc sử dụng cùng một mật khẩu cho nhiều tài khoản hoàn toàn không có bất kì nguy cơ nào",
-      "Vì mỗi tài khoản trực tuyến luôn luôn có hệ thống bảo mật hoàn toàn độc lập, không liên quan đến nhau",
-      "Vì kẻ xấu hoàn toàn không thể sử dụng mật khẩu bị lộ để đăng nhập vào tài khoản khác"
+      "=IF(B2>=8 AND C2>=8, \"Thưởng\", \"Không\")",
+      "=IF(OR(B2>=8, C2>=8), \"Thưởng\", \"Không\")",
+      "=IF(AND(B2>=8, C2>=8), \"Thưởng\", \"Không\")",
+      "=AND(IF(B2>=8, C2>=8), \"Thưởng\")"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng chính mật khẩu đó để đăng nhập trái phép vào tất cả các tài khoản khác cùng dùng mật khẩu đó",
-    "hint": "Nếu một tài khoản bị lộ mật khẩu, kẻ xấu có thể dùng mật khẩu đó đăng nhập trái phép vào các tài khoản khác cùng dùng chung mật khẩu.",
-    "explanation": "Một sự cố rò rỉ mật khẩu đơn lẻ có thể lan rộng thành thiệt hại nghiêm trọng trên nhiều tài khoản khác nhau nếu chúng dùng chung mật khẩu."
+    "correctIndex": 2,
+    "correctAnswer": "=IF(AND(B2>=8, C2>=8), \"Thưởng\", \"Không\")",
+    "hint": "Cần dùng hàm AND để yêu cầu cả hai môn đều thoả mãn cùng lúc.",
+    "explanation": "Hàm AND(B2>=8, C2>=8) chỉ trả về TRUE khi đồng thời cả B2 và C2 đều lớn hơn hoặc bằng 8. Sau đó hàm IF dựa vào kết quả này để trả về \"Thưởng\" hoặc \"Không\"."
   },
   {
     "id": "IT8_W33_Q6",
@@ -7086,17 +7086,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cấu trúc rẽ nhánh lại là một thành phần thiết yếu, không thể thiếu trong hầu hết các chương trình máy tính thực tế?",
+    "question": "Vì sao khi chia sẻ công khai dự án Scratch hoặc bài thuyết trình trên mạng, học sinh cần loại bỏ số điện thoại và địa chỉ nhà riêng?",
     "options": [
-      "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
-      "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
-      "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
-      "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống"
+      "Vì Scratch không cho phép nhập chữ số vào phần mô tả dự án",
+      "Vì thông tin cá nhân làm tăng kích thước tệp vượt quá giới hạn lưu trữ",
+      "Vì máy tìm kiếm sẽ tự động xoá bỏ mọi dự án có chứa tiếng Việt",
+      "Ngăn kẻ xấu thu thập dữ liệu cá nhân để giả mạo, lừa đảo hoặc quấy rối"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
-    "hint": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, cấu trúc rẽ nhánh cho phép có khả năng linh hoạt này.",
-    "explanation": "Cấu trúc rẽ nhánh trang bị cho chương trình khả năng quyết định thực hiện hành động khác nhau dựa trên điều kiện, điều mà cấu trúc tuần tự cố định không thể đáp ứng."
+    "correctIndex": 3,
+    "correctAnswer": "Ngăn kẻ xấu thu thập dữ liệu cá nhân để giả mạo, lừa đảo hoặc quấy rối",
+    "hint": "Mọi thông tin đăng công khai đều có thể bị người lạ sao chép và lưu giữ lâu dài.",
+    "explanation": "Bảo vệ thông tin định danh cá nhân giúp giảm thiểu rủi ro bị đánh cắp danh tính, làm phiền qua điện thoại hoặc gặp nguy hiểm ngoài đời thực."
   },
   {
     "id": "IT8_W33_Q7",
@@ -7107,17 +7107,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc rèn luyện tư duy thuật toán từ sớm lại được coi là có giá trị vượt xa phạm vi lập trình máy tính.",
+    "question": "Thư viện có 50 000 đầu sách đã xếp mã tăng dần, còn hộp rút thăm có 15 lá phiếu chưa xếp thứ tự. Lựa chọn chiến lược tìm kiếm hợp lí nhất là gì?",
     "options": [
-      "Tư duy thuật toán rèn luyện khả năng phân tích một vấn đề phức tạp thành các bước nhỏ, cụ thể, có trình tự logic rõ ràng, là kĩ năng tư duy nền tảng áp dụng được cho nhiều loại vấn đề trong đời sống",
-      "Tư duy thuật toán hoàn toàn chỉ có giá trị duy nhất trong phạm vi lập trình máy tính, không có bất kì ứng dụng nào khác",
-      "Việc phân tích một vấn đề phức tạp thành các bước nhỏ hoàn toàn không mang lại bất kì lợi ích nào cho việc giải quyết vấn đề",
-      "Kĩ năng tư duy logic, có trình tự hoàn toàn không liên quan gì đến việc giải quyết vấn đề trong đời sống hằng ngày"
+      "Dùng tìm kiếm nhị phân trực tiếp cho cả hai mà không cần xét thứ tự dữ liệu",
+      "Sắp xếp lại 15 phiếu rồi chỉ dùng tìm kiếm tuần tự cho cả 50 000 đầu sách",
+      "Bắt buộc tra thủ công từ đầu đến cuối cho cả hai trường hợp để khỏi nhầm lẫn",
+      "Dùng tìm kiếm nhị phân cho 50 000 sách đã sắp xếp và tìm kiếm tuần tự cho 15 phiếu chưa sắp xếp"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tư duy thuật toán rèn luyện khả năng phân tích một vấn đề phức tạp thành các bước nhỏ, cụ thể, có trình tự logic rõ ràng, là kĩ năng tư duy nền tảng áp dụng được cho nhiều loại vấn đề trong đời sống",
-    "hint": "Tư duy thuật toán rèn luyện khả năng phân tích vấn đề phức tạp thành các bước nhỏ, có trình tự logic, là kĩ năng nền tảng áp dụng cho nhiều loại vấn đề trong đời sống.",
-    "explanation": "Khả năng phân tích, cấu trúc hoá vấn đề thành các bước nhỏ có trình tự logic là kĩ năng nền tảng hữu ích cho việc lập kế hoạch, giải quyết vấn đề trong nhiều lĩnh vực đời sống, không chỉ riêng lập trình."
+    "correctIndex": 3,
+    "correctAnswer": "Dùng tìm kiếm nhị phân cho 50 000 sách đã sắp xếp và tìm kiếm tuần tự cho 15 phiếu chưa sắp xếp",
+    "hint": "Tìm kiếm nhị phân rất nhanh nhưng đòi hỏi dữ liệu đã được sắp xếp trước.",
+    "explanation": "Với 50 000 sách đã xếp tăng dần, tìm kiếm nhị phân chỉ cần tối đa 16 lần so sánh. Còn với 15 phiếu nhỏ lẻ chưa sắp xếp, tìm kiếm tuần tự đơn giản và tiết kiệm công sắp xếp lại."
   },
   {
     "id": "IT8_W33_Q8",
@@ -7191,17 +7191,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tin giả (fake news) là gì?",
+    "question": "Trong hệ điều hành Windows, tệp bảng tính Microsoft Excel hiện đại thường có phần mở rộng mặc định nào?",
     "options": [
-      "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-      "Tên gọi khác của một loại phần mềm diệt virus",
-      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
-      "Một loại thiết bị phần cứng dùng để kết nối mạng"
+      ".docx",
+      ".sb3",
+      ".pptx",
+      ".xlsx"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-    "hint": "Tin giả là thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc.",
-    "explanation": "Tin giả là thông tin sai sự thật, thường được cố ý tạo ra, lan truyền với mục đích lừa dối, gây hiểu lầm."
+    "correctIndex": 3,
+    "correctAnswer": ".xlsx",
+    "hint": ".docx là văn bản Word, .pptx là trình chiếu PowerPoint, .sb3 là dự án Scratch 3.",
+    "explanation": "Phần mở rộng .xlsx nhận diện tệp sổ làm việc bảng tính Excel (từ phiên bản 2007 trở đi), giúp hệ điều hành biết ứng dụng phù hợp để mở tệp."
   },
   {
     "id": "IT8_W34_Q2",
@@ -7212,17 +7212,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Biểu đồ tròn (pie chart) thường phù hợp để",
+    "question": "Nguyên tắc thiết kế nào giúp trang chiếu PowerPoint rõ ràng và dễ đọc nhất khi báo cáo trước lớp?",
     "options": [
-      "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào",
-      "chỉ dùng để thể hiện xu hướng biến đổi theo thời gian",
-      "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
-      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể"
+      "Gán hiệu ứng bay lượn chậm rãi cho mọi dấu câu và từng dòng chữ nhỏ",
+      "Chép nguyên đoạn văn dài từ sách giáo khoa để người xem đọc đầy đủ hơn",
+      "Dùng từ khoá ngắn gọn, cỡ chữ đủ lớn và độ tương phản tốt giữa chữ với nền",
+      "Dùng nhiều phông chữ hoa mĩ và phối tối thiểu sáu màu rực rỡ trên một slide"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
-    "hint": "Biểu đồ tròn thường phù hợp để thể hiện tỉ lệ phần trăm đóng góp của từng thành phần.",
-    "explanation": "Biểu đồ tròn phù hợp thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể chung."
+    "correctIndex": 2,
+    "correctAnswer": "Dùng từ khoá ngắn gọn, cỡ chữ đủ lớn và độ tương phản tốt giữa chữ với nền",
+    "hint": "Trang chiếu đóng vai trò gợi ý trực quan hỗ trợ lời nói, không phải tài liệu in để đọc thay.",
+    "explanation": "Từ khoá cô đọng, bố cục thoáng và độ tương phản chữ–nền cao giúp khán giả nắm bắt ý chính ngay lập tức thay vì bị mỏi mắt hay phân tâm."
   },
   {
     "id": "IT8_W34_Q3",
@@ -7233,17 +7233,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán tìm kiếm tuần tự (sequential search) hoạt động theo nguyên tắc",
+    "question": "Trong lượt đầu tiên của thuật toán sắp xếp chọn (tăng dần) trên dãy [7, 3, 9, 2, 5], hai phần tử nào được đổi chỗ cho nhau?",
     "options": [
-      "kiểm tra ngẫu nhiên các phần tử mà không theo bất kì thứ tự nào",
-      "chỉ hoạt động được với dãy dữ liệu đã được sắp xếp trước đó",
-      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
-      "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác"
+      "3 và 2",
+      "7 và 2",
+      "7 và 3",
+      "9 và 5"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
-    "hint": "Thuật toán này lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy.",
-    "explanation": "Thuật toán tìm kiếm tuần tự kiểm tra lần lượt từng phần tử từ đầu đến cuối dãy cho đến khi tìm thấy hoặc hết dãy."
+    "correctIndex": 1,
+    "correctAnswer": "7 và 2",
+    "hint": "Sắp xếp chọn tìm giá trị nhỏ nhất trong cả dãy rồi đưa về vị trí đầu tiên.",
+    "explanation": "Trong dãy [7, 3, 9, 2, 5], phần tử nhỏ nhất là 2. Sắp xếp chọn hoán đổi 2 với phần tử đang ở vị trí đầu (7), thu được [2, 3, 9, 7, 5]."
   },
   {
     "id": "IT8_W34_Q4",
@@ -7254,17 +7254,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Gỡ lỗi (debug) chương trình là quá trình",
+    "question": "Học sinh muốn tính trung bình cộng 3 môn a, b, c nhưng viết công thức thiếu ngoặc thành a + b + c / 3. Đây là loại lỗi nào?",
     "options": [
-      "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-      "chỉ dùng để xoá vĩnh viễn toàn bộ chương trình đã viết",
-      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi",
-      "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai"
+      "Lỗi cú pháp khiến chương trình không thể khởi động được",
+      "Lỗi logic (chương trình vẫn chạy nhưng cho kết quả sai do thứ tự phép toán)",
+      "Lỗi mạng do máy tính không truy cập được máy chủ tính toán",
+      "Lỗi phần cứng do bộ nhớ RAM bị đầy khi thực hiện phép chia"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-    "hint": "Gỡ lỗi là quá trình phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi.",
-    "explanation": "Gỡ lỗi là quá trình phát hiện, phân tích và sửa chữa các lỗi khiến chương trình hoạt động sai so với mong đợi ban đầu."
+    "correctIndex": 1,
+    "correctAnswer": "Lỗi logic (chương trình vẫn chạy nhưng cho kết quả sai do thứ tự phép toán)",
+    "hint": "Theo quy tắc toán học, phép chia được thực hiện trước phép cộng nên công thức chỉ chia mỗi c cho 3.",
+    "explanation": "Biểu thức vẫn hợp lệ về mặt cú pháp nên máy tính không báo lỗi đỏ, nhưng kết quả bị sai ý nghĩa bài toán. Phải sửa thành (a + b + c) / 3."
   },
   {
     "id": "IT8_W34_Q5",
@@ -7296,17 +7296,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cả sắp xếp nổi bọt và sắp xếp chọn đều được coi là kém hiệu quả hơn nhiều so với các thuật toán sắp xếp phức tạp hơn khi áp dụng cho dãy dữ liệu có kích thước rất lớn?",
+    "question": "Ban đầu s = 0, i = 1. Lặp 4 lần: cộng i vào s rồi tăng i thêm 1. Khi kết thúc vòng lặp, giá trị của s và i lần lượt là bao nhiêu?",
     "options": [
-      "Cả hai thuật toán đều cần thực hiện một số lượng lớn phép so sánh giữa các cặp phần tử, tăng nhanh khi kích thước dãy tăng, trong khi thuật toán phức tạp hơn có chiến lược thông minh hơn giúp giảm đáng kể số phép so sánh cần thiết",
-      "Vì cả hai thuật toán này đều không thể thực hiện được bất kì phép so sánh nào giữa các phần tử",
-      "Vì các thuật toán sắp xếp phức tạp hơn luôn luôn kém hiệu quả hơn nhiều so với sắp xếp nổi bọt và sắp xếp chọn trong mọi trường hợp",
-      "Vì kích thước của dãy dữ liệu hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả của thuật toán sắp xếp"
+      "s = 15 và i = 5",
+      "s = 10 và i = 4",
+      "s = 10 và i = 5",
+      "s = 6 và i = 4"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Cả hai thuật toán đều cần thực hiện một số lượng lớn phép so sánh giữa các cặp phần tử, tăng nhanh khi kích thước dãy tăng, trong khi thuật toán phức tạp hơn có chiến lược thông minh hơn giúp giảm đáng kể số phép so sánh cần thiết",
-    "hint": "Cả hai thuật toán cần thực hiện số lượng lớn phép so sánh, tăng nhanh khi kích thước dãy tăng, trong khi thuật toán phức tạp hơn giảm đáng kể số phép so sánh cần thiết.",
-    "explanation": "Số phép so sánh của thuật toán đơn giản tăng gần như theo bình phương kích thước dãy, trong khi thuật toán phức tạp hơn dùng chiến lược chia nhỏ bài toán để giảm đáng kể số phép so sánh cần thiết."
+    "correctIndex": 2,
+    "correctAnswer": "s = 10 và i = 5",
+    "hint": "Hãy lần lượt theo dõi từng vòng lặp: (1) s=1, i=2; (2) s=3, i=3; (3)...",
+    "explanation": "Qua 4 lượt: lượt 1 cộng 1 (s=1, i=2), lượt 2 cộng 2 (s=3, i=3), lượt 3 cộng 3 (s=6, i=4), lượt 4 cộng 4 (s=10, i=5). Kết thúc vòng lặp ta được s = 10 và i = 5."
   },
   {
     "id": "IT8_W34_Q7",
@@ -7317,17 +7317,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao khả năng lựa chọn, thiết kế biểu đồ phù hợp lại được coi là một kĩ năng giao tiếp dữ liệu quan trọng, không kém phần cần thiết so với khả năng tính toán, xử lí dữ liệu.",
+    "question": "Một bài đăng trên mạng khẳng định mẹo dân gian chữa khỏi mọi bệnh virus nhưng không dẫn nguồn y khoa. Quy trình kiểm chứng đáng tin cậy nhất là gì?",
     "options": [
-      "Kĩ năng lựa chọn, thiết kế biểu đồ hoàn toàn không có bất kì vai trò nào trong việc truyền đạt kết quả phân tích dữ liệu",
-      "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
-      "Việc tính toán, xử lí dữ liệu chính xác luôn luôn quan trọng hơn nhiều so với cách thức trình bày kết quả",
-      "Người xem luôn luôn có thể hiểu chính xác kết quả phân tích dữ liệu bất kể cách thức trình bày như thế nào"
+      "Chỉ đọc phần tiêu đề giật gân và bình luận đồng tình ở phía trên bài viết",
+      "Xem số lượt thích và chia sẻ nếu vượt vài nghìn thì coi là sự thật",
+      "Đối chiếu chéo trên cổng thông tin chính thống (Bộ Y tế, WHO), kiểm tra tác giả và ngày đăng",
+      "Gửi ngay cho người thân trong gia đình để mọi người cùng thử nghiệm trước"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
-    "hint": "Nếu kết quả phân tích không được trình bày trực quan, phù hợp, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục người tiếp nhận.",
-    "explanation": "Biểu đồ đóng vai trò cầu nối giữa kết quả phân tích kĩ thuật và khả năng tiếp nhận của con người, việc lựa chọn sai loại biểu đồ có thể khiến người xem hiểu sai dù dữ liệu chính xác."
+    "correctIndex": 2,
+    "correctAnswer": "Đối chiếu chéo trên cổng thông tin chính thống (Bộ Y tế, WHO), kiểm tra tác giả và ngày đăng",
+    "hint": "Độ phổ biến trên mạng xã hội không đồng nghĩa với độ chính xác khoa học.",
+    "explanation": "Tin sức khoẻ sai lệch có thể gây hại trực tiếp. Cần kiểm tra chéo từ các tổ chức chuyên môn uy tín, xác minh người viết và tính cập nhật trước khi tin hoặc chia sẻ."
   },
   {
     "id": "IT8_W34_Q8",
@@ -7338,17 +7338,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc học sinh được học về nhiều thuật toán sắp xếp khác nhau lại có giá trị giáo dục quan trọng, thay vì chỉ cần học một thuật toán sắp xếp duy nhất.",
+    "question": "Khi làm báo cáo chi tiêu tháng bằng bảng tính gồm giao dịch từng ngày và tổng hợp theo danh mục, cách tổ chức sản phẩm tối ưu nhất là gì?",
     "options": [
-      "Việc học nhiều thuật toán sắp xếp khác nhau hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào",
-      "Mọi thuật toán sắp xếp đều hoàn toàn giống hệt nhau về hiệu quả, không có bất kì sự khác biệt nào cần so sánh",
-      "Khả năng so sánh, đánh giá, lựa chọn giải pháp phù hợp hoàn toàn không phải là một kĩ năng tư duy có giá trị thực tiễn",
-      "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp"
+      "Chụp ảnh hoá đơn dán chồng lên nhau mà không nhập dữ liệu vào bảng tính",
+      "Gộp tất cả con số vào một đoạn văn bản dài trong một ô duy nhất để dễ in",
+      "Giữ bảng dữ liệu thô riêng, dùng SUMIF/COUNTIF tổng hợp, đối chiếu tổng và vẽ biểu đồ phù hợp",
+      "Cộng nhẩm bằng máy tính cầm tay rồi gõ đè số cứng thay cho công thức động"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp",
-    "hint": "Học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức có nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá.",
-    "explanation": "Việc so sánh nhiều thuật toán khác nhau rèn luyện năng lực phân tích, đánh giá ưu nhược điểm để lựa chọn giải pháp phù hợp với từng hoàn cảnh, một kĩ năng có giá trị ứng dụng rộng rãi."
+    "correctIndex": 2,
+    "correctAnswer": "Giữ bảng dữ liệu thô riêng, dùng SUMIF/COUNTIF tổng hợp, đối chiếu tổng và vẽ biểu đồ phù hợp",
+    "hint": "Khi dữ liệu thô thay đổi, bảng tổng hợp và biểu đồ cần tự động cập nhật theo.",
+    "explanation": "Tách bạch dữ liệu thô với bảng tổng hợp dùng hàm SUMIF/COUNTIF giúp hạn chế sai sót, dễ kiểm tra đối chiếu và đảm bảo biểu đồ luôn phản ánh đúng số liệu mới nhất."
   },
   {
     "id": "IT8_W34_Q9",
@@ -7401,17 +7401,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thế hệ máy tính điện tử đầu tiên sử dụng linh kiện gì?",
+    "question": "Đuôi tên miền .gov.vn ở cuối địa chỉ trang web tại Việt Nam cho biết trang web đó thuộc loại tổ chức nào?",
     "options": [
-      "Vi xử lý (microprocessor)",
-      "Vi mạch (IC)",
-      "Bóng bán dẫn (transistor)",
-      "Đèn điện tử chân không"
+      "Diễn đàn giải trí cộng đồng do cá nhân lập",
+      "Trường tiểu học hoặc trung học cơ sở quốc tế",
+      "Cơ quan nhà nước, chính phủ Việt Nam",
+      "Doanh nghiệp thương mại tư nhân trong nước"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Đèn điện tử chân không",
-    "hint": "Thế hệ thứ nhất sử dụng đèn điện tử chân không.",
-    "explanation": "Thế hệ máy tính điện tử đầu tiên (1945-1955) sử dụng đèn điện tử chân không làm linh kiện chính."
+    "correctIndex": 2,
+    "correctAnswer": "Cơ quan nhà nước, chính phủ Việt Nam",
+    "hint": "Chữ \"gov\" bắt nguồn từ từ government.",
+    "explanation": "Tên miền .gov.vn được dành riêng cho các cơ quan nhà nước Việt Nam, giúp người dùng nhận biết nguồn thông tin chính thống từ cơ quan công quyền."
   },
   {
     "id": "IT8_W35_Q2",
@@ -7422,17 +7422,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm COUNTIF được sử dụng để",
+    "question": "Trong trò chơi Scratch cần tăng biến đếm \"điểm\" thêm 1 mỗi khi nhân vật chạm quả táo, khối lệnh nào dùng đúng?",
     "options": [
-      "chỉ dùng để tìm giá trị nhỏ nhất trong một dãy ô",
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
-      "chỉ dùng để sắp xếp dữ liệu theo thứ tự tăng dần",
-      "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể"
+      "hiện biến [điểm]",
+      "đổi [điểm] một lượng [1]",
+      "nói [điểm] trong [1] giây",
+      "đặt [điểm] thành [1]"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể",
-    "hint": "Hàm COUNTIF đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể.",
-    "explanation": "Hàm COUNTIF đếm số lượng ô trong một dãy dữ liệu thoả mãn một điều kiện cụ thể được chỉ định."
+    "correctIndex": 1,
+    "correctAnswer": "đổi [điểm] một lượng [1]",
+    "hint": "Khối \"đặt thành\" luôn gán lại cố định giá trị 1, không cộng thêm vào điểm cũ.",
+    "explanation": "Khối \"đổi [điểm] một lượng [1]\" cộng thêm 1 vào giá trị hiện tại của biến điểm, phù hợp để ghi nhận điểm số tăng dần trong trò chơi."
   },
   {
     "id": "IT8_W35_Q3",
@@ -7443,17 +7443,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cấu trúc lặp trong thuật toán cho phép",
+    "question": "Khi tìm kiếm tệp trên máy tính, mẫu từ khoá *.pptx sẽ lọc ra những tệp nào?",
     "options": [
-      "hoàn toàn không thể thực hiện lại bất kì bước nào",
-      "thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định",
-      "chỉ thực hiện duy nhất một lần một chuỗi các bước cố định",
-      "luôn luôn dừng lại ngay sau bước đầu tiên"
+      "Chỉ duy nhất tệp có tên đúng bằng dấu sao và pptx",
+      "Tất cả các thư mục rỗng nằm trong ổ đĩa hệ thống",
+      "Tất cả các tệp trình chiếu có phần mở rộng .pptx",
+      "Mọi tệp hình ảnh và video có kích thước lớn hơn 10 MB"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định",
-    "hint": "Cấu trúc lặp cho phép thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định.",
-    "explanation": "Cấu trúc lặp cho phép thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định, tránh viết lặp lại cùng chuỗi lệnh giống nhau nhiều lần."
+    "correctIndex": 2,
+    "correctAnswer": "Tất cả các tệp trình chiếu có phần mở rộng .pptx",
+    "hint": "Kí tự đại diện dấu sao (*) thay thế cho chuỗi kí tự bất kì đứng trước phần mở rộng.",
+    "explanation": "Dấu * khớp với mọi tên tệp, do đó mẫu *.pptx trả về toàn bộ các tệp bài trình chiếu có đuôi .pptx trong phạm vi thư mục đang tìm kiếm."
   },
   {
     "id": "IT8_W35_Q4",
@@ -7464,17 +7464,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc chia sẻ dự án Scratch có chứa hình ảnh, thông tin cá nhân nhạy cảm của người khác (không được sự đồng ý) lên cộng đồng trực tuyến là hành vi",
+    "question": "Trước khi cài đặt một phần mềm mới tải từ Internet về máy tính, hành động nào giúp giảm rủi ro nhiễm mã độc?",
     "options": [
-      "chỉ vi phạm khi hình ảnh, thông tin đó có chất lượng thấp",
-      "chỉ vi phạm khi người trong ảnh đã đồng ý trước đó",
-      "vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào",
-      "hoàn toàn được phép, không có bất kì vấn đề đạo đức hay pháp lí nào"
+      "Nhấp mở ngay tệp đính kèm trong email lạ không rõ nguồn gửi",
+      "Tắt tường lửa và phần mềm bảo vệ để quá trình cài đặt chạy nhanh hơn",
+      "Tìm bản bẻ khoá (crack) chia sẻ trên diễn đàn lạ để tiết kiệm chi phí",
+      "Chỉ tải từ trang chủ chính thức của nhà phát triển và quét tệp bằng phần mềm diệt virus"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào",
-    "hint": "Đây là hành vi vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào.",
-    "explanation": "Chia sẻ hình ảnh, thông tin cá nhân của người khác mà không được đồng ý là hành vi vi phạm quyền riêng tư nghiêm trọng."
+    "correctIndex": 3,
+    "correctAnswer": "Chỉ tải từ trang chủ chính thức của nhà phát triển và quét tệp bằng phần mềm diệt virus",
+    "hint": "Nguồn gốc tệp cài đặt quyết định phần lớn độ an toàn cho máy tính.",
+    "explanation": "Các bản cài đặt trôi nổi hoặc bẻ khoá thường bị chèn sẵn mã độc. Tải từ nguồn chính thức và quét virus trước khi mở là thói quen an toàn cơ bản."
   },
   {
     "id": "IT8_W35_Q5",
@@ -7485,17 +7485,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao hàm SUMIF lại hiệu quả hơn nhiều so với cộng thủ công khi cần tính tổng doanh số một mặt hàng cụ thể trong danh sách có hàng trăm dòng dữ liệu hỗn hợp?",
+    "question": "Công thức tỉ lệ hoàn thành =B2/C2 hiển thị lỗi #DIV/0! khi C2 bằng 0 hoặc trống. Cách xử lí nào giữ bảng tính gọn gàng và đúng ý nghĩa?",
     "options": [
-      "Vì hàm SUMIF chỉ có thể áp dụng cho dãy dữ liệu có tối đa 10 dòng",
-      "Vì việc cộng thủ công từng giá trị luôn luôn nhanh hơn, chính xác hơn nhiều so với sử dụng hàm SUMIF",
-      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào",
-      "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất"
+      "Đổi màu chữ của ô lỗi thành màu trắng để người xem không nhìn thấy nữa",
+      "Xoá bỏ toàn bộ cột B và cột C dù các dòng khác vẫn có dữ liệu hợp lệ",
+      "Thay phép chia bằng phép nhân B2*C2 để khỏi bao giờ gặp cảnh báo lỗi",
+      "Kiểm tra lại dữ liệu C2 hoặc bọc công thức bằng =IF(C2=0, 0, B2/C2)"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất",
-    "hint": "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất, tiết kiệm nhiều thời gian.",
-    "explanation": "Hàm SUMIF quét và cộng dồn tự động chỉ trong một công thức, tiết kiệm nhiều thời gian, công sức so với rà soát, cộng thủ công từng dòng dữ liệu."
+    "correctAnswer": "Kiểm tra lại dữ liệu C2 hoặc bọc công thức bằng =IF(C2=0, 0, B2/C2)",
+    "hint": "Lỗi #DIV/0! xuất hiện do thực hiện phép chia cho 0 trong toán học.",
+    "explanation": "Trong bảng tính không thể chia một số cho 0. Việc kiểm tra dữ liệu gốc hoặc dùng hàm IF để rẽ nhánh khi C2=0 giúp bảng tính hiển thị sạch sẽ và không làm hỏng các công thức liên quan."
   },
   {
     "id": "IT8_W35_Q6",
@@ -7506,17 +7506,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cấu trúc rẽ nhánh lại là một thành phần thiết yếu, không thể thiếu trong hầu hết các chương trình máy tính thực tế?",
+    "question": "Nếu dùng sắp xếp nổi bọt có biến cờ kiểm tra hoán đổi (dừng sớm nếu không có đổi chỗ) cho dãy đã tăng dần [1, 2, 3, 4, 5], thuật toán dừng sau mấy lượt duyệt?",
     "options": [
-      "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
-      "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
-      "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
-      "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống"
+      "Cần duyệt thêm 4 lượt ngược lại từ cuối lên đầu để xác nhận",
+      "Dừng ngay lập tức sau 0 lượt duyệt mà không so sánh cặp nào",
+      "Sau đúng 1 lượt duyệt (không thực hiện lần đổi chỗ nào)",
+      "Phải duyệt đủ 5 lượt rồi mới kiểm tra điều kiện dừng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
-    "hint": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, cấu trúc rẽ nhánh cho phép có khả năng linh hoạt này.",
-    "explanation": "Cấu trúc rẽ nhánh trang bị khả năng quyết định hành động khác nhau dựa trên điều kiện, điều mà cấu trúc tuần tự cố định không thể đáp ứng."
+    "correctIndex": 2,
+    "correctAnswer": "Sau đúng 1 lượt duyệt (không thực hiện lần đổi chỗ nào)",
+    "hint": "Cần ít nhất một lượt quét qua cả dãy để biết chắc không có cặp kề nào ngược thứ tự.",
+    "explanation": "Ở lượt duyệt thứ nhất, thuật toán so sánh từng cặp (1,2), (2,3), (3,4), (4,5) và thấy không cần đổi chỗ lần nào nên cờ hoán đổi vẫn tắt, kết thúc thuật toán sớm sau 1 lượt."
   },
   {
     "id": "IT8_W35_Q7",
@@ -7527,17 +7527,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc giáo dục đạo đức, trách nhiệm khi tạo ra sản phẩm số cho học sinh lại cần được coi trọng ngang bằng với việc dạy kĩ năng kĩ thuật lập trình.",
+    "question": "Khi chia sẻ tệp bảng tính tổng kết điểm nhóm trên lưu trữ đám mây cho các lớp khác tham khảo, thiết lập quyền nào hợp lí nhất?",
     "options": [
-      "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
-      "Tác động, hậu quả của một sản phẩm số đối với người khác và xã hội hoàn toàn không liên quan gì đến vấn đề đạo đức, trách nhiệm của người tạo ra nó",
-      "Việc giáo dục đạo đức, trách nhiệm khi tạo ra sản phẩm số hoàn toàn không cần thiết, chỉ cần tập trung hoàn toàn vào việc dạy kĩ năng kĩ thuật lập trình",
-      "Khả năng kĩ thuật lập trình luôn luôn tự động đi kèm với ý thức đạo đức, trách nhiệm phù hợp mà không cần bất kì sự giáo dục bổ sung nào"
+      "Khoá hẳn tệp ở chế độ riêng tư khiến các nhóm khác không xem được gì",
+      "Cấp quyền \"Chỉ xem\" cho người tham khảo, giữ quyền \"Chỉnh sửa\" cho người phụ trách và ẩn thông tin nhạy cảm",
+      "Đăng mật khẩu tài khoản chủ sở hữu lên nhóm chung để ai cần tự đăng nhập",
+      "Mở quyền \"Chỉnh sửa\" công khai cho bất kì ai có đường liên kết trên mạng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
-    "hint": "Nếu chỉ dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với xã hội.",
-    "explanation": "Khi công cụ lập trình giúp việc tạo sản phẩm số dễ tiếp cận hơn, kết hợp giáo dục kĩ thuật với đạo đức giúp đào tạo người vừa có năng lực vừa có trách nhiệm xã hội."
+    "correctIndex": 1,
+    "correctAnswer": "Cấp quyền \"Chỉ xem\" cho người tham khảo, giữ quyền \"Chỉnh sửa\" cho người phụ trách và ẩn thông tin nhạy cảm",
+    "hint": "Phân quyền tối thiểu vừa đảm bảo minh bạch, vừa ngăn việc chỉnh sửa sai hoặc xoá nhầm dữ liệu.",
+    "explanation": "Quyền \"Chỉ xem\" cho phép người khác đọc dữ liệu an toàn mà không làm sai lệch bản gốc, đồng thời bảo vệ dữ liệu riêng tư không cần công khai."
   },
   {
     "id": "IT8_W35_Q8",
@@ -7548,17 +7548,17 @@ export const QUESTION_BANK_IT8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc rèn luyện kĩ năng gỡ lỗi một cách có hệ thống, kiên nhẫn từ khi còn học sinh phổ thông lại có giá trị vượt xa việc chỉ học cách viết chương trình đúng ngay từ đầu.",
+    "question": "Nhận định nào nêu đúng nhất mối liên hệ giữa hàm COUNTIF trong bảng tính và thuật toán đếm có điều kiện trong Scratch?",
     "options": [
-      "Chương trình luôn luôn được viết đúng hoàn toàn ngay từ lần đầu tiên, không bao giờ cần đến kĩ năng gỡ lỗi trong thực tế",
-      "Kĩ năng kiên trì, không bỏ cuộc trước khó khăn hoàn toàn không liên quan gì đến việc rèn luyện kĩ năng gỡ lỗi chương trình",
-      "Việc rèn luyện kĩ năng gỡ lỗi hoàn toàn không có bất kì giá trị nào so với việc chỉ học cách viết chương trình đúng ngay từ đầu",
-      "Việc chương trình phát sinh lỗi là điều gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng, được sử dụng thường xuyên trong suốt quá trình học tập, làm việc sau này"
+      "COUNTIF dùng thuật toán sắp xếp nổi bọt, còn Scratch chỉ lưu được một biến số",
+      "Cả hai đều tự động xoá những phần tử không thoả mãn điều kiện khỏi danh sách",
+      "Hai công cụ này hoàn toàn khác bản chất vì bảng tính không có tư duy thuật toán",
+      "Cả hai đều duyệt lần lượt từng phần tử, kiểm tra điều kiện và tăng biến đếm lên 1 khi điều kiện đúng"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Việc chương trình phát sinh lỗi là điều gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng, được sử dụng thường xuyên trong suốt quá trình học tập, làm việc sau này",
-    "hint": "Việc chương trình phát sinh lỗi gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng.",
-    "explanation": "Kĩ năng gỡ lỗi được vận dụng thường xuyên trong suốt sự nghiệp lập trình, đồng thời rèn luyện tính kiên trì, không bỏ cuộc - một phẩm chất có giá trị vượt ra ngoài phạm vi lập trình."
+    "correctAnswer": "Cả hai đều duyệt lần lượt từng phần tử, kiểm tra điều kiện và tăng biến đếm lên 1 khi điều kiện đúng",
+    "hint": "Hãy nghĩ về cách bạn tự đếm số học sinh điểm >= 8 trong một danh sách giấy.",
+    "explanation": "Dù biểu diễn bằng công thức bảng tính hay khối lệnh Scratch, bản chất giải quyết vấn đề đều giống nhau: lặp qua dữ liệu, kiểm tra điều kiện và tích lũy bộ đếm khi điều kiện đúng."
   },
   {
     "id": "IT8_W35_Q9",

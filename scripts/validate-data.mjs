@@ -39,6 +39,7 @@ const FILLER_PATTERNS = [
   /Ứng dụng thực tiễn hoặc ý nghĩa đời sống của bài học/i,
   /Bản chất khoa học chính xác được định nghĩa trong SGK/i,
   /\[[^\]]*Tuần\s*\d+/i,
+  /\[[^\]]*Week\s*\d+/i,
   /^(Kiến thức tuần \d+|Câu hỏi tuần \d+)/i,
   /Giải thích câu \d+ tuần \d+/i,
 ];

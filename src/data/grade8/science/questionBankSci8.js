@@ -5933,15 +5933,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Hệ vận động ở người bao gồm",
     "options": [
-      "bộ xương và hệ cơ",
       "chỉ có bộ xương mà không có hệ cơ",
       "chỉ có hệ cơ mà không có bộ xương",
-      "hệ tuần hoàn và hệ hô hấp"
+      "hệ tuần hoàn và hệ hô hấp",
+      "bộ xương và hệ cơ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bộ xương và hệ cơ",
     "hint": "Hệ vận động bao gồm hai thành phần chính là bộ xương và hệ cơ, phối hợp với nhau để tạo ra chuyển động của cơ thể.",
-    "explanation": "Hệ vận động ở người bao gồm hai thành phần chính: bộ xương (đóng vai trò là khung nâng đỡ cơ thể) và hệ cơ (gắn vào xương, co giãn để tạo ra chuyển động), hai thành phần này phối hợp chặt chẽ với nhau để giúp cơ thể có thể di chuyển, vận động."
+    "explanation": "Bước 1: Xác định cấu tạo khái quát của hệ vận động ở người.\nBước 2: Hệ vận động gồm hai thành phần chính phối hợp chặt chẽ: bộ xương (tạo khung nâng đỡ, bảo vệ cơ quan) và hệ cơ (bám vào xương qua gân, co giãn tạo chuyển động).\nBước 3: Kết luận hệ vận động gồm bộ xương và hệ cơ. Loại trừ: thiếu một trong hai thành phần sẽ không tạo được vận động hoàn chỉnh; hệ tuần hoàn và hô hấp là các hệ cơ quan khác."
   },
   {
     "id": "Sci8_W28_Q2",
@@ -5954,15 +5954,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Chức năng chính của bộ xương là",
     "options": [
-      "nâng đỡ cơ thể, bảo vệ các cơ quan bên trong, và cùng với cơ tạo ra chuyển động",
-      "chỉ có chức năng tạo màu sắc cho cơ thể mà không có chức năng cơ học nào",
       "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến vận động",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "không có bất kì chức năng thực tế nào đối với cơ thể",
+      "nâng đỡ cơ thể, bảo vệ các cơ quan bên trong, và cùng với cơ tạo ra chuyển động",
+      "chỉ có chức năng tạo màu sắc cho cơ thể mà không có chức năng cơ học nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nâng đỡ cơ thể, bảo vệ các cơ quan bên trong, và cùng với cơ tạo ra chuyển động",
     "hint": "Bộ xương có ba chức năng chính: nâng đỡ, bảo vệ cơ quan nội tạng, và phối hợp với cơ để tạo chuyển động.",
-    "explanation": "Bộ xương có ba chức năng chính quan trọng: nâng đỡ toàn bộ cơ thể, giữ cho cơ thể có hình dáng nhất định; bảo vệ các cơ quan quan trọng, mềm yếu bên trong cơ thể (như hộp sọ bảo vệ não, lồng ngực bảo vệ tim, phổi); và phối hợp cùng với hệ cơ để tạo ra các chuyển động của cơ thể."
+    "explanation": "Bước 1: Xác định các vai trò sinh học chính của bộ xương người.\nBước 2: Bộ xương nâng đỡ tạo hình dáng cơ thể, bảo vệ nội tạng mềm yếu (hộp sọ bảo vệ não, lồng ngực bảo vệ tim và phổi) và phối hợp với hệ cơ tạo ra chuyển động.\nBước 3: Kết luận bộ xương đảm nhiệm nâng đỡ, bảo vệ và cùng cơ tạo chuyển động. Loại trừ các ý nói xương chỉ tạo màu sắc, tiêu hoá hay không có chức năng."
   },
   {
     "id": "Sci8_W28_Q3",
@@ -5975,15 +5975,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Cơ bắp tạo ra chuyển động bằng cách nào?",
     "options": [
-      "Co và giãn, kéo các xương gắn với nó di chuyển theo",
+      "Không có bất kì cơ chế hoạt động cụ thể nào",
       "Chỉ thay đổi màu sắc mà không có bất kì chuyển động cơ học nào",
       "Chỉ tăng kích thước mà không co giãn theo bất kì cách nào",
-      "Không có bất kì cơ chế hoạt động cụ thể nào"
+      "Co và giãn, kéo các xương gắn với nó di chuyển theo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Co và giãn, kéo các xương gắn với nó di chuyển theo",
     "hint": "Cơ tạo ra chuyển động thông qua quá trình co và giãn, kéo các xương gắn với nó di chuyển theo.",
-    "explanation": "Cơ bắp gắn với xương thông qua gân, khi cơ nhận được tín hiệu từ hệ thần kinh, các sợi cơ sẽ co lại (ngắn lại) hoặc giãn ra, sự co giãn này kéo theo xương mà cơ gắn vào di chuyển, tạo ra chuyển động của các bộ phận cơ thể."
+    "explanation": "Bước 1: Nhớ lại cơ chế hoạt động cơ học của cơ xương gắn vào xương.\nBước 2: Khi nhận xung thần kinh, các sợi cơ co (ngắn lại) hoặc giãn (dài ra), tạo lực kéo qua gân làm các xương xoay quanh khớp và sinh chuyển động.\nBước 3: Kết luận cơ bắp tạo chuyển động nhờ co và giãn kéo xương di chuyển. Loại trừ: đổi màu hay chỉ tăng kích thước không sinh ra cử động cơ học."
   },
   {
     "id": "Sci8_W28_Q4",
@@ -5996,15 +5996,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Việc duy trì tư thế ngồi học đúng cách (lưng thẳng, không cúi gằm) có ý nghĩa quan trọng trong việc",
     "options": [
-      "phòng ngừa các bệnh về cột sống như vẹo cột sống, gù lưng",
       "không có bất kì ý nghĩa thực tế nào đối với sức khoẻ hệ vận động",
       "chỉ có ý nghĩa về mặt thẩm mĩ mà không liên quan đến sức khoẻ",
+      "phòng ngừa các bệnh về cột sống như vẹo cột sống, gù lưng",
       "làm tăng chiều cao của cơ thể một cách tức thời"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "phòng ngừa các bệnh về cột sống như vẹo cột sống, gù lưng",
     "hint": "Tư thế ngồi đúng giúp phòng ngừa các bệnh về cột sống như vẹo cột sống, gù lưng, đặc biệt quan trọng đối với học sinh trong độ tuổi phát triển.",
-    "explanation": "Việc duy trì tư thế ngồi học đúng cách (lưng thẳng, không cúi gằm đầu, hai vai cân bằng) có ý nghĩa quan trọng trong việc phòng ngừa các bệnh về cột sống như vẹo cột sống, gù lưng, đặc biệt quan trọng đối với học sinh đang trong độ tuổi phát triển, khi cột sống còn chưa hoàn thiện, dễ bị ảnh hưởng bởi các tư thế sai lệch kéo dài."
+    "explanation": "Bước 1: Liên hệ cấu trúc cột sống đang phát triển ở học sinh với tác động của tư thế ngồi lâu.\nBước 2: Ngồi thẳng lưng, cân đối hai vai giúp phân bố lực đều lên các đốt sống và đĩa đệm, hạn chế biến dạng cột sống do tư thế sai kéo dài.\nBước 3: Kết luận tư thế đúng giúp phòng ngừa vẹo cột sống, gù lưng. Loại trừ: không tăng chiều cao tức thời và có ý nghĩa sức khoẻ rõ rệt chứ không chỉ thẩm mĩ."
   },
   {
     "id": "Sci8_W28_Q5",
@@ -6017,15 +6017,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao xương của trẻ em, thanh thiếu niên (đang trong độ tuổi phát triển) có tính đàn hồi cao hơn, ít bị gãy hơn so với xương của người già, dù cả hai đều là xương?",
     "options": [
-      "Vì thành phần cấu tạo của xương ở trẻ em, thanh thiếu niên có tỉ lệ chất hữu cơ (chủ yếu là collagen, tạo tính đàn hồi, dẻo dai) cao hơn so với chất vô cơ (chủ yếu là muối calcium, tạo độ cứng) so với xương của người già; ngược lại, xương người già thường có tỉ lệ chất vô cơ tăng lên, chất hữu cơ giảm đi theo thời gian, khiến xương trở nên cứng hơn nhưng giòn hơn, kém đàn hồi hơn, dễ gãy hơn khi có va đập hoặc tác động lực mạnh",
-      "Vì xương của người già luôn luôn có tính đàn hồi cao hơn nhiều so với xương của trẻ em, ngược lại hoàn toàn với thực tế",
       "Vì thành phần cấu tạo của xương trẻ em và người già hoàn toàn giống hệt nhau, không có bất kì sự khác biệt nào",
-      "Vì độ tuổi không có bất kì ảnh hưởng nào đến tính chất, thành phần cấu tạo của xương"
+      "Vì độ tuổi không có bất kì ảnh hưởng nào đến tính chất, thành phần cấu tạo của xương",
+      "Vì xương của người già luôn luôn có tính đàn hồi cao hơn nhiều so với xương của trẻ em, ngược lại hoàn toàn với thực tế",
+      "Vì thành phần cấu tạo của xương ở trẻ em, thanh thiếu niên có tỉ lệ chất hữu cơ (chủ yếu là collagen, tạo tính đàn hồi, dẻo dai) cao hơn so với chất vô cơ (chủ yếu là muối calcium, tạo độ cứng) so với xương của người già; ngược lại, xương người già thường có tỉ lệ chất vô cơ tăng lên, chất hữu cơ giảm đi theo thời gian, khiến xương trở nên cứng hơn nhưng giòn hơn, kém đàn hồi hơn, dễ gãy hơn khi có va đập hoặc tác động lực mạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thành phần cấu tạo của xương ở trẻ em, thanh thiếu niên có tỉ lệ chất hữu cơ (chủ yếu là collagen, tạo tính đàn hồi, dẻo dai) cao hơn so với chất vô cơ (chủ yếu là muối calcium, tạo độ cứng) so với xương của người già; ngược lại, xương người già thường có tỉ lệ chất vô cơ tăng lên, chất hữu cơ giảm đi theo thời gian, khiến xương trở nên cứng hơn nhưng giòn hơn, kém đàn hồi hơn, dễ gãy hơn khi có va đập hoặc tác động lực mạnh",
     "hint": "Xương trẻ em có tỉ lệ chất hữu cơ (collagen, tạo tính đàn hồi) cao hơn chất vô cơ; xương người già có tỉ lệ chất vô cơ tăng lên, chất hữu cơ giảm, khiến xương cứng hơn nhưng giòn hơn, dễ gãy hơn.",
-    "explanation": "Thành phần cấu tạo của xương bao gồm hai loại chất chính: chất hữu cơ (chủ yếu là collagen, một loại protein tạo nên tính đàn hồi, dẻo dai cho xương) và chất vô cơ (chủ yếu là các muối calcium, tạo nên độ cứng, độ chắc cho xương); tỉ lệ giữa hai thành phần này thay đổi theo độ tuổi: ở trẻ em, thanh thiếu niên đang trong giai đoạn phát triển, xương có tỉ lệ chất hữu cơ (collagen) tương đối cao so với chất vô cơ, điều này khiến xương của lứa tuổi này có tính đàn hồi, dẻo dai tốt hơn, có khả năng chịu uốn cong, va đập nhẹ mà không dễ bị gãy hoàn toàn (thường chỉ bị \"gãy cành tươi\" - một dạng nứt gãy không hoàn toàn đặc trưng ở trẻ em); ngược lại, theo thời gian, khi con người già đi, tỉ lệ chất vô cơ trong xương có xu hướng tăng lên trong khi tỉ lệ chất hữu cơ giảm dần, khiến xương của người già trở nên cứng hơn nhưng đồng thời cũng giòn hơn, mất đi phần lớn tính đàn hồi ban đầu, dễ bị gãy hoàn toàn hơn khi gặp phải những tác động lực, va đập mà xương trẻ, dẻo dai hơn có thể chịu đựng được mà không bị tổn thương nghiêm trọng."
+    "explanation": "Bước 1: Phân tích thành phần hoá học của xương: chất hữu cơ (collagen tạo độ đàn hồi, dẻo dai) và chất vô cơ (muối calcium tạo độ cứng).\nBước 2: Trẻ em và thanh thiếu niên có tỉ lệ chất hữu cơ cao hơn nên xương dẻo, chịu uốn tốt hơn; ở người già, tỉ lệ chất vô cơ tăng và chất hữu cơ giảm nên xương cứng hơn nhưng giòn, dễ gãy hơn khi va đập.\nBước 3: Kết luận sự khác nhau về độ đàn hồi do tỉ lệ chất hữu cơ / vô cơ thay đổi theo tuổi. Loại trừ các nhận định nói thành phần xương không đổi theo độ tuổi."
   },
   {
     "id": "Sci8_W28_Q6",
@@ -6046,7 +6046,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Vì khi vận động, xương chịu tác động của lực cơ học (từ trọng lượng cơ thể, từ lực co kéo của cơ bắp), sự tác động lực này kích thích các tế bào tạo xương hoạt động mạnh hơn, giúp xương chắc khoẻ hơn theo thời gian; đồng thời, việc vận động thường xuyên cũng kích thích các sợi cơ phát triển, tăng cường sức mạnh, độ bền của cơ bắp, cả hai yếu tố này cùng góp phần giúp hệ vận động ngày càng khoẻ mạnh hơn",
     "hint": "Tác động lực cơ học khi vận động kích thích tế bào tạo xương hoạt động mạnh hơn, giúp xương chắc khoẻ hơn; đồng thời vận động cũng kích thích sợi cơ phát triển, tăng sức mạnh, độ bền của cơ bắp.",
-    "explanation": "Việc tập thể dục, vận động thể chất thường xuyên tạo ra những kích thích cơ học tích cực cho cả xương và cơ, thúc đẩy sự phát triển khoẻ mạnh của cả hai thành phần này trong hệ vận động: đối với xương, khi cơ thể vận động (chạy, nhảy, nâng vật nặng), xương phải chịu tác động của các lực cơ học khác nhau (từ trọng lượng cơ thể tác động lên xương chân khi chạy, hay từ lực co kéo mạnh mẽ của các cơ bắp gắn vào xương); những kích thích lực cơ học này, khi diễn ra thường xuyên, đều đặn, kích thích các tế bào tạo xương (osteoblast) trong mô xương hoạt động mạnh mẽ hơn, tăng cường quá trình lắng đọng khoáng chất, xây dựng thêm mô xương mới, giúp xương trở nên đặc chắc, khoẻ mạnh hơn theo thời gian; đối với cơ, việc vận động thường xuyên, đặc biệt là các bài tập có cường độ phù hợp, kích thích các sợi cơ phải hoạt động, co giãn liên tục, quá trình này kích thích sự phát triển, tăng cường kích thước và sức mạnh của các sợi cơ (hiện tượng phì đại cơ), đồng thời cải thiện sức bền, khả năng chịu đựng của cơ bắp khi hoạt động trong thời gian dài; nhờ cả hai quá trình thích nghi tích cực này diễn ra đồng thời, việc tập thể dục, vận động thể chất thường xuyên mang lại lợi ích rõ rệt cho sức khoẻ tổng thể của hệ vận động, giúp cả xương và cơ trở nên khoẻ mạnh, chắc chắn hơn theo thời gian."
+    "explanation": "Bước 1: Xét tác động của lực cơ học khi tập thể dục đều đặn lên mô xương và mô cơ.\nBước 2: Lực nén từ trọng lượng cơ thể và lực kéo của cơ kích thích tế bào tạo xương tăng lắng đọng khoáng giúp xương chắc khoẻ; đồng thời vận động làm sợi cơ phát triển, tăng sức mạnh và độ bền.\nBước 3: Kết luận vận động thường xuyên củng cố đồng thời cả xương và cơ. Loại trừ các ý phủ nhận lợi ích vận động hoặc khuyên nghỉ ngơi hoàn toàn."
   },
   {
     "id": "Sci8_W28_Q7",
@@ -6059,15 +6059,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Phân tích vì sao tình trạng thiếu vận động kéo dài (như ngồi học, làm việc liên tục nhiều giờ mà không vận động) có thể dẫn đến những hậu quả tiêu cực cho cả hệ xương lẫn hệ cơ, dựa trên nguyên lí \"sử dụng hoặc mất đi\" (use it or lose it) của cơ thể.",
     "options": [
+      "Cơ thể con người hoàn toàn không có khả năng thích nghi theo mức độ hoạt động thực tế của từng bộ phận",
       "Cơ thể con người có xu hướng thích nghi với mức độ hoạt động thực tế của nó: nếu một bộ phận (như xương hay cơ) thường xuyên được sử dụng, chịu tác động lực cơ học, cơ thể sẽ đầu tư nguồn lực để duy trì, tăng cường sức mạnh cho bộ phận đó; ngược lại, nếu một bộ phận ít được sử dụng, ít chịu tác động lực trong thời gian dài, cơ thể có xu hướng giảm dần việc đầu tư nguồn lực duy trì cho bộ phận đó, dẫn đến hiện tượng suy yếu dần theo thời gian; áp dụng nguyên lí này, việc thiếu vận động kéo dài khiến xương ít chịu tác động lực cơ học cần thiết, có thể dẫn đến giảm mật độ xương (nguy cơ loãng xương sớm), đồng thời cơ bắp ít được sử dụng cũng dần yếu đi, giảm khối lượng và sức mạnh (hiện tượng teo cơ)",
       "Việc thiếu vận động kéo dài không có bất kì ảnh hưởng tiêu cực nào đến sức khoẻ của hệ xương hay hệ cơ",
-      "Việc thiếu vận động kéo dài luôn luôn giúp xương và cơ trở nên khoẻ mạnh hơn nhiều so với khi vận động thường xuyên",
-      "Cơ thể con người hoàn toàn không có khả năng thích nghi theo mức độ hoạt động thực tế của từng bộ phận"
+      "Việc thiếu vận động kéo dài luôn luôn giúp xương và cơ trở nên khoẻ mạnh hơn nhiều so với khi vận động thường xuyên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Cơ thể con người có xu hướng thích nghi với mức độ hoạt động thực tế của nó: nếu một bộ phận (như xương hay cơ) thường xuyên được sử dụng, chịu tác động lực cơ học, cơ thể sẽ đầu tư nguồn lực để duy trì, tăng cường sức mạnh cho bộ phận đó; ngược lại, nếu một bộ phận ít được sử dụng, ít chịu tác động lực trong thời gian dài, cơ thể có xu hướng giảm dần việc đầu tư nguồn lực duy trì cho bộ phận đó, dẫn đến hiện tượng suy yếu dần theo thời gian; áp dụng nguyên lí này, việc thiếu vận động kéo dài khiến xương ít chịu tác động lực cơ học cần thiết, có thể dẫn đến giảm mật độ xương (nguy cơ loãng xương sớm), đồng thời cơ bắp ít được sử dụng cũng dần yếu đi, giảm khối lượng và sức mạnh (hiện tượng teo cơ)",
     "hint": "Cơ thể thích nghi theo nguyên lí \"sử dụng hoặc mất đi\": bộ phận ít được sử dụng, ít chịu tác động lực sẽ dần suy yếu; thiếu vận động khiến xương giảm mật độ (nguy cơ loãng xương sớm) và cơ bắp teo yếu dần theo thời gian.",
-    "explanation": "Nguyên lí \"sử dụng hoặc mất đi\" phản ánh một đặc điểm thích nghi quan trọng của cơ thể con người: các mô, cơ quan trong cơ thể có xu hướng điều chỉnh mức độ phát triển, duy trì của mình dựa trên mức độ thực tế mà chúng được sử dụng, hoạt động; nếu một bộ phận thường xuyên được sử dụng, chịu tác động, kích thích đầy đủ, cơ thể sẽ có xu hướng đầu tư nguồn lực (dinh dưỡng, quá trình tái tạo tế bào) để duy trì và thậm chí tăng cường sức mạnh, chức năng của bộ phận đó, vì cơ thể \"nhận diện\" được rằng bộ phận này đang thực sự cần thiết, hữu ích; ngược lại, nếu một bộ phận ít được sử dụng, ít chịu tác động, kích thích cần thiết trong một thời gian dài, cơ thể có xu hướng dần giảm bớt việc đầu tư nguồn lực duy trì cho bộ phận đó (như một cơ chế tiết kiệm năng lượng, nguồn lực của cơ thể cho những bộ phận, chức năng thực sự đang được sử dụng nhiều hơn), dẫn đến hiện tượng suy yếu dần theo thời gian; áp dụng nguyên lí này vào tình trạng thiếu vận động kéo dài: khi một người ngồi học, làm việc liên tục trong nhiều giờ mà không vận động, xương của người đó ít chịu tác động của các lực cơ học cần thiết (từ trọng lượng cơ thể khi di chuyển, từ lực co kéo của cơ khi vận động), theo thời gian, tình trạng thiếu kích thích này có thể dẫn đến giảm dần mật độ xương, làm tăng nguy cơ mắc bệnh loãng xương sớm hơn so với người vận động thường xuyên; tương tự, các cơ bắp ít được sử dụng, ít phải co giãn, chịu lực trong thời gian dài cũng có xu hướng dần yếu đi, giảm khối lượng, sức mạnh theo thời gian, hiện tượng này được gọi là teo cơ; những hậu quả tiêu cực này đối với cả hệ xương lẫn hệ cơ minh chứng rõ nét cho nguyên lí \"sử dụng hoặc mất đi\" của cơ thể, đồng thời nhấn mạnh tầm quan trọng của việc duy trì vận động thể chất thường xuyên, ngay cả đối với những người có công việc, học tập đòi hỏi phải ngồi lâu."
+    "explanation": "Bước 1: Hiểu nguyên lí thích nghi \"sử dụng hoặc mất đi\" của các mô cơ thể.\nBước 2: Bộ phận thường xuyên chịu lực sẽ được cơ thể duy trì và tăng cường; khi ít vận động kéo dài, xương thiếu kích thích cơ học nên giảm mật độ (nguy cơ loãng xương sớm), cơ ít co giãn nên teo và giảm sức mạnh.\nBước 3: Kết luận thiếu vận động kéo dài gây suy yếu cả xương lẫn cơ. Loại trừ các ý cho rằng ít vận động không gây hại hoặc làm xương cơ khoẻ hơn."
   },
   {
     "id": "Sci8_W28_Q8",
@@ -6088,7 +6088,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Hiểu biết về cấu tạo, tính chất cơ học của xương và cơ (như tính đàn hồi khác nhau theo độ tuổi, giới hạn chịu lực của các khớp) giúp xây dựng các nguyên tắc phòng ngừa chấn thương phù hợp khi tham gia thể thao (như khởi động kĩ trước khi vận động mạnh để làm nóng cơ, tăng tính đàn hồi, giảm nguy cơ rách cơ hay bong gân), đồng thời giúp thiết kế các chương trình tập luyện thể chất phù hợp với đặc điểm phát triển của từng độ tuổi (như tránh các bài tập chịu lực quá nặng cho trẻ em, thanh thiếu niên khi hệ xương chưa phát triển hoàn thiện), từ đó tối ưu hoá lợi ích và giảm thiểu rủi ro của hoạt động thể chất",
     "hint": "Hiểu biết về cấu tạo, tính chất cơ học của xương và cơ giúp xây dựng nguyên tắc phòng ngừa chấn thương phù hợp (như khởi động kĩ trước vận động mạnh) và thiết kế chương trình tập luyện phù hợp với đặc điểm phát triển của từng độ tuổi.",
-    "explanation": "Hiểu biết khoa học về cấu tạo, chức năng, và tính chất cơ học của hệ vận động (bao gồm cả xương và cơ) mang lại giá trị thực tiễn quan trọng trong hai lĩnh vực liên quan chặt chẽ: phòng ngừa chấn thương thể thao và thiết kế chương trình tập luyện phù hợp; trong việc phòng ngừa chấn thương thể thao, hiểu biết về tính chất cơ học của cơ bắp (như cơ cần được làm nóng, tăng tính đàn hồi trước khi thực hiện các động tác mạnh, đột ngột để giảm nguy cơ bị rách, căng cơ quá mức) đã dẫn đến việc xây dựng nguyên tắc khởi động kĩ lưỡng trước khi tham gia bất kì hoạt động thể thao cường độ cao nào, một thực hành phổ biến, được khuyến khích rộng rãi trong huấn luyện thể thao chuyên nghiệp lẫn tập luyện thể chất thông thường; tương tự, hiểu biết về giới hạn chịu lực, cấu trúc của các khớp xương giúp xây dựng các kĩ thuật vận động, tập luyện đúng cách (như kĩ thuật nâng vật nặng đúng cách để tránh gây tổn thương cột sống, khớp gối); trong việc thiết kế chương trình tập luyện phù hợp cho từng độ tuổi, hiểu biết về sự khác biệt trong đặc điểm phát triển của hệ xương, cơ theo từng giai đoạn tuổi tác (như xương của trẻ em, thanh thiếu niên còn đang trong giai đoạn phát triển, chưa hoàn thiện hoàn toàn về cấu trúc, độ chắc chắn) giúp các huấn luyện viên, chuyên gia thể chất thiết kế những chương trình tập luyện phù hợp, tránh áp dụng những bài tập chịu lực quá nặng, không phù hợp với khả năng chịu đựng thực tế của hệ xương, cơ ở từng độ tuổi cụ thể, từ đó vừa đảm bảo lợi ích phát triển thể chất mong muốn, vừa giảm thiểu tối đa nguy cơ gây ra những tổn thương, chấn thương không đáng có cho người tập luyện."
+    "explanation": "Bước 1: Liên hệ đặc tính cơ học của xương, cơ, khớp (độ đàn hồi theo tuổi, giới hạn chịu lực) với an toàn thể thao.\nBước 2: Hiểu rõ cơ chế này giúp khởi động kĩ để làm nóng và tăng độ đàn hồi cho cơ (giảm rách cơ, bong gân), đồng thời chọn cường độ tập phù hợp từng lứa tuổi (tránh tải quá nặng khi xương trẻ chưa hoàn thiện).\nBước 3: Kết luận kiến thức hệ vận động giúp tối ưu lợi ích tập luyện và phòng chấn thương. Loại trừ các ý nói mọi lứa tuổi tập giống nhau hay chấn thương hoàn toàn ngẫu nhiên."
   },
   {
     "id": "Sci8_W28_Q9",
@@ -6101,15 +6101,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Nơi tiếp giáp giữa hai đầu xương, cho phép cơ thể thực hiện các cử động linh hoạt, được gọi là",
     "options": [
-      "khớp xương",
       "tuỷ xương",
       "màng xương",
-      "sụn tăng trưởng"
+      "sụn tăng trưởng",
+      "khớp xương"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "khớp xương",
     "hint": "Khớp xương là nơi tiếp giáp giữa hai đầu xương, cho phép thực hiện các cử động linh hoạt.",
-    "explanation": "Khớp xương là nơi tiếp giáp giữa hai đầu xương (hoặc nhiều xương), có cấu tạo đặc biệt (như sụn khớp, dịch khớp) cho phép các xương có thể cử động linh hoạt tương đối với nhau, tạo ra các chuyển động đa dạng của cơ thể."
+    "explanation": "Bước 1: Xác định khái niệm cấu trúc nối giữa hai đầu xương cho phép cử động.\nBước 2: Khớp xương có sụn khớp trơn và dịch khớp giúp giảm ma sát, cho phép các xương chuyển động linh hoạt tương đối với nhau.\nBước 3: Chọn khớp xương. Loại trừ: tuỷ xương nằm trong khoang xương (tạo máu), màng xương giúp xương to ra về bề ngang, sụn tăng trưởng giúp xương dài ra."
   },
   {
     "id": "Sci8_W28_Q10",
@@ -6122,15 +6122,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao trẻ em, thanh thiếu niên cần được cung cấp đầy đủ calcium và vitamin D trong chế độ ăn để hỗ trợ sự phát triển khoẻ mạnh của hệ xương?",
     "options": [
-      "Vì calcium là thành phần khoáng chất chính cấu tạo nên độ cứng, độ chắc của xương, trong khi vitamin D đóng vai trò quan trọng giúp cơ thể hấp thụ calcium từ thức ăn hiệu quả hơn tại ruột non; thiếu một trong hai chất này (đặc biệt trong giai đoạn xương đang phát triển mạnh ở trẻ em, thanh thiếu niên) có thể khiến xương không phát triển đủ chắc khoẻ, tăng nguy cơ mắc các bệnh về xương như còi xương, hoặc ảnh hưởng đến mật độ xương tối đa mà cơ thể có thể đạt được sau này",
-      "Vì calcium và vitamin D không có bất kì vai trò nào liên quan đến sự phát triển của hệ xương",
       "Vì chỉ cần cung cấp calcium là đã đủ, vitamin D hoàn toàn không cần thiết cho sự phát triển của xương",
-      "Vì việc thiếu calcium và vitamin D chỉ ảnh hưởng đến người già, không có bất kì ảnh hưởng nào đến trẻ em, thanh thiếu niên"
+      "Vì việc thiếu calcium và vitamin D chỉ ảnh hưởng đến người già, không có bất kì ảnh hưởng nào đến trẻ em, thanh thiếu niên",
+      "Vì calcium là thành phần khoáng chất chính cấu tạo nên độ cứng, độ chắc của xương, trong khi vitamin D đóng vai trò quan trọng giúp cơ thể hấp thụ calcium từ thức ăn hiệu quả hơn tại ruột non; thiếu một trong hai chất này (đặc biệt trong giai đoạn xương đang phát triển mạnh ở trẻ em, thanh thiếu niên) có thể khiến xương không phát triển đủ chắc khoẻ, tăng nguy cơ mắc các bệnh về xương như còi xương, hoặc ảnh hưởng đến mật độ xương tối đa mà cơ thể có thể đạt được sau này",
+      "Vì calcium và vitamin D không có bất kì vai trò nào liên quan đến sự phát triển của hệ xương"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì calcium là thành phần khoáng chất chính cấu tạo nên độ cứng, độ chắc của xương, trong khi vitamin D đóng vai trò quan trọng giúp cơ thể hấp thụ calcium từ thức ăn hiệu quả hơn tại ruột non; thiếu một trong hai chất này (đặc biệt trong giai đoạn xương đang phát triển mạnh ở trẻ em, thanh thiếu niên) có thể khiến xương không phát triển đủ chắc khoẻ, tăng nguy cơ mắc các bệnh về xương như còi xương, hoặc ảnh hưởng đến mật độ xương tối đa mà cơ thể có thể đạt được sau này",
     "hint": "Calcium là thành phần khoáng chất chính cấu tạo nên độ cứng của xương, vitamin D giúp cơ thể hấp thụ calcium hiệu quả hơn; thiếu một trong hai chất trong giai đoạn xương đang phát triển có thể khiến xương không đủ chắc khoẻ.",
-    "explanation": "Calcium đóng vai trò là thành phần khoáng chất chính, quan trọng nhất cấu tạo nên độ cứng, độ chắc chắn của mô xương; trong khi đó, vitamin D đóng vai trò hỗ trợ quan trọng không kém, giúp cơ thể có khả năng hấp thụ hiệu quả lượng calcium có trong thức ăn tại ruột non, đưa calcium này vào máu để cung cấp cho quá trình xây dựng, củng cố xương; nếu thiếu calcium, cơ thể (đặc biệt ở trẻ em, thanh thiếu niên đang trong giai đoạn xương phát triển mạnh mẽ) sẽ không có đủ nguyên liệu khoáng chất cần thiết để xây dựng nên một hệ xương chắc khoẻ, đủ tiêu chuẩn; nếu thiếu vitamin D, dù chế độ ăn có cung cấp đủ calcium, cơ thể cũng không thể hấp thụ hiệu quả lượng calcium đó, dẫn đến tình trạng thiếu calcium thực tế dù đã ăn đủ; sự thiếu hụt kéo dài của một trong hai hoặc cả hai chất này trong giai đoạn xương đang phát triển mạnh có thể dẫn đến các bệnh lí về xương như còi xương ở trẻ nhỏ, hoặc ảnh hưởng tiêu cực đến mật độ xương tối đa (đỉnh khối lượng xương) mà một người có thể đạt được, điều này có thể làm tăng nguy cơ mắc bệnh loãng xương sớm hơn khi về già."
+    "explanation": "Bước 1: Xác định vai trò riêng và mối liên kết giữa calcium và vitamin D đối với mô xương.\nBước 2: Calcium là khoáng chất chính tạo độ cứng cho xương; vitamin D giúp ruột non hấp thụ hiệu quả calcium vào máu. Thiếu một trong hai chất trong tuổi phát triển dễ gây còi xương và giảm mật độ xương đỉnh về sau.\nBước 3: Kết luận cần bổ sung đầy đủ cả calcium lẫn vitamin D. Loại trừ: chỉ bổ sung calcium mà thiếu vitamin D vẫn không hấp thụ tối ưu."
   },
   {
     "id": "Sci8_W29_Q1",
@@ -6143,15 +6143,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Hệ tiêu hoá ở người có chức năng chính là",
     "options": [
-      "biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được",
+      "không có bất kì chức năng thực tế nào đối với cơ thể",
       "chỉ có chức năng vận chuyển oxygen đến các tế bào trong cơ thể",
       "chỉ có chức năng lọc máu và bài tiết chất thải ra khỏi cơ thể",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được",
     "hint": "Hệ tiêu hoá có chức năng chính là biến đổi thức ăn thành các chất dinh dưỡng đơn giản để cơ thể hấp thụ.",
-    "explanation": "Hệ tiêu hoá ở người có chức năng chính là tiếp nhận, biến đổi thức ăn (thông qua các quá trình cơ học và hoá học) thành các chất dinh dưỡng đơn giản hơn, mà cơ thể có thể hấp thụ được qua thành ruột để nuôi dưỡng các tế bào."
+    "explanation": "Bước 1: Xác định nhiệm vụ tổng quát của hệ tiêu hoá trong cơ thể.\nBước 2: Hệ tiêu hoá biến đổi cơ học và hoá học thức ăn phức tạp thành các chất dinh dưỡng đơn giản để hấp thụ qua thành ruột non vào máu nuôi tế bào.\nBước 3: Kết luận chức năng chính là biến đổi và giúp hấp thụ chất dinh dưỡng. Loại trừ: vận chuyển O₂ (tuần hoàn) và lọc máu tạo nước tiểu (bài tiết)."
   },
   {
     "id": "Sci8_W29_Q2",
@@ -6164,15 +6164,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Quá trình tiêu hoá bắt đầu ở",
     "options": [
-      "khoang miệng, nơi thức ăn được nghiền nhỏ về mặt cơ học và bắt đầu biến đổi hoá học nhờ enzyme trong nước bọt",
       "chỉ bắt đầu ở dạ dày mà không có bất kì quá trình nào xảy ra ở khoang miệng",
+      "khoang miệng, nơi thức ăn được nghiền nhỏ về mặt cơ học và bắt đầu biến đổi hoá học nhờ enzyme trong nước bọt",
       "chỉ bắt đầu ở ruột non mà không có bất kì quá trình nào xảy ra trước đó",
       "không có điểm bắt đầu cụ thể nào trong hệ tiêu hoá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "khoang miệng, nơi thức ăn được nghiền nhỏ về mặt cơ học và bắt đầu biến đổi hoá học nhờ enzyme trong nước bọt",
     "hint": "Quá trình tiêu hoá bắt đầu ngay từ khoang miệng, nơi thức ăn được nghiền nhỏ và bắt đầu biến đổi hoá học.",
-    "explanation": "Quá trình tiêu hoá bắt đầu ngay từ khoang miệng, nơi răng nghiền nhỏ thức ăn về mặt cơ học, đồng thời enzyme amylase có trong nước bọt bắt đầu quá trình biến đổi hoá học đối với tinh bột có trong thức ăn."
+    "explanation": "Bước 1: Lần theo hành trình thức ăn từ điểm đầu của ống tiêu hoá.\nBước 2: Ngay tại khoang miệng, răng nghiền nhỏ thức ăn (tiêu hoá cơ học) và enzyme amylase trong nước bọt bắt đầu phân giải tinh bột (tiêu hoá hoá học).\nBước 3: Kết luận tiêu hoá bắt đầu từ khoang miệng. Loại trừ: dạ dày và ruột non là các giai đoạn tiếp theo, không phải nơi khởi đầu."
   },
   {
     "id": "Sci8_W29_Q3",
@@ -6185,15 +6185,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Dạ dày có chức năng chính là",
     "options": [
-      "nghiền trộn thức ăn và tiêu hoá protein nhờ enzyme pepsin và acid hydrochloric",
-      "chỉ có chức năng hấp thụ hoàn toàn chất dinh dưỡng mà không tiêu hoá gì thêm",
       "chỉ có chức năng lưu trữ thức ăn mà không có bất kì quá trình tiêu hoá nào",
-      "không có bất kì chức năng tiêu hoá nào liên quan đến thức ăn"
+      "không có bất kì chức năng tiêu hoá nào liên quan đến thức ăn",
+      "chỉ có chức năng hấp thụ hoàn toàn chất dinh dưỡng mà không tiêu hoá gì thêm",
+      "nghiền trộn thức ăn và tiêu hoá protein nhờ enzyme pepsin và acid hydrochloric"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "nghiền trộn thức ăn và tiêu hoá protein nhờ enzyme pepsin và acid hydrochloric",
     "hint": "Dạ dày có chức năng nghiền trộn thức ăn và tiêu hoá protein nhờ enzyme pepsin và acid hydrochloric.",
-    "explanation": "Dạ dày có chức năng nghiền trộn cơ học thức ăn tiếp tục, đồng thời tiết ra dịch vị chứa enzyme pepsin (giúp phân giải protein) và acid hydrochloric (tạo môi trường acid cần thiết cho pepsin hoạt động, đồng thời tiêu diệt phần lớn vi khuẩn có hại trong thức ăn)."
+    "explanation": "Bước 1: Nhớ lại hai hoạt động chính của dạ dày: cơ học và hoá học.\nBước 2: Dạ dày co bóp nghiền trộn thức ăn với dịch vị chứa acid hydrochloric (HCl tạo môi trường acid, diệt khuẩn) và enzyme pepsin (bắt đầu phân giải protein).\nBước 3: Kết luận dạ dày nghiền trộn và tiêu hoá protein nhờ pepsin và HCl. Loại trừ: hấp thụ phần lớn chất dinh dưỡng diễn ra ở ruột non."
   },
   {
     "id": "Sci8_W29_Q4",
@@ -6206,15 +6206,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Ruột non là nơi chủ yếu diễn ra",
     "options": [
-      "quá trình tiêu hoá hoàn tất và hấp thụ phần lớn chất dinh dưỡng vào máu",
+      "không có bất kì chức năng tiêu hoá hay hấp thụ nào",
       "chỉ có chức năng đào thải chất thải mà không có bất kì quá trình hấp thụ nào",
-      "chỉ có chức năng dự trữ nước mà không liên quan đến tiêu hoá hay hấp thụ",
-      "không có bất kì chức năng tiêu hoá hay hấp thụ nào"
+      "quá trình tiêu hoá hoàn tất và hấp thụ phần lớn chất dinh dưỡng vào máu",
+      "chỉ có chức năng dự trữ nước mà không liên quan đến tiêu hoá hay hấp thụ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "quá trình tiêu hoá hoàn tất và hấp thụ phần lớn chất dinh dưỡng vào máu",
     "hint": "Ruột non là nơi tiêu hoá hoàn tất và hấp thụ phần lớn chất dinh dưỡng vào máu.",
-    "explanation": "Ruột non là nơi quá trình tiêu hoá thức ăn được hoàn tất (nhờ các enzyme tiêu hoá từ tuyến tuỵ và dịch mật từ gan/túi mật), đồng thời là nơi hấp thụ phần lớn các chất dinh dưỡng đã được tiêu hoá vào máu, nhờ có cấu tạo với nhiều nếp gấp và lông nhung làm tăng đáng kể diện tích bề mặt hấp thụ."
+    "explanation": "Bước 1: Xác định cơ quan hoàn tất tiêu hoá và hấp thụ dinh dưỡng chính.\nBước 2: Ruột non nhận dịch tuỵ, dịch mật để hoàn tất tiêu hoá hoá học, đồng thời có nếp gấp và lông nhung làm tăng rất lớn diện tích bề mặt hấp thụ vào máu.\nBước 3: Kết luận ruột non tiêu hoá hoàn tất và hấp thụ phần lớn chất dinh dưỡng. Loại trừ: thải chất cặn bã và hấp thụ lại nước chủ yếu ở ruột già."
   },
   {
     "id": "Sci8_W29_Q5",
@@ -6227,15 +6227,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao acid hydrochloric có trong dịch vị dạ dày không làm tổn thương chính thành dạ dày, dù đây là một acid mạnh, có khả năng gây tổn thương cho nhiều mô sinh học khác?",
     "options": [
-      "Vì thành dạ dày được bảo vệ bởi một lớp chất nhầy dày, có tính kiềm nhẹ, tiết ra liên tục từ các tế bào niêm mạc dạ dày, lớp chất nhầy này tạo thành một \"hàng rào\" bảo vệ, ngăn cách trực tiếp giữa acid hydrochloric đậm đặc trong dịch vị và các tế bào của thành dạ dày, giúp thành dạ dày không bị tổn thương bởi chính acid mà nó tiết ra",
       "Vì acid hydrochloric trong dạ dày thực chất không có tính acid, hoàn toàn vô hại đối với mọi loại mô sinh học",
       "Vì thành dạ dày được cấu tạo từ một loại vật liệu đặc biệt hoàn toàn không phản ứng với bất kì loại acid nào",
-      "Vì acid hydrochloric chỉ tồn tại trong dạ dày trong một khoảng thời gian rất ngắn, không đủ để gây ra bất kì tổn thương nào"
+      "Vì acid hydrochloric chỉ tồn tại trong dạ dày trong một khoảng thời gian rất ngắn, không đủ để gây ra bất kì tổn thương nào",
+      "Vì thành dạ dày được bảo vệ bởi một lớp chất nhầy dày, có tính kiềm nhẹ, tiết ra liên tục từ các tế bào niêm mạc dạ dày, lớp chất nhầy này tạo thành một \"hàng rào\" bảo vệ, ngăn cách trực tiếp giữa acid hydrochloric đậm đặc trong dịch vị và các tế bào của thành dạ dày, giúp thành dạ dày không bị tổn thương bởi chính acid mà nó tiết ra"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thành dạ dày được bảo vệ bởi một lớp chất nhầy dày, có tính kiềm nhẹ, tiết ra liên tục từ các tế bào niêm mạc dạ dày, lớp chất nhầy này tạo thành một \"hàng rào\" bảo vệ, ngăn cách trực tiếp giữa acid hydrochloric đậm đặc trong dịch vị và các tế bào của thành dạ dày, giúp thành dạ dày không bị tổn thương bởi chính acid mà nó tiết ra",
     "hint": "Lớp chất nhầy dày, có tính kiềm nhẹ được tiết ra liên tục từ niêm mạc dạ dày tạo thành hàng rào bảo vệ, ngăn cách acid hydrochloric đậm đặc với các tế bào của thành dạ dày, giúp bảo vệ dạ dày khỏi bị chính acid của nó gây tổn thương.",
-    "explanation": "Thành dạ dày được trang bị một cơ chế bảo vệ tự nhiên hiệu quả để chống lại tác động ăn mòn của chính acid hydrochloric mà nó tiết ra: các tế bào niêm mạc lót bên trong thành dạ dày liên tục tiết ra một lớp chất nhầy dày, có tính kiềm nhẹ, bao phủ toàn bộ bề mặt bên trong của dạ dày; lớp chất nhầy này đóng vai trò như một \"hàng rào\" bảo vệ vật lí và hoá học quan trọng, tạo ra một khoảng cách, ngăn cách trực tiếp giữa dịch vị chứa acid hydrochloric đậm đặc (cùng enzyme pepsin có khả năng phân giải protein) với các tế bào sống của chính thành dạ dày (vốn cũng được cấu tạo chủ yếu từ protein); nhờ có lớp chất nhầy bảo vệ liên tục này, acid hydrochloric và các enzyme tiêu hoá mạnh trong dịch vị có thể tiêu hoá hiệu quả thức ăn đi vào dạ dày, mà không gây tổn thương đáng kể cho chính các tế bào của thành dạ dày (nơi tạo ra những chất này); khi cơ chế bảo vệ tự nhiên này bị suy yếu hoặc mất cân bằng (ví dụ do stress kéo dài, sử dụng một số loại thuốc, hay nhiễm vi khuẩn Helicobacter pylori), nguy cơ acid dạ dày gây tổn thương trực tiếp cho thành dạ dày sẽ tăng lên, có thể dẫn đến các bệnh lí như viêm loét dạ dày."
+    "explanation": "Bước 1: Nhận diện mâu thuẫn: HCl là acid mạnh nhưng bình thường không ăn mòn thành dạ dày.\nBước 2: Tế bào niêm mạc dạ dày liên tục tiết lớp chất nhầy dày có tính kiềm nhẹ, tạo hàng rào vật lí và hoá học ngăn cách HCl và pepsin tiếp xúc trực tiếp với tế bào thành dạ dày.\nBước 3: Kết luận chính lớp chất nhầy bảo vệ giúp dạ dày an toàn. Loại trừ: HCl trong dạ dày thực sự có tính acid mạnh, không hề vô hại."
   },
   {
     "id": "Sci8_W29_Q6",
@@ -6248,15 +6248,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc nhai kĩ thức ăn trước khi nuốt (thay vì nuốt vội, nhai qua loa) lại có lợi cho quá trình tiêu hoá tiếp theo ở dạ dày và ruột non?",
     "options": [
-      "Vì việc nhai kĩ giúp nghiền nhỏ thức ăn thành các mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc của thức ăn với các enzyme tiêu hoá (cả enzyme trong nước bọt lẫn các enzyme tiêu hoá tiếp theo ở dạ dày, ruột non), diện tích tiếp xúc lớn hơn giúp các enzyme có thể tác động, phân giải thức ăn hiệu quả hơn, nhanh hơn, giúp quá trình tiêu hoá tổng thể diễn ra thuận lợi, hiệu quả hơn, giảm gánh nặng cho các cơ quan tiêu hoá phía sau",
-      "Vì việc nhai kĩ hay nhai qua loa hoàn toàn không có bất kì ảnh hưởng nào đến quá trình tiêu hoá tiếp theo",
       "Vì nhai kĩ thức ăn sẽ làm giảm đáng kể lượng chất dinh dưỡng có trong thức ăn trước khi nuốt",
-      "Vì nhai qua loa, không kĩ luôn luôn giúp quá trình tiêu hoá ở dạ dày, ruột non diễn ra nhanh hơn nhiều"
+      "Vì việc nhai kĩ giúp nghiền nhỏ thức ăn thành các mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc của thức ăn với các enzyme tiêu hoá (cả enzyme trong nước bọt lẫn các enzyme tiêu hoá tiếp theo ở dạ dày, ruột non), diện tích tiếp xúc lớn hơn giúp các enzyme có thể tác động, phân giải thức ăn hiệu quả hơn, nhanh hơn, giúp quá trình tiêu hoá tổng thể diễn ra thuận lợi, hiệu quả hơn, giảm gánh nặng cho các cơ quan tiêu hoá phía sau",
+      "Vì nhai qua loa, không kĩ luôn luôn giúp quá trình tiêu hoá ở dạ dày, ruột non diễn ra nhanh hơn nhiều",
+      "Vì việc nhai kĩ hay nhai qua loa hoàn toàn không có bất kì ảnh hưởng nào đến quá trình tiêu hoá tiếp theo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì việc nhai kĩ giúp nghiền nhỏ thức ăn thành các mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc của thức ăn với các enzyme tiêu hoá (cả enzyme trong nước bọt lẫn các enzyme tiêu hoá tiếp theo ở dạ dày, ruột non), diện tích tiếp xúc lớn hơn giúp các enzyme có thể tác động, phân giải thức ăn hiệu quả hơn, nhanh hơn, giúp quá trình tiêu hoá tổng thể diễn ra thuận lợi, hiệu quả hơn, giảm gánh nặng cho các cơ quan tiêu hoá phía sau",
     "hint": "Nhai kĩ giúp nghiền nhỏ thức ăn thành mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc với enzyme tiêu hoá, giúp enzyme phân giải thức ăn hiệu quả hơn, nhanh hơn ở các giai đoạn tiêu hoá tiếp theo.",
-    "explanation": "Việc nhai kĩ thức ăn trước khi nuốt mang lại lợi ích quan trọng cho toàn bộ quá trình tiêu hoá tiếp theo, dựa trên nguyên lí liên quan giữa diện tích bề mặt tiếp xúc và tốc độ, hiệu quả của các phản ứng hoá học (bao gồm cả các phản ứng do enzyme xúc tác trong quá trình tiêu hoá); khi thức ăn được nhai kĩ, nghiền nhỏ thành nhiều mảnh vụn nhỏ hơn (thay vì nuốt xuống ở dạng những mảnh lớn), tổng diện tích bề mặt tiếp xúc của khối lượng thức ăn đó với môi trường xung quanh tăng lên đáng kể; diện tích bề mặt tiếp xúc lớn hơn này tạo điều kiện thuận lợi hơn nhiều cho các enzyme tiêu hoá (bắt đầu từ enzyme amylase trong nước bọt tại khoang miệng, và tiếp tục với các enzyme khác ở dạ dày, ruột non) có thể tiếp cận, tác động lên nhiều điểm hơn trên bề mặt các mảnh thức ăn nhỏ, giúp quá trình phân giải hoá học các thành phần dinh dưỡng trong thức ăn diễn ra nhanh hơn, hiệu quả hơn, triệt để hơn; nếu thức ăn không được nhai kĩ, chỉ nuốt xuống ở dạng những mảnh còn khá lớn, diện tích tiếp xúc hạn chế sẽ khiến các enzyme tiêu hoá gặp khó khăn hơn trong việc tiếp cận, phân giải hiệu quả toàn bộ khối thức ăn đó, có thể làm chậm quá trình tiêu hoá, tăng gánh nặng cho các cơ quan tiêu hoá phía sau (dạ dày phải co bóp, nghiền trộn nhiều hơn để bù đắp), thậm chí có thể dẫn đến tình trạng một phần thức ăn không được tiêu hoá hoàn toàn, gây khó chịu, đầy hơi."
+    "explanation": "Bước 1: Liên hệ kích thước mảnh thức ăn với tốc độ phản ứng xúc tác của enzyme.\nBước 2: Nhai kĩ chia nhỏ thức ăn làm tăng tổng diện tích bề mặt tiếp xúc với amylase trong nước bọt cũng như các enzyme ở dạ dày và ruột non, giúp phân giải nhanh hơn và giảm gánh nặng co bóp cho dạ dày.\nBước 3: Kết luận nhai kĩ tăng hiệu quả tiêu hoá hoá học. Loại trừ: nhai kĩ không làm mất chất dinh dưỡng và tốt hơn hẳn nhai qua loa."
   },
   {
     "id": "Sci8_W29_Q7",
@@ -6277,7 +6277,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Quá trình biến đổi một loại thức ăn phức tạp, đa dạng thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được đòi hỏi nhiều bước biến đổi hoá học khác nhau, mỗi bước cần một loại enzyme đặc thù, hoạt động hiệu quả nhất trong một điều kiện môi trường cụ thể (như độ pH khác nhau); việc phân chia quá trình tiêu hoá phức tạp này thành nhiều giai đoạn, mỗi giai đoạn diễn ra ở một cơ quan chuyên biệt với điều kiện môi trường, loại enzyme phù hợp riêng (như môi trường acid mạnh ở dạ dày cho enzyme pepsin, môi trường kiềm nhẹ ở ruột non cho các enzyme khác từ tuỵ), giúp mỗi giai đoạn tiêu hoá diễn ra hiệu quả tối ưu, thay vì cố gắng thực hiện tất cả trong cùng một điều kiện môi trường duy nhất (điều gần như không thể tối ưu cho tất cả các loại enzyme khác nhau cùng lúc)",
     "hint": "Quá trình tiêu hoá đòi hỏi nhiều bước biến đổi hoá học khác nhau, mỗi bước cần enzyme đặc thù hoạt động tối ưu trong điều kiện môi trường riêng biệt; phân chia thành nhiều giai đoạn ở các cơ quan chuyên biệt giúp mỗi giai đoạn đạt hiệu quả tối ưu.",
-    "explanation": "Sự phối hợp hoạt động của nhiều cơ quan khác nhau trong hệ tiêu hoá, theo một trình tự nhất định, phản ánh một chiến lược sinh học thông minh nhằm tối ưu hoá hiệu quả của toàn bộ quá trình tiêu hoá phức tạp: thức ăn mà con người ăn vào thường có thành phần dinh dưỡng đa dạng, phức tạp (bao gồm tinh bột, protein, chất béo, và nhiều thành phần khác), mỗi loại chất dinh dưỡng này đòi hỏi một loại enzyme tiêu hoá đặc thù, chuyên biệt để có thể phân giải chúng thành các đơn vị đơn giản hơn mà cơ thể hấp thụ được (như enzyme amylase phân giải tinh bột, enzyme pepsin hay trypsin phân giải protein, enzyme lipase phân giải chất béo); mỗi loại enzyme này thường hoạt động hiệu quả nhất trong một điều kiện môi trường cụ thể, đặc trưng riêng (đặc biệt là độ pH của môi trường xung quanh) - ví dụ enzyme pepsin ở dạ dày hoạt động tối ưu trong môi trường acid mạnh (do acid hydrochloric tạo ra), trong khi nhiều enzyme tiêu hoá khác từ tuyến tuỵ hoạt động hiệu quả hơn nhiều trong môi trường kiềm nhẹ (nhờ dịch mật, dịch tuỵ có tính kiềm trung hoà bớt acid từ dạ dày khi thức ăn di chuyển đến ruột non); nếu cố gắng thực hiện toàn bộ quá trình tiêu hoá phức tạp này trong cùng một cơ quan, cùng một điều kiện môi trường duy nhất, sẽ gần như không thể tạo ra điều kiện tối ưu đồng thời cho tất cả các loại enzyme khác nhau, vốn có yêu cầu về điều kiện hoạt động (đặc biệt là độ pH) hoàn toàn khác nhau, thậm chí đối lập nhau; chính vì lí do này, quá trình tiến hoá sinh học đã hình thành nên một hệ tiêu hoá với nhiều cơ quan chuyên biệt khác nhau, mỗi cơ quan đảm nhiệm một giai đoạn tiêu hoá cụ thể, tạo ra điều kiện môi trường phù hợp riêng cho từng nhóm enzyme tương ứng hoạt động ở giai đoạn đó, đảm bảo hiệu quả tối ưu cho từng bước biến đổi hoá học riêng lẻ, góp phần vào hiệu quả tổng thể của toàn bộ quá trình tiêu hoá phức tạp."
+    "explanation": "Bước 1: Xét điều kiện hoạt động đặc thù (nhất là độ pH) của từng loại enzyme tiêu hoá.\nBước 2: Ví dụ pepsin ở dạ dày cần môi trường acid mạnh, trong khi các enzyme tuỵ ở ruột non hoạt động tốt trong môi trường kiềm nhẹ. Tách thành các cơ quan chuyên biệt giúp mỗi enzyme đạt hiệu quả tối ưu.\nBước 3: Kết luận sự phân công theo trình tự giúp tối ưu hoá nhiều bước biến đổi hoá học khác nhau. Loại trừ: một môi trường duy nhất không thể tối ưu cho mọi enzyme."
   },
   {
     "id": "Sci8_W29_Q8",
@@ -6298,7 +6298,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Việc duy trì chế độ ăn uống cân bằng, hợp lí giúp giảm gánh nặng làm việc quá mức cho các cơ quan tiêu hoá (như không phải tiết ra quá nhiều dịch vị, dịch mật để xử lí lượng lớn chất béo, hay không phải chịu kích ứng từ thức ăn quá cay nóng), đồng thời chất xơ đầy đủ giúp hỗ trợ chức năng của hệ vi sinh vật có lợi trong ruột và thúc đẩy nhu động ruột hoạt động hiệu quả, tất cả những yếu tố này góp phần bảo vệ niêm mạc của các cơ quan tiêu hoá khỏi bị tổn thương, viêm nhiễm, giảm nguy cơ mắc các bệnh lí tiêu hoá mạn tính về lâu dài",
     "hint": "Chế độ ăn cân bằng giúp giảm gánh nặng cho các cơ quan tiêu hoá (không phải xử lí quá nhiều chất béo, không bị kích ứng bởi cay nóng), chất xơ hỗ trợ vi sinh vật có lợi và nhu động ruột, bảo vệ niêm mạc tiêu hoá khỏi tổn thương, viêm nhiễm về lâu dài.",
-    "explanation": "Việc duy trì một chế độ ăn uống cân bằng, hợp lí mang lại nhiều lợi ích quan trọng, có tác động tích luỹ lâu dài đến sức khoẻ của toàn bộ hệ tiêu hoá: thứ nhất, việc tránh ăn quá nhiều thức ăn chứa lượng dầu mỡ lớn giúp giảm gánh nặng làm việc quá mức cho các cơ quan tiêu hoá liên quan đến chuyển hoá chất béo, đặc biệt là gan (phải tiết nhiều dịch mật hơn để nhũ hoá lượng lớn chất béo) và tuỵ (phải tiết nhiều enzyme lipase hơn); nếu tình trạng này kéo dài, các cơ quan này có thể bị quá tải, tăng nguy cơ mắc các bệnh lí liên quan (như gan nhiễm mỡ, viêm tuỵ); thứ hai, việc hạn chế thức ăn quá cay, nóng giúp tránh gây kích ứng trực tiếp, quá mức lên niêm mạc nhạy cảm của các cơ quan tiêu hoá (như thực quản, dạ dày), giảm nguy cơ gây viêm, tổn thương niêm mạc theo thời gian nếu tiếp xúc thường xuyên với các tác nhân kích ứng mạnh này; thứ ba, việc đảm bảo cung cấp đầy đủ chất xơ trong chế độ ăn (từ rau, củ, quả, ngũ cốc nguyên hạt) mang lại nhiều lợi ích quan trọng: chất xơ là nguồn dinh dưỡng quan trọng nuôi dưỡng hệ vi sinh vật có lợi cư trú trong đường ruột, giúp duy trì sự cân bằng của hệ vi sinh vật đường ruột (một yếu tố ngày càng được chứng minh có vai trò quan trọng đối với sức khoẻ tiêu hoá tổng thể, thậm chí ảnh hưởng đến cả hệ miễn dịch); đồng thời, chất xơ cũng giúp thúc đẩy nhu động ruột hoạt động hiệu quả hơn, hỗ trợ quá trình đào thải chất cặn bã ra khỏi cơ thể đều đặn, giảm nguy cơ táo bón và các vấn đề liên quan; tổng hợp tất cả những lợi ích này, việc duy trì một chế độ ăn uống cân bằng, hợp lí trong thời gian dài đóng vai trò quan trọng trong việc bảo vệ, duy trì sức khoẻ ổn định của toàn bộ hệ tiêu hoá, giảm thiểu đáng kể nguy cơ mắc phải các bệnh lí tiêu hoá mạn tính có thể phát triển theo thời gian nếu duy trì thói quen ăn uống không lành mạnh."
+    "explanation": "Bước 1: Xét ảnh hưởng của chất béo dư thừa, đồ cay nóng và chất xơ lên các cơ quan tiêu hoá.\nBước 2: Hạn chế dầu mỡ giảm tải cho gan và tuỵ; tránh cay nóng giảm kích ứng niêm mạc; đủ chất xơ nuôi lợi khuẩn và kích thích nhu động ruột, phòng táo bón.\nBước 3: Kết luận chế độ ăn cân bằng bảo vệ niêm mạc và giảm bệnh tiêu hoá mạn tính. Loại trừ các ý phủ nhận vai trò của chất xơ hoặc chế độ ăn."
   },
   {
     "id": "Sci8_W29_Q9",
@@ -6311,15 +6311,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Enzyme amylase có trong nước bọt có chức năng chính là",
     "options": [
-      "bắt đầu phân giải tinh bột thành đường đơn giản hơn",
+      "không có bất kì chức năng tiêu hoá nào",
       "phân giải protein thành các amino acid",
       "phân giải chất béo thành acid béo và glycerol",
-      "không có bất kì chức năng tiêu hoá nào"
+      "bắt đầu phân giải tinh bột thành đường đơn giản hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bắt đầu phân giải tinh bột thành đường đơn giản hơn",
     "hint": "Enzyme amylase trong nước bọt có chức năng bắt đầu phân giải tinh bột thành đường đơn giản hơn.",
-    "explanation": "Enzyme amylase có trong nước bọt bắt đầu quá trình phân giải hoá học tinh bột (có trong thức ăn như cơm, bánh mì) thành các phân tử đường đơn giản hơn, ngay từ giai đoạn thức ăn còn ở trong khoang miệng."
+    "explanation": "Bước 1: Xác định cơ chất đặc hiệu của enzyme amylase trong nước bọt.\nBước 2: Amylase xúc tác thuỷ phân tinh bột (từ cơm, bánh mì...) thành các phân tử đường đơn giản hơn ngay trong khoang miệng.\nBước 3: Kết luận amylase bắt đầu phân giải tinh bột. Loại trừ: protein do pepsin/trypsin phân giải, chất béo do lipase phân giải."
   },
   {
     "id": "Sci8_W29_Q10",
@@ -6340,7 +6340,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Vì gan sản xuất dịch mật (giúp nhũ hoá chất béo, hỗ trợ tiêu hoá chất béo hiệu quả hơn) và tuyến tuỵ tiết ra nhiều loại enzyme tiêu hoá quan trọng (giúp phân giải tinh bột, protein, chất béo tại ruột non); cả hai cơ quan này đều đổ các chất tiết của mình vào ruột non thông qua các ống dẫn, đóng góp trực tiếp, thiết yếu vào quá trình tiêu hoá hoá học của thức ăn, dù bản thân thức ăn không đi qua gan hay tuyến tuỵ",
     "hint": "Gan sản xuất dịch mật (hỗ trợ tiêu hoá chất béo) và tuyến tuỵ tiết nhiều enzyme tiêu hoá quan trọng, cả hai đổ chất tiết vào ruột non qua các ống dẫn, đóng góp trực tiếp vào tiêu hoá hoá học dù thức ăn không trực tiếp đi qua chúng.",
-    "explanation": "Mặc dù thức ăn không trực tiếp đi qua gan hay tuyến tuỵ trên hành trình từ miệng đến hậu môn, cả hai cơ quan này đóng góp những chất tiết thiết yếu, không thể thiếu cho quá trình tiêu hoá hoá học diễn ra tại ruột non, thông qua các ống dẫn chuyên biệt kết nối chúng với ruột non; gan sản xuất dịch mật, một chất lỏng quan trọng có khả năng nhũ hoá (làm phân tán thành các giọt nhỏ) chất béo có trong thức ăn, giúp tăng đáng kể diện tích tiếp xúc của chất béo với enzyme lipase, nhờ đó enzyme này có thể phân giải chất béo hiệu quả hơn nhiều; dịch mật được lưu trữ tạm thời trong túi mật trước khi được tiết vào ruột non khi cần thiết; tuyến tuỵ, bên cạnh chức năng nội tiết quan trọng (tiết insulin điều hoà đường huyết), còn đóng vai trò ngoại tiết quan trọng không kém đối với hệ tiêu hoá, tiết ra dịch tuỵ chứa nhiều loại enzyme tiêu hoá đa dạng (như amylase tuỵ tiếp tục phân giải tinh bột, trypsin phân giải protein, lipase tuỵ phân giải chất béo), các enzyme này được đổ vào ruột non để tiếp tục, hoàn thiện quá trình tiêu hoá hoá học đối với nhiều loại chất dinh dưỡng khác nhau trong thức ăn; chính vì những đóng góp thiết yếu, không thể thay thế này cho quá trình tiêu hoá hoá học tại ruột non, gan và tuyến tuỵ, dù không phải là nơi thức ăn trực tiếp đi qua, vẫn được coi là những cơ quan quan trọng, không thể tách rời của toàn bộ hệ tiêu hoá."
+    "explanation": "Bước 1: Phân biệt ống tiêu hoá (thức ăn đi qua) và tuyến tiêu hoá hỗ trợ (gan, tuỵ).\nBước 2: Gan tiết dịch mật (nhũ hoá chất béo) và tuyến tuỵ tiết nhiều enzyme tiêu hoá tinh bột, protein, chất béo; cả hai đổ dịch qua ống dẫn vào ruột non để thực hiện tiêu hoá hoá học.\nBước 3: Kết luận gan và tuỵ thiết yếu dù thức ăn không trực tiếp đi qua. Loại trừ: gan không chỉ lọc máu và vai trò tiêu hoá không giới hạn ở các cơ quan có thức ăn đi qua."
   },
   {
     "id": "Sci8_W30_Q1",
@@ -6353,15 +6353,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Chức năng chính của hệ tuần hoàn là",
     "options": [
-      "vận chuyển máu (mang oxygen, chất dinh dưỡng, và loại bỏ chất thải) đi khắp cơ thể",
       "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến vận chuyển máu",
       "chỉ có chức năng điều hoà thân nhiệt mà không liên quan đến máu",
+      "vận chuyển máu (mang oxygen, chất dinh dưỡng, và loại bỏ chất thải) đi khắp cơ thể",
       "không có bất kì chức năng thực tế nào đối với cơ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "vận chuyển máu (mang oxygen, chất dinh dưỡng, và loại bỏ chất thải) đi khắp cơ thể",
     "hint": "Hệ tuần hoàn có chức năng chính là vận chuyển máu đi khắp cơ thể, mang oxygen, chất dinh dưỡng đến tế bào và loại bỏ chất thải.",
-    "explanation": "Hệ tuần hoàn có chức năng chính là vận chuyển máu đi khắp cơ thể thông qua hệ thống mạch máu, nhờ hoạt động bơm máu liên tục của tim, mang oxygen và chất dinh dưỡng đến nuôi các tế bào, đồng thời vận chuyển các chất thải (như carbon dioxide) từ tế bào đến các cơ quan bài tiết để loại bỏ ra khỏi cơ thể."
+    "explanation": "Bước 1: Xác định nhiệm vụ cốt lõi của hệ tuần hoàn (tim, mạch máu, máu).\nBước 2: Tim bơm máu liên tục qua hệ mạch để đưa O₂, chất dinh dưỡng đến từng tế bào và mang chất thải (như CO₂) đến cơ quan đào thải.\nBước 3: Kết luận chức năng chính là vận chuyển máu đi khắp cơ thể. Loại trừ: tiêu hoá thức ăn hay chỉ điều hoà thân nhiệt."
   },
   {
     "id": "Sci8_W30_Q2",
@@ -6382,7 +6382,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "bốn ngăn (hai tâm nhĩ, hai tâm thất)",
     "hint": "Tim ở người có cấu tạo gồm bốn ngăn: hai tâm nhĩ (ở trên) và hai tâm thất (ở dưới).",
-    "explanation": "Tim ở người có cấu tạo gồm bốn ngăn: tâm nhĩ trái, tâm nhĩ phải (nằm ở phía trên) và tâm thất trái, tâm thất phải (nằm ở phía dưới), các ngăn này phối hợp co bóp nhịp nhàng để bơm máu đi khắp cơ thể."
+    "explanation": "Bước 1: Nhớ lại cấu trúc giải phẫu của tim người (động vật có vú).\nBước 2: Tim người có 4 ngăn riêng biệt: hai tâm nhĩ ở phía trên (nhận máu) và hai tâm thất ở phía dưới (bơm máu).\nBước 3: Chọn bốn ngăn (hai tâm nhĩ, hai tâm thất). Loại trừ các phương án chỉ có 1, 2 ngăn hoặc khối cơ đặc."
   },
   {
     "id": "Sci8_W30_Q3",
@@ -6395,15 +6395,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Máu bao gồm các thành phần chính là",
     "options": [
-      "huyết tương và các tế bào máu (hồng cầu, bạch cầu, tiểu cầu)",
-      "chỉ có nước mà không có bất kì thành phần nào khác",
       "chỉ có hồng cầu mà không có bất kì thành phần nào khác",
-      "chỉ có các chất dinh dưỡng hoà tan mà không có tế bào nào"
+      "chỉ có các chất dinh dưỡng hoà tan mà không có tế bào nào",
+      "chỉ có nước mà không có bất kì thành phần nào khác",
+      "huyết tương và các tế bào máu (hồng cầu, bạch cầu, tiểu cầu)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "huyết tương và các tế bào máu (hồng cầu, bạch cầu, tiểu cầu)",
     "hint": "Máu bao gồm huyết tương (thành phần dịch lỏng) và các tế bào máu như hồng cầu, bạch cầu, tiểu cầu.",
-    "explanation": "Máu bao gồm hai thành phần chính: huyết tương (phần dịch lỏng, chứa nước, chất dinh dưỡng hoà tan, và nhiều chất khác) và các tế bào máu, bao gồm hồng cầu (vận chuyển oxygen), bạch cầu (bảo vệ cơ thể khỏi tác nhân gây bệnh), và tiểu cầu (tham gia vào quá trình đông máu)."
+    "explanation": "Bước 1: Tách hai phần chính cấu tạo nên máu khi để lắng hoặc li tâm.\nBước 2: Máu gồm huyết tương (phần lỏng chứa nước và chất hoà tan) và các tế bào máu (hồng cầu, bạch cầu, tiểu cầu).\nBước 3: Kết luận máu gồm huyết tương và ba loại tế bào máu trên. Loại trừ các ý nói máu chỉ có nước, chỉ hồng cầu hoặc chỉ chất dinh dưỡng."
   },
   {
     "id": "Sci8_W30_Q4",
@@ -6416,15 +6416,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Hồng cầu có chức năng chính là",
     "options": [
+      "không có bất kì chức năng cụ thể nào trong cơ thể",
       "vận chuyển oxygen từ phổi đến các tế bào trong cơ thể",
       "chỉ có chức năng bảo vệ cơ thể khỏi vi khuẩn, virus gây bệnh",
-      "chỉ có chức năng tham gia vào quá trình đông máu khi bị thương",
-      "không có bất kì chức năng cụ thể nào trong cơ thể"
+      "chỉ có chức năng tham gia vào quá trình đông máu khi bị thương"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vận chuyển oxygen từ phổi đến các tế bào trong cơ thể",
     "hint": "Hồng cầu có chức năng chính là vận chuyển oxygen từ phổi đến các tế bào trong cơ thể, nhờ có chứa hemoglobin.",
-    "explanation": "Hồng cầu có chức năng chính là vận chuyển oxygen từ phổi đến nuôi các tế bào khắp cơ thể, nhờ có chứa protein hemoglobin (có khả năng liên kết với oxygen), đồng thời cũng tham gia vận chuyển một phần khí carbon dioxide từ tế bào trở về phổi để thải ra ngoài."
+    "explanation": "Bước 1: Xét đặc điểm nổi bật của hồng cầu: chứa protein hemoglobin có khả năng gắn O₂.\nBước 2: Nhờ hemoglobin, hồng cầu lấy O₂ ở phổi vận chuyển tới các tế bào khắp cơ thể và mang một phần CO₂ quay về phổi.\nBước 3: Kết luận chức năng chính của hồng cầu là vận chuyển O₂. Loại trừ: chống mầm bệnh là bạch cầu, đông máu là tiểu cầu."
   },
   {
     "id": "Sci8_W30_Q5",
@@ -6437,15 +6437,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao tim cần có cấu tạo với bốn ngăn riêng biệt (thay vì chỉ một ngăn đơn giản), với hệ thống van tim đóng mở một chiều giữa các ngăn?",
     "options": [
-      "Vì cấu tạo bốn ngăn cho phép tim tách biệt hoàn toàn dòng máu giàu oxygen (từ phổi trở về, được bơm đi nuôi cơ thể) với dòng máu nghèo oxygen (từ cơ thể trở về, được bơm đến phổi để trao đổi khí), tránh sự pha trộn không mong muốn giữa hai loại máu này; hệ thống van tim đóng mở một chiều đảm bảo máu chỉ di chuyển theo một hướng nhất định qua các ngăn tim, ngăn ngừa hiện tượng máu chảy ngược trở lại, đảm bảo hiệu quả bơm máu tối ưu của tim",
       "Vì cấu tạo bốn ngăn của tim chỉ mang tính ngẫu nhiên, không có bất kì ý nghĩa chức năng cụ thể nào",
       "Vì van tim không có bất kì chức năng thực tế nào, chỉ là một cấu trúc thừa không cần thiết",
-      "Vì việc tách biệt máu giàu oxygen và nghèo oxygen không có bất kì ý nghĩa nào đối với hiệu quả hoạt động của cơ thể"
+      "Vì việc tách biệt máu giàu oxygen và nghèo oxygen không có bất kì ý nghĩa nào đối với hiệu quả hoạt động của cơ thể",
+      "Vì cấu tạo bốn ngăn cho phép tim tách biệt hoàn toàn dòng máu giàu oxygen (từ phổi trở về, được bơm đi nuôi cơ thể) với dòng máu nghèo oxygen (từ cơ thể trở về, được bơm đến phổi để trao đổi khí), tránh sự pha trộn không mong muốn giữa hai loại máu này; hệ thống van tim đóng mở một chiều đảm bảo máu chỉ di chuyển theo một hướng nhất định qua các ngăn tim, ngăn ngừa hiện tượng máu chảy ngược trở lại, đảm bảo hiệu quả bơm máu tối ưu của tim"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì cấu tạo bốn ngăn cho phép tim tách biệt hoàn toàn dòng máu giàu oxygen (từ phổi trở về, được bơm đi nuôi cơ thể) với dòng máu nghèo oxygen (từ cơ thể trở về, được bơm đến phổi để trao đổi khí), tránh sự pha trộn không mong muốn giữa hai loại máu này; hệ thống van tim đóng mở một chiều đảm bảo máu chỉ di chuyển theo một hướng nhất định qua các ngăn tim, ngăn ngừa hiện tượng máu chảy ngược trở lại, đảm bảo hiệu quả bơm máu tối ưu của tim",
     "hint": "Cấu tạo bốn ngăn cho phép tách biệt hoàn toàn máu giàu oxygen và nghèo oxygen, tránh pha trộn không mong muốn; van tim đóng mở một chiều đảm bảo máu chỉ di chuyển theo một hướng, ngăn máu chảy ngược, đảm bảo hiệu quả bơm máu tối ưu.",
-    "explanation": "Cấu tạo tim với bốn ngăn riêng biệt (hai tâm nhĩ, hai tâm thất) mang ý nghĩa sinh học quan trọng trong việc tối ưu hoá hiệu quả vận chuyển oxygen của hệ tuần hoàn: việc có bốn ngăn riêng biệt (thay vì một khoang chung duy nhất) cho phép tim tách biệt hoàn toàn hai dòng máu có tính chất khác nhau: dòng máu giàu oxygen (vừa được oxygen hoá tại phổi, cần được bơm đi nuôi khắp cơ thể) và dòng máu nghèo oxygen (đã cung cấp oxygen cho các tế bào, cần được bơm đến phổi để nhận thêm oxygen mới); nếu không có sự tách biệt rõ ràng này (như ở tim chỉ có một hoặc hai ngăn ở một số loài động vật kém tiến hoá hơn), hai dòng máu này có nguy cơ bị pha trộn với nhau, làm giảm đáng kể hiệu quả cung cấp oxygen cho cơ thể (vì máu được bơm đi nuôi cơ thể sẽ có nồng độ oxygen thấp hơn mức tối ưu do bị pha loãng bởi máu nghèo oxygen); bên cạnh đó, hệ thống van tim (nằm giữa các ngăn tim, và giữa tim với các mạch máu lớn) đóng vai trò quan trọng không kém, đảm bảo máu chỉ có thể di chuyển theo một chiều nhất định qua tim (từ tâm nhĩ xuống tâm thất, rồi từ tâm thất ra các động mạch lớn), ngăn ngừa hiện tượng máu chảy ngược trở lại ngăn trước đó khi tim co bóp, đây là yếu tố then chốt đảm bảo mỗi lần tim co bóp đều tạo ra một lực đẩy hiệu quả, đưa máu đi đúng hướng, tối đa hoá hiệu suất bơm máu của tim."
+    "explanation": "Bước 1: So sánh tim 4 ngăn có van với tim ít ngăn không tách biệt dòng máu.\nBước 2: Bốn ngăn giúp tách riêng hoàn toàn máu giàu O₂ (đi nuôi cơ thể) và máu nghèo O₂ (đến phổi), không bị pha trộn; van tim một chiều ngăn máu chảy ngược khi tim co bóp.\nBước 3: Kết luận cấu tạo này tối ưu hoá hiệu suất bơm máu và cung cấp O₂. Loại trừ các ý nói van tim thừa hay cấu tạo 4 ngăn ngẫu nhiên."
   },
   {
     "id": "Sci8_W30_Q6",
@@ -6458,15 +6458,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc duy trì lối sống lành mạnh (tập thể dục đều đặn, hạn chế thức ăn nhiều chất béo bão hoà, không hút thuốc lá) lại có ý nghĩa quan trọng trong việc phòng ngừa các bệnh về tim mạch (như xơ vữa động mạch, cao huyết áp)?",
     "options": [
-      "Vì các yếu tố lối sống không lành mạnh (ít vận động, ăn nhiều chất béo bão hoà, hút thuốc lá) đều có xu hướng làm tăng nguy cơ tích tụ mảng bám (chứa cholesterol) trên thành động mạch (gây xơ vữa động mạch), làm hẹp lòng mạch, cản trở lưu thông máu, đồng thời làm tăng áp lực lên hệ tim mạch; ngược lại, lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch máu khoẻ mạnh, đàn hồi tốt, giảm đáng kể nguy cơ mắc các bệnh lí tim mạch nghiêm trọng về lâu dài",
-      "Vì lối sống lành mạnh hay không lành mạnh hoàn toàn không có bất kì ảnh hưởng nào đến nguy cơ mắc bệnh tim mạch",
       "Vì việc hút thuốc lá và ăn nhiều chất béo bão hoà luôn luôn giúp bảo vệ hệ tim mạch tốt hơn nhiều so với lối sống lành mạnh",
-      "Vì bệnh tim mạch chỉ xảy ra hoàn toàn ngẫu nhiên, không liên quan gì đến lối sống hay chế độ ăn uống của một người"
+      "Vì bệnh tim mạch chỉ xảy ra hoàn toàn ngẫu nhiên, không liên quan gì đến lối sống hay chế độ ăn uống của một người",
+      "Vì các yếu tố lối sống không lành mạnh (ít vận động, ăn nhiều chất béo bão hoà, hút thuốc lá) đều có xu hướng làm tăng nguy cơ tích tụ mảng bám (chứa cholesterol) trên thành động mạch (gây xơ vữa động mạch), làm hẹp lòng mạch, cản trở lưu thông máu, đồng thời làm tăng áp lực lên hệ tim mạch; ngược lại, lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch máu khoẻ mạnh, đàn hồi tốt, giảm đáng kể nguy cơ mắc các bệnh lí tim mạch nghiêm trọng về lâu dài",
+      "Vì lối sống lành mạnh hay không lành mạnh hoàn toàn không có bất kì ảnh hưởng nào đến nguy cơ mắc bệnh tim mạch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì các yếu tố lối sống không lành mạnh (ít vận động, ăn nhiều chất béo bão hoà, hút thuốc lá) đều có xu hướng làm tăng nguy cơ tích tụ mảng bám (chứa cholesterol) trên thành động mạch (gây xơ vữa động mạch), làm hẹp lòng mạch, cản trở lưu thông máu, đồng thời làm tăng áp lực lên hệ tim mạch; ngược lại, lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch máu khoẻ mạnh, đàn hồi tốt, giảm đáng kể nguy cơ mắc các bệnh lí tim mạch nghiêm trọng về lâu dài",
     "hint": "Các yếu tố lối sống không lành mạnh làm tăng nguy cơ tích tụ mảng bám trên thành động mạch, làm hẹp lòng mạch, cản trở lưu thông máu; lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch khoẻ mạnh.",
-    "explanation": "Nhiều nghiên cứu y học đã chứng minh mối liên hệ chặt chẽ giữa các yếu tố lối sống và nguy cơ mắc các bệnh lí tim mạch nghiêm trọng: việc ít vận động thể chất trong thời gian dài có xu hướng làm tăng nguy cơ béo phì, rối loạn chuyển hoá lipid trong máu, các yếu tố này gián tiếp làm tăng nguy cơ xơ vữa động mạch; việc tiêu thụ quá nhiều thức ăn chứa chất béo bão hoà (thường có trong mỡ động vật, một số loại thực phẩm chế biến sẵn) có thể làm tăng nồng độ cholesterol xấu (LDL) trong máu, cholesterol dư thừa này có xu hướng tích tụ dần trên thành trong của các động mạch, hình thành nên các mảng bám (plaque), quá trình tích tụ mảng bám kéo dài này được gọi là xơ vữa động mạch, làm hẹp dần lòng mạch máu, cản trở đáng kể sự lưu thông máu bình thường, đồng thời làm tăng nguy cơ hình thành cục máu đông gây tắc nghẽn đột ngột mạch máu (một nguyên nhân phổ biến gây nhồi máu cơ tim, đột quỵ); việc hút thuốc lá cũng gây tổn thương trực tiếp đến lớp nội mạc (lớp lót bên trong) của thành mạch máu, thúc đẩy nhanh hơn quá trình hình thành mảng bám xơ vữa, đồng thời làm tăng huyết áp; ngược lại, việc duy trì một lối sống lành mạnh (tập thể dục đều đặn giúp cải thiện tuần hoàn máu, kiểm soát cân nặng; chế độ ăn hạn chế chất béo bão hoà giúp duy trì nồng độ cholesterol trong máu ở mức hợp lí; không hút thuốc lá giúp bảo vệ lớp nội mạc mạch máu) giúp giảm thiểu đáng kể các yếu tố nguy cơ này, duy trì được thành mạch máu khoẻ mạnh, đàn hồi tốt, huyết áp ổn định, từ đó giảm thiểu rõ rệt nguy cơ mắc phải các bệnh lí tim mạch nghiêm trọng về lâu dài."
+    "explanation": "Bước 1: Phân tích tác hại của ít vận động, dư chất béo bão hoà và thuốc lá lên thành động mạch.\nBước 2: Các yếu tố này tăng cholesterol xấu và tổn thương nội mạc mạch, thúc đẩy tích tụ mảng bám (xơ vữa động mạch) làm hẹp lòng mạch và tăng huyết áp. Lối sống lành mạnh giúp giảm thiểu các nguy cơ này.\nBước 3: Kết luận lối sống lành mạnh bảo vệ mạch máu đàn hồi và giảm bệnh tim mạch. Loại trừ các ý phủ nhận mối liên hệ giữa lối sống và bệnh tim mạch."
   },
   {
     "id": "Sci8_W30_Q7",
@@ -6487,7 +6487,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Huyết áp thay đổi theo chu kì vì hoạt động của tim diễn ra theo hai giai đoạn xen kẽ: khi tâm thất co bóp (kì tâm thu), tim đẩy một lượng máu lớn vào động mạch trong một khoảng thời gian ngắn, tạo ra áp suất cao nhất trong chu kì (huyết áp tâm thu); khi tâm thất giãn ra (kì tâm trương), tim tạm ngừng bơm máu để nhận máu trở về từ tĩnh mạch, áp suất trong động mạch giảm xuống mức thấp nhất trong chu kì (huyết áp tâm trương); việc đo cả hai chỉ số này cho phép đánh giá toàn diện hơn về sức khoẻ tim mạch, vì mỗi chỉ số phản ánh những khía cạnh khác nhau (huyết áp tâm thu liên quan đến sức bơm của tim, huyết áp tâm trương liên quan đến tính đàn hồi, sức cản của thành mạch máu khi tim nghỉ giữa các nhịp đập)",
     "hint": "Huyết áp thay đổi theo chu kì vì tim hoạt động theo hai giai đoạn: co bóp (tâm thu, tạo áp suất cao nhất) và giãn ra (tâm trương, áp suất giảm xuống thấp nhất); đo cả hai chỉ số giúp đánh giá toàn diện hơn các khía cạnh khác nhau của sức khoẻ tim mạch.",
-    "explanation": "Hoạt động bơm máu của tim diễn ra theo một chu kì lặp lại liên tục, gồm hai giai đoạn chính xen kẽ nhau: giai đoạn tâm thu (khi các tâm thất co bóp mạnh mẽ, đẩy một lượng máu lớn vào các động mạch lớn trong một khoảng thời gian ngắn) và giai đoạn tâm trương (khi các tâm thất giãn ra, tạm ngừng việc bơm máu để tiếp nhận thêm máu trở về từ các tâm nhĩ, chuẩn bị cho lần co bóp tiếp theo); trong suốt giai đoạn tâm thu, khi tim đang tích cực đẩy máu vào động mạch, áp suất của máu tác dụng lên thành động mạch đạt đến giá trị cao nhất trong toàn bộ chu kì, giá trị này được gọi là huyết áp tâm thu; ngược lại, trong giai đoạn tâm trương, khi tim tạm ngừng bơm máu, áp suất trong động mạch giảm dần xuống mức thấp nhất trong chu kì (dù vẫn duy trì được một mức áp suất nhất định nhờ tính đàn hồi của thành động mạch, giúp duy trì dòng chảy liên tục của máu ngay cả khi tim không đang co bóp), giá trị này được gọi là huyết áp tâm trương; việc đo và theo dõi đồng thời cả hai chỉ số huyết áp tâm thu và tâm trương (thường được biểu thị dưới dạng một cặp số, ví dụ 120/80 mmHg) mang lại ý nghĩa quan trọng trong việc đánh giá toàn diện hơn về sức khoẻ của hệ tim mạch, vì mỗi chỉ số phản ánh một khía cạnh chức năng khác nhau: huyết áp tâm thu phần nào phản ánh sức mạnh, hiệu quả co bóp của tim, trong khi huyết áp tâm trương phản ánh nhiều hơn về tính đàn hồi, mức độ cản trở của thành động mạch (một thành động mạch bị xơ cứng, giảm tính đàn hồi do xơ vữa động mạch có thể khiến huyết áp tâm trương tăng cao bất thường); nếu chỉ đo, đánh giá dựa trên một chỉ số duy nhất, có thể bỏ sót những thông tin quan trọng, cần thiết để đánh giá đầy đủ, chính xác tình trạng sức khoẻ tổng thể của hệ tim mạch một người."
+    "explanation": "Bước 1: Gắn sự biến thiên huyết áp với hai pha trong chu kì tim.\nBước 2: Kì tâm thu tâm thất co bơm máu mạnh tạo áp suất cao nhất (huyết áp tâm thu); kì tâm trương tâm thất giãn nghỉ, áp suất giảm xuống mức thấp nhất (huyết áp tâm trương). Hai chỉ số phản ánh cả sức bơm tim lẫn độ đàn hồi, sức cản mạch.\nBước 3: Kết luận cần đo cả hai chỉ số (ví dụ 120/80 mmHg) để đánh giá toàn diện. Loại trừ: huyết áp không cố định và một chỉ số không đủ phản ánh đầy đủ."
   },
   {
     "id": "Sci8_W30_Q8",
@@ -6500,15 +6500,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao hệ tuần hoàn được xem là một hệ thống có tính \"kết nối, phục vụ\" cho hầu như mọi hệ cơ quan khác trong cơ thể, đóng vai trò trung tâm trong việc duy trì sự ổn định của môi trường bên trong cơ thể (cân bằng nội môi).",
     "options": [
-      "Hệ tuần hoàn đóng vai trò như một mạng lưới vận chuyển trung tâm, kết nối và phục vụ hầu như mọi hệ cơ quan khác trong cơ thể: vận chuyển oxygen từ hệ hô hấp đến mọi tế bào, vận chuyển chất dinh dưỡng đã được hấp thụ từ hệ tiêu hoá đến khắp cơ thể, vận chuyển các chất thải, độc tố từ các tế bào đến các cơ quan bài tiết (thận, gan) để xử lí, loại bỏ, đồng thời vận chuyển các hormone từ hệ nội tiết đến các cơ quan đích, và vận chuyển các tế bào bạch cầu của hệ miễn dịch đến các vị trí cần thiết trong cơ thể để chống lại tác nhân gây bệnh; chính vì đảm nhiệm vai trò kết nối, vận chuyển thiết yếu cho hầu như mọi hệ cơ quan khác như vậy, hệ tuần hoàn đóng vai trò trung tâm, không thể thiếu trong việc duy trì sự ổn định của môi trường bên trong cơ thể (cân bằng nội môi)",
+      "Hệ tuần hoàn chỉ có chức năng duy nhất là vận chuyển máu mà không liên quan gì đến hoạt động của các hệ cơ quan khác",
       "Hệ tuần hoàn hoạt động hoàn toàn độc lập, không có bất kì mối liên hệ hay sự phối hợp nào với các hệ cơ quan khác trong cơ thể",
       "Chỉ có hệ tiêu hoá mới có vai trò quan trọng đối với cơ thể, hệ tuần hoàn không có bất kì vai trò đáng kể nào",
-      "Hệ tuần hoàn chỉ có chức năng duy nhất là vận chuyển máu mà không liên quan gì đến hoạt động của các hệ cơ quan khác"
+      "Hệ tuần hoàn đóng vai trò như một mạng lưới vận chuyển trung tâm, kết nối và phục vụ hầu như mọi hệ cơ quan khác trong cơ thể: vận chuyển oxygen từ hệ hô hấp đến mọi tế bào, vận chuyển chất dinh dưỡng đã được hấp thụ từ hệ tiêu hoá đến khắp cơ thể, vận chuyển các chất thải, độc tố từ các tế bào đến các cơ quan bài tiết (thận, gan) để xử lí, loại bỏ, đồng thời vận chuyển các hormone từ hệ nội tiết đến các cơ quan đích, và vận chuyển các tế bào bạch cầu của hệ miễn dịch đến các vị trí cần thiết trong cơ thể để chống lại tác nhân gây bệnh; chính vì đảm nhiệm vai trò kết nối, vận chuyển thiết yếu cho hầu như mọi hệ cơ quan khác như vậy, hệ tuần hoàn đóng vai trò trung tâm, không thể thiếu trong việc duy trì sự ổn định của môi trường bên trong cơ thể (cân bằng nội môi)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hệ tuần hoàn đóng vai trò như một mạng lưới vận chuyển trung tâm, kết nối và phục vụ hầu như mọi hệ cơ quan khác trong cơ thể: vận chuyển oxygen từ hệ hô hấp đến mọi tế bào, vận chuyển chất dinh dưỡng đã được hấp thụ từ hệ tiêu hoá đến khắp cơ thể, vận chuyển các chất thải, độc tố từ các tế bào đến các cơ quan bài tiết (thận, gan) để xử lí, loại bỏ, đồng thời vận chuyển các hormone từ hệ nội tiết đến các cơ quan đích, và vận chuyển các tế bào bạch cầu của hệ miễn dịch đến các vị trí cần thiết trong cơ thể để chống lại tác nhân gây bệnh; chính vì đảm nhiệm vai trò kết nối, vận chuyển thiết yếu cho hầu như mọi hệ cơ quan khác như vậy, hệ tuần hoàn đóng vai trò trung tâm, không thể thiếu trong việc duy trì sự ổn định của môi trường bên trong cơ thể (cân bằng nội môi)",
     "hint": "Hệ tuần hoàn kết nối và phục vụ hầu như mọi hệ cơ quan khác: vận chuyển oxygen từ hô hấp, dinh dưỡng từ tiêu hoá, chất thải đến bài tiết, hormone từ nội tiết, và bạch cầu của hệ miễn dịch - đóng vai trò trung tâm trong việc duy trì cân bằng nội môi.",
-    "explanation": "Hệ tuần hoàn đóng vai trò như một mạng lưới vận chuyển trung tâm, có tính kết nối sâu rộng với hầu như mọi hệ cơ quan khác trong cơ thể, khiến nó trở thành một hệ thống thiết yếu, không thể thiếu trong việc duy trì sự ổn định của môi trường bên trong cơ thể (được gọi là cân bằng nội môi): đối với hệ hô hấp, hệ tuần hoàn đảm nhiệm việc vận chuyển oxygen vừa được hấp thụ tại phổi đến nuôi dưỡng mọi tế bào khắp cơ thể, đồng thời vận chuyển khí carbon dioxide (sản phẩm thải của quá trình hô hấp tế bào) từ các tế bào trở về phổi để đào thải ra ngoài; đối với hệ tiêu hoá, hệ tuần hoàn tiếp nhận và vận chuyển các chất dinh dưỡng đã được hấp thụ qua thành ruột non đến khắp các tế bào trong cơ thể để nuôi dưỡng, cung cấp năng lượng; đối với các cơ quan bài tiết (như thận, gan), hệ tuần hoàn vận chuyển các chất thải, độc tố sinh ra từ quá trình chuyển hoá của tế bào đến các cơ quan này để được xử lí, lọc bỏ ra khỏi cơ thể; đối với hệ nội tiết, hệ tuần hoàn đóng vai trò là con đường vận chuyển chính cho các hormone (được tiết ra từ các tuyến nội tiết) di chuyển đến các cơ quan đích ở xa để phát huy tác dụng điều hoà của chúng; đối với hệ miễn dịch, hệ tuần hoàn vận chuyển các tế bào bạch cầu đến bất kì vị trí nào trong cơ thể đang cần được bảo vệ, chống lại sự xâm nhập của các tác nhân gây bệnh; chính vì đảm nhiệm vai trò kết nối, vận chuyển thiết yếu, phục vụ cho hầu như mọi hoạt động chức năng quan trọng của các hệ cơ quan khác như vậy, hệ tuần hoàn được xem là một hệ thống có vị trí trung tâm, đóng vai trò không thể thay thế trong việc duy trì sự phối hợp nhịp nhàng, ổn định của toàn bộ cơ thể như một tổng thể thống nhất."
+    "explanation": "Bước 1: Liệt kê các chất mà máu vận chuyển giữa những hệ cơ quan khác nhau.\nBước 2: Hệ tuần hoàn nối hô hấp (O₂, CO₂), tiêu hoá (dinh dưỡng), bài tiết (chất thải tới thận/gan), nội tiết (hormone tới cơ quan đích) và miễn dịch (bạch cầu tới vùng viêm nhiễm).\nBước 3: Kết luận hệ tuần hoàn giữ vai trò trung tâm kết nối và duy trì cân bằng nội môi. Loại trừ các ý nói tuần hoàn hoạt động độc lập."
   },
   {
     "id": "Sci8_W30_Q9",
@@ -6521,15 +6521,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Nhóm máu ở người được phân loại chủ yếu dựa trên",
     "options": [
-      "sự có mặt hoặc không có mặt của một số kháng nguyên đặc trưng trên bề mặt hồng cầu",
       "màu sắc của huyết tương trong máu",
+      "sự có mặt hoặc không có mặt của một số kháng nguyên đặc trưng trên bề mặt hồng cầu",
       "số lượng bạch cầu có trong một đơn vị thể tích máu",
       "kích thước tổng thể của các tế bào hồng cầu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "sự có mặt hoặc không có mặt của một số kháng nguyên đặc trưng trên bề mặt hồng cầu",
     "hint": "Nhóm máu được phân loại dựa trên sự có mặt hoặc không có mặt của các kháng nguyên đặc trưng trên bề mặt hồng cầu (như hệ nhóm máu ABO).",
-    "explanation": "Nhóm máu ở người (theo hệ phân loại ABO phổ biến) được xác định dựa trên sự có mặt hoặc không có mặt của các loại kháng nguyên đặc trưng (kháng nguyên A, kháng nguyên B) trên bề mặt của tế bào hồng cầu, từ đó phân loại thành các nhóm máu A, B, AB, hoặc O."
+    "explanation": "Bước 1: Nhớ cơ sở phân loại hệ nhóm máu ABO phổ biến ở người.\nBước 2: Sự có mặt hay vắng mặt của kháng nguyên A và kháng nguyên B trên bề mặt hồng cầu quyết định 4 nhóm máu A, B, AB và O.\nBước 3: Kết luận nhóm máu phân loại theo kháng nguyên trên màng hồng cầu. Loại trừ: không dựa vào màu huyết tương, số bạch cầu hay kích thước hồng cầu."
   },
   {
     "id": "Sci8_W30_Q10",
@@ -6542,15 +6542,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc truyền máu cho bệnh nhân cần phải kiểm tra chính xác sự tương thích giữa nhóm máu của người cho và người nhận, thay vì có thể truyền bất kì loại máu nào cho bất kì bệnh nhân nào?",
     "options": [
-      "Vì nếu truyền máu không tương thích về nhóm máu (ví dụ truyền nhầm nhóm máu có kháng nguyên mà cơ thể người nhận vốn đã có kháng thể tương ứng chống lại), hệ miễn dịch của người nhận có thể nhận diện hồng cầu của máu được truyền vào là \"vật lạ\", gây ra phản ứng miễn dịch nghiêm trọng, làm ngưng kết (kết dính, vón cục) và phá huỷ hàng loạt hồng cầu được truyền vào, có thể dẫn đến những biến chứng nguy hiểm, thậm chí đe doạ tính mạng người bệnh",
-      "Vì việc kiểm tra sự tương thích nhóm máu chỉ mang tính hình thức, không có bất kì ý nghĩa y học thực sự nào",
       "Vì mọi nhóm máu đều hoàn toàn tương thích với nhau, có thể truyền tự do cho bất kì bệnh nhân nào mà không cần kiểm tra",
-      "Vì cơ thể con người không có bất kì phản ứng miễn dịch nào đối với máu được truyền vào từ người khác"
+      "Vì cơ thể con người không có bất kì phản ứng miễn dịch nào đối với máu được truyền vào từ người khác",
+      "Vì việc kiểm tra sự tương thích nhóm máu chỉ mang tính hình thức, không có bất kì ý nghĩa y học thực sự nào",
+      "Vì nếu truyền máu không tương thích về nhóm máu (ví dụ truyền nhầm nhóm máu có kháng nguyên mà cơ thể người nhận vốn đã có kháng thể tương ứng chống lại), hệ miễn dịch của người nhận có thể nhận diện hồng cầu của máu được truyền vào là \"vật lạ\", gây ra phản ứng miễn dịch nghiêm trọng, làm ngưng kết (kết dính, vón cục) và phá huỷ hàng loạt hồng cầu được truyền vào, có thể dẫn đến những biến chứng nguy hiểm, thậm chí đe doạ tính mạng người bệnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nếu truyền máu không tương thích về nhóm máu (ví dụ truyền nhầm nhóm máu có kháng nguyên mà cơ thể người nhận vốn đã có kháng thể tương ứng chống lại), hệ miễn dịch của người nhận có thể nhận diện hồng cầu của máu được truyền vào là \"vật lạ\", gây ra phản ứng miễn dịch nghiêm trọng, làm ngưng kết (kết dính, vón cục) và phá huỷ hàng loạt hồng cầu được truyền vào, có thể dẫn đến những biến chứng nguy hiểm, thậm chí đe doạ tính mạng người bệnh",
     "hint": "Nếu truyền máu không tương thích, hệ miễn dịch người nhận có thể nhận diện hồng cầu truyền vào là vật lạ, gây phản ứng miễn dịch nghiêm trọng, làm ngưng kết và phá huỷ hàng loạt hồng cầu, có thể dẫn đến biến chứng nguy hiểm.",
-    "explanation": "Việc kiểm tra sự tương thích nhóm máu trước khi truyền máu là một bước không thể bỏ qua trong y học, vì cơ thể con người có hệ miễn dịch có khả năng nhận diện và phản ứng với các kháng nguyên \"lạ\" xuất hiện trong máu; mỗi nhóm máu có sự hiện diện đặc trưng của một số loại kháng nguyên nhất định trên bề mặt hồng cầu (hoặc không có kháng nguyên nào, như nhóm máu O), đồng thời huyết tương của một người thường chứa các kháng thể tự nhiên chống lại những kháng nguyên mà nhóm máu của họ không có; nếu truyền nhầm một loại máu có chứa kháng nguyên mà cơ thể người nhận vốn đã có sẵn kháng thể tương ứng chống lại loại kháng nguyên đó, các kháng thể này trong huyết tương của người nhận sẽ nhận diện các hồng cầu được truyền vào (mang kháng nguyên \"lạ\" đó) là mối đe doạ, và kích hoạt phản ứng miễn dịch tấn công; phản ứng miễn dịch này có thể khiến các hồng cầu được truyền vào bị ngưng kết lại với nhau (kết dính, vón thành từng cục), sau đó bị phá huỷ hàng loạt (tan máu); hậu quả của phản ứng ngưng kết, tan máu nghiêm trọng này có thể rất nguy hiểm, gây tắc nghẽn mạch máu nhỏ do các cục hồng cầu ngưng kết, gây sốc, suy thận cấp do các sản phẩm phân huỷ hồng cầu, và trong trường hợp nghiêm trọng có thể đe doạ trực tiếp đến tính mạng của bệnh nhân; chính vì những nguy cơ nghiêm trọng này, việc xác định chính xác nhóm máu và kiểm tra kĩ lưỡng sự tương thích giữa máu của người cho và người nhận là một quy trình y học bắt buộc, không thể bỏ qua trước khi tiến hành bất kì ca truyền máu nào."
+    "explanation": "Bước 1: Xét tương tác miễn dịch giữa kháng nguyên trên hồng cầu người cho và kháng thể trong huyết tương người nhận.\nBước 2: Nếu truyền nhầm nhóm máu không tương thích, kháng thể người nhận sẽ bám và làm hồng cầu truyền vào ngưng kết (vón cục), sau đó tan máu hàng loạt, có thể tắc mạch, sốc và suy thận cấp.\nBước 3: Kết luận kiểm tra tương thích nhóm máu là bắt buộc để bảo toàn tính mạng. Loại trừ các ý cho rằng mọi nhóm máu đều truyền tự do được."
   },
   {
     "id": "Sci8_W31_Q1",
@@ -6563,15 +6563,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Chức năng chính của hệ hô hấp là",
     "options": [
-      "trao đổi khí, hấp thụ oxygen và thải khí carbon dioxide ra khỏi cơ thể",
+      "không có bất kì chức năng thực tế nào đối với cơ thể",
       "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến trao đổi khí",
-      "chỉ có chức năng vận chuyển máu đi khắp cơ thể",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "trao đổi khí, hấp thụ oxygen và thải khí carbon dioxide ra khỏi cơ thể",
+      "chỉ có chức năng vận chuyển máu đi khắp cơ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "trao đổi khí, hấp thụ oxygen và thải khí carbon dioxide ra khỏi cơ thể",
     "hint": "Hệ hô hấp có chức năng chính là trao đổi khí, hấp thụ oxygen từ không khí và thải khí carbon dioxide ra ngoài.",
-    "explanation": "Hệ hô hấp có chức năng chính là thực hiện quá trình trao đổi khí giữa cơ thể và môi trường bên ngoài, cụ thể là hấp thụ khí oxygen từ không khí hít vào để cung cấp cho các tế bào, đồng thời thải khí carbon dioxide (sản phẩm của quá trình hô hấp tế bào) ra khỏi cơ thể qua động tác thở ra."
+    "explanation": "Bước 1: Xác định vai trò sống còn của hệ hô hấp đối với hô hấp tế bào.\nBước 2: Hệ hô hấp đưa khí oxygen (O₂) từ không khí bên ngoài vào cơ thể để nuôi tế bào và thải khí carbon dioxide (CO₂) ra môi trường.\nBước 3: Kết luận chức năng chính là trao đổi khí (nhận O₂, thải CO₂). Loại trừ: tiêu hoá thức ăn hay vận chuyển máu."
   },
   {
     "id": "Sci8_W31_Q2",
@@ -6584,15 +6584,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Phổi là cơ quan chính thực hiện chức năng",
     "options": [
-      "trao đổi khí giữa không khí và máu",
       "tiêu hoá thức ăn thành các chất dinh dưỡng",
       "lọc máu và bài tiết chất thải",
-      "sản xuất hormone điều hoà cơ thể"
+      "sản xuất hormone điều hoà cơ thể",
+      "trao đổi khí giữa không khí và máu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "trao đổi khí giữa không khí và máu",
     "hint": "Phổi là cơ quan chính, nơi diễn ra quá trình trao đổi khí giữa không khí hít vào và máu.",
-    "explanation": "Phổi là cơ quan chính của hệ hô hấp, nơi diễn ra quá trình trao đổi khí thực sự: oxygen từ không khí trong phế nang khuếch tán vào máu, trong khi carbon dioxide từ máu khuếch tán vào phế nang để được thở ra ngoài."
+    "explanation": "Bước 1: Phân biệt đường dẫn khí (mũi, họng, thanh quản, khí quản, phế quản) với cơ quan trao đổi khí.\nBước 2: Phổi chứa hàng trăm triệu phế nang bao quanh bởi mao mạch máu, là nơi O₂ khuếch tán vào máu và CO₂ khuếch tán ra không khí.\nBước 3: Kết luận phổi đảm nhiệm trao đổi khí giữa không khí và máu. Loại trừ: tiêu hoá, lọc máu bài tiết hay sản xuất hormone."
   },
   {
     "id": "Sci8_W31_Q3",
@@ -6605,15 +6605,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Phế nang (các túi khí nhỏ ở cuối đường dẫn khí trong phổi) có đặc điểm cấu tạo phù hợp với chức năng trao đổi khí là",
     "options": [
-      "có thành rất mỏng và số lượng rất nhiều, tạo diện tích bề mặt trao đổi khí lớn",
-      "có thành rất dày để ngăn không cho khí đi qua",
       "chỉ có một túi khí duy nhất, kích thước rất lớn",
-      "không có bất kì đặc điểm cấu tạo đặc biệt nào"
+      "có thành rất mỏng và số lượng rất nhiều, tạo diện tích bề mặt trao đổi khí lớn",
+      "không có bất kì đặc điểm cấu tạo đặc biệt nào",
+      "có thành rất dày để ngăn không cho khí đi qua"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "có thành rất mỏng và số lượng rất nhiều, tạo diện tích bề mặt trao đổi khí lớn",
     "hint": "Phế nang có thành rất mỏng và số lượng rất nhiều, tạo diện tích bề mặt lớn, thuận lợi cho quá trình trao đổi khí.",
-    "explanation": "Phế nang có đặc điểm cấu tạo với thành rất mỏng (chỉ gồm một lớp tế bào) và số lượng rất nhiều (hàng trăm triệu phế nang trong mỗi lá phổi), tạo ra tổng diện tích bề mặt trao đổi khí rất lớn, đồng thời thành mỏng giúp khí dễ dàng khuếch tán qua lại giữa phế nang và mao mạch máu bao quanh nó."
+    "explanation": "Bước 1: Áp dụng nguyên lí khuếch tán khí: tốc độ trao đổi tăng khi màng mỏng và diện tích lớn.\nBước 2: Phế nang có thành cực mỏng (chỉ một lớp tế bào) và số lượng rất lớn giúp rút ngắn quãng đường khuếch tán và mở rộng tối đa tổng diện tích bề mặt trao đổi khí.\nBước 3: Kết luận cấu tạo thành mỏng, số lượng nhiều thích nghi tối ưu cho trao đổi khí. Loại trừ: thành dày hay một túi khí lớn duy nhất sẽ làm giảm hiệu quả."
   },
   {
     "id": "Sci8_W31_Q4",
@@ -6626,15 +6626,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Khi hít vào, cơ hoành (một cơ nằm ngăn cách khoang ngực và khoang bụng) sẽ",
     "options": [
-      "co lại và hạ thấp xuống, làm tăng thể tích khoang ngực",
+      "chỉ hoạt động khi thở ra mà không tham gia vào quá trình hít vào",
       "giãn ra và nâng lên cao, làm giảm thể tích khoang ngực",
       "không có bất kì sự thay đổi nào trong suốt quá trình hít vào",
-      "chỉ hoạt động khi thở ra mà không tham gia vào quá trình hít vào"
+      "co lại và hạ thấp xuống, làm tăng thể tích khoang ngực"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "co lại và hạ thấp xuống, làm tăng thể tích khoang ngực",
     "hint": "Khi hít vào, cơ hoành co lại và hạ thấp xuống, làm tăng thể tích khoang ngực, tạo điều kiện cho không khí đi vào phổi.",
-    "explanation": "Khi hít vào, cơ hoành co lại, hạ thấp xuống (cùng với sự co giãn của các cơ liên sườn nâng lồng ngực lên), làm tăng thể tích khoang ngực, tạo ra sự chênh lệch áp suất khiến không khí bên ngoài tràn vào phổi."
+    "explanation": "Bước 1: Xét cơ chế thay đổi thể tích khoang ngực trong động tác hít vào.\nBước 2: Khi hít vào, cơ hoành co lại và hạ thấp xuống (kết hợp cơ liên sườn nâng lồng ngực) làm tăng thể tích khoang ngực, giảm áp suất trong phổi để không khí tràn vào.\nBước 3: Kết luận cơ hoành co và hạ thấp khi hít vào. Loại trừ: cơ giãn và nâng lên xảy ra lúc thở ra."
   },
   {
     "id": "Sci8_W31_Q5",
@@ -6647,15 +6647,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc hít thở qua đường mũi (thay vì thở bằng miệng) thường được khuyến khích trong sinh hoạt hằng ngày, đặc biệt khi ở trong môi trường có nhiều bụi bẩn?",
     "options": [
-      "Vì đường mũi có cấu tạo với nhiều lông mũi nhỏ và lớp niêm mạc tiết chất nhầy, có khả năng giữ lại phần lớn bụi bẩn, vi khuẩn có trong không khí trước khi không khí đi sâu vào phổi, đồng thời đường mũi cũng giúp làm ấm và làm ẩm không khí trước khi đến phổi, những chức năng lọc, làm ấm, làm ẩm này thường không được thực hiện hiệu quả nếu thở bằng miệng",
       "Vì thở bằng miệng luôn luôn hiệu quả hơn nhiều so với thở bằng mũi trong mọi tình huống, hoàn cảnh",
       "Vì đường mũi hoàn toàn không có bất kì chức năng lọc bụi hay làm sạch không khí nào",
+      "Vì đường mũi có cấu tạo với nhiều lông mũi nhỏ và lớp niêm mạc tiết chất nhầy, có khả năng giữ lại phần lớn bụi bẩn, vi khuẩn có trong không khí trước khi không khí đi sâu vào phổi, đồng thời đường mũi cũng giúp làm ấm và làm ẩm không khí trước khi đến phổi, những chức năng lọc, làm ấm, làm ẩm này thường không được thực hiện hiệu quả nếu thở bằng miệng",
       "Vì việc thở bằng mũi hay miệng hoàn toàn không có bất kì sự khác biệt nào về chất lượng không khí đi vào phổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì đường mũi có cấu tạo với nhiều lông mũi nhỏ và lớp niêm mạc tiết chất nhầy, có khả năng giữ lại phần lớn bụi bẩn, vi khuẩn có trong không khí trước khi không khí đi sâu vào phổi, đồng thời đường mũi cũng giúp làm ấm và làm ẩm không khí trước khi đến phổi, những chức năng lọc, làm ấm, làm ẩm này thường không được thực hiện hiệu quả nếu thở bằng miệng",
     "hint": "Đường mũi có lông mũi và niêm mạc tiết chất nhầy, giữ lại bụi bẩn, vi khuẩn trước khi không khí vào phổi, đồng thời làm ấm, làm ẩm không khí - những chức năng này thường không được thực hiện hiệu quả nếu thở bằng miệng.",
-    "explanation": "Đường mũi (khoang mũi) có cấu tạo đặc biệt phù hợp với chức năng \"xử lí sơ bộ\" không khí trước khi nó đi sâu vào các phần còn lại của hệ hô hấp: bên trong khoang mũi có nhiều lông mũi nhỏ, cùng với lớp niêm mạc liên tục tiết ra chất nhầy, cả hai cấu trúc này phối hợp với nhau để giữ lại, ngăn chặn phần lớn các hạt bụi bẩn, vi khuẩn, và các tác nhân gây hại khác có lẫn trong không khí, ngăn không cho chúng đi sâu vào các phần nhạy cảm hơn của đường hô hấp như khí quản, phế quản, phổi; đồng thời, hệ thống mạch máu phong phú bên trong niêm mạc mũi cũng giúp làm ấm không khí lạnh trước khi đến phổi, và độ ẩm tự nhiên của niêm mạc mũi giúp làm ẩm không khí khô, tránh gây khô, kích ứng cho đường hô hấp bên dưới; ngược lại, khi thở bằng miệng, không khí đi trực tiếp qua khoang miệng mà không được lọc bụi, làm ấm, làm ẩm hiệu quả như khi đi qua đường mũi, khiến không khí đến phổi có thể mang theo nhiều bụi bẩn, vi khuẩn hơn, đồng thời có thể quá lạnh hoặc quá khô, tiềm ẩn nguy cơ gây kích ứng, tổn thương cho đường hô hấp về lâu dài, đặc biệt khi ở trong môi trường có nhiều bụi bẩn hoặc không khí lạnh, khô."
+    "explanation": "Bước 1: So sánh cấu tạo đường mũi với khoang miệng khi tiếp nhận không khí.\nBước 2: Lông mũi và lớp nhầy ở niêm mạc mũi giữ lại bụi, vi khuẩn; mạng mao mạch dày giúp làm ấm và độ ẩm niêm mạc giúp làm ẩm không khí trước khi xuống phổi. Thở miệng bỏ qua phần lớn bước lọc này.\nBước 3: Kết luận nên hít thở bằng mũi nhất là nơi nhiều bụi, lạnh hoặc khô. Loại trừ các ý phủ nhận chức năng lọc của mũi."
   },
   {
     "id": "Sci8_W31_Q6",
@@ -6676,7 +6676,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Vì khói thuốc lá chứa nhiều chất độc hại (như hắc ín, các chất gây kích ứng), khi hít vào phổi trong thời gian dài, các chất này có thể gây tổn thương, phá huỷ dần cấu trúc mỏng manh của các phế nang (làm giảm số lượng, diện tích bề mặt trao đổi khí hiệu quả), đồng thời gây viêm, tổn thương lớp lông chuyển trong đường hô hấp (vốn có chức năng đẩy chất nhầy, bụi bẩn ra ngoài), làm giảm khả năng tự làm sạch của phổi, tất cả những tổn thương tích luỹ này làm giảm đáng kể hiệu quả trao đổi khí của phổi theo thời gian",
     "hint": "Khói thuốc lá chứa nhiều chất độc hại gây tổn thương, phá huỷ dần cấu trúc phế nang mỏng manh (giảm diện tích trao đổi khí), đồng thời gây tổn thương lông chuyển đường hô hấp (giảm khả năng tự làm sạch), tích luỹ theo thời gian làm giảm đáng kể hiệu quả trao đổi khí.",
-    "explanation": "Khói thuốc lá chứa hàng nghìn hoá chất khác nhau, trong đó có nhiều chất đã được chứng minh có khả năng gây độc hại, kích ứng nghiêm trọng cho hệ hô hấp khi hít vào phổi trong thời gian dài; các chất độc hại này (như hắc ín, các gốc oxi hoá tự do) có khả năng gây tổn thương trực tiếp đến cấu trúc mỏng manh, tinh vi của các phế nang (túi khí nhỏ nơi diễn ra trao đổi khí thực sự), theo thời gian, sự tổn thương tích luỹ này có thể làm phá huỷ dần thành của nhiều phế nang, khiến chúng hợp nhất lại thành các khoang khí lớn hơn nhưng kém hiệu quả hơn nhiều (một đặc điểm của bệnh phổi tắc nghẽn mạn tính), làm giảm đáng kể tổng diện tích bề mặt trao đổi khí hiệu quả của phổi; đồng thời, khói thuốc lá cũng gây tổn thương, làm liệt dần chức năng của các lông chuyển nhỏ li ti lót trên bề mặt đường hô hấp (khí quản, phế quản), vốn có chức năng quan trọng là liên tục \"quét\" đẩy chất nhầy cùng bụi bẩn, vi khuẩn bị giữ lại ra khỏi đường hô hấp, hướng lên phía cổ họng để được nuốt xuống hoặc khạc ra; khi chức năng của lông chuyển bị suy giảm do tác động của khói thuốc, khả năng tự làm sạch tự nhiên của đường hô hấp cũng giảm sút đáng kể, khiến chất nhầy, bụi bẩn, vi khuẩn có xu hướng tích tụ nhiều hơn trong đường hô hấp, làm tăng nguy cơ nhiễm trùng, viêm nhiễm đường hô hấp; tổng hợp tất cả những tổn thương tích luỹ theo thời gian này (phá huỷ phế nang, suy giảm chức năng lông chuyển) khiến hiệu quả trao đổi khí, cũng như khả năng tự bảo vệ, làm sạch của phổi suy giảm đáng kể ở những người hút thuốc lá lâu năm, so với những người không hút thuốc."
+    "explanation": "Bước 1: Xét tác động lâu dài của các chất độc (hắc ín, chất kích ứng) trong khói thuốc lá.\nBước 2: Khói thuốc phá huỷ dần thành phế nang mỏng làm giảm diện tích trao đổi khí, đồng thời làm liệt lông chuyển đường hô hấp khiến đờm, bụi và vi khuẩn ứ đọng.\nBước 3: Kết luận hút thuốc lâu ngày làm suy giảm nghiêm trọng khả năng trao đổi khí và tự làm sạch của phổi. Loại trừ các ý nói phổi tự phục hồi tức thì không để lại hậu quả."
   },
   {
     "id": "Sci8_W31_Q7",
@@ -6697,7 +6697,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Nhu cầu oxygen của toàn bộ cơ thể con người (với hàng nghìn tỉ tế bào, mỗi tế bào đều cần oxygen liên tục cho quá trình hô hấp tế bào để tạo năng lượng) là rất lớn; nếu phổi chỉ có một khoang khí lớn, đơn giản (thay vì được chia nhỏ thành hàng trăm triệu phế nang), tổng diện tích bề mặt tiếp xúc giữa không khí và máu (nơi diễn ra quá trình khuếch tán oxygen, carbon dioxide) sẽ nhỏ hơn rất nhiều, không đủ để đáp ứng tốc độ trao đổi khí cần thiết nhằm cung cấp đủ oxygen cho toàn bộ cơ thể; việc chia nhỏ thành hàng trăm triệu phế nang, dù mỗi phế nang riêng lẻ có kích thước rất nhỏ, giúp tổng diện tích bề mặt trao đổi khí của cả hai lá phổi tăng lên rất lớn (theo các ước tính khoa học, có thể lên đến khoảng 70-100 mét vuông, tương đương diện tích một sân quần vợt), đủ để đáp ứng hiệu quả nhu cầu trao đổi khí liên tục, với tốc độ cao của một cơ thể lớn, nhiều tế bào như con người",
     "hint": "Nhu cầu oxygen của cơ thể với hàng nghìn tỉ tế bào là rất lớn; chia phổi thành hàng trăm triệu phế nang nhỏ giúp tăng đáng kể tổng diện tích bề mặt trao đổi khí (có thể lên đến 70-100 mét vuông), đủ đáp ứng nhu cầu trao đổi khí với tốc độ cao của cơ thể lớn như con người.",
-    "explanation": "Cơ thể con người được cấu tạo từ một số lượng cực kì lớn các tế bào (ước tính lên đến hàng chục nghìn tỉ tế bào), mỗi tế bào đều cần một nguồn cung cấp oxygen liên tục, ổn định để thực hiện quá trình hô hấp tế bào, tạo ra năng lượng cần thiết cho mọi hoạt động sống; để đáp ứng được nhu cầu oxygen khổng lồ, liên tục này của toàn bộ cơ thể, quá trình trao đổi khí diễn ra tại phổi cần đạt được một tốc độ đủ nhanh, hiệu quả; theo nguyên lí khoa học về khuếch tán, tốc độ khuếch tán của một chất khí qua một bề mặt tỉ lệ thuận với diện tích của bề mặt đó - diện tích bề mặt càng lớn, tốc độ khuếch tán khí qua bề mặt đó (trong cùng một đơn vị thời gian) càng nhanh; nếu phổi chỉ có cấu trúc đơn giản là một khoang khí lớn duy nhất (thay vì được chia nhỏ thành cấu trúc phức tạp gồm hàng trăm triệu phế nang riêng biệt), tổng diện tích bề mặt tiếp xúc thực tế giữa không khí và mạng lưới mao mạch máu bao quanh (nơi diễn ra sự khuếch tán oxygen từ không khí vào máu, và carbon dioxide từ máu ra không khí) sẽ nhỏ hơn rất nhiều so với cấu trúc phế nang phức tạp hiện tại; sự chia nhỏ thành hàng trăm triệu phế nang, dù mỗi phế nang có kích thước rất nhỏ, mang lại lợi thế to lớn là tổng diện tích bề mặt (cộng gộp từ diện tích của tất cả các phế nang) tăng lên đáng kể, theo nhiều ước tính khoa học, tổng diện tích bề mặt trao đổi khí của cả hai lá phổi con người có thể đạt tới khoảng 70 đến 100 mét vuông, một con số đáng kinh ngạc so với kích thước tương đối nhỏ gọn của lồng ngực chứa đựng chúng; chính nhờ diện tích bề mặt trao đổi khí khổng lồ này (nhờ cấu trúc chia nhỏ thành hàng trăm triệu phế nang), phổi mới có thể đáp ứng được tốc độ trao đổi khí đủ nhanh, đủ hiệu quả để cung cấp đầy đủ, kịp thời lượng oxygen cần thiết cho một cơ thể lớn, nhiều tế bào, có nhu cầu năng lượng cao như cơ thể con người."
+    "explanation": "Bước 1: Đối chiếu nhu cầu O₂ lớn của hàng chục nghìn tỉ tế bào với tốc độ khuếch tán qua bề mặt.\nBước 2: Nếu phổi chỉ là một túi lớn đơn giản thì diện tích trao đổi quá nhỏ. Chia thành hàng trăm triệu phế nang nâng tổng diện tích lên khoảng 70–100 m², bảo đảm tốc độ cung cấp O₂ kịp thời.\nBước 3: Kết luận diện tích bề mặt rất lớn nhờ phế nang là điều kiện thiết yếu cho cơ thể đa bào lớn như người. Loại trừ các ý đánh giá cao một khoang khí đơn giản."
   },
   {
     "id": "Sci8_W31_Q8",
@@ -6718,7 +6718,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Bụi mịn PM2.5 có kích thước cực kì nhỏ (dưới 2,5 micromet), nhỏ đến mức có thể vượt qua các hàng rào bảo vệ tự nhiên của đường hô hấp trên (lông mũi, chất nhầy, lông chuyển thường có khả năng giữ lại các hạt bụi lớn hơn) để đi sâu xuống tận các phế nang nhỏ, mỏng manh trong phổi, thậm chí một số hạt siêu mịn còn có thể xuyên qua thành phế nang mỏng để đi vào máu; khi tích tụ trong phổi theo thời gian, các hạt bụi mịn này có thể gây viêm mạn tính, tổn thương cấu trúc phế nang, làm giảm hiệu quả trao đổi khí, tăng nguy cơ mắc các bệnh hô hấp mạn tính (như hen suyễn, bệnh phổi tắc nghẽn mạn tính), thậm chí một số nghiên cứu còn liên hệ với tăng nguy cơ mắc các bệnh tim mạch do ảnh hưởng của các hạt bụi đã đi vào máu",
     "hint": "Bụi mịn PM2.5 có kích thước cực nhỏ, vượt qua hàng rào bảo vệ tự nhiên của đường hô hấp trên để đi sâu vào phế nang, thậm chí xuyên qua thành phế nang vào máu; tích tụ theo thời gian gây viêm mạn tính, tổn thương phế nang, tăng nguy cơ bệnh hô hấp và tim mạch.",
-    "explanation": "Bụi mịn PM2.5 (các hạt bụi có đường kính nhỏ hơn 2,5 micromet, nhỏ hơn nhiều so với đường kính của một sợi tóc người) được xem là mối đe doạ sức khoẻ cộng đồng đặc biệt nghiêm trọng vì kích thước siêu nhỏ của chúng cho phép vượt qua gần như hoàn toàn các hàng rào bảo vệ tự nhiên của đường hô hấp trên (lông mũi, lớp chất nhầy, lông chuyển ở khí quản, phế quản - những cấu trúc này thường có khả năng giữ lại hiệu quả các hạt bụi có kích thước lớn hơn), cho phép các hạt bụi mịn này đi sâu xuống tận các phế nang nhỏ, mỏng manh nằm sâu bên trong phổi, nơi đáng lẽ chỉ nên có không khí sạch tiếp xúc để trao đổi khí; nghiêm trọng hơn, do phế nang có thành cực kì mỏng (để tối ưu cho việc khuếch tán khí), một số hạt bụi siêu mịn thậm chí có khả năng xuyên qua được thành phế nang mỏng manh này để đi trực tiếp vào hệ tuần hoàn máu, lan truyền đến các cơ quan khác trong cơ thể; khi các hạt bụi mịn này tích tụ dần trong phổi qua một thời gian dài tiếp xúc (đặc biệt ở những khu vực đô thị có mức độ ô nhiễm không khí cao), chúng có thể gây ra tình trạng viêm mạn tính tại phổi, dần dần gây tổn thương đến cấu trúc tinh vi của các phế nang, làm giảm hiệu quả trao đổi khí tổng thể của phổi theo thời gian, đồng thời làm tăng đáng kể nguy cơ mắc phải các bệnh lí hô hấp mạn tính nghiêm trọng như hen suyễn, bệnh phổi tắc nghẽn mạn tính (COPD); bên cạnh những tác động trực tiếp lên hệ hô hấp, một số nghiên cứu khoa học gần đây còn chỉ ra mối liên hệ giữa việc tiếp xúc lâu dài với bụi mịn PM2.5 và sự gia tăng nguy cơ mắc các bệnh lí tim mạch, có thể liên quan đến việc các hạt bụi mịn đã xuyên qua phế nang, đi vào máu, gây ra phản ứng viêm hoặc ảnh hưởng trực tiếp đến chức năng của thành mạch máu; chính vì những tác động sâu rộng, tiềm ẩn nguy hiểm này đối với sức khoẻ, đặc biệt là hệ hô hấp, tình trạng ô nhiễm không khí do bụi mịn PM2.5 ở các đô thị lớn ngày nay được các nhà khoa học, tổ chức y tế trên toàn thế giới coi là một mối đe doạ sức khoẻ cộng đồng nghiêm trọng, cần được quan tâm, giải quyết một cách cấp bách."
+    "explanation": "Bước 1: So sánh kích thước hạt bụi mịn PM2.5 (đường kính dưới 2,5 µm) với khả năng lọc của đường hô hấp trên.\nBước 2: Hạt quá nhỏ nên vượt qua lông mũi, chất nhầy và lông chuyển để xuống sâu phế nang; một phần xuyên qua thành phế nang mỏng vào máu, gây viêm mạn tính, tổn thương phổi và tăng nguy cơ bệnh tim mạch.\nBước 3: Kết luận PM2.5 là mối đe doạ sức khoẻ cộng đồng nghiêm trọng. Loại trừ các ý nói đường hô hấp trên lọc sạch được hoàn toàn PM2.5."
   },
   {
     "id": "Sci8_W31_Q9",
@@ -6731,15 +6731,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Khí quản có chức năng chính là",
     "options": [
-      "dẫn không khí từ họng xuống đến hai phế quản, đi vào phổi",
-      "trao đổi khí trực tiếp giữa không khí và máu",
       "tiêu hoá thức ăn thành các chất dinh dưỡng",
-      "lọc máu và loại bỏ chất thải ra khỏi cơ thể"
+      "lọc máu và loại bỏ chất thải ra khỏi cơ thể",
+      "trao đổi khí trực tiếp giữa không khí và máu",
+      "dẫn không khí từ họng xuống đến hai phế quản, đi vào phổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "dẫn không khí từ họng xuống đến hai phế quản, đi vào phổi",
     "hint": "Khí quản có chức năng dẫn không khí từ họng xuống đến hai phế quản, đưa không khí vào phổi, không trực tiếp thực hiện trao đổi khí.",
-    "explanation": "Khí quản là một ống dẫn khí quan trọng, có chức năng dẫn không khí từ họng xuống đến hai phế quản (mỗi phế quản dẫn vào một lá phổi), bản thân khí quản không trực tiếp thực hiện quá trình trao đổi khí, mà chỉ đóng vai trò là đường dẫn khí."
+    "explanation": "Bước 1: Xác định vị trí và vai trò của khí quản trong cây đường dẫn khí.\nBước 2: Khí quản nằm sau thanh quản/họng và chia thành hai phế quản chính dẫn không khí vào hai lá phổi; khí quản không trực tiếp trao đổi khí.\nBước 3: Kết luận khí quản làm nhiệm vụ dẫn khí từ họng xuống hai phế quản. Loại trừ: trao đổi khí (phế nang), tiêu hoá và lọc máu."
   },
   {
     "id": "Sci8_W31_Q10",
@@ -6752,15 +6752,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi tập thể dục với cường độ cao, nhịp thở của một người tăng lên đáng kể so với khi nghỉ ngơi?",
     "options": [
+      "Vì khi vận động mạnh, cơ thể cần ít oxygen hơn so với khi đang nghỉ ngơi, nên nhịp thở giảm xuống",
       "Vì khi vận động mạnh, các tế bào cơ hoạt động tích cực hơn nhiều, cần nhiều oxygen hơn để thực hiện quá trình hô hấp tế bào, tạo ra năng lượng đáp ứng nhu cầu vận động, đồng thời sinh ra nhiều khí carbon dioxide hơn (cần được thải ra); để đáp ứng nhu cầu tăng cao về oxygen và nhu cầu thải carbon dioxide nhanh hơn này, cơ thể tự động tăng nhịp thở (và độ sâu của mỗi lần thở) để tăng lượng không khí trao đổi trong một đơn vị thời gian",
       "Vì việc vận động mạnh không có bất kì ảnh hưởng nào đến nhu cầu oxygen hay nhịp thở của cơ thể",
-      "Vì nhịp thở luôn luôn giữ nguyên không đổi bất kể cơ thể đang nghỉ ngơi hay đang vận động mạnh",
-      "Vì khi vận động mạnh, cơ thể cần ít oxygen hơn so với khi đang nghỉ ngơi, nên nhịp thở giảm xuống"
+      "Vì nhịp thở luôn luôn giữ nguyên không đổi bất kể cơ thể đang nghỉ ngơi hay đang vận động mạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì khi vận động mạnh, các tế bào cơ hoạt động tích cực hơn nhiều, cần nhiều oxygen hơn để thực hiện quá trình hô hấp tế bào, tạo ra năng lượng đáp ứng nhu cầu vận động, đồng thời sinh ra nhiều khí carbon dioxide hơn (cần được thải ra); để đáp ứng nhu cầu tăng cao về oxygen và nhu cầu thải carbon dioxide nhanh hơn này, cơ thể tự động tăng nhịp thở (và độ sâu của mỗi lần thở) để tăng lượng không khí trao đổi trong một đơn vị thời gian",
     "hint": "Khi vận động mạnh, tế bào cơ cần nhiều oxygen hơn cho hô hấp tế bào và sinh ra nhiều CO2 hơn; cơ thể tự động tăng nhịp thở và độ sâu hô hấp để đáp ứng nhu cầu tăng cao về oxygen và thải CO2 nhanh hơn.",
-    "explanation": "Khi một người tập thể dục với cường độ cao, các tế bào cơ trong cơ thể (đặc biệt là các cơ đang hoạt động tích cực để thực hiện vận động) cần một lượng năng lượng lớn hơn nhiều so với khi cơ thể đang ở trạng thái nghỉ ngơi; để tạo ra lượng năng lượng lớn này, các tế bào cơ phải đẩy mạnh quá trình hô hấp tế bào, một quá trình đòi hỏi tiêu thụ nhiều oxygen hơn đáng kể, đồng thời sinh ra nhiều khí carbon dioxide hơn (sản phẩm phụ của quá trình hô hấp tế bào) cần được loại bỏ khỏi cơ thể; để đáp ứng đồng thời cả nhu cầu tăng cao về việc cung cấp oxygen và nhu cầu tăng cao về việc thải loại carbon dioxide này, hệ thần kinh điều khiển hô hấp sẽ tự động điều chỉnh, làm tăng cả tần số thở (số lần thở trong một phút) và độ sâu của mỗi lần thở (lượng không khí trao đổi trong mỗi lần hít vào, thở ra); sự gia tăng cả về tần số và độ sâu hô hấp này giúp tăng đáng kể tổng lượng không khí được trao đổi trong một đơn vị thời gian, qua đó tăng lượng oxygen được cung cấp vào máu và lượng carbon dioxide được loại bỏ khỏi cơ thể, đáp ứng kịp thời nhu cầu năng lượng tăng cao của các tế bào cơ đang hoạt động mạnh trong quá trình tập thể dục."
+    "explanation": "Bước 1: Xét nhu cầu năng lượng của cơ bắp khi tập thể dục cường độ cao.\nBước 2: Cơ tăng cường hô hấp tế bào để tạo năng lượng nên tiêu thụ nhiều O₂ hơn và sinh nhiều CO₂ hơn. Hệ thần kinh tự động tăng cả nhịp thở và độ sâu hô hấp để bù O₂ và thải CO₂ kịp thời.\nBước 3: Kết luận nhịp thở tăng để đáp ứng nhu cầu trao đổi khí tăng cao khi vận động mạnh. Loại trừ các ý nói nhu cầu O₂ giảm hoặc nhịp thở không đổi."
   },
   {
     "id": "Sci8_W32_Q1",
@@ -6773,15 +6773,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Chức năng chính của hệ bài tiết (chủ yếu là thận) là",
     "options": [
-      "lọc máu, loại bỏ các chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu",
       "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến lọc máu",
       "chỉ có chức năng vận chuyển oxygen đi khắp cơ thể",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "không có bất kì chức năng thực tế nào đối với cơ thể",
+      "lọc máu, loại bỏ các chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lọc máu, loại bỏ các chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu",
     "hint": "Hệ bài tiết có chức năng chính là lọc máu, loại bỏ chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu.",
-    "explanation": "Hệ bài tiết, với cơ quan chính là hai quả thận, có chức năng lọc máu liên tục, loại bỏ các chất thải, chất độc hại, cùng lượng nước dư thừa ra khỏi cơ thể dưới dạng nước tiểu, giúp duy trì sự ổn định của môi trường bên trong cơ thể."
+    "explanation": "Bước 1: Xác định vai trò trung tâm của hệ bài tiết nước tiểu (nhất là hai quả thận).\nBước 2: Thận lọc máu liên tục để loại bỏ chất thải, chất độc (như urea) và nước dư thừa ra ngoài qua nước tiểu, giữ môi trường trong ổn định.\nBước 3: Kết luận chức năng chính là lọc máu và thải chất cặn bã dạng nước tiểu. Loại trừ: tiêu hoá thức ăn hay vận chuyển O₂."
   },
   {
     "id": "Sci8_W32_Q2",
@@ -6794,15 +6794,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Hệ thần kinh có chức năng chính là",
     "options": [
-      "điều khiển, điều hoà hoạt động của các cơ quan trong cơ thể và giúp cơ thể phản ứng với môi trường",
-      "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến điều khiển cơ thể",
       "chỉ có chức năng lọc máu và bài tiết chất thải",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "không có bất kì chức năng thực tế nào đối với cơ thể",
+      "điều khiển, điều hoà hoạt động của các cơ quan trong cơ thể và giúp cơ thể phản ứng với môi trường",
+      "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến điều khiển cơ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "điều khiển, điều hoà hoạt động của các cơ quan trong cơ thể và giúp cơ thể phản ứng với môi trường",
     "hint": "Hệ thần kinh có chức năng điều khiển, điều hoà hoạt động của các cơ quan và giúp cơ thể phản ứng với môi trường.",
-    "explanation": "Hệ thần kinh (bao gồm não bộ, tuỷ sống, và các dây thần kinh) có chức năng chính là điều khiển, điều hoà hoạt động của hầu như mọi cơ quan trong cơ thể, đồng thời tiếp nhận thông tin từ môi trường xung quanh (qua các giác quan) và giúp cơ thể đưa ra phản ứng phù hợp."
+    "explanation": "Bước 1: Nhận diện chức năng tổng quát của hệ thần kinh (não, tuỷ sống, dây thần kinh).\nBước 2: Hệ thần kinh điều khiển, điều hoà hoạt động của hầu hết cơ quan bên trong và tiếp nhận kích thích từ giác quan để giúp cơ thể phản ứng với môi trường.\nBước 3: Kết luận hệ thần kinh giữ vai trò điều khiển, điều hoà và phản ứng. Loại trừ: tiêu hoá hay lọc máu bài tiết."
   },
   {
     "id": "Sci8_W32_Q3",
@@ -6815,15 +6815,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Não bộ là trung tâm điều khiển chính của",
     "options": [
-      "toàn bộ hệ thần kinh, đảm nhiệm các chức năng tư duy, cảm xúc, và điều khiển vận động có ý thức",
+      "không có bất kì chức năng cụ thể nào trong cơ thể",
       "chỉ có chức năng lọc máu mà không liên quan đến hệ thần kinh",
       "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến điều khiển cơ thể",
-      "không có bất kì chức năng cụ thể nào trong cơ thể"
+      "toàn bộ hệ thần kinh, đảm nhiệm các chức năng tư duy, cảm xúc, và điều khiển vận động có ý thức"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "toàn bộ hệ thần kinh, đảm nhiệm các chức năng tư duy, cảm xúc, và điều khiển vận động có ý thức",
     "hint": "Não bộ là trung tâm điều khiển chính của hệ thần kinh, đảm nhiệm chức năng tư duy, cảm xúc, và điều khiển vận động có ý thức.",
-    "explanation": "Não bộ là trung tâm điều khiển quan trọng nhất của toàn bộ hệ thần kinh, đảm nhiệm nhiều chức năng phức tạp như tư duy, ghi nhớ, cảm xúc, và điều khiển các vận động có ý thức của cơ thể."
+    "explanation": "Bước 1: Phân biệt vai trò giữa não bộ và các bộ phận thần kinh khác.\nBước 2: Não bộ là trung tâm cao nhất của hệ thần kinh, đảm nhiệm tư duy, ghi nhớ, cảm xúc và điều khiển các vận động có ý thức.\nBước 3: Kết luận não là trung tâm điều khiển chính của toàn hệ thần kinh. Loại trừ: lọc máu hay tiêu hoá thức ăn."
   },
   {
     "id": "Sci8_W32_Q4",
@@ -6836,15 +6836,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Phản xạ là",
     "options": [
-      "phản ứng của cơ thể để trả lời kích thích từ môi trường, thông qua hệ thần kinh",
       "chỉ là một hiện tượng tâm lí không liên quan đến hệ thần kinh",
+      "phản ứng của cơ thể để trả lời kích thích từ môi trường, thông qua hệ thần kinh",
       "chỉ xảy ra khi con người đang trong trạng thái ngủ sâu",
       "không có bất kì cơ chế sinh học cụ thể nào giải thích được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "phản ứng của cơ thể để trả lời kích thích từ môi trường, thông qua hệ thần kinh",
     "hint": "Phản xạ là phản ứng của cơ thể để trả lời một kích thích từ môi trường, được thực hiện thông qua hệ thần kinh.",
-    "explanation": "Phản xạ là phản ứng của cơ thể nhằm trả lời một kích thích cụ thể từ môi trường bên ngoài hoặc bên trong cơ thể, được thực hiện thông qua hệ thần kinh, ví dụ như phản xạ rụt tay lại ngay khi chạm phải vật nóng."
+    "explanation": "Bước 1: Xác định định nghĩa chuẩn của phản xạ trong sinh học.\nBước 2: Phản xạ là phản ứng trả lời của cơ thể trước một kích thích từ môi trường ngoài hoặc trong, được thực hiện thông qua cung phản xạ của hệ thần kinh (ví dụ rụt tay khi chạm vật nóng).\nBước 3: Kết luận phản xạ là phản ứng cơ thể qua hệ thần kinh. Loại trừ: không phải chỉ là tâm lí hay chỉ xảy ra khi ngủ sâu."
   },
   {
     "id": "Sci8_W32_Q5",
@@ -6857,15 +6857,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao thận cần lọc máu một cách liên tục, thường xuyên (chứ không chỉ lọc một lần rồi dừng lại), để duy trì sự ổn định của môi trường bên trong cơ thể?",
     "options": [
-      "Vì các tế bào trong cơ thể liên tục thực hiện quá trình trao đổi chất, sinh ra các chất thải, chất độc hại một cách liên tục (không ngừng nghỉ); nếu thận chỉ lọc máu một lần rồi dừng lại, các chất thải mới sinh ra sau đó sẽ tiếp tục tích tụ trong máu, gây hại cho cơ thể; việc thận lọc máu liên tục, thường xuyên đảm bảo các chất thải mới sinh ra được loại bỏ kịp thời, duy trì nồng độ các chất trong máu ở mức ổn định, phù hợp cho hoạt động bình thường của cơ thể",
-      "Vì các tế bào trong cơ thể chỉ sinh ra chất thải một lần duy nhất trong suốt cuộc đời, không cần lọc máu liên tục",
       "Vì việc lọc máu liên tục không có bất kì ý nghĩa nào đối với sự ổn định của môi trường bên trong cơ thể",
-      "Vì thận chỉ cần hoạt động một lần khi mới sinh ra, sau đó không cần thực hiện thêm bất kì chức năng lọc máu nào nữa"
+      "Vì thận chỉ cần hoạt động một lần khi mới sinh ra, sau đó không cần thực hiện thêm bất kì chức năng lọc máu nào nữa",
+      "Vì các tế bào trong cơ thể chỉ sinh ra chất thải một lần duy nhất trong suốt cuộc đời, không cần lọc máu liên tục",
+      "Vì các tế bào trong cơ thể liên tục thực hiện quá trình trao đổi chất, sinh ra các chất thải, chất độc hại một cách liên tục (không ngừng nghỉ); nếu thận chỉ lọc máu một lần rồi dừng lại, các chất thải mới sinh ra sau đó sẽ tiếp tục tích tụ trong máu, gây hại cho cơ thể; việc thận lọc máu liên tục, thường xuyên đảm bảo các chất thải mới sinh ra được loại bỏ kịp thời, duy trì nồng độ các chất trong máu ở mức ổn định, phù hợp cho hoạt động bình thường của cơ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì các tế bào trong cơ thể liên tục thực hiện quá trình trao đổi chất, sinh ra các chất thải, chất độc hại một cách liên tục (không ngừng nghỉ); nếu thận chỉ lọc máu một lần rồi dừng lại, các chất thải mới sinh ra sau đó sẽ tiếp tục tích tụ trong máu, gây hại cho cơ thể; việc thận lọc máu liên tục, thường xuyên đảm bảo các chất thải mới sinh ra được loại bỏ kịp thời, duy trì nồng độ các chất trong máu ở mức ổn định, phù hợp cho hoạt động bình thường của cơ thể",
     "hint": "Các tế bào liên tục sinh ra chất thải qua quá trình trao đổi chất không ngừng nghỉ; thận cần lọc máu liên tục để loại bỏ kịp thời các chất thải mới sinh ra, duy trì nồng độ các chất trong máu ở mức ổn định.",
-    "explanation": "Các tế bào trong cơ thể con người không ngừng thực hiện các quá trình trao đổi chất để duy trì sự sống, các quá trình này liên tục sinh ra nhiều loại sản phẩm phụ, chất thải, chất độc hại (như urea, một sản phẩm thải từ quá trình chuyển hoá protein) một cách thường xuyên, không bao giờ dừng lại trong suốt thời gian cơ thể còn sống; nếu thận chỉ thực hiện chức năng lọc máu một lần duy nhất rồi ngừng hoạt động, các chất thải mới liên tục được sinh ra sau thời điểm đó sẽ không được loại bỏ, dần dần tích tụ với nồng độ ngày càng tăng trong máu, gây ra tình trạng nhiễm độc nghiêm trọng cho cơ thể; chính vì nhu cầu loại bỏ chất thải là một nhu cầu liên tục, không ngừng nghỉ, thận cần phải thực hiện chức năng lọc máu của mình một cách liên tục, thường xuyên (thực tế, toàn bộ lượng máu trong cơ thể được lọc qua thận nhiều lần trong một ngày), đảm bảo các chất thải mới sinh ra luôn được loại bỏ kịp thời, duy trì nồng độ các chất hoà tan trong máu (bao gồm cả các chất thải, cùng các chất dinh dưỡng, khoáng chất cần thiết) ở một mức ổn định, phù hợp cho hoạt động sinh lí bình thường của toàn bộ cơ thể."
+    "explanation": "Bước 1: Nhận xét nhịp độ sinh chất thải của tế bào trong cơ thể sống.\nBước 2: Tế bào trao đổi chất không ngừng và liên tục tạo ra chất thải (như urea). Nếu ngừng lọc, chất thải sẽ tích tụ nhanh gây nhiễm độc máu.\nBước 3: Kết luận thận phải lọc máu liên tục để duy trì nồng độ chất trong máu ổn định. Loại trừ các ý nói tế bào chỉ thải chất một lần."
   },
   {
     "id": "Sci8_W32_Q6",
@@ -6878,15 +6878,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao một số phản xạ (như phản xạ rụt tay lại khi chạm phải vật nóng) xảy ra rất nhanh, gần như tức thời, trước khi con người kịp nhận thức, suy nghĩ về hành động đó?",
     "options": [
-      "Vì nhiều phản xạ cơ bản, quan trọng cho sự sống còn (như phản xạ rụt tay khỏi vật nóng) được xử lí thông qua một đường dẫn truyền thần kinh ngắn, đơn giản, chủ yếu đi qua tuỷ sống (không cần đi lên đến não bộ để xử lí, nhận thức đầy đủ trước khi đưa ra phản ứng); đường dẫn truyền ngắn này giúp tín hiệu thần kinh được xử lí, phản hồi cực kì nhanh chóng, giúp cơ thể phản ứng kịp thời để bảo vệ bản thân khỏi nguy hiểm, ngay cả trước khi não bộ kịp nhận thức đầy đủ về những gì đang xảy ra",
+      "Vì tốc độ xử lí của mọi loại phản xạ đều hoàn toàn giống hệt nhau, không có sự khác biệt nào",
       "Vì mọi phản xạ đều phải đi qua não bộ để xử lí đầy đủ trước khi cơ thể mới có thể phản ứng",
-      "Vì phản xạ rụt tay khỏi vật nóng hoàn toàn không liên quan gì đến hệ thần kinh",
-      "Vì tốc độ xử lí của mọi loại phản xạ đều hoàn toàn giống hệt nhau, không có sự khác biệt nào"
+      "Vì nhiều phản xạ cơ bản, quan trọng cho sự sống còn (như phản xạ rụt tay khỏi vật nóng) được xử lí thông qua một đường dẫn truyền thần kinh ngắn, đơn giản, chủ yếu đi qua tuỷ sống (không cần đi lên đến não bộ để xử lí, nhận thức đầy đủ trước khi đưa ra phản ứng); đường dẫn truyền ngắn này giúp tín hiệu thần kinh được xử lí, phản hồi cực kì nhanh chóng, giúp cơ thể phản ứng kịp thời để bảo vệ bản thân khỏi nguy hiểm, ngay cả trước khi não bộ kịp nhận thức đầy đủ về những gì đang xảy ra",
+      "Vì phản xạ rụt tay khỏi vật nóng hoàn toàn không liên quan gì đến hệ thần kinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nhiều phản xạ cơ bản, quan trọng cho sự sống còn (như phản xạ rụt tay khỏi vật nóng) được xử lí thông qua một đường dẫn truyền thần kinh ngắn, đơn giản, chủ yếu đi qua tuỷ sống (không cần đi lên đến não bộ để xử lí, nhận thức đầy đủ trước khi đưa ra phản ứng); đường dẫn truyền ngắn này giúp tín hiệu thần kinh được xử lí, phản hồi cực kì nhanh chóng, giúp cơ thể phản ứng kịp thời để bảo vệ bản thân khỏi nguy hiểm, ngay cả trước khi não bộ kịp nhận thức đầy đủ về những gì đang xảy ra",
     "hint": "Nhiều phản xạ quan trọng cho sự sống còn được xử lí qua đường dẫn truyền ngắn, chủ yếu qua tuỷ sống, không cần đi lên não bộ để xử lí đầy đủ trước, giúp phản ứng cực kì nhanh để bảo vệ cơ thể khỏi nguy hiểm.",
-    "explanation": "Nhiều phản xạ cơ bản, đặc biệt là những phản xạ có vai trò quan trọng trong việc bảo vệ cơ thể khỏi nguy hiểm tức thời (như phản xạ rụt tay lại ngay khi chạm phải vật nóng, hay phản xạ chớp mắt khi có vật lạ bay đến gần mắt), được xử lí thông qua một cung phản xạ tương đối đơn giản, ngắn gọn, trong đó tín hiệu thần kinh thường chỉ cần đi từ cơ quan cảm nhận kích thích (như da tay) đến tuỷ sống, và từ tuỷ sống, tín hiệu phản hồi được gửi ngay lập tức đến cơ quan phản ứng (như cơ tay) để thực hiện hành động, mà không cần thiết phải đi lên đến tận não bộ để được xử lí, phân tích đầy đủ trước khi đưa ra quyết định phản ứng; vì đường dẫn truyền thần kinh này ngắn hơn nhiều so với đường dẫn truyền phải đi lên não bộ rồi mới quay trở lại cơ quan phản ứng, thời gian xử lí, phản hồi của loại phản xạ này diễn ra cực kì nhanh chóng, gần như tức thời; cơ chế sinh học này mang ý nghĩa tiến hoá quan trọng, giúp cơ thể có thể phản ứng, tự bảo vệ khỏi các nguy hiểm cấp bách, cần phản ứng ngay lập tức (như tránh bị bỏng nặng hơn do tiếp tục chạm vào vật nóng) một cách hiệu quả nhất, ngay cả trước khi não bộ kịp nhận thức, xử lí đầy đủ về bản chất của tình huống nguy hiểm đang xảy ra."
+    "explanation": "Bước 1: So sánh quãng đường dẫn truyền của phản xạ tuỷ sống với phản xạ qua não.\nBước 2: Các phản xạ bảo vệ tức thời (như rụt tay khỏi vật nóng) được xử lí ngay qua đường dẫn truyền ngắn tại tuỷ sống mà không chờ đi lên não phân tích trước, nên thời gian phản hồi cực nhanh.\nBước 3: Kết luận đường dẫn truyền ngắn qua tuỷ sống giúp tự vệ kịp thời trước nguy hiểm. Loại trừ: không phải mọi phản xạ đều buộc phải qua não trước khi phản ứng."
   },
   {
     "id": "Sci8_W32_Q7",
@@ -6907,7 +6907,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Cả hai hệ cơ quan này đóng góp vào việc duy trì cân bằng nội môi theo những cách thức khác nhau nhưng bổ sung cho nhau: hệ bài tiết (thận) trực tiếp loại bỏ các chất thải, điều chỉnh lượng nước, các chất điện giải trong máu, duy trì sự ổn định về mặt hoá học của môi trường bên trong cơ thể; trong khi đó, hệ thần kinh đóng vai trò như một hệ thống \"giám sát và điều phối\" tổng thể, liên tục theo dõi các thay đổi trong cơ thể và môi trường bên ngoài, đưa ra các tín hiệu điều chỉnh phù hợp cho nhiều cơ quan khác nhau (bao gồm cả việc điều chỉnh hoạt động của thận) để đảm bảo mọi thông số của cơ thể luôn được duy trì trong giới hạn ổn định, phù hợp cho sự sống",
     "hint": "Hệ bài tiết trực tiếp loại bỏ chất thải, điều chỉnh nước và chất điện giải; hệ thần kinh đóng vai trò giám sát, điều phối tổng thể, điều chỉnh hoạt động của nhiều cơ quan (bao gồm cả thận) - cả hai bổ sung cho nhau để duy trì cân bằng nội môi.",
-    "explanation": "Dù có chức năng biểu hiện bên ngoài có vẻ rất khác biệt (một bên tập trung vào việc lọc máu, loại bỏ chất thải; một bên tập trung vào việc xử lí thông tin, điều khiển hoạt động), cả hệ bài tiết và hệ thần kinh đều đóng góp những vai trò thiết yếu, bổ sung cho nhau trong việc duy trì sự ổn định của môi trường bên trong cơ thể (cân bằng nội môi), một điều kiện tiên quyết cho sự sống bình thường của mọi tế bào; hệ bài tiết, với cơ quan trung tâm là thận, đóng vai trò trực tiếp trong việc duy trì sự ổn định về mặt hoá học của môi trường bên trong: liên tục lọc máu để loại bỏ các chất thải, chất độc hại tích tụ từ quá trình trao đổi chất của tế bào, đồng thời điều chỉnh chính xác lượng nước và nồng độ các chất điện giải quan trọng (như natri, kali) trong máu, giữ cho các thông số hoá học này luôn nằm trong giới hạn ổn định cần thiết; trong khi đó, hệ thần kinh đảm nhiệm một vai trò khác, mang tính tổng thể, bao quát hơn: đóng vai trò như một hệ thống \"giám sát và điều phối\" trung tâm của toàn bộ cơ thể, liên tục tiếp nhận, xử lí thông tin về những thay đổi đang diễn ra cả bên trong cơ thể (như sự thay đổi nồng độ các chất trong máu, được cảm nhận bởi các thụ thể chuyên biệt) lẫn từ môi trường bên ngoài, từ đó đưa ra các tín hiệu điều chỉnh phù hợp, kịp thời đến nhiều cơ quan khác nhau trong cơ thể (bao gồm cả việc điều chỉnh hoạt động lọc máu, tái hấp thu của chính thận, thông qua các tín hiệu thần kinh hoặc gián tiếp qua việc điều hoà tiết hormone); chính nhờ sự phối hợp nhịp nhàng, bổ sung lẫn nhau giữa vai trò \"thực thi trực tiếp\" của hệ bài tiết và vai trò \"giám sát, điều phối tổng thể\" của hệ thần kinh, cơ thể mới có thể duy trì được sự ổn định cần thiết của môi trường bên trong, ngay cả khi liên tục phải đối mặt với những thay đổi, biến động từ cả bên trong lẫn bên ngoài cơ thể."
+    "explanation": "Bước 1: Xét cơ chế duy trì cân bằng nội môi của hai hệ bài tiết và thần kinh.\nBước 2: Thận trực tiếp giữ ổn định hoá học (thải chất cặn, cân bằng nước và điện giải); hệ thần kinh giám sát thông tin toàn cơ thể và gửi tín hiệu điều phối nhiều cơ quan (kể cả điều hoà hoạt động thận).\nBước 3: Kết luận hai hệ bổ sung chặt chẽ cho nhau để giữ môi trường trong ổn định. Loại trừ các ý phủ nhận mối liên hệ hay phủ nhận cân bằng nội môi."
   },
   {
     "id": "Sci8_W32_Q8",
@@ -6928,7 +6928,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Đối với hệ bài tiết, uống đủ nước giúp thận có đủ lượng dịch cần thiết để thực hiện chức năng lọc máu, đào thải chất thải hiệu quả, tránh tình trạng nước tiểu quá đậm đặc có thể góp phần hình thành sỏi thận; đối với hệ thần kinh, việc lạm dụng các chất kích thích như rượu bia có thể gây tổn thương trực tiếp đến các tế bào thần kinh theo thời gian, ảnh hưởng tiêu cực đến chức năng nhận thức, trí nhớ; cả hai thói quen lành mạnh này (uống đủ nước, hạn chế chất kích thích) đều góp phần quan trọng bảo vệ sức khoẻ lâu dài của cả hai hệ cơ quan quan trọng này",
     "hint": "Uống đủ nước giúp thận có đủ dịch để lọc máu hiệu quả, tránh sỏi thận; hạn chế chất kích thích giúp tránh tổn thương tế bào thần kinh, bảo vệ chức năng nhận thức, trí nhớ về lâu dài.",
-    "explanation": "Việc duy trì các thói quen sinh hoạt lành mạnh như uống đủ nước hằng ngày và hạn chế lạm dụng các chất kích thích mang lại lợi ích bảo vệ sức khoẻ quan trọng, có tác động lâu dài đến cả hệ bài tiết lẫn hệ thần kinh: đối với hệ bài tiết, thận cần một lượng dịch (nước) đầy đủ để có thể thực hiện hiệu quả chức năng lọc máu, hoà tan và đào thải các chất thải ra khỏi cơ thể dưới dạng nước tiểu; nếu cơ thể thiếu nước trong thời gian dài, nước tiểu sẽ trở nên quá đậm đặc, nồng độ các chất hoà tan (bao gồm cả các chất có thể kết tinh) trong nước tiểu tăng cao, làm tăng đáng kể nguy cơ hình thành sỏi thận, gây đau đớn, ảnh hưởng nghiêm trọng đến chức năng của thận nếu không được phát hiện, xử lí kịp thời; đối với hệ thần kinh, việc lạm dụng các chất kích thích như rượu bia trong thời gian dài đã được nhiều nghiên cứu khoa học chứng minh có khả năng gây tổn thương trực tiếp đến cấu trúc, chức năng của các tế bào thần kinh trong não bộ, dẫn đến những ảnh hưởng tiêu cực, có thể là vĩnh viễn đối với chức năng nhận thức, trí nhớ, khả năng tập trung, và thậm chí có thể góp phần vào sự phát triển của một số bệnh lí thần kinh nghiêm trọng khác về lâu dài; chính vì những nguy cơ, tác động tiêu cực tiềm ẩn này đối với cả hai hệ cơ quan quan trọng, việc chủ động duy trì thói quen uống đủ nước mỗi ngày, cùng với việc hạn chế, tránh lạm dụng các chất kích thích có hại, đóng vai trò quan trọng trong chiến lược bảo vệ sức khoẻ tổng thể, lâu dài của cả hệ bài tiết và hệ thần kinh."
+    "explanation": "Bước 1: Đánh giá tác động của thói quen uống nước và chất kích thích lên từng hệ.\nBước 2: Uống đủ nước giúp thận lọc và hoà tan chất thải hiệu quả, giảm nguy cơ sỏi thận do nước tiểu cô đặc; tránh lạm dụng rượu bia, chất kích thích giúp bảo vệ tế bào thần kinh, giữ gìn nhận thức và trí nhớ.\nBước 3: Kết luận cả hai thói quen cùng bảo vệ lâu dài hệ bài tiết và thần kinh. Loại trừ: lạm dụng rượu bia có hại chứ không có lợi cho não."
   },
   {
     "id": "Sci8_W32_Q9",
@@ -6941,15 +6941,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Đơn vị cấu trúc, chức năng cơ bản của thận, thực hiện chức năng lọc máu, là",
     "options": [
-      "nephron (đơn vị thận)",
       "nơron thần kinh",
       "phế nang",
-      "hồng cầu"
+      "hồng cầu",
+      "nephron (đơn vị thận)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "nephron (đơn vị thận)",
     "hint": "Nephron là đơn vị cấu trúc, chức năng cơ bản của thận, mỗi thận chứa hàng triệu nephron.",
-    "explanation": "Nephron (đơn vị thận) là đơn vị cấu trúc và chức năng cơ bản nhất của thận, mỗi quả thận chứa khoảng một triệu nephron, mỗi nephron đảm nhiệm chức năng lọc máu, tái hấp thu các chất cần thiết, và bài tiết chất thải để hình thành nước tiểu."
+    "explanation": "Bước 1: Nhớ lại cấu trúc vi thể thực hiện lọc máu trong mỗi quả thận.\nBước 2: Mỗi thận chứa khoảng một triệu nephron (đơn vị thận), làm nhiệm vụ lọc máu, tái hấp thu chất cần thiết và tạo nước tiểu.\nBước 3: Chọn nephron (đơn vị thận). Loại trừ: nơron là tế bào thần kinh, phế nang ở phổi, hồng cầu ở trong máu."
   },
   {
     "id": "Sci8_W32_Q10",
@@ -6962,15 +6962,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao tuỷ sống, dù không phải là não bộ, vẫn đóng vai trò quan trọng trong hệ thần kinh, đặc biệt đối với các phản xạ cơ bản?",
     "options": [
-      "Vì tuỷ sống không chỉ là con đường dẫn truyền tín hiệu thần kinh giữa não bộ và các bộ phận khác của cơ thể, mà còn tự mình đóng vai trò là trung tâm xử lí cho nhiều loại phản xạ cơ bản (như phản xạ rụt tay khỏi vật nóng), cho phép cơ thể phản ứng nhanh chóng với một số kích thích mà không cần phải chờ tín hiệu được xử lí đầy đủ tại não bộ",
-      "Vì tuỷ sống không có bất kì chức năng thực tế nào trong hệ thần kinh, chỉ là một cấu trúc thừa",
       "Vì tuỷ sống chỉ có chức năng duy nhất là dẫn truyền tín hiệu, không tham gia vào việc xử lí bất kì loại phản xạ nào",
-      "Vì mọi chức năng của hệ thần kinh đều chỉ do não bộ đảm nhiệm, tuỷ sống không có vai trò gì khác"
+      "Vì tuỷ sống không chỉ là con đường dẫn truyền tín hiệu thần kinh giữa não bộ và các bộ phận khác của cơ thể, mà còn tự mình đóng vai trò là trung tâm xử lí cho nhiều loại phản xạ cơ bản (như phản xạ rụt tay khỏi vật nóng), cho phép cơ thể phản ứng nhanh chóng với một số kích thích mà không cần phải chờ tín hiệu được xử lí đầy đủ tại não bộ",
+      "Vì mọi chức năng của hệ thần kinh đều chỉ do não bộ đảm nhiệm, tuỷ sống không có vai trò gì khác",
+      "Vì tuỷ sống không có bất kì chức năng thực tế nào trong hệ thần kinh, chỉ là một cấu trúc thừa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì tuỷ sống không chỉ là con đường dẫn truyền tín hiệu thần kinh giữa não bộ và các bộ phận khác của cơ thể, mà còn tự mình đóng vai trò là trung tâm xử lí cho nhiều loại phản xạ cơ bản (như phản xạ rụt tay khỏi vật nóng), cho phép cơ thể phản ứng nhanh chóng với một số kích thích mà không cần phải chờ tín hiệu được xử lí đầy đủ tại não bộ",
     "hint": "Tuỷ sống không chỉ dẫn truyền tín hiệu giữa não và cơ thể, mà còn tự đóng vai trò trung tâm xử lí cho nhiều phản xạ cơ bản, cho phép cơ thể phản ứng nhanh mà không cần chờ não bộ xử lí đầy đủ.",
-    "explanation": "Tuỷ sống đảm nhiệm hai vai trò quan trọng song song: thứ nhất, là con đường dẫn truyền chính, mang tín hiệu thần kinh qua lại giữa não bộ và hầu hết các bộ phận của cơ thể (trừ vùng đầu, mặt); thứ hai, và quan trọng không kém, tuỷ sống tự mình đóng vai trò là trung tâm xử lí cho nhiều loại phản xạ cơ bản, đơn giản (như phản xạ rụt tay khỏi vật nóng), cho phép những phản xạ này được xử lí, phản hồi ngay tại tuỷ sống mà không cần thiết phải chờ tín hiệu đi lên đến tận não bộ để được xử lí, phân tích đầy đủ trước, nhờ đó cơ thể có thể phản ứng cực kì nhanh chóng với những kích thích cần phản ứng khẩn cấp, tức thời."
+    "explanation": "Bước 1: Xác định hai chức năng song song của tuỷ sống trong hệ thần kinh trung ương.\nBước 2: Ngoài việc dẫn truyền xung thần kinh qua lại giữa não và cơ thể, tuỷ sống còn là trung tâm trực tiếp xử lí nhiều phản xạ cơ bản giúp phản ứng nhanh chóng mà không chờ não.\nBước 3: Kết luận tuỷ sống giữ cả vai trò dẫn truyền lẫn trung tâm phản xạ cơ bản. Loại trừ các ý nói tuỷ sống chỉ dẫn truyền hoặc là cấu trúc thừa."
   },
   {
     "id": "Sci8_W33_Q1",
@@ -6981,17 +6981,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hệ vận động ở người bao gồm",
+    "question": "Đơn vị cấu tạo và chức năng cơ bản của hệ thần kinh ở người là",
     "options": [
-      "bộ xương và hệ cơ",
-      "chỉ có bộ xương mà không có hệ cơ",
-      "chỉ có hệ cơ mà không có bộ xương",
-      "hệ tuần hoàn và hệ hô hấp"
+      "nephron (đơn vị thận)",
+      "tế bào hồng cầu",
+      "phế nang",
+      "tế bào thần kinh (nơron)"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "bộ xương và hệ cơ",
-    "hint": "Hệ vận động bao gồm hai thành phần chính là bộ xương và hệ cơ.",
-    "explanation": "Hệ vận động ở người bao gồm hai thành phần chính: bộ xương (nâng đỡ cơ thể) và hệ cơ (co giãn để tạo ra chuyển động)."
+    "correctIndex": 3,
+    "correctAnswer": "tế bào thần kinh (nơron)",
+    "hint": "Đơn vị cấu tạo và chức năng cơ bản của hệ thần kinh là tế bào thần kinh (nơron), có khả năng cảm ứng và dẫn truyền xung thần kinh.",
+    "explanation": "Bước 1: Xác định đơn vị cơ bản của hệ thần kinh: đó là tế bào có khả năng tiếp nhận kích thích và dẫn truyền xung thần kinh.\nBước 2: Tế bào thần kinh (nơron) gồm thân tế bào, sợi nhánh và sợi trục, đảm nhiệm cảm ứng và dẫn truyền tín hiệu khắp cơ thể.\nBước 3: Chọn tế bào thần kinh (nơron). Loại trừ: hồng cầu thuộc hệ tuần hoàn (vận chuyển O₂), phế nang thuộc hệ hô hấp (trao đổi khí), nephron thuộc hệ bài tiết (lọc máu)."
   },
   {
     "id": "Sci8_W33_Q2",
@@ -7004,15 +7004,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Chức năng chính của hệ tiêu hoá là",
     "options": [
-      "biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được",
       "chỉ có chức năng vận chuyển oxygen đến các tế bào trong cơ thể",
       "chỉ có chức năng lọc máu và bài tiết chất thải ra khỏi cơ thể",
+      "biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được",
       "không có bất kì chức năng thực tế nào đối với cơ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể có thể hấp thụ được",
     "hint": "Hệ tiêu hoá có chức năng chính là biến đổi thức ăn thành các chất dinh dưỡng đơn giản để cơ thể hấp thụ.",
-    "explanation": "Hệ tiêu hoá có chức năng chính là tiếp nhận, biến đổi thức ăn thành các chất dinh dưỡng đơn giản hơn để cơ thể hấp thụ."
+    "explanation": "Bước 1: Nhớ lại chức năng chính của hệ tiêu hoá trong cơ thể người.\nBước 2: Hệ tiêu hoá tiếp nhận và biến đổi thức ăn thành các chất dinh dưỡng đơn giản để hấp thụ qua ruột non vào máu.\nBước 3: Kết luận chức năng chính là biến đổi và hỗ trợ hấp thụ dinh dưỡng. Loại trừ: vận chuyển O₂ (tuần hoàn) và lọc máu (bài tiết)."
   },
   {
     "id": "Sci8_W33_Q3",
@@ -7023,17 +7023,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chức năng chính của hệ tuần hoàn là",
+    "question": "Loại mạch máu có thành dày, đàn hồi tốt, làm nhiệm vụ dẫn máu từ tim đến các cơ quan trong cơ thể là",
     "options": [
-      "vận chuyển máu (mang oxygen, chất dinh dưỡng, và loại bỏ chất thải) đi khắp cơ thể",
-      "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến vận chuyển máu",
-      "chỉ có chức năng điều hoà thân nhiệt mà không liên quan đến máu",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "mao mạch",
+      "bạch mạch",
+      "tĩnh mạch",
+      "động mạch"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "vận chuyển máu (mang oxygen, chất dinh dưỡng, và loại bỏ chất thải) đi khắp cơ thể",
-    "hint": "Hệ tuần hoàn có chức năng vận chuyển máu đi khắp cơ thể, mang oxygen, chất dinh dưỡng và loại bỏ chất thải.",
-    "explanation": "Hệ tuần hoàn vận chuyển máu đi khắp cơ thể, mang oxygen và chất dinh dưỡng đến nuôi tế bào, đồng thời vận chuyển chất thải để loại bỏ."
+    "correctIndex": 3,
+    "correctAnswer": "động mạch",
+    "hint": "Mạch máu dẫn máu từ tim đi đến các cơ quan cần chịu áp lực lớn từ nhịp bơm của tim nên có thành dày và đàn hồi tốt.",
+    "explanation": "Bước 1: Dựa vào chiều dòng máu và đặc điểm thành mạch: mạch dẫn máu rời khỏi tim phải chịu áp lực bơm máu cao nhất.\nBước 2: Động mạch có thành dày, nhiều sợi đàn hồi và cơ trơn để chịu áp lực lớn từ tâm thất và duy trì dòng máu chảy liên tục.\nBước 3: Chọn động mạch. Loại trừ: tĩnh mạch dẫn máu về tim (thành mỏng hơn, có van), mao mạch cực nhỏ để trao đổi chất, bạch mạch vận chuyển dịch bạch huyết."
   },
   {
     "id": "Sci8_W33_Q4",
@@ -7044,17 +7044,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phổi là cơ quan chính thực hiện chức năng",
+    "question": "Cơ quan trong hệ hô hấp có chứa dây thanh âm, giúp phát ra âm thanh khi nói là",
     "options": [
-      "trao đổi khí giữa không khí và máu",
-      "tiêu hoá thức ăn thành các chất dinh dưỡng",
-      "lọc máu và bài tiết chất thải",
-      "sản xuất hormone điều hoà cơ thể"
+      "phế nang",
+      "thanh quản",
+      "khí quản",
+      "phế quản"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "trao đổi khí giữa không khí và máu",
-    "hint": "Phổi là cơ quan chính, nơi diễn ra quá trình trao đổi khí giữa không khí và máu.",
-    "explanation": "Phổi là cơ quan chính của hệ hô hấp, nơi diễn ra quá trình trao đổi khí thực sự giữa không khí và máu."
+    "correctIndex": 1,
+    "correctAnswer": "thanh quản",
+    "hint": "Cơ quan này nằm ngay phía trên khí quản, bên trong có dây thanh âm rung lên khi luồng khí đi qua.",
+    "explanation": "Bước 1: Xác định chức năng của các cơ quan trên đường dẫn khí và phổi trong hệ hô hấp.\nBước 2: Thanh quản nằm giữa họng và khí quản, bên trong có dây thanh âm; khi luồng khí thở ra đi qua làm dây thanh âm rung động và tạo ra âm thanh.\nBước 3: Chọn thanh quản. Loại trừ: khí quản và phế quản chỉ dẫn khí, phế nang là nơi trao đổi khí giữa không khí và máu."
   },
   {
     "id": "Sci8_W33_Q5",
@@ -7067,15 +7067,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao một chiếc tàu lớn bằng thép vẫn có thể nổi được trên mặt nước, trong khi một cục thép nhỏ, đặc lại chìm xuống ngay khi thả vào nước?",
     "options": [
-      "Vì tàu thép được thiết kế rỗng bên trong, khiến thể tích tổng thể của tàu rất lớn so với khối lượng thép, giúp lực đẩy Ác-si-mét đủ lớn để cân bằng với trọng lượng của tàu; cục thép đặc có thể tích nhỏ nên lực đẩy tương ứng nhỏ, không đủ cân bằng trọng lượng",
       "Vì tàu thép có khối lượng riêng nhỏ hơn nước, trong khi cục thép đặc lại có khối lượng riêng lớn hơn nước",
       "Vì tàu thép và cục thép nhỏ có khối lượng riêng hoàn toàn giống hệt nhau",
+      "Vì tàu thép được thiết kế rỗng bên trong, khiến thể tích tổng thể của tàu rất lớn so với khối lượng thép, giúp lực đẩy Ác-si-mét đủ lớn để cân bằng với trọng lượng của tàu; cục thép đặc có thể tích nhỏ nên lực đẩy tương ứng nhỏ, không đủ cân bằng trọng lượng",
       "Vì lực đẩy Ác-si-mét chỉ tác dụng lên các vật lớn như tàu thuỷ, không tác dụng lên các vật nhỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì tàu thép được thiết kế rỗng bên trong, khiến thể tích tổng thể của tàu rất lớn so với khối lượng thép, giúp lực đẩy Ác-si-mét đủ lớn để cân bằng với trọng lượng của tàu; cục thép đặc có thể tích nhỏ nên lực đẩy tương ứng nhỏ, không đủ cân bằng trọng lượng",
     "hint": "Thiết kế rỗng của tàu làm tăng thể tích tổng thể, tăng lực đẩy Ác-si-mét đủ để cân bằng với trọng lượng tàu, giúp tàu nổi; cục thép đặc có thể tích nhỏ, lực đẩy không đủ cân bằng trọng lượng.",
-    "explanation": "Tàu thép thiết kế rỗng bên trong khiến thể tích tổng thể rất lớn so với khối lượng thép thực tế, giúp lực đẩy Ác-si-mét đủ lớn để cân bằng trọng lượng tàu; cục thép đặc có thể tích nhỏ nên lực đẩy tương ứng nhỏ, không đủ cân bằng."
+    "explanation": "Bước 1: Áp dụng lực đẩy Ác-si-mét F_A = d · V (d là trọng lượng riêng nước, V là thể tích phần nước bị chiếm chỗ).\nBước 2: Tàu thép rỗng làm thể tích V tổng thể rất lớn so với khối lượng thép nên F_A đủ lớn để cân bằng trọng lượng tàu; cục thép đặc có V nhỏ nên F_A < P và bị chìm.\nBước 3: Kết luận tàu nổi nhờ thiết kế rỗng làm tăng thể tích chiếm nước. Loại trừ: thép vẫn có khối lượng riêng lớn hơn nước và lực đẩy Ác-si-mét tác dụng lên mọi vật nhúng trong chất lỏng."
   },
   {
     "id": "Sci8_W33_Q6",
@@ -7088,15 +7088,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao acid hydrochloric có trong dịch vị dạ dày không làm tổn thương chính thành dạ dày, dù đây là một acid mạnh?",
     "options": [
-      "Vì thành dạ dày được bảo vệ bởi một lớp chất nhầy dày, có tính kiềm nhẹ, tiết ra liên tục từ các tế bào niêm mạc dạ dày, tạo thành hàng rào bảo vệ ngăn cách acid với các tế bào của thành dạ dày",
-      "Vì acid hydrochloric trong dạ dày thực chất không có tính acid, hoàn toàn vô hại đối với mọi loại mô sinh học",
       "Vì thành dạ dày được cấu tạo từ một loại vật liệu đặc biệt hoàn toàn không phản ứng với bất kì loại acid nào",
-      "Vì acid hydrochloric chỉ tồn tại trong dạ dày trong một khoảng thời gian rất ngắn, không đủ để gây tổn thương"
+      "Vì acid hydrochloric chỉ tồn tại trong dạ dày trong một khoảng thời gian rất ngắn, không đủ để gây tổn thương",
+      "Vì acid hydrochloric trong dạ dày thực chất không có tính acid, hoàn toàn vô hại đối với mọi loại mô sinh học",
+      "Vì thành dạ dày được bảo vệ bởi một lớp chất nhầy dày, có tính kiềm nhẹ, tiết ra liên tục từ các tế bào niêm mạc dạ dày, tạo thành hàng rào bảo vệ ngăn cách acid với các tế bào của thành dạ dày"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thành dạ dày được bảo vệ bởi một lớp chất nhầy dày, có tính kiềm nhẹ, tiết ra liên tục từ các tế bào niêm mạc dạ dày, tạo thành hàng rào bảo vệ ngăn cách acid với các tế bào của thành dạ dày",
     "hint": "Lớp chất nhầy dày, có tính kiềm nhẹ tạo thành hàng rào bảo vệ, ngăn cách acid hydrochloric đậm đặc với các tế bào của thành dạ dày.",
-    "explanation": "Các tế bào niêm mạc lót bên trong thành dạ dày liên tục tiết ra một lớp chất nhầy dày, có tính kiềm nhẹ, tạo thành hàng rào bảo vệ, ngăn cách acid với chính các tế bào của thành dạ dày."
+    "explanation": "Bước 1: Nhận diện cơ chế tự bảo vệ của niêm mạc dạ dày trước acid HCl mạnh.\nBước 2: Các tế bào niêm mạc liên tục tiết lớp chất nhầy dày có tính kiềm nhẹ, phủ kín mặt trong và ngăn cách acid HCl tiếp xúc trực tiếp với tế bào thành dạ dày.\nBước 3: Kết luận lớp chất nhầy tạo hàng rào bảo vệ dạ dày. Loại trừ: HCl thực sự có tính acid mạnh, không phải vô hại."
   },
   {
     "id": "Sci8_W33_Q7",
@@ -7109,15 +7109,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Một đoạn dây dẫn có điện trở 10 Ω được mắc vào nguồn điện có hiệu điện thế 12V. Tính cường độ dòng điện chạy qua đoạn dây dẫn này.",
     "options": [
+      "0,8 A",
       "1,2 A",
       "2 A",
-      "10 A",
-      "0,8 A"
+      "10 A"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1,2 A",
     "hint": "Áp dụng định luật Ohm: I = U/R = 12/10 = 1,2A.",
-    "explanation": "Áp dụng định luật Ohm I = U/R = 12V/10Ω = 1,2A; với hiệu điện thế 12V đặt vào đoạn dây có điện trở 10Ω, sẽ có dòng điện cường độ 1,2A chạy qua."
+    "explanation": "Bước 1: Áp dụng định luật Ohm: I = U / R. Đề bài cho U = 12 V, R = 10 Ω; cần tìm I.\nBước 2: Thay số: I = 12 / 10 = 1,2 A.\nBước 3: Cường độ dòng điện chạy qua đoạn dây là 1,2 A.\nKiểm tra: U = I · R = 1,2 × 10 = 12 V, khớp đề bài.\nLỗi thường gặp: lấy nghịch đảo R / U = 10 / 12 ≈ 0,8 A."
   },
   {
     "id": "Sci8_W33_Q8",
@@ -7130,15 +7130,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao hệ tuần hoàn được xem là một hệ thống có tính \"kết nối, phục vụ\" cho hầu như mọi hệ cơ quan khác trong cơ thể.",
     "options": [
-      "Hệ tuần hoàn kết nối và phục vụ hầu như mọi hệ cơ quan khác: vận chuyển oxygen từ hô hấp, dinh dưỡng từ tiêu hoá, chất thải đến bài tiết, hormone từ nội tiết, và bạch cầu của hệ miễn dịch - đóng vai trò trung tâm trong việc duy trì cân bằng nội môi",
       "Hệ tuần hoàn hoạt động hoàn toàn độc lập, không có bất kì mối liên hệ hay sự phối hợp nào với các hệ cơ quan khác trong cơ thể",
       "Chỉ có hệ tiêu hoá mới có vai trò quan trọng đối với cơ thể, hệ tuần hoàn không có bất kì vai trò đáng kể nào",
+      "Hệ tuần hoàn kết nối và phục vụ hầu như mọi hệ cơ quan khác: vận chuyển oxygen từ hô hấp, dinh dưỡng từ tiêu hoá, chất thải đến bài tiết, hormone từ nội tiết, và bạch cầu của hệ miễn dịch - đóng vai trò trung tâm trong việc duy trì cân bằng nội môi",
       "Hệ tuần hoàn chỉ có chức năng duy nhất là vận chuyển máu mà không liên quan gì đến hoạt động của các hệ cơ quan khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Hệ tuần hoàn kết nối và phục vụ hầu như mọi hệ cơ quan khác: vận chuyển oxygen từ hô hấp, dinh dưỡng từ tiêu hoá, chất thải đến bài tiết, hormone từ nội tiết, và bạch cầu của hệ miễn dịch - đóng vai trò trung tâm trong việc duy trì cân bằng nội môi",
     "hint": "Hệ tuần hoàn kết nối và phục vụ hầu như mọi hệ cơ quan khác trong cơ thể, đóng vai trò trung tâm trong việc duy trì cân bằng nội môi.",
-    "explanation": "Hệ tuần hoàn vận chuyển oxygen từ hệ hô hấp, chất dinh dưỡng từ hệ tiêu hoá, chất thải đến các cơ quan bài tiết, hormone từ hệ nội tiết, và bạch cầu của hệ miễn dịch đến khắp cơ thể, đóng vai trò trung tâm kết nối mọi hệ cơ quan."
+    "explanation": "Bước 1: Xem hệ tuần hoàn là mạng lưới vận chuyển trung tâm kết nối các hệ cơ quan.\nBước 2: Máu mang O₂ từ hô hấp, chất dinh dưỡng từ tiêu hoá, chất thải tới cơ quan bài tiết, hormone từ nội tiết và bạch cầu của miễn dịch tới khắp cơ thể.\nBước 3: Kết luận hệ tuần hoàn giữ vai trò kết nối và góp phần duy trì cân bằng nội môi. Loại trừ các ý nói nó hoạt động tách biệt."
   },
   {
     "id": "Sci8_W33_Q9",
@@ -7151,15 +7151,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao base tan (kiềm) như NaOH có tính chất hoá học mạnh mẽ hơn so với base không tan như Cu(OH)2?",
     "options": [
-      "Vì base tan phân li hoàn toàn thành ion OH- tự do, linh động trong dung dịch, dễ dàng phản ứng với nhiều chất khác nhau, trong khi base không tan không phân li thành ion tự do nên khả năng phản ứng hạn chế hơn nhiều",
-      "Vì base tan có màu sắc khác hẳn so với base không tan, đây là nguyên nhân khiến chúng khác nhau",
       "Vì base không tan có khối lượng phân tử lớn hơn nhiều so với base tan",
-      "Vì base tan và base không tan thực chất có tính chất hoá học hoàn toàn giống hệt nhau"
+      "Vì base tan và base không tan thực chất có tính chất hoá học hoàn toàn giống hệt nhau",
+      "Vì base tan có màu sắc khác hẳn so với base không tan, đây là nguyên nhân khiến chúng khác nhau",
+      "Vì base tan phân li hoàn toàn thành ion OH- tự do, linh động trong dung dịch, dễ dàng phản ứng với nhiều chất khác nhau, trong khi base không tan không phân li thành ion tự do nên khả năng phản ứng hạn chế hơn nhiều"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì base tan phân li hoàn toàn thành ion OH- tự do, linh động trong dung dịch, dễ dàng phản ứng với nhiều chất khác nhau, trong khi base không tan không phân li thành ion tự do nên khả năng phản ứng hạn chế hơn nhiều",
     "hint": "Base tan phân li hoàn toàn thành ion OH- tự do, linh động, có khả năng phản ứng với nhiều chất khác nhau, trong khi base không tan không phân li thành ion tự do nên khả năng phản ứng hạn chế hơn.",
-    "explanation": "Base tan phân li hoàn toàn thành ion OH- tự do, linh động, dễ dàng phản ứng với nhiều chất khác nhau; base không tan không phân li thành ion tự do nên khả năng phản ứng bị hạn chế đáng kể."
+    "explanation": "Bước 1: Liên hệ khả năng tan và phân li ion OH⁻ với mức độ thể hiện tính base.\nBước 2: Base tan như NaOH phân li thành ion OH⁻ tự do, linh động trong dung dịch nên phản ứng nhanh và mạnh; base không tan như Cu(OH)₂ không tạo ion OH⁻ tự do đáng kể nên hoạt tính kém hơn.\nBước 3: Kết luận sự khác biệt do khả năng phân li ion OH⁻ trong nước. Loại trừ: không do màu sắc hay khối lượng phân tử."
   },
   {
     "id": "Sci8_W33_Q10",
@@ -7172,15 +7172,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao hiểu biết về cấu tạo, chức năng của hệ vận động (xương, cơ) lại có ý nghĩa thực tiễn quan trọng trong việc phòng ngừa các chấn thương thể thao phổ biến.",
     "options": [
+      "Chấn thương thể thao xảy ra hoàn toàn ngẫu nhiên, không có bất kì mối liên hệ nào với đặc điểm cấu tạo của hệ vận động",
       "Hiểu biết về cấu tạo, tính chất cơ học của xương và cơ giúp xây dựng các nguyên tắc phòng ngừa chấn thương phù hợp khi tham gia thể thao (như khởi động kĩ trước khi vận động mạnh), đồng thời giúp thiết kế các chương trình tập luyện phù hợp với đặc điểm phát triển của từng độ tuổi",
       "Hiểu biết về hệ vận động không có bất kì giá trị ứng dụng thực tiễn nào trong lĩnh vực thể thao hay tập luyện thể chất",
-      "Mọi chương trình tập luyện thể chất đều hoàn toàn giống hệt nhau, phù hợp cho mọi độ tuổi mà không cần điều chỉnh gì",
-      "Chấn thương thể thao xảy ra hoàn toàn ngẫu nhiên, không có bất kì mối liên hệ nào với đặc điểm cấu tạo của hệ vận động"
+      "Mọi chương trình tập luyện thể chất đều hoàn toàn giống hệt nhau, phù hợp cho mọi độ tuổi mà không cần điều chỉnh gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hiểu biết về cấu tạo, tính chất cơ học của xương và cơ giúp xây dựng các nguyên tắc phòng ngừa chấn thương phù hợp khi tham gia thể thao (như khởi động kĩ trước khi vận động mạnh), đồng thời giúp thiết kế các chương trình tập luyện phù hợp với đặc điểm phát triển của từng độ tuổi",
     "hint": "Hiểu biết về cấu tạo, tính chất cơ học của xương và cơ giúp xây dựng nguyên tắc phòng ngừa chấn thương phù hợp và thiết kế chương trình tập luyện phù hợp với đặc điểm phát triển của từng độ tuổi.",
-    "explanation": "Hiểu biết về tính chất cơ học của cơ bắp (cần làm nóng trước vận động mạnh) đã dẫn đến nguyên tắc khởi động kĩ lưỡng trước thể thao; hiểu biết về giới hạn chịu lực của xương giúp thiết kế chương trình tập luyện phù hợp với từng độ tuổi."
+    "explanation": "Bước 1: Kết nối tính chất cơ học của cơ, xương, khớp với an toàn vận động.\nBước 2: Khởi động kĩ làm nóng và tăng đàn hồi cho cơ giúp giảm nguy cơ rách cơ, bong gân; biết giới hạn chịu lực của xương theo tuổi giúp thiết kế bài tập hợp lí.\nBước 3: Kết luận kiến thức hệ vận động giúp phòng chấn thương và tập luyện đúng cách. Loại trừ: chấn thương không phải hoàn toàn ngẫu nhiên."
   },
   {
     "id": "Sci8_W34_Q1",
@@ -7193,15 +7193,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Định luật bảo toàn khối lượng phát biểu rằng",
     "options": [
-      "trong một phản ứng hoá học, tổng khối lượng của các chất phản ứng bằng tổng khối lượng của các sản phẩm",
       "trong một phản ứng hoá học, khối lượng của các chất phản ứng luôn luôn lớn hơn khối lượng của sản phẩm",
       "trong một phản ứng hoá học, khối lượng của các chất phản ứng luôn luôn nhỏ hơn khối lượng của sản phẩm",
+      "trong một phản ứng hoá học, tổng khối lượng của các chất phản ứng bằng tổng khối lượng của các sản phẩm",
       "khối lượng của các chất trong phản ứng hoá học có thể tự do thay đổi mà không tuân theo bất kì quy luật nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "trong một phản ứng hoá học, tổng khối lượng của các chất phản ứng bằng tổng khối lượng của các sản phẩm",
     "hint": "Định luật bảo toàn khối lượng khẳng định tổng khối lượng các chất được bảo toàn trước và sau phản ứng.",
-    "explanation": "Định luật bảo toàn khối lượng phát biểu rằng trong một phản ứng hoá học, tổng khối lượng các chất tham gia phản ứng bằng tổng khối lượng sản phẩm được tạo thành."
+    "explanation": "Bước 1: Nhớ lại phát biểu chuẩn của định luật bảo toàn khối lượng (Lomonosov – Lavoisier).\nBước 2: Trong phản ứng hoá học, số nguyên tử mỗi nguyên tố được bảo toàn nên tổng khối lượng các chất tham gia luôn bằng tổng khối lượng sản phẩm tạo thành.\nBước 3: Chọn tổng khối lượng chất phản ứng bằng tổng khối lượng sản phẩm. Loại trừ các ý nói khối lượng tăng, giảm hay thay đổi tuỳ ý."
   },
   {
     "id": "Sci8_W34_Q2",
@@ -7214,15 +7214,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Điện trở của dây dẫn thể hiện",
     "options": [
-      "khả năng cản trở dòng điện của dây dẫn đó",
-      "khả năng dẫn nhiệt của dây dẫn đó",
       "chiều dài thực tế của dây dẫn đó",
-      "màu sắc bên ngoài của dây dẫn đó"
+      "màu sắc bên ngoài của dây dẫn đó",
+      "khả năng dẫn nhiệt của dây dẫn đó",
+      "khả năng cản trở dòng điện của dây dẫn đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "khả năng cản trở dòng điện của dây dẫn đó",
     "hint": "Điện trở (R) thể hiện khả năng cản trở dòng điện của dây dẫn.",
-    "explanation": "Điện trở của một dây dẫn thể hiện khả năng cản trở dòng điện của dây dẫn đó, điện trở càng lớn thì dây dẫn càng cản trở dòng điện nhiều."
+    "explanation": "Bước 1: Nhớ lại ý nghĩa vật lí của đại lượng điện trở R trong định luật Ohm I = U / R.\nBước 2: Với cùng hiệu điện thế U, R càng lớn thì cường độ dòng điện I càng nhỏ, chứng tỏ dây dẫn cản trở dòng điện càng nhiều.\nBước 3: Chọn khả năng cản trở dòng điện. Loại trừ: dẫn nhiệt, chiều dài hay màu sắc."
   },
   {
     "id": "Sci8_W34_Q3",
@@ -7233,17 +7233,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Enzyme amylase có trong nước bọt có chức năng chính là",
+    "question": "Chức năng chính của ruột già trong hệ tiêu hoá ở người là",
     "options": [
-      "bắt đầu phân giải tinh bột thành đường đơn giản hơn",
-      "phân giải protein thành các amino acid",
-      "phân giải chất béo thành acid béo và glycerol",
-      "không có bất kì chức năng tiêu hoá nào"
+      "hấp thụ lại nước, một số muối khoáng và tạo phân để thải ra ngoài",
+      "sản xuất dịch mật giúp nhũ hoá chất béo",
+      "nghiền nhỏ thức ăn và tiết enzyme amylase phân giải tinh bột",
+      "tiết dịch vị chứa HCl và pepsin để tiêu hoá protein"
     ],
     "correctIndex": 0,
-    "correctAnswer": "bắt đầu phân giải tinh bột thành đường đơn giản hơn",
-    "hint": "Enzyme amylase trong nước bọt có chức năng bắt đầu phân giải tinh bột thành đường đơn giản hơn.",
-    "explanation": "Enzyme amylase có trong nước bọt bắt đầu quá trình phân giải hoá học tinh bột thành các phân tử đường đơn giản hơn ngay từ khoang miệng."
+    "correctAnswer": "hấp thụ lại nước, một số muối khoáng và tạo phân để thải ra ngoài",
+    "hint": "Ruột già là đoạn cuối của ống tiêu hoá trước hậu môn, chủ yếu xử lí phần bã thức ăn sau khi ruột non đã hấp thụ phần lớn chất dinh dưỡng.",
+    "explanation": "Bước 1: Xác định vị trí của ruột già: nằm sau ruột non, tiếp nhận phần bã thức ăn không tiêu hoá hết.\nBước 2: Tại ruột già, phần lớn nước và một số muối khoáng còn lại được hấp thụ lại vào máu, giúp chất bã đặc dần tạo thành phân để thải qua hậu môn.\nBước 3: Chọn hấp thụ lại nước, muối khoáng và tạo phân. Loại trừ: nghiền nhỏ và tiết amylase là khoang miệng; tiết HCl và pepsin là dạ dày; sản xuất dịch mật là gan."
   },
   {
     "id": "Sci8_W34_Q4",
@@ -7254,17 +7254,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chức năng chính của hệ bài tiết (chủ yếu là thận) là",
+    "question": "Trong hệ bài tiết nước tiểu ở người, cơ quan có nhiệm vụ tích trữ nước tiểu tạm thời trước khi thải ra ngoài là",
     "options": [
-      "lọc máu, loại bỏ các chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu",
-      "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến lọc máu",
-      "chỉ có chức năng vận chuyển oxygen đi khắp cơ thể",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "bóng đái (bàng quang)",
+      "thận",
+      "ống dẫn nước tiểu (niệu quản)",
+      "gan"
     ],
     "correctIndex": 0,
-    "correctAnswer": "lọc máu, loại bỏ các chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu",
-    "hint": "Hệ bài tiết có chức năng chính là lọc máu, loại bỏ chất thải, chất độc hại ra khỏi cơ thể.",
-    "explanation": "Hệ bài tiết, với cơ quan chính là hai quả thận, có chức năng lọc máu liên tục, loại bỏ các chất thải, chất độc hại ra khỏi cơ thể dưới dạng nước tiểu."
+    "correctAnswer": "bóng đái (bàng quang)",
+    "hint": "Cơ quan này có thành cơ co giãn tốt, nằm sau thận và ống dẫn nước tiểu, giúp giữ nước tiểu trước khi đi tiểu.",
+    "explanation": "Bước 1: Nhớ lại sơ đồ hệ bài tiết nước tiểu: thận → ống dẫn nước tiểu → bóng đái (bàng quang) → ống đái.\nBước 2: Bóng đái là túi cơ co giãn, nhận nước tiểu chảy xuống từ hai ống dẫn nước tiểu và tích trữ tạm thời trước khi cơ thể bài xuất ra ngoài.\nBước 3: Chọn bóng đái (bàng quang). Loại trừ: thận là nơi lọc máu tạo nước tiểu, niệu quản chỉ dẫn nước tiểu, gan thuộc nhóm cơ quan tiêu hoá và giải độc."
   },
   {
     "id": "Sci8_W34_Q5",
@@ -7277,15 +7277,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao dây tóc bóng đèn sợi đốt (làm bằng tungsten, mảnh) lại nóng lên và phát sáng khi có dòng điện chạy qua, trong khi dây dẫn điện thông thường (bằng đồng, tiết diện lớn) hầu như không nóng lên đáng kể?",
     "options": [
-      "Vì dây tóc bóng đèn có điện trở lớn hơn nhiều so với dây dẫn đồng thông thường; theo hiệu ứng Joule, điện trở càng lớn thì nhiệt lượng toả ra càng nhiều với cùng cường độ dòng điện",
       "Vì dây tóc bóng đèn và dây dẫn đồng có điện trở hoàn toàn giống hệt nhau",
+      "Vì dây tóc bóng đèn có điện trở lớn hơn nhiều so với dây dẫn đồng thông thường; theo hiệu ứng Joule, điện trở càng lớn thì nhiệt lượng toả ra càng nhiều với cùng cường độ dòng điện",
       "Vì dây dẫn đồng luôn luôn có điện trở lớn hơn nhiều so với dây tóc bóng đèn",
       "Vì hiện tượng nóng lên khi có dòng điện chạy qua không có bất kì liên quan nào đến điện trở của vật dẫn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì dây tóc bóng đèn có điện trở lớn hơn nhiều so với dây dẫn đồng thông thường; theo hiệu ứng Joule, điện trở càng lớn thì nhiệt lượng toả ra càng nhiều với cùng cường độ dòng điện",
     "hint": "Dây tóc có điện trở lớn hơn nhiều so với dây đồng; theo hiệu ứng Joule, điện trở càng lớn thì nhiệt lượng toả ra càng nhiều, khiến dây tóc nóng đến mức phát sáng.",
-    "explanation": "Dây tóc bóng đèn có điện trở lớn hơn nhiều so với dây dẫn đồng; theo hiệu ứng Joule (Q = I²Rt), điện trở càng lớn thì nhiệt lượng toả ra càng nhiều với cùng cường độ dòng điện, khiến dây tóc nóng lên đến mức phát sáng."
+    "explanation": "Bước 1: So sánh điện trở của dây tóc vonfram (tungsten) mảnh với dây dẫn đồng tiết diện lớn và xét nhiệt lượng toả ra Q = I² · R · t.\nBước 2: Khi mắc nối tiếp cùng cường độ dòng điện I, dây tóc có điện trở R lớn hơn rất nhiều nên toả nhiệt lượng lớn đến mức nóng sáng; dây đồng có R rất nhỏ nên hầu như không nóng.\nBước 3: Kết luận sự chênh lệch nhiệt lượng toả ra do điện trở R khác nhau lớn. Loại trừ các ý nói hai dây có điện trở bằng nhau hay không liên quan đến R."
   },
   {
     "id": "Sci8_W34_Q6",
@@ -7296,17 +7296,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao gan và tuyến tuỵ, dù không phải là những cơ quan mà thức ăn trực tiếp đi qua, vẫn được coi là những cơ quan quan trọng của hệ tiêu hoá?",
+    "question": "Vì sao thành mao mạch máu rất mỏng (chỉ gồm một lớp tế bào biểu mô) và tốc độ dòng máu chảy trong mao mạch rất chậm?",
     "options": [
-      "Vì gan sản xuất dịch mật (hỗ trợ tiêu hoá chất béo) và tuyến tuỵ tiết nhiều enzyme tiêu hoá quan trọng, cả hai đổ chất tiết vào ruột non qua các ống dẫn, đóng góp trực tiếp vào tiêu hoá hoá học",
-      "Vì gan và tuyến tuỵ hoàn toàn không có bất kì vai trò nào liên quan đến quá trình tiêu hoá thức ăn",
-      "Vì chỉ có các cơ quan mà thức ăn trực tiếp đi qua mới được coi là một phần của hệ tiêu hoá",
-      "Vì gan và tuyến tuỵ chỉ có chức năng duy nhất là lọc máu, không liên quan gì đến tiêu hoá"
+      "Vì mao mạch có nhiệm vụ lưu trữ toàn bộ lượng máu của cơ thể trong thời gian dài",
+      "Vì dòng máu chảy chậm nhằm ngăn không cho tế bào nhận oxygen và chất dinh dưỡng",
+      "Vì cấu tạo đó giúp quá trình trao đổi oxygen, chất dinh dưỡng và chất thải giữa máu với tế bào qua thành mạch diễn ra dễ dàng, hiệu quả hơn",
+      "Vì mao mạch phải chịu áp lực máu cao nhất từ nhịp bơm trực tiếp của tâm thất trái"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì gan sản xuất dịch mật (hỗ trợ tiêu hoá chất béo) và tuyến tuỵ tiết nhiều enzyme tiêu hoá quan trọng, cả hai đổ chất tiết vào ruột non qua các ống dẫn, đóng góp trực tiếp vào tiêu hoá hoá học",
-    "hint": "Gan sản xuất dịch mật hỗ trợ tiêu hoá chất béo, tuyến tuỵ tiết nhiều enzyme tiêu hoá quan trọng, cả hai đổ chất tiết vào ruột non, đóng góp trực tiếp vào tiêu hoá hoá học dù thức ăn không trực tiếp đi qua chúng.",
-    "explanation": "Gan sản xuất dịch mật giúp nhũ hoá chất béo, tuyến tuỵ tiết nhiều loại enzyme tiêu hoá quan trọng, cả hai cơ quan đổ chất tiết của mình vào ruột non thông qua các ống dẫn, đóng góp thiết yếu vào quá trình tiêu hoá hoá học."
+    "correctIndex": 2,
+    "correctAnswer": "Vì cấu tạo đó giúp quá trình trao đổi oxygen, chất dinh dưỡng và chất thải giữa máu với tế bào qua thành mạch diễn ra dễ dàng, hiệu quả hơn",
+    "hint": "Mao mạch là nơi diễn ra sự trao đổi chất trực tiếp giữa máu và các tế bào mô; thành mỏng giúp khuếch tán nhanh, chảy chậm giúp có đủ thời gian trao đổi.",
+    "explanation": "Bước 1: Xác định vai trò chính của mao mạch trong hệ tuần hoàn: đây là nơi máu trực tiếp trao đổi chất và khí với tế bào mô.\nBước 2: Thành mao mạch chỉ gồm một lớp tế bào biểu mô nên khoảng cách khuếch tán rất ngắn; dòng máu chảy chậm nhờ tổng tiết diện mao mạch rất lớn, tạo đủ thời gian cho O₂, chất dinh dưỡng đi ra tế bào và CO₂, chất thải đi vào máu.\nBước 3: Chọn phương án trao đổi chất dễ dàng, hiệu quả hơn. Loại trừ: nơi chịu áp lực cao nhất là động mạch lớn, mao mạch không lưu trữ toàn bộ máu và không ngăn cản trao đổi chất."
   },
   {
     "id": "Sci8_W34_Q7",
@@ -7319,15 +7319,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Cần pha chế 500 mL dung dịch NaOH có nồng độ mol 0,2 mol/L từ NaOH rắn (M=40 g/mol). Tính khối lượng NaOH rắn cần cân lấy.",
     "options": [
-      "4 gam",
+      "40 gam",
       "2 gam",
       "8 gam",
-      "40 gam"
+      "4 gam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "4 gam",
     "hint": "n = CM × V = 0,2 × 0,5 = 0,1 mol; m = n × M = 0,1 × 40 = 4 gam.",
-    "explanation": "Số mol NaOH cần dùng = CM × V = 0,2 mol/L × 0,5 L = 0,1 mol; khối lượng NaOH = 0,1 mol × 40 g/mol = 4 gam."
+    "explanation": "Bước 1: Đổi thể tích sang lít: V = 500 mL = 0,5 L. Dùng công thức n = C_M · V và m = n · M.\nBước 2: Số mol NaOH: n = 0,2 × 0,5 = 0,1 mol. Khối lượng NaOH: m = 0,1 × 40 = 4 g.\nBước 3: Cần cân lấy 4 gam NaOH rắn.\nKiểm tra: C_M = (4 / 40) / 0,5 = 0,1 / 0,5 = 0,2 mol/L, khớp đề bài.\nLỗi thường gặp: quên đổi 500 mL sang 0,5 L hoặc nhân nhầm với 1 L (ra 8 g)."
   },
   {
     "id": "Sci8_W34_Q8",
@@ -7348,7 +7348,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Nhu cầu oxygen của cơ thể với hàng nghìn tỉ tế bào là rất lớn; chia phổi thành hàng trăm triệu phế nang nhỏ giúp tăng đáng kể tổng diện tích bề mặt trao đổi khí, đủ đáp ứng nhu cầu trao đổi khí với tốc độ cao của cơ thể lớn như con người",
     "hint": "Nhu cầu oxygen của cơ thể là rất lớn; chia phổi thành hàng trăm triệu phế nang nhỏ giúp tăng đáng kể tổng diện tích bề mặt trao đổi khí, đủ đáp ứng nhu cầu trao đổi khí với tốc độ cao.",
-    "explanation": "Cơ thể con người có hàng nghìn tỉ tế bào cần oxygen liên tục; việc chia phổi thành hàng trăm triệu phế nang giúp tăng tổng diện tích bề mặt trao đổi khí lên đến 70-100 mét vuông, đủ đáp ứng nhu cầu trao đổi khí nhanh, hiệu quả của cơ thể."
+    "explanation": "Bước 1: Liên hệ nhu cầu O₂ lớn của cơ thể đa bào với quy luật khuếch tán qua bề mặt.\nBước 2: Phổi chia thành hàng trăm triệu phế nang nhỏ giúp tổng diện tích trao đổi khí đạt khoảng 70–100 m², đáp ứng tốc độ hấp thụ O₂ và thải CO₂ cao.\nBước 3: Kết luận diện tích bề mặt lớn nhờ cấu trúc phế nang là thiết yếu. Loại trừ: một khoang lớn duy nhất có diện tích nhỏ hơn rất nhiều."
   },
   {
     "id": "Sci8_W34_Q9",
@@ -7361,15 +7361,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc duy trì lối sống lành mạnh (tập thể dục đều đặn, hạn chế thức ăn nhiều chất béo bão hoà) lại có ý nghĩa quan trọng trong việc phòng ngừa các bệnh về tim mạch?",
     "options": [
-      "Vì các yếu tố lối sống không lành mạnh đều có xu hướng làm tăng nguy cơ tích tụ mảng bám trên thành động mạch (gây xơ vữa động mạch), làm hẹp lòng mạch, cản trở lưu thông máu; lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch khoẻ mạnh",
-      "Vì lối sống lành mạnh hay không lành mạnh hoàn toàn không có bất kì ảnh hưởng nào đến nguy cơ mắc bệnh tim mạch",
       "Vì việc hút thuốc lá và ăn nhiều chất béo bão hoà luôn luôn giúp bảo vệ hệ tim mạch tốt hơn",
-      "Vì bệnh tim mạch chỉ xảy ra hoàn toàn ngẫu nhiên, không liên quan gì đến lối sống"
+      "Vì các yếu tố lối sống không lành mạnh đều có xu hướng làm tăng nguy cơ tích tụ mảng bám trên thành động mạch (gây xơ vữa động mạch), làm hẹp lòng mạch, cản trở lưu thông máu; lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch khoẻ mạnh",
+      "Vì bệnh tim mạch chỉ xảy ra hoàn toàn ngẫu nhiên, không liên quan gì đến lối sống",
+      "Vì lối sống lành mạnh hay không lành mạnh hoàn toàn không có bất kì ảnh hưởng nào đến nguy cơ mắc bệnh tim mạch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì các yếu tố lối sống không lành mạnh đều có xu hướng làm tăng nguy cơ tích tụ mảng bám trên thành động mạch (gây xơ vữa động mạch), làm hẹp lòng mạch, cản trở lưu thông máu; lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch khoẻ mạnh",
     "hint": "Các yếu tố lối sống không lành mạnh làm tăng nguy cơ tích tụ mảng bám trên thành động mạch, làm hẹp lòng mạch; lối sống lành mạnh giúp giảm thiểu các yếu tố nguy cơ này, duy trì thành mạch khoẻ mạnh.",
-    "explanation": "Chất béo bão hoà làm tăng cholesterol xấu, tích tụ dần thành mảng bám trên thành động mạch (xơ vữa động mạch), làm hẹp lòng mạch; lối sống lành mạnh giúp giảm thiểu nguy cơ này, duy trì hệ tim mạch khoẻ mạnh."
+    "explanation": "Bước 1: Xét tác động của chất béo bão hoà và lối sống ít vận động lên thành mạch máu.\nBước 2: Lối sống không lành mạnh làm tăng cholesterol xấu và tích tụ mảng bám (xơ vữa động mạch), gây hẹp lòng mạch và cản trở lưu thông máu. Vận động đều và ăn lành mạnh giúp giảm rõ nguy cơ này.\nBước 3: Kết luận lối sống lành mạnh giúp bảo vệ thành mạch và phòng bệnh tim mạch. Loại trừ các ý nói bệnh tim mạch hoàn toàn ngẫu nhiên."
   },
   {
     "id": "Sci8_W34_Q10",
@@ -7382,15 +7382,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc phân biệt rõ ràng hai khái niệm \"cường độ dòng điện\" và \"hiệu điện thế\" lại có ý nghĩa quan trọng trong thực hành về điện học.",
     "options": [
-      "Phân biệt đúng hai khái niệm và cách mắc dụng cụ đo tương ứng là nền tảng cơ bản cho việc thực hành đúng đắn về điện học; nhầm lẫn không chỉ gây sai lệch kết quả đo mà còn có thể gây hỏng thiết bị hoặc nguy hiểm do chập mạch",
+      "Chỉ cần biết một trong hai khái niệm là đã đủ để thực hành tốt về điện học",
       "Hai khái niệm này thực chất hoàn toàn giống hệt nhau, không cần phải phân biệt trong bất kì trường hợp nào",
-      "Việc phân biệt hai khái niệm này chỉ mang tính học thuật, không có bất kì ý nghĩa thực hành hay an toàn nào",
-      "Chỉ cần biết một trong hai khái niệm là đã đủ để thực hành tốt về điện học"
+      "Phân biệt đúng hai khái niệm và cách mắc dụng cụ đo tương ứng là nền tảng cơ bản cho việc thực hành đúng đắn về điện học; nhầm lẫn không chỉ gây sai lệch kết quả đo mà còn có thể gây hỏng thiết bị hoặc nguy hiểm do chập mạch",
+      "Việc phân biệt hai khái niệm này chỉ mang tính học thuật, không có bất kì ý nghĩa thực hành hay an toàn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Phân biệt đúng hai khái niệm và cách mắc dụng cụ đo tương ứng là nền tảng cơ bản cho việc thực hành đúng đắn về điện học; nhầm lẫn không chỉ gây sai lệch kết quả đo mà còn có thể gây hỏng thiết bị hoặc nguy hiểm do chập mạch",
     "hint": "Phân biệt đúng hai khái niệm và cách mắc dụng cụ đo tương ứng (ampe kế nối tiếp, vôn kế song song) là nền tảng cho việc thực hành đúng đắn, tránh sai lệch kết quả đo hoặc nguy hiểm do chập mạch.",
-    "explanation": "Ampe kế cần mắc nối tiếp để đo đúng dòng điện, vôn kế cần mắc song song để đo đúng hiệu điện thế mà không ảnh hưởng mạch chính; nhầm lẫn có thể gây sai kết quả hoặc hỏng thiết bị, nguy hiểm."
+    "explanation": "Bước 1: Phân biệt hai đại lượng: cường độ dòng điện I (đo bằng ampe kế) và hiệu điện thế U (đo bằng vôn kế).\nBước 2: Ampe kế phải mắc nối tiếp còn vôn kế phải mắc song song với đoạn mạch cần đo; nhầm lẫn sẽ làm sai kết quả, thậm chí gây chập mạch hoặc hỏng dụng cụ.\nBước 3: Kết luận phân biệt rõ I và U là nền tảng thực hành điện học chính xác và an toàn. Loại trừ các ý xem hai khái niệm giống nhau hay không cần thiết thực tế."
   },
   {
     "id": "Sci8_W35_Q1",
@@ -7403,15 +7403,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Mol là đơn vị dùng để đo lường",
     "options": [
-      "lượng chất, tương ứng với một số lượng hạt vi mô xác định",
       "khối lượng của chất theo đơn vị gam",
       "thể tích của chất theo đơn vị lít",
-      "nhiệt độ của chất theo đơn vị độ C"
+      "nhiệt độ của chất theo đơn vị độ C",
+      "lượng chất, tương ứng với một số lượng hạt vi mô xác định"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lượng chất, tương ứng với một số lượng hạt vi mô xác định",
     "hint": "Mol là đơn vị đo lượng chất, mỗi mol chứa một số lượng hạt xác định (số Avogadro).",
-    "explanation": "Mol là đơn vị cơ bản dùng để đo lường lượng chất trong hoá học, mỗi mol chứa một số lượng hạt vi mô xác định."
+    "explanation": "Bước 1: Nhớ lại định nghĩa đơn vị mol trong chương trình KHTN 8.\nBước 2: Mol là đơn vị đo lượng chất, chứa N = 6,022 × 10²³ hạt vi mô (nguyên tử, phân tử) xác định.\nBước 3: Chọn lượng chất tương ứng một số lượng hạt vi mô xác định. Loại trừ: gam (khối lượng), lít (thể tích), độ C (nhiệt độ)."
   },
   {
     "id": "Sci8_W35_Q2",
@@ -7425,14 +7425,14 @@ export const QUESTION_BANK_SCI8 = [
     "question": "Lực đẩy Ác-si-mét tác dụng lên một vật nhúng trong chất lỏng có phương, chiều",
     "options": [
       "thẳng đứng, hướng từ dưới lên trên",
-      "thẳng đứng, hướng từ trên xuống dưới",
       "nằm ngang, hướng sang trái",
-      "nằm ngang, hướng sang phải"
+      "nằm ngang, hướng sang phải",
+      "thẳng đứng, hướng từ trên xuống dưới"
     ],
     "correctIndex": 0,
     "correctAnswer": "thẳng đứng, hướng từ dưới lên trên",
     "hint": "Lực đẩy Ác-si-mét luôn có phương thẳng đứng, chiều hướng từ dưới lên trên.",
-    "explanation": "Lực đẩy Ác-si-mét luôn có phương thẳng đứng và chiều hướng từ dưới lên trên, ngược chiều với trọng lực của vật."
+    "explanation": "Bước 1: Nhớ lại đặc điểm phương và chiều của lực đẩy Ác-si-mét tác dụng lên vật trong chất lỏng.\nBước 2: Lực đẩy Ác-si-mét luôn có phương thẳng đứng và chiều hướng từ dưới lên trên (ngược chiều trọng lực).\nBước 3: Chọn thẳng đứng, hướng từ dưới lên trên. Loại trừ các phương nằm ngang hoặc chiều từ trên xuống."
   },
   {
     "id": "Sci8_W35_Q3",
@@ -7445,15 +7445,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Định luật Ohm phát biểu mối quan hệ giữa",
     "options": [
+      "chiều dài và đường kính của dây dẫn điện",
       "cường độ dòng điện, hiệu điện thế và điện trở của đoạn mạch (I = U/R)",
       "khối lượng và thể tích của dây dẫn điện",
-      "nhiệt độ và màu sắc của dây dẫn điện",
-      "chiều dài và đường kính của dây dẫn điện"
+      "nhiệt độ và màu sắc của dây dẫn điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cường độ dòng điện, hiệu điện thế và điện trở của đoạn mạch (I = U/R)",
     "hint": "Định luật Ohm phát biểu I = U/R, mối quan hệ giữa cường độ dòng điện, hiệu điện thế và điện trở.",
-    "explanation": "Định luật Ohm phát biểu cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở của đoạn mạch, theo công thức I = U/R."
+    "explanation": "Bước 1: Nhớ lại ba đại lượng cơ bản trong định luật Ohm: cường độ dòng điện I, hiệu điện thế U và điện trở R.\nBước 2: Định luật Ohm cho biết I tỉ lệ thuận với U và tỉ lệ nghịch với R qua hệ thức I = U / R.\nBước 3: Chọn mối quan hệ giữa I, U và R (I = U / R). Loại trừ các phương án gắn với khối lượng, màu sắc hay chỉ kích thước dây dẫn."
   },
   {
     "id": "Sci8_W35_Q4",
@@ -7464,17 +7464,17 @@ export const QUESTION_BANK_SCI8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hệ thần kinh có chức năng chính là",
+    "question": "Trong máu người, thành phần có vai trò chính tham gia vào quá trình đông máu khi mạch máu bị tổn thương là",
     "options": [
-      "điều khiển, điều hoà hoạt động của các cơ quan trong cơ thể và giúp cơ thể phản ứng với môi trường",
-      "chỉ có chức năng tiêu hoá thức ăn mà không liên quan đến điều khiển cơ thể",
-      "chỉ có chức năng lọc máu và bài tiết chất thải",
-      "không có bất kì chức năng thực tế nào đối với cơ thể"
+      "hồng cầu",
+      "bạch cầu",
+      "tiểu cầu",
+      "huyết thanh"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "điều khiển, điều hoà hoạt động của các cơ quan trong cơ thể và giúp cơ thể phản ứng với môi trường",
-    "hint": "Hệ thần kinh có chức năng điều khiển, điều hoà hoạt động của các cơ quan và giúp cơ thể phản ứng với môi trường.",
-    "explanation": "Hệ thần kinh có chức năng chính là điều khiển, điều hoà hoạt động của hầu như mọi cơ quan trong cơ thể, đồng thời giúp cơ thể phản ứng phù hợp với môi trường xung quanh."
+    "correctIndex": 2,
+    "correctAnswer": "tiểu cầu",
+    "hint": "Thành phần này là các mảnh tế bào nhỏ trong máu, giúp tạo nút bịt vết thương và khởi phát chuỗi phản ứng đông máu.",
+    "explanation": "Bước 1: Phân biệt chức năng các thành phần chính của máu: hồng cầu, bạch cầu, tiểu cầu và huyết tương.\nBước 2: Khi thành mạch bị rách, tiểu cầu tập trung tại vết thương, vỡ ra giải phóng chất kích hoạt chuỗi phản ứng tạo sợi tơ máu, giúp hình thành cục máu đông bịt kín vết thương và ngăn mất máu.\nBước 3: Chọn tiểu cầu. Loại trừ: hồng cầu vận chuyển O₂, bạch cầu bảo vệ cơ thể chống mầm bệnh, huyết thanh là huyết tương đã bỏ yếu tố đông máu."
   },
   {
     "id": "Sci8_W35_Q5",
@@ -7487,15 +7487,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao xe tăng, xe ủi đất thường được trang bị bánh xích rộng bản, dù xe có khối lượng rất lớn?",
     "options": [
-      "Vì bánh xích có diện tích tiếp xúc lớn hơn nhiều so với bánh xe thông thường, giúp giảm đáng kể áp suất mà xe tác dụng lên mặt đất, tránh làm xe bị lún vào các loại đất mềm, yếu",
-      "Vì bánh xích chỉ có tác dụng thẩm mĩ, không có bất kì tác dụng cơ học thực tế nào",
       "Vì bánh xích luôn luôn làm tăng áp suất mà xe tác dụng lên mặt đất so với bánh xe thông thường",
-      "Vì diện tích tiếp xúc của bánh xe không có bất kì liên quan nào đến áp suất mà xe tác dụng lên mặt đất"
+      "Vì diện tích tiếp xúc của bánh xe không có bất kì liên quan nào đến áp suất mà xe tác dụng lên mặt đất",
+      "Vì bánh xích chỉ có tác dụng thẩm mĩ, không có bất kì tác dụng cơ học thực tế nào",
+      "Vì bánh xích có diện tích tiếp xúc lớn hơn nhiều so với bánh xe thông thường, giúp giảm đáng kể áp suất mà xe tác dụng lên mặt đất, tránh làm xe bị lún vào các loại đất mềm, yếu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì bánh xích có diện tích tiếp xúc lớn hơn nhiều so với bánh xe thông thường, giúp giảm đáng kể áp suất mà xe tác dụng lên mặt đất, tránh làm xe bị lún vào các loại đất mềm, yếu",
     "hint": "Bánh xích có diện tích tiếp xúc lớn hơn nhiều so với bánh xe thông thường, giúp giảm đáng kể áp suất tác dụng lên mặt đất, tránh làm xe bị lún vào đất mềm.",
-    "explanation": "Bánh xích rộng bản giúp tăng diện tích tiếp xúc với mặt đất, theo công thức p = F/S, diện tích lớn hơn giúp giảm đáng kể áp suất xe tác dụng lên mặt đất dù trọng lượng xe lớn."
+    "explanation": "Bước 1: Áp dụng công thức áp suất p = F / S (F là áp lực, S là diện tích bị ép).\nBước 2: Dù trọng lượng xe rất lớn, bánh xích rộng bản làm tăng mạnh diện tích tiếp xúc S nên áp suất p tác dụng lên mặt đất giảm đáng kể, giúp xe không bị lún vào đất mềm.\nBước 3: Kết luận bánh xích rộng giúp giảm áp suất xuống mặt đất. Loại trừ: không phải chỉ để thẩm mĩ và càng không làm tăng áp suất."
   },
   {
     "id": "Sci8_W35_Q6",
@@ -7509,14 +7509,14 @@ export const QUESTION_BANK_SCI8 = [
     "question": "Vì sao việc nhai kĩ thức ăn trước khi nuốt lại có lợi cho quá trình tiêu hoá tiếp theo ở dạ dày và ruột non?",
     "options": [
       "Vì việc nhai kĩ giúp nghiền nhỏ thức ăn thành các mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc của thức ăn với các enzyme tiêu hoá, giúp quá trình tiêu hoá diễn ra hiệu quả hơn, nhanh hơn",
+      "Vì nhai qua loa, không kĩ luôn luôn giúp quá trình tiêu hoá diễn ra nhanh hơn nhiều",
       "Vì việc nhai kĩ hay nhai qua loa hoàn toàn không có bất kì ảnh hưởng nào đến quá trình tiêu hoá tiếp theo",
-      "Vì nhai kĩ thức ăn sẽ làm giảm đáng kể lượng chất dinh dưỡng có trong thức ăn trước khi nuốt",
-      "Vì nhai qua loa, không kĩ luôn luôn giúp quá trình tiêu hoá diễn ra nhanh hơn nhiều"
+      "Vì nhai kĩ thức ăn sẽ làm giảm đáng kể lượng chất dinh dưỡng có trong thức ăn trước khi nuốt"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc nhai kĩ giúp nghiền nhỏ thức ăn thành các mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc của thức ăn với các enzyme tiêu hoá, giúp quá trình tiêu hoá diễn ra hiệu quả hơn, nhanh hơn",
     "hint": "Nhai kĩ giúp nghiền nhỏ thức ăn, làm tăng diện tích bề mặt tiếp xúc với enzyme tiêu hoá, giúp quá trình tiêu hoá diễn ra hiệu quả hơn, nhanh hơn.",
-    "explanation": "Nhai kĩ giúp nghiền nhỏ thức ăn thành nhiều mảnh nhỏ hơn, làm tăng đáng kể diện tích bề mặt tiếp xúc với các enzyme tiêu hoá, giúp các enzyme phân giải thức ăn hiệu quả hơn, nhanh hơn ở các giai đoạn tiêu hoá tiếp theo."
+    "explanation": "Bước 1: Liên hệ kích thước mảnh thức ăn với hiệu quả hoạt động của enzyme tiêu hoá.\nBước 2: Nhai kĩ nghiền nhỏ thức ăn làm tăng tổng diện tích tiếp xúc với enzyme ở miệng, dạ dày và ruột non, giúp phân giải nhanh và triệt để hơn.\nBước 3: Kết luận nhai kĩ hỗ trợ tiêu hoá hiệu quả ở các cơ quan phía sau. Loại trừ: nhai kĩ không làm mất chất dinh dưỡng."
   },
   {
     "id": "Sci8_W35_Q7",
@@ -7529,15 +7529,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Cho phản ứng: CaCO3 → CaO + CO2 (nung đá vôi). Nếu nung 50 gam CaCO3 (M=100 g/mol), tính khối lượng CaO (M=56 g/mol) thu được (giả sử phản ứng xảy ra hoàn toàn).",
     "options": [
-      "28 gam",
       "50 gam",
+      "28 gam",
       "56 gam",
       "100 gam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "28 gam",
     "hint": "n(CaCO3) = 50/100 = 0,5 mol; tỉ lệ 1:1 nên n(CaO) = 0,5 mol; m(CaO) = 0,5 × 56 = 28 gam.",
-    "explanation": "Số mol CaCO3 = 50/100 = 0,5 mol; theo tỉ lệ hệ số 1:1, số mol CaO tạo thành cũng là 0,5 mol; khối lượng CaO = 0,5 × 56 = 28 gam."
+    "explanation": "Bước 1: Viết PTHH: CaCO₃ → CaO + CO₂. Tính số mol CaCO₃ theo n = m / M với m = 50 g, M = 100 g/mol.\nBước 2: n(CaCO₃) = 50 / 100 = 0,5 mol. Theo tỉ lệ mol 1 : 1, n(CaO) = 0,5 mol. Khối lượng CaO thu được: m = 0,5 × 56 = 28 g.\nBước 3: Khối lượng CaO thu được là 28 gam.\nKiểm tra: bảo toàn khối lượng cho m(CO₂) = 0,5 × 44 = 22 g; tổng 28 + 22 = 50 g = m(CaCO₃), khớp.\nLỗi thường gặp: nhầm M(CaO) = 56 là khối lượng luôn (56 g) hoặc không chia M(CaCO₃)."
   },
   {
     "id": "Sci8_W35_Q8",
@@ -7550,15 +7550,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc truyền máu cho bệnh nhân cần phải kiểm tra chính xác sự tương thích giữa nhóm máu của người cho và người nhận.",
     "options": [
-      "Vì nếu truyền máu không tương thích, hệ miễn dịch của người nhận có thể nhận diện hồng cầu của máu được truyền vào là vật lạ, gây ra phản ứng miễn dịch nghiêm trọng, làm ngưng kết và phá huỷ hàng loạt hồng cầu, có thể dẫn đến biến chứng nguy hiểm, thậm chí đe doạ tính mạng",
-      "Vì việc kiểm tra sự tương thích nhóm máu chỉ mang tính hình thức, không có bất kì ý nghĩa y học thực sự nào",
       "Vì mọi nhóm máu đều hoàn toàn tương thích với nhau, có thể truyền tự do cho bất kì bệnh nhân nào",
-      "Vì cơ thể con người không có bất kì phản ứng miễn dịch nào đối với máu được truyền vào từ người khác"
+      "Vì cơ thể con người không có bất kì phản ứng miễn dịch nào đối với máu được truyền vào từ người khác",
+      "Vì nếu truyền máu không tương thích, hệ miễn dịch của người nhận có thể nhận diện hồng cầu của máu được truyền vào là vật lạ, gây ra phản ứng miễn dịch nghiêm trọng, làm ngưng kết và phá huỷ hàng loạt hồng cầu, có thể dẫn đến biến chứng nguy hiểm, thậm chí đe doạ tính mạng",
+      "Vì việc kiểm tra sự tương thích nhóm máu chỉ mang tính hình thức, không có bất kì ý nghĩa y học thực sự nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nếu truyền máu không tương thích, hệ miễn dịch của người nhận có thể nhận diện hồng cầu của máu được truyền vào là vật lạ, gây ra phản ứng miễn dịch nghiêm trọng, làm ngưng kết và phá huỷ hàng loạt hồng cầu, có thể dẫn đến biến chứng nguy hiểm, thậm chí đe doạ tính mạng",
     "hint": "Nếu truyền máu không tương thích, hệ miễn dịch người nhận có thể gây phản ứng miễn dịch nghiêm trọng, làm ngưng kết và phá huỷ hàng loạt hồng cầu, dẫn đến biến chứng nguy hiểm.",
-    "explanation": "Nếu truyền nhầm nhóm máu không tương thích, kháng thể trong huyết tương người nhận sẽ tấn công hồng cầu lạ được truyền vào, gây ngưng kết, phá huỷ hồng cầu hàng loạt, có thể dẫn đến sốc, suy thận, đe doạ tính mạng bệnh nhân."
+    "explanation": "Bước 1: Xét cơ chế miễn dịch khi đưa hồng cầu khác nhóm máu vào cơ thể người nhận.\nBước 2: Nếu không tương thích, kháng thể trong huyết tương người nhận nhận diện hồng cầu lạ, gây ngưng kết và phá huỷ hàng loạt, dẫn đến tắc mạch, sốc, suy thận và đe doạ tính mạng.\nBước 3: Kết luận bắt buộc phải kiểm tra sự tương thích nhóm máu trước khi truyền. Loại trừ các ý nói mọi nhóm máu đều truyền tự do được."
   },
   {
     "id": "Sci8_W35_Q9",
@@ -7571,15 +7571,15 @@ export const QUESTION_BANK_SCI8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi lặn sâu xuống nước, người thợ lặn cần phải lặn lên từ từ, không được ngoi lên mặt nước quá nhanh?",
     "options": [
-      "Vì áp suất nước tăng theo độ sâu; nếu ngoi lên quá nhanh, sự thay đổi áp suất đột ngột có thể gây bệnh giảm áp nguy hiểm do khí hoà tan trong cơ thể tạo bọt khí đột ngột",
+      "Vì áp suất nước càng giảm khi lặn càng sâu",
       "Vì áp suất nước không có bất kì sự thay đổi nào theo độ sâu",
       "Vì việc lặn lên nhanh hay chậm hoàn toàn không có bất kì ảnh hưởng nào đến sức khoẻ",
-      "Vì áp suất nước càng giảm khi lặn càng sâu"
+      "Vì áp suất nước tăng theo độ sâu; nếu ngoi lên quá nhanh, sự thay đổi áp suất đột ngột có thể gây bệnh giảm áp nguy hiểm do khí hoà tan trong cơ thể tạo bọt khí đột ngột"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì áp suất nước tăng theo độ sâu; nếu ngoi lên quá nhanh, sự thay đổi áp suất đột ngột có thể gây bệnh giảm áp nguy hiểm do khí hoà tan trong cơ thể tạo bọt khí đột ngột",
     "hint": "Áp suất nước tăng theo độ sâu; nếu ngoi lên quá nhanh, sự thay đổi áp suất đột ngột có thể gây bệnh giảm áp nguy hiểm.",
-    "explanation": "Áp suất nước tăng theo độ sâu; nếu ngoi lên quá nhanh, khí hoà tan trong máu và mô cơ thể không kịp thoát ra từ từ mà tạo bọt khí đột ngột, gây bệnh giảm áp nguy hiểm."
+    "explanation": "Bước 1: Áp dụng quy luật áp suất chất lỏng p = d · h tăng theo độ sâu h.\nBước 2: Ở sâu áp suất cao khiến nhiều khí hoà tan trong máu và mô; nếu ngoi lên quá nhanh, áp suất giảm đột ngột làm khí thoát ra thành bọt khí gây bệnh giảm áp nguy hiểm.\nBước 3: Kết luận thợ lặn phải lên từ từ để khí thoát ra an toàn. Loại trừ các ý nói áp suất không đổi hoặc giảm theo độ sâu."
   },
   {
     "id": "Sci8_W35_Q10",
@@ -7600,7 +7600,7 @@ export const QUESTION_BANK_SCI8 = [
     "correctIndex": 0,
     "correctAnswer": "Phân biệt công cơ học (tổng công việc, không tính thời gian) và công suất (tốc độ thực hiện) giúp tránh đánh giá sai lệch; một thiết bị có thể có tổng công lớn nhưng công suất thấp, hoặc ngược lại - cần cả hai chỉ số để đánh giá toàn diện",
     "hint": "Phân biệt công cơ học và công suất giúp tránh đánh giá sai lệch; một thiết bị có tổng công lớn nhưng công suất thấp (chậm) khác với thiết bị công suất cao nhưng tổng công nhỏ.",
-    "explanation": "Công cơ học (A) là tổng công việc không tính thời gian, công suất (P=A/t) là tốc độ hoàn thành; một thiết bị có A lớn nhưng mất nhiều thời gian sẽ có P thấp, cần đánh giá cả hai chỉ số để có kết luận chính xác."
+    "explanation": "Bước 1: Phân biệt công cơ học A (tổng công thực hiện, không xét thời gian) và công suất P = A / t (tốc độ thực hiện công).\nBước 2: Một máy có thể sinh công A lớn nhưng mất rất nhiều thời gian nên P thấp, hoặc ngược lại sinh công nhỏ rất nhanh nên P cao; cần cả hai chỉ số mới đánh giá đúng hiệu quả thiết bị.\nBước 3: Kết luận phải phân biệt rõ A và P trong thực tế cơ khí. Loại trừ các ý xem hai đại lượng giống hệt nhau hoặc chỉ cần xét công."
   }
 ];
 

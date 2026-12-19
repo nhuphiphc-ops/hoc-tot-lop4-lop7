@@ -85,6 +85,24 @@ export const STAGES_HG8 = [
   }
 ];
 
+export const TOPIC_CATEGORIES_HG8 = [
+  {
+    "id": "history",
+    "name": "Lịch Sử",
+    "color": "bg-rose-100 text-rose-800 border-rose-300"
+  },
+  {
+    "id": "geography",
+    "name": "Địa Lí",
+    "color": "bg-emerald-100 text-emerald-800 border-emerald-300"
+  },
+  {
+    "id": "review",
+    "name": "Ôn Tập & Đề Thi",
+    "color": "bg-amber-100 text-amber-800 border-amber-300"
+  }
+];
+
 export const WEEKS_METADATA_HG8 = {
   "1": {
     "title": "Các cuộc cách mạng tư sản tiêu biểu (Anh, Pháp)",
@@ -227,24 +245,6 @@ export const WEEKS_METADATA_HG8 = {
     "desc": "Đề kiểm tra tổng hợp cuối năm học: toàn bộ chương trình Lịch sử - Địa lí 8 (lịch sử thế giới, địa lí và lịch sử Việt Nam)."
   }
 };
-
-export const TOPIC_CATEGORIES_HG8 = [
-  {
-    "id": "history",
-    "name": "Lịch Sử",
-    "color": "bg-rose-100 text-rose-800 border-rose-300"
-  },
-  {
-    "id": "geography",
-    "name": "Địa Lí",
-    "color": "bg-emerald-100 text-emerald-800 border-emerald-300"
-  },
-  {
-    "id": "review",
-    "name": "Ôn Tập & Đề Thi",
-    "color": "bg-amber-100 text-amber-800 border-amber-300"
-  }
-];
 
 export const QUESTION_BANK_HG8 = [
   {
@@ -1936,17 +1936,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cách mạng tư sản Pháp bùng nổ vào năm nào?",
+    "question": "Khẩu hiệu nổi tiếng \"Tự do – Bình đẳng – Bác ái\" gắn liền với cuộc cách mạng tư sản nào?",
     "options": [
-      "1789",
-      "1848",
-      "1640",
-      "1776"
+      "Cách mạng tư sản Anh (thế kỉ XVII)",
+      "Cách mạng tư sản Hà Lan (thế kỉ XVI)",
+      "Cách mạng tư sản Pháp (1789)",
+      "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "1789",
-    "hint": "Cách mạng tư sản Pháp bùng nổ năm 1789, bắt đầu bằng sự kiện phá ngục Bastille.",
-    "explanation": "Cách mạng tư sản Pháp bùng nổ vào năm 1789, mở đầu bằng sự kiện quần chúng nhân dân Paris tấn công phá ngục Bastille."
+    "correctIndex": 2,
+    "correctAnswer": "Cách mạng tư sản Pháp (1789)",
+    "hint": "Khẩu hiệu này được khái quát từ tinh thần bản Tuyên ngôn Nhân quyền và Dân quyền năm 1789 ở châu Âu lục địa.",
+    "explanation": "Khẩu hiệu \"Tự do – Bình đẳng – Bác ái\" (Liberté, Égalité, Fraternité) ra đời và lan rộng từ Cách mạng tư sản Pháp (1789), thể hiện mục tiêu xoá bỏ chế độ đẳng cấp phong kiến và đề cao quyền con người, quyền công dân."
   },
   {
     "id": "HG8_W9_Q2",
@@ -1957,17 +1957,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cách mạng công nghiệp bắt đầu đầu tiên ở quốc gia nào?",
+    "question": "Ai là người chế tạo máy kéo sợi Jenny (1764), mở đầu cho làn sóng cải tiến kĩ thuật trong ngành dệt ở Anh?",
     "options": [
-      "Đức",
-      "Nga",
-      "Anh",
-      "Pháp"
+      "James Hargreaves",
+      "James Watt",
+      "George Stephenson",
+      "Robert Fulton"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Anh",
-    "hint": "Cách mạng công nghiệp bắt đầu đầu tiên ở nước Anh vào cuối thế kỉ XVIII.",
-    "explanation": "Cách mạng công nghiệp bắt đầu đầu tiên ở nước Anh vào cuối thế kỉ XVIII, nhờ những điều kiện thuận lợi mà nước Anh đã tích luỹ được."
+    "correctIndex": 0,
+    "correctAnswer": "James Hargreaves",
+    "hint": "Ông là một thợ mộc kiêm thợ dệt người Anh, đặt tên chiếc máy theo tên người con gái (hoặc vợ) của mình.",
+    "explanation": "Năm 1764, James Hargreaves chế tạo thành công máy kéo sợi Jenny, giúp một người thợ có thể kéo cùng lúc nhiều sợi vải thay vì một sợi như trước, mở màn cho hàng loạt phát minh kĩ thuật trong ngành dệt của Cách mạng công nghiệp Anh."
   },
   {
     "id": "HG8_W9_Q3",
@@ -1978,17 +1978,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chủ nghĩa Marx do hai nhà tư tưởng nào sáng lập?",
+    "question": "Tổ chức \"Đồng minh những người cộng sản\" đã uỷ nhiệm Karl Marx và Friedrich Engels soạn thảo văn kiện nào vào năm 1848?",
     "options": [
-      "George Washington và Thomas Jefferson",
-      "Saint-Simon và Fourier",
-      "James Watt và Adam Smith",
-      "Karl Marx và Friedrich Engels"
+      "Tuyên ngôn Độc lập Hoa Kỳ",
+      "Hiến chương nhân dân Anh",
+      "Tuyên ngôn Nhân quyền và Dân quyền",
+      "Tuyên ngôn của Đảng Cộng sản"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Karl Marx và Friedrich Engels",
-    "hint": "Chủ nghĩa Marx do Karl Marx và Friedrich Engels sáng lập.",
-    "explanation": "Chủ nghĩa Marx do hai nhà tư tưởng người Đức là Karl Marx và Friedrich Engels sáng lập, phát triển vào giữa thế kỉ XIX."
+    "correctAnswer": "Tuyên ngôn của Đảng Cộng sản",
+    "hint": "Đây là cương lĩnh cách mạng đầu tiên của chủ nghĩa Marx, công bố tại London vào tháng 2 năm 1848.",
+    "explanation": "Năm 1848, theo uỷ nhiệm của \"Đồng minh những người cộng sản\", Karl Marx và Friedrich Engels đã soạn thảo và công bố \"Tuyên ngôn của Đảng Cộng sản\" tại London, đánh dấu sự ra đời chính thức của chủ nghĩa xã hội khoa học."
   },
   {
     "id": "HG8_W9_Q4",
@@ -1999,17 +1999,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cuộc Duy tân Minh Trị ở Nhật Bản diễn ra vào năm nào?",
+    "question": "Dưới thời Minh Trị Thiên hoàng, kinh đô của Nhật Bản được chuyển từ Kyoto về thành phố nào (sau đó đổi tên thành Tokyo)?",
     "options": [
-      "1789",
-      "1868",
-      "1911",
-      "1848"
+      "Nagasaki",
+      "Edo",
+      "Yokohama",
+      "Osaka"
     ],
     "correctIndex": 1,
-    "correctAnswer": "1868",
-    "hint": "Cuộc Duy tân Minh Trị ở Nhật Bản bắt đầu vào năm 1868.",
-    "explanation": "Cuộc Duy tân Minh Trị ở Nhật Bản bắt đầu vào năm 1868, đưa Nhật Bản đi theo con đường phát triển tư bản chủ nghĩa."
+    "correctAnswer": "Edo",
+    "hint": "Thành phố này vốn là trung tâm quyền lực của Mạc phủ Tokugawa trước năm 1868.",
+    "explanation": "Sau khi lật đổ Mạc phủ Tokugawa năm 1868, chính quyền Minh Trị đã chuyển kinh đô từ Kyoto về thành phố Edo và đổi tên thành Tokyo (nghĩa là \"Đông Kinh\"), biến nơi đây thành trung tâm chính trị – cải cách của nước Nhật hiện đại."
   },
   {
     "id": "HG8_W9_Q5",
@@ -2020,17 +2020,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cách mạng tư sản Pháp được coi là một cuộc cách mạng tư sản triệt để hơn so với cách mạng tư sản Anh?",
+    "question": "So với cuộc Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ, Cách mạng tư sản Pháp (1789) có điểm khác biệt nổi bật nào về mục tiêu trực tiếp?",
     "options": [
-      "Vì cách mạng tư sản Anh diễn ra trước cách mạng Pháp nên đương nhiên kém triệt để hơn",
-      "Vì cách mạng tư sản Anh không xoá bỏ bất kì yếu tố phong kiến nào, trong khi Pháp giữ nguyên hoàn toàn chế độ phong kiến",
-      "Vì cách mạng tư sản Pháp đã xoá bỏ hoàn toàn chế độ quân chủ, lật đổ triệt để chế độ phong kiến, xoá bỏ hoàn toàn các đặc quyền đẳng cấp phong kiến; trong khi cách mạng tư sản Anh kết thúc bằng một sự thoả hiệp, duy trì hình thức quân chủ lập hiến",
-      "Vì cách mạng tư sản Pháp và Anh hoàn toàn giống hệt nhau về tính chất, mức độ triệt để"
+      "Đoàn kết với các vương triều phong kiến châu Âu để bảo vệ quyền lợi của Giáo hội",
+      "Đánh đuổi quân xâm lược ngoại bang để thành lập một nhà nước liên bang độc lập",
+      "Duy trì quyền lực tuyệt đối của nhà vua và quý tộc nhằm ổn định trật tự xã hội",
+      "Lật đổ chế độ phong kiến chuyên chế lâu đời ngay trong nước và xoá bỏ đặc quyền đẳng cấp"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì cách mạng tư sản Pháp đã xoá bỏ hoàn toàn chế độ quân chủ, lật đổ triệt để chế độ phong kiến, xoá bỏ hoàn toàn các đặc quyền đẳng cấp phong kiến; trong khi cách mạng tư sản Anh kết thúc bằng một sự thoả hiệp, duy trì hình thức quân chủ lập hiến",
-    "hint": "Cách mạng Pháp xoá bỏ hoàn toàn chế độ quân chủ và các đặc quyền phong kiến, trong khi cách mạng Anh kết thúc bằng thoả hiệp, duy trì hình thức quân chủ lập hiến.",
-    "explanation": "Cách mạng tư sản Pháp xoá bỏ hoàn toàn chế độ quân chủ (xử tử vua Louis XVI), trong khi cách mạng tư sản Anh kết thúc bằng thoả hiệp, duy trì hình thức quân chủ lập hiến, không xoá bỏ hoàn toàn tàn dư phong kiến như Pháp."
+    "correctIndex": 3,
+    "correctAnswer": "Lật đổ chế độ phong kiến chuyên chế lâu đời ngay trong nước và xoá bỏ đặc quyền đẳng cấp",
+    "hint": "Hãy so sánh kẻ thù chính của nhân dân Pháp năm 1789 (triều đại Bourbon trong nước) với kẻ thù của 13 thuộc địa Bắc Mỹ (thực dân Anh bên ngoài).",
+    "explanation": "Chiến tranh giành độc lập ở Bắc Mỹ vừa mang tính chất cách mạng tư sản vừa mang tính chất giải phóng dân tộc khỏi ách thống trị của thực dân Anh; trong khi đó, Cách mạng tư sản Pháp trực tiếp giải quyết mâu thuẫn nội tại gay gắt bằng việc lật đổ chế độ phong kiến chuyên chế Bourbon và xoá bỏ hệ thống ba đẳng cấp bất bình đẳng."
   },
   {
     "id": "HG8_W9_Q6",
@@ -2083,17 +2083,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản \"Tuyên ngôn Nhân quyền và Dân quyền\" của cách mạng tư sản Pháp đề cao",
+    "question": "Trong Cách mạng tư sản Anh giữa thế kỉ XVII, ai là người đứng đầu lực lượng quân đội Nghị viện đánh bại quân đội nhà vua?",
     "options": [
-      "chế độ đẳng cấp phong kiến hà khắc",
-      "quyền lực tuyệt đối của nhà vua",
-      "sự bất bình đẳng giữa các tầng lớp trong xã hội",
-      "quyền tự do, bình đẳng của con người"
+      "Maximilien Robespierre",
+      "George Washington",
+      "Oliver Cromwell",
+      "Napoléon Bonaparte"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "quyền tự do, bình đẳng của con người",
-    "hint": "Tuyên ngôn Nhân quyền và Dân quyền đề cao quyền tự do, bình đẳng của con người.",
-    "explanation": "Bản \"Tuyên ngôn Nhân quyền và Dân quyền\" đề cao những quyền tự do, bình đẳng cơ bản của con người, một tư tưởng tiến bộ của cách mạng Pháp."
+    "correctIndex": 2,
+    "correctAnswer": "Oliver Cromwell",
+    "hint": "Ông là thủ lĩnh phe quý tộc mới và tư sản trong Nghị viện Anh, sau này giữ chức Bảo hộ công.",
+    "explanation": "Oliver Cromwell là chỉ huy xuất sắc của quân đội Nghị viện trong cuộc nội chiến ở Anh (1642–1648). Ông xây dựng đội quân \"Sườn sắt\" có kỉ luật nghiêm, đánh bại quân đội của vua Charles I và đưa nước Anh bước vào thời kì Cộng hoà ngắn ngủi."
   },
   {
     "id": "HG8_W9_Q9",
@@ -2104,17 +2104,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Học thuyết giá trị thặng dư của chủ nghĩa Marx chỉ ra rằng lợi nhuận của giới chủ tư bản có nguồn gốc từ",
+    "question": "Đầu thế kỉ XIX, phong trào công nhân Anh đập phá máy móc vì cho rằng máy móc khiến họ mất việc làm có tên gọi là gì?",
     "options": [
-      "hoàn toàn từ các khoản viện trợ từ chính phủ",
-      "hoàn toàn từ nguồn vốn tự có ban đầu mà không liên quan đến lao động",
-      "hoàn toàn từ sự may mắn ngẫu nhiên trong kinh doanh",
-      "phần giá trị lao động thặng dư mà công nhân tạo ra nhưng không được trả công tương xứng"
+      "Phong trào Hiến chương",
+      "Cuộc khởi nghĩa Lyon",
+      "Phong trào Luddite (Lút-đai)",
+      "Công xã Paris"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "phần giá trị lao động thặng dư mà công nhân tạo ra nhưng không được trả công tương xứng",
-    "hint": "Học thuyết giá trị thặng dư chỉ ra lợi nhuận tư bản có nguồn gốc từ phần giá trị lao động thặng dư của công nhân không được trả công tương xứng.",
-    "explanation": "Học thuyết giá trị thặng dư phân tích rằng lợi nhuận của giới chủ tư bản có nguồn gốc từ phần giá trị lao động thặng dư mà công nhân tạo ra nhưng không được trả công tương xứng, đây là bản chất bóc lột của quan hệ sản xuất tư bản chủ nghĩa."
+    "correctIndex": 2,
+    "correctAnswer": "Phong trào Luddite (Lút-đai)",
+    "hint": "Tên gọi phong trào bắt nguồn từ nhân vật huyền thoại Ned Ludd trong giới thợ dệt Anh.",
+    "explanation": "Phong trào Luddite diễn ra mạnh mẽ ở Anh vào đầu thế kỉ XIX (nhất là giai đoạn 1811–1816). Đây là hình thức đấu tranh tự phát của công nhân thủ công khi họ đập phá máy dệt vì nghĩ rằng máy móc là nguyên nhân khiến mình thất nghiệp và giảm lương."
   },
   {
     "id": "HG8_W9_Q10",
@@ -3616,17 +3616,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chủ nghĩa Marx do hai nhà tư tưởng nào sáng lập?",
+    "question": "Cặp quốc gia/vùng lãnh thổ nào ở Đông Nam Á trở thành thuộc địa của thực dân Anh vào cuối thế kỉ XIX?",
     "options": [
-      "Karl Marx và Friedrich Engels",
-      "Saint-Simon và Fourier",
-      "George Washington và Thomas Jefferson",
-      "James Watt và Adam Smith"
+      "Indonesia và Đông Timor",
+      "Philippines và Việt Nam",
+      "Miến Điện (Myanmar) và Mã Lai",
+      "Lào và Campuchia"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Karl Marx và Friedrich Engels",
-    "hint": "Chủ nghĩa Marx do Karl Marx và Friedrich Engels sáng lập.",
-    "explanation": "Chủ nghĩa Marx do hai nhà tư tưởng người Đức là Karl Marx và Friedrich Engels sáng lập, phát triển vào giữa thế kỉ XIX."
+    "correctIndex": 2,
+    "correctAnswer": "Miến Điện (Myanmar) và Mã Lai",
+    "hint": "Thực dân Anh mở rộng từ Ấn Độ sang phía đông vịnh Bengal và xuống bán đảo Mã Lai.",
+    "explanation": "Vào cuối thế kỉ XIX, thực dân Anh hoàn tất việc xâm chiếm Miến Điện (nay là Myanmar, sáp nhập năm 1886) và bán đảo Mã Lai; trong khi Pháp chiếm Việt Nam – Lào – Campuchia, Hà Lan chiếm Indonesia và Mỹ thay Tây Ban Nha chiếm Philippines."
   },
   {
     "id": "HG8_W17_Q2",
@@ -3637,17 +3637,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chiến tranh thế giới thứ nhất diễn ra trong khoảng thời gian nào?",
+    "question": "Vụ ám sát Thái tử Áo – Hung ngày 28/6/1914 châm ngòi cho Chiến tranh thế giới thứ nhất diễn ra tại thành phố nào?",
     "options": [
-      "1904-1905",
-      "1914-1918",
-      "1939-1945",
-      "1789-1799"
+      "Berlin",
+      "Sarajevo",
+      "Vienna",
+      "London"
     ],
     "correctIndex": 1,
-    "correctAnswer": "1914-1918",
-    "hint": "Chiến tranh thế giới thứ nhất diễn ra từ năm 1914 đến năm 1918.",
-    "explanation": "Chiến tranh thế giới thứ nhất diễn ra trong khoảng thời gian từ năm 1914 đến năm 1918."
+    "correctAnswer": "Sarajevo",
+    "hint": "Đây là thủ phủ của vùng Bosnia thuộc đế quốc Áo – Hung thời bấy giờ.",
+    "explanation": "Ngày 28/6/1914, Thái tử kế vị đế quốc Áo – Hung Franz Ferdinand bị ám sát tại Sarajevo (Bosnia) bởi một phần tử dân tộc chủ nghĩa Serbia. Sự kiện này trở thành ngòi nổ trực tiếp khiến hệ thống liên minh quân sự ở châu Âu lao vào Chiến tranh thế giới thứ nhất."
   },
   {
     "id": "HG8_W17_Q3",
@@ -3658,17 +3658,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cách mạng tháng Mười Nga bùng nổ vào năm nào?",
+    "question": "Chiến hạm nào đã bắn phát súng lệnh mở màn cuộc tấn công Cung điện Mùa Đông trong Cách mạng tháng Mười Nga (1917)?",
     "options": [
-      "1917",
-      "1914",
-      "1789",
-      "1848"
+      "Tuần dương hạm Rạng Đông (Aurora)",
+      "Thiết giáp hạm Yamato",
+      "Thiết giáp hạm Potemkin",
+      "Tàu tuần dương Varyag"
     ],
     "correctIndex": 0,
-    "correctAnswer": "1917",
-    "hint": "Cách mạng tháng Mười Nga bùng nổ vào năm 1917.",
-    "explanation": "Cách mạng tháng Mười Nga bùng nổ vào tháng 10 năm 1917, dưới sự lãnh đạo của Vladimir Lenin và Đảng Bolshevik."
+    "correctAnswer": "Tuần dương hạm Rạng Đông (Aurora)",
+    "hint": "Tên tiếng Anh của chiến hạm này là Aurora, neo đậu trên sông Neva ở Petrograd.",
+    "explanation": "Đêm 25/10/1917 (theo lịch Nga cũ, tức 7/11/1917 theo dương lịch), phát súng lệnh từ tuần dương hạm Rạng Đông (Aurora) trên sông Neva đã mở màn cho cuộc tấn công đánh chiếm Cung điện Mùa Đông – sào huyệt cuối cùng của Chính phủ lâm thời tư sản."
   },
   {
     "id": "HG8_W17_Q4",
@@ -3679,17 +3679,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khí hậu Việt Nam mang tính chất chủ đạo là",
+    "question": "Loại gió nào hoạt động mạnh vào đầu mùa hạ ở vùng ven biển miền Trung Việt Nam, gây ra thời tiết khô nóng (hiệu ứng phơn)?",
     "options": [
-      "ôn đới lục địa",
-      "nhiệt đới ẩm gió mùa",
-      "hàn đới cực",
-      "sa mạc khô hạn"
+      "Gió mùa Đông Bắc từ lục địa Á – Âu",
+      "Gió Tây Nam vượt dãy Trường Sơn (gió Lào)",
+      "Gió biển thổi từ vịnh Bắc Bộ vào đất liền",
+      "Gió bắc thổi dọc theo vùng đồng bằng sông Hồng"
     ],
     "correctIndex": 1,
-    "correctAnswer": "nhiệt đới ẩm gió mùa",
-    "hint": "Khí hậu Việt Nam mang tính chất chủ đạo là nhiệt đới ẩm gió mùa.",
-    "explanation": "Khí hậu Việt Nam mang tính chất chủ đạo là nhiệt đới ẩm gió mùa, đặc trưng bởi nền nhiệt độ cao quanh năm, độ ẩm lớn."
+    "correctAnswer": "Gió Tây Nam vượt dãy Trường Sơn (gió Lào)",
+    "hint": "Khi khối khí ẩm đi qua sườn tây dãy Trường Sơn, nó trút mưa rồi tràn xuống sườn đông trở nên khô và nóng.",
+    "explanation": "Vào đầu mùa hạ, gió Tây Nam mang theo ẩm từ vịnh Bengal thổi vào nước ta; khi bị dãy Trường Sơn chắn lại, gió trút hết mưa ở sườn tây rồi tràn xuống sườn đông (Bắc Trung Bộ và một phần Nam Trung Bộ) dưới dạng gió khô nóng, thường gọi là gió Lào hay hiệu ứng phơn."
   },
   {
     "id": "HG8_W17_Q5",
@@ -3700,17 +3700,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cách mạng tư sản Pháp được coi là một cuộc cách mạng tư sản triệt để hơn so với cách mạng tư sản Anh?",
+    "question": "Điểm giống nhau cơ bản giữa Cách mạng tư sản Anh (thế kỉ XVII) và Cách mạng tư sản Pháp (1789) là gì?",
     "options": [
-      "Vì cách mạng tư sản Anh không xoá bỏ bất kì yếu tố phong kiến nào",
-      "Vì cách mạng tư sản Pháp đã xoá bỏ hoàn toàn chế độ quân chủ, lật đổ triệt để chế độ phong kiến; trong khi cách mạng tư sản Anh kết thúc bằng một sự thoả hiệp, duy trì hình thức quân chủ lập hiến",
-      "Vì cách mạng tư sản Pháp và Anh hoàn toàn giống hệt nhau về tính chất",
-      "Vì cách mạng tư sản Anh diễn ra trước cách mạng Pháp nên đương nhiên kém triệt để hơn"
+      "Đều nổ ra chủ yếu nhằm giành độc lập thoát khỏi ách thống trị của ngoại bang",
+      "Đều xoá bỏ rào cản phong kiến, mở đường cho nền kinh tế tư bản chủ nghĩa phát triển",
+      "Đều do giai cấp công nhân công nghiệp lãnh đạo nhằm xây dựng chủ nghĩa xã hội",
+      "Đều thiết lập ngay chế độ cộng hoà vĩnh viễn và không bao giờ khôi phục ngôi vua"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Vì cách mạng tư sản Pháp đã xoá bỏ hoàn toàn chế độ quân chủ, lật đổ triệt để chế độ phong kiến; trong khi cách mạng tư sản Anh kết thúc bằng một sự thoả hiệp, duy trì hình thức quân chủ lập hiến",
-    "hint": "Cách mạng Pháp xoá bỏ hoàn toàn chế độ quân chủ và các đặc quyền phong kiến, trong khi cách mạng Anh kết thúc bằng thoả hiệp, duy trì hình thức quân chủ lập hiến.",
-    "explanation": "Cách mạng tư sản Pháp xoá bỏ hoàn toàn chế độ quân chủ, trong khi cách mạng tư sản Anh kết thúc bằng thoả hiệp, duy trì hình thức quân chủ lập hiến, không xoá bỏ hoàn toàn tàn dư phong kiến như Pháp."
+    "correctAnswer": "Đều xoá bỏ rào cản phong kiến, mở đường cho nền kinh tế tư bản chủ nghĩa phát triển",
+    "hint": "Xét về kết quả lịch sử chung, cả hai cuộc cách mạng đều phục vụ sự đi lên của giai cấp nào?",
+    "explanation": "Mặc dù diễn ra với hình thức và mức độ triệt để khác nhau (Anh đi tới quân chủ lập hiến, Pháp xoá bỏ triệt để chế độ phong kiến và lập nền cộng hoà), cả hai cuộc cách mạng đều mở đường cho phương thức sản xuất tư bản chủ nghĩa phát triển mạnh mẽ."
   },
   {
     "id": "HG8_W17_Q6",
@@ -3721,17 +3721,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao địa hình đồi núi chiếm phần lớn diện tích Việt Nam lại có ảnh hưởng quan trọng đến sự phân bố dân cư và hoạt động kinh tế của cả nước?",
+    "question": "Đặc điểm hướng núi vòng cung (Sông Gâm, Ngân Sơn, Bắc Sơn, Đông Triều) ở vùng Đông Bắc nước ta có tác động như thế nào đến khí hậu mùa đông?",
     "options": [
-      "Vì đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn nên dân cư thưa thớt; đồng bằng có đất màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp, xây dựng hạ tầng nên tập trung phần lớn dân cư và hoạt động kinh tế",
-      "Vì khu vực đồi núi luôn luôn có mật độ dân cư đông đúc hơn nhiều so với khu vực đồng bằng",
-      "Vì địa hình đồi núi hoàn toàn không có bất kì ảnh hưởng nào đến sự phân bố dân cư hay hoạt động kinh tế",
-      "Vì toàn bộ hoạt động kinh tế của Việt Nam đều tập trung hoàn toàn ở khu vực đồi núi"
+      "Gây ra thời tiết khô nóng gay gắt kiểu hoang mạc trên toàn bộ vùng Đông Bắc vào tháng 1",
+      "Tạo hành lang hút gió mùa Đông Bắc tràn sâu xuống phía nam khiến miền Bắc có mùa đông lạnh",
+      "Đẩy toàn bộ khối không khí lạnh quay ngược lên phía bắc trước khi vào lãnh thổ nước ta",
+      "Chắn hoàn toàn gió mùa Đông Bắc làm cho vùng Đông Bắc nóng ẩm quanh năm như miền Nam"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn nên dân cư thưa thớt; đồng bằng có đất màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp, xây dựng hạ tầng nên tập trung phần lớn dân cư và hoạt động kinh tế",
-    "hint": "Đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn nên dân cư thưa thớt; đồng bằng có đất màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp, xây dựng hạ tầng nên tập trung phần lớn dân cư và hoạt động kinh tế.",
-    "explanation": "Địa hình đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn khiến dân cư thưa thớt hơn; đồng bằng có đất phù sa màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp, xây dựng hạ tầng nên tập trung phần lớn dân cư, hoạt động kinh tế."
+    "correctIndex": 1,
+    "correctAnswer": "Tạo hành lang hút gió mùa Đông Bắc tràn sâu xuống phía nam khiến miền Bắc có mùa đông lạnh",
+    "hint": "Các cánh cung núi này mở rộng về phía bắc và chụm lại ở Tam Đảo, giống như hình chiếc phễu đón gió.",
+    "explanation": "Bốn cánh cung núi lớn ở Đông Bắc mở rộng về phía bắc và quy tụ tại vùng Tam Đảo đã tạo thành những hành lang tự nhiên thuận lợi đón gió mùa Đông Bắc tràn thẳng xuống đồng bằng Bắc Bộ và Bắc Trung Bộ, làm mùa đông miền Bắc lạnh hơn so với các nơi cùng vĩ độ."
   },
   {
     "id": "HG8_W17_Q7",
@@ -3826,17 +3826,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cách mạng tư sản Pháp bùng nổ vào năm nào?",
+    "question": "Năm 1871, chính quyền kiểu mới đầu tiên của giai cấp công nhân thế giới (tồn tại trong 72 ngày) đã ra đời tại thủ đô nào?",
     "options": [
-      "1776",
-      "1848",
-      "1640",
-      "1789"
+      "Paris (Pháp)",
+      "Berlin (Đức)",
+      "London (Anh)",
+      "Moscow (Nga)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "1789",
-    "hint": "Cách mạng tư sản Pháp bùng nổ năm 1789.",
-    "explanation": "Cách mạng tư sản Pháp bùng nổ vào năm 1789, mở đầu bằng sự kiện phá ngục Bastille."
+    "correctIndex": 0,
+    "correctAnswer": "Paris (Pháp)",
+    "hint": "Chính quyền này ra đời vào ngày 18/3/1871 sau cuộc khởi nghĩa của công nhân và nhân dân lao động ở Pháp.",
+    "explanation": "Ngày 18/3/1871, giai cấp công nhân và nhân dân lao động thủ đô Paris (Pháp) đã đứng lên giành chính quyền và thành lập Công xã Paris. Dù chỉ tồn tại 72 ngày (18/3–28/5/1871), đây là nhà nước kiểu mới đầu tiên do giai cấp vô sản lập nên trong lịch sử."
   },
   {
     "id": "HG8_W18_Q2",
@@ -3847,17 +3847,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cuộc Duy tân Minh Trị ở Nhật Bản diễn ra vào năm nào?",
+    "question": "Vị vua nào của vương quốc Xiêm (Thái Lan) đã tiến hành các cuộc cải cách tiến bộ cuối thế kỉ XIX, giúp đất nước giữ được nền độc lập tương đối?",
     "options": [
-      "1848",
-      "1911",
-      "1789",
-      "1868"
+      "Vua Tự Đức",
+      "Vua Minh Trị",
+      "Vua Chulalongkorn (Rama V)",
+      "Vua Mongkut (Rama IV)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "1868",
-    "hint": "Cuộc Duy tân Minh Trị ở Nhật Bản bắt đầu vào năm 1868.",
-    "explanation": "Cuộc Duy tân Minh Trị ở Nhật Bản bắt đầu vào năm 1868, đưa Nhật Bản đi theo con đường phát triển tư bản chủ nghĩa."
+    "correctIndex": 2,
+    "correctAnswer": "Vua Chulalongkorn (Rama V)",
+    "hint": "Ông trị vì nước Xiêm từ năm 1868 đến 1910 và tiếp nối đường lối canh tân đất nước.",
+    "explanation": "Dưới thời vua Chulalongkorn (Rama V, trị vì 1868–1910), Xiêm tiến hành cải cách sâu rộng về hành chính, giáo dục, quân sự, tài chính và thực hiện chính sách ngoại giao mềm dẻo giữa Anh và Pháp, nhờ đó trở thành nước duy nhất ở Đông Nam Á không bị biến thành thuộc địa."
   },
   {
     "id": "HG8_W18_Q3",
@@ -3868,17 +3868,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việt Nam có đường biên giới trên đất liền tiếp giáp với các quốc gia nào?",
+    "question": "Điểm cực Bắc trên đất liền của lãnh thổ Việt Nam nằm tại địa danh nổi tiếng nào?",
     "options": [
-      "Trung Quốc, Lào, Campuchia",
-      "Nhật Bản, Hàn Quốc, Triều Tiên",
-      "Indonesia, Malaysia, Philippines",
-      "Thái Lan, Myanmar, Ấn Độ"
+      "Mũi Đôi",
+      "A Pa Chải",
+      "Mũi Cà Mau",
+      "Lũng Cú"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Trung Quốc, Lào, Campuchia",
-    "hint": "Việt Nam có đường biên giới trên đất liền tiếp giáp với Trung Quốc, Lào và Campuchia.",
-    "explanation": "Việt Nam có đường biên giới trên đất liền tiếp giáp với ba quốc gia: Trung Quốc ở phía bắc, Lào và Campuchia ở phía tây."
+    "correctIndex": 3,
+    "correctAnswer": "Lũng Cú",
+    "hint": "Đây là nơi đặt cột cờ thiêng liêng ở vùng núi đá phía bắc nước ta, gắn liền với vĩ độ khoảng 23°23′B.",
+    "explanation": "Điểm cực Bắc trên đất liền của Việt Nam nằm tại Lũng Cú (vĩ độ khoảng 23°23′B). Các địa danh còn lại lần lượt tương ứng với cực Nam (Mũi Cà Mau), cực Tây (A Pa Chải) và cực Đông (Mũi Đôi)."
   },
   {
     "id": "HG8_W18_Q4",
@@ -3889,17 +3889,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Than đá, một trong những loại khoáng sản quan trọng của Việt Nam, tập trung chủ yếu ở",
+    "question": "Mỏ quặng a-pa-tít lớn của Việt Nam (dùng làm nguyên liệu sản xuất phân lân) tập trung chủ yếu ở khu vực nào?",
     "options": [
-      "tỉnh Quảng Ninh",
-      "tỉnh Cà Mau",
-      "tỉnh Lâm Đồng",
-      "tỉnh Kiên Giang"
+      "Thạch Khê (Hà Tĩnh)",
+      "Hòa Phát (Hải Dương)",
+      "Cam Đường (Lào Cai)",
+      "Cẩm Phả (Quảng Ninh)"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "tỉnh Quảng Ninh",
-    "hint": "Than đá của Việt Nam tập trung chủ yếu ở tỉnh Quảng Ninh.",
-    "explanation": "Than đá của Việt Nam tập trung chủ yếu ở tỉnh Quảng Ninh, vùng có trữ lượng than lớn nhất cả nước."
+    "correctIndex": 2,
+    "correctAnswer": "Cam Đường (Lào Cai)",
+    "hint": "Vùng mỏ này nằm ở khu vực miền núi phía Bắc, dọc bờ sông Hồng đoạn chảy qua tỉnh Lào Cai.",
+    "explanation": "Quặng a-pa-tít – nguyên liệu chủ yếu để sản xuất phân lân phục vụ nông nghiệp – tập trung lớn nhất tại khu vực Cam Đường (tỉnh Lào Cai). Cẩm Phả nổi tiếng về than đá, còn Thạch Khê nổi tiếng về quặng sắt."
   },
   {
     "id": "HG8_W18_Q5",
@@ -4666,17 +4666,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "geography",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việt Nam được đánh giá là quốc gia có",
+    "question": "Tính đa dạng sinh học cao của Việt Nam được thể hiện rõ nhất qua yếu tố nào sau đây?",
     "options": [
-      "hoàn toàn không có bất kì loài sinh vật đặc hữu nào",
-      "chỉ có duy nhất một loài thực vật và một loài động vật",
-      "hệ sinh vật nghèo nàn nhất thế giới",
-      "hệ sinh vật (thực vật, động vật) đa dạng, phong phú vào bậc cao trên thế giới"
+      "Chỉ tồn tại duy nhất một kiểu rừng nhiệt đới rụng lá theo mùa",
+      "Toàn bộ động vật hoang dã bản địa đều chỉ phân bố ở vùng đồng bằng ven biển",
+      "Sự phong phú về thành phần loài, kiểu hệ sinh thái và nguồn gen quý hiếm",
+      "Số lượng loài thực vật ôn đới chiếm tỉ lệ tuyệt đối trên cả nước"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "hệ sinh vật (thực vật, động vật) đa dạng, phong phú vào bậc cao trên thế giới",
-    "hint": "Việt Nam được đánh giá là quốc gia có hệ sinh vật đa dạng, phong phú vào bậc cao trên thế giới.",
-    "explanation": "Việt Nam được đánh giá là quốc gia có hệ sinh vật (thực vật, động vật) đa dạng, phong phú vào bậc cao trên thế giới, là một trong những trung tâm đa dạng sinh học quan trọng của khu vực Đông Nam Á."
+    "correctIndex": 2,
+    "correctAnswer": "Sự phong phú về thành phần loài, kiểu hệ sinh thái và nguồn gen quý hiếm",
+    "hint": "Đa dạng sinh học luôn được đánh giá dựa trên ba cấp độ cơ bản: loài, hệ sinh thái và di truyền (nguồn gen).",
+    "explanation": "Đa dạng sinh học của Việt Nam thể hiện nổi bật ở cả ba cấp độ: sự giàu có về thành phần loài (hàng chục nghìn loài thực vật và động vật, nhiều loài đặc hữu), sự đa dạng về hệ sinh thái (rừng nhiệt đới, rừng ngập mặn, rạn san hô, đất ngập nước...) và nguồn gen quý hiếm."
   },
   {
     "id": "HG8_W22_Q2",
@@ -5716,17 +5716,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hai hệ thống sông lớn nhất Việt Nam là",
+    "question": "Sông ngòi Việt Nam có hai mùa nước rõ rệt là mùa lũ và mùa cạn chủ yếu do yếu tố nào chi phối?",
     "options": [
-      "sông Volga và sông Ob",
-      "sông Danube và sông Rhine",
-      "sông Hồng và sông Mekong (Cửu Long)",
-      "sông Nile và sông Amazon"
+      "Tốc độ bốc hơi nước từ các đập thuỷ lợi lớn ở vùng đồng bằng",
+      "Sự tan chảy băng tuyết quanh năm trên dãy Hoàng Liên Sơn",
+      "Hoạt động của thuỷ triều tại vùng hồ chứa miền núi phía Bắc",
+      "Chế độ mưa theo mùa của khí hậu nhiệt đới ẩm gió mùa"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "sông Hồng và sông Mekong (Cửu Long)",
-    "hint": "Hai hệ thống sông lớn nhất Việt Nam là sông Hồng và sông Mekong (Cửu Long).",
-    "explanation": "Hai hệ thống sông lớn nhất Việt Nam là sông Hồng ở miền Bắc và sông Mekong (Cửu Long) ở miền Nam, bồi đắp nên hai đồng bằng châu thổ rộng lớn."
+    "correctIndex": 3,
+    "correctAnswer": "Chế độ mưa theo mùa của khí hậu nhiệt đới ẩm gió mùa",
+    "hint": "Nguồn cung cấp nước chủ yếu cho sông ngòi nước ta đến từ đâu?",
+    "explanation": "Nguồn cung cấp nước chủ yếu cho sông ngòi Việt Nam là nước mưa. Do khí hậu nhiệt đới ẩm gió mùa có một mùa mưa nhiều và một mùa ít mưa (mùa khô) rõ rệt, chế độ nước sông cũng biến đổi theo hai mùa tương ứng: mùa lũ trùng với mùa mưa và mùa cạn trùng với mùa khô."
   },
   {
     "id": "HG8_W27_Q2",
@@ -5737,17 +5737,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nhóm đất phù sa ở Việt Nam tập trung chủ yếu ở",
+    "question": "Biện pháp nào giúp hạn chế hiệu quả tình trạng rửa trôi và xói mòn đất khi canh tác trên vùng đồi núi dốc ở Việt Nam?",
     "options": [
-      "chỉ duy nhất ở khu vực quần đảo Trường Sa",
-      "không tập trung ở bất kì khu vực nào",
-      "các vùng núi cao trên 2.000m",
-      "các vùng đồng bằng châu thổ"
+      "Làm ruộng bậc thang, đào hố vảy cá và trồng cây theo đường đồng mức",
+      "Thường xuyên cày xới đất theo chiều thẳng đứng từ đỉnh núi xuống chân núi",
+      "Chặt bỏ toàn bộ rừng đầu nguồn để mở rộng diện tích trồng lúa nước",
+      "Đốt nương làm rẫy liên tục nhiều năm trên các sườn núi dốc đứng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "các vùng đồng bằng châu thổ",
-    "hint": "Nhóm đất phù sa tập trung chủ yếu ở các vùng đồng bằng châu thổ.",
-    "explanation": "Nhóm đất phù sa ở Việt Nam tập trung chủ yếu ở các vùng đồng bằng châu thổ như Đồng bằng sông Hồng, Đồng bằng sông Cửu Long."
+    "correctIndex": 0,
+    "correctAnswer": "Làm ruộng bậc thang, đào hố vảy cá và trồng cây theo đường đồng mức",
+    "hint": "Những kĩ thuật canh tác này giúp làm chậm dòng chảy mặt và giữ lại lớp đất màu trên sườn dốc.",
+    "explanation": "Khi canh tác trên đất dốc, việc làm ruộng bậc thang, đào hố vảy cá và trồng cây theo đường đồng mức tạo ra các bậc chắn ngang dòng chảy của nước mưa, giúp giảm tốc độ dòng chảy mặt, hạn chế rửa trôi chất dinh dưỡng và chống xói mòn đất hiệu quả."
   },
   {
     "id": "HG8_W27_Q3",
@@ -5800,17 +5800,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao sông ngòi ở miền Trung Việt Nam thường có đặc điểm ngắn, dốc, chảy xiết hơn nhiều so với sông ngòi ở miền Bắc và miền Nam?",
+    "question": "Vì sao Đồng bằng sông Cửu Long lại dễ bị xâm nhập mặn nghiêm trọng vào mùa khô hằng năm?",
     "options": [
-      "Vì miền Trung có địa hình rộng, bằng phẳng hơn nhiều so với miền Bắc và miền Nam",
-      "Vì sông ngòi ở miền Trung hoàn toàn không có bất kì đặc điểm khác biệt nào",
-      "Vì các con sông ở miền Trung hoàn toàn không bắt nguồn từ vùng núi",
-      "Vì địa hình miền Trung hẹp ngang, dãy Trường Sơn nằm sát biển, khiến sông chỉ có quãng đường ngắn để chảy ra biển, tạo nên độ dốc lớn, dòng chảy xiết"
+      "Nhóm đất chủ yếu ở đây là đất feralit đỏ vàng trên đá bazan có khả năng tự sinh muối cao",
+      "Mùa khô ở vùng này trùng với thời điểm băng tuyết tan trên đỉnh núi cao gây vỡ đê ven sông",
+      "Địa hình thấp phẳng, kênh rạch dày đặc, lượng nước ngọt đổ về giảm mạnh và triều cường đẩy nước mặn vào sâu",
+      "Khu vực có nhiều dãy núi cao sát biển ngăn cản hoàn toàn gió mùa mùa hè mang hơi ẩm vào đất liền"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì địa hình miền Trung hẹp ngang, dãy Trường Sơn nằm sát biển, khiến sông chỉ có quãng đường ngắn để chảy ra biển, tạo nên độ dốc lớn, dòng chảy xiết",
-    "hint": "Địa hình miền Trung hẹp ngang, dãy Trường Sơn nằm sát biển, khiến sông chỉ có quãng đường ngắn để chảy ra biển, tạo nên độ dốc lớn, dòng chảy xiết.",
-    "explanation": "Địa hình miền Trung hẹp ngang với dãy Trường Sơn nằm sát biển khiến các con sông chỉ có quãng đường ngắn để chảy từ núi ra biển, tạo nên độ dốc lớn, dòng chảy xiết, đặc biệt nghiêm trọng vào mùa mưa lũ."
+    "correctIndex": 2,
+    "correctAnswer": "Địa hình thấp phẳng, kênh rạch dày đặc, lượng nước ngọt đổ về giảm mạnh và triều cường đẩy nước mặn vào sâu",
+    "hint": "Hãy nghĩ đến sự cân bằng giữa lưu lượng nước ngọt từ thượng nguồn sông Mê Kông đổ ra và lực đẩy của nước biển vào mùa khô.",
+    "explanation": "Vào mùa khô, lượng mưa ít và lưu lượng nước ngọt từ sông Mê Kông chảy về giảm mạnh, không đủ lực đẩy lùi nước biển. Kết hợp với địa hình đồng bằng thấp phẳng, ba mặt giáp biển và mạng lưới sông rạch chằng chịt, thuỷ triều dễ dàng đưa nước mặn xâm nhập sâu vào nội đồng."
   },
   {
     "id": "HG8_W27_Q6",
@@ -6766,17 +6766,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nhà Nguyễn được thành lập vào năm nào?",
+    "question": "Quốc hiệu \"Việt Nam\" được đặt lần đầu tiên dưới triều vị vua nào của nhà Nguyễn?",
     "options": [
-      "1945",
-      "1858",
-      "1802",
-      "1789"
+      "Vua Minh Mạng (1839)",
+      "Vua Hàm Nghi (1885)",
+      "Vua Tự Đức (1862)",
+      "Vua Gia Long (1804)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "1802",
-    "hint": "Nhà Nguyễn được thành lập vào năm 1802.",
-    "explanation": "Nhà Nguyễn được thành lập vào năm 1802, sau khi Nguyễn Ánh lên ngôi hoàng đế, lấy niên hiệu Gia Long."
+    "correctIndex": 3,
+    "correctAnswer": "Vua Gia Long (1804)",
+    "hint": "Vị vua sáng lập vương triều Nguyễn đã chính thức sử dụng quốc hiệu này hai năm sau khi lên ngôi (1802).",
+    "explanation": "Năm 1802, Nguyễn Ánh lên ngôi lấy niên hiệu Gia Long. Đến năm 1804, vua Gia Long chính thức đặt quốc hiệu nước ta là Việt Nam; sau đó đến năm 1839, vua Minh Mạng mới đổi quốc hiệu thành Đại Nam."
   },
   {
     "id": "HG8_W32_Q2",
@@ -6787,17 +6787,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thực dân Pháp chính thức nổ súng xâm lược Việt Nam vào năm nào?",
+    "question": "Câu nói bất hủ \"Bao giờ người Tây nhổ hết cỏ nước Nam thì mới hết người Nam đánh Tây\" là của vị anh hùng dân tộc nào ở Nam Kỳ?",
     "options": [
-      "1930",
-      "1858",
-      "1945",
-      "1802"
+      "Nguyễn Trung Trực",
+      "Trương Định",
+      "Phan Thanh Giản",
+      "Nguyễn Trường Tộ"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "1858",
-    "hint": "Thực dân Pháp chính thức nổ súng xâm lược Việt Nam vào năm 1858.",
-    "explanation": "Thực dân Pháp chính thức nổ súng xâm lược Việt Nam vào năm 1858, tấn công vào bán đảo Sơn Trà (Đà Nẵng)."
+    "correctIndex": 0,
+    "correctAnswer": "Nguyễn Trung Trực",
+    "hint": "Ông nổi tiếng với chiến công đốt cháy tàu chiến Éspérance của Pháp trên sông Vàm Cỏ Đông (Nhật Tảo) và đánh chiếm đồn Rạch Giá.",
+    "explanation": "Đây là lời khẳng định đanh thép, bất khuất của Nguyễn Trung Trực trước thực dân Pháp khi bị chúng bắt và xử tử tại Rạch Giá năm 1868, trở thành biểu tượng cho ý chí kháng chiến kiên cường của nhân dân Nam Kỳ."
   },
   {
     "id": "HG8_W32_Q3",
@@ -6808,17 +6808,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phong trào Cần Vương bùng nổ sau sự kiện nào?",
+    "question": "Ngày 13/7/1885, sau khi cuộc phản công tại kinh thành Huế thất bại, ai đã nhân danh vua Hàm Nghi ban chiếu Cần Vương kêu gọi nhân dân giúp vua cứu nước?",
     "options": [
-      "Thực dân Pháp hoàn toàn rút quân khỏi Việt Nam",
-      "Nhà Nguyễn được thành lập",
-      "Cách mạng tháng Tám thành công",
-      "Vua Hàm Nghi ra chiếu Cần Vương kêu gọi nhân dân chống Pháp (1885)"
+      "Nguyễn Tri Phương",
+      "Hoàng Diệu",
+      "Tôn Thất Thuyết",
+      "Phan Đình Phùng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vua Hàm Nghi ra chiếu Cần Vương kêu gọi nhân dân chống Pháp (1885)",
-    "hint": "Phong trào Cần Vương bùng nổ sau khi vua Hàm Nghi ra chiếu Cần Vương năm 1885.",
-    "explanation": "Phong trào Cần Vương bùng nổ sau khi vua Hàm Nghi ra chiếu Cần Vương vào năm 1885, kêu gọi nhân dân cả nước đứng lên chống thực dân Pháp."
+    "correctIndex": 2,
+    "correctAnswer": "Tôn Thất Thuyết",
+    "hint": "Ông là Thượng thư Bộ Binh, người đứng đầu phe chủ chiến trong triều đình Huế lúc bấy giờ.",
+    "explanation": "Sau khi cuộc phản công quân Pháp tại kinh thành Huế (đêm 4 rạng 5/7/1885) thất bại, Tôn Thất Thuyết đưa vua Hàm Nghi chạy ra sơn phòng Tân Sở (Quảng Trị) và ngày 13/7/1885 đã nhân danh nhà vua xuống chiếu Cần Vương, mở đầu phong trào vũ trang chống Pháp rộng khắp cuối thế kỉ XIX."
   },
   {
     "id": "HG8_W32_Q4",
@@ -6829,17 +6829,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cuộc khởi nghĩa Yên Thế do ai lãnh đạo?",
+    "question": "Trong phong trào Cần Vương cuối thế kỉ XIX, cuộc khởi nghĩa Ba Đình (1886–1887) diễn ra tại tỉnh nào?",
     "options": [
-      "Phan Bội Châu",
-      "Phan Đình Phùng",
-      "Phan Châu Trinh",
-      "Hoàng Hoa Thám"
+      "Hà Tĩnh",
+      "Thanh Hoá",
+      "Hưng Yên",
+      "Quảng Ngãi"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Hoàng Hoa Thám",
-    "hint": "Cuộc khởi nghĩa Yên Thế do Hoàng Hoa Thám lãnh đạo.",
-    "explanation": "Cuộc khởi nghĩa Yên Thế, kéo dài gần 30 năm, do Hoàng Hoa Thám lãnh đạo, diễn ra chủ yếu tại vùng núi rừng Yên Thế, tỉnh Bắc Giang."
+    "correctIndex": 1,
+    "correctAnswer": "Thanh Hoá",
+    "hint": "Căn cứ kháng chiến này nằm ở vùng đồng bằng trũng thuộc huyện Nga Sơn ngày nay.",
+    "explanation": "Khởi nghĩa Ba Đình (1886–1887) do Phạm Bành và Đinh Công Tráng lãnh đạo, xây dựng căn cứ kiên cố gồm ba làng Mậu Thịnh, Thượng Thọ, Mỹ Khê (huyện Nga Sơn, tỉnh Thanh Hoá), gây cho thực dân Pháp nhiều tổn thất nặng nề."
   },
   {
     "id": "HG8_W32_Q5",
@@ -6871,17 +6871,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cuộc khởi nghĩa Yên Thế lại có thể duy trì, kéo dài gần 30 năm, lâu hơn nhiều so với các cuộc khởi nghĩa khác trong phong trào Cần Vương?",
+    "question": "Điểm tiến bộ nổi bật của Việt Nam Quang phục hội (1912) so với Duy tân hội (1904) do Phan Bội Châu thành lập là gì?",
     "options": [
-      "Nghĩa quân tận dụng địa hình núi rừng hiểm trở để xây dựng căn cứ, áp dụng chiến thuật du kích linh hoạt, đồng thời nhận được sự ủng hộ chặt chẽ của nhân dân địa phương",
-      "Vì nghĩa quân Yên Thế có vũ khí hiện đại vượt trội hơn hẳn so với quân đội Pháp",
-      "Vì cuộc khởi nghĩa này hoàn toàn không gặp phải bất kì khó khăn nào",
-      "Vì thực dân Pháp hoàn toàn không có bất kì nỗ lực nào trong việc đàn áp cuộc khởi nghĩa"
+      "Từ bỏ hoàn toàn mục tiêu giành độc lập để thoả hiệp làm việc trong chính quyền thực dân",
+      "Chủ trương kêu gọi thực dân Pháp tự nguyện trao trả quyền tự trị thông qua cải cách ôn hoà",
+      "Chuyển mục tiêu từ xây dựng chế độ quân chủ lập hiến sang thành lập nước Cộng hoà Dân quốc Việt Nam",
+      "Quay trở lại mục tiêu khôi phục quyền lực chuyên chế của triều đình nhà Nguyễn như thời Gia Long"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nghĩa quân tận dụng địa hình núi rừng hiểm trở để xây dựng căn cứ, áp dụng chiến thuật du kích linh hoạt, đồng thời nhận được sự ủng hộ chặt chẽ của nhân dân địa phương",
-    "hint": "Nghĩa quân tận dụng địa hình núi rừng hiểm trở, áp dụng chiến thuật du kích linh hoạt, nhận được sự ủng hộ chặt chẽ của nhân dân địa phương, giúp trụ vững trong thời gian dài.",
-    "explanation": "Nghĩa quân Yên Thế tận dụng địa hình núi rừng hiểm trở để xây dựng căn cứ, áp dụng chiến thuật du kích linh hoạt (đánh nhanh, rút nhanh), đồng thời nhận được sự ủng hộ chặt chẽ của nhân dân địa phương."
+    "correctIndex": 2,
+    "correctAnswer": "Chuyển mục tiêu từ xây dựng chế độ quân chủ lập hiến sang thành lập nước Cộng hoà Dân quốc Việt Nam",
+    "hint": "Hãy nhớ ảnh hưởng của Cách mạng Tân Hợi (1911) ở Trung Quốc đối với tư tưởng chính trị của Phan Bội Châu.",
+    "explanation": "Duy tân hội (1904) đặt mục tiêu giành độc lập để thiết lập chế độ quân chủ lập hiến. Sau thắng lợi của Cách mạng Tân Hợi (1911) ở Trung Quốc, năm 1912 Phan Bội Châu lập Việt Nam Quang phục hội với tôn chỉ tiến bộ hơn: đánh đuổi giặc Pháp, khôi phục nước Việt Nam, thành lập nước Cộng hoà Dân quốc Việt Nam."
   },
   {
     "id": "HG8_W32_Q7",
@@ -6934,17 +6934,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hiệp ước Hác-măng và Hiệp ước Pa-tơ-nốt (1883-1884) đánh dấu sự kiện",
+    "question": "Trong trận Cầu Giấy lần thứ nhất (tháng 12/1873), quân và dân Hà Nội đã tiêu diệt viên chỉ huy nào của thực dân Pháp?",
     "options": [
-      "Pháp hoàn toàn rút quân khỏi lãnh thổ Việt Nam",
-      "triều đình Huế không có bất kì nhượng bộ nào với Pháp",
-      "Việt Nam giành lại được hoàn toàn độc lập từ tay Pháp",
-      "triều đình Huế chính thức thừa nhận nền bảo hộ của Pháp trên toàn bộ lãnh thổ Việt Nam"
+      "Francis Garnier (Ph. Gác-ni-ê)",
+      "Henri Rivière (H. Ri-vi-e)",
+      "Rigault de Genouilly (Ri-gô đơ Giơ-nuy-i)",
+      "Paul Doumer (P. Đu-me)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "triều đình Huế chính thức thừa nhận nền bảo hộ của Pháp trên toàn bộ lãnh thổ Việt Nam",
-    "hint": "Hiệp ước Hác-măng và Pa-tơ-nốt đánh dấu việc triều đình Huế chính thức thừa nhận nền bảo hộ của Pháp trên toàn bộ lãnh thổ Việt Nam.",
-    "explanation": "Hai hiệp ước này đánh dấu việc triều đình Huế chính thức thừa nhận nền bảo hộ, đô hộ của Pháp trên toàn bộ lãnh thổ Việt Nam, chấm dứt về cơ bản nền độc lập của quốc gia."
+    "correctIndex": 0,
+    "correctAnswer": "Francis Garnier (Ph. Gác-ni-ê)",
+    "hint": "Lưu ý phân biệt giữa chỉ huy trận Cầu Giấy lần thứ nhất (1873) và lần thứ hai (1883).",
+    "explanation": "Ngày 21/12/1873, quân triều đình phối hợp với quân Cờ Đen đã phục kích và tiêu diệt Francis Garnier tại Cầu Giấy (Hà Nội). Henri Rivière bị tiêu diệt trong trận Cầu Giấy lần thứ hai (19/5/1883), còn Rigault de Genouilly là người chỉ huy đánh Đà Nẵng năm 1858."
   },
   {
     "id": "HG8_W32_Q10",
@@ -6976,17 +6976,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hai hệ thống sông lớn nhất Việt Nam là",
+    "question": "Hồ Tây (Hà Nội) là hồ nước ngọt tự nhiên được hình thành chủ yếu theo cơ chế nào?",
     "options": [
-      "sông Danube và sông Rhine",
-      "sông Volga và sông Ob",
-      "sông Nile và sông Amazon",
-      "sông Hồng và sông Mekong (Cửu Long)"
+      "Là miệng núi lửa cổ đã ngừng hoạt động rồi tích nước mưa lâu ngày",
+      "Do con người đắp đập ngăn dòng sông Đà để xây dựng hồ chứa thuỷ điện",
+      "Là một khúc uốn cũ của sông Hồng bị tách rời khỏi dòng chính (hồ móng ngựa)",
+      "Do hiện tượng băng hà tan chảy tạo nên vùng trũng sâu giữa dãy núi cao"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "sông Hồng và sông Mekong (Cửu Long)",
-    "hint": "Hai hệ thống sông lớn nhất Việt Nam là sông Hồng và sông Mekong.",
-    "explanation": "Hai hệ thống sông lớn nhất Việt Nam là sông Hồng ở miền Bắc và sông Mekong (Cửu Long) ở miền Nam."
+    "correctIndex": 2,
+    "correctAnswer": "Là một khúc uốn cũ của sông Hồng bị tách rời khỏi dòng chính (hồ móng ngựa)",
+    "hint": "Trong lịch sử, hồ này từng được gọi là Đầm Xác Cáo hay Dâm Đàm, nằm sát bên tả ngạn cũ của sông Hồng.",
+    "explanation": "Hồ Tây là hồ tự nhiên lớn nhất ở nội thành Hà Nội, có nguồn gốc là một khúc sông cũ của sông Hồng bị phù sa bồi lấp hai đầu và tách rời khỏi dòng chính qua quá trình đổi dòng tự nhiên – còn gọi là hồ móng ngựa."
   },
   {
     "id": "HG8_W33_Q2",
@@ -7039,17 +7039,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phong trào Đông Du, do Phan Bội Châu khởi xướng, có mục đích chính là",
+    "question": "Vị tướng nào đã khước từ lệnh giải binh của triều đình Huế năm 1862 để ở lại cùng nhân dân tiếp tục kháng chiến, được tôn vinh là \"Bình Tây Đại nguyên soái\"?",
     "options": [
-      "hợp tác quân sự trực tiếp với Nhật Bản để chống Trung Quốc",
-      "đưa thanh niên Việt Nam sang Nhật Bản để định cư vĩnh viễn",
-      "không có bất kì mục đích cụ thể nào",
-      "đưa thanh niên Việt Nam sang Nhật Bản học tập để chuẩn bị lực lượng giành độc lập"
+      "Phan Đình Phùng",
+      "Hoàng Hoa Thám",
+      "Trương Định",
+      "Nguyễn Trường Tộ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "đưa thanh niên Việt Nam sang Nhật Bản học tập để chuẩn bị lực lượng giành độc lập",
-    "hint": "Phong trào Đông Du có mục đích đưa thanh niên Việt Nam sang Nhật Bản học tập để chuẩn bị lực lượng giành độc lập.",
-    "explanation": "Phong trào Đông Du do Phan Bội Châu khởi xướng nhằm đưa thanh niên sang Nhật Bản học tập, chuẩn bị lực lượng cho công cuộc giành độc lập sau này."
+    "correctIndex": 2,
+    "correctAnswer": "Trương Định",
+    "hint": "Ông lãnh đạo căn cứ nghĩa quân nổi tiếng ở vùng Gò Công (Nam Kỳ).",
+    "explanation": "Sau Hiệp ước Nhâm Tuất (1862), triều đình Huế ra lệnh cho Trương Định giải tán nghĩa quân ở Gò Công và đi nhận chức ở An Giang. Theo lời thỉnh cầu của nhân dân và nghĩa quân, ông kiên quyết ở lại kháng chiến và được suy tôn là \"Bình Tây Đại nguyên soái\"."
   },
   {
     "id": "HG8_W33_Q5",
@@ -7081,17 +7081,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao chính sách \"bế quan toả cảng\" của nhà Nguyễn lại được coi là một trong những nguyên nhân khiến Việt Nam tụt hậu so với phương Tây?",
+    "question": "Vì sao phong trào Đông Du do Phan Bội Châu khởi xướng lại nhanh chóng tan rã vào năm 1908–1909?",
     "options": [
-      "Việc giao thương với bên ngoài hoàn toàn không mang lại bất kì lợi ích nào",
-      "Chính sách này khiến Việt Nam bị cô lập, không có cơ hội tiếp xúc, học hỏi thành tựu khoa học kĩ thuật tiên tiến của phương Tây",
-      "Các nước phương Tây hoàn toàn không có bất kì thành tựu khoa học kĩ thuật nào đáng học hỏi",
-      "Chính sách này giúp Việt Nam phát triển vượt bậc hơn nhiều so với các nước phương Tây"
+      "Phong trào chủ trương chấm dứt học tập ở nước ngoài để chuyển sang rút lui vào rừng núi Yên Thế",
+      "Tất cả du học sinh Việt Nam đã tốt nghiệp sớm và giành được độc lập hoàn toàn ngay trong năm 1908",
+      "Thực dân Pháp cấu kết chặt chẽ với chính phủ Nhật Bản để trục xuất du học sinh và giải tán tổ chức yêu nước",
+      "Nhà vua Nhật Bản trực tiếp gửi quân đội sang giúp nhân dân Việt Nam đánh đuổi thực dân Pháp"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Chính sách này khiến Việt Nam bị cô lập, không có cơ hội tiếp xúc, học hỏi thành tựu khoa học kĩ thuật tiên tiến của phương Tây",
-    "hint": "Chính sách bế quan toả cảng khiến Việt Nam bị cô lập, không có cơ hội tiếp xúc, học hỏi thành tựu khoa học kĩ thuật tiên tiến của phương Tây.",
-    "explanation": "Chính sách đóng cửa khiến Việt Nam tự cô lập khỏi dòng chảy giao lưu quốc tế, bỏ lỡ cơ hội học hỏi khoa học kĩ thuật tiên tiến từ phương Tây trong giai đoạn cách mạng công nghiệp."
+    "correctIndex": 2,
+    "correctAnswer": "Thực dân Pháp cấu kết chặt chẽ với chính phủ Nhật Bản để trục xuất du học sinh và giải tán tổ chức yêu nước",
+    "hint": "Hãy nhớ lại bản hiệp ước năm 1907 giữa thực dân Pháp và Nhật Bản có ảnh hưởng gì đến du học sinh Việt Nam trên đất Nhật.",
+    "explanation": "Năm 1907, thực dân Pháp kí hiệp ước thoả hiệp với Nhật Bản. Theo đó, chính phủ Nhật ra lệnh trục xuất du học sinh Việt Nam, giải tán các tổ chức yêu nước và buộc Phan Bội Châu phải rời khỏi Nhật Bản (1908–1909), khiến phong trào Đông Du tan rã."
   },
   {
     "id": "HG8_W33_Q7",
@@ -7102,17 +7102,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc quản lí tổng hợp tài nguyên nước lại cần thiết hơn là quản lí riêng lẻ từng loại nguồn nước.",
+    "question": "Đánh giá vì sao việc bảo tồn đa dạng sinh học ở Việt Nam cần gắn liền với phát triển sinh kế bền vững cho người dân sống gần rừng và ven biển?",
     "options": [
-      "Nước mặt và nước ngầm có mối liên hệ chặt chẽ trong chu trình tuần hoàn nước; khai thác quá mức một nguồn có thể ảnh hưởng tiêu cực đến nguồn còn lại, cần quản lí tổng hợp để tránh giải quyết vấn đề này lại gây ra vấn đề khác",
-      "Việc quản lí riêng lẻ từng loại nguồn nước luôn luôn hiệu quả hơn nhiều so với quản lí tổng hợp",
-      "Tài nguyên nước là vô hạn, không cần thiết phải có bất kì hình thức quản lí nào",
-      "Nước mặt và nước ngầm hoàn toàn độc lập, không có bất kì mối liên hệ nào với nhau"
+      "Vì mục tiêu bảo tồn thiên nhiên bắt buộc phải phá bỏ toàn bộ rừng tự nhiên để xây dựng nhà máy công nghiệp nặng",
+      "Vì khi người dân có thu nhập ổn định từ du lịch sinh thái, bảo vệ rừng hay nuôi trồng bền vững, áp lực khai thác trái phép sẽ giảm và cộng đồng trở thành lực lượng giữ rừng hiệu quả nhất",
+      "Vì người dân địa phương không có bất kì mối liên hệ nào với nguồn tài nguyên thiên nhiên xung quanh nơi họ sinh sống",
+      "Vì các khu bảo tồn chỉ có thể tồn tại khi cấm hoàn toàn mọi hoạt động kinh tế trong phạm vi cả tỉnh lân cận"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nước mặt và nước ngầm có mối liên hệ chặt chẽ trong chu trình tuần hoàn nước; khai thác quá mức một nguồn có thể ảnh hưởng tiêu cực đến nguồn còn lại, cần quản lí tổng hợp để tránh giải quyết vấn đề này lại gây ra vấn đề khác",
-    "hint": "Nước mặt và nước ngầm có mối liên hệ chặt chẽ trong chu trình tuần hoàn nước; khai thác quá mức một nguồn có thể ảnh hưởng tiêu cực đến nguồn còn lại.",
-    "explanation": "Nước mặt và nước ngầm tương tác qua lại chặt chẽ, khai thác quá mức một nguồn (như nước ngầm gây sụt lún) có thể ảnh hưởng cả nguồn nước mặt lân cận, đòi hỏi cách tiếp cận quản lí đồng bộ."
+    "correctIndex": 1,
+    "correctAnswer": "Vì khi người dân có thu nhập ổn định từ du lịch sinh thái, bảo vệ rừng hay nuôi trồng bền vững, áp lực khai thác trái phép sẽ giảm và cộng đồng trở thành lực lượng giữ rừng hiệu quả nhất",
+    "hint": "Nếu đời sống người dân vẫn phụ thuộc vào việc chặt phá rừng hay đánh bắt tận diệt, liệu quy định cấm đoán có dễ thực thi lâu dài?",
+    "explanation": "Nhiều khu vực giàu đa dạng sinh học đồng thời là nơi sinh sống của cộng đồng dân cư còn khó khăn. Khi gắn bảo tồn với sinh kế bền vững (chi trả dịch vụ môi trường rừng, du lịch sinh thái cộng đồng, nuôi trồng thuỷ sản có trách nhiệm), người dân được hưởng lợi trực tiếp từ việc giữ gìn thiên nhiên, giúp giảm khai thác trái phép một cách lâu dài."
   },
   {
     "id": "HG8_W33_Q8",
@@ -7186,17 +7186,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nhóm đất phù sa ở Việt Nam tập trung chủ yếu ở",
+    "question": "Hòn đảo có diện tích lớn nhất Việt Nam, nằm ở vùng biển phía tây nam, là đảo nào?",
     "options": [
-      "các vùng núi cao trên 2.000m",
-      "chỉ duy nhất ở khu vực quần đảo Trường Sa",
-      "các vùng đồng bằng châu thổ",
-      "không tập trung ở bất kì khu vực nào"
+      "Đảo Lý Sơn",
+      "Đảo Cát Bà",
+      "Đảo Phú Quốc",
+      "Đảo Phú Quý"
     ],
     "correctIndex": 2,
-    "correctAnswer": "các vùng đồng bằng châu thổ",
-    "hint": "Nhóm đất phù sa tập trung chủ yếu ở các vùng đồng bằng châu thổ.",
-    "explanation": "Nhóm đất phù sa tập trung chủ yếu ở các vùng đồng bằng châu thổ như Đồng bằng sông Hồng, Đồng bằng sông Cửu Long, do được bồi đắp bởi phù sa sông."
+    "correctAnswer": "Đảo Phú Quốc",
+    "hint": "Hòn đảo này nằm trong vịnh Thái Lan, còn được mệnh danh là \"đảo ngọc\".",
+    "explanation": "Phú Quốc (nằm trong vịnh Thái Lan, thuộc tỉnh Kiên Giang cũ / khu vực Tây Nam Bộ) là hòn đảo lớn nhất Việt Nam với diện tích gần 574 km², nổi tiếng về cảnh quan biển đảo và du lịch sinh thái."
   },
   {
     "id": "HG8_W34_Q2",
@@ -7207,17 +7207,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việt Nam có bao nhiêu tỉnh, thành phố giáp biển?",
+    "question": "Các hệ sinh thái biển như rạn san hô và thảm cỏ biển có vai trò quan trọng nào đối với vùng biển Việt Nam?",
     "options": [
-      "Hơn 25 tỉnh, thành phố",
-      "Chỉ có 1 tỉnh duy nhất",
-      "Không có bất kì tỉnh, thành phố nào giáp biển",
-      "Tất cả 63 tỉnh, thành phố đều giáp biển"
+      "Chỉ mang giá trị thẩm mĩ dưới đáy biển, không có tác dụng đối với kinh tế hay sinh thái",
+      "Cung cấp nơi cư trú, sinh sản cho nhiều loài thuỷ sản và giúp bảo vệ bờ biển trước sóng gió",
+      "Ngăn cản hoàn toàn mọi hoạt động di chuyển của dòng hải lưu và sinh vật biển",
+      "Làm suy giảm nhanh chóng lượng oxy hoà tan trong toàn bộ nước biển ven bờ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Hơn 25 tỉnh, thành phố",
-    "hint": "Việt Nam có hơn 25 tỉnh, thành phố giáp biển.",
-    "explanation": "Việt Nam có hơn 25 tỉnh, thành phố giáp biển, trải dài từ Bắc vào Nam, thể hiện vị trí địa lí gắn liền mật thiết với biển."
+    "correctIndex": 1,
+    "correctAnswer": "Cung cấp nơi cư trú, sinh sản cho nhiều loài thuỷ sản và giúp bảo vệ bờ biển trước sóng gió",
+    "hint": "Hãy nghĩ đến vai trò của \"rừng mưa dưới đại dương\" đối với nguồn lợi cá tôm và việc giảm năng lượng sóng.",
+    "explanation": "Rạn san hô và thảm cỏ biển được ví như những \"vườn ươm\" của đại dương, cung cấp thức ăn, nơi trú ẩn và sinh sản cho hàng nghìn loài sinh vật biển quý hiếm, đồng thời đóng vai trò như đê chắn sóng tự nhiên bảo vệ vùng bờ biển khỏi xói lở."
   },
   {
     "id": "HG8_W34_Q3",
@@ -7228,17 +7228,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nguyễn Trường Tộ là nhân vật lịch sử tiêu biểu gắn liền với",
+    "question": "Trong các bản \"Thời vụ sách\" gửi lên triều đình nhà Nguyễn cuối thế kỉ XIX, Nguyễn Lộ Trạch chủ trương điều gì để chấn hưng đất nước?",
     "options": [
-      "việc lãnh đạo khởi nghĩa Yên Thế",
-      "các bản điều trần đề nghị cải cách, canh tân đất nước cuối thế kỉ XIX",
-      "việc lãnh đạo phong trào Cần Vương",
-      "việc thành lập nhà Nguyễn"
+      "Chấn hưng dân khí, khai thông dân trí và bảo vệ đất nước thông qua cải cách toàn diện",
+      "Tập trung toàn bộ ngân khố để xây dựng thêm lăng tẩm và đền đài ở kinh đô",
+      "Chấp nhận nhượng thêm đất cho thực dân Pháp để đổi lấy sự bảo hộ lâu dài",
+      "Đóng cửa hoàn toàn mọi cảng biển để tránh tiếp xúc với văn minh phương Tây"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "các bản điều trần đề nghị cải cách, canh tân đất nước cuối thế kỉ XIX",
-    "hint": "Nguyễn Trường Tộ gắn liền với các bản điều trần đề nghị cải cách, canh tân đất nước cuối thế kỉ XIX.",
-    "explanation": "Nguyễn Trường Tộ nổi tiếng với nhiều bản điều trần gửi triều đình, đề nghị cải cách kinh tế, giáo dục, quân sự để canh tân đất nước."
+    "correctIndex": 0,
+    "correctAnswer": "Chấn hưng dân khí, khai thông dân trí và bảo vệ đất nước thông qua cải cách toàn diện",
+    "hint": "Nguyễn Lộ Trạch là một nhà cải cách tiến bộ, tác giả hai bản điều trần Thời vụ sách thượng (1877) và hạ (1882).",
+    "explanation": "Qua các bản \"Thời vụ sách\" (1877, 1882), Nguyễn Lộ Trạch đề nghị triều đình nhà Nguyễn phải \"chấn hưng dân khí, khai thông dân trí, bảo vệ đất nước\" thông qua cải cách giáo dục, kinh tế, quân sự và ngoại giao – thể hiện tư duy duy tân tiến bộ cuối thế kỉ XIX."
   },
   {
     "id": "HG8_W34_Q4",
@@ -7249,17 +7249,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phan Châu Trinh là nhân vật lịch sử gắn liền với chủ trương",
+    "question": "Trường học Đông Kinh Nghĩa Thục (1907) sử dụng loại chữ viết nào làm phương tiện chính để truyền bá kiến thức mới cho đông đảo quần chúng?",
     "options": [
-      "cầu viện sự giúp đỡ quân sự trực tiếp từ nước ngoài",
-      "hoàn toàn phản đối mọi hình thức cải cách",
-      "chỉ chủ trương duy nhất con đường bạo động vũ trang",
-      "cải cách ôn hoà, \"khai dân trí, chấn dân khí, hậu dân sinh\""
+      "Chữ Kirin",
+      "Chữ Quốc ngữ",
+      "Chữ Phạn",
+      "Chữ Latinh cổ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "cải cách ôn hoà, \"khai dân trí, chấn dân khí, hậu dân sinh\"",
-    "hint": "Phan Châu Trinh gắn liền với chủ trương cải cách ôn hoà, \"khai dân trí, chấn dân khí, hậu dân sinh\".",
-    "explanation": "Phan Châu Trinh chủ trương cải cách ôn hoà, tập trung nâng cao dân trí, chấn hưng dân khí, cải thiện đời sống nhân dân."
+    "correctIndex": 1,
+    "correctAnswer": "Chữ Quốc ngữ",
+    "hint": "Đây là hệ chữ viết hiện đại dễ học, giúp người dân nhanh chóng tiếp thu khoa học và tư tưởng dân chủ.",
+    "explanation": "Đông Kinh Nghĩa Thục mở lớp dạy học miễn phí tại Hà Nội năm 1907 và tích cực cổ động dùng chữ Quốc ngữ thay thế dần lối học từ chương chữ Hán cũ, góp phần quan trọng vào việc phổ biến tri thức mới và mở mang dân trí."
   },
   {
     "id": "HG8_W34_Q5",
@@ -7270,17 +7270,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao địa hình đồi núi chiếm phần lớn diện tích Việt Nam lại có ảnh hưởng quan trọng đến sự phân bố dân cư và hoạt động kinh tế của cả nước?",
+    "question": "Sự lệch pha về mùa lũ giữa sông Hồng (lũ từ tháng 6 đến tháng 10) và sông Thu Bồn ở miền Trung (lũ từ tháng 9 đến tháng 12) chủ yếu phản ánh yếu tố tự nhiên nào?",
     "options": [
-      "Toàn bộ hoạt động kinh tế của Việt Nam đều tập trung hoàn toàn ở khu vực đồi núi",
-      "Đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn nên dân cư thưa thớt; đồng bằng có đất màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp, xây dựng hạ tầng nên tập trung phần lớn dân cư",
-      "Khu vực đồi núi luôn luôn có mật độ dân cư đông đúc hơn nhiều so với đồng bằng",
-      "Địa hình đồi núi hoàn toàn không có bất kì ảnh hưởng nào đến sự phân bố dân cư"
+      "Sự khác nhau hoàn toàn về thành phần hoá học của đá gốc cấu tạo lòng sông hai miền",
+      "Việc miền Bắc có khí hậu ôn đới quanh năm trong khi miền Trung có khí hậu cận cực",
+      "Sự thay đổi tốc độ tự quay quanh trục của Trái Đất giữa nửa đầu và nửa cuối năm",
+      "Sự khác biệt về mùa mưa do hoàn lưu gió mùa kết hợp với địa hình chắn gió giữa Bắc Bộ và Trung Bộ"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn nên dân cư thưa thớt; đồng bằng có đất màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp, xây dựng hạ tầng nên tập trung phần lớn dân cư",
-    "hint": "Đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn nên dân cư thưa thớt; đồng bằng có đất màu mỡ, bằng phẳng, thuận lợi cho nông nghiệp nên tập trung phần lớn dân cư.",
-    "explanation": "Địa hình đồi núi có độ dốc lớn, đất kém màu mỡ, giao thông khó khăn khiến dân cư thưa thớt hơn; đồng bằng có đất phù sa màu mỡ, bằng phẳng, thuận lợi hơn nên tập trung phần lớn dân cư, kinh tế."
+    "correctIndex": 3,
+    "correctAnswer": "Sự khác biệt về mùa mưa do hoàn lưu gió mùa kết hợp với địa hình chắn gió giữa Bắc Bộ và Trung Bộ",
+    "hint": "Sông ngòi nước ta có mùa lũ trùng khớp với mùa mưa của từng khu vực khí hậu.",
+    "explanation": "Mùa lũ ở sông Hồng (tháng 6–10) trùng với mùa mưa hạ – thu của Bắc Bộ; trong khi ở miền Trung (như sông Thu Bồn), đầu mùa hạ lại khô nóng do hiệu ứng phơn và mưa lớn dồn về thu – đông (tháng 9–12) do gió mùa Đông Bắc gặp dãy Trường Sơn, bão và dải hội tụ nhiệt đới."
   },
   {
     "id": "HG8_W34_Q6",
@@ -7291,17 +7291,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao quân đội triều đình nhà Nguyễn, dù có tinh thần kháng chiến ban đầu, lại không thể ngăn chặn được bước tiến của quân Pháp tại Đà Nẵng và Gia Định?",
+    "question": "Vì sao sau khi triều đình Huế kí Hiệp ước Pa-tơ-nốt (1884), thực dân Pháp vẫn phải đối mặt với sự kháng cự quyết liệt tại nhiều vùng núi cao?",
     "options": [
-      "Quân đội triều đình có vũ khí, trang bị lạc hậu hơn nhiều so với quân Pháp, chiến thuật cũng không theo kịp chiến thuật hiện đại của phương Tây",
-      "Quân đội triều đình hoàn toàn không có bất kì tinh thần kháng chiến nào ngay từ đầu",
-      "Quân đội triều đình nhà Nguyễn có vũ khí hiện đại vượt trội hơn nhiều so với quân đội Pháp",
-      "Quân đội Pháp hoàn toàn không có bất kì ưu thế nào về vũ khí hay chiến thuật quân sự"
+      "Do nhân dân và văn thân, sĩ phu yêu nước không chấp nhận đầu hàng, tận dụng địa hình rừng núi hiểm trở để đánh du kích lâu dài",
+      "Do nghĩa quân ở vùng núi sở hữu hạm đội tàu chiến bọc thép hiện đại vượt trội hơn quân đội Pháp",
+      "Do triều đình Huế ngay lập tức tuyên bố huỷ bỏ Hiệp ước Pa-tơ-nốt và phát lệnh tổng phản công toàn quốc",
+      "Do thực dân Pháp chủ động nhường lại toàn bộ vùng trung du và miền núi cho nghĩa quân tự trị"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Quân đội triều đình có vũ khí, trang bị lạc hậu hơn nhiều so với quân Pháp, chiến thuật cũng không theo kịp chiến thuật hiện đại của phương Tây",
-    "hint": "Quân đội triều đình có vũ khí, trang bị lạc hậu hơn nhiều so với quân Pháp, chiến thuật cũng không theo kịp chiến thuật hiện đại của phương Tây.",
-    "explanation": "Sự chênh lệch lớn về trang bị vũ khí (súng trường, đại bác hiện đại của Pháp so với vũ khí truyền thống của triều đình) và chiến thuật quân sự khiến quân triều đình không thể ngăn chặn hiệu quả bước tiến của Pháp."
+    "correctAnswer": "Do nhân dân và văn thân, sĩ phu yêu nước không chấp nhận đầu hàng, tận dụng địa hình rừng núi hiểm trở để đánh du kích lâu dài",
+    "hint": "Mặc dù triều đình Huế đã khuất phục, thái độ của đông đảo nhân dân và các sĩ phu yêu nước như thế nào?",
+    "explanation": "Bất chấp việc triều đình nhà Nguyễn đầu hàng qua Hiệp ước Pa-tơ-nốt (1884), đông đảo nhân dân và văn thân, sĩ phu yêu nước vẫn kiên cường đứng lên chống Pháp (phong trào Cần Vương, khởi nghĩa Yên Thế...), lợi dụng địa hình rừng núi hiểm trở để tổ chức chiến tranh du kích kéo dài nhiều năm."
   },
   {
     "id": "HG8_W34_Q7",
@@ -7396,17 +7396,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cách mạng tháng Mười Nga bùng nổ vào năm nào?",
+    "question": "Ba cường quốc trụ cột tạo thành phe Hiệp ước khi Chiến tranh thế giới thứ nhất (1914–1918) bùng nổ là những nước nào?",
     "options": [
-      "1917",
-      "1914",
-      "1848",
-      "1789"
+      "Đức, Nhật Bản, Nga",
+      "Đức, Áo – Hung, I-ta-li-a",
+      "Pháp, Tây Ban Nha, Hoa Kỳ",
+      "Anh, Pháp, Nga"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "1917",
-    "hint": "Cách mạng tháng Mười Nga bùng nổ vào năm 1917.",
-    "explanation": "Cách mạng tháng Mười Nga bùng nổ vào tháng 10 năm 1917, dưới sự lãnh đạo của Lenin và Đảng Bolshevik."
+    "correctIndex": 3,
+    "correctAnswer": "Anh, Pháp, Nga",
+    "hint": "Đây là khối quân sự đối đầu trực tiếp với phe Liên minh (do Đức và Áo – Hung đứng đầu).",
+    "explanation": "Trước Chiến tranh thế giới thứ nhất, châu Âu hình thành hai khối quân sự đối lập: phe Liên minh (Đức, Áo – Hung, I-ta-li-a – sau đó I-ta-li-a rút ra và sang phe Hiệp ước năm 1915) và phe Hiệp ước gồm ba trụ cột Anh, Pháp, Nga."
   },
   {
     "id": "HG8_W35_Q2",
@@ -7417,17 +7417,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việt Nam nằm ở khu vực nào của châu Á?",
+    "question": "Hai quần đảo Hoàng Sa và Trường Sa của Việt Nam nằm trực tiếp dưới sự quản lí hành chính lần lượt của hai địa phương nào?",
     "options": [
-      "Đông Nam Á",
-      "Đông Bắc Á",
-      "Nam Á",
-      "Trung Á"
+      "Tỉnh Nghệ An và tỉnh Hà Tĩnh",
+      "Tỉnh Bến Tre và tỉnh Cà Mau",
+      "Thành phố Đà Nẵng và tỉnh Khánh Hoà",
+      "Thành phố Hải Phòng và tỉnh Quảng Ninh"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Đông Nam Á",
-    "hint": "Việt Nam nằm ở khu vực Đông Nam Á của châu Á.",
-    "explanation": "Việt Nam nằm ở khu vực Đông Nam Á, giáp Biển Đông ở phía đông và nam."
+    "correctIndex": 2,
+    "correctAnswer": "Thành phố Đà Nẵng và tỉnh Khánh Hoà",
+    "hint": "Cả hai địa phương này đều nằm ở khu vực Duyên hải Nam Trung Bộ.",
+    "explanation": "Theo phân cấp hành chính của Việt Nam, quần đảo Hoàng Sa trực thuộc thành phố Đà Nẵng và quần đảo Trường Sa trực thuộc tỉnh Khánh Hoà – khẳng định chủ quyền liên tục, hợp pháp của Việt Nam trên Biển Đông."
   },
   {
     "id": "HG8_W35_Q3",
@@ -7438,17 +7438,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nhà Nguyễn được thành lập vào năm nào?",
+    "question": "Năm 1831, trong cuộc cải cách hành chính dưới thời vua Minh Mạng, vùng đất Thăng Long chính thức được đổi tên thành tỉnh nào?",
     "options": [
-      "1802",
-      "1858",
-      "1789",
-      "1945"
+      "Hà Nội",
+      "Hải Dương",
+      "Nam Định",
+      "Bắc Ninh"
     ],
     "correctIndex": 0,
-    "correctAnswer": "1802",
-    "hint": "Nhà Nguyễn được thành lập vào năm 1802.",
-    "explanation": "Nhà Nguyễn được thành lập vào năm 1802 sau khi Nguyễn Ánh lên ngôi, lấy niên hiệu Gia Long."
+    "correctAnswer": "Hà Nội",
+    "hint": "Tên gọi mới có nghĩa là \"bên trong sông\" (chỉ vùng đất được bao bọc bởi sông Hồng và sông Đáy).",
+    "explanation": "Năm 1831, khi tiến hành cải cách hành chính chia cả nước thành các tỉnh thống nhất, vua Minh Mạng đã lập tỉnh Hà Nội trên cơ sở phủ Hoài Đức (Thăng Long cũ) và các vùng phụ cận. Đây chính là mốc ra đời của địa danh \"Hà Nội\"."
   },
   {
     "id": "HG8_W35_Q4",
@@ -7459,17 +7459,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cuộc khởi nghĩa Yên Thế do ai lãnh đạo?",
+    "question": "Trong cuộc khởi nghĩa Hương Khê, danh tướng Cao Thắng nổi tiếng với đóng góp kĩ thuật quan trọng nào cho nghĩa quân?",
     "options": [
-      "Phan Châu Trinh",
-      "Phan Bội Châu",
-      "Phan Đình Phùng",
-      "Hoàng Hoa Thám"
+      "Đóng tàu chiến bọc thép vượt biển sang Nhật Bản cầu viện",
+      "Xây dựng tuyến đường sắt xuyên qua dãy Trường Sơn",
+      "Chế tạo thành công súng trường theo mẫu súng 1874 của Pháp",
+      "Lắp đặt hệ thống máy điện báo không dây giữa các căn cứ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Hoàng Hoa Thám",
-    "hint": "Cuộc khởi nghĩa Yên Thế do Hoàng Hoa Thám lãnh đạo.",
-    "explanation": "Cuộc khởi nghĩa Yên Thế, kéo dài gần 30 năm (1884-1913), do Hoàng Hoa Thám lãnh đạo."
+    "correctIndex": 2,
+    "correctAnswer": "Chế tạo thành công súng trường theo mẫu súng 1874 của Pháp",
+    "hint": "Nhờ sáng kiến của ông, nghĩa quân đã tự trang bị được hàng trăm khẩu súng hiện đại tương đương quân Pháp.",
+    "explanation": "Cao Thắng (tướng dưới quyền Phan Đình Phùng) đã tổ chức xưởng rèn trong rừng núi và nghiên cứu chế tạo thành công súng trường theo mẫu súng kiểu 1874 của Pháp (được khoảng 350 khẩu), nâng cao rõ rệt sức chiến đấu của nghĩa quân Hương Khê."
   },
   {
     "id": "HG8_W35_Q5",
@@ -7501,17 +7501,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao chính sách \"bế quan toả cảng\" của nhà Nguyễn lại được coi là một trong những nguyên nhân khiến Việt Nam tụt hậu so với phương Tây?",
+    "question": "Vì sao sự bùng nổ của Cách mạng công nghiệp ở châu Âu cuối thế kỉ XVIII – thế kỉ XIX lại làm gia tăng mạnh mẽ làn sóng xâm lược thuộc địa ở châu Á (trong đó có Việt Nam)?",
     "options": [
-      "Chính sách này giúp Việt Nam phát triển vượt bậc hơn nhiều so với các nước phương Tây",
-      "Việc giao thương với bên ngoài hoàn toàn không mang lại bất kì lợi ích nào",
-      "Chính sách này khiến Việt Nam bị cô lập, không có cơ hội tiếp xúc, học hỏi thành tựu khoa học kĩ thuật tiên tiến của phương Tây",
-      "Các nước phương Tây hoàn toàn không có bất kì thành tựu khoa học kĩ thuật nào đáng học hỏi"
+      "Vì các nước châu Á chủ động mời quân đội phương Tây sang cai trị để giúp phát triển nông nghiệp truyền thống",
+      "Vì các nước tư bản phương Tây cần tìm kiếm nguồn nguyên liệu rẻ tiền, thị trường tiêu thụ hàng hoá rộng lớn và nơi đầu tư tư bản",
+      "Vì nền sản xuất công nghiệp làm cho các nước châu Âu cạn kiệt hoàn toàn dân số nên phải di cư sang châu Á",
+      "Vì công nghiệp hiện đại giúp châu Âu không còn nhu cầu sử dụng bất kì loại tài nguyên khoáng sản nào"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Chính sách này khiến Việt Nam bị cô lập, không có cơ hội tiếp xúc, học hỏi thành tựu khoa học kĩ thuật tiên tiến của phương Tây",
-    "hint": "Chính sách bế quan toả cảng khiến Việt Nam bị cô lập, không có cơ hội tiếp xúc, học hỏi thành tựu khoa học kĩ thuật tiên tiến của phương Tây, khiến trình độ phát triển ngày càng tụt hậu.",
-    "explanation": "Chính sách đóng cửa khiến Việt Nam bỏ lỡ cơ hội học hỏi khoa học kĩ thuật tiên tiến từ phương Tây trong giai đoạn cách mạng công nghiệp, khiến khoảng cách phát triển ngày càng nới rộng."
+    "correctIndex": 1,
+    "correctAnswer": "Vì các nước tư bản phương Tây cần tìm kiếm nguồn nguyên liệu rẻ tiền, thị trường tiêu thụ hàng hoá rộng lớn và nơi đầu tư tư bản",
+    "hint": "Máy móc sản xuất ra lượng hàng hoá khổng lồ khiến nhu cầu đầu vào (nguyên liệu) và đầu ra (thị trường) tăng vọt.",
+    "explanation": "Cách mạng công nghiệp giúp các nước tư bản phương Tây (Anh, Pháp...) sản xuất hàng hoá ồ ạt với năng suất vượt trội. Để duy trì tốc độ phát triển kinh tế, họ ráo riết mở rộng xâm lược thuộc địa ở châu Á và châu Phi nhằm vơ vét nguyên liệu thô, mở rộng thị trường tiêu thụ và xuất khẩu tư bản."
   },
   {
     "id": "HG8_W35_Q7",
@@ -7522,17 +7522,17 @@ export const QUESTION_BANK_HG8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vì sao việc hiểu biết sâu sắc về đặc điểm khí hậu nhiệt đới ẩm gió mùa của Việt Nam lại có ý nghĩa quan trọng trong việc quy hoạch, phát triển các ngành kinh tế.",
+    "question": "Đánh giá vì sao việc kết hợp kiến thức Địa lí tự nhiên (địa hình, sông ngòi, khí hậu, biển đảo) với kiến thức Lịch sử (kháng chiến chống ngoại xâm) giúp lí giải sâu sắc hơn quá trình bảo vệ Tổ quốc của dân tộc Việt Nam?",
     "options": [
-      "Hiểu biết về khí hậu là cơ sở khoa học để xây dựng cơ cấu mùa vụ, lựa chọn cây trồng phù hợp cho từng vùng, đồng thời chủ động phòng chống thiên tai gắn liền với đặc điểm khí hậu",
-      "Việc hiểu biết về đặc điểm khí hậu hoàn toàn không có bất kì ý nghĩa nào đối với việc quy hoạch, phát triển kinh tế",
-      "Mọi vùng miền của Việt Nam đều có điều kiện khí hậu hoàn toàn giống hệt nhau",
-      "Hoạt động sản xuất nông nghiệp hoàn toàn không phụ thuộc vào bất kì yếu tố khí hậu nào"
+      "Vì địa hình núi rừng hiểm trở, sông ngòi dày đặc, khí hậu gió mùa và biển đảo từng là yếu tố chiến lược quan trọng trong nghệ thuật quân sự, đồng thời tạo nên không gian sinh tồn gắn bó mật thiết với lịch sử dân tộc",
+      "Vì kiến thức Địa lí chỉ dùng để dự báo mưa nắng hằng ngày còn Lịch sử chỉ dùng để ghi nhớ các mốc năm đơn lẻ",
+      "Vì mọi cuộc kháng chiến trong lịch sử Việt Nam đều diễn ra hoàn toàn trên đồng bằng bằng phẳng không có chướng ngại tự nhiên",
+      "Vì các sự kiện lịch sử Việt Nam hoàn toàn tách rời, không hề chịu tác động nào từ điều kiện tự nhiên xung quanh"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Hiểu biết về khí hậu là cơ sở khoa học để xây dựng cơ cấu mùa vụ, lựa chọn cây trồng phù hợp cho từng vùng, đồng thời chủ động phòng chống thiên tai gắn liền với đặc điểm khí hậu",
-    "hint": "Hiểu biết về khí hậu là cơ sở khoa học để xây dựng cơ cấu mùa vụ, lựa chọn cây trồng phù hợp cho từng vùng, đồng thời chủ động phòng chống thiên tai.",
-    "explanation": "Hiểu biết chính xác về khí hậu giúp xây dựng cơ cấu mùa vụ hợp lí, lựa chọn giống cây trồng phù hợp với từng vùng, đồng thời chủ động phòng chống thiên tai (bão, lũ, hạn), nâng cao hiệu quả sản xuất nông nghiệp."
+    "correctAnswer": "Vì địa hình núi rừng hiểm trở, sông ngòi dày đặc, khí hậu gió mùa và biển đảo từng là yếu tố chiến lược quan trọng trong nghệ thuật quân sự, đồng thời tạo nên không gian sinh tồn gắn bó mật thiết với lịch sử dân tộc",
+    "hint": "Hãy nhớ cách cha ông ta tận dụng sông Bạch Đằng, ải Chi Lăng, núi rừng Việt Bắc hay căn cứ Yên Thế, Hương Khê.",
+    "explanation": "Lịch sử không diễn ra trong khoảng trống mà gắn liền với không gian địa lí cụ thể. Hiểu rõ đặc điểm địa hình chia cắt, sông ngòi chằng chịt, khí hậu nhiệt đới gió mùa và vùng biển đảo rộng lớn giúp học sinh lí giải sâu sắc hơn vì sao cha ông ta sáng tạo nên chiến thuật đánh du kích, lợi dụng địa thế hiểm trở và luôn coi trọng bảo vệ chủ quyền biển đảo."
   },
   {
     "id": "HG8_W35_Q8",

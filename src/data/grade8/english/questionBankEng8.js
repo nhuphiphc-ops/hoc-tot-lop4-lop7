@@ -2020,17 +2020,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence that correctly uses the passive voice to describe a traditional custom.",
+    "question": "Choose the correct passive sentence about making a traditional Vietnamese dish for Tet.",
     "options": [
-      "Lucky money is traditionally given to children during Tet celebrations.",
-      "Lucky money is traditionally giving to children during Tet celebrations.",
-      "Lucky money traditionally gives to children during Tet celebrations.",
-      "Lucky money traditionally given to children during Tet celebrations."
+      "Banh chung is traditionally wrapping in dong leaves before it is boiling overnight.",
+      "Banh chung is traditionally wrapped in dong leaves before it is boiled overnight.",
+      "Banh chung traditionally wrapped in dong leaves before it was boiling overnight.",
+      "Banh chung traditionally wraps in dong leaves before it boils overnight."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Lucky money is traditionally given to children during Tet celebrations.",
-    "hint": "The present simple passive requires \"is/are + past participle\"; \"is given\" is correctly formed here.",
-    "explanation": "The passive voice in the present simple requires the structure \"is/are + past participle\"; since \"lucky money\" is singular (uncountable), \"is given\" is the correctly formed passive verb phrase."
+    "correctIndex": 1,
+    "correctAnswer": "Banh chung is traditionally wrapped in dong leaves before it is boiled overnight.",
+    "hint": "Sử dụng cấu trúc bị động hiện tại đơn (is/are + V3/ed) để diễn tả phong tục hoặc cách làm món ăn truyền thống.",
+    "explanation": "Bánh chưng là đối tượng chịu tác động nên dùng thể bị động hiện tại đơn: \"is traditionally wrapped\" (được gói theo truyền thống) và \"is boiled\" (được luộc)."
   },
   {
     "id": "Eng8_W9_Q6",
@@ -3826,17 +3826,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Which word means \"sở thích\" in English?",
+    "question": "Choose the word that means \"đồ thủ công\" or decorative objects made by hand.",
     "options": [
-      "health",
-      "hobby",
-      "habit",
-      "hope"
+      "craft",
+      "cliff",
+      "crop",
+      "crowd"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "hobby",
-    "hint": "\"Hobby\" refers to an activity done regularly for pleasure in one's free time.",
-    "explanation": "The word \"hobby\" refers to an activity a person does regularly for enjoyment during their free time."
+    "correctIndex": 0,
+    "correctAnswer": "craft",
+    "hint": "Từ này chỉ các sản phẩm hoặc hoạt động làm đồ thủ công bằng tay, thường gặp trong Unit 1.",
+    "explanation": "\"craft\" có nghĩa là đồ thủ công hoặc hoạt động làm đồ thủ công bằng tay (ví dụ: paper craft, DIY crafts). \"crop\" là vụ mùa, \"crowd\" là đám đông, còn \"cliff\" là vách đá."
   },
   {
     "id": "Eng8_W18_Q2",
@@ -3868,17 +3868,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Choose the correct word: Rapid urbanisation often leads to serious traffic _____ in big cities.",
+    "question": "Choose the correct word to complete the sentence: Many modern _____ have replaced old low-rise houses in the city centre.",
     "options": [
-      "invitation",
-      "decoration",
-      "celebration",
-      "congestion"
+      "terraces",
+      "pastures",
+      "orchards",
+      "skyscrapers"
     ],
     "correctIndex": 3,
-    "correctAnswer": "congestion",
-    "hint": "\"Congestion\" refers to a situation where roads become blocked or overcrowded with traffic.",
-    "explanation": "The word \"congestion\" refers to a state of being overcrowded or blocked, used with \"traffic\" to describe heavy, slow-moving vehicles."
+    "correctAnswer": "skyscrapers",
+    "hint": "Tìm danh từ chỉ những toà nhà rất cao ở trung tâm thành phố.",
+    "explanation": "\"skyscrapers\" (những toà nhà chọc trời) phù hợp với ngữ cảnh đô thị hoá ở trung tâm thành phố. Các từ còn lại liên quan đến vùng nông thôn: \"orchards\" (vườn cây ăn quả), \"pastures\" (đồng cỏ), \"terraces\" (ruộng bậc thang)."
   },
   {
     "id": "Eng8_W18_Q4",
@@ -3910,17 +3910,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence that correctly uses a relative clause to describe an ethnic group.",
+    "question": "Which sentence correctly uses \"whose\" in a relative clause to describe ethnic minority artisans?",
     "options": [
-      "The Tay people, who mainly living in the northern mountains, are known for their stilt houses.",
-      "The Tay people, which mainly live in the northern mountains, are known for their stilt houses.",
-      "The Tay people, whose mainly live in the northern mountains, are known for their stilt houses.",
-      "The Tay people, who mainly live in the northern mountains, are known for their stilt houses."
+      "The Hmong artisans who woven scarves attract many visitors live high in the mountains.",
+      "The Hmong artisans which woven scarves attract many visitors live high in the mountains.",
+      "The Hmong artisans whose woven scarves attract many visitors live high in the mountains.",
+      "The Hmong artisans where woven scarves attract many visitors live high in the mountains."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "The Tay people, who mainly live in the northern mountains, are known for their stilt houses.",
-    "hint": "\"Who\" is used for people, and the correct verb form after \"who\" (subject relative pronoun) is \"live\", not \"living\".",
-    "explanation": "Since \"the Tay people\" refers to people, \"who\" is correct (not \"which\" or \"whose\"), and as the subject of the clause, it is followed by a finite verb \"live\", not the gerund \"living\"."
+    "correctIndex": 2,
+    "correctAnswer": "The Hmong artisans whose woven scarves attract many visitors live high in the mountains.",
+    "hint": "Đại từ quan hệ chỉ sự sở hữu đứng trước danh từ \"woven scarves\" là \"whose\".",
+    "explanation": "\"whose\" được dùng để chỉ sự sở hữu (những chiếc khăn dệt của các nghệ nhân người Mông). \"who\", \"which\", và \"where\" không diễn đạt quan hệ sở hữu trước cụm danh từ \"woven scarves\"."
   },
   {
     "id": "Eng8_W18_Q6",
@@ -4015,17 +4015,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"As more people move to the city for work, traffic congestion has become a serious problem during rush hour.\" What is identified as a serious problem in the passage?",
+    "question": "Read: \"Unlike earlier decades when grandparents passed down folk tales orally around the hearth, many urban children now encounter those legends through animated films, yet the core lessons about kindness and courage remain unchanged.\" What does the passage mainly emphasize?",
     "options": [
-      "Traffic congestion during rush hour",
-      "A lack of interest in urban life",
-      "A shortage of food in rural areas",
-      "An excess of green spaces in the city"
+      "Oral storytelling was less effective than digital entertainment.",
+      "The storytelling format has changed, while the moral values persist.",
+      "Modern children no longer understand lessons about kindness.",
+      "Animated films have completely erased traditional legends."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Traffic congestion during rush hour",
-    "hint": "The passage explicitly names \"traffic congestion\" as \"a serious problem\" linked to more people moving to the city.",
-    "explanation": "The passage directly identifies \"traffic congestion\" during rush hour as \"a serious problem\", explaining that it results from more people moving to the city for work."
+    "correctIndex": 1,
+    "correctAnswer": "The storytelling format has changed, while the moral values persist.",
+    "hint": "Chú ý cụm \"yet the core lessons... remain unchanged\" để nắm ý chính của tác giả.",
+    "explanation": "Đoạn văn đối chiếu cách kể chuyện đã thay đổi từ truyền miệng sang phim hoạt hình, nhưng nhấn mạnh rằng những bài học cốt lõi về lòng tốt và sự dũng cảm vẫn không thay đổi."
   },
   {
     "id": "Eng8_W19_Q1",
@@ -5779,17 +5779,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Choose the correct question tag: London is the capital of England, _____?",
+    "question": "Choose the correct question tag: The River Thames flows through London, _____?",
     "options": [
-      "isn't it",
       "does it",
-      "is it",
+      "isn't it",
+      "didn't it",
       "doesn't it"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "isn't it",
-    "hint": "A positive statement requires a negative question tag.",
-    "explanation": "Since the main statement is positive, the question tag must be negative, using \"isn't\" plus \"it\"."
+    "correctIndex": 3,
+    "correctAnswer": "doesn't it",
+    "hint": "Mệnh đề chính dùng động từ thường khẳng định \"flows\" ở thì hiện tại đơn với chủ ngữ số ít.",
+    "explanation": "Với động từ thường ở thì hiện tại đơn dạng khẳng định (\"flows\") và chủ ngữ \"The River Thames\" (thay bằng \"it\"), câu hỏi đuôi dùng trợ động từ phủ định \"doesn't it\"."
   },
   {
     "id": "Eng8_W27_Q5",
@@ -5821,17 +5821,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Which sentence correctly uses a non-defining relative clause about a famous English landmark?",
+    "question": "Choose the sentence that correctly uses a non-defining relative clause about Stonehenge.",
     "options": [
-      "Big Ben which is located in London is one of the most recognisable landmarks in the world.",
-      "Big Ben, which is located in London, is one of the most recognisable landmarks in the world.",
-      "Big Ben, which located in London, is one of the most recognisable landmarks in the world.",
-      "Big Ben, that is located in London, is one of the most recognisable landmarks in the world."
+      "Stonehenge, which stands on Salisbury Plain, attracts thousands of tourists each year.",
+      "Stonehenge, where stands on Salisbury Plain, attracts thousands of tourists each year.",
+      "Stonehenge which stands on Salisbury Plain attracts thousands of tourists each year.",
+      "Stonehenge, that stands on Salisbury Plain, attracts thousands of tourists each year."
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Big Ben, which is located in London, is one of the most recognisable landmarks in the world.",
-    "hint": "A non-defining relative clause requires commas and \"which\", and \"is located\" requires the auxiliary \"is\".",
-    "explanation": "Since Big Ben is already identified, the clause is non-defining, requiring commas and \"which\", plus the auxiliary \"is\"."
+    "correctIndex": 0,
+    "correctAnswer": "Stonehenge, which stands on Salisbury Plain, attracts thousands of tourists each year.",
+    "hint": "Mệnh đề quan hệ không xác định phải đặt giữa hai dấu phẩy và không dùng \"that\".",
+    "explanation": "\"Stonehenge\" là tên riêng đã xác định nên cần dấu phẩy ngăn cách mệnh đề quan hệ phụ, và phải dùng \"which\" thay vì \"that\" hoặc \"where\" (vì mệnh đề cần đại từ làm chủ ngữ cho \"stands\")."
   },
   {
     "id": "Eng8_W27_Q7",
@@ -7186,17 +7186,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Which word means \"sở thích\" in English?",
+    "question": "What is the English word for \"thiên tai\" (such as floods, storms, or earthquakes)?",
     "options": [
-      "health",
-      "hope",
-      "hobby",
-      "habit"
+      "natural disaster",
+      "cultural heritage",
+      "leisure activity",
+      "urban sprawl"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "hobby",
-    "hint": "\"Hobby\" refers to an activity done regularly for pleasure in one's free time.",
-    "explanation": "The word \"hobby\" refers to an activity a person does regularly for enjoyment during their free time."
+    "correctIndex": 0,
+    "correctAnswer": "natural disaster",
+    "hint": "Thuật ngữ chỉ các thảm hoạ do thiên nhiên gây ra như lũ lụt, bão, động đất.",
+    "explanation": "\"natural disaster\" nghĩa là thiên tai. \"urban sprawl\" là sự mở rộng đô thị, \"leisure activity\" là hoạt động giải trí, và \"cultural heritage\" là di sản văn hoá."
   },
   {
     "id": "Eng8_W34_Q2",
@@ -7291,17 +7291,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Which sentence correctly reports: The fairy said, \"I will help you.\"",
+    "question": "Which sentence correctly reports: Nam said, \"I am watching a documentary about Mars.\"",
     "options": [
-      "The fairy said that she would helped him.",
-      "The fairy said that she would help him.",
-      "The fairy said that she would helps him.",
-      "The fairy said that she will help him."
+      "Nam said that he was watching a documentary about Mars.",
+      "Nam said that he watched a documentary about Mars.",
+      "Nam said that he were watching a documentary about Mars.",
+      "Nam said that he is watching a documentary about Mars."
     ],
-    "correctIndex": 1,
-    "correctAnswer": "The fairy said that she would help him.",
-    "hint": "In reported speech, \"will\" shifts back to \"would\", followed by the base form of the verb.",
-    "explanation": "When reporting speech from the past, \"will\" shifts back to \"would\", and modal verbs are followed by the base form."
+    "correctIndex": 0,
+    "correctAnswer": "Nam said that he was watching a documentary about Mars.",
+    "hint": "Trong câu tường thuật với động từ \"said\", thì hiện tại tiếp diễn (am watching) lùi về thì quá khứ tiếp diễn.",
+    "explanation": "Khi chuyển sang câu tường thuật có động từ dẫn ở quá khứ (\"said\"), đại từ \"I\" đổi thành \"he\" và thì hiện tại tiếp diễn \"am watching\" lùi thành \"was watching\"."
   },
   {
     "id": "Eng8_W34_Q7",
@@ -7375,17 +7375,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"While urbanisation has brought undeniable economic benefits to many regions, critics argue that unchecked growth without proper planning can lead to overcrowding, pollution, and a loss of cultural identity.\" What is the most accurate summary of the passage's main argument?",
+    "question": "Read: \"Automated translation apps have removed many language barriers for global travellers; nevertheless, linguists caution that software still struggles to capture humour, local idioms, and subtle emotional tone.\" What best summarises the author's view?",
     "options": [
-      "Urbanisation offers economic benefits, but poorly planned growth carries serious risks.",
-      "Urbanisation should be completely stopped everywhere immediately.",
-      "The passage argues that cultural identity is never affected by urbanisation.",
-      "Urbanisation only brings negative consequences with no economic benefits at all."
+      "Translation apps aid communication, though they still miss cultural and emotional nuance.",
+      "Linguists believe translation apps will soon replace human interpreters entirely.",
+      "Global travellers rarely benefit from using automated translation software.",
+      "Local idioms are easier for machines to translate than ordinary sentences."
     ],
     "correctIndex": 0,
-    "correctAnswer": "Urbanisation offers economic benefits, but poorly planned growth carries serious risks.",
-    "hint": "The passage acknowledges economic benefits while also raising concerns about the risks of unchecked, poorly planned growth.",
-    "explanation": "The passage presents a balanced view: acknowledging economic benefits while presenting concerns about the risks of unplanned growth, making this the most accurate summary."
+    "correctAnswer": "Translation apps aid communication, though they still miss cultural and emotional nuance.",
+    "hint": "Tìm đáp án giữ được cả hai ý: lợi ích ở vế trước và hạn chế sau từ \"nevertheless\".",
+    "explanation": "Tác giả ghi nhận ứng dụng dịch tự động giúp giảm rào cản ngôn ngữ, nhưng vẫn nhấn mạnh hạn chế của phần mềm trong việc truyền đạt sự hài hước, thành ngữ và sắc thái cảm xúc tinh tế."
   },
   {
     "id": "Eng8_W35_Q1",
@@ -7396,17 +7396,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "What is the English word for \"nông dân\"?",
+    "question": "Which word refers to \"nhà du hành vũ trụ\" (a person trained to travel in a spacecraft)?",
     "options": [
-      "farmer",
-      "pilot",
-      "driver",
-      "sailor"
+      "journalist",
+      "astronaut",
+      "archaeologist",
+      "architect"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "farmer",
-    "hint": "\"Farmer\" refers to a person whose occupation involves growing crops or raising livestock.",
-    "explanation": "The word \"farmer\" refers to a person who works the land to grow crops or raise animals."
+    "correctIndex": 1,
+    "correctAnswer": "astronaut",
+    "hint": "Từ vựng thuộc Unit 12 về khám phá không gian và du hành vũ trụ.",
+    "explanation": "\"astronaut\" nghĩa là nhà du hành vũ trụ. \"archaeologist\" là nhà khảo cổ, \"journalist\" là nhà báo, và \"architect\" là kiến trúc sư."
   },
   {
     "id": "Eng8_W35_Q2",
@@ -7417,17 +7417,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Choose the correct word: Rapid urbanisation often leads to serious traffic _____ in big cities.",
+    "question": "Choose the correct word to complete the sentence: Turning off lights when leaving a room helps save _____.",
     "options": [
-      "invitation",
-      "congestion",
-      "celebration",
-      "decoration"
+      "electricity",
+      "pollution",
+      "drought",
+      "habitat"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "congestion",
-    "hint": "\"Congestion\" refers to a situation in which roads become blocked or overcrowded with traffic.",
-    "explanation": "The word \"congestion\" refers to a state of being overcrowded or blocked, especially used with \"traffic\"."
+    "correctIndex": 0,
+    "correctAnswer": "electricity",
+    "hint": "Tắt đèn khi rời phòng giúp tiết kiệm loại năng lượng nào?",
+    "explanation": "\"electricity\" (điện năng) phù hợp với hành động tắt đèn để tiết kiệm. \"pollution\" là ô nhiễm, \"drought\" là hạn hán, và \"habitat\" là môi trường sống."
   },
   {
     "id": "Eng8_W35_Q3",
@@ -7459,17 +7459,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Choose the correct word: Video calls allow people to communicate _____ even when they are far apart.",
+    "question": "Choose the correct word to complete the sentence: She sent a quick _____ to let her parents know she had arrived safely.",
     "options": [
-      "back-to-back",
-      "hand-in-hand",
-      "side-by-side",
-      "face-to-face"
+      "thunderstorm",
+      "text message",
+      "stilt house",
+      "solar flare"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "face-to-face",
-    "hint": "\"Face-to-face\" describes direct, visual communication, which video calls can simulate at a distance.",
-    "explanation": "The phrase \"face-to-face\" describes direct communication where people can see each other, and video calls simulate this even at a distance."
+    "correctIndex": 1,
+    "correctAnswer": "text message",
+    "hint": "Tìm cụm từ chỉ tin nhắn gửi qua điện thoại để báo tin nhanh.",
+    "explanation": "\"text message\" (tin nhắn văn bản) là phương tiện phù hợp để báo tin nhanh rằng cô ấy đã đến nơi an toàn. Các cụm từ còn lại không thuộc ngữ cảnh giao tiếp."
   },
   {
     "id": "Eng8_W35_Q5",
@@ -7480,17 +7480,17 @@ export const QUESTION_BANK_ENG8 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence that correctly uses the present perfect to describe an urbanisation trend.",
+    "question": "Choose the sentence that correctly uses the present perfect with \"since\" or \"for\".",
     "options": [
-      "The city's population has increased rapidly over the past ten years.",
-      "The city's population have increased rapidly over the past ten years.",
-      "The city's population increased rapidly over the past ten years since long ago.",
-      "The city's population has increase rapidly over the past ten years."
+      "Our school have organised recycling drives for three years.",
+      "Our school organised recycling drives for three years yet.",
+      "Our school has organised recycling drives since three years.",
+      "Our school has organised recycling drives for three years."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "The city's population has increased rapidly over the past ten years.",
-    "hint": "The present perfect correctly describes a change relevant to now, and the singular subject requires \"has\".",
-    "explanation": "The present perfect tense \"has increased\" correctly describes a change relevant to now, and the singular subject requires \"has\"."
+    "correctIndex": 3,
+    "correctAnswer": "Our school has organised recycling drives for three years.",
+    "hint": "Chủ ngữ số ít \"Our school\" đi với \"has\", và khoảng thời gian \"three years\" đi với giới từ \"for\".",
+    "explanation": "\"for\" dùng trước khoảng thời gian (\"three years\"), còn \"since\" dùng trước mốc thời gian. Chủ ngữ số ít \"Our school\" đi với trợ động từ \"has\" + V3/ed (\"has organised\")."
   },
   {
     "id": "Eng8_W35_Q6",
