@@ -11,12 +11,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khoa học tự nhiên là ngành khoa học nghiên cứu về điều gì?",
     "options": [
+      "Ngôn ngữ và văn học của các dân tộc",
       "Các sự vật, hiện tượng của thế giới tự nhiên và ảnh hưởng đến cuộc sống con người",
       "Lịch sử phát triển của các quốc gia",
-      "Ngôn ngữ và văn học của các dân tộc",
       "Luật pháp và tổ chức xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "KHTN gắn với thế giới tự nhiên.",
     "explanation": "KHTN nghiên cứu các sự vật, hiện tượng của thế giới tự nhiên và ảnh hưởng của chúng đến cuộc sống con người."
   },
@@ -30,12 +30,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Lĩnh vực nào sau đây KHÔNG thuộc Khoa học tự nhiên?",
     "options": [
-      "Vật lí",
-      "Hoá học",
+      "Sinh học",
       "Lịch sử",
-      "Sinh học"
+      "Hoá học",
+      "Vật lí"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Ba lĩnh vực còn lại nghiên cứu tự nhiên.",
     "explanation": "Lịch sử thuộc khoa học xã hội, không thuộc KHTN. Các lĩnh vực chủ yếu của KHTN là Vật lí, Hoá học, Sinh học, Khoa học Trái Đất và Thiên văn học."
   },
@@ -70,10 +70,10 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Vật lí",
       "Hoá học",
-      "Sinh học",
-      "Thiên văn học"
+      "Thiên văn học",
+      "Sinh học"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Cây lúa là vật sống.",
     "explanation": "Nghiên cứu về sinh vật và sự sống thuộc lĩnh vực Sinh học."
   },
@@ -88,9 +88,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Nghiên cứu về chuyển động của các hành tinh trong Hệ Mặt Trời thuộc lĩnh vực nào?",
     "options": [
       "Thiên văn học",
+      "Hoá học",
       "Khoa học Trái Đất",
-      "Vật lí",
-      "Hoá học"
+      "Vật lí"
     ],
     "correctIndex": 0,
     "hint": "Nghiên cứu vũ trụ, các thiên thể.",
@@ -106,12 +106,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Dấu hiệu nào KHÔNG phải là đặc trưng của vật sống?",
     "options": [
-      "Trao đổi chất và chuyển hoá năng lượng",
       "Sinh trưởng và phát triển",
-      "Có khối lượng và thể tích",
-      "Sinh sản và cảm ứng"
+      "Trao đổi chất và chuyển hoá năng lượng",
+      "Sinh sản và cảm ứng",
+      "Có khối lượng và thể tích"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Vật không sống cũng có khối lượng.",
     "explanation": "Vật không sống cũng có khối lượng và thể tích, nên đây không phải dấu hiệu đặc trưng của vật sống."
   },
@@ -125,12 +125,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hoạt động nào sau đây là hoạt động nghiên cứu khoa học?",
     "options": [
-      "Tìm hiểu vì sao lá cây có màu xanh",
-      "Chơi bóng đá cùng các bạn",
       "Nghe nhạc trong giờ nghỉ",
-      "Đi chợ mua thức ăn"
+      "Chơi bóng đá cùng các bạn",
+      "Đi chợ mua thức ăn",
+      "Tìm hiểu vì sao lá cây có màu xanh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nghiên cứu khoa học là tìm hiểu, giải thích hiện tượng tự nhiên.",
     "explanation": "Tìm hiểu nguyên nhân lá cây có màu xanh là hoạt động nghiên cứu khoa học vì nhằm khám phá, giải thích hiện tượng tự nhiên."
   },
@@ -146,10 +146,10 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Cung cấp thông tin và nâng cao hiểu biết của con người",
       "Mở rộng sản xuất và phát triển kinh tế",
-      "Chăm sóc sức khoẻ con người",
-      "Quy định các điều luật của một quốc gia"
+      "Quy định các điều luật của một quốc gia",
+      "Chăm sóc sức khoẻ con người"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Việc ban hành luật thuộc lĩnh vực nào?",
     "explanation": "Việc quy định điều luật thuộc khoa học pháp lí (khoa học xã hội), không phải vai trò của KHTN."
   },
@@ -163,12 +163,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Việc chế tạo pin mặt trời để cung cấp điện cho vùng sâu vùng xa thể hiện vai trò gì của KHTN?",
     "options": [
-      "Ứng dụng công nghệ, mở rộng sản xuất và phát triển kinh tế",
-      "Chỉ nhằm thoả mãn tính tò mò của con người",
       "Không có vai trò thực tiễn",
-      "Chỉ phục vụ nghiên cứu trong phòng thí nghiệm"
+      "Ứng dụng công nghệ, mở rộng sản xuất và phát triển kinh tế",
+      "Chỉ phục vụ nghiên cứu trong phòng thí nghiệm",
+      "Chỉ nhằm thoả mãn tính tò mò của con người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Pin mặt trời tạo ra lợi ích kinh tế - xã hội.",
     "explanation": "Chế tạo pin mặt trời là ứng dụng thành tựu KHTN vào công nghệ, mở rộng sản xuất và phát triển kinh tế - xã hội."
   },
@@ -182,12 +182,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao KHTN vừa có thể mang lại lợi ích, vừa có thể gây tác hại cho con người?",
     "options": [
+      "Vì KHTN không thể kiểm chứng được",
       "Vì các thành tựu KHTN luôn có hại",
       "Vì tuỳ vào cách con người sử dụng các thành tựu đó",
-      "Vì KHTN không thể kiểm chứng được",
       "Vì KHTN chỉ đúng trong phòng thí nghiệm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Cùng một phát minh có thể dùng theo nhiều cách.",
     "explanation": "Cùng một thành tựu KHTN (ví dụ năng lượng hạt nhân) có thể phục vụ đời sống hoặc gây hại, tuỳ vào mục đích và cách con người sử dụng."
   },
@@ -201,10 +201,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khi vào phòng thực hành, học sinh cần làm gì đầu tiên?",
     "options": [
-      "Tự ý lấy hoá chất để làm thí nghiệm",
-      "Đọc kĩ nội quy và thực hiện theo hướng dẫn của giáo viên",
       "Nếm thử hoá chất để nhận biết",
-      "Ăn uống trong phòng thực hành"
+      "Đọc kĩ nội quy và thực hiện theo hướng dẫn của giáo viên",
+      "Ăn uống trong phòng thực hành",
+      "Tự ý lấy hoá chất để làm thí nghiệm"
     ],
     "correctIndex": 1,
     "hint": "An toàn là ưu tiên số một.",
@@ -220,12 +220,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Kí hiệu cảnh báo hình tam giác viền đen, nền vàng có ý nghĩa gì?",
     "options": [
-      "Cảnh báo nguy hiểm",
+      "Bắt buộc thực hiện",
       "Chỉ dẫn thực hiện",
-      "Khu vực cấm",
-      "Bắt buộc thực hiện"
+      "Cảnh báo nguy hiểm",
+      "Khu vực cấm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Tam giác vàng thường báo nguy hiểm.",
     "explanation": "Kí hiệu hình tam giác viền đen, nền vàng dùng để cảnh báo nguy hiểm."
   },
@@ -239,12 +239,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Kính lúp được dùng để làm gì?",
     "options": [
+      "Đo khối lượng của vật",
       "Quan sát các vật rất nhỏ như tế bào",
       "Quan sát các vật nhỏ với độ phóng đại nhỏ",
-      "Đo chiều dài của vật",
-      "Đo khối lượng của vật"
+      "Đo chiều dài của vật"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Kính lúp phóng đại ít hơn kính hiển vi.",
     "explanation": "Kính lúp dùng quan sát các vật nhỏ với độ phóng đại nhỏ (khoảng 3-20 lần)."
   },
@@ -258,10 +258,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Dụng cụ nào dùng để quan sát tế bào?",
     "options": [
-      "Kính lúp",
-      "Kính hiển vi quang học",
       "Ống nghiệm",
-      "Cân đồng hồ"
+      "Kính hiển vi quang học",
+      "Cân đồng hồ",
+      "Kính lúp"
     ],
     "correctIndex": 1,
     "hint": "Tế bào rất nhỏ, cần phóng đại lớn.",
@@ -277,12 +277,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Khi làm vỡ nhiệt kế thuỷ ngân, em cần làm gì?",
     "options": [
+      "Đổ nước lên chỗ vỡ",
       "Dùng tay thu gom thuỷ ngân",
       "Báo ngay cho giáo viên và không tự xử lí",
-      "Đổ nước lên chỗ vỡ",
       "Dùng máy hút bụi để hút thuỷ ngân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Thuỷ ngân rất độc.",
     "explanation": "Thuỷ ngân rất độc, cần báo ngay giáo viên và không được tự xử lí bằng tay hay máy hút bụi."
   },
@@ -296,12 +296,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Bộ phận nào của kính hiển vi quang học có tác dụng phóng đại ảnh của vật lần cuối?",
     "options": [
-      "Vật kính",
-      "Thị kính",
       "Bàn kính",
-      "Ốc điều chỉnh"
+      "Ốc điều chỉnh",
+      "Vật kính",
+      "Thị kính"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Là bộ phận mắt nhìn vào.",
     "explanation": "Thị kính là bộ phận mắt nhìn vào, phóng đại ảnh lần cuối trước khi vào mắt người quan sát."
   },
@@ -334,12 +334,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Kí hiệu cảnh báo \"chất dễ cháy\" thường cảnh báo điều gì?",
     "options": [
-      "Phải để xa nguồn nhiệt và ngọn lửa",
       "Chỉ được dùng khi có nước",
-      "Có thể ăn được",
-      "Không cần lưu ý gì đặc biệt"
+      "Không cần lưu ý gì đặc biệt",
+      "Phải để xa nguồn nhiệt và ngọn lửa",
+      "Có thể ăn được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Dễ cháy thì phải tránh nhiệt.",
     "explanation": "Chất dễ cháy phải được bảo quản xa nguồn nhiệt, ngọn lửa và tia lửa điện."
   },
@@ -353,12 +353,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Khi quan sát một mẫu vật bằng kính hiển vi có vật kính 10x và thị kính 10x, độ phóng đại của ảnh là bao nhiêu?",
     "options": [
-      "20 lần",
       "100 lần",
-      "10 lần",
-      "1000 lần"
+      "20 lần",
+      "1000 lần",
+      "10 lần"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nhân độ phóng đại của hai kính.",
     "explanation": "Độ phóng đại = vật kính × thị kính = 10 × 10 = 100 lần."
   },
@@ -372,12 +372,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao khi làm thí nghiệm với axit, phải rót axit vào nước chứ không rót nước vào axit?",
     "options": [
-      "Vì axit nhẹ hơn nước",
       "Vì quá trình toả nhiệt mạnh, rót nước vào axit có thể làm axit bắn ra gây bỏng",
       "Vì nước sẽ bị bay hơi hết",
-      "Vì axit không tan trong nước"
+      "Vì axit không tan trong nước",
+      "Vì axit nhẹ hơn nước"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Phản ứng pha loãng axit toả nhiệt mạnh.",
     "explanation": "Pha loãng axit toả nhiệt rất mạnh; nếu rót nước vào axit, nhiệt tập trung làm dung dịch sôi và bắn ra gây bỏng."
   },
@@ -392,11 +392,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Đơn vị đo chiều dài trong hệ SI là gì?",
     "options": [
       "Kilômét (km)",
-      "Mét (m)",
       "Xentimét (cm)",
+      "Mét (m)",
       "Milimét (mm)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Đơn vị cơ bản của hệ SI.",
     "explanation": "Mét (m) là đơn vị đo chiều dài cơ bản trong hệ đo lường quốc tế SI."
   },
@@ -410,12 +410,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đơn vị đo khối lượng trong hệ SI là gì?",
     "options": [
-      "Gam (g)",
       "Kilôgam (kg)",
       "Tấn (t)",
+      "Gam (g)",
       "Miligam (mg)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Đơn vị cơ bản của hệ SI.",
     "explanation": "Kilôgam (kg) là đơn vị đo khối lượng cơ bản trong hệ SI."
   },
@@ -448,12 +448,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "GHĐ (giới hạn đo) của một thước là gì?",
     "options": [
-      "Độ dài lớn nhất ghi trên thước",
-      "Độ dài giữa hai vạch chia liên tiếp",
+      "Chiều dày của thước",
       "Vạch số 0 của thước",
-      "Chiều dày của thước"
+      "Độ dài giữa hai vạch chia liên tiếp",
+      "Độ dài lớn nhất ghi trên thước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "GHĐ là số lớn nhất đo được.",
     "explanation": "GHĐ là độ dài lớn nhất ghi trên thước, tức giá trị lớn nhất thước có thể đo được."
   },
@@ -467,12 +467,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "ĐCNN (độ chia nhỏ nhất) của thước là gì?",
     "options": [
-      "Độ dài lớn nhất ghi trên thước",
-      "Độ dài giữa hai vạch chia liên tiếp trên thước",
       "Chiều dài của thước",
-      "Số vạch chia trên thước"
+      "Số vạch chia trên thước",
+      "Độ dài lớn nhất ghi trên thước",
+      "Độ dài giữa hai vạch chia liên tiếp trên thước"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "ĐCNN quyết định độ chính xác.",
     "explanation": "ĐCNN là độ dài giữa hai vạch chia liên tiếp trên thước, quyết định mức chính xác của phép đo."
   },
@@ -487,11 +487,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Để đo đường kính trong của một cái cốc, nên dùng dụng cụ nào?",
     "options": [
       "Thước dây",
-      "Thước cuộn",
       "Thước kẹp",
+      "Thước cuộn",
       "Thước mét gỗ"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Cần dụng cụ đo được bề trong.",
     "explanation": "Thước kẹp (thước cặp) có ngàm đo trong, phù hợp để đo đường kính trong của cốc."
   },
@@ -505,12 +505,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Khi đo chiều dài, đặt mắt như thế nào để đọc kết quả đúng?",
     "options": [
+      "Nhìn chếch từ bên trái",
       "Nhìn chếch từ bên phải",
       "Nhìn theo hướng vuông góc với cạnh thước tại đầu vật",
-      "Nhìn chếch từ bên trái",
       "Nhìn từ xa khoảng 2 mét"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Tránh sai số do nhìn lệch.",
     "explanation": "Phải nhìn theo hướng vuông góc với cạnh thước tại đầu của vật để tránh sai số thị sai."
   },
@@ -524,12 +524,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "1 tấn bằng bao nhiêu kilôgam?",
     "options": [
-      "100 kg",
       "1000 kg",
+      "100 kg",
       "10 kg",
       "10 000 kg"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "1 tấn = 1000 kg.",
     "explanation": "1 tấn = 1000 kg."
   },
@@ -544,11 +544,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Một thước có GHĐ 30 cm và ĐCNN 1 mm. Kết quả nào sau đây là hợp lí khi dùng thước này?",
     "options": [
       "12,54 cm",
+      "1,25 m",
       "12,5 cm",
-      "35,0 cm",
-      "1,25 m"
+      "35,0 cm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "ĐCNN 1 mm = 0,1 cm nên kết quả lấy tới 0,1 cm; GHĐ chỉ 30 cm.",
     "explanation": "ĐCNN 1 mm = 0,1 cm nên kết quả ghi tới một chữ số thập phân (12,5 cm); 35,0 cm và 1,25 m đều vượt GHĐ 30 cm."
   },
@@ -581,12 +581,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đơn vị đo thời gian trong hệ SI là gì?",
     "options": [
-      "Giờ (h)",
       "Phút (min)",
       "Giây (s)",
+      "Giờ (h)",
       "Ngày"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Đơn vị cơ bản của hệ SI.",
     "explanation": "Giây (s) là đơn vị đo thời gian cơ bản trong hệ SI."
   },
@@ -601,11 +601,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "1 giờ bằng bao nhiêu giây?",
     "options": [
       "60 s",
-      "600 s",
       "3600 s",
-      "360 s"
+      "360 s",
+      "600 s"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "1 h = 60 min = 60 × 60 s.",
     "explanation": "1 h = 60 min = 60 × 60 = 3600 s."
   },
@@ -619,12 +619,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Dụng cụ nào dùng để đo nhiệt độ?",
     "options": [
-      "Nhiệt kế",
-      "Cân đồng hồ",
       "Đồng hồ bấm giây",
-      "Bình chia độ"
+      "Bình chia độ",
+      "Nhiệt kế",
+      "Cân đồng hồ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Dụng cụ đo nhiệt độ.",
     "explanation": "Nhiệt kế là dụng cụ dùng để đo nhiệt độ."
   },
@@ -638,12 +638,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trong thang nhiệt độ Celsius, nước đá đang tan có nhiệt độ là bao nhiêu?",
     "options": [
-      "0 °C",
-      "100 °C",
       "37 °C",
-      "-10 °C"
+      "0 °C",
+      "-10 °C",
+      "100 °C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Mốc dưới của thang Celsius.",
     "explanation": "Nước đá đang tan có nhiệt độ 0 °C - đây là mốc dưới của thang Celsius."
   },
@@ -657,12 +657,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Trong thang nhiệt độ Celsius, nước đang sôi (ở áp suất thường) có nhiệt độ là bao nhiêu?",
     "options": [
-      "0 °C",
       "50 °C",
       "100 °C",
+      "0 °C",
       "212 °C"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Mốc trên của thang Celsius.",
     "explanation": "Nước sôi ở áp suất thường có nhiệt độ 100 °C - mốc trên của thang Celsius."
   },
@@ -676,12 +676,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nguyên tắc hoạt động của nhiệt kế chất lỏng dựa trên hiện tượng nào?",
     "options": [
-      "Sự nở ra hoặc co lại của chất lỏng khi nhiệt độ thay đổi",
-      "Sự bay hơi của chất lỏng",
       "Sự đông đặc của chất lỏng",
+      "Sự bay hơi của chất lỏng",
+      "Sự nở ra hoặc co lại của chất lỏng khi nhiệt độ thay đổi",
       "Sự hoà tan của chất lỏng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Chất lỏng nở khi nóng lên.",
     "explanation": "Nhiệt kế chất lỏng hoạt động dựa trên sự dãn nở (nở ra khi nóng, co lại khi lạnh) của chất lỏng."
   },
@@ -695,12 +695,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Để đo nhiệt độ cơ thể người, nên dùng loại nhiệt kế nào?",
     "options": [
-      "Nhiệt kế phòng thí nghiệm (0-100 °C)",
       "Nhiệt kế y tế (35-42 °C)",
-      "Nhiệt kế rượu ngoài trời",
-      "Nhiệt kế công nghiệp (0-500 °C)"
+      "Nhiệt kế phòng thí nghiệm (0-100 °C)",
+      "Nhiệt kế công nghiệp (0-500 °C)",
+      "Nhiệt kế rượu ngoài trời"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nhiệt độ cơ thể quanh 37 °C.",
     "explanation": "Nhiệt kế y tế có thang đo 35-42 °C, phù hợp và chính xác cho nhiệt độ cơ thể người (khoảng 37 °C)."
   },
@@ -714,9 +714,9 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Để đo thời gian một bạn chạy 100 m, nên dùng dụng cụ nào?",
     "options": [
-      "Đồng hồ treo tường",
-      "Đồng hồ bấm giây",
       "Đồng hồ cát",
+      "Đồng hồ bấm giây",
+      "Đồng hồ treo tường",
       "Lịch để bàn"
     ],
     "correctIndex": 1,
@@ -733,12 +733,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một bạn đo thời gian đun sôi nước 3 lần được: 305 s, 310 s và 300 s. Giá trị trung bình của phép đo là bao nhiêu?",
     "options": [
-      "303 s",
-      "305 s",
+      "315 s",
       "310 s",
-      "315 s"
+      "305 s",
+      "303 s"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Lấy tổng chia cho số lần đo.",
     "explanation": "(305 + 310 + 300) : 3 = 915 : 3 = 305 s."
   },
@@ -754,8 +754,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Để làm nóng nhiệt kế",
       "Để đưa thuỷ ngân trong ống tụt xuống dưới mức 35 °C",
-      "Để làm sạch nhiệt kế",
-      "Để kiểm tra nhiệt kế còn nguyên vẹn"
+      "Để kiểm tra nhiệt kế còn nguyên vẹn",
+      "Để làm sạch nhiệt kế"
     ],
     "correctIndex": 1,
     "hint": "Nhiệt kế y tế có chỗ thắt giữ thuỷ ngân.",
@@ -771,12 +771,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vật thể nào sau đây là vật thể tự nhiên?",
     "options": [
-      "Cái bàn gỗ",
-      "Con sông",
       "Chiếc áo",
-      "Cây bút chì"
+      "Cây bút chì",
+      "Cái bàn gỗ",
+      "Con sông"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Vật thể tự nhiên không do con người tạo ra.",
     "explanation": "Con sông là vật thể tự nhiên; bàn gỗ, chiếc áo, bút chì đều là vật thể nhân tạo."
   },
@@ -790,12 +790,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Chất nào sau đây tồn tại ở thể khí trong điều kiện thường?",
     "options": [
-      "Nước",
-      "Sắt",
       "Oxygen",
+      "Sắt",
+      "Nước",
       "Muối ăn"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Khí trong không khí.",
     "explanation": "Oxygen tồn tại ở thể khí trong điều kiện thường."
   },
@@ -809,12 +809,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đặc điểm nào là của chất ở thể rắn?",
     "options": [
-      "Có hình dạng và thể tích xác định",
       "Không có hình dạng xác định, có thể tích xác định",
       "Không có cả hình dạng và thể tích xác định",
+      "Có hình dạng và thể tích xác định",
       "Dễ bị nén"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Chất rắn giữ nguyên hình dạng.",
     "explanation": "Chất ở thể rắn có hình dạng và thể tích xác định, rất khó bị nén."
   },
@@ -828,12 +828,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Chất ở thể lỏng có đặc điểm gì?",
     "options": [
-      "Có hình dạng xác định",
       "Có thể tích xác định nhưng hình dạng theo vật chứa",
+      "Có hình dạng xác định",
       "Chiếm toàn bộ vật chứa",
       "Rất dễ bị nén"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nước rót vào cốc thì mang hình cốc.",
     "explanation": "Chất lỏng có thể tích xác định nhưng hình dạng phụ thuộc vật chứa."
   },
@@ -848,11 +848,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Tính chất nào sau đây là tính chất hoá học của chất?",
     "options": [
       "Màu sắc",
+      "Nhiệt độ nóng chảy",
       "Khối lượng riêng",
-      "Khả năng cháy được",
-      "Nhiệt độ nóng chảy"
+      "Khả năng cháy được"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Tính chất hoá học liên quan sự biến đổi thành chất khác.",
     "explanation": "Khả năng cháy được là tính chất hoá học vì khi cháy chất biến đổi thành chất khác."
   },
@@ -866,12 +866,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vật thể nào sau đây được tạo nên từ nhiều chất?",
     "options": [
-      "Thanh sắt nguyên chất",
       "Cái bút bi",
-      "Giọt nước tinh khiết",
-      "Khối muối ăn tinh khiết"
+      "Khối muối ăn tinh khiết",
+      "Thanh sắt nguyên chất",
+      "Giọt nước tinh khiết"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Bút bi gồm nhiều bộ phận khác nhau.",
     "explanation": "Cái bút bi gồm nhựa, kim loại, mực... nên được tạo nên từ nhiều chất khác nhau."
   },
@@ -904,10 +904,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Tính chất nào sau đây là tính chất vật lí?",
     "options": [
+      "Cơm để lâu bị chua",
       "Sắt bị gỉ trong không khí ẩm",
-      "Nến cháy tạo khí carbon dioxide",
       "Đường tan trong nước",
-      "Cơm để lâu bị chua"
+      "Nến cháy tạo khí carbon dioxide"
     ],
     "correctIndex": 2,
     "hint": "Tính chất vật lí không tạo ra chất mới.",
@@ -923,12 +923,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Phát biểu nào sau đây ĐÚNG?",
     "options": [
-      "Mỗi vật thể chỉ được tạo nên từ một chất duy nhất",
       "Ở đâu có vật thể thì ở đó có chất",
+      "Mỗi vật thể chỉ được tạo nên từ một chất duy nhất",
       "Chất chỉ tồn tại ở thể rắn và lỏng",
       "Vật thể nhân tạo không được tạo từ chất"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Chất là thành phần cấu tạo nên vật thể.",
     "explanation": "Mọi vật thể đều được tạo nên từ chất, nên ở đâu có vật thể thì ở đó có chất."
   },
@@ -942,12 +942,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao có thể nén khí trong bơm xe đạp nhưng không thể nén nước trong xi lanh?",
     "options": [
-      "Vì khí nhẹ hơn nước",
       "Vì khoảng cách giữa các hạt trong chất khí rất lớn, còn trong chất lỏng thì rất nhỏ",
+      "Vì nước có nhiệt độ cao hơn khí",
       "Vì khí không có khối lượng",
-      "Vì nước có nhiệt độ cao hơn khí"
+      "Vì khí nhẹ hơn nước"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Chú ý khoảng cách giữa các hạt.",
     "explanation": "Trong chất khí các hạt ở rất xa nhau nên dễ nén; trong chất lỏng các hạt ở gần nhau nên gần như không nén được."
   },
@@ -961,12 +961,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Quá trình nước đá tan thành nước lỏng gọi là gì?",
     "options": [
+      "Sự ngưng tụ",
       "Sự nóng chảy",
-      "Sự đông đặc",
       "Sự bay hơi",
-      "Sự ngưng tụ"
+      "Sự đông đặc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Rắn chuyển thành lỏng.",
     "explanation": "Chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy."
   },
@@ -980,12 +980,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Quá trình nước lỏng chuyển thành nước đá gọi là gì?",
     "options": [
-      "Sự nóng chảy",
-      "Sự đông đặc",
+      "Sự ngưng tụ",
       "Sự bay hơi",
-      "Sự ngưng tụ"
+      "Sự đông đặc",
+      "Sự nóng chảy"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Lỏng chuyển thành rắn.",
     "explanation": "Chuyển từ thể lỏng sang thể rắn gọi là sự đông đặc."
   },
@@ -999,12 +999,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Quá trình nước trong quần áo ướt phơi ngoài trời chuyển thành hơi gọi là gì?",
     "options": [
-      "Sự nóng chảy",
-      "Sự đông đặc",
+      "Sự ngưng tụ",
       "Sự bay hơi",
-      "Sự ngưng tụ"
+      "Sự nóng chảy",
+      "Sự đông đặc"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Lỏng chuyển thành hơi.",
     "explanation": "Chuyển từ thể lỏng sang thể hơi gọi là sự bay hơi."
   },
@@ -1018,12 +1018,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Hiện tượng sương đọng trên lá cây vào buổi sớm là do quá trình nào?",
     "options": [
+      "Sự nóng chảy",
       "Sự bay hơi",
       "Sự ngưng tụ",
-      "Sự nóng chảy",
       "Sự đông đặc"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Hơi nước chuyển thành nước lỏng.",
     "explanation": "Hơi nước trong không khí gặp lạnh chuyển thành nước lỏng - đó là sự ngưng tụ."
   },
@@ -1037,12 +1037,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Yếu tố nào làm nước bay hơi nhanh hơn?",
     "options": [
-      "Nhiệt độ thấp",
       "Nhiệt độ cao, gió mạnh và diện tích mặt thoáng lớn",
       "Diện tích mặt thoáng nhỏ",
+      "Nhiệt độ thấp",
       "Không có gió"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Phơi áo ngày nắng có gió sẽ khô nhanh.",
     "explanation": "Tốc độ bay hơi tăng khi nhiệt độ cao, gió mạnh và diện tích mặt thoáng lớn."
   },
@@ -1056,12 +1056,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nước tinh khiết nóng chảy ở nhiệt độ nào (áp suất thường)?",
     "options": [
-      "0 °C",
       "100 °C",
+      "0 °C",
       "37 °C",
       "-10 °C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Nhiệt độ nước đá tan.",
     "explanation": "Nước tinh khiết nóng chảy (nước đá tan) ở 0 °C."
   },
@@ -1076,11 +1076,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Trong quá trình nóng chảy của một chất tinh khiết, nhiệt độ của chất thay đổi thế nào?",
     "options": [
       "Tăng liên tục",
+      "Tăng rồi giảm",
       "Giảm liên tục",
-      "Không đổi",
-      "Tăng rồi giảm"
+      "Không đổi"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Nhiệt lượng dùng để chuyển thể.",
     "explanation": "Trong suốt quá trình nóng chảy, nhiệt độ của chất tinh khiết không đổi vì nhiệt lượng được dùng để phá vỡ liên kết chuyển thể."
   },
@@ -1094,12 +1094,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Sự thăng hoa là quá trình chuyển thể nào?",
     "options": [
-      "Từ rắn sang lỏng",
       "Từ rắn trực tiếp sang hơi",
-      "Từ lỏng sang hơi",
-      "Từ hơi sang lỏng"
+      "Từ hơi sang lỏng",
+      "Từ rắn sang lỏng",
+      "Từ lỏng sang hơi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Băng khô (CO2 rắn) thăng hoa.",
     "explanation": "Sự thăng hoa là quá trình chất chuyển trực tiếp từ thể rắn sang thể hơi mà không qua thể lỏng."
   },
@@ -1113,12 +1113,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao khi trời nắng nóng, người ta thường tưới nước lên sân để làm mát?",
     "options": [
-      "Vì nước có nhiệt độ thấp hơn sân",
       "Vì nước bay hơi thu nhiệt của sân và không khí, làm nhiệt độ giảm",
       "Vì nước làm sân sạch hơn",
-      "Vì nước phản chiếu ánh sáng mặt trời"
+      "Vì nước phản chiếu ánh sáng mặt trời",
+      "Vì nước có nhiệt độ thấp hơn sân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Bay hơi là quá trình thu nhiệt.",
     "explanation": "Sự bay hơi thu nhiệt từ môi trường xung quanh, nên nước bay hơi lấy nhiệt của sân và không khí, làm nhiệt độ giảm."
   },
@@ -1132,12 +1132,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Cho các hiện tượng: (1) đúc tượng đồng, (2) nước đóng băng, (3) phơi khô cá, (4) hơi nước bám ngoài cốc nước lạnh. Hiện tượng nào là quá trình TOẢ nhiệt?",
     "options": [
-      "(1) và (3)",
       "(2) và (4)",
-      "(3) và (4)",
-      "(1) và (2)"
+      "(1) và (2)",
+      "(1) và (3)",
+      "(3) và (4)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Đông đặc và ngưng tụ toả nhiệt.",
     "explanation": "Đông đặc (nước đóng băng) và ngưng tụ (hơi nước bám ngoài cốc lạnh) đều là quá trình toả nhiệt; nóng chảy và bay hơi thu nhiệt."
   },
@@ -1151,12 +1151,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Ở điều kiện thường, oxygen tồn tại ở thể nào?",
     "options": [
-      "Rắn",
+      "Vừa rắn vừa lỏng",
       "Lỏng",
-      "Khí",
-      "Vừa rắn vừa lỏng"
+      "Rắn",
+      "Khí"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Oxygen có trong không khí ta thở.",
     "explanation": "Ở điều kiện thường, oxygen là chất khí không màu, không mùi, không vị."
   },
@@ -1170,12 +1170,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Oxygen chiếm khoảng bao nhiêu phần trăm thể tích không khí?",
     "options": [
-      "21%",
       "78%",
+      "50%",
       "1%",
-      "50%"
+      "21%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Không khí chủ yếu là nitrogen.",
     "explanation": "Oxygen chiếm khoảng 21% thể tích không khí."
   },
@@ -1189,12 +1189,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khí nào chiếm tỉ lệ thể tích lớn nhất trong không khí?",
     "options": [
+      "Hơi nước",
       "Oxygen",
-      "Nitrogen",
       "Carbon dioxide",
-      "Hơi nước"
+      "Nitrogen"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chiếm khoảng 78%.",
     "explanation": "Nitrogen chiếm khoảng 78% thể tích không khí - nhiều nhất."
   },
@@ -1208,12 +1208,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vai trò nào sau đây là của oxygen?",
     "options": [
-      "Duy trì sự sống và sự cháy",
       "Làm cho không khí có màu xanh",
+      "Làm giảm nhiệt độ Trái Đất",
       "Giúp cây quang hợp tạo tinh bột",
-      "Làm giảm nhiệt độ Trái Đất"
+      "Duy trì sự sống và sự cháy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Không có oxygen thì không thở và không cháy được.",
     "explanation": "Oxygen cần cho sự hô hấp của sinh vật và duy trì sự cháy."
   },
@@ -1227,12 +1227,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao khi úp cốc lên ngọn nến đang cháy thì nến tắt sau một lúc?",
     "options": [
+      "Vì cốc hút hết ánh sáng",
       "Vì nến hết sáp",
-      "Vì lượng oxygen trong cốc bị tiêu hao hết",
       "Vì nhiệt độ trong cốc giảm",
-      "Vì cốc hút hết ánh sáng"
+      "Vì lượng oxygen trong cốc bị tiêu hao hết"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Cháy cần oxygen.",
     "explanation": "Sự cháy cần oxygen; khi oxygen trong cốc bị tiêu hao hết thì nến tắt."
   },
@@ -1265,12 +1265,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao cá có thể sống được trong nước?",
     "options": [
-      "Vì cá không cần oxygen",
       "Vì có một lượng oxygen tan trong nước để cá hô hấp qua mang",
       "Vì cá lấy oxygen từ thức ăn",
-      "Vì nước cung cấp nitrogen cho cá"
+      "Vì nước cung cấp nitrogen cho cá",
+      "Vì cá không cần oxygen"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Oxygen ít tan trong nước nhưng vẫn có.",
     "explanation": "Oxygen ít tan trong nước nhưng lượng tan đó đủ để cá hô hấp qua mang."
   },
@@ -1285,11 +1285,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Thành phần nào của không khí gây ra hiệu ứng nhà kính khi tăng quá mức?",
     "options": [
       "Nitrogen",
+      "Khí hiếm",
       "Oxygen",
-      "Carbon dioxide",
-      "Khí hiếm"
+      "Carbon dioxide"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Khí thải từ đốt nhiên liệu.",
     "explanation": "Carbon dioxide tăng quá mức là nguyên nhân chính gây hiệu ứng nhà kính và nóng lên toàn cầu."
   },
@@ -1304,11 +1304,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Để dập tắt một ngọn lửa, có thể áp dụng biện pháp nào dựa trên điều kiện của sự cháy?",
     "options": [
       "Tăng nhiệt độ và cung cấp thêm oxygen",
+      "Chỉ cần thổi mạnh vào ngọn lửa",
       "Cách li chất cháy với oxygen, hạ nhiệt độ hoặc loại bỏ chất cháy",
-      "Thêm nhiên liệu để lửa cháy hết",
-      "Chỉ cần thổi mạnh vào ngọn lửa"
+      "Thêm nhiên liệu để lửa cháy hết"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Ba điều kiện của sự cháy: chất cháy, oxygen, nhiệt độ.",
     "explanation": "Sự cháy cần chất cháy, oxygen và nhiệt độ đủ cao; muốn dập lửa phải loại bỏ ít nhất một trong ba yếu tố đó."
   },
@@ -1322,10 +1322,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao khi có người bị ngạt trong hầm sâu, không được xuống cứu ngay mà phải thông khí trước?",
     "options": [
-      "Vì hầm sâu quá tối",
+      "Vì cần chờ nạn nhân tự lên",
       "Vì trong hầm có thể thiếu oxygen và tích tụ khí độc, người cứu cũng sẽ bị ngạt",
       "Vì hầm sâu có nhiệt độ quá cao",
-      "Vì cần chờ nạn nhân tự lên"
+      "Vì hầm sâu quá tối"
     ],
     "correctIndex": 1,
     "hint": "Không khí trong hầm kín đã bị biến đổi.",
@@ -1341,12 +1341,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nguyên nhân nào sau đây gây ô nhiễm không khí do con người?",
     "options": [
-      "Cháy rừng tự nhiên",
       "Khí thải từ xe cộ và nhà máy",
+      "Bão cát tự nhiên",
       "Núi lửa phun trào",
-      "Bão cát tự nhiên"
+      "Cháy rừng tự nhiên"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nguyên nhân do hoạt động của người.",
     "explanation": "Khí thải từ xe cộ, nhà máy là nguyên nhân ô nhiễm không khí do hoạt động của con người."
   },
@@ -1360,10 +1360,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Chất nào sau đây là chất gây ô nhiễm không khí?",
     "options": [
-      "Nitrogen",
+      "Khí hiếm",
       "Bụi mịn PM2.5",
-      "Hơi nước",
-      "Khí hiếm"
+      "Nitrogen",
+      "Hơi nước"
     ],
     "correctIndex": 1,
     "hint": "Chất rất nhỏ gây bệnh hô hấp.",
@@ -1379,12 +1379,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Ô nhiễm không khí gây ra tác hại nào cho con người?",
     "options": [
-      "Các bệnh về đường hô hấp",
-      "Giúp tăng chiều cao",
       "Làm cây cối phát triển tốt hơn",
+      "Giúp tăng chiều cao",
+      "Các bệnh về đường hô hấp",
       "Làm không khí trong lành hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Hít khí ô nhiễm ảnh hưởng phổi.",
     "explanation": "Ô nhiễm không khí gây các bệnh về đường hô hấp như viêm phổi, hen suyễn, ung thư phổi."
   },
@@ -1398,12 +1398,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Biện pháp nào giúp bảo vệ môi trường không khí?",
     "options": [
-      "Đốt rác thải nhựa ngoài trời",
       "Trồng nhiều cây xanh",
       "Sử dụng nhiều xe cá nhân chạy dầu",
+      "Đốt rác thải nhựa ngoài trời",
       "Xả khói nhà máy chưa qua xử lí"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cây xanh hấp thụ CO2 và bụi.",
     "explanation": "Trồng nhiều cây xanh giúp hấp thụ CO₂, giữ bụi và làm sạch không khí."
   },
@@ -1418,11 +1418,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Mưa acid được hình thành chủ yếu do khí nào trong không khí?",
     "options": [
       "Nitrogen và khí hiếm",
+      "Carbon dioxide và methane",
       "Sulfur dioxide và nitrogen oxide",
-      "Oxygen và hơi nước",
-      "Carbon dioxide và methane"
+      "Oxygen và hơi nước"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Khí thải chứa lưu huỳnh và nitơ.",
     "explanation": "Sulfur dioxide (SO₂) và các nitrogen oxide (NOₓ) tan trong nước mưa tạo acid, gây mưa acid."
   },
@@ -1436,12 +1436,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao trồng cây xanh giúp giảm ô nhiễm không khí?",
     "options": [
+      "Vì cây hút hết hơi nước",
       "Vì cây làm tăng nhiệt độ",
-      "Vì cây quang hợp hấp thụ CO₂, nhả O₂ và lá giữ bụi",
       "Vì cây tạo ra nhiều CO₂",
-      "Vì cây hút hết hơi nước"
+      "Vì cây quang hợp hấp thụ CO₂, nhả O₂ và lá giữ bụi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Quang hợp và tán lá giữ bụi.",
     "explanation": "Cây quang hợp hấp thụ CO₂ và nhả O₂, đồng thời tán lá giữ bụi, giúp giảm ô nhiễm."
   },
@@ -1455,10 +1455,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Việc làm nào sau đây góp phần gây ô nhiễm không khí?",
     "options": [
-      "Đi xe đạp hoặc đi bộ tới trường",
-      "Đốt rơm rạ, rác thải ngoài đồng",
       "Sử dụng điện tiết kiệm",
-      "Dùng năng lượng mặt trời"
+      "Đốt rơm rạ, rác thải ngoài đồng",
+      "Dùng năng lượng mặt trời",
+      "Đi xe đạp hoặc đi bộ tới trường"
     ],
     "correctIndex": 1,
     "hint": "Đốt tạo khói bụi.",
@@ -1474,12 +1474,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Chỉ số AQI được dùng để làm gì?",
     "options": [
+      "Đo áp suất khí quyển",
       "Đánh giá chất lượng không khí",
       "Đo khối lượng không khí",
-      "Đo nhiệt độ không khí",
-      "Đo áp suất khí quyển"
+      "Đo nhiệt độ không khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "AQI = Air Quality Index.",
     "explanation": "AQI (Air Quality Index) là chỉ số dùng đánh giá chất lượng không khí."
   },
@@ -1493,12 +1493,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao vào những ngày trời lặng gió, sương mù dày, mức độ ô nhiễm không khí ở thành phố thường tăng cao?",
     "options": [
-      "Vì sương mù tạo ra khí độc",
-      "Vì không có gió nên các chất ô nhiễm không được phát tán, bị tích tụ lại gần mặt đất",
       "Vì sương mù làm tăng lượng oxygen",
-      "Vì xe cộ chạy nhiều hơn khi có sương mù"
+      "Vì xe cộ chạy nhiều hơn khi có sương mù",
+      "Vì không có gió nên các chất ô nhiễm không được phát tán, bị tích tụ lại gần mặt đất",
+      "Vì sương mù tạo ra khí độc"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Gió giúp phát tán chất ô nhiễm.",
     "explanation": "Khi lặng gió và có sương mù, chất ô nhiễm không được phát tán mà tích tụ ở lớp không khí gần mặt đất, làm AQI tăng cao."
   },
@@ -1532,9 +1532,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vật liệu nào sau đây dẫn điện tốt?",
     "options": [
       "Nhựa",
-      "Gỗ",
+      "Cao su",
       "Đồng",
-      "Cao su"
+      "Gỗ"
     ],
     "correctIndex": 2,
     "hint": "Kim loại dẫn điện tốt.",
@@ -1550,12 +1550,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vật liệu nào được dùng làm vỏ bọc dây điện?",
     "options": [
-      "Đồng",
-      "Nhựa",
+      "Sắt",
       "Nhôm",
-      "Sắt"
+      "Nhựa",
+      "Đồng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Cần vật liệu cách điện.",
     "explanation": "Nhựa cách điện tốt nên được dùng làm vỏ bọc dây điện để bảo đảm an toàn."
   },
@@ -1570,8 +1570,8 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Thuỷ tinh có tính chất nào sau đây?",
     "options": [
       "Trong suốt, cứng nhưng giòn, dễ vỡ",
-      "Mềm, dẻo, dễ uốn",
       "Dẫn điện tốt",
+      "Mềm, dẻo, dễ uốn",
       "Bị gỉ trong không khí ẩm"
     ],
     "correctIndex": 0,
@@ -1588,12 +1588,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vật liệu nào sau đây là vật liệu tự nhiên?",
     "options": [
-      "Nhựa PVC",
-      "Gỗ",
       "Thép",
-      "Cao su tổng hợp"
+      "Nhựa PVC",
+      "Cao su tổng hợp",
+      "Gỗ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Vật liệu lấy trực tiếp từ thiên nhiên.",
     "explanation": "Gỗ là vật liệu tự nhiên lấy từ cây; nhựa PVC, thép, cao su tổng hợp đều là vật liệu nhân tạo."
   },
@@ -1607,12 +1607,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao người ta dùng nhôm để làm vỏ máy bay?",
     "options": [
-      "Vì nhôm rất nặng",
-      "Vì nhôm nhẹ, bền và không bị gỉ",
+      "Vì nhôm rất giòn",
       "Vì nhôm dẫn nhiệt kém",
-      "Vì nhôm rất giòn"
+      "Vì nhôm rất nặng",
+      "Vì nhôm nhẹ, bền và không bị gỉ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Máy bay cần vật liệu nhẹ và bền.",
     "explanation": "Nhôm nhẹ, bền và có lớp oxide bảo vệ nên không bị gỉ, rất phù hợp làm vỏ máy bay."
   },
@@ -1626,12 +1626,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Để bảo vệ đồ dùng bằng sắt khỏi bị gỉ, cách nào sau đây là hợp lí?",
     "options": [
-      "Ngâm trong nước thường xuyên",
       "Sơn hoặc bôi dầu mỡ lên bề mặt",
-      "Để ngoài trời mưa",
-      "Rửa bằng nước muối"
+      "Ngâm trong nước thường xuyên",
+      "Rửa bằng nước muối",
+      "Để ngoài trời mưa"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Ngăn sắt tiếp xúc không khí ẩm.",
     "explanation": "Sơn hoặc bôi dầu mỡ tạo lớp ngăn cách sắt với oxygen và hơi nước nên chống gỉ."
   },
@@ -1645,8 +1645,8 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vật liệu nào phù hợp nhất để làm tay cầm của nồi, chảo?",
     "options": [
-      "Đồng",
       "Nhôm",
+      "Đồng",
       "Nhựa chịu nhiệt hoặc gỗ",
       "Sắt"
     ],
@@ -1664,10 +1664,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Việc sử dụng vật liệu nào sau đây gây tác động xấu nhất tới môi trường nếu bị thải bỏ bừa bãi?",
     "options": [
-      "Gỗ",
+      "Vải bông",
       "Túi nilon và nhựa dùng một lần",
-      "Giấy",
-      "Vải bông"
+      "Gỗ",
+      "Giấy"
     ],
     "correctIndex": 1,
     "hint": "Vật liệu rất khó phân huỷ.",
@@ -1683,12 +1683,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Khi chọn vật liệu để chế tạo một sản phẩm, cần cân nhắc những yếu tố nào?",
     "options": [
-      "Chỉ cần giá thành thấp",
-      "Tính chất phù hợp mục đích sử dụng, độ bền, giá thành và tác động môi trường",
+      "Chỉ cần vật liệu nhẹ",
       "Chỉ cần vật liệu đẹp",
-      "Chỉ cần vật liệu nhẹ"
+      "Tính chất phù hợp mục đích sử dụng, độ bền, giá thành và tác động môi trường",
+      "Chỉ cần giá thành thấp"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Cân nhắc nhiều yếu tố.",
     "explanation": "Phải cân nhắc đồng thời tính chất phù hợp mục đích, độ bền, giá thành và ảnh hưởng tới môi trường, sức khoẻ."
   },
@@ -1702,12 +1702,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao gốm được dùng làm nồi đất và vật liệu cách điện, cách nhiệt?",
     "options": [
-      "Vì gốm dẫn điện và dẫn nhiệt tốt",
       "Vì gốm chịu được nhiệt độ cao, không dẫn điện và dẫn nhiệt kém",
       "Vì gốm rất mềm và dẻo",
+      "Vì gốm dẫn điện và dẫn nhiệt tốt",
       "Vì gốm dễ bị ăn mòn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Gốm chịu nhiệt và cách điện.",
     "explanation": "Gốm chịu nhiệt độ cao, không dẫn điện, dẫn nhiệt kém nên dùng làm nồi đất và vật liệu cách điện, cách nhiệt."
   },
@@ -1721,12 +1721,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nhiên liệu nào sau đây là nhiên liệu rắn?",
     "options": [
-      "Xăng",
       "Than đá",
+      "Dầu diesel",
       "Khí gas",
-      "Dầu diesel"
+      "Xăng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nhiên liệu ở thể rắn.",
     "explanation": "Than đá là nhiên liệu rắn; xăng, dầu diesel là lỏng; khí gas là khí."
   },
@@ -1740,12 +1740,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nhiên liệu nào sau đây là nhiên liệu khí?",
     "options": [
-      "Than củi",
       "Xăng",
-      "Khí thiên nhiên",
-      "Dầu hoả"
+      "Than củi",
+      "Dầu hoả",
+      "Khí thiên nhiên"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Nhiên liệu ở thể khí.",
     "explanation": "Khí thiên nhiên (gas) là nhiên liệu khí."
   },
@@ -1759,12 +1759,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nguồn năng lượng nào sau đây là năng lượng tái tạo?",
     "options": [
+      "Năng lượng mặt trời",
       "Than đá",
       "Dầu mỏ",
-      "Năng lượng mặt trời",
       "Khí thiên nhiên"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Nguồn không bị cạn kiệt.",
     "explanation": "Năng lượng mặt trời là năng lượng tái tạo vì gần như vô hạn và không bị cạn kiệt."
   },
@@ -1778,12 +1778,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khi đốt nhiên liệu, năng lượng chủ yếu được giải phóng ở dạng nào?",
     "options": [
+      "Hoá học",
       "Nhiệt và ánh sáng",
-      "Điện",
       "Âm thanh",
-      "Hoá học"
+      "Điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Cháy sinh nhiệt và sáng.",
     "explanation": "Đốt nhiên liệu giải phóng chủ yếu nhiệt năng và quang năng (ánh sáng)."
   },
@@ -1797,10 +1797,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao khi đun bếp than, cần để bếp ở nơi thông thoáng?",
     "options": [
-      "Để tiết kiệm than",
+      "Để than không bị ẩm",
       "Để than cháy hoàn toàn và tránh tích tụ khí CO độc",
       "Để bếp trông đẹp hơn",
-      "Để than không bị ẩm"
+      "Để tiết kiệm than"
     ],
     "correctIndex": 1,
     "hint": "Cháy thiếu oxygen sinh khí CO rất độc.",
@@ -1816,12 +1816,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Biện pháp nào giúp sử dụng nhiên liệu an toàn và hiệu quả?",
     "options": [
-      "Để bình gas gần nguồn lửa",
-      "Điều chỉnh lượng nhiên liệu và không khí phù hợp, kiểm tra rò rỉ thường xuyên",
       "Đun bếp gas trong phòng kín",
-      "Dùng nhiên liệu càng nhiều càng tốt"
+      "Để bình gas gần nguồn lửa",
+      "Dùng nhiên liệu càng nhiều càng tốt",
+      "Điều chỉnh lượng nhiên liệu và không khí phù hợp, kiểm tra rò rỉ thường xuyên"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Vừa an toàn, vừa tiết kiệm.",
     "explanation": "Điều chỉnh nhiên liệu và không khí phù hợp giúp cháy hoàn toàn, tiết kiệm; kiểm tra rò rỉ giúp bảo đảm an toàn."
   },
@@ -1835,12 +1835,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao cần phát triển các nguồn năng lượng tái tạo?",
     "options": [
-      "Vì nhiên liệu hoá thạch vô hạn",
       "Vì nhiên liệu hoá thạch đang cạn dần và gây ô nhiễm môi trường",
+      "Vì nhiên liệu hoá thạch vô hạn",
       "Vì năng lượng tái tạo gây ô nhiễm nhiều hơn",
       "Vì năng lượng tái tạo dễ cháy nổ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Hoá thạch có hạn và gây ô nhiễm.",
     "explanation": "Nhiên liệu hoá thạch có hạn, đang cạn dần và khi đốt gây ô nhiễm, nên cần phát triển năng lượng tái tạo."
   },
@@ -1855,11 +1855,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Khi phát hiện mùi gas trong nhà, việc đầu tiên cần làm là gì?",
     "options": [
       "Bật đèn để kiểm tra",
-      "Đóng van bình gas, mở cửa thông thoáng, không bật/tắt thiết bị điện",
+      "Dùng bật lửa để tìm chỗ rò",
       "Bật quạt điện cho nhanh bay hơi",
-      "Dùng bật lửa để tìm chỗ rò"
+      "Đóng van bình gas, mở cửa thông thoáng, không bật/tắt thiết bị điện"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tia lửa điện có thể gây nổ.",
     "explanation": "Phải đóng van gas và mở cửa thông thoáng; tuyệt đối không bật/tắt thiết bị điện hay dùng lửa vì tia lửa có thể gây nổ."
   },
@@ -1873,10 +1873,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "\"An ninh năng lượng\" nghĩa là gì?",
     "options": [
-      "Bảo vệ các nhà máy điện khỏi trộm cắp",
-      "Bảo đảm cung cấp đủ năng lượng một cách ổn định, bền vững, giá hợp lí cho phát triển",
       "Chỉ dùng năng lượng hạt nhân",
-      "Không sử dụng bất kì nhiên liệu nào"
+      "Bảo đảm cung cấp đủ năng lượng một cách ổn định, bền vững, giá hợp lí cho phát triển",
+      "Không sử dụng bất kì nhiên liệu nào",
+      "Bảo vệ các nhà máy điện khỏi trộm cắp"
     ],
     "correctIndex": 1,
     "hint": "Liên quan đến việc bảo đảm nguồn cung năng lượng.",
@@ -1892,12 +1892,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "So sánh nào sau đây về nhiên liệu là ĐÚNG?",
     "options": [
-      "Nhiên liệu khí cháy chậm hơn nhiên liệu rắn",
-      "Nhiên liệu khí và lỏng thường cháy nhanh, dễ điều chỉnh hơn nhiên liệu rắn",
       "Nhiên liệu rắn không cần oxygen để cháy",
-      "Mọi nhiên liệu đều không gây ô nhiễm"
+      "Mọi nhiên liệu đều không gây ô nhiễm",
+      "Nhiên liệu khí và lỏng thường cháy nhanh, dễ điều chỉnh hơn nhiên liệu rắn",
+      "Nhiên liệu khí cháy chậm hơn nhiên liệu rắn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Khí và lỏng dễ trộn với oxygen.",
     "explanation": "Nhiên liệu khí và lỏng dễ trộn với oxygen nên cháy nhanh, dễ điều chỉnh lượng cháy hơn nhiên liệu rắn."
   },
@@ -1911,12 +1911,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nguyên liệu nào được dùng để sản xuất xi măng?",
     "options": [
-      "Đá vôi và đất sét",
-      "Cát và nước",
       "Quặng sắt",
-      "Dầu mỏ"
+      "Dầu mỏ",
+      "Cát và nước",
+      "Đá vôi và đất sét"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nguyên liệu từ đá.",
     "explanation": "Xi măng được sản xuất chủ yếu từ đá vôi và đất sét."
   },
@@ -1931,11 +1931,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Quặng nào được dùng để sản xuất nhôm?",
     "options": [
       "Quặng sắt",
-      "Quặng bauxite",
+      "Đá vôi",
       "Quặng đồng",
-      "Đá vôi"
+      "Quặng bauxite"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Quặng nhôm ở Tây Nguyên.",
     "explanation": "Quặng bauxite là nguyên liệu chính để sản xuất nhôm."
   },
@@ -1949,12 +1949,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nhóm chất nào sau đây cung cấp năng lượng chính cho cơ thể?",
     "options": [
-      "Vitamin",
-      "Carbohydrate (chất bột đường)",
       "Nước",
-      "Chất khoáng"
+      "Vitamin",
+      "Chất khoáng",
+      "Carbohydrate (chất bột đường)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Cơm, bánh, khoai chứa nhiều chất này.",
     "explanation": "Carbohydrate (chất bột đường) là nguồn cung cấp năng lượng chính cho cơ thể."
   },
@@ -1968,12 +1968,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Thực phẩm nào sau đây giàu protein (chất đạm)?",
     "options": [
-      "Gạo",
       "Thịt, trứng, cá",
       "Dầu ăn",
+      "Gạo",
       "Đường trắng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nguồn đạm động vật.",
     "explanation": "Thịt, trứng, cá là nguồn giàu protein (chất đạm)."
   },
@@ -1987,12 +1987,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Chất nào giúp cơ thể phòng chống bệnh và tham gia điều hoà các quá trình sống dù cần lượng rất nhỏ?",
     "options": [
-      "Chất bột đường",
-      "Chất béo",
+      "Nước",
       "Vitamin và chất khoáng",
-      "Nước"
+      "Chất bột đường",
+      "Chất béo"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Cần lượng nhỏ nhưng rất quan trọng.",
     "explanation": "Vitamin và chất khoáng chỉ cần lượng nhỏ nhưng rất cần thiết cho việc điều hoà quá trình sống và phòng bệnh."
   },
@@ -2025,12 +2025,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Cách bảo quản nào giúp thực phẩm lâu bị hỏng nhất?",
     "options": [
-      "Để ngoài trời nắng",
       "Bảo quản lạnh, hút chân không hoặc phơi sấy khô",
       "Để trong túi kín ở nhiệt độ phòng ẩm",
-      "Ngâm trong nước thường"
+      "Ngâm trong nước thường",
+      "Để ngoài trời nắng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Ức chế vi sinh vật phát triển.",
     "explanation": "Bảo quản lạnh, hút chân không hoặc phơi sấy khô đều làm giảm điều kiện cho vi sinh vật phát triển nên thực phẩm lâu hỏng."
   },
@@ -2045,11 +2045,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Nguyên liệu nào sau đây thuộc loại nguyên liệu tái tạo được?",
     "options": [
       "Quặng sắt",
-      "Dầu mỏ",
       "Gỗ rừng trồng",
+      "Dầu mỏ",
       "Than đá"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Có thể trồng lại được.",
     "explanation": "Gỗ rừng trồng là nguyên liệu tái tạo được vì con người có thể trồng lại; quặng, dầu mỏ, than đá thì không."
   },
@@ -2063,12 +2063,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao cần khai thác nguyên liệu một cách hợp lí, tiết kiệm?",
     "options": [
-      "Vì nguyên liệu quá rẻ",
       "Vì nhiều nguyên liệu có hạn, không tái tạo được và việc khai thác gây ảnh hưởng môi trường",
       "Vì nguyên liệu không có ích",
+      "Vì nguyên liệu quá rẻ",
       "Vì càng khai thác nhiều càng tốt cho môi trường"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nguyên liệu có hạn, khai thác gây tác động.",
     "explanation": "Nhiều nguyên liệu (quặng, than, dầu) có hạn và không tái tạo được; khai thác quá mức còn phá huỷ môi trường, nên phải khai thác hợp lí, tiết kiệm."
   },
@@ -2082,10 +2082,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một khẩu phần ăn chỉ gồm cơm trắng và nước lọc sẽ thiếu hụt chủ yếu những nhóm chất nào?",
     "options": [
-      "Chất bột đường và nước",
-      "Protein, chất béo, vitamin và chất khoáng",
       "Chỉ thiếu nước",
-      "Không thiếu chất nào"
+      "Protein, chất béo, vitamin và chất khoáng",
+      "Không thiếu chất nào",
+      "Chất bột đường và nước"
     ],
     "correctIndex": 1,
     "hint": "Cơm chủ yếu cung cấp tinh bột.",
@@ -2101,12 +2101,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Chất tinh khiết là chất như thế nào?",
     "options": [
-      "Chỉ gồm một chất duy nhất",
       "Gồm hai hay nhiều chất trộn lẫn",
       "Luôn ở thể rắn",
-      "Luôn có màu trắng"
+      "Luôn có màu trắng",
+      "Chỉ gồm một chất duy nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Không lẫn chất khác.",
     "explanation": "Chất tinh khiết chỉ gồm một chất duy nhất, không lẫn chất khác."
   },
@@ -2120,12 +2120,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trường hợp nào sau đây là hỗn hợp?",
     "options": [
-      "Nước cất",
-      "Nước biển",
+      "Muối ăn tinh khiết",
       "Khí oxygen tinh khiết",
-      "Muối ăn tinh khiết"
+      "Nước biển",
+      "Nước cất"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nước biển chứa nhiều chất.",
     "explanation": "Nước biển là hỗn hợp gồm nước, muối và nhiều chất tan khác."
   },
@@ -2177,10 +2177,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Chất nào sau đây KHÔNG tan trong nước?",
     "options": [
+      "Đường phèn",
       "Muối ăn",
-      "Đường",
       "Dầu ăn",
-      "Đường phèn"
+      "Đường"
     ],
     "correctIndex": 2,
     "hint": "Dầu nổi thành lớp riêng.",
@@ -2196,9 +2196,9 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Yếu tố nào làm chất rắn tan nhanh hơn trong nước?",
     "options": [
-      "Hạ nhiệt độ và để yên",
-      "Tăng nhiệt độ, khuấy đều và nghiền nhỏ chất rắn",
       "Dùng ít dung môi hơn",
+      "Tăng nhiệt độ, khuấy đều và nghiền nhỏ chất rắn",
+      "Hạ nhiệt độ và để yên",
       "Để hỗn hợp trong tối"
     ],
     "correctIndex": 1,
@@ -2215,12 +2215,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Huyền phù là gì?",
     "options": [
-      "Hỗn hợp các chất khí",
-      "Hỗn hợp gồm các hạt chất rắn lơ lửng trong chất lỏng",
+      "Dung dịch đồng nhất trong suốt",
       "Hỗn hợp gồm các giọt chất lỏng phân tán trong chất lỏng khác",
-      "Dung dịch đồng nhất trong suốt"
+      "Hỗn hợp các chất khí",
+      "Hỗn hợp gồm các hạt chất rắn lơ lửng trong chất lỏng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nước bột sắn là ví dụ.",
     "explanation": "Huyền phù là hỗn hợp gồm các hạt chất rắn lơ lửng trong chất lỏng, ví dụ nước bột sắn, nước vôi."
   },
@@ -2234,12 +2234,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nhũ tương là gì?",
     "options": [
-      "Hỗn hợp các hạt rắn trong khí",
-      "Hỗn hợp gồm các giọt chất lỏng phân tán trong chất lỏng khác",
+      "Hỗn hợp hai chất rắn",
       "Dung dịch trong suốt",
-      "Hỗn hợp hai chất rắn"
+      "Hỗn hợp gồm các giọt chất lỏng phân tán trong chất lỏng khác",
+      "Hỗn hợp các hạt rắn trong khí"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Sữa, mayonnaise là ví dụ.",
     "explanation": "Nhũ tương là hỗn hợp gồm các giọt chất lỏng phân tán trong một chất lỏng khác, ví dụ sữa, mayonnaise."
   },
@@ -2253,12 +2253,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao khi nói \"nước cất là chất tinh khiết\" còn \"nước máy là hỗn hợp\"?",
     "options": [
+      "Vì nước máy có màu, nước cất không màu",
       "Vì nước cất và nước máy đều giống nhau",
       "Vì nước cất chỉ gồm nước, còn nước máy còn chứa muối khoáng và chất khử trùng tan trong đó",
-      "Vì nước máy có màu, nước cất không màu",
       "Vì nước cất không thể uống được"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Xét thành phần của mỗi loại nước.",
     "explanation": "Nước cất chỉ gồm một chất là nước, nên là chất tinh khiết; nước máy còn chứa muối khoáng, chất khử trùng nên là hỗn hợp."
   },
@@ -2272,12 +2272,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Ở 20 °C, 100 g nước hoà tan tối đa 36 g muối ăn. Nếu cho 40 g muối vào 100 g nước ở 20 °C và khuấy đều thì hiện tượng gì xảy ra?",
     "options": [
-      "Toàn bộ 40 g muối tan hết",
       "36 g muối tan tạo dung dịch bão hoà, còn 4 g muối không tan lắng xuống",
+      "Nước bay hơi hết",
       "Muối không tan chút nào",
-      "Nước bay hơi hết"
+      "Toàn bộ 40 g muối tan hết"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "So sánh lượng muối với độ tan tối đa.",
     "explanation": "Nước chỉ hoà tan tối đa 36 g muối, nên 36 g tan tạo dung dịch bão hoà và 4 g còn lại không tan, lắng xuống đáy."
   },
@@ -2291,12 +2291,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Phương pháp nào dùng để tách cát ra khỏi nước?",
     "options": [
-      "Lọc",
-      "Chưng cất",
       "Chiết",
-      "Cô cạn"
+      "Cô cạn",
+      "Chưng cất",
+      "Lọc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Cát không tan, hạt lớn.",
     "explanation": "Cát không tan trong nước nên dùng phương pháp lọc để tách."
   },
@@ -2312,8 +2312,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Lọc",
       "Cô cạn (làm bay hơi nước)",
-      "Chiết",
-      "Dùng từ tính"
+      "Dùng từ tính",
+      "Chiết"
     ],
     "correctIndex": 1,
     "hint": "Người dân làm muối bằng cách phơi nước biển.",
@@ -2329,12 +2329,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Phương pháp nào dùng để tách dầu ăn ra khỏi nước?",
     "options": [
+      "Dùng nam châm",
       "Lọc",
       "Chiết",
-      "Cô cạn",
-      "Dùng nam châm"
+      "Cô cạn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Hai chất lỏng không tan vào nhau, tách thành lớp.",
     "explanation": "Dầu ăn và nước không tan vào nhau, tách thành hai lớp nên dùng phương pháp chiết."
   },
@@ -2348,12 +2348,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Để tách bột sắt ra khỏi hỗn hợp bột sắt và cát, dùng cách nào đơn giản nhất?",
     "options": [
-      "Lọc",
-      "Dùng nam châm hút sắt",
       "Cô cạn",
-      "Chiết"
+      "Lọc",
+      "Chiết",
+      "Dùng nam châm hút sắt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Sắt bị nam châm hút.",
     "explanation": "Sắt có từ tính nên dùng nam châm hút sắt ra khỏi cát là cách đơn giản nhất."
   },
@@ -2367,12 +2367,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nguyên tắc của phương pháp lọc là gì?",
     "options": [
-      "Dựa vào sự khác nhau về nhiệt độ sôi",
-      "Dựa vào kích thước hạt: chất rắn không tan bị giữ lại trên giấy lọc",
       "Dựa vào khối lượng riêng của hai chất lỏng",
-      "Dựa vào từ tính của chất"
+      "Dựa vào sự khác nhau về nhiệt độ sôi",
+      "Dựa vào từ tính của chất",
+      "Dựa vào kích thước hạt: chất rắn không tan bị giữ lại trên giấy lọc"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Giấy lọc giữ hạt lớn lại.",
     "explanation": "Lọc dựa vào kích thước hạt: chất rắn không tan có hạt lớn bị giữ lại trên giấy lọc, chất lỏng đi qua."
   },
@@ -2388,8 +2388,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Kích thước hạt",
       "Nhiệt độ sôi",
-      "Từ tính",
-      "Màu sắc"
+      "Màu sắc",
+      "Từ tính"
     ],
     "correctIndex": 1,
     "hint": "Chất nào sôi trước sẽ bay hơi trước.",
@@ -2405,12 +2405,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Để tách đường ra khỏi dung dịch nước đường, dùng phương pháp nào?",
     "options": [
-      "Lọc",
-      "Cô cạn",
       "Chiết",
-      "Dùng nam châm"
+      "Dùng nam châm",
+      "Cô cạn",
+      "Lọc"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Đường đã tan nên không lọc được.",
     "explanation": "Đường đã tan hoàn toàn nên phải cô cạn (làm bay hơi nước) để thu đường."
   },
@@ -2424,10 +2424,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Trong quá trình lọc nước sinh hoạt, lớp cát và sỏi có vai trò gì?",
     "options": [
-      "Tiêu diệt vi khuẩn",
+      "Làm nước bay hơi",
       "Giữ lại các hạt cặn, chất rắn không tan",
-      "Làm nước có vị ngọt",
-      "Làm nước bay hơi"
+      "Tiêu diệt vi khuẩn",
+      "Làm nước có vị ngọt"
     ],
     "correctIndex": 1,
     "hint": "Cát sỏi hoạt động như màng lọc.",
@@ -2463,11 +2463,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao khi lọc, người ta thường gấp giấy lọc thành hình nếp gấp (hình quạt) trước khi đặt vào phễu?",
     "options": [
       "Để giấy lọc chắc hơn",
-      "Để tăng diện tích bề mặt lọc, giúp lọc nhanh hơn",
+      "Để nước không chảy qua",
       "Để giữ lại cả chất tan",
-      "Để nước không chảy qua"
+      "Để tăng diện tích bề mặt lọc, giúp lọc nhanh hơn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nếp gấp làm tăng diện tích.",
     "explanation": "Gấp nếp làm tăng diện tích tiếp xúc giữa dung dịch và giấy lọc, giúp quá trình lọc diễn ra nhanh hơn."
   },
@@ -2481,12 +2481,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đơn vị nào KHÔNG phải là đơn vị đo chiều dài?",
     "options": [
-      "Mét",
-      "Kilôgam",
       "Xentimét",
-      "Milimét"
+      "Milimét",
+      "Kilôgam",
+      "Mét"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Kilôgam đo gì?",
     "explanation": "Kilôgam là đơn vị đo khối lượng, không phải chiều dài."
   },
@@ -2500,12 +2500,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Chất nào sau đây tồn tại ở thể rắn trong điều kiện thường?",
     "options": [
-      "Oxygen",
       "Nước",
       "Sắt",
-      "Cồn"
+      "Cồn",
+      "Oxygen"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Kim loại ở thể rắn.",
     "explanation": "Sắt tồn tại ở thể rắn trong điều kiện thường."
   },
@@ -2519,10 +2519,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Hiện tượng nào là sự ngưng tụ?",
     "options": [
+      "Nước đóng băng",
       "Nước đá tan",
-      "Quần áo ướt khô đi",
       "Hơi nước bám trên nắp nồi cơm",
-      "Nước đóng băng"
+      "Quần áo ướt khô đi"
     ],
     "correctIndex": 2,
     "hint": "Hơi chuyển thành lỏng.",
@@ -2557,12 +2557,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Một thước có ĐCNN 0,5 cm. Kết quả đo nào sau đây là hợp lí?",
     "options": [
+      "12,34 cm",
       "12,3 cm",
       "12,5 cm",
-      "12,55 cm",
-      "12,34 cm"
+      "12,55 cm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Kết quả phải là bội của ĐCNN.",
     "explanation": "Với ĐCNN 0,5 cm, kết quả đo phải là bội của 0,5 cm, ví dụ 12,5 cm."
   },
@@ -2576,12 +2576,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Tính chất nào sau đây là tính chất hoá học?",
     "options": [
-      "Nước sôi ở 100 °C",
-      "Sắt bị gỉ khi để trong không khí ẩm",
+      "Đường tan trong nước",
       "Đồng dẫn điện tốt",
-      "Đường tan trong nước"
+      "Sắt bị gỉ khi để trong không khí ẩm",
+      "Nước sôi ở 100 °C"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Có chất mới được tạo ra.",
     "explanation": "Sắt bị gỉ tạo ra chất mới (gỉ sắt), nên đó là tính chất hoá học."
   },
@@ -2614,10 +2614,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao khi mở lọ nước hoa, ta ngửi được mùi thơm ở khoảng cách xa?",
     "options": [
-      "Vì nước hoa có màu",
+      "Vì không khí đứng yên",
       "Vì các hạt nước hoa bay hơi và khuếch tán trong không khí",
       "Vì nước hoa nặng hơn không khí",
-      "Vì không khí đứng yên"
+      "Vì nước hoa có màu"
     ],
     "correctIndex": 1,
     "hint": "Các hạt chuyển động không ngừng.",
@@ -2633,12 +2633,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Cho các hiện tượng: (1) đốt cháy than, (2) hoà tan muối vào nước, (3) sữa để lâu bị chua, (4) nước đá tan. Hiện tượng nào KHÔNG tạo ra chất mới?",
     "options": [
-      "(1) và (3)",
-      "(2) và (4)",
       "(1) và (2)",
-      "(3) và (4)"
+      "(3) và (4)",
+      "(2) và (4)",
+      "(1) và (3)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Xét xem chất có biến đổi thành chất khác không.",
     "explanation": "Hoà tan muối và nước đá tan chỉ là biến đổi vật lí, chất không đổi; đốt than và sữa bị chua tạo ra chất mới."
   },
@@ -2652,12 +2652,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một bạn dùng bình chia độ có ĐCNN 1 mL để đo thể tích một viên sỏi: mực nước ban đầu 50 mL, sau khi thả sỏi là 63 mL. Thể tích viên sỏi là bao nhiêu?",
     "options": [
-      "50 mL",
-      "63 mL",
       "13 mL",
+      "63 mL",
+      "50 mL",
       "113 mL"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Lấy thể tích sau trừ thể tích trước.",
     "explanation": "Thể tích viên sỏi = 63 - 50 = 13 mL."
   },
@@ -2672,9 +2672,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Tế bào là gì?",
     "options": [
       "Đơn vị cơ sở cấu tạo nên mọi cơ thể sống",
-      "Một loại chất hoá học",
       "Một cơ quan trong cơ thể",
-      "Một loại vi khuẩn"
+      "Một loại vi khuẩn",
+      "Một loại chất hoá học"
     ],
     "correctIndex": 0,
     "hint": "\"Viên gạch\" của cơ thể sống.",
@@ -2690,12 +2690,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Ai là người đầu tiên phát hiện ra tế bào?",
     "options": [
-      "Charles Darwin",
       "Robert Hooke",
       "Isaac Newton",
-      "Louis Pasteur"
+      "Louis Pasteur",
+      "Charles Darwin"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nhà khoa học người Anh, năm 1665.",
     "explanation": "Robert Hooke là người đầu tiên quan sát và đặt tên \"tế bào\" (cell) năm 1665 khi quan sát lát mỏng vỏ bần."
   },
@@ -2710,11 +2710,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao phải dùng kính hiển vi để quan sát tế bào?",
     "options": [
       "Vì tế bào có màu quá nhạt",
+      "Vì tế bào ở quá xa",
       "Vì phần lớn tế bào có kích thước rất nhỏ, mắt thường không thấy được",
-      "Vì tế bào chuyển động quá nhanh",
-      "Vì tế bào ở quá xa"
+      "Vì tế bào chuyển động quá nhanh"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Kích thước tế bào rất nhỏ.",
     "explanation": "Phần lớn tế bào có kích thước rất nhỏ (micromet) nên mắt thường không quan sát được, phải dùng kính hiển vi."
   },
@@ -2728,12 +2728,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Tế bào nào sau đây có thể quan sát được bằng mắt thường?",
     "options": [
-      "Tế bào vi khuẩn",
-      "Tế bào trứng gà",
       "Tế bào máu người",
-      "Tế bào lá cây"
+      "Tế bào lá cây",
+      "Tế bào trứng gà",
+      "Tế bào vi khuẩn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Tế bào lớn nhất.",
     "explanation": "Tế bào trứng gà (lòng đỏ) là một tế bào rất lớn, có thể quan sát bằng mắt thường."
   },
@@ -2747,12 +2747,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Ba thành phần chính của mọi tế bào là gì?",
     "options": [
-      "Màng tế bào, chất tế bào, nhân (hoặc vùng nhân)",
-      "Vách tế bào, lục lạp, không bào",
       "Nhân, lục lạp, ti thể",
-      "Màng tế bào, lục lạp, roi"
+      "Màng tế bào, lục lạp, roi",
+      "Vách tế bào, lục lạp, không bào",
+      "Màng tế bào, chất tế bào, nhân (hoặc vùng nhân)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Thành phần có ở mọi tế bào.",
     "explanation": "Mọi tế bào đều có ba thành phần chính: màng tế bào, chất tế bào và nhân (hoặc vùng nhân)."
   },
@@ -2768,8 +2768,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Có màng tế bào",
       "Có thành tế bào (vách xenlulozơ) và lục lạp",
-      "Có nhân",
-      "Có chất tế bào"
+      "Có chất tế bào",
+      "Có nhân"
     ],
     "correctIndex": 1,
     "hint": "Điểm chỉ riêng thực vật có.",
@@ -2785,12 +2785,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Sinh vật nào có tế bào nhân sơ?",
     "options": [
+      "Nấm men",
       "Vi khuẩn",
-      "Cây lúa",
       "Con mèo",
-      "Nấm men"
+      "Cây lúa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Tế bào chưa có nhân hoàn chỉnh.",
     "explanation": "Vi khuẩn có tế bào nhân sơ - chưa có nhân hoàn chỉnh, chỉ có vùng nhân."
   },
@@ -2804,12 +2804,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Đặc điểm nào phân biệt tế bào nhân sơ và tế bào nhân thực?",
     "options": [
-      "Có hay không có màng tế bào",
-      "Có hay không có nhân hoàn chỉnh (nhân có màng nhân bao bọc)",
+      "Kích thước hoàn toàn giống nhau",
       "Có hay không có chất tế bào",
-      "Kích thước hoàn toàn giống nhau"
+      "Có hay không có nhân hoàn chỉnh (nhân có màng nhân bao bọc)",
+      "Có hay không có màng tế bào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Chú ý màng nhân.",
     "explanation": "Tế bào nhân thực có nhân hoàn chỉnh với màng nhân bao bọc; tế bào nhân sơ chưa có màng nhân, chỉ có vùng nhân."
   },
@@ -2823,12 +2823,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao nói tế bào là đơn vị cấu trúc và đơn vị chức năng của cơ thể sống?",
     "options": [
-      "Vì tế bào chỉ có ở động vật",
       "Vì mọi cơ thể sống đều cấu tạo từ tế bào và mọi hoạt động sống đều diễn ra trong tế bào",
+      "Vì tế bào lớn hơn cơ quan",
       "Vì tế bào không thể phân chia",
-      "Vì tế bào lớn hơn cơ quan"
+      "Vì tế bào chỉ có ở động vật"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Xét cả cấu tạo và hoạt động sống.",
     "explanation": "Mọi cơ thể sống đều được cấu tạo từ tế bào (đơn vị cấu trúc) và mọi hoạt động sống như trao đổi chất, sinh trưởng đều diễn ra trong tế bào (đơn vị chức năng)."
   },
@@ -2842,12 +2842,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Nếu một tế bào bị phá vỡ màng tế bào thì hậu quả gì sẽ xảy ra?",
     "options": [
+      "Tế bào sẽ có thêm nhân",
       "Tế bào vẫn hoạt động bình thường",
       "Tế bào mất khả năng kiểm soát chất ra vào, các chất bên trong tràn ra và tế bào chết",
-      "Tế bào sẽ lớn nhanh hơn",
-      "Tế bào sẽ có thêm nhân"
+      "Tế bào sẽ lớn nhanh hơn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Màng tế bào là \"cửa\" kiểm soát.",
     "explanation": "Màng tế bào kiểm soát các chất ra vào; nếu bị phá vỡ, tế bào mất khả năng kiểm soát, các chất tràn ra và tế bào chết."
   },
@@ -2861,10 +2861,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Bộ phận nào của tế bào có chức năng điều khiển mọi hoạt động sống?",
     "options": [
+      "Thành tế bào",
       "Màng tế bào",
-      "Chất tế bào",
       "Nhân tế bào",
-      "Thành tế bào"
+      "Chất tế bào"
     ],
     "correctIndex": 2,
     "hint": "Nơi chứa vật chất di truyền.",
@@ -2880,12 +2880,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Màng tế bào có chức năng gì?",
     "options": [
-      "Bao bọc tế bào và kiểm soát các chất ra vào",
       "Điều khiển hoạt động di truyền",
-      "Quang hợp tạo chất hữu cơ",
-      "Dự trữ nước và muối khoáng"
+      "Dự trữ nước và muối khoáng",
+      "Bao bọc tế bào và kiểm soát các chất ra vào",
+      "Quang hợp tạo chất hữu cơ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "\"Người bảo vệ cửa\" của tế bào.",
     "explanation": "Màng tế bào bao bọc, bảo vệ tế bào và kiểm soát sự vận chuyển các chất ra vào tế bào."
   },
@@ -2899,12 +2899,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Bào quan nào giúp tế bào thực vật thực hiện quá trình quang hợp?",
     "options": [
-      "Ti thể",
       "Lục lạp",
+      "Ti thể",
       "Không bào",
       "Nhân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Bào quan chứa chất diệp lục.",
     "explanation": "Lục lạp chứa chất diệp lục, giúp tế bào thực vật quang hợp tạo chất hữu cơ."
   },
@@ -2918,12 +2918,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Chất tế bào là gì?",
     "options": [
-      "Lớp ngoài cùng của tế bào",
       "Chất keo lỏng chứa các bào quan, nơi diễn ra các hoạt động sống",
       "Vật chất di truyền",
-      "Thành cứng bên ngoài tế bào"
+      "Thành cứng bên ngoài tế bào",
+      "Lớp ngoài cùng của tế bào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nơi chứa các bào quan.",
     "explanation": "Chất tế bào là chất keo lỏng chứa các bào quan, nơi diễn ra phần lớn hoạt động sống của tế bào."
   },
@@ -2938,11 +2938,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Thành tế bào ở tế bào thực vật có chức năng gì?",
     "options": [
       "Quang hợp",
-      "Tạo hình dạng nhất định và bảo vệ tế bào",
       "Điều khiển di truyền",
+      "Tạo hình dạng nhất định và bảo vệ tế bào",
       "Vận chuyển chất"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Giúp tế bào có hình dạng cố định.",
     "explanation": "Thành tế bào bằng xenlulozơ tạo hình dạng nhất định và bảo vệ tế bào thực vật."
   },
@@ -2975,12 +2975,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Ti thể trong tế bào có vai trò gì?",
     "options": [
-      "Tổng hợp chất hữu cơ từ ánh sáng",
       "Hô hấp tế bào, giải phóng năng lượng cho hoạt động sống",
+      "Bảo vệ tế bào",
       "Chứa vật chất di truyền",
-      "Bảo vệ tế bào"
+      "Tổng hợp chất hữu cơ từ ánh sáng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "\"Nhà máy năng lượng\" của tế bào.",
     "explanation": "Ti thể là nơi diễn ra hô hấp tế bào, giải phóng năng lượng cho các hoạt động sống."
   },
@@ -2994,10 +2994,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Cấu tạo nào giúp phân biệt tế bào lá cây với tế bào da người khi quan sát dưới kính hiển vi?",
     "options": [
-      "Có màng tế bào",
+      "Có chất tế bào",
       "Có lục lạp màu xanh và thành tế bào rõ rệt",
-      "Có nhân",
-      "Có chất tế bào"
+      "Có màng tế bào",
+      "Có nhân"
     ],
     "correctIndex": 1,
     "hint": "Đặc điểm riêng của thực vật.",
@@ -3013,10 +3013,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao lá cây có màu xanh?",
     "options": [
-      "Vì lá hấp thụ toàn bộ ánh sáng",
-      "Vì trong lục lạp có chất diệp lục phản xạ ánh sáng màu xanh lục",
       "Vì lá chứa nhiều nước",
-      "Vì thành tế bào có màu xanh"
+      "Vì trong lục lạp có chất diệp lục phản xạ ánh sáng màu xanh lục",
+      "Vì thành tế bào có màu xanh",
+      "Vì lá hấp thụ toàn bộ ánh sáng"
     ],
     "correctIndex": 1,
     "hint": "Chất diệp lục quyết định màu lá.",
@@ -3032,12 +3032,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một tế bào có thành tế bào, lục lạp và không bào lớn. Đó là tế bào của sinh vật nào?",
     "options": [
+      "Tế bào vi khuẩn",
       "Tế bào động vật",
       "Tế bào thực vật",
-      "Tế bào vi khuẩn",
       "Tế bào người"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Ba đặc điểm này đặc trưng cho nhóm nào?",
     "explanation": "Thành tế bào, lục lạp và không bào lớn là đặc trưng của tế bào thực vật."
   },
@@ -3051,12 +3051,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Tế bào lớn lên nhờ quá trình nào?",
     "options": [
-      "Trao đổi chất, tổng hợp thêm chất và tăng kích thước",
-      "Phân chia thành nhiều tế bào",
       "Hút nước từ tế bào khác",
-      "Mất bớt chất tế bào"
+      "Phân chia thành nhiều tế bào",
+      "Mất bớt chất tế bào",
+      "Trao đổi chất, tổng hợp thêm chất và tăng kích thước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Tế bào tăng kích thước.",
     "explanation": "Tế bào lớn lên nhờ trao đổi chất, tổng hợp thêm chất khiến kích thước tế bào tăng dần."
   },
@@ -3070,12 +3070,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Từ một tế bào mẹ, sau một lần phân chia sẽ tạo ra bao nhiêu tế bào con?",
     "options": [
-      "1",
       "2",
+      "1",
       "3",
       "4"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Phân chia làm đôi.",
     "explanation": "Một tế bào mẹ phân chia một lần tạo ra 2 tế bào con."
   },
@@ -3089,12 +3089,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Ý nghĩa của sự sinh sản (phân chia) của tế bào là gì?",
     "options": [
-      "Giúp cơ thể lớn lên và thay thế các tế bào già, tổn thương",
-      "Làm cơ thể nhỏ lại",
+      "Không có ý nghĩa gì",
       "Làm tế bào biến mất",
-      "Không có ý nghĩa gì"
+      "Giúp cơ thể lớn lên và thay thế các tế bào già, tổn thương",
+      "Làm cơ thể nhỏ lại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Cơ thể lớn lên và tự sửa chữa.",
     "explanation": "Sự phân chia tế bào giúp cơ thể lớn lên, thay thế các tế bào già hoặc bị tổn thương."
   },
@@ -3108,12 +3108,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khi vết thương ngoài da lành lại, đó là kết quả của quá trình nào?",
     "options": [
-      "Tế bào lớn lên và phân chia tạo tế bào mới",
       "Tế bào chết đi",
+      "Tế bào lớn lên và phân chia tạo tế bào mới",
       "Tế bào mất nhân",
       "Tế bào ngừng trao đổi chất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Da mới được tạo ra.",
     "explanation": "Vết thương lành lại nhờ các tế bào lớn lên và phân chia tạo ra tế bào mới thay thế phần bị tổn thương."
   },
@@ -3147,11 +3147,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Trước khi phân chia, bộ phận nào của tế bào nhân đôi trước?",
     "options": [
       "Màng tế bào",
+      "Không bào",
       "Vật chất di truyền trong nhân",
-      "Thành tế bào",
-      "Không bào"
+      "Thành tế bào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Để hai tế bào con có bộ vật chất di truyền giống nhau.",
     "explanation": "Vật chất di truyền trong nhân nhân đôi trước để mỗi tế bào con nhận đủ bộ vật chất di truyền."
   },
@@ -3165,12 +3165,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao cây trồng cần được bón phân và tưới nước đầy đủ để lớn nhanh?",
     "options": [
+      "Vì nước làm tế bào ngừng hoạt động",
       "Vì nước và phân làm tế bào chết đi",
       "Vì cung cấp nguyên liệu cho tế bào trao đổi chất, lớn lên và phân chia",
-      "Vì nước làm tế bào ngừng hoạt động",
       "Vì phân bón làm giảm số tế bào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Tế bào cần nguyên liệu để lớn và phân chia.",
     "explanation": "Nước và chất khoáng là nguyên liệu để tế bào trao đổi chất, lớn lên và phân chia, giúp cây sinh trưởng."
   },
@@ -3184,10 +3184,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Sự lớn lên và sinh sản của tế bào có mối quan hệ như thế nào?",
     "options": [
-      "Không liên quan gì đến nhau",
+      "Tế bào chỉ lớn lên mà không bao giờ phân chia",
       "Tế bào phải lớn lên đến một kích thước nhất định mới có thể phân chia",
       "Tế bào phân chia trước rồi mới lớn lên",
-      "Tế bào chỉ lớn lên mà không bao giờ phân chia"
+      "Không liên quan gì đến nhau"
     ],
     "correctIndex": 1,
     "hint": "Có thứ tự nhất định.",
@@ -3203,12 +3203,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Nếu một tế bào phân chia liên tục mà không chịu sự điều khiển của cơ thể thì có thể dẫn tới hậu quả gì?",
     "options": [
-      "Cơ thể phát triển bình thường",
       "Hình thành khối tế bào bất thường (khối u), có thể gây bệnh ung thư",
       "Tế bào ngừng hoạt động",
-      "Cơ thể trẻ lâu hơn"
+      "Cơ thể trẻ lâu hơn",
+      "Cơ thể phát triển bình thường"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Phân chia mất kiểm soát rất nguy hiểm.",
     "explanation": "Tế bào phân chia mất kiểm soát tạo thành khối tế bào bất thường (khối u), có thể dẫn tới bệnh ung thư."
   },
@@ -3222,12 +3222,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một tế bào sau 4 lần phân chia liên tiếp tạo ra bao nhiêu tế bào con, và trong đó có bao nhiêu tế bào con mới xuất hiện ở lần phân chia cuối?",
     "options": [
-      "16 tế bào con; 8 tế bào mới ở lần cuối",
-      "8 tế bào con; 4 tế bào mới",
+      "4 tế bào con; 2 tế bào mới",
       "16 tế bào con; 16 tế bào mới",
-      "4 tế bào con; 2 tế bào mới"
+      "8 tế bào con; 4 tế bào mới",
+      "16 tế bào con; 8 tế bào mới ở lần cuối"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Sau lần thứ 3 có 8 tế bào, mỗi tế bào tạo 2 tế bào con.",
     "explanation": "Sau 4 lần: 2⁴ = 16 tế bào con. Trước lần cuối có 8 tế bào, mỗi tế bào phân chia thành 2 nên lần cuối tạo thêm 8 tế bào mới."
   },
@@ -3242,11 +3242,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Lĩnh vực nào của KHTN nghiên cứu về các chất và sự biến đổi của chất?",
     "options": [
       "Vật lí",
+      "Thiên văn học",
       "Hoá học",
-      "Sinh học",
-      "Thiên văn học"
+      "Sinh học"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nghiên cứu chất.",
     "explanation": "Hoá học nghiên cứu về chất và sự biến đổi của chất."
   },
@@ -3279,12 +3279,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Bộ phận nào của tế bào điều khiển mọi hoạt động sống?",
     "options": [
-      "Màng tế bào",
       "Nhân tế bào",
-      "Chất tế bào",
-      "Không bào"
+      "Không bào",
+      "Màng tế bào",
+      "Chất tế bào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nơi chứa vật chất di truyền.",
     "explanation": "Nhân tế bào điều khiển mọi hoạt động sống của tế bào."
   },
@@ -3298,12 +3298,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Phương pháp nào dùng để thu được nước tinh khiết từ nước biển?",
     "options": [
-      "Lọc",
       "Chưng cất",
+      "Lọc",
       "Chiết",
       "Dùng nam châm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cần thu lại nước.",
     "explanation": "Chưng cất giúp thu được nước tinh khiết từ nước biển."
   },
@@ -3319,8 +3319,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Đặt vật lên cân ngay",
       "Điều chỉnh kim cân về vạch số 0",
-      "Đọc kết quả từ xa",
-      "Cân trong bóng tối"
+      "Cân trong bóng tối",
+      "Đọc kết quả từ xa"
     ],
     "correctIndex": 1,
     "hint": "Hiệu chỉnh cân trước khi đo.",
@@ -3336,12 +3336,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hiện tượng nào sau đây có sự tạo thành chất mới?",
     "options": [
-      "Nước đá tan",
-      "Muối tan trong nước",
       "Đốt cháy giấy",
+      "Muối tan trong nước",
+      "Nước đá tan",
       "Cồn bay hơi"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Chú ý hiện tượng nào tạo chất khác.",
     "explanation": "Đốt cháy giấy tạo ra tro, khí CO₂, hơi nước - các chất mới; ba hiện tượng còn lại chỉ là biến đổi vật lí."
   },
@@ -3355,12 +3355,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Tế bào nào sau đây thuộc loại tế bào nhân thực?",
     "options": [
-      "Tế bào vi khuẩn E. coli",
       "Tế bào lá cây",
+      "Tế bào vi khuẩn E. coli",
       "Tế bào vi khuẩn lam",
       "Vùng nhân của vi khuẩn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Tế bào có nhân hoàn chỉnh.",
     "explanation": "Tế bào lá cây (thực vật) là tế bào nhân thực - có nhân hoàn chỉnh với màng nhân."
   },
@@ -3374,12 +3374,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao nên bảo quản thực phẩm trong tủ lạnh?",
     "options": [
-      "Vì nhiệt độ thấp làm vi sinh vật hoạt động chậm, thực phẩm lâu hỏng",
       "Vì tủ lạnh diệt hết vi khuẩn",
+      "Vì tủ lạnh làm thực phẩm bay hơi hết nước",
       "Vì tủ lạnh làm thực phẩm ngon hơn",
-      "Vì tủ lạnh làm thực phẩm bay hơi hết nước"
+      "Vì nhiệt độ thấp làm vi sinh vật hoạt động chậm, thực phẩm lâu hỏng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nhiệt độ thấp ức chế vi sinh vật.",
     "explanation": "Nhiệt độ thấp làm vi sinh vật hoạt động chậm lại nên thực phẩm chậm bị hỏng (chứ không diệt hết vi khuẩn)."
   },
@@ -3412,12 +3412,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một tế bào phân chia 5 lần liên tiếp. Số tế bào con thu được là bao nhiêu?",
     "options": [
-      "10",
       "25",
       "32",
-      "64"
+      "64",
+      "10"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Số tế bào con = 2 lũy thừa số lần phân chia.",
     "explanation": "Số tế bào con = 2⁵ = 32 tế bào."
   },
@@ -3431,12 +3431,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Cơ thể đơn bào là cơ thể được cấu tạo từ bao nhiêu tế bào?",
     "options": [
-      "Một tế bào",
+      "Không có tế bào nào",
       "Hai tế bào",
       "Nhiều tế bào",
-      "Không có tế bào nào"
+      "Một tế bào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "\"Đơn\" nghĩa là một.",
     "explanation": "Cơ thể đơn bào chỉ được cấu tạo từ một tế bào duy nhất."
   },
@@ -3452,8 +3452,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Cây bàng",
       "Trùng roi",
-      "Con mèo",
-      "Con giun đất"
+      "Con giun đất",
+      "Con mèo"
     ],
     "correctIndex": 1,
     "hint": "Sinh vật chỉ gồm một tế bào.",
@@ -3469,10 +3469,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Sinh vật nào sau đây là cơ thể đa bào?",
     "options": [
-      "Vi khuẩn E. coli",
+      "Tảo lục đơn bào",
       "Trùng biến hình",
       "Cây hoa hồng",
-      "Tảo lục đơn bào"
+      "Vi khuẩn E. coli"
     ],
     "correctIndex": 2,
     "hint": "Cơ thể gồm nhiều tế bào.",
@@ -3488,12 +3488,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Ở cơ thể đơn bào, mọi hoạt động sống diễn ra ở đâu?",
     "options": [
-      "Trong một tế bào duy nhất",
       "Trong nhiều cơ quan khác nhau",
+      "Trong một tế bào duy nhất",
       "Ở bên ngoài cơ thể",
       "Trong hệ cơ quan riêng biệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Chỉ có một tế bào.",
     "explanation": "Ở cơ thể đơn bào, mọi hoạt động sống (dinh dưỡng, hô hấp, sinh sản...) đều diễn ra trong một tế bào duy nhất."
   },
@@ -3507,12 +3507,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Ưu điểm của cơ thể đa bào so với cơ thể đơn bào là gì?",
     "options": [
+      "Sinh sản nhanh hơn nhiều",
       "Kích thước nhỏ hơn",
       "Các tế bào phân hoá, chuyên hoá chức năng nên cơ thể thực hiện được nhiều chức năng phức tạp",
-      "Không cần trao đổi chất",
-      "Sinh sản nhanh hơn nhiều"
+      "Không cần trao đổi chất"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nhiều tế bào chia nhau công việc.",
     "explanation": "Ở cơ thể đa bào, các tế bào phân hoá và chuyên hoá chức năng, giúp cơ thể thực hiện được nhiều chức năng phức tạp."
   },
@@ -3526,12 +3526,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nấm men là cơ thể đơn bào hay đa bào?",
     "options": [
+      "Vừa đơn bào vừa đa bào cùng lúc",
       "Đơn bào",
-      "Đa bào",
       "Không phải sinh vật",
-      "Vừa đơn bào vừa đa bào cùng lúc"
+      "Đa bào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Nấm men chỉ gồm một tế bào.",
     "explanation": "Nấm men là sinh vật nhân thực đơn bào - cơ thể chỉ gồm một tế bào."
   },
@@ -3545,12 +3545,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nhóm sinh vật nào sau đây gồm toàn cơ thể đơn bào?",
     "options": [
-      "Vi khuẩn, trùng roi, trùng biến hình",
       "Cây lúa, con gà, con cá",
-      "Nấm rơm, cây thông, con giun",
-      "Rêu, dương xỉ, tảo biển lớn"
+      "Vi khuẩn, trùng roi, trùng biến hình",
+      "Rêu, dương xỉ, tảo biển lớn",
+      "Nấm rơm, cây thông, con giun"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Chọn nhóm sinh vật chỉ có một tế bào.",
     "explanation": "Vi khuẩn, trùng roi, trùng biến hình đều là cơ thể đơn bào."
   },
@@ -3564,10 +3564,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao cơ thể đơn bào thường có kích thước rất nhỏ?",
     "options": [
-      "Vì chúng không trao đổi chất",
+      "Vì chúng không sinh sản",
       "Vì toàn bộ cơ thể chỉ là một tế bào, mà tế bào có kích thước hiển vi",
-      "Vì chúng sống trong nước",
-      "Vì chúng không sinh sản"
+      "Vì chúng không trao đổi chất",
+      "Vì chúng sống trong nước"
     ],
     "correctIndex": 1,
     "hint": "Kích thước cơ thể bằng kích thước một tế bào.",
@@ -3583,12 +3583,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao cơ thể đa bào có thể đạt kích thước rất lớn (như cây cổ thụ, con voi) trong khi cơ thể đơn bào không thể?",
     "options": [
-      "Vì tế bào của cơ thể đa bào lớn hơn rất nhiều",
       "Vì cơ thể đa bào gồm rất nhiều tế bào, có hệ thống vận chuyển và phân công chức năng",
-      "Vì cơ thể đơn bào không cần lớn",
-      "Vì cơ thể đa bào không cần trao đổi chất"
+      "Vì tế bào của cơ thể đa bào lớn hơn rất nhiều",
+      "Vì cơ thể đa bào không cần trao đổi chất",
+      "Vì cơ thể đơn bào không cần lớn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nhiều tế bào và có hệ vận chuyển.",
     "explanation": "Cơ thể đa bào gồm rất nhiều tế bào phối hợp, có hệ vận chuyển chất và phân công chức năng nên đạt kích thước lớn; tế bào không thể lớn vô hạn vì tỉ lệ diện tích/thể tích giảm."
   },
@@ -3602,12 +3602,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Điểm giống nhau giữa cơ thể đơn bào và cơ thể đa bào là gì?",
     "options": [
-      "Đều gồm nhiều tế bào",
       "Đều được cấu tạo từ tế bào và thực hiện đầy đủ các hoạt động sống",
-      "Đều có hệ cơ quan",
-      "Đều có kích thước lớn"
+      "Đều gồm nhiều tế bào",
+      "Đều có kích thước lớn",
+      "Đều có hệ cơ quan"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Xét đặc điểm chung của mọi cơ thể sống.",
     "explanation": "Cả hai đều được cấu tạo từ tế bào và đều thực hiện đầy đủ các hoạt động sống cơ bản."
   },
@@ -3640,12 +3640,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Mô là gì?",
     "options": [
+      "Tập hợp nhiều cơ quan",
       "Một tế bào duy nhất",
       "Nhóm tế bào giống nhau về hình dạng, cùng thực hiện một chức năng",
-      "Tập hợp nhiều cơ quan",
       "Toàn bộ cơ thể"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nhóm tế bào cùng chức năng.",
     "explanation": "Mô là nhóm tế bào giống nhau về hình dạng, cùng phối hợp thực hiện một chức năng nhất định."
   },
@@ -3659,12 +3659,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Cơ quan là gì?",
     "options": [
-      "Một tế bào",
       "Một loại mô duy nhất",
-      "Tập hợp nhiều mô cùng thực hiện một chức năng nhất định",
-      "Toàn bộ cơ thể sinh vật"
+      "Một tế bào",
+      "Toàn bộ cơ thể sinh vật",
+      "Tập hợp nhiều mô cùng thực hiện một chức năng nhất định"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Nhiều mô hợp thành.",
     "explanation": "Cơ quan là tập hợp nhiều mô cùng phối hợp thực hiện một chức năng nhất định, ví dụ tim, lá, dạ dày."
   },
@@ -3679,11 +3679,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Bộ phận nào sau đây là một cơ quan của cây?",
     "options": [
       "Tế bào lá",
-      "Lá",
       "Mô biểu bì",
-      "Hệ rễ - thân - lá"
+      "Hệ rễ - thân - lá",
+      "Lá"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Lá là một cơ quan.",
     "explanation": "Lá là một cơ quan của cây, gồm nhiều loại mô (biểu bì, mô giậu, mạch dẫn)."
   },
@@ -3698,11 +3698,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Hệ cơ quan nào ở người thực hiện chức năng vận chuyển máu?",
     "options": [
       "Hệ tiêu hoá",
-      "Hệ tuần hoàn",
+      "Hệ bài tiết",
       "Hệ hô hấp",
-      "Hệ bài tiết"
+      "Hệ tuần hoàn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tim và mạch máu.",
     "explanation": "Hệ tuần hoàn (tim và hệ mạch) thực hiện chức năng vận chuyển máu trong cơ thể."
   },
@@ -3716,12 +3716,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Dạ dày thuộc hệ cơ quan nào ở người?",
     "options": [
-      "Hệ hô hấp",
       "Hệ tiêu hoá",
       "Hệ tuần hoàn",
-      "Hệ thần kinh"
+      "Hệ thần kinh",
+      "Hệ hô hấp"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cơ quan tiêu hoá thức ăn.",
     "explanation": "Dạ dày là một cơ quan thuộc hệ tiêu hoá."
   },
@@ -3736,11 +3736,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Ở thực vật, hệ chồi gồm những cơ quan nào?",
     "options": [
       "Rễ và rễ phụ",
-      "Thân, lá, hoa, quả và hạt",
       "Chỉ có rễ",
-      "Chỉ có hoa"
+      "Chỉ có hoa",
+      "Thân, lá, hoa, quả và hạt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Phần trên mặt đất của cây.",
     "explanation": "Hệ chồi gồm thân, lá, hoa, quả, hạt - phần thường nằm trên mặt đất."
   },
@@ -3754,12 +3754,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao cần có sự phối hợp giữa các hệ cơ quan trong cơ thể?",
     "options": [
-      "Vì mỗi hệ hoạt động độc lập hoàn toàn",
       "Vì các hệ phối hợp thì cơ thể mới hoạt động thống nhất và tồn tại được",
       "Vì các hệ cơ quan giống nhau",
-      "Vì cơ thể chỉ có một hệ cơ quan"
+      "Vì cơ thể chỉ có một hệ cơ quan",
+      "Vì mỗi hệ hoạt động độc lập hoàn toàn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cơ thể là một khối thống nhất.",
     "explanation": "Các hệ cơ quan phải phối hợp nhịp nhàng thì cơ thể mới hoạt động như một khối thống nhất và tồn tại được."
   },
@@ -3773,12 +3773,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Nếu hệ hô hấp của người bị tổn thương nặng thì hệ nào bị ảnh hưởng trực tiếp nhất và vì sao?",
     "options": [
-      "Không hệ nào bị ảnh hưởng",
-      "Hệ tuần hoàn, vì máu không được cung cấp đủ oxygen để vận chuyển tới các tế bào",
+      "Chỉ hệ xương bị ảnh hưởng",
       "Chỉ hệ bài tiết bị ảnh hưởng",
-      "Chỉ hệ xương bị ảnh hưởng"
+      "Hệ tuần hoàn, vì máu không được cung cấp đủ oxygen để vận chuyển tới các tế bào",
+      "Không hệ nào bị ảnh hưởng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Máu nhận oxygen ở phổi.",
     "explanation": "Máu nhận oxygen tại phổi; nếu hệ hô hấp tổn thương, máu thiếu oxygen nên hệ tuần hoàn và toàn bộ tế bào bị ảnh hưởng."
   },
@@ -3793,9 +3793,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Sắp xếp đúng theo cấp độ tổ chức: (1) cây cà chua, (2) tế bào biểu bì lá, (3) lá, (4) mô biểu bì, (5) hệ chồi.",
     "options": [
       "(2) → (4) → (3) → (5) → (1)",
+      "(2) → (3) → (4) → (5) → (1)",
       "(1) → (2) → (3) → (4) → (5)",
-      "(4) → (2) → (3) → (1) → (5)",
-      "(2) → (3) → (4) → (5) → (1)"
+      "(4) → (2) → (3) → (1) → (5)"
     ],
     "correctIndex": 0,
     "hint": "Tế bào → mô → cơ quan → hệ cơ quan → cơ thể.",
@@ -3811,10 +3811,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Thế giới sống được chia thành mấy giới theo hệ thống phân loại 5 giới?",
     "options": [
-      "3 giới",
       "4 giới",
+      "6 giới",
       "5 giới",
-      "6 giới"
+      "3 giới"
     ],
     "correctIndex": 2,
     "hint": "Tên gọi đã gợi ý.",
@@ -3830,12 +3830,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Giới nào gồm các sinh vật có tế bào nhân sơ?",
     "options": [
-      "Giới Khởi sinh",
       "Giới Nấm",
       "Giới Thực vật",
-      "Giới Động vật"
+      "Giới Động vật",
+      "Giới Khởi sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Vi khuẩn thuộc giới nào?",
     "explanation": "Giới Khởi sinh gồm vi khuẩn - các sinh vật có tế bào nhân sơ."
   },
@@ -3849,12 +3849,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đơn vị phân loại nhỏ nhất và cơ bản nhất của sinh giới là gì?",
     "options": [
+      "Loài",
       "Giới",
-      "Ngành",
       "Lớp",
-      "Loài"
+      "Ngành"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Đơn vị cơ bản nhất.",
     "explanation": "Loài là đơn vị phân loại cơ bản và nhỏ nhất trong hệ thống phân loại sinh vật."
   },
@@ -3868,12 +3868,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khoá lưỡng phân dùng để làm gì?",
     "options": [
-      "Nhận biết, phân loại sinh vật dựa trên các cặp đặc điểm đối lập",
-      "Đếm số lượng sinh vật",
+      "Xác định tuổi sinh vật",
       "Đo kích thước sinh vật",
-      "Xác định tuổi sinh vật"
+      "Nhận biết, phân loại sinh vật dựa trên các cặp đặc điểm đối lập",
+      "Đếm số lượng sinh vật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "\"Lưỡng phân\" là chia làm hai.",
     "explanation": "Khoá lưỡng phân dùng để nhận biết và phân loại sinh vật bằng cách chia thành hai nhóm dựa trên các cặp đặc điểm đối lập."
   },
@@ -3887,12 +3887,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Thứ tự các bậc phân loại từ lớn đến nhỏ là gì?",
     "options": [
-      "Giới → Ngành → Lớp → Bộ → Họ → Chi → Loài",
       "Loài → Chi → Họ → Bộ → Lớp → Ngành → Giới",
       "Giới → Lớp → Ngành → Bộ → Họ → Loài → Chi",
-      "Ngành → Giới → Lớp → Bộ → Chi → Họ → Loài"
+      "Ngành → Giới → Lớp → Bộ → Chi → Họ → Loài",
+      "Giới → Ngành → Lớp → Bộ → Họ → Chi → Loài"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Giới là bậc lớn nhất.",
     "explanation": "Thứ tự từ lớn đến nhỏ: Giới → Ngành → Lớp → Bộ → Họ → Chi → Loài."
   },
@@ -3906,10 +3906,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Tên khoa học của một loài được viết theo quy tắc nào?",
     "options": [
-      "Chỉ gồm tên chi",
+      "Viết hoa toàn bộ",
       "Gồm tên chi (viết hoa chữ đầu) và tên loài (viết thường), in nghiêng",
-      "Gồm tên loài trước, tên chi sau",
-      "Viết hoa toàn bộ"
+      "Chỉ gồm tên chi",
+      "Gồm tên loài trước, tên chi sau"
     ],
     "correctIndex": 1,
     "hint": "Ví dụ: Homo sapiens.",
@@ -3925,12 +3925,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Sinh vật nào sau đây thuộc giới Nguyên sinh?",
     "options": [
-      "Vi khuẩn lam",
       "Trùng roi",
       "Nấm rơm",
+      "Vi khuẩn lam",
       "Cây dương xỉ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Sinh vật nhân thực đơn bào hoặc đa bào đơn giản, sống trong nước.",
     "explanation": "Trùng roi là sinh vật nhân thực đơn bào, thuộc giới Nguyên sinh."
   },
@@ -3944,12 +3944,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Tiêu chí nào thường được dùng để phân loại sinh vật?",
     "options": [
-      "Đặc điểm tế bào, mức độ tổ chức cơ thể, kiểu dinh dưỡng",
       "Màu sắc yêu thích của con người",
-      "Giá bán trên thị trường",
-      "Tên gọi địa phương"
+      "Tên gọi địa phương",
+      "Đặc điểm tế bào, mức độ tổ chức cơ thể, kiểu dinh dưỡng",
+      "Giá bán trên thị trường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Dựa vào đặc điểm sinh học.",
     "explanation": "Sinh vật được phân loại dựa vào đặc điểm tế bào, mức độ tổ chức cơ thể và kiểu dinh dưỡng."
   },
@@ -3963,12 +3963,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Cho khoá lưỡng phân: (1a) Có xương sống → nhóm A; (1b) Không có xương sống → sang (2); (2a) Có 8 chân → nhóm B; (2b) Có 6 chân → nhóm C. Con nhện (8 chân, không xương sống) thuộc nhóm nào?",
     "options": [
-      "Nhóm A",
       "Nhóm B",
-      "Nhóm C",
-      "Không thuộc nhóm nào"
+      "Nhóm A",
+      "Không thuộc nhóm nào",
+      "Nhóm C"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Theo từng bước của khoá.",
     "explanation": "Nhện không có xương sống → sang (2); có 8 chân → thuộc nhóm B."
   },
@@ -3982,10 +3982,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Hai loài cùng thuộc một chi thì có mối quan hệ họ hàng như thế nào so với hai loài chỉ cùng ngành?",
     "options": [
-      "Xa hơn",
+      "Không thể so sánh",
       "Gần hơn",
-      "Giống nhau hoàn toàn",
-      "Không thể so sánh"
+      "Xa hơn",
+      "Giống nhau hoàn toàn"
     ],
     "correctIndex": 1,
     "hint": "Bậc phân loại càng nhỏ, quan hệ càng gần.",
@@ -4001,12 +4001,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Virus có đặc điểm nào sau đây?",
     "options": [
-      "Có cấu tạo tế bào hoàn chỉnh",
       "Chưa có cấu tạo tế bào, chỉ gồm vỏ protein và vật chất di truyền",
       "Là sinh vật đa bào",
-      "Có nhân hoàn chỉnh"
+      "Có nhân hoàn chỉnh",
+      "Có cấu tạo tế bào hoàn chỉnh"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Virus không phải tế bào.",
     "explanation": "Virus chưa có cấu tạo tế bào, chỉ gồm lớp vỏ protein bao bọc vật chất di truyền."
   },
@@ -4021,11 +4021,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Virus chỉ có thể nhân lên khi nào?",
     "options": [
       "Khi ở ngoài môi trường",
-      "Khi kí sinh trong tế bào sống của sinh vật khác",
+      "Khi ở nhiệt độ cao",
       "Khi ở trong nước sạch",
-      "Khi ở nhiệt độ cao"
+      "Khi kí sinh trong tế bào sống của sinh vật khác"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Virus là kí sinh nội bào bắt buộc.",
     "explanation": "Virus là kí sinh nội bào bắt buộc, chỉ nhân lên được khi ở trong tế bào sống của sinh vật chủ."
   },
@@ -4040,11 +4040,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Bệnh nào sau đây do virus gây ra?",
     "options": [
       "Bệnh lao",
-      "Bệnh COVID-19",
       "Bệnh than",
-      "Bệnh uốn ván"
+      "Bệnh uốn ván",
+      "Bệnh COVID-19"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Do SARS-CoV-2.",
     "explanation": "COVID-19 do virus SARS-CoV-2 gây ra; lao, than, uốn ván do vi khuẩn."
   },
@@ -4058,12 +4058,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vi khuẩn có kiểu tế bào nào?",
     "options": [
-      "Nhân sơ",
+      "Đa bào nhân thực",
       "Nhân thực",
-      "Không có tế bào",
-      "Đa bào nhân thực"
+      "Nhân sơ",
+      "Không có tế bào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Chưa có nhân hoàn chỉnh.",
     "explanation": "Vi khuẩn có tế bào nhân sơ - chưa có nhân hoàn chỉnh, chỉ có vùng nhân."
   },
@@ -4077,12 +4077,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vai trò có lợi nào sau đây là của vi khuẩn?",
     "options": [
-      "Gây bệnh cho người",
       "Lên men tạo sữa chua, muối chua rau củ và phân giải chất hữu cơ",
       "Làm hỏng thực phẩm",
+      "Gây bệnh cho người",
       "Gây ô nhiễm không khí"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Vi khuẩn có ích trong chế biến thực phẩm.",
     "explanation": "Vi khuẩn lactic dùng làm sữa chua, muối chua; nhiều vi khuẩn phân giải chất hữu cơ, làm sạch môi trường."
   },
@@ -4097,11 +4097,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao dùng kháng sinh KHÔNG có tác dụng chữa bệnh do virus?",
     "options": [
       "Vì kháng sinh quá đắt",
+      "Vì kháng sinh chỉ dùng cho trẻ em",
       "Vì kháng sinh tác động lên cấu trúc tế bào vi khuẩn, còn virus chưa có cấu tạo tế bào",
-      "Vì virus quá lớn",
-      "Vì kháng sinh chỉ dùng cho trẻ em"
+      "Vì virus quá lớn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Cơ chế tác động của kháng sinh.",
     "explanation": "Kháng sinh tác động vào cấu trúc và quá trình sống của tế bào vi khuẩn; virus chưa có cấu tạo tế bào nên kháng sinh không có tác dụng."
   },
@@ -4115,12 +4115,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Biện pháp nào giúp phòng bệnh do virus lây qua đường hô hấp?",
     "options": [
+      "Ăn thật nhiều đường",
       "Đeo khẩu trang, rửa tay, tiêm vaccine, giữ khoảng cách",
       "Uống nhiều kháng sinh",
-      "Ăn thật nhiều đường",
       "Ở trong phòng kín không thông khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Ngăn con đường lây truyền và tăng miễn dịch.",
     "explanation": "Đeo khẩu trang, rửa tay, giữ khoảng cách và tiêm vaccine là các biện pháp hiệu quả phòng bệnh virus đường hô hấp."
   },
@@ -4134,8 +4134,8 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hình dạng nào sau đây KHÔNG phải hình dạng của vi khuẩn?",
     "options": [
-      "Hình cầu",
       "Hình que",
+      "Hình cầu",
       "Hình xoắn",
       "Hình khối lập phương đều tuyệt đối"
     ],
@@ -4153,12 +4153,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vaccine giúp phòng bệnh theo cơ chế nào?",
     "options": [
-      "Tiêu diệt trực tiếp toàn bộ virus trong cơ thể",
-      "Kích thích cơ thể tạo kháng thể và ghi nhớ miễn dịch để chống lại tác nhân gây bệnh về sau",
+      "Thay thế các tế bào bị bệnh",
       "Làm tăng nhiệt độ cơ thể",
-      "Thay thế các tế bào bị bệnh"
+      "Kích thích cơ thể tạo kháng thể và ghi nhớ miễn dịch để chống lại tác nhân gây bệnh về sau",
+      "Tiêu diệt trực tiếp toàn bộ virus trong cơ thể"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Vaccine \"huấn luyện\" hệ miễn dịch.",
     "explanation": "Vaccine chứa tác nhân gây bệnh đã bị làm yếu/bất hoạt hoặc một phần của nó, giúp cơ thể tạo kháng thể và ghi nhớ miễn dịch."
   },
@@ -4173,11 +4173,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao thức ăn để lâu ngoài không khí ở nơi ẩm, nóng thường nhanh bị hỏng?",
     "options": [
       "Vì thức ăn tự biến đổi không cần vi sinh vật",
-      "Vì điều kiện ẩm và nóng thuận lợi cho vi khuẩn, nấm mốc sinh sản nhanh, phân giải thức ăn",
       "Vì không khí làm thức ăn đông đặc",
+      "Vì điều kiện ẩm và nóng thuận lợi cho vi khuẩn, nấm mốc sinh sản nhanh, phân giải thức ăn",
       "Vì thức ăn hút hết oxygen"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Điều kiện thuận lợi cho vi sinh vật.",
     "explanation": "Ẩm và nóng là điều kiện thuận lợi để vi khuẩn, nấm mốc sinh sản nhanh và phân giải thức ăn, làm thức ăn nhanh hỏng."
   },
@@ -4192,9 +4192,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Nguyên sinh vật thường sống ở môi trường nào?",
     "options": [
       "Môi trường nước và nơi ẩm ướt",
+      "Trong kim loại",
       "Sa mạc khô cằn",
-      "Trong lửa",
-      "Trong kim loại"
+      "Trong lửa"
     ],
     "correctIndex": 0,
     "hint": "Trùng roi, trùng biến hình sống ở nước.",
@@ -4210,10 +4210,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trùng kiết lị và trùng sốt rét gây hại như thế nào?",
     "options": [
-      "Không gây hại",
+      "Làm nước sạch hơn",
       "Gây bệnh kiết lị và bệnh sốt rét ở người",
       "Làm cây chết",
-      "Làm nước sạch hơn"
+      "Không gây hại"
     ],
     "correctIndex": 1,
     "hint": "Hai bệnh phổ biến ở người.",
@@ -4230,11 +4230,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Nấm thuộc nhóm sinh vật nào về mặt tế bào?",
     "options": [
       "Nhân sơ",
+      "Không phải sinh vật",
       "Nhân thực",
-      "Chưa có tế bào",
-      "Không phải sinh vật"
+      "Chưa có tế bào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nấm có nhân hoàn chỉnh.",
     "explanation": "Nấm là sinh vật nhân thực, tế bào có nhân hoàn chỉnh."
   },
@@ -4248,10 +4248,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nấm dinh dưỡng theo kiểu nào?",
     "options": [
-      "Tự dưỡng nhờ quang hợp",
-      "Hoại sinh hoặc kí sinh, hấp thụ chất hữu cơ có sẵn",
       "Tự tạo chất hữu cơ từ ánh sáng",
-      "Không cần dinh dưỡng"
+      "Hoại sinh hoặc kí sinh, hấp thụ chất hữu cơ có sẵn",
+      "Không cần dinh dưỡng",
+      "Tự dưỡng nhờ quang hợp"
     ],
     "correctIndex": 1,
     "hint": "Nấm không có diệp lục.",
@@ -4267,12 +4267,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Loại nấm nào sau đây được dùng làm thực phẩm?",
     "options": [
-      "Nấm độc đỏ",
-      "Nấm rơm, nấm hương",
       "Nấm mốc trên bánh mì",
-      "Nấm gây bệnh nấm da"
+      "Nấm gây bệnh nấm da",
+      "Nấm độc đỏ",
+      "Nấm rơm, nấm hương"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nấm ăn được.",
     "explanation": "Nấm rơm, nấm hương, nấm sò là các loại nấm ăn được, giàu dinh dưỡng."
   },
@@ -4286,12 +4286,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Nấm men được ứng dụng trong lĩnh vực nào?",
     "options": [
-      "Sản xuất bánh mì, bia, rượu",
       "Sản xuất xi măng",
-      "Sản xuất thép",
-      "Sản xuất nhựa"
+      "Sản xuất nhựa",
+      "Sản xuất bánh mì, bia, rượu",
+      "Sản xuất thép"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Nấm men lên men đường.",
     "explanation": "Nấm men lên men đường tạo khí CO₂ và cồn, được dùng làm bánh mì, bia, rượu."
   },
@@ -4306,11 +4306,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao nấm mốc thường phát triển mạnh vào mùa mưa, nồm ẩm?",
     "options": [
       "Vì trời lạnh",
+      "Vì không khí khô",
       "Vì độ ẩm cao là điều kiện thuận lợi cho bào tử nấm nảy mầm và phát triển",
-      "Vì có nhiều ánh sáng",
-      "Vì không khí khô"
+      "Vì có nhiều ánh sáng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nấm cần độ ẩm.",
     "explanation": "Nấm cần độ ẩm cao để bào tử nảy mầm và phát triển, nên mùa mưa nồm ẩm nấm mốc phát triển mạnh."
   },
@@ -4324,12 +4324,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Bệnh nào ở người do nấm gây ra?",
     "options": [
-      "Bệnh sốt rét",
       "Bệnh nấm da, hắc lào",
+      "Bệnh sốt rét",
       "Bệnh lao",
       "Bệnh COVID-19"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Bệnh trên da.",
     "explanation": "Nấm da, hắc lào, lang ben là các bệnh do nấm gây ra ở người."
   },
@@ -4343,12 +4343,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vai trò quan trọng của nấm hoại sinh trong tự nhiên là gì?",
     "options": [
-      "Làm ô nhiễm môi trường",
-      "Phân giải chất hữu cơ từ xác sinh vật, trả lại chất khoáng cho đất",
       "Tạo ra khí oxygen",
-      "Làm tăng nhiệt độ Trái Đất"
+      "Làm tăng nhiệt độ Trái Đất",
+      "Phân giải chất hữu cơ từ xác sinh vật, trả lại chất khoáng cho đất",
+      "Làm ô nhiễm môi trường"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nấm là \"người dọn rác\" của tự nhiên.",
     "explanation": "Nấm hoại sinh phân giải xác sinh vật thành chất khoáng, trả lại cho đất, tham gia vòng tuần hoàn vật chất."
   },
@@ -4362,12 +4362,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao không nên ăn nấm lạ hái ngoài tự nhiên dù trông rất đẹp?",
     "options": [
-      "Vì nấm lạ luôn có vị đắng",
       "Vì nhiều nấm độc có hình dạng, màu sắc đẹp nhưng chứa độc tố gây ngộ độc, có thể tử vong",
       "Vì nấm lạ quá nhỏ",
+      "Vì nấm lạ luôn có vị đắng",
       "Vì nấm lạ không có dinh dưỡng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Không thể phân biệt nấm độc bằng vẻ ngoài.",
     "explanation": "Nhiều nấm độc có màu sắc, hình dạng đẹp nhưng chứa độc tố mạnh; không thể phân biệt nấm độc chỉ bằng vẻ ngoài nên tuyệt đối không ăn nấm lạ."
   },
@@ -4381,12 +4381,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Thực vật được chia thành mấy nhóm chính?",
     "options": [
-      "2 nhóm",
       "3 nhóm",
       "4 nhóm: Rêu, Dương xỉ, Hạt trần, Hạt kín",
+      "2 nhóm",
       "5 nhóm"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Rêu, dương xỉ, hạt trần, hạt kín.",
     "explanation": "Thực vật gồm 4 nhóm chính: Rêu, Dương xỉ, Hạt trần và Hạt kín."
   },
@@ -4400,12 +4400,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nhóm thực vật nào chưa có mạch dẫn?",
     "options": [
-      "Rêu",
-      "Dương xỉ",
       "Hạt trần",
-      "Hạt kín"
+      "Hạt kín",
+      "Dương xỉ",
+      "Rêu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nhóm thực vật nhỏ, sống nơi ẩm.",
     "explanation": "Rêu chưa có mạch dẫn nên kích thước nhỏ và phải sống ở nơi ẩm ướt."
   },
@@ -4419,12 +4419,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Cây thông thuộc nhóm thực vật nào?",
     "options": [
-      "Rêu",
       "Dương xỉ",
-      "Hạt trần",
-      "Hạt kín"
+      "Hạt kín",
+      "Rêu",
+      "Hạt trần"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Hạt nằm lộ trên lá noãn.",
     "explanation": "Cây thông thuộc nhóm Hạt trần - hạt không được bao kín trong quả."
   },
@@ -4438,12 +4438,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Cây lúa, cây cam thuộc nhóm thực vật nào?",
     "options": [
-      "Rêu",
+      "Hạt kín",
       "Dương xỉ",
       "Hạt trần",
-      "Hạt kín"
+      "Rêu"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "hint": "Có hoa và quả.",
     "explanation": "Cây lúa, cây cam thuộc nhóm Hạt kín - có hoa, hạt được bao kín trong quả."
   },
@@ -4457,12 +4457,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Dương xỉ sinh sản bằng gì?",
     "options": [
-      "Hạt",
       "Bào tử",
       "Hoa",
+      "Hạt",
       "Quả"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Túi bào tử ở mặt dưới lá.",
     "explanation": "Dương xỉ sinh sản bằng bào tử, chứa trong các túi bào tử ở mặt dưới lá."
   },
@@ -4476,12 +4476,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vai trò nào sau đây KHÔNG phải của thực vật?",
     "options": [
-      "Cung cấp oxygen qua quang hợp",
-      "Điều hoà khí hậu, giữ đất, giữ nước",
       "Cung cấp lương thực, thuốc, gỗ",
-      "Trực tiếp sản xuất ra xi măng và thép"
+      "Cung cấp oxygen qua quang hợp",
+      "Trực tiếp sản xuất ra xi măng và thép",
+      "Điều hoà khí hậu, giữ đất, giữ nước"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "hint": "Xi măng, thép do người sản xuất từ khoáng sản.",
     "explanation": "Xi măng và thép được sản xuất từ khoáng sản, không phải vai trò của thực vật."
   },
@@ -4495,12 +4495,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Đặc điểm nào giúp nhóm Hạt kín tiến hoá và phân bố rộng nhất?",
     "options": [
+      "Chỉ sống được trong nước",
       "Chưa có mạch dẫn",
-      "Có hoa, quả bảo vệ hạt và hệ mạch dẫn phát triển",
       "Sinh sản bằng bào tử",
-      "Chỉ sống được trong nước"
+      "Có hoa, quả bảo vệ hạt và hệ mạch dẫn phát triển"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Hoa và quả là ưu thế lớn.",
     "explanation": "Nhóm Hạt kín có hoa, quả bảo vệ hạt và hệ mạch dẫn phát triển nên thích nghi tốt, phân bố rộng nhất."
   },
@@ -4514,12 +4514,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao rừng được gọi là \"lá phổi xanh\" của Trái Đất?",
     "options": [
-      "Vì rừng có màu xanh",
       "Vì cây rừng quang hợp hấp thụ CO₂ và nhả O₂, điều hoà khí quyển",
       "Vì rừng có nhiều động vật",
+      "Vì rừng có màu xanh",
       "Vì rừng ở trên cao"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Liên quan quang hợp.",
     "explanation": "Cây rừng quang hợp hấp thụ CO₂ và nhả O₂, giúp điều hoà thành phần khí quyển nên rừng được gọi là \"lá phổi xanh\"."
   },
@@ -4535,8 +4535,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Vì rừng làm mưa nhiều hơn",
       "Vì mất tán cây và rễ cây nên nước mưa chảy tràn nhanh, đất không được giữ lại",
-      "Vì rừng hút hết nước ngầm",
-      "Vì rừng làm đất cứng hơn"
+      "Vì rừng làm đất cứng hơn",
+      "Vì rừng hút hết nước ngầm"
     ],
     "correctIndex": 1,
     "hint": "Tán lá và rễ giữ nước, giữ đất.",
@@ -4572,9 +4572,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Động vật không xương sống có đặc điểm chung nào?",
     "options": [
       "Cơ thể không có xương sống",
-      "Cơ thể luôn có bốn chân",
       "Luôn sống trên cạn",
-      "Luôn có lông mao"
+      "Luôn có lông mao",
+      "Cơ thể luôn có bốn chân"
     ],
     "correctIndex": 0,
     "hint": "Tên gọi đã gợi ý.",
@@ -4590,12 +4590,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Con giun đất thuộc ngành nào?",
     "options": [
-      "Ruột khoang",
       "Giun dẹp",
-      "Giun đốt",
-      "Thân mềm"
+      "Ruột khoang",
+      "Thân mềm",
+      "Giun đốt"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Cơ thể phân thành nhiều đốt.",
     "explanation": "Giun đất thuộc ngành Giun đốt - cơ thể phân thành nhiều đốt."
   },
@@ -4609,12 +4609,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Con ốc sên thuộc ngành nào?",
     "options": [
-      "Thân mềm",
       "Chân khớp",
+      "Giun tròn",
       "Ruột khoang",
-      "Giun tròn"
+      "Thân mềm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Cơ thể mềm, thường có vỏ đá vôi.",
     "explanation": "Ốc sên thuộc ngành Thân mềm - cơ thể mềm, không phân đốt, thường có vỏ đá vôi."
   },
@@ -4628,12 +4628,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Con tôm, con nhện, con châu chấu đều thuộc ngành nào?",
     "options": [
-      "Thân mềm",
       "Chân khớp",
+      "Thân mềm",
       "Ruột khoang",
       "Giun đốt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Có bộ xương ngoài và chân phân khớp.",
     "explanation": "Tôm, nhện, châu chấu đều thuộc ngành Chân khớp - có bộ xương ngoài bằng kitin và chân phân khớp."
   },
@@ -4666,12 +4666,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Sán lá gan gây hại như thế nào?",
     "options": [
-      "Kí sinh trong gan, mật của người và động vật, gây bệnh",
       "Làm sạch nước",
       "Giúp cây thụ phấn",
-      "Không gây hại gì"
+      "Không gây hại gì",
+      "Kí sinh trong gan, mật của người và động vật, gây bệnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Sán lá gan là kí sinh.",
     "explanation": "Sán lá gan kí sinh trong gan, ống mật của người và gia súc, gây bệnh sán lá gan."
   },
@@ -4685,12 +4685,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vai trò có lợi nào sau đây là của giun đất?",
     "options": [
-      "Làm tơi xốp đất, tăng độ phì cho đất",
       "Truyền bệnh cho người",
       "Phá hoại mùa màng",
+      "Làm tơi xốp đất, tăng độ phì cho đất",
       "Ăn thịt gia súc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Giun đất có lợi cho nông nghiệp.",
     "explanation": "Giun đất đào hang làm đất tơi xốp, thoáng khí và phân giun làm tăng độ phì cho đất."
   },
@@ -4704,12 +4704,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Biện pháp nào giúp phòng bệnh giun sán ở người?",
     "options": [
-      "Ăn rau sống chưa rửa",
-      "Ăn chín, uống sôi, rửa tay trước khi ăn, tẩy giun định kì",
       "Đi chân đất trên đất bẩn",
-      "Uống nước ao hồ"
+      "Uống nước ao hồ",
+      "Ăn rau sống chưa rửa",
+      "Ăn chín, uống sôi, rửa tay trước khi ăn, tẩy giun định kì"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Ngăn đường lây qua ăn uống.",
     "explanation": "Ăn chín uống sôi, rửa tay trước khi ăn, giữ vệ sinh và tẩy giun định kì giúp phòng bệnh giun sán."
   },
@@ -4742,12 +4742,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao cần diệt muỗi và loăng quăng để phòng bệnh sốt xuất huyết?",
     "options": [
-      "Vì muỗi ăn hết mùa màng",
       "Vì muỗi vằn là vật trung gian truyền virus Dengue, loăng quăng là ấu trùng của muỗi",
-      "Vì muỗi làm ô nhiễm không khí",
-      "Vì muỗi ăn thịt người"
+      "Vì muỗi ăn thịt người",
+      "Vì muỗi ăn hết mùa màng",
+      "Vì muỗi làm ô nhiễm không khí"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cắt vòng đời của vật trung gian truyền bệnh.",
     "explanation": "Muỗi vằn truyền virus Dengue gây sốt xuất huyết; loăng quăng là ấu trùng muỗi, nên diệt cả hai sẽ cắt vòng đời truyền bệnh."
   },
@@ -4761,12 +4761,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Động vật có xương sống gồm mấy lớp chính?",
     "options": [
-      "3 lớp",
       "4 lớp",
-      "5 lớp: Cá, Lưỡng cư, Bò sát, Chim, Thú",
-      "6 lớp"
+      "3 lớp",
+      "6 lớp",
+      "5 lớp: Cá, Lưỡng cư, Bò sát, Chim, Thú"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Cá, lưỡng cư, bò sát, chim, thú.",
     "explanation": "Động vật có xương sống gồm 5 lớp: Cá, Lưỡng cư, Bò sát, Chim và Thú (Động vật có vú)."
   },
@@ -4782,8 +4782,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Phổi",
       "Mang",
-      "Da",
-      "Ống khí"
+      "Ống khí",
+      "Da"
     ],
     "correctIndex": 1,
     "hint": "Bộ phận lấy oxygen tan trong nước.",
@@ -4799,10 +4799,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Con ếch thuộc lớp nào?",
     "options": [
-      "Cá",
-      "Lưỡng cư",
       "Bò sát",
-      "Chim"
+      "Lưỡng cư",
+      "Chim",
+      "Cá"
     ],
     "correctIndex": 1,
     "hint": "Sống được cả trên cạn và trong nước.",
@@ -4818,12 +4818,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đặc điểm nào là của lớp Thú?",
     "options": [
-      "Đẻ trứng, có vảy sừng",
       "Có lông mao, đẻ con và nuôi con bằng sữa",
+      "Hô hấp bằng mang",
       "Có lông vũ, mỏ sừng",
-      "Hô hấp bằng mang"
+      "Đẻ trứng, có vảy sừng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nuôi con bằng sữa.",
     "explanation": "Lớp Thú có lông mao, đẻ con (đa số) và nuôi con bằng sữa mẹ."
   },
@@ -4839,8 +4839,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Cơ thể nặng, xương đặc",
       "Thân hình thoi, có lông vũ, xương xốp nhẹ, chi trước biến thành cánh",
-      "Da trần ẩm ướt",
-      "Hô hấp bằng mang"
+      "Hô hấp bằng mang",
+      "Da trần ẩm ướt"
     ],
     "correctIndex": 1,
     "hint": "Cần nhẹ và có cánh.",
@@ -4857,11 +4857,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao ếch phải sống ở nơi ẩm ướt?",
     "options": [
       "Vì ếch không có phổi",
+      "Vì ếch ăn nước",
       "Vì ếch hô hấp chủ yếu qua da, da phải luôn ẩm để trao đổi khí",
-      "Vì ếch cần nước để bay",
-      "Vì ếch ăn nước"
+      "Vì ếch cần nước để bay"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Da ếch tham gia hô hấp.",
     "explanation": "Ếch hô hấp chủ yếu qua da; da phải luôn ẩm để oxygen tan và thấm qua, nên ếch phải sống nơi ẩm ướt."
   },
@@ -4876,11 +4876,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Đặc điểm nào giúp bò sát thích nghi hoàn toàn với đời sống trên cạn?",
     "options": [
       "Da trần ẩm ướt",
-      "Da khô có vảy sừng, trứng có vỏ dai hoặc vỏ đá vôi",
+      "Nuôi con bằng sữa",
       "Hô hấp bằng mang",
-      "Nuôi con bằng sữa"
+      "Da khô có vảy sừng, trứng có vỏ dai hoặc vỏ đá vôi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chống mất nước.",
     "explanation": "Bò sát có da khô phủ vảy sừng chống mất nước và trứng có vỏ bảo vệ, nên thích nghi hoàn toàn với đời sống trên cạn."
   },
@@ -4894,12 +4894,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Loài nào sau đây thuộc lớp Thú dù sống trong nước?",
     "options": [
+      "Cá rô",
       "Cá chép",
       "Cá heo",
-      "Cá mập",
-      "Cá rô"
+      "Cá mập"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Đẻ con, nuôi con bằng sữa, hô hấp bằng phổi.",
     "explanation": "Cá heo thuộc lớp Thú vì hô hấp bằng phổi, đẻ con và nuôi con bằng sữa, dù sống trong nước."
   },
@@ -4915,8 +4915,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Vì thú có kích thước lớn nhất",
       "Vì thú có hệ thần kinh và các cơ quan phát triển cao nhất, đẻ con và nuôi con bằng sữa nên tỉ lệ con non sống sót cao",
-      "Vì thú sống ở mọi nơi",
-      "Vì thú không cần oxygen"
+      "Vì thú không cần oxygen",
+      "Vì thú sống ở mọi nơi"
     ],
     "correctIndex": 1,
     "hint": "Xét mức độ phát triển và chăm sóc con non.",
@@ -4932,12 +4932,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Cho các đặc điểm: (1) hô hấp bằng phổi, (2) có lông vũ, (3) đẻ trứng có vỏ đá vôi, (4) nuôi con bằng sữa. Đặc điểm nào là của lớp Chim?",
     "options": [
-      "(1), (2), (3)",
-      "(1), (2), (4)",
       "(2), (3), (4)",
+      "(1), (2), (4)",
+      "(1), (2), (3)",
       "(1), (3), (4)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Chim có lông vũ, đẻ trứng vỏ đá vôi, hô hấp phổi.",
     "explanation": "Chim hô hấp bằng phổi (1), có lông vũ (2) và đẻ trứng có vỏ đá vôi (3); nuôi con bằng sữa (4) là của lớp Thú."
   },
@@ -4951,12 +4951,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đa dạng sinh học là gì?",
     "options": [
+      "Số lượng khoáng sản",
       "Sự phong phú về số lượng loài, số lượng cá thể và môi trường sống của sinh vật",
       "Số lượng người trên Trái Đất",
-      "Số lượng nhà máy",
-      "Số lượng khoáng sản"
+      "Số lượng nhà máy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Phong phú về loài và môi trường sống.",
     "explanation": "Đa dạng sinh học là sự phong phú về số lượng loài, số cá thể trong loài và môi trường sống của sinh vật."
   },
@@ -4970,10 +4970,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khu vực nào trên Trái Đất có đa dạng sinh học cao nhất?",
     "options": [
-      "Vùng hoang mạc",
+      "Vùng núi băng",
       "Rừng nhiệt đới",
-      "Vùng cực",
-      "Vùng núi băng"
+      "Vùng hoang mạc",
+      "Vùng cực"
     ],
     "correctIndex": 1,
     "hint": "Khí hậu nóng ẩm, mưa nhiều.",
@@ -4989,9 +4989,9 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nguyên nhân nào làm suy giảm đa dạng sinh học?",
     "options": [
-      "Trồng thêm rừng",
-      "Phá rừng, khai thác quá mức, ô nhiễm môi trường và biến đổi khí hậu",
       "Thành lập khu bảo tồn",
+      "Phá rừng, khai thác quá mức, ô nhiễm môi trường và biến đổi khí hậu",
+      "Trồng thêm rừng",
       "Cấm buôn bán động vật hoang dã"
     ],
     "correctIndex": 1,
@@ -5008,12 +5008,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Biện pháp nào giúp bảo vệ đa dạng sinh học?",
     "options": [
-      "Thành lập khu bảo tồn, vườn quốc gia và trồng rừng",
+      "Xả rác ra sông biển",
       "Săn bắt động vật hoang dã",
       "Đốt rừng làm nương",
-      "Xả rác ra sông biển"
+      "Thành lập khu bảo tồn, vườn quốc gia và trồng rừng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Bảo vệ nơi sống của sinh vật.",
     "explanation": "Thành lập khu bảo tồn, vườn quốc gia và trồng rừng giúp bảo vệ nơi sống và các loài sinh vật."
   },
@@ -5028,9 +5028,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vai trò nào sau đây của đa dạng sinh học đối với con người?",
     "options": [
       "Cung cấp lương thực, thuốc, nguyên liệu và duy trì cân bằng sinh thái",
+      "Không có vai trò gì",
       "Làm tăng ô nhiễm",
-      "Làm giảm nguồn nước",
-      "Không có vai trò gì"
+      "Làm giảm nguồn nước"
     ],
     "correctIndex": 0,
     "hint": "Xét lợi ích thực tiễn.",
@@ -5046,12 +5046,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao việc săn bắt quá mức một loài có thể ảnh hưởng đến nhiều loài khác?",
     "options": [
-      "Vì các loài không liên quan",
-      "Vì các loài liên kết qua chuỗi và lưới thức ăn, mất một loài làm mất cân bằng hệ sinh thái",
+      "Vì loài đó chiếm hết chỗ",
       "Vì các loài giống nhau",
-      "Vì loài đó chiếm hết chỗ"
+      "Vì các loài không liên quan",
+      "Vì các loài liên kết qua chuỗi và lưới thức ăn, mất một loài làm mất cân bằng hệ sinh thái"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chuỗi và lưới thức ăn.",
     "explanation": "Các loài liên kết với nhau qua chuỗi, lưới thức ăn; mất một loài làm ảnh hưởng chuỗi liên kết và gây mất cân bằng hệ sinh thái."
   },
@@ -5065,12 +5065,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Sách Đỏ Việt Nam có ý nghĩa gì?",
     "options": [
-      "Ghi nhận các loài quý hiếm, có nguy cơ tuyệt chủng cần được bảo vệ",
-      "Danh sách các loài đã tuyệt chủng hoàn toàn",
+      "Danh sách vật nuôi phổ biến",
       "Danh sách cây trồng năng suất cao",
-      "Danh sách vật nuôi phổ biến"
+      "Ghi nhận các loài quý hiếm, có nguy cơ tuyệt chủng cần được bảo vệ",
+      "Danh sách các loài đã tuyệt chủng hoàn toàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Danh sách loài cần bảo vệ.",
     "explanation": "Sách Đỏ Việt Nam ghi nhận các loài động, thực vật quý hiếm có nguy cơ tuyệt chủng, cần được bảo vệ."
   },
@@ -5084,12 +5084,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hành động nào của học sinh góp phần bảo vệ đa dạng sinh học?",
     "options": [
+      "Chặt cây trong công viên",
       "Nuôi và mua bán động vật hoang dã",
-      "Không sử dụng sản phẩm từ động vật hoang dã, tham gia trồng cây, tuyên truyền bảo vệ",
       "Bắt tổ chim làm cảnh",
-      "Chặt cây trong công viên"
+      "Không sử dụng sản phẩm từ động vật hoang dã, tham gia trồng cây, tuyên truyền bảo vệ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chọn hành động bảo vệ.",
     "explanation": "Không dùng sản phẩm từ động vật hoang dã, trồng cây và tuyên truyền bảo vệ môi trường là những hành động thiết thực."
   },
@@ -5141,12 +5141,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Lực là gì?",
     "options": [
-      "Tác dụng đẩy hoặc kéo của vật này lên vật khác",
       "Khối lượng của một vật",
-      "Nhiệt độ của một vật",
-      "Thể tích của một vật"
+      "Thể tích của một vật",
+      "Tác dụng đẩy hoặc kéo của vật này lên vật khác",
+      "Nhiệt độ của một vật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Đẩy hoặc kéo.",
     "explanation": "Lực là tác dụng đẩy hoặc kéo của vật này lên vật khác."
   },
@@ -5160,12 +5160,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đơn vị đo lực là gì?",
     "options": [
-      "Kilôgam (kg)",
       "Newton (N)",
+      "Kilôgam (kg)",
       "Mét (m)",
       "Giây (s)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Tên nhà khoa học người Anh.",
     "explanation": "Đơn vị đo lực là newton, kí hiệu N."
   },
@@ -5198,12 +5198,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Khi dùng tay bóp méo một quả bóng cao su, lực đã gây ra tác dụng gì?",
     "options": [
-      "Làm biến đổi chuyển động",
-      "Làm biến dạng vật",
       "Làm vật nóng lên",
-      "Làm vật phát sáng"
+      "Làm vật phát sáng",
+      "Làm biến đổi chuyển động",
+      "Làm biến dạng vật"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Hình dạng vật thay đổi.",
     "explanation": "Lực làm quả bóng thay đổi hình dạng, đó là tác dụng làm biến dạng vật."
   },
@@ -5218,11 +5218,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Khi thủ môn bắt được quả bóng đang bay tới, lực của tay thủ môn đã gây ra tác dụng gì?",
     "options": [
       "Chỉ làm bóng biến dạng",
+      "Không gây tác dụng gì",
       "Làm biến đổi chuyển động của bóng (bóng dừng lại) và làm bóng biến dạng",
-      "Làm bóng nóng lên",
-      "Không gây tác dụng gì"
+      "Làm bóng nóng lên"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Bóng vừa dừng lại vừa bị méo.",
     "explanation": "Lực vừa làm bóng dừng lại (biến đổi chuyển động) vừa làm bóng hơi biến dạng - lực có thể gây đồng thời hai tác dụng."
   },
@@ -5236,12 +5236,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Trường hợp nào lực làm biến đổi chuyển động của vật?",
     "options": [
-      "Kéo dãn một sợi dây cao su",
       "Đạp phanh làm xe đạp chậm dần rồi dừng",
-      "Bóp méo vỏ hộp sữa",
-      "Nén một chiếc lò xo"
+      "Nén một chiếc lò xo",
+      "Kéo dãn một sợi dây cao su",
+      "Bóp méo vỏ hộp sữa"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Vận tốc thay đổi.",
     "explanation": "Đạp phanh làm xe chậm dần rồi dừng lại - vận tốc thay đổi, đó là biến đổi chuyển động."
   },
@@ -5275,11 +5275,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao khi ném một viên đá lên cao, viên đá chậm dần rồi rơi xuống?",
     "options": [
       "Vì viên đá hết lực",
-      "Vì lực hút của Trái Đất tác dụng lên viên đá, làm biến đổi chuyển động của nó",
       "Vì không khí đẩy viên đá lên",
-      "Vì viên đá quá nhẹ"
+      "Vì viên đá quá nhẹ",
+      "Vì lực hút của Trái Đất tác dụng lên viên đá, làm biến đổi chuyển động của nó"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Trọng lực hướng xuống.",
     "explanation": "Lực hút của Trái Đất (trọng lực) hướng xuống, làm viên đá chậm dần khi đi lên rồi rơi trở lại."
   },
@@ -5293,12 +5293,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một vật đang chuyển động thẳng đều. Nếu tác dụng lên vật một lực cùng hướng chuyển động thì vật sẽ thế nào?",
     "options": [
-      "Chuyển động chậm dần",
       "Chuyển động nhanh dần",
-      "Vẫn chuyển động thẳng đều",
-      "Dừng lại ngay"
+      "Dừng lại ngay",
+      "Chuyển động chậm dần",
+      "Vẫn chuyển động thẳng đều"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Lực cùng hướng thì hỗ trợ chuyển động.",
     "explanation": "Lực cùng hướng với chuyển động làm vật chuyển động nhanh dần lên."
   },
@@ -5312,12 +5312,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một chiếc lò xo bị nén rồi thả ra thì bật trở lại hình dạng ban đầu. Điều đó chứng tỏ điều gì?",
     "options": [
+      "Lò xo không chịu tác dụng lực nào",
       "Lò xo không bị biến dạng",
       "Lò xo có tính đàn hồi - biến dạng đàn hồi",
-      "Lò xo bị biến dạng vĩnh viễn",
-      "Lò xo không chịu tác dụng lực nào"
+      "Lò xo bị biến dạng vĩnh viễn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Vật trở lại hình dạng ban đầu.",
     "explanation": "Vật trở lại hình dạng ban đầu khi thôi tác dụng lực nghĩa là vật có tính đàn hồi, biến dạng đó là biến dạng đàn hồi."
   },
@@ -5331,12 +5331,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Lực tiếp xúc là lực xuất hiện khi nào?",
     "options": [
-      "Khi vật gây lực có sự tiếp xúc với vật chịu lực",
       "Khi hai vật ở rất xa nhau",
-      "Khi vật không tiếp xúc gì",
-      "Chỉ trong chân không"
+      "Chỉ trong chân không",
+      "Khi vật gây lực có sự tiếp xúc với vật chịu lực",
+      "Khi vật không tiếp xúc gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Phải có sự tiếp xúc.",
     "explanation": "Lực tiếp xúc xuất hiện khi vật gây ra lực có sự tiếp xúc với vật chịu tác dụng lực."
   },
@@ -5351,11 +5351,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Lực nào sau đây là lực KHÔNG tiếp xúc?",
     "options": [
       "Lực tay đẩy chiếc bàn",
-      "Lực hút của nam châm lên viên sắt ở gần",
       "Lực chân đá quả bóng",
-      "Lực kéo sợi dây"
+      "Lực kéo sợi dây",
+      "Lực hút của nam châm lên viên sắt ở gần"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nam châm hút mà không cần chạm.",
     "explanation": "Lực hút của nam châm là lực không tiếp xúc vì tác dụng được dù không chạm vào vật."
   },
@@ -5369,12 +5369,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Để biểu diễn một lực, cần chỉ rõ những yếu tố nào?",
     "options": [
-      "Chỉ độ lớn",
-      "Điểm đặt, phương, chiều và độ lớn",
       "Chỉ phương",
-      "Chỉ khối lượng vật"
+      "Chỉ khối lượng vật",
+      "Chỉ độ lớn",
+      "Điểm đặt, phương, chiều và độ lớn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Lực là đại lượng có hướng.",
     "explanation": "Biểu diễn lực cần chỉ rõ điểm đặt, phương, chiều và độ lớn của lực."
   },
@@ -5388,10 +5388,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trong hình vẽ biểu diễn lực, độ lớn của lực được thể hiện bằng gì?",
     "options": [
-      "Màu của mũi tên",
+      "Độ dày của mũi tên",
       "Độ dài của mũi tên theo tỉ xích",
-      "Vị trí của mũi tên",
-      "Độ dày của mũi tên"
+      "Màu của mũi tên",
+      "Vị trí của mũi tên"
     ],
     "correctIndex": 1,
     "hint": "Mũi tên càng dài, lực càng lớn.",
@@ -5407,9 +5407,9 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Lực nào sau đây là lực tiếp xúc?",
     "options": [
-      "Trọng lực của Trái Đất tác dụng lên quả táo",
-      "Lực đẩy của gió lên cánh buồm",
       "Lực hút giữa Trái Đất và Mặt Trăng",
+      "Lực đẩy của gió lên cánh buồm",
+      "Trọng lực của Trái Đất tác dụng lên quả táo",
       "Lực hút của nam châm lên đinh sắt ở xa"
     ],
     "correctIndex": 1,
@@ -5426,12 +5426,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Với tỉ xích 1 cm ứng với 10 N, mũi tên dài 4 cm biểu diễn lực có độ lớn bao nhiêu?",
     "options": [
+      "40 N",
       "4 N",
       "10 N",
-      "40 N",
       "14 N"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Nhân số cm với tỉ xích.",
     "explanation": "4 cm × 10 N/cm = 40 N."
   },
@@ -5445,12 +5445,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hai lực cùng phương, cùng chiều, độ lớn 3 N và 5 N tác dụng lên một vật. Lực tổng hợp có độ lớn bao nhiêu?",
     "options": [
-      "2 N",
       "8 N",
       "15 N",
+      "2 N",
       "3 N"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Cùng chiều thì cộng lại.",
     "explanation": "Hai lực cùng phương cùng chiều thì độ lớn tổng hợp bằng tổng: 3 + 5 = 8 N."
   },
@@ -5464,10 +5464,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hai lực cùng phương, ngược chiều, độ lớn 7 N và 4 N tác dụng lên một vật. Lực tổng hợp có độ lớn bao nhiêu?",
     "options": [
-      "11 N",
-      "3 N",
       "28 N",
-      "7 N"
+      "3 N",
+      "7 N",
+      "11 N"
     ],
     "correctIndex": 1,
     "hint": "Ngược chiều thì trừ.",
@@ -5483,12 +5483,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao lực hút của Trái Đất được xếp vào loại lực không tiếp xúc?",
     "options": [
-      "Vì Trái Đất không có khối lượng",
-      "Vì Trái Đất tác dụng lực hút lên vật mà không cần tiếp xúc trực tiếp với vật",
+      "Vì lực đó chỉ có trong chân không",
       "Vì lực đó rất nhỏ",
-      "Vì lực đó chỉ có trong chân không"
+      "Vì Trái Đất không có khối lượng",
+      "Vì Trái Đất tác dụng lực hút lên vật mà không cần tiếp xúc trực tiếp với vật"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Vật ở trên cao vẫn bị hút.",
     "explanation": "Trái Đất hút mọi vật kể cả khi vật không tiếp xúc với mặt đất (vật đang bay), nên đó là lực không tiếp xúc."
   },
@@ -5502,12 +5502,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một vật chịu tác dụng của hai lực cân bằng thì trạng thái chuyển động của vật thế nào?",
     "options": [
-      "Luôn dừng lại ngay",
       "Giữ nguyên trạng thái: đứng yên tiếp tục đứng yên, đang chuyển động thẳng đều thì tiếp tục như vậy",
       "Luôn chuyển động nhanh dần",
-      "Luôn biến dạng"
+      "Luôn biến dạng",
+      "Luôn dừng lại ngay"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Hai lực cân bằng triệt tiêu nhau.",
     "explanation": "Hai lực cân bằng (cùng phương, ngược chiều, cùng độ lớn) triệt tiêu nhau nên vật giữ nguyên trạng thái chuyển động."
   },
@@ -5522,9 +5522,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Lực ma sát xuất hiện ở đâu?",
     "options": [
       "Ở bề mặt tiếp xúc giữa hai vật",
+      "Chỉ trong chân không",
       "Ở tâm của vật",
-      "Chỉ trong chất khí",
-      "Chỉ trong chân không"
+      "Chỉ trong chất khí"
     ],
     "correctIndex": 0,
     "hint": "Nơi hai vật cọ vào nhau.",
@@ -5540,12 +5540,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Lực ma sát có tác dụng gì đối với chuyển động của vật?",
     "options": [
-      "Thúc đẩy chuyển động",
-      "Cản trở chuyển động",
+      "Không ảnh hưởng gì",
       "Làm vật nóng chảy",
-      "Không ảnh hưởng gì"
+      "Cản trở chuyển động",
+      "Thúc đẩy chuyển động"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Ma sát làm vật chậm lại.",
     "explanation": "Lực ma sát cản trở chuyển động tương đối giữa hai bề mặt tiếp xúc."
   },
@@ -5559,12 +5559,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trường hợp nào lực ma sát có lợi?",
     "options": [
-      "Ma sát làm mòn đế giày",
-      "Ma sát giữa lốp xe và mặt đường giúp xe không bị trượt",
       "Ma sát làm nóng ổ trục máy",
-      "Ma sát làm mòn bánh răng"
+      "Ma sát làm mòn đế giày",
+      "Ma sát làm mòn bánh răng",
+      "Ma sát giữa lốp xe và mặt đường giúp xe không bị trượt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chọn trường hợp giúp ta.",
     "explanation": "Ma sát giữa lốp xe và mặt đường giúp xe chuyển động, phanh được và không bị trượt - đó là ma sát có lợi."
   },
@@ -5579,11 +5579,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao người ta tra dầu mỡ vào các ổ trục của máy móc?",
     "options": [
       "Để tăng ma sát",
-      "Để giảm ma sát, giảm mài mòn và tiết kiệm năng lượng",
+      "Để máy phát sáng",
       "Để máy nặng hơn",
-      "Để máy phát sáng"
+      "Để giảm ma sát, giảm mài mòn và tiết kiệm năng lượng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Dầu mỡ làm bề mặt trơn hơn.",
     "explanation": "Tra dầu mỡ làm giảm lực ma sát, giảm mài mòn các bộ phận và giảm tiêu hao năng lượng."
   },
@@ -5597,12 +5597,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Lực ma sát nghỉ xuất hiện khi nào?",
     "options": [
-      "Khi vật đang trượt trên mặt phẳng",
-      "Khi vật chịu lực kéo nhưng vẫn đứng yên",
+      "Khi vật rơi trong không khí",
       "Khi vật đang lăn",
-      "Khi vật rơi trong không khí"
+      "Khi vật chịu lực kéo nhưng vẫn đứng yên",
+      "Khi vật đang trượt trên mặt phẳng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Vật chưa chuyển động.",
     "explanation": "Lực ma sát nghỉ xuất hiện khi vật chịu lực tác dụng nhưng vẫn đứng yên, giữ cho vật không bị trượt."
   },
@@ -5616,12 +5616,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao mặt đường và lốp xe thường được làm có rãnh, gai?",
     "options": [
-      "Để giảm ma sát",
-      "Để tăng ma sát, giúp xe bám đường và phanh an toàn hơn",
       "Để xe nhẹ hơn",
-      "Để trang trí"
+      "Để trang trí",
+      "Để giảm ma sát",
+      "Để tăng ma sát, giúp xe bám đường và phanh an toàn hơn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Rãnh, gai làm bề mặt nhám hơn.",
     "explanation": "Rãnh và gai làm bề mặt nhám hơn, tăng ma sát giúp xe bám đường tốt và phanh an toàn, nhất là khi trời mưa."
   },
@@ -5635,12 +5635,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Trường hợp nào lực ma sát có hại?",
     "options": [
-      "Ma sát giúp ta cầm được chiếc bút",
       "Ma sát làm đế giày, lốp xe bị mài mòn nhanh",
+      "Ma sát giúp ta đi lại không bị trượt",
       "Ma sát giúp phanh xe hoạt động",
-      "Ma sát giúp ta đi lại không bị trượt"
+      "Ma sát giúp ta cầm được chiếc bút"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Chọn trường hợp gây tổn thất.",
     "explanation": "Ma sát làm mài mòn đế giày, lốp xe và các chi tiết máy - đó là ma sát có hại."
   },
@@ -5654,12 +5654,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Biện pháp nào giúp giảm lực ma sát?",
     "options": [
-      "Làm nhám bề mặt tiếp xúc",
       "Dùng bánh xe, ổ bi hoặc tra dầu mỡ để chuyển ma sát trượt thành ma sát lăn",
-      "Tăng khối lượng vật",
-      "Tăng độ gồ ghề mặt đường"
+      "Làm nhám bề mặt tiếp xúc",
+      "Tăng độ gồ ghề mặt đường",
+      "Tăng khối lượng vật"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Ma sát lăn nhỏ hơn ma sát trượt.",
     "explanation": "Dùng bánh xe, ổ bi chuyển ma sát trượt thành ma sát lăn (nhỏ hơn) và tra dầu mỡ đều giúp giảm ma sát."
   },
@@ -5674,11 +5674,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao khi đi trên sàn nhà vừa lau nước, ta dễ bị trượt té?",
     "options": [
       "Vì sàn nhà quá nhám",
-      "Vì nước làm giảm lực ma sát giữa chân và sàn nên chân không bám được",
+      "Vì nước làm chân nặng hơn",
       "Vì sàn nhà bị nghiêng",
-      "Vì nước làm chân nặng hơn"
+      "Vì nước làm giảm lực ma sát giữa chân và sàn nên chân không bám được"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nước làm bề mặt trơn.",
     "explanation": "Lớp nước làm giảm lực ma sát giữa chân và sàn, chân không bám được nên dễ trượt té."
   },
@@ -5693,11 +5693,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Nếu lực ma sát biến mất hoàn toàn trên Trái Đất thì điều gì sẽ xảy ra?",
     "options": [
       "Mọi thứ vẫn như bình thường",
-      "Ta không thể đi lại, cầm nắm, xe không phanh được và mọi vật sẽ trượt đi",
       "Xe chạy nhanh hơn và an toàn hơn",
-      "Trái Đất sẽ ngừng quay"
+      "Trái Đất sẽ ngừng quay",
+      "Ta không thể đi lại, cầm nắm, xe không phanh được và mọi vật sẽ trượt đi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Ma sát cần thiết cho hoạt động hằng ngày.",
     "explanation": "Không có ma sát, ta không thể đi lại hay cầm nắm, xe không phanh được, đinh không giữ được - mọi vật sẽ trượt đi."
   },
@@ -5711,12 +5711,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Lực hấp dẫn là lực gì?",
     "options": [
-      "Lực hút giữa các vật có khối lượng",
-      "Lực đẩy giữa các vật",
       "Lực ma sát giữa hai bề mặt",
-      "Lực đàn hồi của lò xo"
+      "Lực đàn hồi của lò xo",
+      "Lực đẩy giữa các vật",
+      "Lực hút giữa các vật có khối lượng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Mọi vật có khối lượng đều hút nhau.",
     "explanation": "Lực hấp dẫn là lực hút giữa các vật có khối lượng."
   },
@@ -5730,10 +5730,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trọng lượng của một vật là gì?",
     "options": [
-      "Khối lượng của vật",
+      "Nhiệt độ của vật",
       "Độ lớn lực hút của Trái Đất tác dụng lên vật",
       "Thể tích của vật",
-      "Nhiệt độ của vật"
+      "Khối lượng của vật"
     ],
     "correctIndex": 1,
     "hint": "Trọng lượng là một lực.",
@@ -5750,11 +5750,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Một vật có khối lượng 1 kg thì trọng lượng gần bằng bao nhiêu?",
     "options": [
       "1 N",
-      "10 N",
       "100 N",
+      "10 N",
       "0,1 N"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "P ≈ 10 × m.",
     "explanation": "Trọng lượng P ≈ 10 × m = 10 × 1 = 10 N."
   },
@@ -5769,8 +5769,8 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Trọng lực có phương và chiều như thế nào?",
     "options": [
       "Phương thẳng đứng, chiều từ trên xuống",
-      "Phương nằm ngang, chiều sang phải",
       "Phương thẳng đứng, chiều từ dưới lên",
+      "Phương nằm ngang, chiều sang phải",
       "Phương bất kì"
     ],
     "correctIndex": 0,
@@ -5789,8 +5789,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "5 N",
       "50 N",
-      "0,5 N",
-      "500 N"
+      "500 N",
+      "0,5 N"
     ],
     "correctIndex": 1,
     "hint": "P ≈ 10 × m.",
@@ -5807,11 +5807,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Một vật có trọng lượng 30 N thì khối lượng của vật là bao nhiêu?",
     "options": [
       "30 kg",
-      "3 kg",
       "300 kg",
-      "0,3 kg"
+      "0,3 kg",
+      "3 kg"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "m ≈ P : 10.",
     "explanation": "m ≈ P : 10 = 30 : 10 = 3 kg."
   },
@@ -5844,12 +5844,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Khi đưa một vật lên Mặt Trăng, đại lượng nào của vật thay đổi?",
     "options": [
-      "Khối lượng",
-      "Trọng lượng",
       "Cả khối lượng và trọng lượng",
-      "Không đại lượng nào thay đổi"
+      "Không đại lượng nào thay đổi",
+      "Khối lượng",
+      "Trọng lượng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Lực hút của Mặt Trăng khác Trái Đất.",
     "explanation": "Khối lượng không đổi vì lượng chất không đổi; trọng lượng giảm (khoảng 1/6) vì lực hút của Mặt Trăng nhỏ hơn Trái Đất."
   },
@@ -5863,12 +5863,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao lực hấp dẫn giữa hai người ngồi cạnh nhau rất nhỏ, còn lực hấp dẫn giữa Trái Đất và ta thì rất lớn?",
     "options": [
-      "Vì con người không có khối lượng",
-      "Vì lực hấp dẫn phụ thuộc khối lượng: khối lượng Trái Đất rất lớn nên lực hút lớn",
+      "Vì con người ở gần nhau hơn",
       "Vì Trái Đất ở rất xa",
-      "Vì con người ở gần nhau hơn"
+      "Vì con người không có khối lượng",
+      "Vì lực hấp dẫn phụ thuộc khối lượng: khối lượng Trái Đất rất lớn nên lực hút lớn"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Khối lượng càng lớn, lực hút càng lớn.",
     "explanation": "Lực hấp dẫn tăng theo khối lượng các vật; khối lượng người rất nhỏ nên lực giữa hai người không đáng kể, còn Trái Đất có khối lượng khổng lồ nên lực hút rất lớn."
   },
@@ -5882,12 +5882,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một túi gạo có khối lượng 25 kg. Nếu đưa túi gạo này lên Mặt Trăng (nơi trọng lượng chỉ bằng khoảng 1/6 so với Trái Đất) thì khối lượng và trọng lượng của nó là bao nhiêu?",
     "options": [
-      "25 kg và 250 N",
-      "25 kg và khoảng 42 N",
+      "khoảng 4 kg và 42 N",
       "khoảng 4 kg và 250 N",
-      "khoảng 4 kg và 42 N"
+      "25 kg và 250 N",
+      "25 kg và khoảng 42 N"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Khối lượng không đổi; trọng lượng bằng 1/6.",
     "explanation": "Khối lượng vẫn 25 kg. Trên Trái Đất P ≈ 250 N, trên Mặt Trăng P ≈ 250 : 6 ≈ 42 N."
   },
@@ -5902,11 +5902,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Năng lượng có ở đâu?",
     "options": [
       "Chỉ ở trong pin",
-      "Ở mọi vật và mọi hiện tượng trong tự nhiên",
       "Chỉ ở Mặt Trời",
-      "Chỉ trong thức ăn"
+      "Chỉ trong thức ăn",
+      "Ở mọi vật và mọi hiện tượng trong tự nhiên"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Năng lượng tồn tại khắp nơi.",
     "explanation": "Năng lượng có ở mọi vật, mọi hiện tượng và cần thiết cho mọi hoạt động, sự biến đổi."
   },
@@ -5920,12 +5920,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Dạng năng lượng nào giúp ta nhìn thấy các vật?",
     "options": [
-      "Nhiệt năng",
       "Quang năng (năng lượng ánh sáng)",
-      "Điện năng",
-      "Hoá năng"
+      "Nhiệt năng",
+      "Hoá năng",
+      "Điện năng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Năng lượng của ánh sáng.",
     "explanation": "Quang năng - năng lượng ánh sáng - giúp mắt ta nhìn thấy các vật."
   },
@@ -5939,10 +5939,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Năng lượng dự trữ trong thức ăn, pin, nhiên liệu gọi là gì?",
     "options": [
-      "Động năng",
+      "Điện năng",
       "Hoá năng",
-      "Nhiệt năng",
-      "Điện năng"
+      "Động năng",
+      "Nhiệt năng"
     ],
     "correctIndex": 1,
     "hint": "Năng lượng lưu trữ trong chất.",
@@ -5958,12 +5958,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vật đang chuyển động thì có dạng năng lượng nào?",
     "options": [
-      "Động năng",
       "Quang năng",
-      "Hoá năng",
-      "Điện năng"
+      "Động năng",
+      "Điện năng",
+      "Hoá năng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Năng lượng của chuyển động.",
     "explanation": "Vật đang chuyển động có động năng."
   },
@@ -5977,12 +5977,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Đơn vị đo năng lượng là gì?",
     "options": [
-      "Newton (N)",
-      "Jun (J)",
       "Kilôgam (kg)",
-      "Mét (m)"
+      "Newton (N)",
+      "Mét (m)",
+      "Jun (J)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tên nhà khoa học người Anh.",
     "explanation": "Đơn vị đo năng lượng trong hệ SI là jun (J)."
   },
@@ -5996,9 +5996,9 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Một vật ở trên cao so với mặt đất thì có dạng năng lượng nào?",
     "options": [
-      "Động năng",
-      "Thế năng hấp dẫn",
       "Điện năng",
+      "Thế năng hấp dẫn",
+      "Động năng",
       "Quang năng"
     ],
     "correctIndex": 1,
@@ -6015,12 +6015,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Năng lượng nào được lưu trữ trong một chiếc lò xo bị nén?",
     "options": [
-      "Nhiệt năng",
-      "Thế năng đàn hồi",
       "Điện năng",
-      "Hoá năng"
+      "Nhiệt năng",
+      "Hoá năng",
+      "Thế năng đàn hồi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Năng lượng do biến dạng đàn hồi.",
     "explanation": "Lò xo bị nén hoặc dãn lưu trữ thế năng đàn hồi."
   },
@@ -6034,12 +6034,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Khi nghe được tiếng trống, dạng năng lượng nào đã truyền tới tai ta?",
     "options": [
-      "Quang năng",
-      "Năng lượng âm",
       "Hoá năng",
-      "Điện năng"
+      "Quang năng",
+      "Điện năng",
+      "Năng lượng âm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Năng lượng của âm thanh.",
     "explanation": "Năng lượng âm truyền từ mặt trống qua không khí tới tai ta."
   },
@@ -6072,12 +6072,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao nói năng lượng đặc trưng cho khả năng tác dụng lực?",
     "options": [
-      "Vì năng lượng chính là lực",
       "Vì vật càng nhiều năng lượng thì có thể tác dụng lực càng lớn và trong thời gian càng dài",
       "Vì năng lượng không liên quan đến lực",
-      "Vì lực luôn lớn hơn năng lượng"
+      "Vì lực luôn lớn hơn năng lượng",
+      "Vì năng lượng chính là lực"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "So sánh gió nhẹ và gió bão.",
     "explanation": "Năng lượng càng lớn thì vật có thể tác dụng lực càng lớn và duy trì lâu hơn, ví dụ gió bão có năng lượng lớn nên tác dụng lực mạnh làm đổ cây."
   },
@@ -6091,12 +6091,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trong bóng đèn dây tóc đang sáng, điện năng chuyển hoá thành những dạng năng lượng nào?",
     "options": [
-      "Chỉ quang năng",
       "Quang năng và nhiệt năng",
-      "Chỉ hoá năng",
-      "Chỉ động năng"
+      "Chỉ quang năng",
+      "Chỉ động năng",
+      "Chỉ hoá năng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Đèn vừa sáng vừa nóng.",
     "explanation": "Điện năng chuyển hoá thành quang năng (sáng) và nhiệt năng (nóng)."
   },
@@ -6110,12 +6110,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trong quạt điện đang hoạt động, điện năng chuyển hoá chủ yếu thành dạng nào?",
     "options": [
+      "Thế năng đàn hồi",
       "Động năng (cơ năng) của cánh quạt",
-      "Hoá năng",
       "Quang năng",
-      "Thế năng đàn hồi"
+      "Hoá năng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Cánh quạt quay.",
     "explanation": "Điện năng chuyển hoá chủ yếu thành động năng (cơ năng) làm cánh quạt quay, kèm một phần nhiệt năng."
   },
@@ -6129,12 +6129,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Nội dung định luật bảo toàn năng lượng là gì?",
     "options": [
-      "Năng lượng tự sinh ra và tự mất đi",
       "Năng lượng không tự sinh ra cũng không tự mất đi, chỉ chuyển hoá hoặc truyền từ vật này sang vật khác",
       "Năng lượng luôn tăng lên",
-      "Năng lượng luôn giảm về 0"
+      "Năng lượng luôn giảm về 0",
+      "Năng lượng tự sinh ra và tự mất đi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Năng lượng chỉ chuyển hoá.",
     "explanation": "Năng lượng không tự sinh ra cũng không tự mất đi, chỉ chuyển hoá từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác."
   },
@@ -6148,12 +6148,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Biện pháp nào giúp tiết kiệm điện ở gia đình?",
     "options": [
-      "Bật đèn suốt ngày",
       "Tắt các thiết bị điện khi không sử dụng, dùng đèn LED",
+      "Bật điều hoà ở mức thấp nhất suốt ngày",
       "Mở tủ lạnh liên tục",
-      "Bật điều hoà ở mức thấp nhất suốt ngày"
+      "Bật đèn suốt ngày"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Chọn hành động giảm tiêu thụ.",
     "explanation": "Tắt thiết bị khi không dùng và sử dụng đèn LED tiết kiệm điện là biện pháp thiết thực."
   },
@@ -6167,12 +6167,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Trong pin mặt trời, năng lượng chuyển hoá như thế nào?",
     "options": [
-      "Nhiệt năng thành điện năng",
       "Quang năng thành điện năng",
       "Điện năng thành quang năng",
-      "Hoá năng thành quang năng"
+      "Hoá năng thành quang năng",
+      "Nhiệt năng thành điện năng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Pin mặt trời dùng ánh sáng.",
     "explanation": "Pin mặt trời chuyển hoá quang năng (năng lượng ánh sáng) thành điện năng."
   },
@@ -6186,12 +6186,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Khi ta ăn cơm rồi chạy bộ, năng lượng chuyển hoá theo sơ đồ nào?",
     "options": [
+      "Quang năng → hoá năng",
       "Điện năng → hoá năng",
       "Hoá năng trong thức ăn → động năng và nhiệt năng của cơ thể",
-      "Quang năng → hoá năng",
       "Động năng → hoá năng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Thức ăn cung cấp hoá năng.",
     "explanation": "Hoá năng trong thức ăn được chuyển hoá thành động năng (chạy) và nhiệt năng (cơ thể nóng lên)."
   },
@@ -6205,10 +6205,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Năng lượng hao phí trong hầu hết các thiết bị thường xuất hiện ở dạng nào?",
     "options": [
-      "Hoá năng",
+      "Điện năng",
       "Nhiệt năng",
       "Thế năng",
-      "Điện năng"
+      "Hoá năng"
     ],
     "correctIndex": 1,
     "hint": "Thiết bị hoạt động thường bị nóng.",
@@ -6224,12 +6224,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Trong nhà máy thuỷ điện, năng lượng chuyển hoá theo trình tự nào?",
     "options": [
-      "Điện năng → thế năng của nước",
       "Thế năng của nước → động năng của nước và tua-bin → điện năng",
+      "Điện năng → thế năng của nước",
       "Hoá năng → quang năng",
       "Nhiệt năng → hoá năng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Nước từ trên cao chảy xuống.",
     "explanation": "Nước ở trên cao có thế năng, chảy xuống chuyển thành động năng làm quay tua-bin, máy phát biến thành điện năng."
   },
@@ -6243,12 +6243,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Một bóng đèn tiêu thụ 100 J điện năng, trong đó 15 J biến thành quang năng. Hiệu suất và năng lượng hao phí là bao nhiêu?",
     "options": [
-      "15% và 85 J hao phí",
       "85% và 15 J hao phí",
       "15% và 15 J hao phí",
+      "15% và 85 J hao phí",
       "100% và 0 J hao phí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Hiệu suất = năng lượng có ích chia tổng.",
     "explanation": "Hiệu suất = 15/100 = 15%; năng lượng hao phí = 100 - 15 = 85 J (chủ yếu thành nhiệt)."
   },
@@ -6262,10 +6262,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Vì sao không có thiết bị nào đạt hiệu suất 100%?",
     "options": [
-      "Vì các thiết bị được chế tạo kém",
-      "Vì luôn có một phần năng lượng chuyển hoá thành dạng không mong muốn, chủ yếu là nhiệt do ma sát và điện trở",
       "Vì định luật bảo toàn năng lượng bị vi phạm",
-      "Vì năng lượng tự mất đi"
+      "Vì luôn có một phần năng lượng chuyển hoá thành dạng không mong muốn, chủ yếu là nhiệt do ma sát và điện trở",
+      "Vì năng lượng tự mất đi",
+      "Vì các thiết bị được chế tạo kém"
     ],
     "correctIndex": 1,
     "hint": "Luôn có hao phí do ma sát, toả nhiệt.",
@@ -6301,9 +6301,9 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Hiện tượng ngày và đêm trên Trái Đất là do đâu?",
     "options": [
       "Trái Đất tự quay quanh trục nên mỗi lúc chỉ một nửa được Mặt Trời chiếu sáng",
-      "Mặt Trời tắt vào ban đêm",
       "Mặt Trăng che Mặt Trời",
-      "Trái Đất đứng yên"
+      "Trái Đất đứng yên",
+      "Mặt Trời tắt vào ban đêm"
     ],
     "correctIndex": 0,
     "hint": "Trái Đất hình cầu và tự quay.",
@@ -6319,12 +6319,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Trái Đất quay quanh Mặt Trời hết bao lâu?",
     "options": [
-      "24 giờ",
-      "1 tháng",
+      "khoảng 30 ngày",
       "khoảng 365 ngày",
-      "khoảng 30 ngày"
+      "24 giờ",
+      "1 tháng"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "hint": "Một năm.",
     "explanation": "Trái Đất quay một vòng quanh Mặt Trời hết khoảng 365 ngày - một năm."
   },
@@ -6338,12 +6338,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Vì sao ta nhìn thấy Mặt Trăng?",
     "options": [
-      "Vì Mặt Trăng tự phát sáng",
-      "Vì Mặt Trăng phản xạ ánh sáng từ Mặt Trời",
       "Vì Mặt Trăng nóng đỏ",
-      "Vì Mặt Trăng có đèn"
+      "Vì Mặt Trăng có đèn",
+      "Vì Mặt Trăng phản xạ ánh sáng từ Mặt Trời",
+      "Vì Mặt Trăng tự phát sáng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Mặt Trăng không tự phát sáng.",
     "explanation": "Mặt Trăng không tự phát sáng; ta thấy Mặt Trăng vì nó phản xạ ánh sáng Mặt Trời tới mắt ta."
   },
@@ -6357,12 +6357,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hệ Mặt Trời gồm bao nhiêu hành tinh?",
     "options": [
-      "6",
-      "7",
       "8",
-      "9"
+      "7",
+      "9",
+      "6"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "hint": "Sao Diêm Vương không còn được xếp là hành tinh.",
     "explanation": "Hệ Mặt Trời có 8 hành tinh: Thuỷ, Kim, Trái Đất, Hoả, Mộc, Thổ, Thiên Vương, Hải Vương."
   },
@@ -6376,12 +6376,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hành tinh nào gần Mặt Trời nhất?",
     "options": [
-      "Sao Thuỷ",
+      "Sao Hoả",
       "Sao Kim",
       "Trái Đất",
-      "Sao Hoả"
+      "Sao Thuỷ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Hành tinh trong cùng.",
     "explanation": "Sao Thuỷ (Mercury) là hành tinh gần Mặt Trời nhất."
   },
@@ -6395,10 +6395,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Ngân Hà là gì?",
     "options": [
-      "Một hành tinh lớn",
-      "Thiên hà chứa Hệ Mặt Trời của chúng ta",
       "Một ngôi sao",
-      "Một vệ tinh của Trái Đất"
+      "Thiên hà chứa Hệ Mặt Trời của chúng ta",
+      "Một vệ tinh của Trái Đất",
+      "Một hành tinh lớn"
     ],
     "correctIndex": 1,
     "hint": "Thiên hà của chúng ta.",
@@ -6414,10 +6414,10 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Vì sao Mặt Trăng có các hình dạng khác nhau (các pha) khi quan sát từ Trái Đất?",
     "options": [
-      "Vì Mặt Trăng thay đổi hình dạng thật",
+      "Vì Mặt Trăng tự phát sáng theo chu kì",
       "Vì khi Mặt Trăng quay quanh Trái Đất, ta thấy phần được chiếu sáng của Mặt Trăng ở các góc khác nhau",
       "Vì mây che khuất",
-      "Vì Mặt Trăng tự phát sáng theo chu kì"
+      "Vì Mặt Trăng thay đổi hình dạng thật"
     ],
     "correctIndex": 1,
     "hint": "Vị trí tương đối thay đổi.",
@@ -6434,11 +6434,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Vì sao Mặt Trời được xếp là một ngôi sao còn Trái Đất là hành tinh?",
     "options": [
       "Vì Mặt Trời nhỏ hơn Trái Đất",
-      "Vì Mặt Trời tự phát ra ánh sáng, còn Trái Đất không tự phát sáng mà quay quanh Mặt Trời",
+      "Vì Mặt Trời quay quanh Trái Đất",
       "Vì Trái Đất nóng hơn Mặt Trời",
-      "Vì Mặt Trời quay quanh Trái Đất"
+      "Vì Mặt Trời tự phát ra ánh sáng, còn Trái Đất không tự phát sáng mà quay quanh Mặt Trời"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Ngôi sao tự phát sáng.",
     "explanation": "Ngôi sao tự phát ra ánh sáng (Mặt Trời); hành tinh không tự phát sáng và chuyển động quanh một ngôi sao (Trái Đất quanh Mặt Trời)."
   },
@@ -6453,11 +6453,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Nếu Trái Đất không tự quay quanh trục thì hiện tượng gì sẽ xảy ra?",
     "options": [
       "Không có gì thay đổi",
-      "Một nửa Trái Đất luôn là ngày, nửa còn lại luôn là đêm",
       "Trái Đất sẽ nóng đều khắp nơi",
+      "Một nửa Trái Đất luôn là ngày, nửa còn lại luôn là đêm",
       "Sẽ không còn Mặt Trời"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Không có sự luân phiên ngày đêm.",
     "explanation": "Nếu không tự quay, một nửa Trái Đất luôn hướng về Mặt Trời (luôn ngày) và nửa kia luôn tối (luôn đêm), không có sự luân phiên ngày đêm."
   },
@@ -6471,12 +6471,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Đơn vị đo lực trong hệ SI là gì?",
     "options": [
+      "Mét",
       "Kilôgam",
-      "Newton",
       "Jun",
-      "Mét"
+      "Newton"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Đơn vị của lực.",
     "explanation": "Newton (N) là đơn vị đo lực."
   },
@@ -6490,12 +6490,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Một vật có khối lượng 2 kg thì trọng lượng gần bằng bao nhiêu?",
     "options": [
-      "2 N",
-      "20 N",
+      "0,2 N",
       "200 N",
-      "0,2 N"
+      "2 N",
+      "20 N"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "P ≈ 10 × m.",
     "explanation": "P ≈ 10 × 2 = 20 N."
   },
@@ -6509,12 +6509,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Sinh vật nào sau đây là cơ thể đơn bào?",
     "options": [
-      "Cây bàng",
-      "Trùng biến hình",
+      "Con cá",
       "Con chim",
-      "Con cá"
+      "Cây bàng",
+      "Trùng biến hình"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chỉ gồm một tế bào.",
     "explanation": "Trùng biến hình là sinh vật đơn bào."
   },
@@ -6528,12 +6528,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "easy",
     "question": "Oxygen chiếm khoảng bao nhiêu phần trăm thể tích không khí?",
     "options": [
+      "1%",
       "21%",
       "78%",
-      "1%",
       "50%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Nitrogen chiếm 78%.",
     "explanation": "Oxygen chiếm khoảng 21% thể tích không khí."
   },
@@ -6547,12 +6547,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Lực nào sau đây là lực không tiếp xúc?",
     "options": [
-      "Lực tay đẩy tủ",
       "Lực hút của Trái Đất lên quả táo đang rơi",
+      "Lực tay đẩy tủ",
       "Lực chân đạp pê-đan",
       "Lực gió đẩy cánh buồm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Không cần chạm vào vật.",
     "explanation": "Lực hút của Trái Đất tác dụng lên quả táo đang rơi là lực không tiếp xúc."
   },
@@ -6568,8 +6568,8 @@ export const QUESTION_BANK_SCI6 = [
     "options": [
       "Điện năng → hoá năng",
       "Hoá năng của than → nhiệt năng → động năng của tua-bin → điện năng",
-      "Quang năng → điện năng",
-      "Thế năng → hoá năng"
+      "Thế năng → hoá năng",
+      "Quang năng → điện năng"
     ],
     "correctIndex": 1,
     "hint": "Đốt than để sinh nhiệt.",
@@ -6585,12 +6585,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Cấp độ tổ chức nào lớn hơn \"cơ quan\" trong cơ thể đa bào?",
     "options": [
-      "Tế bào",
+      "Bào quan",
       "Mô",
-      "Hệ cơ quan",
-      "Bào quan"
+      "Tế bào",
+      "Hệ cơ quan"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "hint": "Nhiều cơ quan hợp thành.",
     "explanation": "Hệ cơ quan gồm nhiều cơ quan, là cấp độ lớn hơn cơ quan."
   },
@@ -6604,12 +6604,12 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "medium",
     "question": "Hiện tượng bốn mùa trên Trái Đất chủ yếu do đâu?",
     "options": [
-      "Trái Đất tự quay quanh trục",
       "Trục Trái Đất nghiêng và Trái Đất chuyển động quanh Mặt Trời",
-      "Mặt Trăng che Mặt Trời",
-      "Mặt Trời thay đổi nhiệt độ"
+      "Mặt Trời thay đổi nhiệt độ",
+      "Trái Đất tự quay quanh trục",
+      "Mặt Trăng che Mặt Trời"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Chú ý độ nghiêng của trục.",
     "explanation": "Trục Trái Đất nghiêng không đổi trong khi Trái Đất quay quanh Mặt Trời, làm góc chiếu sáng thay đổi theo thời gian, tạo ra bốn mùa."
   },
@@ -6624,11 +6624,11 @@ export const QUESTION_BANK_SCI6 = [
     "question": "Một vật có trọng lượng 45 N được treo vào lực kế. Khối lượng của vật là bao nhiêu?",
     "options": [
       "45 kg",
-      "4,5 kg",
       "450 kg",
-      "0,45 kg"
+      "0,45 kg",
+      "4,5 kg"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "m ≈ P : 10.",
     "explanation": "m ≈ 45 : 10 = 4,5 kg."
   },
@@ -6642,9 +6642,9 @@ export const QUESTION_BANK_SCI6 = [
     "difficulty": "hard",
     "question": "Cho hỗn hợp gồm muối ăn, cát và nước. Trình tự tách nào là hợp lí để thu được muối khan?",
     "options": [
-      "Cô cạn trước rồi lọc",
-      "Lọc bỏ cát, sau đó cô cạn dung dịch để thu muối",
       "Chiết rồi dùng nam châm",
+      "Lọc bỏ cát, sau đó cô cạn dung dịch để thu muối",
+      "Cô cạn trước rồi lọc",
       "Chỉ cần lọc một lần"
     ],
     "correctIndex": 1,

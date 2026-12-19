@@ -263,12 +263,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Hello. What’s your name?",
     "options": [
-      "My name’s Mai.",
-      "I’m fine.",
       "I’m nine.",
-      "Yes, it is."
+      "Yes, it is.",
+      "I’m fine.",
+      "My name’s Mai."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "My name’s Mai.",
     "hint": "\"What’s your name?\" hỏi về tên.",
     "explanation": "\"What’s your name?\" nghĩa là \"Bạn tên là gì?\". Ta trả lời bằng \"My name’s + tên\"."
@@ -284,12 +284,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Where are you from?",
     "options": [
-      "I’m from Viet Nam.",
       "I’m ten years old.",
-      "My name is Nam.",
-      "I’m fine, thanks."
+      "I’m fine, thanks.",
+      "I’m from Viet Nam.",
+      "My name is Nam."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "I’m from Viet Nam.",
     "hint": "\"Where...from?\" hỏi nơi bạn đến từ đâu.",
     "explanation": "\"Where are you from?\" nghĩa là \"Bạn đến từ đâu?\". Trả lời: \"I’m from + tên nước hoặc thành phố\"."
@@ -306,9 +306,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "How are you?",
     "options": [
       "I’m fine, thank you.",
-      "I’m from Ha Noi.",
       "My name’s Linh.",
-      "It’s a book."
+      "It’s a book.",
+      "I’m from Ha Noi."
     ],
     "correctIndex": 0,
     "correctAnswer": "I’m fine, thank you.",
@@ -326,12 +326,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Buổi sáng gặp cô giáo, em chào thế nào?",
     "options": [
-      "Good morning, teacher.",
-      "Good night, teacher.",
+      "Good evening, teacher.",
       "Goodbye, teacher.",
-      "Good evening, teacher."
+      "Good morning, teacher.",
+      "Good night, teacher."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Good morning, teacher.",
     "hint": "Buổi sáng là \"morning\".",
     "explanation": "Buổi sáng ta chào \"Good morning\". \"Good night\" dùng khi đi ngủ, \"Good evening\" dùng buổi tối."
@@ -347,12 +347,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Nice to meet you. – _____",
     "options": [
-      "Nice to meet you, too.",
       "Yes, I am.",
+      "Nice to meet you, too.",
       "I’m from Japan.",
       "Thank you very much."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nice to meet you, too.",
     "hint": "Đáp lại bằng chính câu đó và thêm \"too\".",
     "explanation": "Khi ai đó nói \"Nice to meet you\" (Rất vui được gặp bạn), ta đáp lại \"Nice to meet you, too\"."
@@ -369,8 +369,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn từ đúng: \"_____ old are you?\" – \"I’m nine.\"",
     "options": [
       "How",
-      "What",
       "Where",
+      "What",
       "Who"
     ],
     "correctIndex": 0,
@@ -390,8 +390,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "This is my friend, Nam. _____ is from Da Nang.",
     "options": [
       "He",
-      "She",
       "It",
+      "She",
       "They"
     ],
     "correctIndex": 0,
@@ -410,12 +410,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
+      "Hi",
       "Goodbye",
       "Hello",
-      "Hi",
       "Good morning"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Goodbye",
     "hint": "Ba từ kia dùng khi gặp nhau.",
     "explanation": "\"Hello\", \"Hi\", \"Good morning\" đều là lời chào khi gặp nhau; còn \"Goodbye\" là lời chào khi tạm biệt."
@@ -431,12 +431,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Sắp xếp thành câu đúng: name / your / What / is / ?",
     "options": [
-      "What is your name?",
-      "What your name is?",
       "Your name what is?",
-      "Is your name what?"
+      "Is your name what?",
+      "What your name is?",
+      "What is your name?"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "What is your name?",
     "hint": "Từ để hỏi đứng đầu, rồi đến động từ \"is\".",
     "explanation": "Câu hỏi với từ để hỏi có trật tự: Từ để hỏi + động từ + chủ ngữ. Vậy đúng là \"What is your name?\""
@@ -453,9 +453,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Đọc: \"Hi. I’m Linh. I’m from Hue. I’m nine years old.\" Câu nào KHÔNG đúng với đoạn văn?",
     "options": [
       "Linh is ten years old.",
+      "Linh is nine years old.",
       "Linh is from Hue.",
-      "Her name is Linh.",
-      "Linh is nine years old."
+      "Her name is Linh."
     ],
     "correctIndex": 0,
     "correctAnswer": "Linh is ten years old.",
@@ -473,12 +473,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn tên một quốc gia:",
     "options": [
-      "Japan",
-      "Japanese",
       "English",
-      "Vietnamese"
+      "Vietnamese",
+      "Japanese",
+      "Japan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Japan",
     "hint": "Quốc tịch thường có đuôi -ese, -ish.",
     "explanation": "\"Japan\" là tên nước (Nhật Bản). \"Japanese\", \"English\", \"Vietnamese\" là quốc tịch hoặc ngôn ngữ."
@@ -516,9 +516,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Where is Nam from? – He is from _____.",
     "options": [
       "Viet Nam",
-      "Vietnamese",
+      "the Viet Nam",
       "Vietnam people",
-      "the Viet Nam"
+      "Vietnamese"
     ],
     "correctIndex": 0,
     "correctAnswer": "Viet Nam",
@@ -536,12 +536,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Thủ đô của Việt Nam trong tiếng Anh viết là:",
     "options": [
-      "Ha Noi",
       "Ha Nol",
-      "Hanoy",
-      "Hha Noi"
+      "Hha Noi",
+      "Ha Noi",
+      "Hanoy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ha Noi",
     "hint": "Nhớ cách viết chuẩn.",
     "explanation": "Thủ đô Việt Nam viết là \"Ha Noi\" (hoặc Hanoi). Đây là danh từ riêng nên viết hoa chữ đầu."
@@ -557,12 +557,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "Vietnamese",
-      "Japan",
+      "Australia",
       "America",
-      "Australia"
+      "Vietnamese",
+      "Japan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vietnamese",
     "hint": "Ba từ kia là tên nước.",
     "explanation": "\"Japan\", \"America\", \"Australia\" là tên nước; \"Vietnamese\" là quốc tịch hoặc ngôn ngữ."
@@ -578,12 +578,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What nationality are you? – _____",
     "options": [
-      "I’m Vietnamese.",
-      "I’m from nine.",
       "I’m fine.",
-      "Yes, I am."
+      "I’m Vietnamese.",
+      "Yes, I am.",
+      "I’m from nine."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I’m Vietnamese.",
     "hint": "\"Nationality\" nghĩa là quốc tịch.",
     "explanation": "\"What nationality are you?\" hỏi quốc tịch. Trả lời bằng tính từ chỉ quốc tịch: \"I’m Vietnamese\"."
@@ -621,9 +621,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Mai lives in Japan. Mai speaks _____.",
     "options": [
       "Japanese",
-      "Japan",
       "Japanish",
-      "Japaner"
+      "Japaner",
+      "Japan"
     ],
     "correctIndex": 0,
     "correctAnswer": "Japanese",
@@ -641,12 +641,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG hoàn toàn:",
     "options": [
-      "Tom is from America. He is American.",
-      "Tom is from American. He is America.",
       "Tom is from America. He is America.",
-      "Tom is from American. He is American."
+      "Tom is from American. He is American.",
+      "Tom is from America. He is American.",
+      "Tom is from American. He is America."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tom is from America. He is American.",
     "hint": "Sau \"from\" dùng tên nước, sau \"is\" dùng quốc tịch.",
     "explanation": "Sau \"from\" phải là tên nước (America), còn sau \"He is\" chỉ quốc tịch (American). Vậy câu đúng là \"Tom is from America. He is American.\""
@@ -683,12 +683,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Từ nào miêu tả CHIỀU CAO?",
     "options": [
-      "tall",
-      "thin",
+      "clever",
       "kind",
-      "clever"
+      "thin",
+      "tall"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tall",
     "hint": "Chiều cao là cao hay thấp.",
     "explanation": "\"Tall\" nghĩa là cao, dùng để miêu tả chiều cao. \"Thin\" là gầy, \"kind\" là tốt bụng, \"clever\" là thông minh."
@@ -704,12 +704,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Short\" nghĩa là gì?",
     "options": [
+      "Vui vẻ",
       "Thấp hoặc ngắn",
-      "Cao",
       "Béo",
-      "Vui vẻ"
+      "Cao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thấp hoặc ngắn",
     "hint": "Trái nghĩa với \"tall\".",
     "explanation": "\"Short\" nghĩa là thấp (về người) hoặc ngắn (về tóc, độ dài). Nó trái nghĩa với \"tall\" và \"long\"."
@@ -725,12 +725,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What does she look like? – She is _____.",
     "options": [
+      "a student",
       "tall and slim",
-      "nine years old",
       "from Ha Noi",
-      "a student"
+      "nine years old"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tall and slim",
     "hint": "\"look like\" hỏi về ngoại hình.",
     "explanation": "\"What does she look like?\" hỏi ngoại hình, nên trả lời bằng tính từ chỉ ngoại hình như \"tall and slim\" (cao và mảnh mai)."
@@ -746,12 +746,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "My friend has _____ hair. (tóc dài)",
     "options": [
-      "long",
       "big",
       "old",
-      "new"
+      "new",
+      "long"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "long",
     "hint": "Tóc dài dịch là gì?",
     "explanation": "Tóc dài là \"long hair\". \"Long\" nghĩa là dài, đi kèm với danh từ \"hair\"."
@@ -767,12 +767,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "friendly",
-      "tall",
+      "slim",
       "short",
-      "slim"
+      "friendly",
+      "tall"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "friendly",
     "hint": "Ba từ kia nói về hình dáng bên ngoài.",
     "explanation": "\"Tall\", \"short\", \"slim\" miêu tả ngoại hình; còn \"friendly\" (thân thiện) miêu tả tính cách."
@@ -788,12 +788,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "He _____ short black hair.",
     "options": [
-      "has",
       "have",
       "is",
-      "are"
+      "are",
+      "has"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "has",
     "hint": "\"He\" đi với dạng nào của \"have\"?",
     "explanation": "Chủ ngữ \"He\" ở thì hiện tại đơn dùng \"has\". Ta nói \"He has short black hair\"."
@@ -809,12 +809,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"My sister is very kind.\" Từ \"kind\" nói về:",
     "options": [
-      "Tính cách",
-      "Chiều cao",
       "Màu tóc",
-      "Tuổi tác"
+      "Tuổi tác",
+      "Tính cách",
+      "Chiều cao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tính cách",
     "hint": "\"Kind\" nghĩa là tốt bụng.",
     "explanation": "\"Kind\" nghĩa là tốt bụng, tử tế – đây là từ miêu tả tính cách, không phải ngoại hình."
@@ -830,12 +830,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu hỏi phù hợp: \"_____ is your friend?\" – \"She is Mai.\"",
     "options": [
-      "Who",
-      "What",
       "Where",
+      "What",
+      "Who",
       "How"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Who",
     "hint": "Hỏi về người dùng từ nào?",
     "explanation": "Hỏi về người ta dùng \"Who\". \"Who is your friend?\" nghĩa là \"Bạn của bạn là ai?\"."
@@ -851,12 +851,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Nam is my best friend. He is tall and thin. He has short hair. He is very funny.\" Nam KHÔNG có đặc điểm nào?",
     "options": [
-      "Long hair",
       "Short hair",
       "Tall",
+      "Long hair",
       "Funny"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Long hair",
     "hint": "Bài nói tóc Nam thế nào?",
     "explanation": "Bài viết \"He has short hair\" (tóc ngắn), nên \"long hair\" (tóc dài) không đúng với Nam."
@@ -872,12 +872,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Sắp xếp: tall / My / is / brother / and / strong / .",
     "options": [
-      "My brother is tall and strong.",
       "My brother tall and strong is.",
+      "Is my brother tall and strong.",
       "Tall and strong my brother is.",
-      "Is my brother tall and strong."
+      "My brother is tall and strong."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "My brother is tall and strong.",
     "hint": "Chủ ngữ đứng trước, rồi đến \"is\".",
     "explanation": "Trật tự câu kể: Chủ ngữ + động từ to be + tính từ. Vậy đúng là \"My brother is tall and strong.\""
@@ -893,12 +893,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What time is it?",
     "options": [
-      "It’s seven o’clock.",
-      "It’s Monday.",
+      "It’s a clock.",
       "It’s sunny.",
-      "It’s a clock."
+      "It’s seven o’clock.",
+      "It’s Monday."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "It’s seven o’clock.",
     "hint": "\"What time\" hỏi mấy giờ.",
     "explanation": "\"What time is it?\" nghĩa là \"Bây giờ là mấy giờ?\". Trả lời: \"It’s + giờ + o’clock\" nếu là giờ đúng."
@@ -914,12 +914,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "8:00 đọc là:",
     "options": [
+      "eight fifteen",
       "eight o’clock",
-      "eight thirty",
       "half past eight",
-      "eight fifteen"
+      "eight thirty"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "eight o’clock",
     "hint": "Phút bằng 00 gọi là giờ đúng.",
     "explanation": "Giờ đúng (phút bằng 00) đọc là \"số giờ + o’clock\". Vậy 8:00 là \"eight o’clock\"."
@@ -936,9 +936,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "6:30 đọc là:",
     "options": [
       "half past six",
-      "half past seven",
       "six o’clock",
-      "a quarter past six"
+      "a quarter past six",
+      "half past seven"
     ],
     "correctIndex": 0,
     "correctAnswer": "half past six",
@@ -958,8 +958,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "15 phút",
       "30 phút",
-      "45 phút",
-      "20 phút"
+      "20 phút",
+      "45 phút"
     ],
     "correctIndex": 0,
     "correctAnswer": "15 phút",
@@ -977,12 +977,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "9:15 đọc là:",
     "options": [
+      "half past nine",
       "a quarter past nine",
       "a quarter to nine",
-      "half past nine",
       "nine forty-five"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "a quarter past nine",
     "hint": "\"Past\" nghĩa là hơn.",
     "explanation": "9:15 là 9 giờ hơn 15 phút, đọc là \"a quarter past nine\". \"Past\" nghĩa là hơn (đã qua)."
@@ -998,12 +998,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "7:45 đọc là:",
     "options": [
-      "a quarter to eight",
-      "a quarter past seven",
       "half past seven",
-      "a quarter to seven"
+      "a quarter past seven",
+      "a quarter to seven",
+      "a quarter to eight"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "a quarter to eight",
     "hint": "Còn 15 phút nữa là mấy giờ?",
     "explanation": "7:45 còn 15 phút nữa tới 8 giờ, nên đọc là \"a quarter to eight\". \"To\" nghĩa là kém, còn thiếu."
@@ -1020,9 +1020,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "I get up _____ six o’clock.",
     "options": [
       "at",
-      "in",
       "on",
-      "to"
+      "to",
+      "in"
     ],
     "correctIndex": 0,
     "correctAnswer": "at",
@@ -1040,12 +1040,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"It’s half past ten.\" nghĩa là mấy giờ?",
     "options": [
+      "9:30",
       "10:30",
       "10:15",
-      "11:30",
-      "9:30"
+      "11:30"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "10:30",
     "hint": "\"Half past ten\" = 10 giờ rưỡi.",
     "explanation": "\"Half past ten\" nghĩa là 10 giờ 30 phút, tức 10:30."
@@ -1061,12 +1061,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Bây giờ là 5:50. Cách đọc nào ĐÚNG?",
     "options": [
-      "ten to six",
       "ten past six",
-      "ten to five",
-      "ten past five"
+      "ten past five",
+      "ten to six",
+      "ten to five"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ten to six",
     "hint": "Còn bao nhiêu phút nữa tới 6 giờ?",
     "explanation": "5:50 còn 10 phút nữa tới 6 giờ, nên đọc là \"ten to six\". Khi phút lớn hơn 30 ta dùng \"to\" và lấy giờ kế tiếp."
@@ -1082,12 +1082,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Nam bắt đầu học lúc \"a quarter past seven\" và học 45 phút. Nam học xong lúc mấy giờ?",
     "options": [
+      "8:15",
       "8:00",
       "7:45",
-      "8:15",
       "7:30"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "8:00",
     "hint": "Đổi \"a quarter past seven\" ra số rồi cộng 45 phút.",
     "explanation": "\"A quarter past seven\" là 7:15. Cộng thêm 45 phút: 7 giờ 15 phút + 45 phút = 8 giờ 00. Vậy Nam học xong lúc 8:00."
@@ -1103,12 +1103,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Get up\" nghĩa là gì?",
     "options": [
-      "Thức dậy",
       "Đi ngủ",
+      "Thức dậy",
       "Ăn sáng",
       "Đánh răng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thức dậy",
     "hint": "Việc đầu tiên làm buổi sáng.",
     "explanation": "\"Get up\" nghĩa là thức dậy, ngủ dậy – việc đầu tiên trong ngày."
@@ -1124,12 +1124,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Have breakfast\" nghĩa là gì?",
     "options": [
-      "Ăn sáng",
-      "Ăn trưa",
+      "Nấu ăn",
       "Ăn tối",
-      "Nấu ăn"
+      "Ăn sáng",
+      "Ăn trưa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ăn sáng",
     "hint": "\"Breakfast\" là bữa nào?",
     "explanation": "\"Breakfast\" là bữa sáng, nên \"have breakfast\" nghĩa là ăn sáng."
@@ -1145,12 +1145,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What do you do in the morning? – I _____ to school.",
     "options": [
-      "go",
-      "goes",
       "going",
-      "went"
+      "goes",
+      "went",
+      "go"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "go",
     "hint": "\"I\" đi với động từ nguyên thể.",
     "explanation": "Chủ ngữ \"I\" ở thì hiện tại đơn dùng động từ nguyên thể: \"I go to school\"."
@@ -1168,8 +1168,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "Đánh răng",
       "Rửa mặt",
-      "Chải tóc",
-      "Tắm"
+      "Tắm",
+      "Chải tóc"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đánh răng",
@@ -1187,12 +1187,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She _____ up at six every morning.",
     "options": [
-      "gets",
       "get",
       "getting",
-      "got"
+      "got",
+      "gets"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "gets",
     "hint": "\"She\" đi với động từ có đuôi gì?",
     "explanation": "Chủ ngữ \"She\" ở thì hiện tại đơn thì động từ thêm \"-s\": \"She gets up at six\"."
@@ -1208,12 +1208,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Sắp xếp theo thứ tự trong ngày: (1) go to bed (2) get up (3) have lunch",
     "options": [
-      "2 – 3 – 1",
       "1 – 2 – 3",
-      "3 – 2 – 1",
-      "2 – 1 – 3"
+      "2 – 1 – 3",
+      "2 – 3 – 1",
+      "3 – 2 – 1"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "2 – 3 – 1",
     "hint": "Bắt đầu ngày bằng việc gì?",
     "explanation": "Trong ngày ta thức dậy (get up) trước, sau đó ăn trưa (have lunch), cuối cùng đi ngủ (go to bed). Vậy thứ tự là 2 – 3 – 1."
@@ -1230,9 +1230,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What time do you go to bed? – _____",
     "options": [
       "At nine thirty.",
-      "On Monday.",
       "In the park.",
-      "By bus."
+      "By bus.",
+      "On Monday."
     ],
     "correctIndex": 0,
     "correctAnswer": "At nine thirty.",
@@ -1250,12 +1250,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "school",
       "get up",
+      "school",
       "have dinner",
       "go to bed"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "school",
     "hint": "Ba cụm kia là hành động.",
     "explanation": "\"Get up\", \"have dinner\", \"go to bed\" là các hoạt động hằng ngày (cụm động từ); còn \"school\" là danh từ chỉ nơi chốn."
@@ -1271,12 +1271,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "My father watches TV in the evening.",
       "My father watch TV in the evening.",
       "My father watching TV in the evening.",
+      "My father watches TV in the evening.",
       "My father is watch TV in the evening."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "My father watches TV in the evening.",
     "hint": "Chủ ngữ số ít ngôi thứ ba cần đuôi -es.",
     "explanation": "Chủ ngữ \"My father\" là ngôi thứ ba số ít nên động từ \"watch\" phải thêm \"-es\" thành \"watches\"."
@@ -1292,12 +1292,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Linh gets up at 6:00. She has breakfast at 6:30 and goes to school at 7:00.\" Linh ăn sáng trước khi đi học bao lâu?",
     "options": [
-      "30 phút",
       "1 giờ",
-      "15 phút",
-      "45 phút"
+      "45 phút",
+      "30 phút",
+      "15 phút"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "30 phút",
     "hint": "Lấy giờ đi học trừ giờ ăn sáng.",
     "explanation": "Linh ăn sáng lúc 6:30 và đi học lúc 7:00. Khoảng cách là 7:00 − 6:30 = 30 phút."
@@ -1314,8 +1314,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Ngày đầu tiên của tuần học trong tiếng Anh là:",
     "options": [
       "Monday",
-      "Sunday",
       "Saturday",
+      "Sunday",
       "Friday"
     ],
     "correctIndex": 0,
@@ -1334,12 +1334,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Sunday\" nghĩa là:",
     "options": [
-      "Chủ nhật",
-      "Thứ Bảy",
       "Thứ Hai",
+      "Thứ Bảy",
+      "Chủ nhật",
       "Thứ Sáu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chủ nhật",
     "hint": "Ngày nghỉ cuối tuần.",
     "explanation": "\"Sunday\" nghĩa là Chủ nhật, ngày cuối cùng của tuần."
@@ -1356,9 +1356,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What day is it today? – _____",
     "options": [
       "It’s Tuesday.",
+      "It’s my book.",
       "It’s seven o’clock.",
-      "It’s sunny.",
-      "It’s my book."
+      "It’s sunny."
     ],
     "correctIndex": 0,
     "correctAnswer": "It’s Tuesday.",
@@ -1397,12 +1397,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I go to school _____ Monday.",
     "options": [
-      "on",
-      "at",
+      "to",
       "in",
-      "to"
+      "at",
+      "on"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "on",
     "hint": "Giới từ đi với THỨ.",
     "explanation": "Với các thứ trong tuần ta dùng giới từ \"on\": \"on Monday\". \"At\" đi với giờ, \"in\" đi với tháng/năm."
@@ -1439,12 +1439,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Weekend\" gồm những ngày nào?",
     "options": [
-      "Saturday and Sunday",
       "Monday and Tuesday",
       "Friday and Monday",
-      "Sunday and Monday"
+      "Sunday and Monday",
+      "Saturday and Sunday"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Saturday and Sunday",
     "hint": "Cuối tuần là hai ngày nghỉ.",
     "explanation": "\"Weekend\" nghĩa là cuối tuần, gồm thứ Bảy (Saturday) và Chủ nhật (Sunday)."
@@ -1460,12 +1460,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What do you do on Saturday? – I _____ my grandparents.",
     "options": [
-      "visit",
-      "visits",
       "visiting",
+      "visits",
+      "visit",
       "to visit"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "visit",
     "hint": "\"I\" dùng động từ nguyên thể.",
     "explanation": "Chủ ngữ \"I\" ở hiện tại đơn dùng động từ nguyên thể: \"I visit my grandparents\"."
@@ -1481,12 +1481,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Hôm nay là Thursday. Ngày mai (tomorrow) là:",
     "options": [
-      "Friday",
-      "Wednesday",
       "Saturday",
+      "Wednesday",
+      "Friday",
       "Monday"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Friday",
     "hint": "Sau thứ Năm là thứ mấy?",
     "explanation": "Thursday là thứ Năm; ngày kế tiếp là thứ Sáu, tiếng Anh là \"Friday\"."
@@ -1502,12 +1502,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Mai has English on Monday and Wednesday. She has Music on Friday.\" Mai học tiếng Anh mấy buổi một tuần?",
     "options": [
-      "Hai buổi",
-      "Một buổi",
+      "Bốn buổi",
       "Ba buổi",
-      "Bốn buổi"
+      "Một buổi",
+      "Hai buổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hai buổi",
     "hint": "Đếm số ngày có môn English.",
     "explanation": "Bài nói Mai học tiếng Anh vào Monday và Wednesday, tức 2 ngày, vậy là hai buổi một tuần."
@@ -1523,12 +1523,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Số thứ tự của \"one\" là:",
     "options": [
-      "first",
       "onest",
       "oneth",
-      "firstth"
+      "firstth",
+      "first"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "first",
     "hint": "Một, hai, ba là ba số bất quy tắc.",
     "explanation": "Số thứ tự của \"one\" là \"first\" (thứ nhất). Đây là một trong ba số bất quy tắc: first, second, third."
@@ -1544,12 +1544,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Third\" nghĩa là:",
     "options": [
+      "Thứ nhất",
       "Thứ ba",
-      "Thứ hai",
       "Thứ tư",
-      "Thứ nhất"
+      "Thứ hai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thứ ba",
     "hint": "Bắt nguồn từ \"three\".",
     "explanation": "\"Third\" nghĩa là thứ ba, là số thứ tự của \"three\"."
@@ -1565,12 +1565,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Tháng đầu tiên trong năm là:",
     "options": [
-      "January",
       "June",
+      "March",
       "July",
-      "March"
+      "January"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "January",
     "hint": "Tháng Một tiếng Anh là gì?",
     "explanation": "\"January\" là tháng Một – tháng đầu tiên của năm."
@@ -1587,9 +1587,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"December\" là tháng thứ mấy?",
     "options": [
       "Thứ mười hai",
+      "Thứ chín",
       "Thứ mười",
-      "Thứ mười một",
-      "Thứ chín"
+      "Thứ mười một"
     ],
     "correctIndex": 0,
     "correctAnswer": "Thứ mười hai",
@@ -1607,12 +1607,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Số thứ tự của \"five\" là:",
     "options": [
-      "fifth",
+      "fifeth",
       "fiveth",
       "fivth",
-      "fifeth"
+      "fifth"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "fifth",
     "hint": "Bỏ \"ve\" thêm \"fth\".",
     "explanation": "Số thứ tự của \"five\" là \"fifth\" – đổi \"ve\" thành \"f\" rồi thêm \"th\"."
@@ -1628,12 +1628,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "My birthday is _____ May.",
     "options": [
-      "in",
       "on",
-      "at",
-      "to"
+      "in",
+      "to",
+      "at"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "in",
     "hint": "Giới từ đi với THÁNG.",
     "explanation": "Với tháng ta dùng giới từ \"in\": \"in May\". Nếu có ngày cụ thể mới dùng \"on\"."
@@ -1650,9 +1650,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What is the date today? – It’s the _____ of March.",
     "options": [
       "twelfth",
-      "twelve",
       "twelveth",
-      "twelvth"
+      "twelvth",
+      "twelve"
     ],
     "correctIndex": 0,
     "correctAnswer": "twelfth",
@@ -1670,12 +1670,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"October\" là tháng mấy?",
     "options": [
-      "Tháng Mười",
       "Tháng Tám",
       "Tháng Chín",
+      "Tháng Mười",
       "Tháng Mười một"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tháng Mười",
     "hint": "Đếm từ January.",
     "explanation": "\"October\" là tháng Mười. Thứ tự: January, February, March, April, May, June, July, August, September, October."
@@ -1691,12 +1691,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Nam sinh ngày 21 tháng 4. Cách viết ĐÚNG là:",
     "options": [
+      "the twenty-firstth of April",
       "the twenty-first of April",
       "the twenty-one of April",
-      "the twentieth-first of April",
-      "the twenty-firstth of April"
+      "the twentieth-first of April"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "the twenty-first of April",
     "hint": "Chỉ số cuối cùng đổi sang số thứ tự.",
     "explanation": "Với số ghép, chỉ số cuối chuyển sang dạng thứ tự: twenty + first = \"the twenty-first of April\"."
@@ -1712,12 +1712,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Hôm nay là ngày 30 tháng 4. Hai ngày nữa là ngày mấy?",
     "options": [
-      "The second of May",
       "The first of May",
-      "The thirty-second of April",
-      "The third of May"
+      "The third of May",
+      "The second of May",
+      "The thirty-second of April"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The second of May",
     "hint": "Tháng Tư có bao nhiêu ngày?",
     "explanation": "Tháng Tư có 30 ngày. Sau ngày 30/4 một ngày là 1/5, hai ngày là 2/5 – tiếng Anh là \"the second of May\"."
@@ -1733,12 +1733,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "When is your birthday? – _____",
     "options": [
-      "It’s on the fifth of June.",
-      "It’s in the park.",
+      "Yes, it is.",
       "It’s a cake.",
-      "Yes, it is."
+      "It’s in the park.",
+      "It’s on the fifth of June."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "It’s on the fifth of June.",
     "hint": "\"When\" hỏi thời gian.",
     "explanation": "\"When is your birthday?\" hỏi sinh nhật bạn vào khi nào, nên trả lời bằng ngày tháng."
@@ -1754,12 +1754,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Birthday party\" nghĩa là:",
     "options": [
-      "Tiệc sinh nhật",
+      "Thiệp sinh nhật",
       "Bánh sinh nhật",
       "Quà sinh nhật",
-      "Thiệp sinh nhật"
+      "Tiệc sinh nhật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tiệc sinh nhật",
     "hint": "\"Party\" là bữa tiệc.",
     "explanation": "\"Birthday party\" nghĩa là tiệc sinh nhật. \"Cake\" là bánh, \"present\" là quà."
@@ -1775,12 +1775,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chúc mừng sinh nhật nói thế nào?",
     "options": [
-      "Happy birthday!",
       "Happy New Year!",
-      "Good luck!",
-      "See you later!"
+      "Happy birthday!",
+      "See you later!",
+      "Good luck!"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Happy birthday!",
     "hint": "Câu chúc quen thuộc nhất.",
     "explanation": "\"Happy birthday!\" nghĩa là \"Chúc mừng sinh nhật!\"."
@@ -1797,9 +1797,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Present\" trong ngày sinh nhật nghĩa là:",
     "options": [
       "Món quà",
-      "Cái bánh",
+      "Bữa tiệc",
       "Cây nến",
-      "Bữa tiệc"
+      "Cái bánh"
     ],
     "correctIndex": 0,
     "correctAnswer": "Món quà",
@@ -1817,12 +1817,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Would you like to come to my party? – _____",
     "options": [
-      "Yes, I’d love to.",
       "Yes, I do.",
-      "No, I don’t like.",
-      "Yes, I am."
+      "Yes, I am.",
+      "Yes, I’d love to.",
+      "No, I don’t like."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Yes, I’d love to.",
     "hint": "Đáp lại lời mời lịch sự.",
     "explanation": "Với lời mời \"Would you like to...?\", ta nhận lời lịch sự bằng \"Yes, I’d love to.\" (Vâng, tôi rất thích)."
@@ -1860,9 +1860,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "How old are you on your birthday? – I’m _____.",
     "options": [
       "ten",
+      "tenth",
       "the tenth",
-      "ten years",
-      "tenth"
+      "ten years"
     ],
     "correctIndex": 0,
     "correctAnswer": "ten",
@@ -1880,12 +1880,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "birthday",
+      "present",
       "cake",
       "candle",
-      "present"
+      "birthday"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "birthday",
     "hint": "Ba từ kia là ĐỒ VẬT.",
     "explanation": "\"Cake\" (bánh), \"candle\" (nến), \"present\" (quà) đều là đồ vật; còn \"birthday\" là ngày, một dịp lễ."
@@ -1922,12 +1922,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"My birthday is on the ninth of October. I have a party at home. My friends give me many presents.\" Tiệc sinh nhật tổ chức ở đâu?",
     "options": [
+      "Ở công viên",
       "Ở nhà",
       "Ở trường",
-      "Ở công viên",
       "Ở nhà hàng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Ở nhà",
     "hint": "\"At home\" nghĩa là gì?",
     "explanation": "Bài viết \"I have a party at home\", nghĩa là tiệc được tổ chức ở nhà."
@@ -1943,12 +1943,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Where are you from? – _____",
     "options": [
-      "I’m from Viet Nam.",
-      "I’m ten.",
       "I’m fine.",
-      "It’s Monday."
+      "It’s Monday.",
+      "I’m ten.",
+      "I’m from Viet Nam."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "I’m from Viet Nam.",
     "hint": "Hỏi nơi đến từ đâu.",
     "explanation": "\"Where are you from?\" hỏi bạn đến từ đâu, trả lời \"I’m from + tên nước\"."
@@ -1964,12 +1964,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "9:00 đọc là:",
     "options": [
-      "nine o’clock",
-      "half past nine",
       "a quarter past nine",
+      "half past nine",
+      "nine o’clock",
       "nine thirty"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nine o’clock",
     "hint": "Giờ đúng.",
     "explanation": "Phút bằng 00 nên đọc là \"nine o’clock\"."
@@ -1986,9 +1986,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Friday\" là thứ mấy?",
     "options": [
       "Thứ Sáu",
+      "Thứ Tư",
       "Thứ Năm",
-      "Thứ Bảy",
-      "Thứ Tư"
+      "Thứ Bảy"
     ],
     "correctIndex": 0,
     "correctAnswer": "Thứ Sáu",
@@ -2006,12 +2006,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She is from Japan. She is _____.",
     "options": [
+      "Japaner",
       "Japanese",
       "Japan",
-      "Japanish",
-      "Japaner"
+      "Japanish"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Japanese",
     "hint": "Quốc tịch của Japan.",
     "explanation": "Quốc tịch của nước Japan là \"Japanese\"."
@@ -2027,12 +2027,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I get up _____ 6:00 _____ Monday.",
     "options": [
-      "at – on",
-      "on – at",
+      "at – in",
       "in – on",
-      "at – in"
+      "on – at",
+      "at – on"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "at – on",
     "hint": "Giờ dùng \"at\", thứ dùng \"on\".",
     "explanation": "Với giờ cụ thể ta dùng \"at\" (at 6:00); với thứ trong tuần ta dùng \"on\" (on Monday)."
@@ -2048,12 +2048,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "My brother _____ tall and strong.",
     "options": [
-      "is",
-      "are",
       "am",
+      "are",
+      "is",
       "be"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "is",
     "hint": "\"My brother\" là số ít.",
     "explanation": "Chủ ngữ \"My brother\" là ngôi thứ ba số ít nên dùng \"is\"."
@@ -2069,12 +2069,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "7:30 đọc là:",
     "options": [
+      "a quarter to seven",
       "half past seven",
       "half past eight",
-      "a quarter to seven",
       "seven fifteen"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "half past seven",
     "hint": "30 phút gọi là \"half\".",
     "explanation": "7:30 là 7 giờ rưỡi, đọc là \"half past seven\"."
@@ -2090,12 +2090,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "January",
       "Monday",
       "Tuesday",
+      "January",
       "Sunday"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "January",
     "hint": "Ba từ kia là THỨ.",
     "explanation": "\"Monday\", \"Tuesday\", \"Sunday\" là các ngày trong tuần; còn \"January\" là tên tháng."
@@ -2111,12 +2111,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG hoàn toàn:",
     "options": [
-      "She has long black hair and she is very kind.",
-      "She have long black hair and she is very kind.",
+      "She having long black hair and she is very kind.",
       "She has long black hair and she are very kind.",
-      "She having long black hair and she is very kind."
+      "She has long black hair and she is very kind.",
+      "She have long black hair and she is very kind."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She has long black hair and she is very kind.",
     "hint": "Kiểm tra \"has/have\" và \"is/are\".",
     "explanation": "Chủ ngữ \"She\" đi với \"has\" (không phải \"have\") và \"is\" (không phải \"are\"). Vậy câu đầu tiên đúng."
@@ -2132,12 +2132,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"I’m Minh. I’m from Hue. My birthday is on the third of May. I get up at 5:30.\" Sinh nhật Minh vào tháng nào?",
     "options": [
-      "Tháng Năm",
       "Tháng Ba",
+      "Tháng Năm",
       "Tháng Tư",
       "Tháng Sáu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tháng Năm",
     "hint": "\"May\" là tháng nào?",
     "explanation": "Bài viết \"on the third of May\", nghĩa là ngày 3 tháng Năm. \"May\" là tháng Năm."
@@ -2153,12 +2153,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Hobby\" nghĩa là gì?",
     "options": [
-      "Sở thích",
       "Nghề nghiệp",
-      "Môn học",
-      "Bữa ăn"
+      "Sở thích",
+      "Bữa ăn",
+      "Môn học"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sở thích",
     "hint": "Việc em thích làm lúc rảnh.",
     "explanation": "\"Hobby\" nghĩa là sở thích – việc ta thích làm trong thời gian rảnh."
@@ -2174,12 +2174,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What is your hobby? – I like _____ books.",
     "options": [
-      "reading",
       "read",
+      "reading",
       "reads",
       "to reading"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "reading",
     "hint": "Sau \"like\" dùng V-ing.",
     "explanation": "Sau động từ \"like\" ta thường dùng danh động từ V-ing: \"I like reading books\"."
@@ -2195,12 +2195,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Swimming\" nghĩa là gì?",
     "options": [
-      "Bơi lội",
-      "Chạy bộ",
       "Vẽ tranh",
-      "Hát"
+      "Bơi lội",
+      "Hát",
+      "Chạy bộ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bơi lội",
     "hint": "Môn thể thao dưới nước.",
     "explanation": "\"Swimming\" nghĩa là bơi lội. \"Running\" là chạy, \"drawing\" là vẽ."
@@ -2237,12 +2237,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She likes _____ football with her friends.",
     "options": [
-      "playing",
-      "play",
+      "to playing",
       "plays",
-      "to playing"
+      "playing",
+      "play"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "playing",
     "hint": "Sau \"likes\" dùng V-ing.",
     "explanation": "Sau \"like/likes\" ta dùng V-ing, nên đúng là \"She likes playing football\"."
@@ -2258,12 +2258,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Do you like singing? – _____",
     "options": [
-      "Yes, I do.",
       "Yes, I am.",
       "Yes, I like.",
-      "Yes, I does."
+      "Yes, I does.",
+      "Yes, I do."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Yes, I do.",
     "hint": "Câu hỏi bắt đầu bằng \"Do\" trả lời thế nào?",
     "explanation": "Câu hỏi \"Do you...?\" được trả lời ngắn bằng \"Yes, I do\" hoặc \"No, I don’t\"."
@@ -2280,9 +2280,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn từ khác loại:",
     "options": [
       "teacher",
-      "cooking",
       "dancing",
-      "riding"
+      "riding",
+      "cooking"
     ],
     "correctIndex": 0,
     "correctAnswer": "teacher",
@@ -2300,12 +2300,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "My brother doesn’t like _____ TV.",
     "options": [
-      "watching",
+      "to watching",
       "watch",
-      "watches",
-      "to watching"
+      "watching",
+      "watches"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "watching",
     "hint": "Sau \"like\" luôn dùng V-ing.",
     "explanation": "Dù ở dạng phủ định, sau \"like\" vẫn dùng V-ing: \"doesn’t like watching TV\"."
@@ -2321,12 +2321,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "Nam likes riding a bike, but he doesn’t like swimming.",
       "Nam like riding a bike, but he doesn’t likes swimming.",
       "Nam likes ride a bike, but he doesn’t like swim.",
-      "Nam likes riding a bike, but he don’t like swimming."
+      "Nam likes riding a bike, but he don’t like swimming.",
+      "Nam likes riding a bike, but he doesn’t like swimming."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nam likes riding a bike, but he doesn’t like swimming.",
     "hint": "Kiểm tra \"likes\", \"doesn’t like\" và V-ing.",
     "explanation": "Chủ ngữ \"Nam\" số ít nên dùng \"likes\" và \"doesn’t like\"; sau \"like\" dùng V-ing. Câu đầu tiên đúng cả ba điểm."
@@ -2363,12 +2363,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Elephant\" là con gì?",
     "options": [
+      "Con khỉ",
       "Con voi",
       "Con hổ",
-      "Con khỉ",
       "Con gấu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Con voi",
     "hint": "Con vật to nhất trên cạn.",
     "explanation": "\"Elephant\" nghĩa là con voi."
@@ -2405,12 +2405,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Zoo\" nghĩa là:",
     "options": [
-      "Sở thú",
-      "Trường học",
+      "Bệnh viện",
       "Công viên",
-      "Bệnh viện"
+      "Trường học",
+      "Sở thú"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Sở thú",
     "hint": "Nơi nuôi nhiều con vật.",
     "explanation": "\"Zoo\" nghĩa là sở thú – nơi nuôi và trưng bày các loài động vật."
@@ -2426,12 +2426,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Con hươu cao cổ trong tiếng Anh là:",
     "options": [
-      "giraffe",
       "tiger",
-      "monkey",
-      "bear"
+      "bear",
+      "giraffe",
+      "monkey"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giraffe",
     "hint": "Con vật có cổ rất dài.",
     "explanation": "\"Giraffe\" nghĩa là hươu cao cổ."
@@ -2447,12 +2447,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The tiger _____ very fast.",
     "options": [
-      "runs",
+      "to run",
       "run",
       "running",
-      "to run"
+      "runs"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "runs",
     "hint": "\"The tiger\" là số ít.",
     "explanation": "Chủ ngữ \"The tiger\" là ngôi thứ ba số ít nên động từ thêm \"-s\": \"runs\"."
@@ -2468,12 +2468,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What do you want to see at the zoo? – I want to see _____.",
     "options": [
-      "the elephants",
-      "elephant",
       "an elephants",
+      "elephant",
+      "the elephants",
       "the elephant’s"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "the elephants",
     "hint": "Số nhiều có \"the\" và đuôi -s.",
     "explanation": "Khi nói về nhóm con vật cụ thể trong sở thú, ta dùng \"the elephants\" (những con voi)."
@@ -2489,12 +2489,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
+      "monkey",
       "zoo",
       "lion",
-      "bear",
-      "monkey"
+      "bear"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "zoo",
     "hint": "Ba từ kia là con vật.",
     "explanation": "\"Lion\", \"bear\", \"monkey\" là các con vật; còn \"zoo\" là nơi chốn."
@@ -2510,12 +2510,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Elephants are very _____. (to lớn)",
     "options": [
-      "big",
-      "small",
       "short",
-      "thin"
+      "thin",
+      "big",
+      "small"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "big",
     "hint": "To lớn dịch là gì?",
     "explanation": "\"Big\" nghĩa là to lớn. Voi là loài vật to lớn nên ta nói \"Elephants are very big\"."
@@ -2531,12 +2531,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "Monkeys can climb trees, and they eat bananas.",
-      "Monkeys can climbs trees, and they eats bananas.",
       "Monkey can climb trees, and it eat bananas.",
-      "Monkeys can to climb trees, and they eat bananas."
+      "Monkeys can to climb trees, and they eat bananas.",
+      "Monkeys can climbs trees, and they eats bananas.",
+      "Monkeys can climb trees, and they eat bananas."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Monkeys can climb trees, and they eat bananas.",
     "hint": "Sau \"can\" dùng nguyên thể; \"they\" không thêm -s.",
     "explanation": "Sau \"can\" động từ giữ nguyên thể (climb) và chủ ngữ số nhiều \"they\" thì động từ không thêm \"-s\" (eat)."
@@ -2552,12 +2552,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"At the zoo, I see two tigers, five monkeys and one elephant.\" Có tất cả bao nhiêu con vật?",
     "options": [
-      "Tám con",
       "Bảy con",
       "Sáu con",
+      "Tám con",
       "Chín con"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tám con",
     "hint": "Cộng 2 + 5 + 1.",
     "explanation": "Tổng số con vật = 2 (tigers) + 5 (monkeys) + 1 (elephant) = 8 con."
@@ -2574,9 +2574,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What are they doing? – They _____ playing football.",
     "options": [
       "are",
+      "do",
       "is",
-      "am",
-      "do"
+      "am"
     ],
     "correctIndex": 0,
     "correctAnswer": "are",
@@ -2594,12 +2594,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "He _____ reading a book now.",
     "options": [
-      "is",
-      "are",
+      "do",
       "am",
-      "do"
+      "is",
+      "are"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "is",
     "hint": "\"He\" đi với dạng nào?",
     "explanation": "Chủ ngữ \"He\" số ít dùng \"is\": \"He is reading a book now\"."
@@ -2615,12 +2615,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I _____ watching TV.",
     "options": [
+      "be",
       "am",
-      "is",
       "are",
-      "be"
+      "is"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "am",
     "hint": "\"I\" luôn đi với động từ nào?",
     "explanation": "Chủ ngữ \"I\" luôn đi với \"am\": \"I am watching TV\"."
@@ -2636,12 +2636,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Từ \"now\" cho biết câu ở thì nào?",
     "options": [
-      "Hiện tại tiếp diễn",
       "Quá khứ đơn",
-      "Tương lai",
-      "Hiện tại đơn"
+      "Hiện tại tiếp diễn",
+      "Hiện tại đơn",
+      "Tương lai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hiện tại tiếp diễn",
     "hint": "\"Now\" nghĩa là bây giờ.",
     "explanation": "\"Now\" (bây giờ) là dấu hiệu của thì hiện tại tiếp diễn – diễn tả việc đang xảy ra."
@@ -2657,12 +2657,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She is _____ in the garden.",
     "options": [
+      "runs",
       "running",
       "run",
-      "runs",
       "runing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "running",
     "hint": "Động từ tận cùng phụ âm sau nguyên âm ngắn thì gấp đôi.",
     "explanation": "Động từ \"run\" có nguyên âm ngắn trước phụ âm cuối nên phải gấp đôi \"n\" trước khi thêm \"-ing\": \"running\"."
@@ -2678,12 +2678,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "They are _____ a picture.",
     "options": [
-      "drawing",
       "draw",
+      "drawing",
       "draws",
       "drawwing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "drawing",
     "hint": "Chỉ cần thêm \"-ing\".",
     "explanation": "Động từ \"draw\" tận cùng bằng \"w\" nên chỉ thêm \"-ing\": \"drawing\"."
@@ -2699,12 +2699,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What is Nam doing? – _____",
     "options": [
-      "He is swimming.",
       "He swims every day.",
+      "He likes swimming.",
       "He can swim.",
-      "He likes swimming."
+      "He is swimming."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "He is swimming.",
     "hint": "Câu hỏi ở hiện tại tiếp diễn.",
     "explanation": "Câu hỏi \"What is Nam doing?\" hỏi Nam ĐANG làm gì, nên trả lời ở hiện tại tiếp diễn: \"He is swimming\"."
@@ -2721,8 +2721,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn dạng V-ing đúng của \"write\":",
     "options": [
       "writing",
-      "writeing",
       "writting",
+      "writeing",
       "writes"
     ],
     "correctIndex": 0,
@@ -2742,9 +2742,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn câu ĐÚNG:",
     "options": [
       "Look! The children are singing and dancing.",
+      "Look! The children singing and dancing.",
       "Look! The children is singing and dancing.",
-      "Look! The children are sing and dance.",
-      "Look! The children singing and dancing."
+      "Look! The children are sing and dance."
     ],
     "correctIndex": 0,
     "correctAnswer": "Look! The children are singing and dancing.",
@@ -2783,12 +2783,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Pencil\" nghĩa là gì?",
     "options": [
-      "Bút chì",
+      "Cục tẩy",
       "Bút mực",
-      "Thước kẻ",
-      "Cục tẩy"
+      "Bút chì",
+      "Thước kẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bút chì",
     "hint": "Bút viết được tẩy.",
     "explanation": "\"Pencil\" nghĩa là bút chì. \"Pen\" là bút mực, \"ruler\" là thước kẻ."
@@ -2804,12 +2804,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Ruler\" nghĩa là gì?",
     "options": [
+      "Bảng",
       "Thước kẻ",
-      "Cặp sách",
       "Vở",
-      "Bảng"
+      "Cặp sách"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thước kẻ",
     "hint": "Dụng cụ để đo và kẻ.",
     "explanation": "\"Ruler\" nghĩa là thước kẻ."
@@ -2825,12 +2825,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What is this? – _____ a book.",
     "options": [
+      "She’s",
       "It’s",
-      "They’re",
       "He’s",
-      "She’s"
+      "They’re"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "It’s",
     "hint": "Đồ vật số ít dùng đại từ nào?",
     "explanation": "Với đồ vật số ít ta dùng \"It’s\" (It is): \"It’s a book\"."
@@ -2846,12 +2846,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Eraser\" nghĩa là gì?",
     "options": [
-      "Cục tẩy",
-      "Bút chì",
       "Cặp sách",
-      "Ghế"
+      "Ghế",
+      "Bút chì",
+      "Cục tẩy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Cục tẩy",
     "hint": "Dùng để xoá chữ viết chì.",
     "explanation": "\"Eraser\" (hoặc \"rubber\") nghĩa là cục tẩy."
@@ -2868,9 +2868,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What are these? – _____ rulers.",
     "options": [
       "They’re",
+      "That’s",
       "It’s",
-      "He’s",
-      "That’s"
+      "He’s"
     ],
     "correctIndex": 0,
     "correctAnswer": "They’re",
@@ -2888,12 +2888,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "How many pencils do you have? – I have _____.",
     "options": [
-      "five",
-      "fives",
       "five pencil",
-      "the five"
+      "the five",
+      "five",
+      "fives"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "five",
     "hint": "\"How many\" hỏi số lượng.",
     "explanation": "\"How many...?\" hỏi số lượng, trả lời bằng số đếm: \"I have five\" hoặc \"five pencils\"."
@@ -2910,9 +2910,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "The book is _____ the desk. (trên bàn)",
     "options": [
       "on",
-      "in",
+      "behind",
       "under",
-      "behind"
+      "in"
     ],
     "correctIndex": 0,
     "correctAnswer": "on",
@@ -2930,12 +2930,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "desk",
       "pencil",
+      "ruler",
       "pen",
-      "ruler"
+      "desk"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "desk",
     "hint": "Ba từ kia bỏ vừa cặp sách.",
     "explanation": "\"Pencil\", \"pen\", \"ruler\" là đồ dùng học tập nhỏ trong cặp; còn \"desk\" (bàn học) là đồ nội thất trong lớp."
@@ -2951,12 +2951,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "There are three books and one pen on the table.",
       "There is three books and one pen on the table.",
+      "There is three book and one pen on the table.",
       "There are three book and one pens on the table.",
-      "There is three book and one pen on the table."
+      "There are three books and one pen on the table."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "There are three books and one pen on the table.",
     "hint": "Danh từ đầu tiên quyết định \"is\" hay \"are\".",
     "explanation": "Sau \"There\" ta chia theo danh từ đứng ngay sau: \"three books\" là số nhiều nên dùng \"There are\", và danh từ số nhiều phải có \"-s\"."
@@ -2972,12 +2972,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"In my school bag, I have two notebooks, three pencils and a ruler.\" Trong cặp có bao nhiêu ĐỒ VẬT?",
     "options": [
-      "Sáu",
-      "Năm",
       "Bốn",
-      "Bảy"
+      "Sáu",
+      "Bảy",
+      "Năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sáu",
     "hint": "Cộng 2 + 3 + 1.",
     "explanation": "Tổng số đồ vật = 2 (notebooks) + 3 (pencils) + 1 (ruler) = 6 đồ vật."
@@ -2993,12 +2993,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Maths\" là môn gì?",
     "options": [
-      "Toán",
-      "Tiếng Anh",
       "Âm nhạc",
-      "Mĩ thuật"
+      "Toán",
+      "Mĩ thuật",
+      "Tiếng Anh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Toán",
     "hint": "Môn học về số.",
     "explanation": "\"Maths\" (hoặc \"Math\") là môn Toán."
@@ -3015,8 +3015,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Music\" là môn gì?",
     "options": [
       "Âm nhạc",
-      "Thể dục",
       "Khoa học",
+      "Thể dục",
       "Lịch sử"
     ],
     "correctIndex": 0,
@@ -3035,12 +3035,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What subjects do you have today? – I have _____.",
     "options": [
-      "Maths and English",
       "Monday and Tuesday",
+      "nine and ten",
       "red and blue",
-      "nine and ten"
+      "Maths and English"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Maths and English",
     "hint": "\"Subjects\" là các môn học.",
     "explanation": "\"Subjects\" nghĩa là các môn học, nên trả lời bằng tên môn: \"Maths and English\"."
@@ -3056,12 +3056,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Art\" là môn gì?",
     "options": [
-      "Mĩ thuật",
-      "Toán",
+      "Tiếng Việt",
       "Tin học",
-      "Tiếng Việt"
+      "Toán",
+      "Mĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mĩ thuật",
     "hint": "Môn học vẽ.",
     "explanation": "\"Art\" là môn Mĩ thuật (vẽ)."
@@ -3077,12 +3077,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"PE\" là viết tắt của môn nào?",
     "options": [
-      "Physical Education – Thể dục",
+      "Print Edition – In ấn",
       "Personal English – Tiếng Anh",
-      "Public Exam – Kiểm tra",
-      "Print Edition – In ấn"
+      "Physical Education – Thể dục",
+      "Public Exam – Kiểm tra"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Physical Education – Thể dục",
     "hint": "Môn học vận động.",
     "explanation": "\"PE\" viết tắt của \"Physical Education\", nghĩa là môn Thể dục."
@@ -3098,12 +3098,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I have Maths _____ Monday and Thursday.",
     "options": [
-      "on",
+      "to",
       "in",
-      "at",
-      "to"
+      "on",
+      "at"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "on",
     "hint": "Giới từ đi với thứ.",
     "explanation": "Với các thứ trong tuần ta dùng \"on\": \"on Monday and Thursday\"."
@@ -3119,12 +3119,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What is your favourite subject? – _____",
     "options": [
+      "It’s nine.",
       "It’s English.",
       "It’s Monday.",
-      "It’s nine.",
       "It’s a book."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "It’s English.",
     "hint": "\"Favourite subject\" là môn học yêu thích.",
     "explanation": "Câu hỏi về môn học yêu thích nên trả lời bằng tên môn: \"It’s English\"."
@@ -3140,12 +3140,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "notebook",
       "Science",
       "History",
-      "Music"
+      "Music",
+      "notebook"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "notebook",
     "hint": "Ba từ kia là môn học.",
     "explanation": "\"Science\", \"History\", \"Music\" là tên các môn học; còn \"notebook\" là quyển vở – một đồ dùng học tập."
@@ -3161,12 +3161,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "My favourite subject is Science because it is interesting.",
+      "My favourite subject is Science because it are interesting.",
       "My favourite subject are Science because it is interesting.",
-      "My favourite subjects is Science because it is interesting.",
-      "My favourite subject is Science because it are interesting."
+      "My favourite subject is Science because it is interesting.",
+      "My favourite subjects is Science because it is interesting."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "My favourite subject is Science because it is interesting.",
     "hint": "Chủ ngữ số ít đi với \"is\".",
     "explanation": "\"My favourite subject\" là số ít nên dùng \"is\"; \"it\" cũng là số ít nên dùng \"is\". Câu đầu tiên đúng cả hai chỗ."
@@ -3183,9 +3183,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Đọc: \"On Monday, Mai has Maths, English and Music. On Tuesday, she has Science and Art.\" Mai học tất cả mấy môn trong hai ngày?",
     "options": [
       "Năm môn",
-      "Ba môn",
       "Bốn môn",
-      "Sáu môn"
+      "Sáu môn",
+      "Ba môn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Năm môn",
@@ -3204,9 +3204,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "I like _____ books.",
     "options": [
       "reading",
-      "read",
       "reads",
-      "to reading"
+      "to reading",
+      "read"
     ],
     "correctIndex": 0,
     "correctAnswer": "reading",
@@ -3224,12 +3224,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "They _____ playing in the yard.",
     "options": [
-      "are",
-      "is",
+      "do",
       "am",
-      "do"
+      "are",
+      "is"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "are",
     "hint": "\"They\" đi với \"are\".",
     "explanation": "Chủ ngữ \"They\" số nhiều dùng \"are\" trong thì hiện tại tiếp diễn."
@@ -3245,12 +3245,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Giraffe\" là con gì?",
     "options": [
-      "Hươu cao cổ",
       "Con voi",
+      "Con khỉ",
       "Con hổ",
-      "Con khỉ"
+      "Hươu cao cổ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hươu cao cổ",
     "hint": "Cổ rất dài.",
     "explanation": "\"Giraffe\" nghĩa là hươu cao cổ."
@@ -3266,12 +3266,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Maths\" là môn gì?",
     "options": [
-      "Toán",
-      "Nhạc",
       "Vẽ",
+      "Nhạc",
+      "Toán",
       "Thể dục"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Toán",
     "hint": "Môn học về số.",
     "explanation": "\"Maths\" là môn Toán."
@@ -3287,12 +3287,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She _____ swimming every Sunday.",
     "options": [
-      "goes",
-      "go",
+      "is go",
       "going",
-      "is go"
+      "goes",
+      "go"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "goes",
     "hint": "\"She\" ở hiện tại đơn thêm -es.",
     "explanation": "Chủ ngữ \"She\" ở thì hiện tại đơn thì \"go\" thành \"goes\"."
@@ -3308,12 +3308,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What are these? – _____ books.",
     "options": [
-      "They’re",
       "It’s",
       "He’s",
+      "They’re",
       "That’s"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "They’re",
     "hint": "\"These\" là số nhiều.",
     "explanation": "Câu hỏi về nhiều vật (\"these\") được trả lời bằng \"They’re\"."
@@ -3329,12 +3329,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The cat is _____ the chair. (dưới ghế)",
     "options": [
-      "under",
-      "on",
       "in",
-      "behind"
+      "behind",
+      "under",
+      "on"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "under",
     "hint": "Dưới gầm dịch là gì?",
     "explanation": "\"Under\" nghĩa là ở dưới. \"On\" là ở trên, \"in\" là ở trong."
@@ -3350,12 +3350,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
+      "elephant",
       "English",
       "monkey",
-      "tiger",
-      "elephant"
+      "tiger"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "English",
     "hint": "Ba từ kia là con vật.",
     "explanation": "\"Monkey\", \"tiger\", \"elephant\" là các con vật; còn \"English\" là tên môn học."
@@ -3371,12 +3371,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
+      "Nam does his homework now, but he usually is playing football.",
       "Nam is doing his homework now, but he usually plays football.",
       "Nam is do his homework now, but he usually play football.",
-      "Nam does his homework now, but he usually is playing football.",
       "Nam are doing his homework now, but he usually plays football."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nam is doing his homework now, but he usually plays football.",
     "hint": "\"Now\" dùng tiếp diễn, \"usually\" dùng hiện tại đơn.",
     "explanation": "\"Now\" đi với hiện tại tiếp diễn (\"is doing\"), còn \"usually\" đi với hiện tại đơn và chủ ngữ số ít nên thêm \"-s\" (\"plays\")."
@@ -3392,12 +3392,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Linh likes Art and Music. She doesn’t like Maths. On Friday she has Art, Maths and English.\" Ngày thứ Sáu Linh có mấy môn mà bạn ấy thích?",
     "options": [
-      "Một môn",
       "Hai môn",
       "Ba môn",
-      "Không môn nào"
+      "Không môn nào",
+      "Một môn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Một môn",
     "hint": "Đối chiếu môn thích với môn học thứ Sáu.",
     "explanation": "Linh thích Art và Music. Thứ Sáu có Art, Maths, English – trong đó chỉ có Art là môn Linh thích. Vậy là một môn."
@@ -3414,9 +3414,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "How are you? – _____",
     "options": [
       "I’m fine, thank you.",
-      "I’m from Hue.",
       "I’m ten.",
-      "It’s Monday."
+      "It’s Monday.",
+      "I’m from Hue."
     ],
     "correctIndex": 0,
     "correctAnswer": "I’m fine, thank you.",
@@ -3434,12 +3434,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "6:00 đọc là:",
     "options": [
+      "a quarter past six",
       "six o’clock",
       "half past six",
-      "six thirty",
-      "a quarter past six"
+      "six thirty"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "six o’clock",
     "hint": "Giờ đúng.",
     "explanation": "Phút bằng 00 nên đọc là \"six o’clock\"."
@@ -3455,12 +3455,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Wednesday\" là thứ mấy?",
     "options": [
-      "Thứ Tư",
+      "Thứ Hai",
       "Thứ Ba",
-      "Thứ Năm",
-      "Thứ Hai"
+      "Thứ Tư",
+      "Thứ Năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Thứ Tư",
     "hint": "Giữa tuần.",
     "explanation": "\"Wednesday\" nghĩa là thứ Tư."
@@ -3476,12 +3476,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "He is from America. He is _____.",
     "options": [
-      "American",
       "America",
+      "American",
       "Americaish",
       "Americanese"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "American",
     "hint": "Quốc tịch của America.",
     "explanation": "Quốc tịch của nước America là \"American\"."
@@ -3497,12 +3497,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I go to school _____ Monday _____ 7:00.",
     "options": [
-      "on – at",
       "at – on",
-      "in – at",
-      "on – in"
+      "on – in",
+      "on – at",
+      "in – at"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "on – at",
     "hint": "Thứ dùng \"on\", giờ dùng \"at\".",
     "explanation": "Với thứ trong tuần dùng \"on\" (on Monday), với giờ cụ thể dùng \"at\" (at 7:00)."
@@ -3518,12 +3518,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "My sister _____ long black hair.",
     "options": [
-      "has",
-      "have",
       "is",
-      "are"
+      "have",
+      "are",
+      "has"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "has",
     "hint": "\"My sister\" là số ít.",
     "explanation": "Chủ ngữ số ít ngôi thứ ba dùng \"has\"."
@@ -3541,8 +3541,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "is drawing",
       "draws",
-      "draw",
-      "drawing"
+      "drawing",
+      "draw"
     ],
     "correctIndex": 0,
     "correctAnswer": "is drawing",
@@ -3560,12 +3560,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "first",
       "one",
       "two",
+      "first",
       "three"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "first",
     "hint": "Ba từ kia là số đếm.",
     "explanation": "\"One\", \"two\", \"three\" là số đếm; còn \"first\" là số thứ tự."
@@ -3581,12 +3581,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "There are five students in the classroom.",
+      "There be five students in the classroom.",
       "There is five students in the classroom.",
       "There are five student in the classroom.",
-      "There be five students in the classroom."
+      "There are five students in the classroom."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "There are five students in the classroom.",
     "hint": "Số nhiều dùng \"There are\" và danh từ có -s.",
     "explanation": "\"Five students\" là số nhiều nên dùng \"There are\" và danh từ phải có \"-s\"."
@@ -3603,9 +3603,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Đọc: \"Hoa gets up at 6:00, has breakfast at 6:20 and goes to school at 6:50.\" Hoa mất bao lâu từ lúc dậy đến lúc đi học?",
     "options": [
       "50 phút",
-      "30 phút",
       "20 phút",
-      "1 giờ"
+      "1 giờ",
+      "30 phút"
     ],
     "correctIndex": 0,
     "correctAnswer": "50 phút",
@@ -3623,12 +3623,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Nice to meet you. – _____",
     "options": [
-      "Nice to meet you, too.",
+      "It’s Monday.",
       "I’m fine.",
       "Yes, I do.",
-      "It’s Monday."
+      "Nice to meet you, too."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nice to meet you, too.",
     "hint": "Đáp lại lời làm quen.",
     "explanation": "Ta đáp lại \"Nice to meet you\" bằng \"Nice to meet you, too\"."
@@ -3644,12 +3644,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Sunday\" là ngày nào?",
     "options": [
-      "Chủ nhật",
-      "Thứ Bảy",
+      "Thứ Sáu",
       "Thứ Hai",
-      "Thứ Sáu"
+      "Thứ Bảy",
+      "Chủ nhật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chủ nhật",
     "hint": "Ngày cuối tuần.",
     "explanation": "\"Sunday\" nghĩa là Chủ nhật."
@@ -3665,12 +3665,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I _____ ten years old.",
     "options": [
-      "am",
       "is",
       "are",
+      "am",
       "be"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "am",
     "hint": "\"I\" đi với \"am\".",
     "explanation": "Chủ ngữ \"I\" luôn đi với \"am\": \"I am ten years old\"."
@@ -3686,12 +3686,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Science\" là môn gì?",
     "options": [
-      "Khoa học",
-      "Lịch sử",
+      "Âm nhạc",
       "Địa lí",
-      "Âm nhạc"
+      "Khoa học",
+      "Lịch sử"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khoa học",
     "hint": "Môn học về tự nhiên.",
     "explanation": "\"Science\" là môn Khoa học."
@@ -3709,8 +3709,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "No, I don’t.",
       "No, I am not.",
-      "No, I doesn’t.",
-      "No, I not."
+      "No, I not.",
+      "No, I doesn’t."
     ],
     "correctIndex": 0,
     "correctAnswer": "No, I don’t.",
@@ -3728,12 +3728,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "11:30 đọc là:",
     "options": [
-      "half past eleven",
-      "half past twelve",
       "a quarter to eleven",
-      "eleven fifteen"
+      "half past twelve",
+      "eleven fifteen",
+      "half past eleven"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "half past eleven",
     "hint": "30 phút là \"half past\".",
     "explanation": "11:30 là 11 giờ rưỡi, đọc là \"half past eleven\"."
@@ -3749,12 +3749,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The children _____ in the playground now.",
     "options": [
-      "are playing",
       "is playing",
       "plays",
-      "play"
+      "play",
+      "are playing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "are playing",
     "hint": "\"Children\" số nhiều + \"now\".",
     "explanation": "\"Children\" là số nhiều nên dùng \"are\", và \"now\" báo hiệu hiện tại tiếp diễn: \"are playing\"."
@@ -3770,12 +3770,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "My birthday is _____ the fifth of June.",
     "options": [
+      "to",
       "on",
-      "in",
       "at",
-      "to"
+      "in"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "on",
     "hint": "Có ngày cụ thể dùng giới từ nào?",
     "explanation": "Khi có ngày cụ thể ta dùng \"on\": \"on the fifth of June\"."
@@ -3791,12 +3791,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "She doesn’t like swimming, but she likes riding a bike.",
-      "She don’t like swimming, but she like riding a bike.",
       "She doesn’t likes swimming, but she likes riding a bike.",
-      "She doesn’t like swim, but she likes ride a bike."
+      "She don’t like swimming, but she like riding a bike.",
+      "She doesn’t like swim, but she likes ride a bike.",
+      "She doesn’t like swimming, but she likes riding a bike."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "She doesn’t like swimming, but she likes riding a bike.",
     "hint": "Sau \"doesn’t\" dùng nguyên thể; sau \"like\" dùng V-ing.",
     "explanation": "Sau \"doesn’t\" động từ giữ nguyên thể (\"like\"), và sau \"like\" dùng V-ing (\"swimming\", \"riding\")."
@@ -3812,12 +3812,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Tom has four subjects on Monday: Maths, English, Art and PE. He likes PE best.\" Câu nào ĐÚNG?",
     "options": [
-      "Tom thích môn Thể dục nhất.",
       "Tom chỉ có ba môn vào thứ Hai.",
       "Tom thích môn Toán nhất.",
+      "Tom thích môn Thể dục nhất.",
       "Tom không học môn Mĩ thuật."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tom thích môn Thể dục nhất.",
     "hint": "\"Likes PE best\" nghĩa là gì?",
     "explanation": "\"He likes PE best\" nghĩa là Tom thích môn Thể dục (PE) nhất."
@@ -3833,12 +3833,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What’s your name? – _____",
     "options": [
+      "It’s a pen.",
       "My name’s Hoa.",
       "I’m fine.",
-      "I’m from Hue.",
-      "It’s a pen."
+      "I’m from Hue."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "My name’s Hoa.",
     "hint": "Hỏi tên.",
     "explanation": "\"What’s your name?\" hỏi tên, trả lời \"My name’s + tên\"."
@@ -3876,9 +3876,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "She _____ from Japan.",
     "options": [
       "is",
-      "are",
       "am",
-      "be"
+      "be",
+      "are"
     ],
     "correctIndex": 0,
     "correctAnswer": "is",
@@ -3918,8 +3918,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "He likes _____ football after school.",
     "options": [
       "playing",
-      "play",
       "plays",
+      "play",
       "to playing"
     ],
     "correctIndex": 0,
@@ -3938,12 +3938,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What time is it? – It’s a quarter past eight. Tức là:",
     "options": [
-      "8:15",
-      "8:45",
       "7:45",
-      "8:30"
+      "8:30",
+      "8:15",
+      "8:45"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "8:15",
     "hint": "\"A quarter past\" là hơn 15 phút.",
     "explanation": "\"A quarter past eight\" nghĩa là 8 giờ 15 phút, tức 8:15."
@@ -3959,12 +3959,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "zoo",
-      "Maths",
+      "Music",
       "English",
-      "Music"
+      "zoo",
+      "Maths"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "zoo",
     "hint": "Ba từ kia là môn học.",
     "explanation": "\"Maths\", \"English\", \"Music\" là tên môn học; còn \"zoo\" là sở thú – một nơi chốn."
@@ -3982,8 +3982,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "on",
       "in",
-      "at",
-      "of"
+      "of",
+      "at"
     ],
     "correctIndex": 0,
     "correctAnswer": "on",
@@ -4001,12 +4001,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG hoàn toàn:",
     "options": [
-      "My friend is tall and he has short hair.",
       "My friend is tall and he have short hair.",
+      "My friend is tall and he has short hair.",
       "My friend are tall and he has short hair.",
       "My friend is tall and he is short hair."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "My friend is tall and he has short hair.",
     "hint": "Kiểm tra \"is/are\" và \"has/have\".",
     "explanation": "Chủ ngữ \"My friend\" số ít nên dùng \"is\"; \"he\" cũng số ít nên dùng \"has\" (không dùng \"have\" hay \"is\" trước danh từ \"short hair\")."
@@ -4022,12 +4022,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"I am Minh. I get up at 5:30. I have breakfast at 6:00. I go to school at 6:30. I have Maths and English today.\" Minh dậy sớm hơn giờ đi học bao lâu?",
     "options": [
-      "1 giờ",
       "30 phút",
       "45 phút",
-      "1 giờ 30 phút"
+      "1 giờ 30 phút",
+      "1 giờ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "1 giờ",
     "hint": "Lấy 6:30 trừ 5:30.",
     "explanation": "Minh dậy lúc 5:30 và đi học lúc 6:30, chênh nhau đúng 1 giờ."
@@ -4044,8 +4044,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Teacher\" nghĩa là gì?",
     "options": [
       "Giáo viên",
-      "Bác sĩ",
       "Nông dân",
+      "Bác sĩ",
       "Công nhân"
     ],
     "correctIndex": 0,
@@ -4064,12 +4064,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Doctor\" nghĩa là gì?",
     "options": [
-      "Bác sĩ",
-      "Y tá",
+      "Đầu bếp",
       "Kĩ sư",
-      "Đầu bếp"
+      "Bác sĩ",
+      "Y tá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bác sĩ",
     "hint": "Người khám chữa bệnh.",
     "explanation": "\"Doctor\" nghĩa là bác sĩ. \"Nurse\" là y tá."
@@ -4085,12 +4085,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What does your father do? – He is a _____.",
     "options": [
+      "farmed",
       "farmer",
       "farm",
-      "farming",
-      "farmed"
+      "farming"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "farmer",
     "hint": "Sau \"a\" cần danh từ chỉ NGƯỜI.",
     "explanation": "Sau mạo từ \"a\" ta cần danh từ chỉ nghề nghiệp: \"farmer\" (nông dân). \"Farm\" là nông trại."
@@ -4106,12 +4106,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Nurse\" nghĩa là gì?",
     "options": [
-      "Y tá",
-      "Bác sĩ",
       "Giáo viên",
-      "Thợ may"
+      "Thợ may",
+      "Y tá",
+      "Bác sĩ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Y tá",
     "hint": "Người chăm sóc bệnh nhân.",
     "explanation": "\"Nurse\" nghĩa là y tá – người chăm sóc bệnh nhân trong bệnh viện."
@@ -4128,9 +4128,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "A _____ works in a hospital.",
     "options": [
       "doctor",
-      "farmer",
       "teacher",
-      "driver"
+      "driver",
+      "farmer"
     ],
     "correctIndex": 0,
     "correctAnswer": "doctor",
@@ -4148,12 +4148,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "A teacher works in a _____.",
     "options": [
-      "school",
-      "hospital",
       "farm",
-      "factory"
+      "school",
+      "factory",
+      "hospital"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "school",
     "hint": "Nơi dạy học.",
     "explanation": "Giáo viên (teacher) làm việc ở trường học (school)."
@@ -4169,12 +4169,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What does she do? – _____",
     "options": [
-      "She is a nurse.",
       "She is fine.",
       "She is ten.",
+      "She is a nurse.",
       "She is at home."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She is a nurse.",
     "hint": "\"What does she do?\" hỏi nghề nghiệp.",
     "explanation": "Câu \"What does she do?\" hỏi về nghề nghiệp, nên trả lời \"She is a + nghề\"."
@@ -4190,12 +4190,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "hospital",
+      "farmer",
       "teacher",
       "doctor",
-      "farmer"
+      "hospital"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hospital",
     "hint": "Ba từ kia chỉ NGƯỜI.",
     "explanation": "\"Teacher\", \"doctor\", \"farmer\" là các nghề (chỉ người); còn \"hospital\" là nơi chốn."
@@ -4211,12 +4211,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "My mother is a nurse. She works in a hospital.",
-      "My mother is a nurse. She work in a hospital.",
       "My mother is nurse. She works in a hospital.",
-      "My mother are a nurse. She works in a hospital."
+      "My mother are a nurse. She works in a hospital.",
+      "My mother is a nurse. She works in a hospital.",
+      "My mother is a nurse. She work in a hospital."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "My mother is a nurse. She works in a hospital.",
     "hint": "Cần mạo từ \"a\" và động từ thêm -s.",
     "explanation": "Nghề nghiệp số ít cần mạo từ \"a\" (\"a nurse\"), và chủ ngữ \"She\" ở hiện tại đơn thì động từ thêm \"-s\" (\"works\")."
@@ -4274,12 +4274,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Park\" nghĩa là gì?",
     "options": [
-      "Công viên",
-      "Bưu điện",
       "Siêu thị",
-      "Thư viện"
+      "Bưu điện",
+      "Thư viện",
+      "Công viên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Công viên",
     "hint": "Nơi có cây xanh để dạo chơi.",
     "explanation": "\"Park\" nghĩa là công viên."
@@ -4317,9 +4317,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Where do you live? – I live _____ Ha Noi.",
     "options": [
       "in",
-      "on",
+      "to",
       "at",
-      "to"
+      "on"
     ],
     "correctIndex": 0,
     "correctAnswer": "in",
@@ -4338,9 +4338,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "We buy food at the _____.",
     "options": [
       "supermarket",
+      "school",
       "library",
-      "hospital",
-      "school"
+      "hospital"
     ],
     "correctIndex": 0,
     "correctAnswer": "supermarket",
@@ -4358,12 +4358,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "doctor",
-      "park",
       "market",
-      "hospital"
+      "hospital",
+      "park",
+      "doctor"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "doctor",
     "hint": "Ba từ kia là nơi chốn.",
     "explanation": "\"Park\", \"market\", \"hospital\" là các địa điểm; còn \"doctor\" là nghề nghiệp."
@@ -4379,12 +4379,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "There _____ a big park near my house.",
     "options": [
-      "is",
       "are",
       "am",
-      "be"
+      "be",
+      "is"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "is",
     "hint": "\"A big park\" là số ít.",
     "explanation": "Chủ ngữ \"a big park\" là số ít nên dùng \"There is\"."
@@ -4400,12 +4400,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Post office\" nghĩa là gì?",
     "options": [
-      "Bưu điện",
       "Văn phòng",
-      "Đồn công an",
-      "Nhà ga"
+      "Bưu điện",
+      "Nhà ga",
+      "Đồn công an"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bưu điện",
     "hint": "Nơi gửi thư.",
     "explanation": "\"Post office\" nghĩa là bưu điện – nơi gửi thư và bưu phẩm."
@@ -4422,8 +4422,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn câu ĐÚNG:",
     "options": [
       "There are two schools and one hospital in my town.",
-      "There is two schools and one hospital in my town.",
       "There are two school and one hospitals in my town.",
+      "There is two schools and one hospital in my town.",
       "There is two school and one hospital in my town."
     ],
     "correctIndex": 0,
@@ -4442,12 +4442,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"In my town, there is a market, a library and two parks.\" Trong thị trấn có bao nhiêu công viên?",
     "options": [
-      "Hai",
-      "Một",
       "Ba",
-      "Không có"
+      "Không có",
+      "Một",
+      "Hai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hai",
     "hint": "Chú ý con số trước \"parks\".",
     "explanation": "Bài viết \"two parks\", nghĩa là có hai công viên."
@@ -4463,12 +4463,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Near\" nghĩa là gì?",
     "options": [
+      "Dưới",
       "Gần",
       "Xa",
-      "Trên",
-      "Dưới"
+      "Trên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Gần",
     "hint": "Không xa.",
     "explanation": "\"Near\" nghĩa là gần. Trái nghĩa là \"far\" (xa)."
@@ -4484,12 +4484,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The ball is _____ the box. (trong hộp)",
     "options": [
-      "in",
       "on",
       "under",
-      "near"
+      "near",
+      "in"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "in",
     "hint": "Ở bên trong.",
     "explanation": "\"In\" nghĩa là ở bên trong. Ta nói \"The ball is in the box\"."
@@ -4505,12 +4505,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Behind\" nghĩa là gì?",
     "options": [
-      "Phía sau",
       "Phía trước",
+      "Phía sau",
       "Bên cạnh",
       "Ở giữa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Phía sau",
     "hint": "Đối lập với \"in front of\".",
     "explanation": "\"Behind\" nghĩa là ở phía sau. \"In front of\" là ở phía trước."
@@ -4526,12 +4526,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Where is the library? – _____",
     "options": [
-      "It’s next to the school.",
-      "It’s nine o’clock.",
+      "It’s a book.",
       "It’s Monday.",
-      "It’s a book."
+      "It’s next to the school.",
+      "It’s nine o’clock."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "It’s next to the school.",
     "hint": "\"Where\" hỏi nơi chốn.",
     "explanation": "\"Where is...?\" hỏi vị trí, nên trả lời bằng cụm chỉ nơi chốn: \"It’s next to the school\"."
@@ -4547,12 +4547,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Excuse me. How can I get to the post office? – _____",
     "options": [
+      "I’m fine, thanks.",
       "Go straight and turn left.",
-      "It’s Monday.",
       "Yes, I can.",
-      "I’m fine, thanks."
+      "It’s Monday."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Go straight and turn left.",
     "hint": "Người ta đang hỏi đường.",
     "explanation": "\"How can I get to...?\" là câu hỏi đường, nên trả lời bằng hướng dẫn: \"Go straight and turn left\" (Đi thẳng rồi rẽ trái)."
@@ -4568,12 +4568,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Turn right\" nghĩa là gì?",
     "options": [
-      "Rẽ phải",
-      "Rẽ trái",
       "Đi thẳng",
-      "Quay lại"
+      "Quay lại",
+      "Rẽ trái",
+      "Rẽ phải"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Rẽ phải",
     "hint": "\"Right\" là bên phải.",
     "explanation": "\"Turn right\" nghĩa là rẽ phải. \"Turn left\" là rẽ trái."
@@ -4589,12 +4589,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The cat is _____ the table. (dưới gầm bàn)",
     "options": [
-      "under",
-      "on",
       "in",
+      "on",
+      "under",
       "behind"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "under",
     "hint": "Ở phía dưới.",
     "explanation": "\"Under\" nghĩa là ở dưới, ở gầm. Ta nói \"The cat is under the table\"."
@@ -4610,12 +4610,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Next to\" nghĩa là gì?",
     "options": [
-      "Bên cạnh",
+      "Ở giữa",
       "Đối diện",
       "Phía sau",
-      "Ở giữa"
+      "Bên cạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bên cạnh",
     "hint": "Ngay kề bên.",
     "explanation": "\"Next to\" nghĩa là bên cạnh, ngay kề bên. \"Opposite\" là đối diện."
@@ -4652,12 +4652,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Go straight, then turn left. The market is on your right, next to the bank.\" Chợ nằm cạnh nơi nào?",
     "options": [
-      "Ngân hàng",
-      "Trường học",
+      "Công viên",
       "Bệnh viện",
-      "Công viên"
+      "Ngân hàng",
+      "Trường học"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ngân hàng",
     "hint": "\"Next to the bank\" nghĩa là gì?",
     "explanation": "Câu \"next to the bank\" cho biết chợ nằm bên cạnh ngân hàng."
@@ -4674,8 +4674,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Rice\" nghĩa là gì?",
     "options": [
       "Cơm hoặc gạo",
-      "Bánh mì",
       "Thịt",
+      "Bánh mì",
       "Cá"
     ],
     "correctIndex": 0,
@@ -4695,9 +4695,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Milk\" nghĩa là gì?",
     "options": [
       "Sữa",
+      "Trà",
       "Nước",
-      "Nước cam",
-      "Trà"
+      "Nước cam"
     ],
     "correctIndex": 0,
     "correctAnswer": "Sữa",
@@ -4716,9 +4716,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What would you like to drink? – I’d like some _____.",
     "options": [
       "orange juice",
+      "fish",
       "bread",
-      "rice",
-      "fish"
+      "rice"
     ],
     "correctIndex": 0,
     "correctAnswer": "orange juice",
@@ -4736,12 +4736,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Bread\" nghĩa là gì?",
     "options": [
-      "Bánh mì",
-      "Cơm",
       "Trứng",
-      "Rau"
+      "Rau",
+      "Cơm",
+      "Bánh mì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bánh mì",
     "hint": "Món ăn sáng làm từ bột mì.",
     "explanation": "\"Bread\" nghĩa là bánh mì."
@@ -4757,12 +4757,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
+      "bread",
       "water",
       "rice",
-      "bread",
       "fish"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "water",
     "hint": "Ba từ kia là thức ĂN.",
     "explanation": "\"Rice\", \"bread\", \"fish\" là thức ăn; còn \"water\" (nước) là đồ uống."
@@ -4778,12 +4778,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I’d like _____ apple, please.",
     "options": [
-      "an",
       "a",
-      "the",
-      "some"
+      "some",
+      "an",
+      "the"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "an",
     "hint": "Từ bắt đầu bằng nguyên âm.",
     "explanation": "Từ \"apple\" bắt đầu bằng nguyên âm nên dùng mạo từ \"an\": \"an apple\"."
@@ -4799,12 +4799,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Do you like fish? – _____",
     "options": [
+      "Yes, I does.",
       "Yes, I do.",
-      "Yes, I am.",
       "Yes, I like.",
-      "Yes, I does."
+      "Yes, I am."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Yes, I do.",
     "hint": "Câu hỏi với \"Do\".",
     "explanation": "Câu hỏi \"Do you like...?\" trả lời ngắn bằng \"Yes, I do\" hoặc \"No, I don’t\"."
@@ -4820,12 +4820,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Vegetables\" nghĩa là gì?",
     "options": [
+      "Bánh kẹo",
       "Rau củ",
-      "Trái cây",
       "Thịt",
-      "Bánh kẹo"
+      "Trái cây"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Rau củ",
     "hint": "Thức ăn màu xanh, nhiều chất xơ.",
     "explanation": "\"Vegetables\" nghĩa là rau củ. \"Fruit\" là trái cây."
@@ -4841,12 +4841,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "I’d like some rice and an egg for lunch.",
       "I’d like some rice and a egg for lunch.",
-      "I’d like a rice and an egg for lunch.",
-      "I’d like an rice and a egg for lunch."
+      "I’d like some rice and an egg for lunch.",
+      "I’d like an rice and a egg for lunch.",
+      "I’d like a rice and an egg for lunch."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I’d like some rice and an egg for lunch.",
     "hint": "\"Rice\" không đếm được; \"egg\" bắt đầu bằng nguyên âm.",
     "explanation": "\"Rice\" là danh từ không đếm được nên dùng \"some\"; \"egg\" bắt đầu bằng nguyên âm nên dùng \"an\"."
@@ -4883,12 +4883,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "How much is it? – _____",
     "options": [
+      "It’s ten o’clock.",
       "It’s ten thousand dong.",
       "It’s Monday.",
-      "It’s ten o’clock.",
       "It’s a book."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "It’s ten thousand dong.",
     "hint": "\"How much\" hỏi giá.",
     "explanation": "\"How much is it?\" hỏi giá bao nhiêu, nên trả lời bằng số tiền."
@@ -4904,12 +4904,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Expensive\" nghĩa là gì?",
     "options": [
+      "Mới",
       "Đắt",
       "Rẻ",
-      "Đẹp",
-      "Mới"
+      "Đẹp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đắt",
     "hint": "Giá cao.",
     "explanation": "\"Expensive\" nghĩa là đắt. Trái nghĩa là \"cheap\" (rẻ)."
@@ -4926,9 +4926,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Cheap\" nghĩa là gì?",
     "options": [
       "Rẻ",
-      "Đắt",
+      "Ít",
       "Nhiều",
-      "Ít"
+      "Đắt"
     ],
     "correctIndex": 0,
     "correctAnswer": "Rẻ",
@@ -4946,12 +4946,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Can I help you? – Yes, I’d like a _____, please.",
     "options": [
-      "notebook",
-      "Monday",
       "nine",
+      "Monday",
+      "notebook",
       "blue"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "notebook",
     "hint": "Người bán hỏi bạn muốn mua gì.",
     "explanation": "Câu \"Can I help you?\" của người bán hàng được đáp lại bằng món đồ muốn mua: \"a notebook\"."
@@ -4967,12 +4967,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "_____ much are these books?",
     "options": [
+      "Who",
       "How",
       "What",
-      "Where",
-      "Who"
+      "Where"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "How",
     "hint": "Hỏi giá dùng cụm nào?",
     "explanation": "Hỏi giá ta dùng \"How much\": \"How much are these books?\""
@@ -4988,12 +4988,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "How many apples do you want? – _____",
     "options": [
+      "At four o’clock.",
       "Four, please.",
       "It’s cheap.",
-      "Yes, I do.",
-      "At four o’clock."
+      "Yes, I do."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Four, please.",
     "hint": "\"How many\" hỏi số lượng.",
     "explanation": "\"How many...?\" hỏi số lượng nên trả lời bằng số đếm: \"Four, please\"."
@@ -5009,12 +5009,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "These shoes _____ very expensive.",
     "options": [
-      "are",
       "is",
-      "am",
-      "be"
+      "are",
+      "be",
+      "am"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "are",
     "hint": "\"These shoes\" là số nhiều.",
     "explanation": "Chủ ngữ \"These shoes\" là số nhiều nên dùng \"are\"."
@@ -5030,12 +5030,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "cheap",
-      "book",
       "pen",
-      "bag"
+      "cheap",
+      "bag",
+      "book"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cheap",
     "hint": "Ba từ kia là đồ vật.",
     "explanation": "\"Book\", \"pen\", \"bag\" là các đồ vật; còn \"cheap\" là tính từ chỉ giá rẻ."
@@ -5051,12 +5051,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Một quyển vở giá 5 000 đồng. Mai mua 3 quyển. Câu nào ĐÚNG?",
     "options": [
+      "It is five thousand dong.",
       "They are fifteen thousand dong.",
-      "It is fifteen thousand dong.",
       "They are five thousand dong.",
-      "It is five thousand dong."
+      "It is fifteen thousand dong."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "They are fifteen thousand dong.",
     "hint": "Ba quyển là số nhiều; tính tổng tiền.",
     "explanation": "Ba quyển vở là số nhiều nên dùng \"They are\", và tổng tiền là 5 000 × 3 = 15 000 đồng."
@@ -5073,9 +5073,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Đọc: \"A: How much is this bag? B: It’s 80,000 dong. A: It’s too expensive.\" Người mua nghĩ gì về chiếc cặp?",
     "options": [
       "Quá đắt",
+      "Quá nhỏ",
       "Rất rẻ",
-      "Rất đẹp",
-      "Quá nhỏ"
+      "Rất đẹp"
     ],
     "correctIndex": 0,
     "correctAnswer": "Quá đắt",
@@ -5093,12 +5093,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Shirt\" nghĩa là gì?",
     "options": [
+      "Váy",
       "Áo sơ mi",
       "Quần",
-      "Váy",
       "Giày"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Áo sơ mi",
     "hint": "Áo có cổ và cúc.",
     "explanation": "\"Shirt\" nghĩa là áo sơ mi."
@@ -5135,12 +5135,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Hat\" nghĩa là gì?",
     "options": [
-      "Mũ",
+      "Quần",
       "Khăn",
-      "Áo",
-      "Quần"
+      "Mũ",
+      "Áo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mũ",
     "hint": "Đồ đội trên đầu.",
     "explanation": "\"Hat\" nghĩa là mũ, nón."
@@ -5156,12 +5156,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She is wearing a red _____. (váy)",
     "options": [
-      "skirt",
-      "shirt",
       "shoes",
-      "hat"
+      "hat",
+      "shirt",
+      "skirt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "skirt",
     "hint": "Váy tiếng Anh là gì?",
     "explanation": "\"Skirt\" nghĩa là váy. Chú ý phân biệt với \"shirt\" (áo sơ mi)."
@@ -5178,8 +5178,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What are you wearing? – I _____ a blue T-shirt.",
     "options": [
       "am wearing",
-      "wear",
       "wears",
+      "wear",
       "wearing"
     ],
     "correctIndex": 0,
@@ -5198,12 +5198,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "These trousers _____ new.",
     "options": [
+      "am",
       "are",
       "is",
-      "am",
       "was"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "are",
     "hint": "\"Trousers\" luôn là số nhiều.",
     "explanation": "\"Trousers\" (quần dài) luôn ở dạng số nhiều nên dùng \"are\"."
@@ -5219,12 +5219,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Trong tiếng Anh, tính từ chỉ màu đứng ở đâu?",
     "options": [
-      "Trước danh từ",
       "Sau danh từ",
       "Cuối câu",
-      "Đầu câu"
+      "Đầu câu",
+      "Trước danh từ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Trước danh từ",
     "hint": "Xem ví dụ \"a red skirt\".",
     "explanation": "Trong tiếng Anh, tính từ đứng TRƯỚC danh từ: \"a red skirt\", \"a blue shirt\"."
@@ -5240,12 +5240,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
+      "shoes",
       "blue",
-      "shirt",
       "skirt",
-      "shoes"
+      "shirt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "blue",
     "hint": "Ba từ kia là quần áo.",
     "explanation": "\"Shirt\", \"skirt\", \"shoes\" là quần áo; còn \"blue\" là màu sắc."
@@ -5261,12 +5261,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "She is wearing a white shirt and black shoes.",
-      "She is wearing a white shirt and a black shoes.",
       "She wearing a white shirt and black shoes.",
-      "She is wear a white shirt and black shoes."
+      "She is wear a white shirt and black shoes.",
+      "She is wearing a white shirt and black shoes.",
+      "She is wearing a white shirt and a black shoes."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She is wearing a white shirt and black shoes.",
     "hint": "\"Shoes\" số nhiều không dùng \"a\".",
     "explanation": "\"Shoes\" là số nhiều nên không dùng mạo từ \"a\", và sau \"is\" phải là V-ing (\"wearing\")."
@@ -5282,12 +5282,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Today Mai is wearing a pink dress and white shoes. Nam is wearing a blue shirt and brown trousers.\" Nam mặc áo màu gì?",
     "options": [
+      "Màu nâu",
       "Màu xanh dương",
-      "Màu hồng",
       "Màu trắng",
-      "Màu nâu"
+      "Màu hồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Màu xanh dương",
     "hint": "Tìm câu nói về Nam và áo.",
     "explanation": "Bài viết \"Nam is wearing a blue shirt\", nghĩa là Nam mặc áo màu xanh dương."
@@ -5303,12 +5303,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What’s the weather like today? – It’s _____.",
     "options": [
-      "sunny",
-      "Monday",
       "nine",
-      "a book"
+      "a book",
+      "sunny",
+      "Monday"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "sunny",
     "hint": "\"Weather\" là thời tiết.",
     "explanation": "Câu hỏi về thời tiết nên trả lời bằng tính từ thời tiết: \"It’s sunny\" (Trời nắng)."
@@ -5325,9 +5325,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Rainy\" nghĩa là gì?",
     "options": [
       "Có mưa",
+      "Có tuyết",
       "Có nắng",
-      "Có gió",
-      "Có tuyết"
+      "Có gió"
     ],
     "correctIndex": 0,
     "correctAnswer": "Có mưa",
@@ -5345,12 +5345,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Summer\" là mùa nào?",
     "options": [
-      "Mùa hè",
       "Mùa đông",
       "Mùa xuân",
+      "Mùa hè",
       "Mùa thu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mùa hè",
     "hint": "Mùa nóng nhất.",
     "explanation": "\"Summer\" nghĩa là mùa hè."
@@ -5366,12 +5366,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Winter\" là mùa nào?",
     "options": [
-      "Mùa đông",
       "Mùa hè",
       "Mùa xuân",
+      "Mùa đông",
       "Mùa thu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mùa đông",
     "hint": "Mùa lạnh nhất.",
     "explanation": "\"Winter\" nghĩa là mùa đông."
@@ -5388,9 +5388,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "In summer, it is usually _____.",
     "options": [
       "hot",
-      "cold",
+      "freezing",
       "snowy",
-      "freezing"
+      "cold"
     ],
     "correctIndex": 0,
     "correctAnswer": "hot",
@@ -5408,12 +5408,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "spring",
       "sunny",
-      "windy",
-      "cloudy"
+      "spring",
+      "cloudy",
+      "windy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "spring",
     "hint": "Ba từ kia miêu tả thời tiết.",
     "explanation": "\"Sunny\", \"windy\", \"cloudy\" là tính từ chỉ thời tiết; còn \"spring\" là tên một mùa."
@@ -5429,12 +5429,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "It is raining. I need an _____.",
     "options": [
+      "hat",
       "umbrella",
-      "ice cream",
       "fan",
-      "hat"
+      "ice cream"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "umbrella",
     "hint": "Đồ dùng khi trời mưa.",
     "explanation": "Khi trời mưa ta cần cái ô, tiếng Anh là \"umbrella\"."
@@ -5450,12 +5450,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Autumn\" là mùa nào?",
     "options": [
-      "Mùa thu",
       "Mùa xuân",
       "Mùa hè",
+      "Mùa thu",
       "Mùa đông"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mùa thu",
     "hint": "Mùa lá vàng rơi.",
     "explanation": "\"Autumn\" (hoặc \"fall\") nghĩa là mùa thu."
@@ -5472,9 +5472,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn câu ĐÚNG:",
     "options": [
       "It is cold in winter, so we wear warm clothes.",
-      "It is cold in winter, so we wears warm clothes.",
+      "It is cold in winter, so we wearing warm clothes.",
       "It are cold in winter, so we wear warm clothes.",
-      "It is cold in winter, so we wearing warm clothes."
+      "It is cold in winter, so we wears warm clothes."
     ],
     "correctIndex": 0,
     "correctAnswer": "It is cold in winter, so we wear warm clothes.",
@@ -5492,12 +5492,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"In Ha Noi there are four seasons: spring, summer, autumn and winter. In Ho Chi Minh City there are only two: the dry season and the rainy season.\" Thành phố Hồ Chí Minh có mấy mùa?",
     "options": [
-      "Hai mùa",
       "Bốn mùa",
       "Ba mùa",
-      "Một mùa"
+      "Một mùa",
+      "Hai mùa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hai mùa",
     "hint": "Chú ý từ \"only two\".",
     "explanation": "Bài viết \"In Ho Chi Minh City there are only two\", nghĩa là Thành phố Hồ Chí Minh chỉ có hai mùa: mùa khô và mùa mưa."
@@ -5514,9 +5514,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Farmer\" nghĩa là gì?",
     "options": [
       "Nông dân",
-      "Bác sĩ",
+      "Công nhân",
       "Giáo viên",
-      "Công nhân"
+      "Bác sĩ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nông dân",
@@ -5534,12 +5534,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Library\" nghĩa là gì?",
     "options": [
-      "Thư viện",
       "Bệnh viện",
       "Chợ",
-      "Công viên"
+      "Công viên",
+      "Thư viện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Thư viện",
     "hint": "Nơi có nhiều sách.",
     "explanation": "\"Library\" nghĩa là thư viện."
@@ -5555,12 +5555,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The book is _____ the bag. (trong cặp)",
     "options": [
-      "in",
-      "on",
       "under",
-      "near"
+      "near",
+      "on",
+      "in"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "in",
     "hint": "Ở bên trong.",
     "explanation": "\"In\" nghĩa là ở trong: \"The book is in the bag\"."
@@ -5576,12 +5576,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Sunny\" nghĩa là gì?",
     "options": [
-      "Trời nắng",
+      "Trời gió",
       "Trời mưa",
       "Trời lạnh",
-      "Trời gió"
+      "Trời nắng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Trời nắng",
     "hint": "\"Sun\" là mặt trời.",
     "explanation": "\"Sunny\" nghĩa là trời nắng."
@@ -5597,12 +5597,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "How much is this pen? – _____",
     "options": [
-      "It’s five thousand dong.",
       "It’s Monday.",
       "Yes, it is.",
-      "It’s in the bag."
+      "It’s in the bag.",
+      "It’s five thousand dong."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "It’s five thousand dong.",
     "hint": "\"How much\" hỏi giá.",
     "explanation": "\"How much...?\" hỏi giá nên trả lời bằng số tiền."
@@ -5618,12 +5618,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She _____ a red skirt today.",
     "options": [
-      "is wearing",
       "wear",
       "wears a",
-      "are wearing"
+      "are wearing",
+      "is wearing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "is wearing",
     "hint": "\"Today\" + hành động đang diễn ra.",
     "explanation": "Nói về trang phục đang mặc hôm nay ta dùng hiện tại tiếp diễn: \"She is wearing a red skirt\"."
@@ -5640,9 +5640,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "A doctor works in a _____.",
     "options": [
       "hospital",
-      "school",
+      "market",
       "farm",
-      "market"
+      "school"
     ],
     "correctIndex": 0,
     "correctAnswer": "hospital",
@@ -5681,12 +5681,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "There are two parks and a market near my house.",
       "There is two parks and a market near my house.",
       "There are two park and a markets near my house.",
+      "There are two parks and a market near my house.",
       "There be two parks and a market near my house."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "There are two parks and a market near my house.",
     "hint": "Danh từ ngay sau \"There\" là số nhiều.",
     "explanation": "\"Two parks\" là số nhiều nên dùng \"There are\", và danh từ số nhiều phải có \"-s\"."
@@ -5703,9 +5703,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Đọc: \"It is summer now. It is very hot and sunny. Mai is wearing a T-shirt and a hat. She is going to the park.\" Vì sao Mai đội mũ?",
     "options": [
       "Vì trời nắng nóng",
-      "Vì trời mưa",
       "Vì trời lạnh",
-      "Vì trời có tuyết"
+      "Vì trời có tuyết",
+      "Vì trời mưa"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì trời nắng nóng",
@@ -5723,12 +5723,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Yesterday I _____ at home.",
     "options": [
-      "was",
       "were",
       "am",
+      "was",
       "is"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "was",
     "hint": "\"I\" ở quá khứ dùng dạng nào?",
     "explanation": "Chủ ngữ \"I\" ở quá khứ của động từ to be dùng \"was\": \"I was at home\"."
@@ -5745,9 +5745,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "They _____ in the park last Sunday.",
     "options": [
       "were",
-      "was",
       "are",
-      "is"
+      "is",
+      "was"
     ],
     "correctIndex": 0,
     "correctAnswer": "were",
@@ -5765,12 +5765,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Từ \"yesterday\" nghĩa là gì?",
     "options": [
-      "Hôm qua",
-      "Hôm nay",
       "Ngày mai",
-      "Tuần trước"
+      "Tuần trước",
+      "Hôm qua",
+      "Hôm nay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Hôm qua",
     "hint": "Ngày trước hôm nay.",
     "explanation": "\"Yesterday\" nghĩa là hôm qua – dấu hiệu của thì quá khứ."
@@ -5786,12 +5786,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She _____ happy yesterday.",
     "options": [
-      "was",
-      "were",
       "is",
+      "were",
+      "was",
       "are"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "was",
     "hint": "\"She\" là số ít.",
     "explanation": "Chủ ngữ số ít \"She\" ở quá khứ dùng \"was\"."
@@ -5808,8 +5808,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn dấu hiệu của thì QUÁ KHỨ:",
     "options": [
       "last week",
-      "now",
       "every day",
+      "now",
       "usually"
     ],
     "correctIndex": 0,
@@ -5830,8 +5830,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "were",
       "was",
-      "are",
-      "is"
+      "is",
+      "are"
     ],
     "correctIndex": 0,
     "correctAnswer": "were",
@@ -5850,9 +5850,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Where _____ you last night?",
     "options": [
       "were",
-      "was",
+      "is",
       "are",
-      "is"
+      "was"
     ],
     "correctIndex": 0,
     "correctAnswer": "were",
@@ -5870,12 +5870,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Dạng quá khứ của \"is\" là:",
     "options": [
-      "was",
       "were",
-      "been",
-      "are"
+      "was",
+      "are",
+      "been"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "was",
     "hint": "Số ít chuyển thành gì?",
     "explanation": "Dạng quá khứ của \"is\" (số ít) là \"was\". Dạng quá khứ của \"are\" (số nhiều) là \"were\"."
@@ -5892,9 +5892,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn câu ĐÚNG:",
     "options": [
       "My friends were at the zoo, but I was at home.",
-      "My friends was at the zoo, but I were at home.",
       "My friends were at the zoo, but I were at home.",
-      "My friends was at the zoo, but I was at home."
+      "My friends was at the zoo, but I was at home.",
+      "My friends was at the zoo, but I were at home."
     ],
     "correctIndex": 0,
     "correctAnswer": "My friends were at the zoo, but I was at home.",
@@ -5912,12 +5912,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chuyển sang phủ định: \"The weather was nice yesterday.\"",
     "options": [
-      "The weather was not nice yesterday.",
       "The weather were not nice yesterday.",
+      "The weather not was nice yesterday.",
       "The weather did not nice yesterday.",
-      "The weather not was nice yesterday."
+      "The weather was not nice yesterday."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The weather was not nice yesterday.",
     "hint": "Thêm \"not\" sau \"was\".",
     "explanation": "Với động từ to be, ta thêm \"not\" ngay sau động từ: \"was not\" (viết tắt \"wasn’t\")."
@@ -5933,12 +5933,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Yesterday I _____ football with my friends.",
     "options": [
-      "played",
       "play",
       "plays",
-      "playing"
+      "playing",
+      "played"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "played",
     "hint": "Quá khứ thêm \"-ed\".",
     "explanation": "Động từ có quy tắc ở quá khứ thêm \"-ed\": play → played."
@@ -5975,12 +5975,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Dạng quá khứ của \"go\" là:",
     "options": [
-      "went",
+      "going",
       "goed",
-      "gone",
-      "going"
+      "went",
+      "gone"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "went",
     "hint": "Đây là động từ bất quy tắc.",
     "explanation": "\"Go\" là động từ bất quy tắc, dạng quá khứ là \"went\"."
@@ -5996,12 +5996,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Last week we _____ to the zoo.",
     "options": [
+      "goes",
       "went",
       "go",
-      "goes",
       "going"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "went",
     "hint": "\"Last week\" báo hiệu quá khứ.",
     "explanation": "\"Last week\" là dấu hiệu quá khứ, và quá khứ của \"go\" là \"went\"."
@@ -6017,12 +6017,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Dạng quá khứ của \"study\" là:",
     "options": [
-      "studied",
       "studyed",
       "studys",
-      "studing"
+      "studing",
+      "studied"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "studied",
     "hint": "Đổi \"y\" thành \"i\" rồi thêm \"-ed\".",
     "explanation": "Động từ tận cùng bằng phụ âm + \"y\" thì đổi \"y\" thành \"i\" rồi thêm \"-ed\": study → studied."
@@ -6038,12 +6038,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Dạng quá khứ của \"have\" là:",
     "options": [
-      "had",
       "haved",
+      "had",
       "has",
       "having"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "had",
     "hint": "Động từ bất quy tắc.",
     "explanation": "\"Have\" là động từ bất quy tắc, dạng quá khứ là \"had\"."
@@ -6059,12 +6059,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She _____ her homework last night.",
     "options": [
-      "did",
-      "does",
+      "doing",
       "do",
-      "doing"
+      "did",
+      "does"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "did",
     "hint": "Quá khứ của \"do\".",
     "explanation": "\"Last night\" báo hiệu quá khứ, và quá khứ của \"do\" là \"did\"."
@@ -6080,12 +6080,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Câu phủ định quá khứ dùng cấu trúc nào?",
     "options": [
-      "did not + động từ nguyên thể",
-      "did not + động từ thêm -ed",
       "do not + động từ nguyên thể",
-      "was not + động từ thêm -ed"
+      "was not + động từ thêm -ed",
+      "did not + động từ thêm -ed",
+      "did not + động từ nguyên thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "did not + động từ nguyên thể",
     "hint": "Sau \"did not\" động từ trở về nguyên thể.",
     "explanation": "Phủ định quá khứ đơn với động từ thường: \"did not (didn’t) + động từ nguyên thể\", ví dụ \"I didn’t play\"."
@@ -6101,12 +6101,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "Last Sunday, Nam visited his grandparents and helped them in the garden.",
       "Last Sunday, Nam visit his grandparents and helped them in the garden.",
+      "Last Sunday, Nam visited his grandparents and helped them in the garden.",
       "Last Sunday, Nam visited his grandparents and help them in the garden.",
       "Last Sunday, Nam did visited his grandparents and helped them."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Last Sunday, Nam visited his grandparents and helped them in the garden.",
     "hint": "Cả hai động từ đều phải ở quá khứ.",
     "explanation": "\"Last Sunday\" báo hiệu quá khứ nên cả hai động từ đều phải thêm \"-ed\": \"visited\" và \"helped\"."
@@ -6122,12 +6122,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đổi sang phủ định: \"I watched TV last night.\"",
     "options": [
+      "I not watched TV last night.",
       "I did not watch TV last night.",
       "I did not watched TV last night.",
-      "I was not watch TV last night.",
-      "I not watched TV last night."
+      "I was not watch TV last night."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I did not watch TV last night.",
     "hint": "Sau \"did not\" dùng nguyên thể.",
     "explanation": "Phủ định quá khứ: \"did not + động từ nguyên thể\", nên \"watched\" trở lại thành \"watch\": \"I did not watch TV last night.\""
@@ -6143,12 +6143,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Tet holiday\" nghĩa là gì?",
     "options": [
-      "Kì nghỉ Tết",
       "Nghỉ hè",
       "Nghỉ đông",
-      "Ngày khai giảng"
+      "Ngày khai giảng",
+      "Kì nghỉ Tết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Kì nghỉ Tết",
     "hint": "Ngày lễ lớn nhất của người Việt.",
     "explanation": "\"Tet holiday\" nghĩa là kì nghỉ Tết Nguyên đán."
@@ -6164,12 +6164,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chúc mừng năm mới nói thế nào?",
     "options": [
-      "Happy New Year!",
-      "Happy birthday!",
       "Good morning!",
-      "See you later!"
+      "See you later!",
+      "Happy New Year!",
+      "Happy birthday!"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Happy New Year!",
     "hint": "\"New Year\" là năm mới.",
     "explanation": "\"Happy New Year!\" nghĩa là \"Chúc mừng năm mới!\"."
@@ -6185,12 +6185,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Lucky money\" nghĩa là gì?",
     "options": [
-      "Tiền lì xì",
+      "Tiền thưởng",
       "Tiền học phí",
       "Tiền tiêu vặt",
-      "Tiền thưởng"
+      "Tiền lì xì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tiền lì xì",
     "hint": "Tiền trẻ em nhận ngày Tết.",
     "explanation": "\"Lucky money\" nghĩa là tiền lì xì – tiền mừng tuổi ngày Tết."
@@ -6206,12 +6206,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What did you do at Tet? – I _____ my grandparents.",
     "options": [
-      "visited",
-      "visit",
       "visits",
-      "visiting"
+      "visit",
+      "visiting",
+      "visited"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "visited",
     "hint": "\"Did\" báo hiệu quá khứ.",
     "explanation": "Câu hỏi \"What did you do...?\" ở quá khứ nên động từ phải ở quá khứ: \"visited\"."
@@ -6227,12 +6227,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Banh chung\" is a traditional _____ at Tet.",
     "options": [
-      "food",
       "clothes",
-      "game",
-      "flower"
+      "food",
+      "flower",
+      "game"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "food",
     "hint": "Bánh chưng là gì?",
     "explanation": "Bánh chưng là món ăn truyền thống, tiếng Anh là \"traditional food\"."
@@ -6249,9 +6249,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "At Tet, people _____ their houses.",
     "options": [
       "clean",
-      "cleans",
+      "to clean",
       "cleaning",
-      "to clean"
+      "cleans"
     ],
     "correctIndex": 0,
     "correctAnswer": "clean",
@@ -6269,12 +6269,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "Tet",
       "banh chung",
       "lucky money",
-      "peach blossom"
+      "peach blossom",
+      "Tet"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tet",
     "hint": "Ba từ kia là ĐỒ VẬT ngày Tết.",
     "explanation": "\"Banh chung\", \"lucky money\", \"peach blossom\" (hoa đào) là những thứ có trong dịp Tết; còn \"Tet\" là tên ngày lễ."
@@ -6292,8 +6292,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "went",
       "go",
-      "goes",
-      "going"
+      "going",
+      "goes"
     ],
     "correctIndex": 0,
     "correctAnswer": "went",
@@ -6311,12 +6311,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "Last Tet, I visited my grandparents and got lucky money.",
       "Last Tet, I visit my grandparents and got lucky money.",
+      "Last Tet, I did visited my grandparents and got lucky money.",
       "Last Tet, I visited my grandparents and get lucky money.",
-      "Last Tet, I did visited my grandparents and got lucky money."
+      "Last Tet, I visited my grandparents and got lucky money."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Last Tet, I visited my grandparents and got lucky money.",
     "hint": "Cả hai động từ phải ở quá khứ.",
     "explanation": "\"Last Tet\" báo hiệu quá khứ nên cả \"visited\" và \"got\" (quá khứ của \"get\") đều ở dạng quá khứ."
@@ -6332,12 +6332,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Last Tet, my family went to Hue. We visited the old citadel and ate many special foods. It was great!\" Gia đình bạn ấy đã đi đâu?",
     "options": [
-      "Huế",
-      "Hà Nội",
       "Đà Nẵng",
+      "Hà Nội",
+      "Huế",
       "Thành phố Hồ Chí Minh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Huế",
     "hint": "Tìm tên địa danh trong bài.",
     "explanation": "Bài viết \"my family went to Hue\", nghĩa là gia đình đã đi Huế."
@@ -6353,12 +6353,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Football\" là môn thể thao gì?",
     "options": [
-      "Bóng đá",
-      "Bóng rổ",
       "Bóng chuyền",
-      "Cầu lông"
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bóng đá",
     "hint": "Môn thể thao vua.",
     "explanation": "\"Football\" nghĩa là bóng đá."
@@ -6375,9 +6375,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Badminton\" là môn gì?",
     "options": [
       "Cầu lông",
+      "Chạy bộ",
       "Bóng bàn",
-      "Bơi lội",
-      "Chạy bộ"
+      "Bơi lội"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cầu lông",
@@ -6395,12 +6395,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I like _____ football.",
     "options": [
-      "playing",
-      "play",
       "plays",
+      "play",
+      "playing",
       "to playing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "playing",
     "hint": "Sau \"like\" dùng V-ing.",
     "explanation": "Sau \"like\" ta dùng V-ing: \"I like playing football\"."
@@ -6416,12 +6416,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Swimming\" là môn gì?",
     "options": [
-      "Bơi lội",
       "Chạy bộ",
       "Đạp xe",
-      "Nhảy dây"
+      "Nhảy dây",
+      "Bơi lội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bơi lội",
     "hint": "Môn thể thao dưới nước.",
     "explanation": "\"Swimming\" nghĩa là bơi lội."
@@ -6437,12 +6437,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Với môn thể thao có bóng ta dùng động từ nào?",
     "options": [
-      "play",
-      "do",
       "go",
-      "make"
+      "make",
+      "play",
+      "do"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "play",
     "hint": "Ví dụ: play football, play tennis.",
     "explanation": "Với các môn thể thao dùng bóng hoặc thi đấu đối kháng ta dùng động từ \"play\": play football, play badminton."
@@ -6458,12 +6458,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn cụm ĐÚNG:",
     "options": [
-      "go swimming",
       "play swimming",
-      "do swimming",
-      "make swimming"
+      "make swimming",
+      "go swimming",
+      "do swimming"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "go swimming",
     "hint": "Môn kết thúc bằng \"-ing\" thường đi với \"go\".",
     "explanation": "Các hoạt động tận cùng bằng \"-ing\" như swimming, fishing, cycling thường đi với động từ \"go\": \"go swimming\"."
@@ -6479,12 +6479,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "ball",
       "football",
+      "tennis",
       "badminton",
-      "tennis"
+      "ball"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "ball",
     "hint": "Ba từ kia là môn thể thao.",
     "explanation": "\"Football\", \"badminton\", \"tennis\" là các môn thể thao; còn \"ball\" là quả bóng – một đồ vật."
@@ -6500,12 +6500,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "He plays football _____ the school yard.",
     "options": [
-      "in",
       "on",
       "at the",
+      "in",
       "to"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "in",
     "hint": "Ở bên trong một khu vực.",
     "explanation": "Với sân trường (một không gian có ranh giới) ta dùng \"in\": \"in the school yard\"."
@@ -6521,12 +6521,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "My brother plays badminton and goes swimming every week.",
-      "My brother plays badminton and plays swimming every week.",
       "My brother play badminton and go swimming every week.",
-      "My brother goes badminton and plays swimming every week."
+      "My brother goes badminton and plays swimming every week.",
+      "My brother plays badminton and goes swimming every week.",
+      "My brother plays badminton and plays swimming every week."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "My brother plays badminton and goes swimming every week.",
     "hint": "Nhớ quy tắc play + bóng, go + V-ing.",
     "explanation": "Badminton dùng \"play\", còn swimming dùng \"go\"; chủ ngữ \"My brother\" số ít nên cả hai động từ đều thêm \"-s\"."
@@ -6542,12 +6542,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Nam plays football on Monday and Wednesday. He goes swimming on Saturday.\" Nam chơi thể thao mấy ngày một tuần?",
     "options": [
-      "Ba ngày",
-      "Hai ngày",
       "Bốn ngày",
-      "Một ngày"
+      "Một ngày",
+      "Ba ngày",
+      "Hai ngày"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ba ngày",
     "hint": "Đếm tất cả các ngày được nhắc tới.",
     "explanation": "Nam chơi bóng đá 2 ngày (Monday, Wednesday) và bơi 1 ngày (Saturday), tổng cộng 3 ngày."
@@ -6565,8 +6565,8 @@ export const QUESTION_BANK_ENG4 = [
     "options": [
       "Cái đầu",
       "Bàn tay",
-      "Bàn chân",
-      "Cái bụng"
+      "Cái bụng",
+      "Bàn chân"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cái đầu",
@@ -6585,9 +6585,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Hand\" nghĩa là gì?",
     "options": [
       "Bàn tay",
+      "Con mắt",
       "Bàn chân",
-      "Cái đầu",
-      "Con mắt"
+      "Cái đầu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Bàn tay",
@@ -6605,12 +6605,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What’s the matter with you? – I have a _____.",
     "options": [
-      "headache",
-      "book",
       "pen",
-      "park"
+      "headache",
+      "park",
+      "book"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "headache",
     "hint": "\"What’s the matter?\" hỏi bạn bị làm sao.",
     "explanation": "\"What’s the matter with you?\" hỏi bạn bị làm sao, nên trả lời bằng bệnh: \"I have a headache\" (Tôi bị đau đầu)."
@@ -6627,9 +6627,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Toothache\" nghĩa là gì?",
     "options": [
       "Đau răng",
-      "Đau đầu",
       "Đau bụng",
-      "Đau họng"
+      "Đau họng",
+      "Đau đầu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đau răng",
@@ -6648,9 +6648,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Stomachache\" nghĩa là gì?",
     "options": [
       "Đau bụng",
+      "Đau lưng",
       "Đau đầu",
-      "Đau tai",
-      "Đau lưng"
+      "Đau tai"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đau bụng",
@@ -6668,12 +6668,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "You should _____ to the doctor.",
     "options": [
-      "go",
-      "going",
+      "went",
       "goes",
-      "went"
+      "going",
+      "go"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "go",
     "hint": "Sau \"should\" dùng nguyên thể.",
     "explanation": "Sau động từ khuyết thiếu \"should\" ta luôn dùng động từ nguyên thể: \"should go\"."
@@ -6689,12 +6689,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Số nhiều của \"foot\" là:",
     "options": [
-      "feet",
-      "foots",
       "footes",
-      "feets"
+      "feets",
+      "feet",
+      "foots"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "feet",
     "hint": "Danh từ bất quy tắc.",
     "explanation": "\"Foot\" là danh từ bất quy tắc, số nhiều là \"feet\"."
@@ -6710,12 +6710,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "headache",
-      "eye",
       "nose",
-      "ear"
+      "ear",
+      "headache",
+      "eye"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "headache",
     "hint": "Ba từ kia là bộ phận cơ thể.",
     "explanation": "\"Eye\" (mắt), \"nose\" (mũi), \"ear\" (tai) là bộ phận cơ thể; còn \"headache\" là tên một chứng bệnh."
@@ -6731,12 +6731,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "I have a toothache, so I should go to the dentist.",
+      "I have a toothache, so I should to go to the dentist.",
       "I have a toothache, so I should going to the dentist.",
-      "I has a toothache, so I should go to the dentist.",
-      "I have a toothache, so I should to go to the dentist."
+      "I have a toothache, so I should go to the dentist.",
+      "I has a toothache, so I should go to the dentist."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "I have a toothache, so I should go to the dentist.",
     "hint": "Sau \"should\" là nguyên thể, không có \"to\".",
     "explanation": "Sau \"should\" dùng động từ nguyên thể không \"to\" (\"go\"), và chủ ngữ \"I\" dùng \"have\"."
@@ -6752,12 +6752,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Nam has a headache and a fever today. He can’t go to school. His mother takes him to the doctor.\" Vì sao Nam không đi học?",
     "options": [
+      "Vì Nam đi chơi",
       "Vì Nam bị ốm",
       "Vì trời mưa",
-      "Vì hôm nay là Chủ nhật",
-      "Vì Nam đi chơi"
+      "Vì hôm nay là Chủ nhật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì Nam bị ốm",
     "hint": "Bài nói Nam bị gì?",
     "explanation": "Bài viết Nam bị đau đầu (headache) và sốt (fever), tức là bị ốm nên không đi học được."
@@ -6774,9 +6774,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "I _____ swim very well.",
     "options": [
       "can",
+      "canning",
       "cans",
-      "to can",
-      "canning"
+      "to can"
     ],
     "correctIndex": 0,
     "correctAnswer": "can",
@@ -6794,12 +6794,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She can _____ a bike.",
     "options": [
-      "ride",
-      "rides",
+      "to ride",
       "riding",
-      "to ride"
+      "ride",
+      "rides"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ride",
     "hint": "Sau \"can\" dùng nguyên thể.",
     "explanation": "Sau \"can\" ta luôn dùng động từ nguyên thể không \"to\": \"can ride\"."
@@ -6815,12 +6815,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Can’t\" là viết tắt của:",
     "options": [
-      "cannot",
-      "can not to",
       "can no",
-      "do not can"
+      "can not to",
+      "do not can",
+      "cannot"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "cannot",
     "hint": "Dạng phủ định của \"can\".",
     "explanation": "\"Can’t\" là dạng viết tắt của \"cannot\" – phủ định của \"can\"."
@@ -6836,12 +6836,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Can you sing? – _____",
     "options": [
+      "Yes, I am.",
       "Yes, I can.",
       "Yes, I do.",
-      "Yes, I am.",
       "Yes, I can do."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Yes, I can.",
     "hint": "Trả lời ngắn dùng lại \"can\".",
     "explanation": "Câu hỏi với \"Can you...?\" được trả lời ngắn bằng \"Yes, I can\" hoặc \"No, I can’t\"."
@@ -6858,8 +6858,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "He _____ play the piano, but he can play the guitar.",
     "options": [
       "can’t",
-      "doesn’t",
       "isn’t",
+      "doesn’t",
       "don’t"
     ],
     "correctIndex": 0,
@@ -6878,12 +6878,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "What can you do? – I can _____.",
     "options": [
+      "to dance",
       "dance",
       "dancing",
-      "dances",
-      "to dance"
+      "dances"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "dance",
     "hint": "Sau \"can\" là nguyên thể.",
     "explanation": "Sau \"can\" luôn dùng động từ nguyên thể: \"I can dance\"."
@@ -6899,12 +6899,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu hỏi ĐÚNG:",
     "options": [
+      "Can she plays badminton?",
       "Can she play badminton?",
       "She can play badminton?",
-      "Does she can play badminton?",
-      "Can she plays badminton?"
+      "Does she can play badminton?"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Can she play badminton?",
     "hint": "Đảo \"can\" lên đầu câu.",
     "explanation": "Câu hỏi với \"can\" được tạo bằng cách đảo \"can\" lên trước chủ ngữ: \"Can she play badminton?\""
@@ -6920,12 +6920,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Birds _____ fly, but fish _____.",
     "options": [
-      "can – can’t",
       "can’t – can",
+      "can – can’t",
       "can – can",
       "can’t – can’t"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "can – can’t",
     "hint": "Loài nào bay được?",
     "explanation": "Chim bay được nên dùng \"can fly\"; cá không bay được nên dùng \"can’t\"."
@@ -6941,12 +6941,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "My sister can draw well, but she can’t sing.",
       "My sister cans draw well, but she can’t sings.",
       "My sister can draws well, but she can’t sing.",
-      "My sister can to draw well, but she can’t to sing."
+      "My sister can to draw well, but she can’t to sing.",
+      "My sister can draw well, but she can’t sing."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "My sister can draw well, but she can’t sing.",
     "hint": "\"Can\" không thêm \"-s\", sau nó là nguyên thể trần.",
     "explanation": "\"Can\" và \"can’t\" không bao giờ thêm \"-s\", và động từ đi sau luôn ở dạng nguyên thể không \"to\"."
@@ -6983,12 +6983,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Yesterday she _____ at school.",
     "options": [
-      "was",
       "were",
       "is",
-      "are"
+      "are",
+      "was"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "was",
     "hint": "\"She\" số ít ở quá khứ.",
     "explanation": "Chủ ngữ số ít \"She\" ở quá khứ của to be dùng \"was\"."
@@ -7004,12 +7004,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I can _____ the guitar.",
     "options": [
-      "play",
       "plays",
+      "play",
       "playing",
       "to play"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "play",
     "hint": "Sau \"can\" là nguyên thể.",
     "explanation": "Sau \"can\" ta dùng động từ nguyên thể không \"to\": \"can play\"."
@@ -7025,12 +7025,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Football\" là môn gì?",
     "options": [
-      "Bóng đá",
       "Cầu lông",
       "Bơi lội",
-      "Bóng bàn"
+      "Bóng bàn",
+      "Bóng đá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bóng đá",
     "hint": "Môn thể thao vua.",
     "explanation": "\"Football\" nghĩa là bóng đá."
@@ -7047,9 +7047,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "\"Headache\" nghĩa là gì?",
     "options": [
       "Đau đầu",
+      "Đau họng",
       "Đau bụng",
-      "Đau răng",
-      "Đau họng"
+      "Đau răng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đau đầu",
@@ -7067,12 +7067,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Last week we _____ to the zoo.",
     "options": [
+      "going",
       "went",
       "go",
-      "goes",
-      "going"
+      "goes"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "went",
     "hint": "\"Last week\" báo hiệu quá khứ.",
     "explanation": "\"Last week\" là dấu hiệu quá khứ, và quá khứ của \"go\" là \"went\"."
@@ -7089,9 +7089,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "They _____ not at home yesterday.",
     "options": [
       "were",
-      "was",
       "are",
-      "do"
+      "do",
+      "was"
     ],
     "correctIndex": 0,
     "correctAnswer": "were",
@@ -7109,12 +7109,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn cụm ĐÚNG:",
     "options": [
-      "go fishing",
       "play fishing",
-      "do fishing",
-      "make fishing"
+      "go fishing",
+      "make fishing",
+      "do fishing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "go fishing",
     "hint": "Hoạt động tận cùng \"-ing\" đi với \"go\".",
     "explanation": "Các hoạt động tận cùng bằng \"-ing\" như fishing, swimming, cycling đi với động từ \"go\"."
@@ -7131,9 +7131,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "Chọn từ khác loại:",
     "options": [
       "doctor",
-      "hand",
       "eye",
-      "nose"
+      "nose",
+      "hand"
     ],
     "correctIndex": 0,
     "correctAnswer": "doctor",
@@ -7151,12 +7151,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG:",
     "options": [
-      "Last Sunday, Nam played football and watched TV.",
-      "Last Sunday, Nam play football and watched TV.",
       "Last Sunday, Nam played football and watch TV.",
-      "Last Sunday, Nam did played football and watched TV."
+      "Last Sunday, Nam play football and watched TV.",
+      "Last Sunday, Nam did played football and watched TV.",
+      "Last Sunday, Nam played football and watched TV."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Last Sunday, Nam played football and watched TV.",
     "hint": "Cả hai động từ đều ở quá khứ.",
     "explanation": "\"Last Sunday\" báo hiệu quá khứ nên cả hai động từ đều thêm \"-ed\": \"played\" và \"watched\"."
@@ -7172,12 +7172,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Last summer, my family went to Nha Trang. We swam in the sea and ate seafood. The weather was hot and sunny.\" Thời tiết lúc đó thế nào?",
     "options": [
-      "Nóng và nắng",
-      "Lạnh và mưa",
       "Mát và có gió",
+      "Lạnh và mưa",
+      "Nóng và nắng",
       "Có tuyết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nóng và nắng",
     "hint": "Tìm câu nói về \"weather\".",
     "explanation": "Bài viết \"The weather was hot and sunny\", nghĩa là trời nóng và nắng."
@@ -7193,12 +7193,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Where are you from? – _____",
     "options": [
-      "I’m from Viet Nam.",
       "I’m fine.",
+      "It’s Monday.",
       "I’m ten.",
-      "It’s Monday."
+      "I’m from Viet Nam."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "I’m from Viet Nam.",
     "hint": "Hỏi quê quán.",
     "explanation": "\"Where are you from?\" hỏi bạn đến từ đâu, trả lời \"I’m from + tên nước\"."
@@ -7214,12 +7214,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "\"Doctor\" nghĩa là gì?",
     "options": [
-      "Bác sĩ",
       "Giáo viên",
-      "Nông dân",
-      "Kĩ sư"
+      "Bác sĩ",
+      "Kĩ sư",
+      "Nông dân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bác sĩ",
     "hint": "Người chữa bệnh.",
     "explanation": "\"Doctor\" nghĩa là bác sĩ."
@@ -7235,12 +7235,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "It is very hot in _____.",
     "options": [
-      "summer",
       "winter",
+      "spring",
       "autumn",
-      "spring"
+      "summer"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "summer",
     "hint": "Mùa nóng nhất.",
     "explanation": "Mùa hè (summer) là mùa nóng nhất trong năm."
@@ -7256,12 +7256,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "I can _____ very well.",
     "options": [
-      "swim",
-      "swims",
       "swimming",
-      "to swim"
+      "swim",
+      "to swim",
+      "swims"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "swim",
     "hint": "Sau \"can\" dùng nguyên thể.",
     "explanation": "Sau \"can\" ta luôn dùng động từ nguyên thể: \"I can swim very well\"."
@@ -7277,12 +7277,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She _____ her homework last night.",
     "options": [
-      "did",
       "does",
       "do",
-      "doing"
+      "doing",
+      "did"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "did",
     "hint": "\"Last night\" báo hiệu quá khứ.",
     "explanation": "\"Last night\" là dấu hiệu quá khứ, và quá khứ của \"do\" là \"did\"."
@@ -7298,12 +7298,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "How much is this book? – _____",
     "options": [
-      "It’s twenty thousand dong.",
       "It’s Monday.",
+      "It’s twenty thousand dong.",
       "Yes, it is.",
       "In the bag."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "It’s twenty thousand dong.",
     "hint": "\"How much\" hỏi giá.",
     "explanation": "\"How much...?\" hỏi giá, nên trả lời bằng số tiền."
@@ -7319,12 +7319,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "The children _____ in the yard now.",
     "options": [
-      "are playing",
       "is playing",
+      "are playing",
       "plays",
       "played"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "are playing",
     "hint": "\"Children\" số nhiều + \"now\".",
     "explanation": "\"Children\" là số nhiều nên dùng \"are\", và \"now\" báo hiệu hiện tại tiếp diễn."
@@ -7340,12 +7340,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn từ khác loại:",
     "options": [
-      "library",
-      "shirt",
       "skirt",
-      "shoes"
+      "shoes",
+      "shirt",
+      "library"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "library",
     "hint": "Ba từ kia là quần áo.",
     "explanation": "\"Shirt\", \"skirt\", \"shoes\" là quần áo; còn \"library\" là thư viện – một nơi chốn."
@@ -7382,12 +7382,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"Hoa gets up at 6:00 every day. Yesterday she got up at 5:30 because she had a test.\" So với thường ngày, hôm qua Hoa dậy sớm hơn bao lâu?",
     "options": [
-      "30 phút",
-      "1 giờ",
+      "45 phút",
       "15 phút",
-      "45 phút"
+      "1 giờ",
+      "30 phút"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "30 phút",
     "hint": "Lấy 6:00 trừ 5:30.",
     "explanation": "Thường ngày Hoa dậy lúc 6:00, hôm qua dậy lúc 5:30, vậy sớm hơn 30 phút."
@@ -7404,8 +7404,8 @@ export const QUESTION_BANK_ENG4 = [
     "question": "What’s your name? – _____",
     "options": [
       "My name’s Lan.",
-      "I’m fine.",
       "I’m from Hue.",
+      "I’m fine.",
       "It’s Monday."
     ],
     "correctIndex": 0,
@@ -7445,12 +7445,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "10:00 đọc là:",
     "options": [
-      "ten o’clock",
-      "half past ten",
+      "ten thirty",
       "a quarter past ten",
-      "ten thirty"
+      "ten o’clock",
+      "half past ten"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ten o’clock",
     "hint": "Giờ đúng.",
     "explanation": "Phút bằng 00 nên đọc là \"ten o’clock\"."
@@ -7487,12 +7487,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "He _____ to the park last Sunday.",
     "options": [
+      "going",
       "went",
-      "goes",
       "go",
-      "going"
+      "goes"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "went",
     "hint": "\"Last Sunday\" báo hiệu quá khứ.",
     "explanation": "\"Last Sunday\" là dấu hiệu quá khứ, quá khứ của \"go\" là \"went\"."
@@ -7508,12 +7508,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "She is from England. She is _____.",
     "options": [
-      "English",
-      "England",
       "Englandese",
-      "Englander"
+      "English",
+      "Englander",
+      "England"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "English",
     "hint": "Quốc tịch của England.",
     "explanation": "Quốc tịch của nước England là \"English\"."
@@ -7530,9 +7530,9 @@ export const QUESTION_BANK_ENG4 = [
     "question": "The cat is _____ the table. (trên bàn)",
     "options": [
       "on",
-      "in",
       "under",
-      "behind"
+      "behind",
+      "in"
     ],
     "correctIndex": 0,
     "correctAnswer": "on",
@@ -7550,12 +7550,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Can you play the piano? – _____",
     "options": [
-      "No, I can’t.",
-      "No, I don’t.",
       "No, I am not.",
-      "No, I doesn’t."
+      "No, I don’t.",
+      "No, I doesn’t.",
+      "No, I can’t."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "No, I can’t.",
     "hint": "Trả lời ngắn dùng lại \"can\".",
     "explanation": "Câu hỏi với \"Can you...?\" trả lời phủ định ngắn bằng \"No, I can’t\"."
@@ -7571,12 +7571,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Chọn câu ĐÚNG hoàn toàn:",
     "options": [
-      "My mother is a nurse and she works in a hospital.",
       "My mother is a nurse and she work in a hospital.",
-      "My mother are a nurse and she works in a hospital.",
-      "My mother is nurse and she works in a hospital."
+      "My mother is a nurse and she works in a hospital.",
+      "My mother is nurse and she works in a hospital.",
+      "My mother are a nurse and she works in a hospital."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "My mother is a nurse and she works in a hospital.",
     "hint": "Kiểm tra \"is/are\", mạo từ \"a\" và đuôi \"-s\".",
     "explanation": "Chủ ngữ số ít dùng \"is\"; nghề nghiệp số ít cần mạo từ \"a\"; chủ ngữ \"she\" ở hiện tại đơn thì động từ thêm \"-s\"."
@@ -7592,12 +7592,12 @@ export const QUESTION_BANK_ENG4 = [
     "type": "multiple-choice",
     "question": "Đọc: \"I’m Nam. I’m ten. I like playing football and swimming. My favourite subject is Maths. Last Sunday, I went to the zoo with my family.\" Câu nào KHÔNG đúng?",
     "options": [
-      "Nam thích môn Tiếng Anh nhất.",
-      "Nam mười tuổi.",
       "Nam thích chơi bóng đá.",
-      "Chủ nhật trước Nam đi sở thú."
+      "Chủ nhật trước Nam đi sở thú.",
+      "Nam mười tuổi.",
+      "Nam thích môn Tiếng Anh nhất."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nam thích môn Tiếng Anh nhất.",
     "hint": "Bài nói môn yêu thích là môn nào?",
     "explanation": "Bài viết \"My favourite subject is Maths\" – môn Nam thích nhất là Toán, không phải Tiếng Anh."

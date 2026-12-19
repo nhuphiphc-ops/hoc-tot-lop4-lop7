@@ -268,12 +268,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước ở thể lỏng có màu gì?",
     "options": [
-      "Không màu",
-      "Màu trắng",
       "Màu xanh",
-      "Màu vàng"
+      "Màu trắng",
+      "Màu vàng",
+      "Không màu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không màu",
     "hint": "Nhìn qua cốc nước sạch em thấy gì?",
     "explanation": "Nước tinh khiết không màu, không mùi, không vị. Ta có thể nhìn xuyên qua cốc nước sạch."
@@ -289,12 +289,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước có hình dạng như thế nào?",
     "options": [
-      "Không có hình dạng nhất định, mang hình dạng vật chứa",
       "Luôn có hình cầu",
       "Luôn có hình hộp",
-      "Luôn có hình trụ"
+      "Luôn có hình trụ",
+      "Không có hình dạng nhất định, mang hình dạng vật chứa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không có hình dạng nhất định, mang hình dạng vật chứa",
     "hint": "Rót nước vào cốc và vào chai xem sao.",
     "explanation": "Nước ở thể lỏng không có hình dạng nhất định; nó mang hình dạng của vật chứa nó."
@@ -310,12 +310,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước chảy theo hướng nào?",
     "options": [
-      "Từ cao xuống thấp",
       "Từ thấp lên cao",
       "Chỉ chảy ngang",
+      "Từ cao xuống thấp",
       "Không chảy được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Từ cao xuống thấp",
     "hint": "Quan sát nước mưa trên mái nhà.",
     "explanation": "Nước luôn chảy từ nơi cao xuống nơi thấp, đó là lí do nước mưa chảy từ mái nhà xuống sân."
@@ -331,12 +331,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất nào sau đây TAN được trong nước?",
     "options": [
-      "Muối ăn",
+      "Sỏi",
       "Cát",
-      "Dầu ăn",
-      "Sỏi"
+      "Muối ăn",
+      "Dầu ăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Muối ăn",
     "hint": "Thử khuấy từng chất vào cốc nước.",
     "explanation": "Muối ăn tan trong nước tạo thành nước muối. Cát, sỏi không tan; dầu ăn không tan mà nổi lên trên."
@@ -373,12 +373,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào sau đây KHÔNG cho nước thấm qua?",
     "options": [
-      "Túi ni lông",
       "Khăn bông",
+      "Miếng vải",
       "Tờ giấy",
-      "Miếng vải"
+      "Túi ni lông"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Túi ni lông",
     "hint": "Vật nào dùng để đựng nước không bị rò?",
     "explanation": "Túi ni lông không cho nước thấm qua nên được dùng để đựng hoặc che chắn nước. Vải, giấy, bông đều thấm nước."
@@ -394,12 +394,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi khuấy đường vào nước ta không còn nhìn thấy hạt đường?",
     "options": [
-      "Vì đường đã tan và phân tán đều trong nước",
       "Vì đường biến mất hoàn toàn",
+      "Vì đường đã tan và phân tán đều trong nước",
       "Vì đường bay hơi lên",
       "Vì đường chìm xuống đáy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đường đã tan và phân tán đều trong nước",
     "hint": "Nếm thử nước xem còn vị ngọt không.",
     "explanation": "Đường tan trong nước và phân tán đều nên ta không nhìn thấy hạt đường nữa, nhưng nếm vẫn thấy ngọt – chứng tỏ đường vẫn còn trong nước."
@@ -436,12 +436,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đổ nước vào một cái phễu đặt trên chai. Nước chảy xuống chai. Điều này thể hiện tính chất nào của nước?",
     "options": [
-      "Nước chảy lan ra và chảy từ cao xuống thấp",
+      "Nước không thấm qua vật nào",
       "Nước hoà tan được chất khác",
       "Nước có hình dạng nhất định",
-      "Nước không thấm qua vật nào"
+      "Nước chảy lan ra và chảy từ cao xuống thấp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nước chảy lan ra và chảy từ cao xuống thấp",
     "hint": "Nước đi theo hướng nào trong phễu?",
     "explanation": "Nước chảy lan ra khắp lòng phễu rồi chảy từ trên cao xuống dưới thấp vào chai, thể hiện tính chất chảy lan và chảy từ cao xuống thấp."
@@ -479,8 +479,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Nước tồn tại ở mấy thể?",
     "options": [
       "Ba thể: rắn, lỏng, khí",
-      "Một thể duy nhất",
       "Hai thể",
+      "Một thể duy nhất",
       "Bốn thể"
     ],
     "correctIndex": 0,
@@ -499,12 +499,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hiện tượng nước biến thành hơi gọi là gì?",
     "options": [
-      "Sự bay hơi",
+      "Sự nóng chảy",
       "Sự ngưng tụ",
       "Sự đông đặc",
-      "Sự nóng chảy"
+      "Sự bay hơi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Sự bay hơi",
     "hint": "Phơi quần áo dưới nắng thì nước đi đâu?",
     "explanation": "Nước ở thể lỏng chuyển thành hơi nước gọi là sự bay hơi. Trời càng nắng, gió càng nhiều thì nước bay hơi càng nhanh."
@@ -520,12 +520,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hiện tượng hơi nước biến thành nước gọi là gì?",
     "options": [
-      "Sự ngưng tụ",
-      "Sự bay hơi",
       "Sự đông đặc",
-      "Sự hoà tan"
+      "Sự hoà tan",
+      "Sự bay hơi",
+      "Sự ngưng tụ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Sự ngưng tụ",
     "hint": "Giọt nước bám ngoài cốc nước đá.",
     "explanation": "Hơi nước gặp lạnh biến thành nước ở thể lỏng, hiện tượng đó gọi là sự ngưng tụ."
@@ -541,12 +541,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước đông đặc thành nước đá ở nhiệt độ nào?",
     "options": [
-      "0 độ C",
-      "100 độ C",
       "50 độ C",
+      "100 độ C",
+      "0 độ C",
       "25 độ C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "0 độ C",
     "hint": "Nhiệt độ nước bắt đầu đóng băng.",
     "explanation": "Nước đông đặc thành nước đá ở 0 độ C. Ngược lại, nước đá nóng chảy thành nước cũng ở 0 độ C."
@@ -562,12 +562,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phơi quần áo ngoài nắng thì nhanh khô hơn trong bóng râm?",
     "options": [
-      "Vì nắng làm nước bay hơi nhanh hơn",
-      "Vì nắng làm nước thấm vào vải",
+      "Vì trong bóng râm không có nước",
       "Vì nắng làm nước đông đặc",
-      "Vì trong bóng râm không có nước"
+      "Vì nắng làm nước thấm vào vải",
+      "Vì nắng làm nước bay hơi nhanh hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nắng làm nước bay hơi nhanh hơn",
     "hint": "Nhiệt độ ảnh hưởng đến tốc độ bay hơi.",
     "explanation": "Nhiệt độ càng cao thì nước bay hơi càng nhanh. Ngoài nắng nhiệt độ cao hơn nên quần áo mau khô hơn."
@@ -583,12 +583,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao bên ngoài cốc nước đá lại có những giọt nước?",
     "options": [
-      "Vì hơi nước trong không khí gặp lạnh ngưng tụ lại",
       "Vì nước trong cốc thấm qua thành cốc",
-      "Vì nước đá tan chảy ra ngoài",
-      "Vì cốc bị nứt"
+      "Vì cốc bị nứt",
+      "Vì hơi nước trong không khí gặp lạnh ngưng tụ lại",
+      "Vì nước đá tan chảy ra ngoài"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì hơi nước trong không khí gặp lạnh ngưng tụ lại",
     "hint": "Hơi nước gặp lạnh thì sao?",
     "explanation": "Hơi nước trong không khí gặp thành cốc lạnh thì ngưng tụ thành những giọt nước bám bên ngoài. Nước không thấm qua thành cốc thuỷ tinh."
@@ -605,8 +605,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Mây được hình thành như thế nào?",
     "options": [
       "Hơi nước bay lên cao gặp lạnh ngưng tụ thành các hạt nước nhỏ",
-      "Nước từ biển bay thẳng lên thành mây",
       "Bụi trên cao kết lại thành mây",
+      "Nước từ biển bay thẳng lên thành mây",
       "Gió thổi cát lên cao tạo thành mây"
     ],
     "correctIndex": 0,
@@ -625,12 +625,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Sắp xếp đúng vòng tuần hoàn của nước: (1) mưa rơi xuống (2) nước bay hơi (3) hơi nước ngưng tụ thành mây",
     "options": [
-      "2 – 3 – 1",
-      "1 – 2 – 3",
       "3 – 1 – 2",
-      "1 – 3 – 2"
+      "1 – 2 – 3",
+      "1 – 3 – 2",
+      "2 – 3 – 1"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "2 – 3 – 1",
     "hint": "Bắt đầu từ nước ở mặt đất.",
     "explanation": "Vòng tuần hoàn: nước bay hơi lên cao (2) → hơi nước ngưng tụ thành mây (3) → hạt nước lớn dần và rơi xuống thành mưa (1)."
@@ -646,12 +646,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đặt hai đĩa nước giống nhau, một đĩa ngoài nắng có gió, một đĩa trong phòng kín. Sau vài giờ đĩa nào cạn nhiều hơn và vì sao?",
     "options": [
-      "Đĩa ngoài nắng, vì nhiệt độ cao và gió làm nước bay hơi nhanh hơn",
       "Đĩa trong phòng, vì phòng kín giữ nhiệt",
       "Hai đĩa cạn như nhau",
-      "Không đĩa nào cạn"
+      "Không đĩa nào cạn",
+      "Đĩa ngoài nắng, vì nhiệt độ cao và gió làm nước bay hơi nhanh hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đĩa ngoài nắng, vì nhiệt độ cao và gió làm nước bay hơi nhanh hơn",
     "hint": "Nắng và gió ảnh hưởng thế nào tới bay hơi?",
     "explanation": "Nhiệt độ cao và gió đều làm tăng tốc độ bay hơi, nên đĩa nước đặt ngoài nắng có gió sẽ cạn nhiều hơn."
@@ -667,12 +667,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nước trong tự nhiên không bao giờ cạn kiệt dù mặt trời làm nước bay hơi liên tục?",
     "options": [
-      "Vì nước bay hơi rồi lại ngưng tụ và rơi xuống thành mưa theo vòng tuần hoàn",
-      "Vì mặt trời chỉ làm bay hơi một lượng rất nhỏ",
+      "Vì nước ngầm không bao giờ chảy ra",
       "Vì nước tự sinh ra thêm",
-      "Vì nước ngầm không bao giờ chảy ra"
+      "Vì mặt trời chỉ làm bay hơi một lượng rất nhỏ",
+      "Vì nước bay hơi rồi lại ngưng tụ và rơi xuống thành mưa theo vòng tuần hoàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nước bay hơi rồi lại ngưng tụ và rơi xuống thành mưa theo vòng tuần hoàn",
     "hint": "Nước đi lên rồi có quay lại không?",
     "explanation": "Nước bay hơi lên cao, ngưng tụ thành mây rồi rơi xuống thành mưa, trở lại sông, biển và mặt đất. Nhờ vòng tuần hoàn khép kín này mà lượng nước trong tự nhiên được giữ ổn định."
@@ -688,12 +688,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước có vai trò gì với cơ thể con người?",
     "options": [
+      "Chỉ để nấu ăn",
       "Giúp cơ thể hấp thụ chất dinh dưỡng và thải chất thừa",
-      "Chỉ để rửa tay",
       "Không có vai trò gì",
-      "Chỉ để nấu ăn"
+      "Chỉ để rửa tay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Giúp cơ thể hấp thụ chất dinh dưỡng và thải chất thừa",
     "hint": "Máu trong cơ thể chứa nhiều gì?",
     "explanation": "Nước chiếm phần lớn cơ thể, giúp hoà tan và vận chuyển chất dinh dưỡng, thải chất cặn bã và điều hoà thân nhiệt."
@@ -709,12 +709,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Cây trồng cần nước để làm gì?",
     "options": [
-      "Để sống, lớn lên và tạo ra thức ăn",
       "Chỉ để rửa lá",
       "Không cần nước",
-      "Chỉ để giữ rễ chặt"
+      "Chỉ để giữ rễ chặt",
+      "Để sống, lớn lên và tạo ra thức ăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Để sống, lớn lên và tạo ra thức ăn",
     "hint": "Không tưới cây thì cây ra sao?",
     "explanation": "Cây cần nước để sống, lớn lên và quang hợp tạo ra chất dinh dưỡng. Thiếu nước cây sẽ héo và chết."
@@ -732,8 +732,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Đọc sách",
       "Nấu cơm",
-      "Tắm rửa",
-      "Tưới cây"
+      "Tưới cây",
+      "Tắm rửa"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đọc sách",
@@ -751,12 +751,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc làm nào giúp tiết kiệm nước?",
     "options": [
+      "Xả nước tràn bể",
       "Khoá vòi nước khi đánh răng",
       "Để vòi nước chảy suốt khi rửa tay",
-      "Rửa xe bằng vòi phun liên tục",
-      "Xả nước tràn bể"
+      "Rửa xe bằng vòi phun liên tục"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Khoá vòi nước khi đánh răng",
     "hint": "Việc nào giữ nước không bị chảy phí?",
     "explanation": "Khoá vòi nước khi đang đánh răng giúp tiết kiệm rất nhiều nước sạch. Các việc còn lại đều gây lãng phí."
@@ -772,12 +772,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phải tiết kiệm nước sạch?",
     "options": [
-      "Vì nước sạch có hạn và tốn công sức, chi phí để xử lí",
-      "Vì nước sạch rất hiếm trên Trái Đất",
       "Vì nước sạch sẽ tự hết trong một năm",
-      "Vì nước sạch không tái tạo được"
+      "Vì nước sạch không tái tạo được",
+      "Vì nước sạch có hạn và tốn công sức, chi phí để xử lí",
+      "Vì nước sạch rất hiếm trên Trái Đất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nước sạch có hạn và tốn công sức, chi phí để xử lí",
     "hint": "Nước sạch đến với ta bằng cách nào?",
     "explanation": "Trái Đất có nhiều nước nhưng nước sạch dùng được thì có hạn, lại phải qua quá trình xử lí tốn công sức và chi phí, nên cần dùng tiết kiệm."
@@ -793,12 +793,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nguồn nước nào sau đây được dùng nhiều nhất trong sinh hoạt gia đình?",
     "options": [
-      "Nước máy đã qua xử lí",
-      "Nước biển",
+      "Nước cống",
       "Nước ao tù",
-      "Nước cống"
+      "Nước biển",
+      "Nước máy đã qua xử lí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nước máy đã qua xử lí",
     "hint": "Nước nào an toàn để ăn uống?",
     "explanation": "Nước máy đã qua xử lí là nguồn nước sạch, an toàn nên được dùng phổ biến trong sinh hoạt gia đình."
@@ -814,12 +814,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Con vật nào sau đây KHÔNG cần nước để sống?",
     "options": [
-      "Không có con vật nào",
       "Con lạc đà",
-      "Con cá",
-      "Con chim"
+      "Không có con vật nào",
+      "Con chim",
+      "Con cá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không có con vật nào",
     "hint": "Mọi sinh vật đều cần gì?",
     "explanation": "Mọi sinh vật đều cần nước để sống. Lạc đà chịu khát giỏi nhưng vẫn cần nước."
@@ -835,12 +835,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc nào sau đây vừa tiết kiệm nước vừa có ích cho cây?",
     "options": [
+      "Xả nước liên tục vào gốc cây",
       "Dùng nước vo gạo để tưới cây",
-      "Đổ nước vo gạo xuống cống",
       "Tưới cây giữa trưa nắng gắt",
-      "Xả nước liên tục vào gốc cây"
+      "Đổ nước vo gạo xuống cống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Dùng nước vo gạo để tưới cây",
     "hint": "Nước vo gạo còn chất gì?",
     "explanation": "Nước vo gạo còn chứa chất dinh dưỡng, dùng để tưới cây vừa tận dụng được nước vừa cung cấp thêm dưỡng chất cho cây."
@@ -856,12 +856,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một vòi nước rò rỉ làm mất 2 lít nước mỗi giờ. Trong một ngày, lượng nước bị lãng phí là bao nhiêu?",
     "options": [
+      "2 lít",
       "48 lít",
       "24 lít",
-      "2 lít",
       "12 lít"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "48 lít",
     "hint": "Một ngày có bao nhiêu giờ?",
     "explanation": "Một ngày có 24 giờ, mỗi giờ mất 2 lít nên lượng nước lãng phí là 2 × 24 = 48 lít."
@@ -877,12 +877,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao vùng bị hạn hán kéo dài thường mất mùa?",
     "options": [
-      "Vì thiếu nước nên cây không quang hợp và phát triển được, dẫn đến chết khô",
-      "Vì hạn hán làm đất quá màu mỡ",
+      "Vì cây không cần nước nhưng cần gió",
       "Vì nắng nhiều nên cây lớn quá nhanh",
-      "Vì cây không cần nước nhưng cần gió"
+      "Vì thiếu nước nên cây không quang hợp và phát triển được, dẫn đến chết khô",
+      "Vì hạn hán làm đất quá màu mỡ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì thiếu nước nên cây không quang hợp và phát triển được, dẫn đến chết khô",
     "hint": "Cây thiếu nước thì điều gì xảy ra?",
     "explanation": "Hạn hán kéo dài khiến cây thiếu nước, không quang hợp và hút chất dinh dưỡng được nên héo, chết khô, dẫn đến mất mùa."
@@ -898,12 +898,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nguyên nhân nào gây ô nhiễm nguồn nước?",
     "options": [
-      "Xả rác và nước thải chưa xử lí xuống sông hồ",
-      "Trồng nhiều cây xanh ven sông",
+      "Nạo vét kênh mương",
       "Dùng nước tiết kiệm",
-      "Nạo vét kênh mương"
+      "Xả rác và nước thải chưa xử lí xuống sông hồ",
+      "Trồng nhiều cây xanh ven sông"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Xả rác và nước thải chưa xử lí xuống sông hồ",
     "hint": "Việc nào làm bẩn nước?",
     "explanation": "Xả rác, nước thải sinh hoạt và nước thải nhà máy chưa qua xử lí xuống sông hồ là nguyên nhân chính gây ô nhiễm nguồn nước."
@@ -919,12 +919,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Uống nước bị ô nhiễm có thể gây bệnh gì?",
     "options": [
-      "Tiêu chảy, đau bụng",
       "Gãy xương",
-      "Cận thị",
-      "Đau răng"
+      "Tiêu chảy, đau bụng",
+      "Đau răng",
+      "Cận thị"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tiêu chảy, đau bụng",
     "hint": "Bệnh liên quan đến đường ruột.",
     "explanation": "Nước ô nhiễm chứa vi khuẩn và chất độc, có thể gây các bệnh đường tiêu hoá như tiêu chảy, tả, đau bụng."
@@ -940,12 +940,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Cách nào giúp diệt vi khuẩn trong nước để uống an toàn?",
     "options": [
-      "Đun sôi nước",
       "Để nước ngoài nắng",
+      "Đun sôi nước",
       "Cho thêm đường",
       "Khuấy mạnh nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đun sôi nước",
     "hint": "Nhiệt độ cao làm gì với vi khuẩn?",
     "explanation": "Đun sôi nước ở 100 độ C sẽ tiêu diệt phần lớn vi khuẩn gây bệnh, giúp nước an toàn để uống."
@@ -962,8 +962,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Lọc nước bằng cát, sỏi giúp loại bỏ gì?",
     "options": [
       "Các chất bẩn không tan như đất, cát",
-      "Toàn bộ vi khuẩn",
       "Muối hoà tan",
+      "Toàn bộ vi khuẩn",
       "Đường hoà tan"
     ],
     "correctIndex": 0,
@@ -982,12 +982,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nước đã lọc trong vẫn cần đun sôi trước khi uống?",
     "options": [
-      "Vì lọc chỉ loại bỏ cặn bẩn, không diệt được vi khuẩn",
       "Vì nước lọc bị mất chất dinh dưỡng",
+      "Vì nước lọc có vị lạ",
       "Vì nước lọc còn quá lạnh",
-      "Vì nước lọc có vị lạ"
+      "Vì lọc chỉ loại bỏ cặn bẩn, không diệt được vi khuẩn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì lọc chỉ loại bỏ cặn bẩn, không diệt được vi khuẩn",
     "hint": "Vi khuẩn có bị cát sỏi giữ lại không?",
     "explanation": "Bể lọc chỉ giữ lại cặn bẩn không tan, còn vi khuẩn rất nhỏ vẫn lọt qua. Vì vậy phải đun sôi để diệt khuẩn trước khi uống."
@@ -1003,12 +1003,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc làm nào giúp bảo vệ nguồn nước?",
     "options": [
-      "Không vứt rác và xác động vật xuống sông hồ",
+      "Xả nước thải trực tiếp ra kênh",
       "Đổ dầu thải xuống cống",
       "Rửa bình phun thuốc sâu ở bờ ao",
-      "Xả nước thải trực tiếp ra kênh"
+      "Không vứt rác và xác động vật xuống sông hồ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không vứt rác và xác động vật xuống sông hồ",
     "hint": "Việc nào giữ nước sạch?",
     "explanation": "Không vứt rác, xác động vật hay đổ chất thải xuống sông hồ là việc làm thiết thực để bảo vệ nguồn nước."
@@ -1025,9 +1025,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Nước máy ở nhà máy nước được xử lí qua các bước chính nào?",
     "options": [
       "Lắng cặn, lọc, khử trùng",
+      "Chỉ pha thêm muối",
       "Chỉ đun sôi",
-      "Chỉ để lắng",
-      "Chỉ pha thêm muối"
+      "Chỉ để lắng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Lắng cặn, lọc, khử trùng",
@@ -1045,12 +1045,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Dấu hiệu nào cho thấy nguồn nước có thể đã bị ô nhiễm?",
     "options": [
-      "Nước có màu lạ, mùi hôi và nhiều rác",
-      "Nước trong suốt không mùi",
       "Nước có nhiều cá sinh sống",
-      "Nước chảy nhanh"
+      "Nước có màu lạ, mùi hôi và nhiều rác",
+      "Nước chảy nhanh",
+      "Nước trong suốt không mùi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nước có màu lạ, mùi hôi và nhiều rác",
     "hint": "Quan sát màu, mùi của nước.",
     "explanation": "Nước có màu lạ, mùi hôi, nổi váng và nhiều rác là dấu hiệu rõ ràng của nguồn nước bị ô nhiễm."
@@ -1067,9 +1067,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Bạn An lọc nước ao qua bông và cát thấy nước trong hơn, rồi uống ngay. Bạn ấy làm vậy có an toàn không? Vì sao?",
     "options": [
       "Không an toàn, vì nước vẫn còn vi khuẩn nên phải đun sôi trước khi uống",
-      "An toàn, vì nước đã trong suốt",
       "An toàn, vì cát đã diệt hết vi khuẩn",
-      "Không an toàn, vì nước sẽ bị mặn"
+      "Không an toàn, vì nước sẽ bị mặn",
+      "An toàn, vì nước đã trong suốt"
     ],
     "correctIndex": 0,
     "correctAnswer": "Không an toàn, vì nước vẫn còn vi khuẩn nên phải đun sôi trước khi uống",
@@ -1087,12 +1087,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao ô nhiễm nguồn nước ở một con sông lại ảnh hưởng đến cả vùng rộng lớn?",
     "options": [
-      "Vì nước sông chảy đi xa, mang chất ô nhiễm lan sang nhiều nơi và ngấm vào đất, nước ngầm",
-      "Vì chất ô nhiễm bay lên không khí rồi rơi xuống",
       "Vì cá mang chất ô nhiễm đi khắp nơi",
-      "Vì gió thổi nước sông đi xa"
+      "Vì gió thổi nước sông đi xa",
+      "Vì nước sông chảy đi xa, mang chất ô nhiễm lan sang nhiều nơi và ngấm vào đất, nước ngầm",
+      "Vì chất ô nhiễm bay lên không khí rồi rơi xuống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nước sông chảy đi xa, mang chất ô nhiễm lan sang nhiều nơi và ngấm vào đất, nước ngầm",
     "hint": "Nước sông chảy đi đâu?",
     "explanation": "Nước sông luôn chảy nên chất ô nhiễm bị cuốn đi xa, đồng thời ngấm xuống đất và mạch nước ngầm, làm ảnh hưởng tới nguồn nước của cả một vùng rộng lớn."
@@ -1108,12 +1108,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Không khí có ở đâu?",
     "options": [
-      "Ở khắp mọi nơi xung quanh chúng ta",
-      "Chỉ ở trên trời cao",
+      "Chỉ ở ngoài đồng",
       "Chỉ ở trong nhà",
-      "Chỉ ở ngoài đồng"
+      "Ở khắp mọi nơi xung quanh chúng ta",
+      "Chỉ ở trên trời cao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ở khắp mọi nơi xung quanh chúng ta",
     "hint": "Em có đang thở không?",
     "explanation": "Không khí có ở khắp mọi nơi xung quanh ta, kể cả trong những chỗ rỗng của vật như trong đất, trong nước."
@@ -1130,9 +1130,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Không khí có màu và mùi như thế nào?",
     "options": [
       "Không màu, không mùi, không vị",
+      "Không màu, mùi hắc",
       "Màu trắng, mùi thơm",
-      "Màu xanh, không mùi",
-      "Không màu, mùi hắc"
+      "Màu xanh, không mùi"
     ],
     "correctIndex": 0,
     "correctAnswer": "Không màu, không mùi, không vị",
@@ -1150,12 +1150,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất khí nào trong không khí cần cho sự thở?",
     "options": [
-      "Ô-xi",
-      "Ni-tơ",
+      "Hơi nước",
       "Khí các-bô-níc",
-      "Hơi nước"
+      "Ni-tơ",
+      "Ô-xi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Ô-xi",
     "hint": "Khí duy trì sự sống.",
     "explanation": "Khí ô-xi trong không khí duy trì sự thở của người và động vật, đồng thời duy trì sự cháy."
@@ -1172,9 +1172,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Chất khí nào chiếm nhiều nhất trong không khí?",
     "options": [
       "Ni-tơ",
-      "Ô-xi",
       "Khí các-bô-níc",
-      "Hơi nước"
+      "Hơi nước",
+      "Ô-xi"
     ],
     "correctIndex": 0,
     "correctAnswer": "Ni-tơ",
@@ -1192,12 +1192,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nhúng một cốc rỗng úp ngược xuống chậu nước, nước không tràn đầy cốc. Điều đó chứng tỏ gì?",
     "options": [
+      "Cốc quá nhỏ",
       "Trong cốc có không khí chiếm chỗ",
       "Cốc bị thủng",
-      "Nước không chảy được",
-      "Cốc quá nhỏ"
+      "Nước không chảy được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trong cốc có không khí chiếm chỗ",
     "hint": "Cái gì đang ở trong cốc?",
     "explanation": "Trong cốc đã có không khí chiếm chỗ nên nước không thể tràn vào đầy cốc. Đây là thí nghiệm chứng minh không khí chiếm chỗ trong không gian."
@@ -1213,12 +1213,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bóp một quả bóng bay đã thổi căng, ta thấy bóng biến dạng rồi trở lại. Điều này chứng tỏ không khí có tính chất gì?",
     "options": [
+      "Không khí có màu",
       "Không khí có thể bị nén lại và giãn ra",
       "Không khí có hình dạng nhất định",
-      "Không khí không chiếm chỗ",
-      "Không khí có màu"
+      "Không khí không chiếm chỗ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không khí có thể bị nén lại và giãn ra",
     "hint": "Bơm xe đạp hoạt động thế nào?",
     "explanation": "Không khí có thể bị nén lại và giãn ra. Nhờ tính chất này mà bơm xe, lốp xe, đệm hơi hoạt động được."
@@ -1234,12 +1234,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao ngọn nến trong lọ kín sẽ tắt sau một lúc?",
     "options": [
-      "Vì khí ô-xi trong lọ đã bị dùng hết",
+      "Vì trong lọ không có không khí ngay từ đầu",
       "Vì nến hết sáp",
-      "Vì lọ quá lạnh",
-      "Vì trong lọ không có không khí ngay từ đầu"
+      "Vì khí ô-xi trong lọ đã bị dùng hết",
+      "Vì lọ quá lạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì khí ô-xi trong lọ đã bị dùng hết",
     "hint": "Sự cháy cần khí nào?",
     "explanation": "Sự cháy cần khí ô-xi. Trong lọ kín, ô-xi bị tiêu thụ dần và hết nên ngọn nến tắt."
@@ -1256,9 +1256,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Không khí có hình dạng như thế nào?",
     "options": [
       "Không có hình dạng nhất định, chiếm đầy vật chứa",
-      "Luôn có hình cầu",
       "Luôn có hình hộp",
-      "Có hình dạng cố định"
+      "Có hình dạng cố định",
+      "Luôn có hình cầu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Không có hình dạng nhất định, chiếm đầy vật chứa",
@@ -1276,12 +1276,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Úp một cái cốc lên ngọn nến đang cháy, nến tắt sau vài giây. Nếu dùng cốc to gấp đôi thì điều gì xảy ra?",
     "options": [
-      "Nến cháy lâu hơn vì có nhiều không khí, tức nhiều ô-xi hơn",
       "Nến tắt ngay lập tức",
-      "Nến cháy mãi không tắt",
-      "Nến tắt nhanh hơn"
+      "Nến tắt nhanh hơn",
+      "Nến cháy lâu hơn vì có nhiều không khí, tức nhiều ô-xi hơn",
+      "Nến cháy mãi không tắt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nến cháy lâu hơn vì có nhiều không khí, tức nhiều ô-xi hơn",
     "hint": "Cốc to chứa nhiều không khí hơn.",
     "explanation": "Cốc to chứa nhiều không khí hơn nên lượng ô-xi cũng nhiều hơn, ngọn nến cháy được lâu hơn rồi mới tắt."
@@ -1298,9 +1298,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao thợ lặn phải mang theo bình khí khi lặn sâu?",
     "options": [
       "Vì dưới nước không có không khí để thở, cần mang theo khí có ô-xi",
-      "Vì bình khí giúp thợ lặn nổi lên",
       "Vì nước có quá nhiều ô-xi",
-      "Vì bình khí giữ ấm cơ thể"
+      "Vì bình khí giữ ấm cơ thể",
+      "Vì bình khí giúp thợ lặn nổi lên"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì dưới nước không có không khí để thở, cần mang theo khí có ô-xi",
@@ -1319,9 +1319,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Gió là gì?",
     "options": [
       "Là không khí chuyển động",
-      "Là hơi nước bay lên",
       "Là ánh sáng mặt trời",
-      "Là bụi bay trong không khí"
+      "Là bụi bay trong không khí",
+      "Là hơi nước bay lên"
     ],
     "correctIndex": 0,
     "correctAnswer": "Là không khí chuyển động",
@@ -1339,12 +1339,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào sau đây hoạt động nhờ sức gió?",
     "options": [
-      "Cối xay gió",
+      "Máy tính",
       "Bóng đèn điện",
-      "Nồi cơm điện",
-      "Máy tính"
+      "Cối xay gió",
+      "Nồi cơm điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cối xay gió",
     "hint": "Vật nào quay khi có gió?",
     "explanation": "Cối xay gió (và tua-bin gió) hoạt động nhờ sức gió làm quay cánh quạt."
@@ -1360,12 +1360,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bão thường kèm theo hiện tượng gì?",
     "options": [
-      "Gió rất mạnh và mưa lớn",
+      "Sương mù nhẹ",
       "Nắng gắt và khô hạn",
       "Tuyết rơi dày",
-      "Sương mù nhẹ"
+      "Gió rất mạnh và mưa lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Gió rất mạnh và mưa lớn",
     "hint": "Bão gây thiệt hại thế nào?",
     "explanation": "Bão là hiện tượng thời tiết nguy hiểm với gió rất mạnh kèm mưa lớn, có thể gây lũ lụt và đổ nhà cửa, cây cối."
@@ -1382,8 +1382,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Khi có tin bão sắp đổ bộ, em nên làm gì?",
     "options": [
       "Ở trong nhà kiên cố và theo dõi thông tin",
-      "Ra bờ biển xem sóng",
       "Trèo lên cây cao",
+      "Ra bờ biển xem sóng",
       "Đi chơi ngoài đồng"
     ],
     "correctIndex": 0,
@@ -1402,12 +1402,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nguyên nhân nào làm không khí chuyển động tạo thành gió?",
     "options": [
-      "Không khí nóng nhẹ bay lên, không khí lạnh nặng tràn tới chiếm chỗ",
+      "Do nước biển bốc hơi",
       "Do Trái Đất rung lắc",
-      "Do cây cối quạt không khí",
-      "Do nước biển bốc hơi"
+      "Không khí nóng nhẹ bay lên, không khí lạnh nặng tràn tới chiếm chỗ",
+      "Do cây cối quạt không khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Không khí nóng nhẹ bay lên, không khí lạnh nặng tràn tới chiếm chỗ",
     "hint": "Không khí nóng và lạnh khác nhau thế nào?",
     "explanation": "Không khí nóng nhẹ hơn nên bay lên cao, không khí lạnh nặng hơn tràn đến chiếm chỗ, tạo thành dòng chuyển động gọi là gió."
@@ -1425,8 +1425,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Vì đất liền nóng lên nhanh hơn, không khí nóng bốc lên và không khí mát từ biển tràn vào",
       "Vì biển nóng hơn đất liền",
-      "Vì sóng biển đẩy không khí vào",
-      "Vì cây trên bờ hút không khí"
+      "Vì cây trên bờ hút không khí",
+      "Vì sóng biển đẩy không khí vào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì đất liền nóng lên nhanh hơn, không khí nóng bốc lên và không khí mát từ biển tràn vào",
@@ -1445,8 +1445,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Trước khi bão đến, việc chuẩn bị nào là cần thiết?",
     "options": [
       "Chằng chống nhà cửa, dự trữ nước uống và thức ăn",
-      "Mở toang hết cửa sổ",
       "Ra sông đánh cá",
+      "Mở toang hết cửa sổ",
       "Cắt điện toàn khu phố"
     ],
     "correctIndex": 0,
@@ -1465,12 +1465,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Con người sử dụng sức gió để làm gì?",
     "options": [
-      "Chạy tua-bin phát điện, đẩy thuyền buồm, phơi khô nông sản",
-      "Chỉ để làm mát",
       "Để nấu chín thức ăn",
-      "Để lọc nước sạch"
+      "Để lọc nước sạch",
+      "Chạy tua-bin phát điện, đẩy thuyền buồm, phơi khô nông sản",
+      "Chỉ để làm mát"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chạy tua-bin phát điện, đẩy thuyền buồm, phơi khô nông sản",
     "hint": "Gió tạo ra năng lượng gì?",
     "explanation": "Con người dùng sức gió để chạy tua-bin phát điện, đẩy thuyền buồm, quay cối xay và phơi khô nông sản, quần áo."
@@ -1487,9 +1487,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Thắp một nén hương đặt gần khe cửa giữa phòng ấm và ngoài trời lạnh, khói hương bay ra ngoài ở phía trên. Điều này chứng tỏ gì?",
     "options": [
       "Không khí nóng trong phòng nhẹ hơn nên bay lên và thoát ra ngoài ở phía trên",
+      "Không khí lạnh nhẹ hơn không khí nóng",
       "Khói hương tự bay lên trời",
-      "Ngoài trời có lực hút khói",
-      "Không khí lạnh nhẹ hơn không khí nóng"
+      "Ngoài trời có lực hút khói"
     ],
     "correctIndex": 0,
     "correctAnswer": "Không khí nóng trong phòng nhẹ hơn nên bay lên và thoát ra ngoài ở phía trên",
@@ -1507,12 +1507,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi bão vào, cây to trơ trọi ở giữa đồng dễ bị đổ hơn cây trong rừng?",
     "options": [
+      "Vì cây trong rừng nhẹ hơn",
       "Vì cây đứng một mình hứng trọn sức gió, còn cây trong rừng được các cây khác che chắn",
-      "Vì cây giữa đồng có rễ ngắn hơn",
       "Vì trong rừng không có gió",
-      "Vì cây trong rừng nhẹ hơn"
+      "Vì cây giữa đồng có rễ ngắn hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì cây đứng một mình hứng trọn sức gió, còn cây trong rừng được các cây khác che chắn",
     "hint": "Cây nào chắn gió cho cây nào?",
     "explanation": "Cây đứng đơn độc phải hứng trọn sức gió mạnh nên dễ đổ; trong rừng các cây mọc sát nhau che chắn và giảm sức gió cho nhau nên ít bị đổ hơn."
@@ -1528,12 +1528,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nguyên nhân nào gây ô nhiễm không khí?",
     "options": [
-      "Khói từ nhà máy, xe cộ và đốt rác",
       "Trồng nhiều cây xanh",
+      "Dùng quạt điện",
       "Đi bộ tới trường",
-      "Dùng quạt điện"
+      "Khói từ nhà máy, xe cộ và đốt rác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Khói từ nhà máy, xe cộ và đốt rác",
     "hint": "Thứ gì bốc lên làm bẩn không khí?",
     "explanation": "Khói bụi từ nhà máy, xe cộ, đốt rơm rạ, đốt rác là những nguyên nhân chính gây ô nhiễm không khí."
@@ -1549,12 +1549,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hít phải không khí ô nhiễm có thể gây bệnh gì?",
     "options": [
-      "Bệnh về đường hô hấp như ho, viêm phổi",
       "Gãy tay",
-      "Sâu răng",
-      "Đau mắt hột"
+      "Bệnh về đường hô hấp như ho, viêm phổi",
+      "Đau mắt hột",
+      "Sâu răng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bệnh về đường hô hấp như ho, viêm phổi",
     "hint": "Bệnh liên quan đến việc thở.",
     "explanation": "Không khí ô nhiễm chứa bụi và khí độc, khi hít vào gây các bệnh đường hô hấp như ho, viêm mũi họng, viêm phổi."
@@ -1570,12 +1570,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc làm nào giúp bảo vệ bầu không khí trong lành?",
     "options": [
+      "Đốt rơm rạ ngoài đồng",
       "Trồng nhiều cây xanh",
       "Đốt rác thải nhựa",
-      "Chạy xe máy khói đen",
-      "Đốt rơm rạ ngoài đồng"
+      "Chạy xe máy khói đen"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trồng nhiều cây xanh",
     "hint": "Cây xanh làm gì với không khí?",
     "explanation": "Trồng cây xanh giúp lọc bụi, hút khí các-bô-níc và nhả khí ô-xi, làm bầu không khí trong lành hơn."
@@ -1591,12 +1591,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi ra đường có nhiều khói bụi, em nên làm gì?",
     "options": [
-      "Đeo khẩu trang",
       "Hít thở thật sâu",
-      "Cởi khẩu trang cho mát",
-      "Chạy nhanh qua chỗ bụi"
+      "Đeo khẩu trang",
+      "Chạy nhanh qua chỗ bụi",
+      "Cởi khẩu trang cho mát"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đeo khẩu trang",
     "hint": "Vật gì che chắn bụi cho mũi?",
     "explanation": "Đeo khẩu trang giúp ngăn bụi và các hạt ô nhiễm đi vào mũi, họng, bảo vệ đường hô hấp."
@@ -1612,12 +1612,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trồng cây xanh giúp giảm ô nhiễm không khí?",
     "options": [
-      "Vì lá cây giữ lại bụi và cây hút khí các-bô-níc, nhả khí ô-xi",
-      "Vì cây hút hết khói lên ngọn",
       "Vì cây làm gió ngừng thổi",
-      "Vì cây tạo ra nhiều hơi nước"
+      "Vì cây tạo ra nhiều hơi nước",
+      "Vì cây hút hết khói lên ngọn",
+      "Vì lá cây giữ lại bụi và cây hút khí các-bô-níc, nhả khí ô-xi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì lá cây giữ lại bụi và cây hút khí các-bô-níc, nhả khí ô-xi",
     "hint": "Quang hợp lấy vào khí gì và thải ra khí gì?",
     "explanation": "Lá cây giữ lại bụi bẩn, đồng thời khi quang hợp cây hút khí các-bô-níc và nhả ra khí ô-xi, giúp không khí trong lành hơn."
@@ -1654,12 +1654,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao không nên đốt rơm rạ ngoài đồng sau vụ gặt?",
     "options": [
-      "Vì khói làm ô nhiễm không khí và gây nguy hiểm cho người đi đường",
-      "Vì rơm rạ rất đắt tiền",
+      "Vì đốt rơm gây mưa nhiều",
       "Vì đốt rơm làm đất tốt hơn",
-      "Vì đốt rơm gây mưa nhiều"
+      "Vì rơm rạ rất đắt tiền",
+      "Vì khói làm ô nhiễm không khí và gây nguy hiểm cho người đi đường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì khói làm ô nhiễm không khí và gây nguy hiểm cho người đi đường",
     "hint": "Đốt rơm sinh ra thứ gì?",
     "explanation": "Đốt rơm rạ sinh ra nhiều khói bụi làm ô nhiễm không khí, gây khó thở và giảm tầm nhìn, nguy hiểm cho người tham gia giao thông."
@@ -1675,12 +1675,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hành động nào KHÔNG giúp bảo vệ không khí?",
     "options": [
-      "Xả rác bừa bãi rồi đốt",
       "Đi xe buýt thay vì xe riêng",
+      "Trồng cây quanh nhà",
       "Vệ sinh đường phố sạch sẽ",
-      "Trồng cây quanh nhà"
+      "Xả rác bừa bãi rồi đốt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Xả rác bừa bãi rồi đốt",
     "hint": "Việc nào tạo thêm khói bụi?",
     "explanation": "Xả rác rồi đốt sinh ra khói và khí độc, làm ô nhiễm không khí. Các việc còn lại đều giúp bảo vệ không khí."
@@ -1697,8 +1697,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao ở thành phố lớn, không khí thường ô nhiễm hơn ở nông thôn?",
     "options": [
       "Vì thành phố có nhiều xe cộ, nhà máy và ít cây xanh hơn",
-      "Vì thành phố ở cao hơn",
       "Vì nông thôn không có không khí",
+      "Vì thành phố ở cao hơn",
       "Vì thành phố nhiều gió hơn"
     ],
     "correctIndex": 0,
@@ -1717,12 +1717,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một khu phố trồng thêm 200 cây xanh dọc đường. Sau vài năm, lợi ích nào sau đây là ĐÚNG?",
     "options": [
-      "Không khí trong lành hơn, giảm bụi và bớt nóng vào mùa hè",
-      "Không khí nóng hơn vì cây toả nhiệt",
       "Bụi tăng lên vì lá rụng",
-      "Gió mạnh hơn nên nhiều bụi hơn"
+      "Không khí nóng hơn vì cây toả nhiệt",
+      "Gió mạnh hơn nên nhiều bụi hơn",
+      "Không khí trong lành hơn, giảm bụi và bớt nóng vào mùa hè"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không khí trong lành hơn, giảm bụi và bớt nóng vào mùa hè",
     "hint": "Cây vừa lọc bụi vừa che nắng.",
     "explanation": "Cây xanh giữ bụi, hút khí các-bô-níc, nhả khí ô-xi và tạo bóng mát, nên khu phố sẽ trong lành hơn, ít bụi hơn và mát hơn vào mùa hè."
@@ -1738,12 +1738,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước tinh khiết có đặc điểm gì?",
     "options": [
-      "Không màu, không mùi, không vị",
       "Màu trắng, có mùi thơm",
       "Màu xanh, vị ngọt",
+      "Không màu, không mùi, không vị",
       "Không màu nhưng có vị mặn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Không màu, không mùi, không vị",
     "hint": "Quan sát một cốc nước sạch.",
     "explanation": "Nước tinh khiết không màu, không mùi, không vị và không có hình dạng nhất định."
@@ -1759,12 +1759,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khí nào cần cho sự thở?",
     "options": [
-      "Khí ô-xi",
       "Khí ni-tơ",
+      "Hơi nước",
       "Khí các-bô-níc",
-      "Hơi nước"
+      "Khí ô-xi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Khí ô-xi",
     "hint": "Khí duy trì sự sống và sự cháy.",
     "explanation": "Khí ô-xi duy trì sự thở của người, động vật và duy trì sự cháy."
@@ -1780,12 +1780,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Gió là gì?",
     "options": [
-      "Không khí chuyển động",
-      "Hơi nước ngưng tụ",
+      "Ánh sáng mặt trời",
       "Bụi bay lên",
-      "Ánh sáng mặt trời"
+      "Không khí chuyển động",
+      "Hơi nước ngưng tụ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Không khí chuyển động",
     "hint": "Ta cảm nhận được khi nào?",
     "explanation": "Gió là không khí chuyển động từ nơi này sang nơi khác."
@@ -1801,12 +1801,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc làm nào bảo vệ nguồn nước?",
     "options": [
-      "Không vứt rác xuống sông hồ",
       "Đổ dầu thải xuống cống",
+      "Xả nước thải ra kênh",
       "Rửa bình thuốc sâu ở ao",
-      "Xả nước thải ra kênh"
+      "Không vứt rác xuống sông hồ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không vứt rác xuống sông hồ",
     "hint": "Việc nào giữ nước sạch?",
     "explanation": "Không vứt rác, không xả chất thải xuống sông hồ là việc làm thiết thực bảo vệ nguồn nước."
@@ -1822,12 +1822,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hiện tượng nào sau đây là sự ngưng tụ?",
     "options": [
+      "Nước đá tan thành nước",
       "Giọt nước bám ngoài cốc nước đá",
       "Quần áo phơi nắng khô dần",
-      "Nước đá tan thành nước",
       "Nước sôi bốc hơi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Giọt nước bám ngoài cốc nước đá",
     "hint": "Hơi nước biến thành nước.",
     "explanation": "Hơi nước trong không khí gặp thành cốc lạnh biến thành giọt nước – đó là sự ngưng tụ. Ba hiện tượng còn lại là bay hơi và nóng chảy."
@@ -1843,12 +1843,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nước không bao giờ cạn kiệt trong tự nhiên?",
     "options": [
-      "Vì có vòng tuần hoàn: bay hơi, ngưng tụ rồi mưa xuống",
       "Vì nước tự sinh ra thêm",
-      "Vì mặt trời tạo ra nước mới",
-      "Vì nước ngầm vô hạn"
+      "Vì có vòng tuần hoàn: bay hơi, ngưng tụ rồi mưa xuống",
+      "Vì nước ngầm vô hạn",
+      "Vì mặt trời tạo ra nước mới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì có vòng tuần hoàn: bay hơi, ngưng tụ rồi mưa xuống",
     "hint": "Nước đi lên rồi quay lại.",
     "explanation": "Nhờ vòng tuần hoàn của nước (bay hơi → ngưng tụ thành mây → mưa rơi xuống) mà lượng nước trong tự nhiên được duy trì."
@@ -1864,12 +1864,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao ngọn nến trong lọ kín bị tắt?",
     "options": [
+      "Vì trong lọ có quá nhiều ô-xi",
       "Vì khí ô-xi trong lọ đã hết",
       "Vì lọ hút hết ánh sáng",
-      "Vì nến hết sáp",
-      "Vì trong lọ có quá nhiều ô-xi"
+      "Vì nến hết sáp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì khí ô-xi trong lọ đã hết",
     "hint": "Sự cháy cần khí gì?",
     "explanation": "Sự cháy cần khí ô-xi. Trong lọ kín, ô-xi bị dùng hết nên nến tắt."
@@ -1885,12 +1885,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất nào sau đây KHÔNG tan trong nước?",
     "options": [
-      "Cát",
       "Muối ăn",
       "Đường",
+      "Cát",
       "Bột canh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cát",
     "hint": "Khuấy thử vào cốc nước.",
     "explanation": "Cát không tan trong nước mà lắng xuống đáy. Muối, đường, bột canh đều tan được."
@@ -1906,12 +1906,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đặt một chậu cây trong phòng kín có ánh sáng. Sau nhiều ngày cây vẫn sống. Điều này chứng tỏ trong phòng có gì?",
     "options": [
+      "Chỉ có hơi nước",
       "Có không khí chứa khí các-bô-níc cho cây quang hợp và ô-xi cho cây hô hấp",
       "Không có không khí",
-      "Chỉ có hơi nước",
       "Chỉ có khí ni-tơ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Có không khí chứa khí các-bô-níc cho cây quang hợp và ô-xi cho cây hô hấp",
     "hint": "Cây cần khí gì để quang hợp?",
     "explanation": "Cây quang hợp cần khí các-bô-níc và hô hấp cần khí ô-xi. Cây vẫn sống chứng tỏ trong phòng có không khí chứa các khí đó."
@@ -1927,12 +1927,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao vào mùa đông, hơi thở của ta nhìn thấy được như làn khói trắng?",
     "options": [
+      "Vì hơi thở đông đặc thành đá",
       "Vì hơi nước trong hơi thở gặp không khí lạnh nên ngưng tụ thành hạt nước nhỏ",
-      "Vì phổi thải ra khói",
       "Vì mùa đông không khí có màu trắng",
-      "Vì hơi thở đông đặc thành đá"
+      "Vì phổi thải ra khói"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì hơi nước trong hơi thở gặp không khí lạnh nên ngưng tụ thành hạt nước nhỏ",
     "hint": "Hơi nước gặp lạnh thì sao?",
     "explanation": "Hơi thở chứa nhiều hơi nước; khi gặp không khí lạnh mùa đông, hơi nước ngưng tụ thành vô số hạt nước rất nhỏ nên ta nhìn thấy như làn khói trắng."
@@ -1949,9 +1949,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vật nào sau đây TỰ phát sáng?",
     "options": [
       "Mặt Trời",
+      "Quyển sách",
       "Mặt Trăng",
-      "Cái gương",
-      "Quyển sách"
+      "Cái gương"
     ],
     "correctIndex": 0,
     "correctAnswer": "Mặt Trời",
@@ -1969,12 +1969,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao ta nhìn thấy quyển sách?",
     "options": [
-      "Vì ánh sáng từ quyển sách truyền tới mắt ta",
       "Vì mắt ta phát ra ánh sáng chiếu vào sách",
       "Vì sách tự phát sáng",
+      "Vì ánh sáng từ quyển sách truyền tới mắt ta",
       "Vì sách có màu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì ánh sáng từ quyển sách truyền tới mắt ta",
     "hint": "Ánh sáng đi từ vật tới mắt.",
     "explanation": "Ta nhìn thấy một vật khi có ánh sáng từ vật đó truyền vào mắt ta. Sách không tự phát sáng mà hắt lại ánh sáng chiếu vào nó."
@@ -1990,12 +1990,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trong phòng tối hoàn toàn không có ánh sáng, ta có nhìn thấy vật không?",
     "options": [
-      "Không, vì không có ánh sáng truyền tới mắt",
       "Có, nếu mở to mắt",
-      "Có, nếu vật màu trắng",
-      "Có, nếu đứng thật gần"
+      "Có, nếu đứng thật gần",
+      "Không, vì không có ánh sáng truyền tới mắt",
+      "Có, nếu vật màu trắng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Không, vì không có ánh sáng truyền tới mắt",
     "hint": "Mắt cần gì để nhìn?",
     "explanation": "Không có ánh sáng thì không có ánh sáng truyền từ vật tới mắt, nên ta không nhìn thấy gì cả."
@@ -2011,12 +2011,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào sau đây là nguồn sáng nhân tạo?",
     "options": [
-      "Bóng đèn điện",
       "Mặt Trời",
       "Ngôi sao",
-      "Con đom đóm"
+      "Con đom đóm",
+      "Bóng đèn điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bóng đèn điện",
     "hint": "Do con người tạo ra.",
     "explanation": "Bóng đèn điện là nguồn sáng nhân tạo do con người chế tạo. Mặt Trời, ngôi sao, đom đóm là nguồn sáng tự nhiên."
@@ -2055,8 +2055,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Vì Mặt Trăng phản chiếu ánh sáng của Mặt Trời",
       "Vì Mặt Trăng tự cháy sáng",
-      "Vì Mặt Trăng có đèn",
-      "Vì Mặt Trăng hút ánh sáng của sao"
+      "Vì Mặt Trăng hút ánh sáng của sao",
+      "Vì Mặt Trăng có đèn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì Mặt Trăng phản chiếu ánh sáng của Mặt Trời",
@@ -2075,9 +2075,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Nhóm nào dưới đây gồm toàn vật tự phát sáng?",
     "options": [
       "Mặt Trời, ngọn nến đang cháy, bóng đèn đang bật",
+      "Bóng đèn tắt, nến chưa thắp, sách",
       "Mặt Trăng, gương, sách",
-      "Mặt Trời, gương, bàn",
-      "Bóng đèn tắt, nến chưa thắp, sách"
+      "Mặt Trời, gương, bàn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Mặt Trời, ngọn nến đang cháy, bóng đèn đang bật",
@@ -2096,8 +2096,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao ban ngày ta không cần bật đèn trong phòng có cửa sổ lớn?",
     "options": [
       "Vì ánh sáng Mặt Trời chiếu vào đủ để nhìn rõ",
-      "Vì ban ngày mắt nhìn tốt hơn",
       "Vì đèn không sáng vào ban ngày",
+      "Vì ban ngày mắt nhìn tốt hơn",
       "Vì tường tự phát sáng"
     ],
     "correctIndex": 0,
@@ -2116,12 +2116,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đặt một quyển sách trong hộp kín hoàn toàn, khoét một lỗ nhỏ để nhìn vào. Ta có thấy sách không? Vì sao?",
     "options": [
+      "Thấy được nếu nhìn thật lâu",
       "Không thấy, vì không có ánh sáng chiếu vào sách để hắt tới mắt",
       "Thấy rõ, vì có lỗ nhìn",
-      "Thấy mờ, vì sách tự phát sáng yếu",
-      "Thấy được nếu nhìn thật lâu"
+      "Thấy mờ, vì sách tự phát sáng yếu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không thấy, vì không có ánh sáng chiếu vào sách để hắt tới mắt",
     "hint": "Trong hộp kín có ánh sáng không?",
     "explanation": "Trong hộp kín không có ánh sáng nên không có ánh sáng nào từ quyển sách truyền tới mắt ta qua lỗ nhỏ, vì vậy ta không nhìn thấy quyển sách."
@@ -2137,12 +2137,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao cây trồng trong nhà thiếu ánh sáng thường có lá vàng nhạt và thân mảnh, vươn dài?",
     "options": [
-      "Vì thiếu ánh sáng cây quang hợp kém và vươn dài để tìm nguồn sáng",
-      "Vì thiếu ánh sáng cây hút quá nhiều nước",
+      "Vì cây trong nhà lớn nhanh hơn",
       "Vì trong nhà không có không khí",
-      "Vì cây trong nhà lớn nhanh hơn"
+      "Vì thiếu ánh sáng cây hút quá nhiều nước",
+      "Vì thiếu ánh sáng cây quang hợp kém và vươn dài để tìm nguồn sáng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thiếu ánh sáng cây quang hợp kém và vươn dài để tìm nguồn sáng",
     "hint": "Cây làm gì khi thiếu ánh sáng?",
     "explanation": "Thiếu ánh sáng, cây quang hợp kém nên lá vàng nhạt, thiếu chất dinh dưỡng; đồng thời cây vươn thân dài về phía có ánh sáng để tìm nguồn sáng."
@@ -2159,9 +2159,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Ánh sáng truyền đi theo đường như thế nào?",
     "options": [
       "Theo đường thẳng",
-      "Theo đường cong",
+      "Theo đường tròn",
       "Theo đường gấp khúc",
-      "Theo đường tròn"
+      "Theo đường cong"
     ],
     "correctIndex": 0,
     "correctAnswer": "Theo đường thẳng",
@@ -2179,12 +2179,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào cho hầu hết ánh sáng truyền qua?",
     "options": [
-      "Tấm kính trong",
       "Tấm bìa các-tông",
+      "Tấm kính trong",
       "Quyển sách",
       "Tấm gỗ dày"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tấm kính trong",
     "hint": "Vật nào nhìn xuyên qua được?",
     "explanation": "Tấm kính trong cho hầu hết ánh sáng truyền qua nên ta nhìn xuyên qua được. Bìa, sách, gỗ đều chắn ánh sáng."
@@ -2200,12 +2200,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bóng của vật xuất hiện ở đâu?",
     "options": [
-      "Ở phía sau vật, đối diện với nguồn sáng",
+      "Ở bên trong vật",
       "Ở phía trước vật, cùng phía nguồn sáng",
       "Ở bên trên vật",
-      "Ở bên trong vật"
+      "Ở phía sau vật, đối diện với nguồn sáng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Ở phía sau vật, đối diện với nguồn sáng",
     "hint": "Ánh sáng chiếu từ đâu tới?",
     "explanation": "Vật cản sáng chặn đường truyền của ánh sáng, tạo ra vùng tối phía sau nó – đó chính là bóng của vật."
@@ -2221,12 +2221,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao vật cản sáng lại tạo ra bóng?",
     "options": [
-      "Vì ánh sáng truyền thẳng và bị vật chặn lại",
-      "Vì vật hút hết ánh sáng",
       "Vì vật phát ra bóng tối",
-      "Vì ánh sáng đi vòng qua vật"
+      "Vì ánh sáng đi vòng qua vật",
+      "Vì vật hút hết ánh sáng",
+      "Vì ánh sáng truyền thẳng và bị vật chặn lại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì ánh sáng truyền thẳng và bị vật chặn lại",
     "hint": "Ánh sáng đi thẳng nên không vòng qua được.",
     "explanation": "Ánh sáng truyền theo đường thẳng nên khi gặp vật cản, phần ánh sáng bị chặn lại tạo thành vùng tối phía sau vật gọi là bóng."
@@ -2242,12 +2242,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi đưa vật lại gần nguồn sáng thì bóng của vật thay đổi thế nào?",
     "options": [
-      "Bóng to ra",
+      "Bóng biến mất",
       "Bóng nhỏ đi",
-      "Bóng không đổi",
-      "Bóng biến mất"
+      "Bóng to ra",
+      "Bóng không đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bóng to ra",
     "hint": "Thử với đèn pin và bàn tay.",
     "explanation": "Khi vật lại gần nguồn sáng, vật chắn được nhiều tia sáng hơn nên bóng của nó in trên màn sẽ to ra."
@@ -2263,12 +2263,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Buổi trưa, bóng của cây trên mặt đất như thế nào so với buổi chiều?",
     "options": [
-      "Ngắn hơn, vì Mặt Trời ở cao gần đỉnh đầu",
       "Dài hơn, vì Mặt Trời ở cao",
       "Bằng nhau",
+      "Ngắn hơn, vì Mặt Trời ở cao gần đỉnh đầu",
       "Không có bóng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ngắn hơn, vì Mặt Trời ở cao gần đỉnh đầu",
     "hint": "Vị trí Mặt Trời buổi trưa ở đâu?",
     "explanation": "Buổi trưa Mặt Trời lên cao gần đỉnh đầu, ánh sáng chiếu gần như thẳng đứng nên bóng ngắn. Buổi chiều Mặt Trời xuống thấp, ánh sáng chiếu xiên nên bóng dài ra."
@@ -2284,12 +2284,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nhóm nào gồm toàn vật CHO ánh sáng truyền qua?",
     "options": [
-      "Kính trong, nước trong, không khí",
       "Kính trong, gỗ, bìa",
+      "Không khí, tường, cửa sắt",
       "Nước trong, sách, gương",
-      "Không khí, tường, cửa sắt"
+      "Kính trong, nước trong, không khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Kính trong, nước trong, không khí",
     "hint": "Vật nào nhìn xuyên qua được?",
     "explanation": "Kính trong, nước trong và không khí đều cho ánh sáng truyền qua nên ta nhìn xuyên qua chúng được."
@@ -2305,12 +2305,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hiện tượng nhật thực xảy ra khi nào?",
     "options": [
-      "Khi Mặt Trăng che khuất ánh sáng Mặt Trời chiếu tới Trái Đất",
-      "Khi Mặt Trời tắt đi",
       "Khi Trái Đất tự phát sáng",
+      "Khi Mặt Trời tắt đi",
+      "Khi Mặt Trăng che khuất ánh sáng Mặt Trời chiếu tới Trái Đất",
       "Khi trời có nhiều mây"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khi Mặt Trăng che khuất ánh sáng Mặt Trời chiếu tới Trái Đất",
     "hint": "Vật nào chắn giữa Mặt Trời và Trái Đất?",
     "explanation": "Nhật thực xảy ra khi Mặt Trăng đi vào giữa Mặt Trời và Trái Đất, chắn ánh sáng Mặt Trời và tạo bóng trên Trái Đất."
@@ -2326,12 +2326,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chiếu đèn pin vào một quả bóng cách tường 20 cm rồi dịch quả bóng lại gần tường còn 5 cm. Bóng trên tường thay đổi thế nào?",
     "options": [
-      "Bóng nhỏ lại và rõ nét hơn",
-      "Bóng to ra và mờ đi",
       "Bóng không thay đổi",
-      "Bóng biến mất"
+      "Bóng biến mất",
+      "Bóng nhỏ lại và rõ nét hơn",
+      "Bóng to ra và mờ đi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bóng nhỏ lại và rõ nét hơn",
     "hint": "Vật xa nguồn sáng hơn thì bóng thế nào?",
     "explanation": "Khi quả bóng lại gần tường, tức là ra xa đèn pin hơn, nó chắn được ít tia sáng hơn nên bóng in trên tường nhỏ lại và có viền rõ nét hơn."
@@ -2347,12 +2347,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi đọc sách ta không nên để bóng của tay hoặc đầu che lên trang sách?",
     "options": [
-      "Vì vùng bóng thiếu ánh sáng làm mắt phải điều tiết nhiều, dễ mỏi và hại mắt",
-      "Vì bóng làm chữ biến mất",
       "Vì bóng làm sách bị bẩn",
-      "Vì bóng làm sách nóng lên"
+      "Vì bóng làm chữ biến mất",
+      "Vì bóng làm sách nóng lên",
+      "Vì vùng bóng thiếu ánh sáng làm mắt phải điều tiết nhiều, dễ mỏi và hại mắt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì vùng bóng thiếu ánh sáng làm mắt phải điều tiết nhiều, dễ mỏi và hại mắt",
     "hint": "Vùng có bóng thì sáng hay tối?",
     "explanation": "Vùng bị bóng che thiếu ánh sáng nên chữ mờ, mắt phải điều tiết nhiều để nhìn rõ, lâu ngày gây mỏi mắt và có thể dẫn tới cận thị. Vì vậy nên đặt đèn ở phía đối diện tay cầm bút."
@@ -2368,12 +2368,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Có nên nhìn thẳng vào Mặt Trời không?",
     "options": [
-      "Không, vì ánh sáng quá mạnh sẽ làm hỏng mắt",
       "Có, để luyện mắt sáng hơn",
+      "Không, vì ánh sáng quá mạnh sẽ làm hỏng mắt",
       "Có, nếu chỉ nhìn một lúc",
       "Có, vào buổi trưa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không, vì ánh sáng quá mạnh sẽ làm hỏng mắt",
     "hint": "Ánh sáng Mặt Trời rất mạnh.",
     "explanation": "Ánh sáng Mặt Trời rất mạnh, nhìn thẳng vào có thể làm tổn thương võng mạc và gây hỏng mắt vĩnh viễn."
@@ -2389,12 +2389,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đọc sách trong điều kiện nào là tốt cho mắt?",
     "options": [
-      "Nơi có đủ ánh sáng, không quá chói",
-      "Nơi tối om",
       "Dưới nắng gắt",
-      "Nơi ánh sáng chớp nháy"
+      "Nơi tối om",
+      "Nơi ánh sáng chớp nháy",
+      "Nơi có đủ ánh sáng, không quá chói"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nơi có đủ ánh sáng, không quá chói",
     "hint": "Không quá tối cũng không quá chói.",
     "explanation": "Nên đọc sách ở nơi đủ ánh sáng, không quá tối cũng không quá chói, để mắt không phải điều tiết quá nhiều."
@@ -2410,12 +2410,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Tư thế ngồi học đúng giúp bảo vệ mắt là:",
     "options": [
-      "Ngồi thẳng lưng, mắt cách sách khoảng 25 – 30 cm",
-      "Cúi sát mặt vào trang sách",
       "Nằm đọc sách",
-      "Vừa đi vừa đọc"
+      "Vừa đi vừa đọc",
+      "Cúi sát mặt vào trang sách",
+      "Ngồi thẳng lưng, mắt cách sách khoảng 25 – 30 cm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Ngồi thẳng lưng, mắt cách sách khoảng 25 – 30 cm",
     "hint": "Khoảng cách vừa phải.",
     "explanation": "Ngồi thẳng lưng và giữ khoảng cách mắt tới sách khoảng 25 – 30 cm giúp mắt không phải điều tiết quá nhiều, phòng tránh cận thị."
@@ -2452,12 +2452,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao không nên đọc sách ở nơi thiếu ánh sáng?",
     "options": [
+      "Vì thiếu sáng làm sách hỏng",
       "Vì mắt phải điều tiết nhiều, lâu ngày dẫn đến mỏi mắt và cận thị",
       "Vì sách sẽ mờ chữ đi",
-      "Vì thiếu sáng làm sách hỏng",
       "Vì mắt sẽ tự phát sáng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì mắt phải điều tiết nhiều, lâu ngày dẫn đến mỏi mắt và cận thị",
     "hint": "Mắt phải làm việc thế nào khi thiếu sáng?",
     "explanation": "Khi thiếu ánh sáng, mắt phải điều tiết liên tục để nhìn rõ chữ. Kéo dài tình trạng này gây mỏi mắt và có thể dẫn tới cận thị."
@@ -2475,8 +2475,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Để bóng của tay không che lên chỗ đang viết",
       "Để đèn không bị đổ",
-      "Để tiết kiệm điện",
-      "Để đèn sáng hơn"
+      "Để đèn sáng hơn",
+      "Để tiết kiệm điện"
     ],
     "correctIndex": 0,
     "correctAnswer": "Để bóng của tay không che lên chỗ đang viết",
@@ -2495,8 +2495,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Thói quen nào có hại cho mắt?",
     "options": [
       "Xem điện thoại liên tục nhiều giờ trong bóng tối",
-      "Nghỉ mắt sau mỗi 30 phút học",
       "Ăn nhiều rau củ màu vàng, đỏ",
+      "Nghỉ mắt sau mỗi 30 phút học",
       "Học ở nơi đủ ánh sáng"
     ],
     "correctIndex": 0,
@@ -2515,12 +2515,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất nào sau đây tốt cho mắt, có nhiều trong cà rốt và bí đỏ?",
     "options": [
-      "Vi-ta-min A",
       "Vi-ta-min C",
+      "Chất béo",
       "Chất đạm",
-      "Chất béo"
+      "Vi-ta-min A"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vi-ta-min A",
     "hint": "Vi-ta-min giúp mắt sáng.",
     "explanation": "Vi-ta-min A có nhiều trong cà rốt, bí đỏ, gan, giúp mắt sáng và phòng bệnh quáng gà."
@@ -2536,12 +2536,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bạn Nam thường nằm đọc truyện trong phòng chỉ bật đèn ngủ mờ, mỗi tối hơn một giờ. Điều gì có thể xảy ra và em khuyên bạn thế nào?",
     "options": [
-      "Nam dễ bị mỏi mắt và cận thị; nên ngồi thẳng đọc ở nơi đủ ánh sáng và nghỉ mắt sau 30 phút",
       "Không sao cả, vì mắt sẽ quen dần",
-      "Nam nên đọc gần hơn để nhìn rõ hơn",
-      "Nam nên tắt hẳn đèn cho mắt đỡ chói"
+      "Nam dễ bị mỏi mắt và cận thị; nên ngồi thẳng đọc ở nơi đủ ánh sáng và nghỉ mắt sau 30 phút",
+      "Nam nên tắt hẳn đèn cho mắt đỡ chói",
+      "Nam nên đọc gần hơn để nhìn rõ hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nam dễ bị mỏi mắt và cận thị; nên ngồi thẳng đọc ở nơi đủ ánh sáng và nghỉ mắt sau 30 phút",
     "hint": "Kết hợp thiếu sáng và tư thế nằm.",
     "explanation": "Nằm đọc dưới ánh sáng yếu khiến khoảng cách mắt – sách không ổn định và mắt phải điều tiết liên tục, dễ gây mỏi mắt và cận thị. Nên ngồi thẳng, đọc nơi đủ sáng và cho mắt nghỉ sau mỗi 30 phút."
@@ -2557,12 +2557,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao sau khi nhìn màn hình lâu, ta nên nhìn ra xa vài phút?",
     "options": [
-      "Vì nhìn xa giúp mắt được thư giãn, giảm căng thẳng cho cơ mắt",
       "Vì nhìn xa làm mắt to ra",
-      "Vì nhìn xa giúp mắt hết bụi",
-      "Vì nhìn xa làm mắt sáng hơn vĩnh viễn"
+      "Vì nhìn xa làm mắt sáng hơn vĩnh viễn",
+      "Vì nhìn xa giúp mắt được thư giãn, giảm căng thẳng cho cơ mắt",
+      "Vì nhìn xa giúp mắt hết bụi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nhìn xa giúp mắt được thư giãn, giảm căng thẳng cho cơ mắt",
     "hint": "Nhìn gần lâu thì cơ mắt thế nào?",
     "explanation": "Khi nhìn gần lâu, cơ mắt phải căng liên tục. Nhìn ra xa giúp cơ mắt giãn ra, thư giãn và giảm mỏi mắt."
@@ -2578,12 +2578,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh được phát ra khi nào?",
     "options": [
-      "Khi vật rung động",
+      "Khi vật nóng lên",
       "Khi vật đứng yên",
       "Khi vật có màu sáng",
-      "Khi vật nóng lên"
+      "Khi vật rung động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Khi vật rung động",
     "hint": "Sờ vào mặt trống khi gõ.",
     "explanation": "Âm thanh do các vật rung động phát ra. Khi vật ngừng rung thì âm thanh cũng tắt."
@@ -2599,12 +2599,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi gõ vào mặt trống, bộ phận nào rung động phát ra âm?",
     "options": [
+      "Dùi trống",
       "Mặt trống",
       "Chân trống",
-      "Dùi trống",
       "Không khí bên ngoài trống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mặt trống",
     "hint": "Bộ phận nào bị gõ vào?",
     "explanation": "Khi gõ, mặt trống rung động và làm không khí xung quanh rung theo, tạo ra âm thanh."
@@ -2620,12 +2620,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào sau đây là nguồn âm?",
     "options": [
-      "Cái chuông đang reo",
-      "Cái bàn để yên",
       "Quyển sách đóng",
-      "Viên phấn nằm im"
+      "Viên phấn nằm im",
+      "Cái bàn để yên",
+      "Cái chuông đang reo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Cái chuông đang reo",
     "hint": "Vật nào đang phát ra âm?",
     "explanation": "Cái chuông đang reo là vật đang rung động và phát ra âm thanh nên là nguồn âm."
@@ -2642,9 +2642,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Khi ta nói, bộ phận nào trong cổ họng rung động?",
     "options": [
       "Dây thanh quản",
+      "Mũi",
       "Răng",
-      "Lưỡi",
-      "Mũi"
+      "Lưỡi"
     ],
     "correctIndex": 0,
     "correctAnswer": "Dây thanh quản",
@@ -2663,8 +2663,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Rắc một ít vụn giấy lên mặt trống rồi gõ, vụn giấy nảy lên. Điều đó chứng tỏ gì?",
     "options": [
       "Mặt trống đang rung động",
-      "Vụn giấy tự nảy lên",
       "Trống hút giấy",
+      "Vụn giấy tự nảy lên",
       "Không khí đẩy giấy"
     ],
     "correctIndex": 0,
@@ -2683,12 +2683,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi ta bịt tay lên mặt trống đang kêu thì điều gì xảy ra?",
     "options": [
-      "Âm thanh tắt dần vì mặt trống ngừng rung",
       "Âm thanh to hơn",
-      "Âm thanh không đổi",
-      "Trống rung mạnh hơn"
+      "Âm thanh tắt dần vì mặt trống ngừng rung",
+      "Trống rung mạnh hơn",
+      "Âm thanh không đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Âm thanh tắt dần vì mặt trống ngừng rung",
     "hint": "Ngăn rung động thì âm ra sao?",
     "explanation": "Bịt tay lên mặt trống làm mặt trống ngừng rung, do đó âm thanh tắt dần rồi hết."
@@ -2704,12 +2704,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào phát ra âm thanh nhờ cột không khí rung động?",
     "options": [
-      "Cái sáo",
-      "Cái trống",
       "Dây đàn ghi-ta",
-      "Cái chuông"
+      "Cái sáo",
+      "Cái chuông",
+      "Cái trống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Cái sáo",
     "hint": "Nhạc cụ nào thổi bằng hơi?",
     "explanation": "Sáo phát ra âm nhờ cột không khí bên trong ống sáo rung động khi ta thổi. Trống, đàn, chuông phát âm nhờ vật rắn rung động."
@@ -2725,12 +2725,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh nào sau đây là âm thanh tự nhiên?",
     "options": [
-      "Tiếng chim hót",
-      "Tiếng còi xe",
       "Tiếng chuông điện thoại",
-      "Tiếng máy khoan"
+      "Tiếng máy khoan",
+      "Tiếng còi xe",
+      "Tiếng chim hót"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tiếng chim hót",
     "hint": "Âm nào không do máy móc tạo ra?",
     "explanation": "Tiếng chim hót là âm thanh tự nhiên; còi xe, chuông điện thoại, máy khoan đều là âm thanh do con người và máy móc tạo ra."
@@ -2746,12 +2746,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Gảy mạnh và gảy nhẹ cùng một dây đàn. Âm phát ra khác nhau thế nào và vì sao?",
     "options": [
-      "Gảy mạnh cho âm to hơn vì dây rung mạnh hơn",
-      "Gảy mạnh cho âm nhỏ hơn",
       "Hai lần cho âm to như nhau",
+      "Gảy mạnh cho âm nhỏ hơn",
+      "Gảy mạnh cho âm to hơn vì dây rung mạnh hơn",
       "Gảy mạnh làm dây ngừng rung"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Gảy mạnh cho âm to hơn vì dây rung mạnh hơn",
     "hint": "Biên độ rung liên quan tới độ to.",
     "explanation": "Gảy mạnh làm dây rung với biên độ lớn hơn nên âm phát ra to hơn; gảy nhẹ thì dây rung yếu, âm nhỏ."
@@ -2767,12 +2767,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi kéo căng dây đàn hơn thì âm phát ra cao hơn (thanh hơn)?",
     "options": [
-      "Vì dây căng rung nhanh hơn nên âm cao hơn",
-      "Vì dây căng rung chậm hơn",
+      "Vì dây căng phát ra nhiều âm cùng lúc",
       "Vì dây căng ngắn lại",
-      "Vì dây căng phát ra nhiều âm cùng lúc"
+      "Vì dây căng rung nhanh hơn nên âm cao hơn",
+      "Vì dây căng rung chậm hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì dây căng rung nhanh hơn nên âm cao hơn",
     "hint": "Dây căng rung nhanh hay chậm?",
     "explanation": "Dây càng căng thì rung càng nhanh, số lần rung trong một giây càng nhiều nên âm phát ra càng cao (thanh). Dây chùng rung chậm, cho âm trầm."
@@ -2788,12 +2788,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh truyền được qua môi trường nào?",
     "options": [
-      "Chất khí, chất lỏng và chất rắn",
-      "Chỉ qua chất khí",
+      "Qua chân không",
       "Chỉ qua chất rắn",
-      "Qua chân không"
+      "Chỉ qua chất khí",
+      "Chất khí, chất lỏng và chất rắn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chất khí, chất lỏng và chất rắn",
     "hint": "Nghe tiếng gõ dưới nước và qua tường.",
     "explanation": "Âm thanh truyền được qua chất khí (không khí), chất lỏng (nước) và chất rắn (gỗ, tường, kim loại)."
@@ -2809,12 +2809,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh KHÔNG truyền được qua môi trường nào?",
     "options": [
+      "Gỗ",
       "Chân không",
       "Không khí",
-      "Nước",
-      "Gỗ"
+      "Nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Chân không",
     "hint": "Nơi không có vật chất nào.",
     "explanation": "Chân không là nơi không có hạt vật chất nào để rung động và truyền âm, nên âm thanh không truyền qua chân không được."
@@ -2851,12 +2851,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Càng ra xa nguồn âm thì âm thanh nghe được thế nào?",
     "options": [
+      "Biến thành âm cao hơn",
       "Càng nhỏ dần",
       "Càng to dần",
-      "Không thay đổi",
-      "Biến thành âm cao hơn"
+      "Không thay đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Càng nhỏ dần",
     "hint": "Đứng xa loa thì nghe thế nào?",
     "explanation": "Càng ra xa nguồn âm, âm thanh nghe được càng nhỏ dần vì năng lượng âm lan toả ra không gian rộng hơn."
@@ -2872,12 +2872,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Áp tai xuống mặt bàn rồi gõ nhẹ ở đầu bàn kia, ta nghe rõ hơn khi để tai trong không khí. Vì sao?",
     "options": [
-      "Vì âm truyền qua chất rắn tốt hơn qua chất khí",
-      "Vì mặt bàn phát ra âm mới",
+      "Vì không khí hấp thụ hết âm",
       "Vì tai nghe tốt hơn khi áp vào vật",
-      "Vì không khí hấp thụ hết âm"
+      "Vì âm truyền qua chất rắn tốt hơn qua chất khí",
+      "Vì mặt bàn phát ra âm mới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì âm truyền qua chất rắn tốt hơn qua chất khí",
     "hint": "Chất rắn truyền âm thế nào?",
     "explanation": "Âm thanh truyền qua chất rắn tốt hơn qua chất khí, nên khi áp tai xuống bàn ta nghe tiếng gõ rõ hơn."
@@ -2893,12 +2893,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi lặn dưới nước ta vẫn nghe được tiếng động?",
     "options": [
+      "Vì nước phát ra âm thanh",
       "Vì âm thanh truyền được qua nước",
       "Vì âm thanh truyền qua chân không",
-      "Vì tai tự tạo ra âm",
-      "Vì nước phát ra âm thanh"
+      "Vì tai tự tạo ra âm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì âm thanh truyền được qua nước",
     "hint": "Nước là chất gì?",
     "explanation": "Nước là chất lỏng và âm thanh truyền được qua chất lỏng, nên khi lặn ta vẫn nghe được tiếng động."
@@ -2916,8 +2916,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Qua sợi dây căng (chất rắn)",
       "Qua không khí bên ngoài",
-      "Qua ánh sáng",
-      "Qua tay người cầm cốc"
+      "Qua tay người cầm cốc",
+      "Qua ánh sáng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Qua sợi dây căng (chất rắn)",
@@ -2935,12 +2935,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trong vũ trụ, các nhà du hành phải liên lạc bằng bộ đàm chứ không nói trực tiếp?",
     "options": [
-      "Vì ngoài vũ trụ là chân không, âm thanh không truyền được",
       "Vì ngoài vũ trụ quá ồn",
       "Vì giọng nói bị đóng băng",
-      "Vì âm thanh truyền quá nhanh"
+      "Vì âm thanh truyền quá nhanh",
+      "Vì ngoài vũ trụ là chân không, âm thanh không truyền được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì ngoài vũ trụ là chân không, âm thanh không truyền được",
     "hint": "Vũ trụ có không khí không?",
     "explanation": "Ngoài vũ trụ gần như là chân không, không có không khí để truyền âm nên các nhà du hành phải dùng bộ đàm truyền tín hiệu bằng sóng vô tuyến."
@@ -2956,12 +2956,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Gõ vào một đầu ống nước bằng kim loại dài, người ở đầu kia áp tai vào ống nghe thấy hai tiếng gõ liên tiếp. Vì sao?",
     "options": [
+      "Vì âm phản xạ lại hai lần",
       "Vì âm truyền qua kim loại nhanh hơn qua không khí nên tới tai trước",
-      "Vì có hai lần gõ",
       "Vì ống bị nứt",
-      "Vì âm phản xạ lại hai lần"
+      "Vì có hai lần gõ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì âm truyền qua kim loại nhanh hơn qua không khí nên tới tai trước",
     "hint": "Tốc độ truyền âm trong kim loại và không khí khác nhau.",
     "explanation": "Âm thanh truyền trong chất rắn (kim loại) nhanh hơn nhiều so với trong không khí. Vì vậy tiếng truyền qua thành ống tới tai trước, tiếng truyền qua không khí tới sau, tạo thành hai tiếng gõ liên tiếp."
@@ -2977,12 +2977,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đặt một chiếc đồng hồ báo thức đang kêu vào trong hộp kín rồi bọc nhiều lớp chăn bông. Ta nghe thấy gì và vì sao?",
     "options": [
-      "Nghe rất nhỏ hoặc không nghe thấy, vì chăn bông hấp thụ và cản trở sự truyền âm",
       "Nghe to hơn vì hộp khuếch đại âm",
-      "Nghe như cũ vì âm xuyên qua mọi vật",
-      "Nghe âm cao hơn"
+      "Nghe rất nhỏ hoặc không nghe thấy, vì chăn bông hấp thụ và cản trở sự truyền âm",
+      "Nghe âm cao hơn",
+      "Nghe như cũ vì âm xuyên qua mọi vật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nghe rất nhỏ hoặc không nghe thấy, vì chăn bông hấp thụ và cản trở sự truyền âm",
     "hint": "Vật xốp mềm có truyền âm tốt không?",
     "explanation": "Chăn bông là vật mềm, xốp, hấp thụ âm rất tốt và cản trở sự truyền âm ra ngoài, nên ta nghe rất nhỏ hoặc không nghe thấy tiếng chuông."
@@ -2998,12 +2998,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh có ích lợi gì trong cuộc sống?",
     "options": [
-      "Giúp con người giao tiếp, học tập và giải trí",
-      "Chỉ gây phiền toái",
+      "Chỉ dùng để báo động",
       "Không có ích lợi gì",
-      "Chỉ dùng để báo động"
+      "Giúp con người giao tiếp, học tập và giải trí",
+      "Chỉ gây phiền toái"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Giúp con người giao tiếp, học tập và giải trí",
     "hint": "Nói chuyện, nghe nhạc là nhờ gì?",
     "explanation": "Âm thanh giúp ta giao tiếp, nghe giảng bài, nghe nhạc, báo hiệu và cảnh báo nguy hiểm."
@@ -3019,12 +3019,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Tiếng ồn quá lớn gây tác hại gì?",
     "options": [
-      "Gây mất tập trung, đau đầu và giảm thính lực",
       "Giúp ngủ ngon hơn",
-      "Giúp học tập tốt hơn",
-      "Không có tác hại"
+      "Gây mất tập trung, đau đầu và giảm thính lực",
+      "Không có tác hại",
+      "Giúp học tập tốt hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Gây mất tập trung, đau đầu và giảm thính lực",
     "hint": "Ở gần công trường ồn ào em thấy sao?",
     "explanation": "Tiếng ồn lớn kéo dài gây mất tập trung, đau đầu, mệt mỏi, mất ngủ và có thể làm giảm thính lực."
@@ -3061,12 +3061,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Biện pháp nào giúp giảm tiếng ồn?",
     "options": [
-      "Trồng cây xanh quanh nhà và đường phố",
-      "Bấm còi xe thật to",
       "Mở loa hết cỡ",
-      "Chạy máy nổ suốt đêm"
+      "Bấm còi xe thật to",
+      "Chạy máy nổ suốt đêm",
+      "Trồng cây xanh quanh nhà và đường phố"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Trồng cây xanh quanh nhà và đường phố",
     "hint": "Cây xanh có tác dụng gì với âm?",
     "explanation": "Cây xanh có tán lá dày giúp hấp thụ và cản bớt âm thanh, làm giảm tiếng ồn từ đường phố."
@@ -3083,9 +3083,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao phòng thu âm thường được dán xốp hoặc vải dày lên tường?",
     "options": [
       "Vì vật mềm, xốp hấp thụ âm, giảm tiếng vọng và tiếng ồn từ ngoài",
-      "Vì để trang trí cho đẹp",
+      "Vì vải giữ ấm cho phòng",
       "Vì xốp làm âm to hơn",
-      "Vì vải giữ ấm cho phòng"
+      "Vì để trang trí cho đẹp"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì vật mềm, xốp hấp thụ âm, giảm tiếng vọng và tiếng ồn từ ngoài",
@@ -3124,12 +3124,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Người làm việc ở nơi có tiếng ồn rất lớn nên làm gì?",
     "options": [
-      "Đeo dụng cụ bịt tai chống ồn",
+      "Đứng gần nguồn ồn hơn",
       "Nghe nhạc thật to để át tiếng ồn",
-      "Không cần bảo vệ gì",
-      "Đứng gần nguồn ồn hơn"
+      "Đeo dụng cụ bịt tai chống ồn",
+      "Không cần bảo vệ gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đeo dụng cụ bịt tai chống ồn",
     "hint": "Bảo vệ tai bằng cách nào?",
     "explanation": "Người làm việc ở công trường, nhà máy ồn cần đeo chụp tai hoặc nút bịt tai chống ồn để bảo vệ thính lực."
@@ -3145,12 +3145,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc nào sau đây thể hiện ý thức không gây ồn nơi công cộng?",
     "options": [
-      "Nói nhỏ vừa đủ nghe trong thư viện",
+      "Bấm còi khi tắc đường",
       "Mở nhạc lớn trên xe buýt",
-      "Chạy nhảy hò hét trong bệnh viện",
-      "Bấm còi khi tắc đường"
+      "Nói nhỏ vừa đủ nghe trong thư viện",
+      "Chạy nhảy hò hét trong bệnh viện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nói nhỏ vừa đủ nghe trong thư viện",
     "hint": "Nơi công cộng cần gì?",
     "explanation": "Nói vừa đủ nghe trong thư viện là hành vi văn minh, tôn trọng sự yên tĩnh chung của mọi người."
@@ -3188,9 +3188,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao ban đêm ta thường nghe tiếng động rõ hơn ban ngày dù nguồn âm không đổi?",
     "options": [
       "Vì ban đêm ít tiếng ồn xung quanh nên âm thanh nổi bật hơn",
-      "Vì ban đêm âm truyền nhanh hơn",
+      "Vì ban đêm không khí đặc hơn nhiều lần",
       "Vì tai người nhạy hơn vào ban đêm",
-      "Vì ban đêm không khí đặc hơn nhiều lần"
+      "Vì ban đêm âm truyền nhanh hơn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì ban đêm ít tiếng ồn xung quanh nên âm thanh nổi bật hơn",
@@ -3208,12 +3208,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào tự phát sáng?",
     "options": [
-      "Mặt Trời",
       "Mặt Trăng",
+      "Mặt Trời",
       "Cái gương",
       "Tấm kính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mặt Trời",
     "hint": "Vật nào tự tạo ra ánh sáng?",
     "explanation": "Mặt Trời tự phát sáng; Mặt Trăng, gương, kính chỉ hắt lại ánh sáng."
@@ -3229,12 +3229,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Ánh sáng truyền theo đường nào?",
     "options": [
+      "Đường zíc zắc",
       "Đường thẳng",
-      "Đường cong",
       "Đường tròn",
-      "Đường zíc zắc"
+      "Đường cong"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đường thẳng",
     "hint": "Nhìn tia nắng qua khe cửa.",
     "explanation": "Ánh sáng truyền theo đường thẳng."
@@ -3250,12 +3250,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh phát ra khi nào?",
     "options": [
-      "Khi vật rung động",
-      "Khi vật đứng yên",
       "Khi vật nóng lên",
-      "Khi vật phát sáng"
+      "Khi vật rung động",
+      "Khi vật phát sáng",
+      "Khi vật đứng yên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Khi vật rung động",
     "hint": "Sờ vào mặt trống khi gõ.",
     "explanation": "Âm thanh do vật rung động phát ra."
@@ -3271,12 +3271,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh KHÔNG truyền qua môi trường nào?",
     "options": [
-      "Chân không",
       "Không khí",
+      "Gỗ",
       "Nước",
-      "Gỗ"
+      "Chân không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chân không",
     "hint": "Nơi không có vật chất.",
     "explanation": "Chân không không có hạt vật chất để rung động nên âm thanh không truyền qua được."
@@ -3314,9 +3314,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Áp tai xuống bàn nghe rõ tiếng gõ hơn để tai trong không khí. Vì sao?",
     "options": [
       "Vì âm truyền qua chất rắn tốt hơn chất khí",
-      "Vì bàn tạo ra âm mới",
       "Vì không khí hấp thụ hết âm",
-      "Vì tai áp vào vật thì nhạy hơn"
+      "Vì tai áp vào vật thì nhạy hơn",
+      "Vì bàn tạo ra âm mới"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì âm truyền qua chất rắn tốt hơn chất khí",
@@ -3334,12 +3334,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Buổi trưa bóng của cây so với buổi chiều thì:",
     "options": [
-      "Ngắn hơn",
       "Dài hơn",
-      "Bằng nhau",
-      "Không có bóng"
+      "Không có bóng",
+      "Ngắn hơn",
+      "Bằng nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ngắn hơn",
     "hint": "Mặt Trời buổi trưa ở đâu?",
     "explanation": "Buổi trưa Mặt Trời lên cao nên bóng ngắn; buổi chiều Mặt Trời xuống thấp, ánh sáng chiếu xiên nên bóng dài."
@@ -3355,12 +3355,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Biện pháp nào giúp chống ô nhiễm tiếng ồn?",
     "options": [
-      "Trồng cây xanh và lắp cửa kính cách âm",
       "Bấm còi to hơn",
-      "Mở loa hết cỡ",
-      "Chạy máy nổ suốt đêm"
+      "Chạy máy nổ suốt đêm",
+      "Trồng cây xanh và lắp cửa kính cách âm",
+      "Mở loa hết cỡ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Trồng cây xanh và lắp cửa kính cách âm",
     "hint": "Chắn và hấp thụ âm.",
     "explanation": "Trồng cây xanh và lắp cửa cách âm giúp hấp thụ, ngăn cản âm thanh, giảm ô nhiễm tiếng ồn."
@@ -3377,9 +3377,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Đưa bàn tay lại gần đèn pin đang chiếu vào tường. Bóng bàn tay trên tường thay đổi thế nào?",
     "options": [
       "To ra",
+      "Biến mất",
       "Nhỏ đi",
-      "Không đổi",
-      "Biến mất"
+      "Không đổi"
     ],
     "correctIndex": 0,
     "correctAnswer": "To ra",
@@ -3397,12 +3397,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao dây đàn càng căng thì âm phát ra càng cao?",
     "options": [
-      "Vì dây căng rung nhanh hơn nên âm cao hơn",
-      "Vì dây căng rung chậm hơn",
+      "Vì dây căng phát nhiều âm cùng lúc",
       "Vì dây căng ngắn lại",
-      "Vì dây căng phát nhiều âm cùng lúc"
+      "Vì dây căng rung nhanh hơn nên âm cao hơn",
+      "Vì dây căng rung chậm hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì dây căng rung nhanh hơn nên âm cao hơn",
     "hint": "Rung nhanh cho âm cao hay thấp?",
     "explanation": "Dây càng căng thì rung càng nhanh, số lần rung trong một giây càng lớn nên âm càng cao. Dây chùng rung chậm cho âm trầm."
@@ -3418,12 +3418,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước chảy theo hướng nào?",
     "options": [
-      "Từ cao xuống thấp",
-      "Từ thấp lên cao",
       "Chỉ chảy ngang",
-      "Không chảy được"
+      "Từ thấp lên cao",
+      "Không chảy được",
+      "Từ cao xuống thấp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Từ cao xuống thấp",
     "hint": "Quan sát nước mưa.",
     "explanation": "Nước luôn chảy từ nơi cao xuống nơi thấp."
@@ -3439,12 +3439,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khí nào duy trì sự cháy?",
     "options": [
+      "Các-bô-níc",
       "Ô-xi",
       "Ni-tơ",
-      "Các-bô-níc",
       "Hơi nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Ô-xi",
     "hint": "Khí cũng cần cho sự thở.",
     "explanation": "Khí ô-xi duy trì sự cháy và sự thở."
@@ -3462,8 +3462,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Vì có ánh sáng từ vật truyền tới mắt",
       "Vì mắt phát ra ánh sáng",
-      "Vì mọi vật tự phát sáng",
-      "Vì vật có màu sắc"
+      "Vì vật có màu sắc",
+      "Vì mọi vật tự phát sáng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì có ánh sáng từ vật truyền tới mắt",
@@ -3481,12 +3481,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hiện tượng nào là sự bay hơi?",
     "options": [
-      "Quần áo phơi nắng khô dần",
-      "Giọt nước đọng ngoài cốc đá",
       "Nước đóng thành đá",
-      "Sương đọng trên lá"
+      "Sương đọng trên lá",
+      "Quần áo phơi nắng khô dần",
+      "Giọt nước đọng ngoài cốc đá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Quần áo phơi nắng khô dần",
     "hint": "Nước biến thành hơi.",
     "explanation": "Quần áo khô dần vì nước trong vải chuyển thành hơi nước bay đi – đó là sự bay hơi."
@@ -3502,12 +3502,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nước đã lọc trong vẫn phải đun sôi mới uống được?",
     "options": [
-      "Vì lọc không diệt được vi khuẩn",
-      "Vì nước lọc mất chất dinh dưỡng",
       "Vì nước lọc quá lạnh",
-      "Vì nước lọc có vị lạ"
+      "Vì lọc không diệt được vi khuẩn",
+      "Vì nước lọc có vị lạ",
+      "Vì nước lọc mất chất dinh dưỡng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì lọc không diệt được vi khuẩn",
     "hint": "Vi khuẩn rất nhỏ.",
     "explanation": "Lọc chỉ giữ lại cặn bẩn không tan, vi khuẩn vẫn lọt qua nên phải đun sôi để diệt khuẩn."
@@ -3524,9 +3524,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao ban ngày có gió thổi từ biển vào đất liền?",
     "options": [
       "Vì đất liền nóng nhanh hơn, không khí nóng bốc lên và khí mát từ biển tràn vào",
+      "Vì cây trên bờ hút không khí",
       "Vì biển nóng hơn đất liền",
-      "Vì sóng đẩy không khí vào bờ",
-      "Vì cây trên bờ hút không khí"
+      "Vì sóng đẩy không khí vào bờ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì đất liền nóng nhanh hơn, không khí nóng bốc lên và khí mát từ biển tràn vào",
@@ -3544,12 +3544,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào cho ánh sáng truyền qua?",
     "options": [
+      "Tấm gỗ",
       "Tấm kính trong",
-      "Tấm bìa",
       "Quyển sách",
-      "Tấm gỗ"
+      "Tấm bìa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tấm kính trong",
     "hint": "Vật nào nhìn xuyên qua được?",
     "explanation": "Tấm kính trong cho ánh sáng truyền qua nên ta nhìn xuyên qua được."
@@ -3565,12 +3565,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao mặt trống bịt tay lại thì hết kêu?",
     "options": [
-      "Vì mặt trống ngừng rung động",
-      "Vì tay hút âm thanh",
       "Vì trống hết hơi",
-      "Vì tay làm trống nóng lên"
+      "Vì tay làm trống nóng lên",
+      "Vì mặt trống ngừng rung động",
+      "Vì tay hút âm thanh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì mặt trống ngừng rung động",
     "hint": "Âm phát ra nhờ rung động.",
     "explanation": "Âm thanh do vật rung động phát ra; bịt tay làm mặt trống ngừng rung nên âm tắt."
@@ -3586,12 +3586,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Úp cốc lên nến đang cháy, nến tắt. Nếu dùng cốc lớn gấp đôi thì:",
     "options": [
-      "Nến cháy lâu hơn vì có nhiều ô-xi hơn",
-      "Nến tắt ngay lập tức",
       "Nến cháy mãi",
-      "Nến tắt nhanh hơn"
+      "Nến cháy lâu hơn vì có nhiều ô-xi hơn",
+      "Nến tắt nhanh hơn",
+      "Nến tắt ngay lập tức"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nến cháy lâu hơn vì có nhiều ô-xi hơn",
     "hint": "Cốc to chứa nhiều không khí hơn.",
     "explanation": "Cốc lớn chứa nhiều không khí, tức nhiều ô-xi hơn, nên nến cháy được lâu hơn rồi mới tắt."
@@ -3607,12 +3607,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Gõ một đầu ống kim loại dài, người ở đầu kia nghe hai tiếng gõ liên tiếp. Vì sao?",
     "options": [
-      "Vì âm truyền qua kim loại nhanh hơn qua không khí",
-      "Vì có hai lần gõ",
+      "Vì âm phản xạ hai lần",
       "Vì ống bị nứt",
-      "Vì âm phản xạ hai lần"
+      "Vì âm truyền qua kim loại nhanh hơn qua không khí",
+      "Vì có hai lần gõ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì âm truyền qua kim loại nhanh hơn qua không khí",
     "hint": "Tốc độ truyền âm khác nhau.",
     "explanation": "Âm truyền trong kim loại nhanh hơn trong không khí nên tới tai trước, tạo thành hai tiếng gõ liên tiếp."
@@ -3628,12 +3628,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất nào tan được trong nước?",
     "options": [
-      "Muối ăn",
       "Cát",
       "Sỏi",
+      "Muối ăn",
       "Dầu ăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Muối ăn",
     "hint": "Khuấy thử vào nước.",
     "explanation": "Muối ăn tan trong nước; cát, sỏi không tan; dầu ăn nổi lên trên."
@@ -3649,12 +3649,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Không khí có ở đâu?",
     "options": [
+      "Chỉ ngoài đồng",
       "Ở khắp mọi nơi quanh ta",
       "Chỉ ở trên trời",
-      "Chỉ trong nhà",
-      "Chỉ ngoài đồng"
+      "Chỉ trong nhà"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Ở khắp mọi nơi quanh ta",
     "hint": "Em đang thở bằng gì?",
     "explanation": "Không khí có ở khắp mọi nơi xung quanh chúng ta."
@@ -3670,12 +3670,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào là nguồn sáng nhân tạo?",
     "options": [
-      "Bóng đèn điện",
-      "Mặt Trời",
       "Ngôi sao",
-      "Con đom đóm"
+      "Con đom đóm",
+      "Mặt Trời",
+      "Bóng đèn điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bóng đèn điện",
     "hint": "Do con người tạo ra.",
     "explanation": "Bóng đèn điện do con người chế tạo nên là nguồn sáng nhân tạo."
@@ -3691,12 +3691,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Càng xa nguồn âm thì âm nghe được:",
     "options": [
-      "Càng nhỏ dần",
-      "Càng to dần",
       "Không đổi",
+      "Càng to dần",
+      "Càng nhỏ dần",
       "Càng cao hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Càng nhỏ dần",
     "hint": "Đứng xa loa thì sao?",
     "explanation": "Càng ra xa nguồn âm, âm thanh nghe được càng nhỏ dần."
@@ -3712,12 +3712,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Mây được hình thành thế nào?",
     "options": [
-      "Hơi nước bay lên cao gặp lạnh ngưng tụ thành hạt nước nhỏ",
       "Nước biển bay thẳng lên thành mây",
+      "Gió thổi cát lên cao",
       "Bụi kết lại thành mây",
-      "Gió thổi cát lên cao"
+      "Hơi nước bay lên cao gặp lạnh ngưng tụ thành hạt nước nhỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hơi nước bay lên cao gặp lạnh ngưng tụ thành hạt nước nhỏ",
     "hint": "Càng lên cao càng lạnh.",
     "explanation": "Hơi nước bay lên cao gặp lạnh ngưng tụ thành vô số hạt nước rất nhỏ, tập hợp lại thành mây."
@@ -3733,12 +3733,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trồng cây xanh giúp giảm ô nhiễm không khí?",
     "options": [
-      "Vì lá giữ bụi, cây hút khí các-bô-níc và nhả khí ô-xi",
       "Vì cây hút khói lên ngọn",
-      "Vì cây làm gió ngừng thổi",
-      "Vì cây tạo nhiều hơi nước"
+      "Vì lá giữ bụi, cây hút khí các-bô-níc và nhả khí ô-xi",
+      "Vì cây tạo nhiều hơi nước",
+      "Vì cây làm gió ngừng thổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì lá giữ bụi, cây hút khí các-bô-níc và nhả khí ô-xi",
     "hint": "Quang hợp lấy và thải khí gì?",
     "explanation": "Lá cây giữ bụi; khi quang hợp cây hút khí các-bô-níc và nhả khí ô-xi, giúp không khí trong lành hơn."
@@ -3754,12 +3754,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đưa vật lại gần nguồn sáng thì bóng của nó:",
     "options": [
-      "To ra",
       "Nhỏ đi",
       "Không đổi",
+      "To ra",
       "Biến mất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "To ra",
     "hint": "Vật chắn được nhiều tia sáng hơn.",
     "explanation": "Vật càng gần nguồn sáng thì chắn càng nhiều tia sáng nên bóng in trên màn càng to."
@@ -3775,12 +3775,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phòng thu âm dán xốp lên tường?",
     "options": [
-      "Vì xốp hấp thụ âm, giảm tiếng vọng và tiếng ồn",
-      "Vì xốp làm âm to hơn",
+      "Vì xốp giữ ấm phòng",
       "Vì để trang trí",
-      "Vì xốp giữ ấm phòng"
+      "Vì xốp hấp thụ âm, giảm tiếng vọng và tiếng ồn",
+      "Vì xốp làm âm to hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì xốp hấp thụ âm, giảm tiếng vọng và tiếng ồn",
     "hint": "Vật mềm xốp hấp thụ âm.",
     "explanation": "Xốp là vật mềm, xốp, hấp thụ âm tốt nên giảm tiếng vọng trong phòng và ngăn tiếng ồn bên ngoài."
@@ -3797,9 +3797,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao mùa đông nhìn thấy hơi thở như khói trắng?",
     "options": [
       "Vì hơi nước trong hơi thở gặp lạnh ngưng tụ thành hạt nước nhỏ",
+      "Vì hơi thở đông thành đá",
       "Vì phổi thải ra khói",
-      "Vì không khí mùa đông có màu",
-      "Vì hơi thở đông thành đá"
+      "Vì không khí mùa đông có màu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì hơi nước trong hơi thở gặp lạnh ngưng tụ thành hạt nước nhỏ",
@@ -3817,12 +3817,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đặt đồng hồ báo thức đang kêu vào hộp kín bọc nhiều lớp chăn bông, ta sẽ:",
     "options": [
-      "Nghe rất nhỏ hoặc không nghe thấy vì chăn bông hấp thụ âm",
-      "Nghe to hơn vì hộp khuếch đại",
       "Nghe như cũ",
-      "Nghe âm cao hơn"
+      "Nghe to hơn vì hộp khuếch đại",
+      "Nghe âm cao hơn",
+      "Nghe rất nhỏ hoặc không nghe thấy vì chăn bông hấp thụ âm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nghe rất nhỏ hoặc không nghe thấy vì chăn bông hấp thụ âm",
     "hint": "Chăn bông truyền âm tốt không?",
     "explanation": "Chăn bông mềm và xốp, hấp thụ âm rất tốt và cản trở âm truyền ra ngoài nên ta nghe rất nhỏ hoặc không nghe thấy."
@@ -3838,12 +3838,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước tồn tại ở mấy thể?",
     "options": [
-      "Ba thể: rắn, lỏng, khí",
-      "Một thể",
+      "Bốn thể",
       "Hai thể",
-      "Bốn thể"
+      "Ba thể: rắn, lỏng, khí",
+      "Một thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ba thể: rắn, lỏng, khí",
     "hint": "Nước đá, nước, hơi nước.",
     "explanation": "Nước tồn tại ở ba thể: rắn (nước đá), lỏng (nước) và khí (hơi nước)."
@@ -3859,12 +3859,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khí nào chiếm nhiều nhất trong không khí?",
     "options": [
-      "Ni-tơ",
       "Ô-xi",
+      "Ni-tơ",
       "Các-bô-níc",
       "Hơi nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Ni-tơ",
     "hint": "Khoảng bốn phần năm.",
     "explanation": "Ni-tơ chiếm khoảng 78% không khí, còn ô-xi chiếm khoảng 21%."
@@ -3881,9 +3881,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Gió được sinh ra do đâu?",
     "options": [
       "Do không khí chuyển động",
-      "Do nước bay hơi",
+      "Do cây cối lay động",
       "Do ánh sáng chiếu xuống",
-      "Do cây cối lay động"
+      "Do nước bay hơi"
     ],
     "correctIndex": 0,
     "correctAnswer": "Do không khí chuyển động",
@@ -3901,12 +3901,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nên đọc sách ở đâu để bảo vệ mắt?",
     "options": [
-      "Nơi đủ ánh sáng, không quá chói",
+      "Nơi đèn chớp nháy",
       "Nơi tối om",
-      "Dưới nắng gắt",
-      "Nơi đèn chớp nháy"
+      "Nơi đủ ánh sáng, không quá chói",
+      "Dưới nắng gắt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nơi đủ ánh sáng, không quá chói",
     "hint": "Không quá tối, không quá chói.",
     "explanation": "Nên đọc sách ở nơi có đủ ánh sáng, không quá tối cũng không quá chói để mắt không phải điều tiết nhiều."
@@ -3923,8 +3923,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Hiện tượng nào là sự ngưng tụ?",
     "options": [
       "Sương đọng trên lá vào buổi sáng",
-      "Quần áo phơi nắng khô",
       "Nước đá tan",
+      "Quần áo phơi nắng khô",
       "Nước sôi bốc hơi"
     ],
     "correctIndex": 0,
@@ -3944,8 +3944,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Việc làm nào gây ô nhiễm không khí?",
     "options": [
       "Đốt rác thải nhựa",
-      "Trồng cây xanh",
       "Đi xe đạp",
+      "Trồng cây xanh",
       "Quét dọn đường phố"
     ],
     "correctIndex": 0,
@@ -3964,12 +3964,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trong vũ trụ các nhà du hành phải dùng bộ đàm?",
     "options": [
+      "Vì âm truyền quá nhanh",
       "Vì vũ trụ là chân không, âm thanh không truyền được",
       "Vì vũ trụ quá ồn",
-      "Vì giọng nói bị đóng băng",
-      "Vì âm truyền quá nhanh"
+      "Vì giọng nói bị đóng băng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì vũ trụ là chân không, âm thanh không truyền được",
     "hint": "Vũ trụ có không khí không?",
     "explanation": "Vũ trụ gần như là chân không, không có vật chất để truyền âm nên phải liên lạc bằng sóng vô tuyến qua bộ đàm."
@@ -3985,12 +3985,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất nào có nhiều trong cà rốt, giúp mắt sáng?",
     "options": [
-      "Vi-ta-min A",
       "Vi-ta-min C",
-      "Chất đạm",
-      "Chất béo"
+      "Chất béo",
+      "Vi-ta-min A",
+      "Chất đạm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vi-ta-min A",
     "hint": "Vi-ta-min tốt cho mắt.",
     "explanation": "Vi-ta-min A có nhiều trong cà rốt, bí đỏ, gan, giúp mắt sáng và phòng bệnh quáng gà."
@@ -4006,12 +4006,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao cây trồng thiếu ánh sáng thường vàng lá và vươn dài?",
     "options": [
-      "Vì quang hợp kém nên thiếu chất, cây vươn dài để tìm nguồn sáng",
+      "Vì cây lớn nhanh hơn",
       "Vì cây hút quá nhiều nước",
       "Vì trong nhà không có không khí",
-      "Vì cây lớn nhanh hơn"
+      "Vì quang hợp kém nên thiếu chất, cây vươn dài để tìm nguồn sáng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì quang hợp kém nên thiếu chất, cây vươn dài để tìm nguồn sáng",
     "hint": "Cây phản ứng thế nào khi thiếu sáng?",
     "explanation": "Thiếu ánh sáng cây quang hợp kém nên lá vàng nhạt, đồng thời thân vươn dài về phía có ánh sáng để tìm nguồn sáng."
@@ -4027,12 +4027,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một gia đình cạnh quốc lộ rất ồn. Giải pháp nào hiệu quả nhất?",
     "options": [
-      "Lắp cửa kính hai lớp và trồng hàng cây rậm trước nhà",
-      "Mở cửa cho thoáng",
       "Sơn tường màu sáng",
-      "Lắp thêm quạt trần"
+      "Lắp thêm quạt trần",
+      "Lắp cửa kính hai lớp và trồng hàng cây rậm trước nhà",
+      "Mở cửa cho thoáng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Lắp cửa kính hai lớp và trồng hàng cây rậm trước nhà",
     "hint": "Vừa chắn vừa hấp thụ âm.",
     "explanation": "Cửa kính hai lớp ngăn âm truyền vào, hàng cây rậm hấp thụ và cản âm từ đường, kết hợp cả hai cho hiệu quả chống ồn tốt nhất."
@@ -4048,12 +4048,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Dụng cụ nào dùng để đo nhiệt độ?",
     "options": [
-      "Nhiệt kế",
       "Cân",
-      "Thước kẻ",
-      "Đồng hồ"
+      "Nhiệt kế",
+      "Đồng hồ",
+      "Thước kẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nhiệt kế",
     "hint": "Dụng cụ đo độ nóng lạnh.",
     "explanation": "Nhiệt kế là dụng cụ dùng để đo nhiệt độ, cho biết vật nóng hay lạnh ở mức nào."
@@ -4069,12 +4069,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nhiệt độ cơ thể người khoẻ mạnh khoảng bao nhiêu?",
     "options": [
+      "100 độ C",
       "37 độ C",
-      "20 độ C",
       "50 độ C",
-      "100 độ C"
+      "20 độ C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "37 độ C",
     "hint": "Đo bằng nhiệt kế y tế.",
     "explanation": "Nhiệt độ cơ thể người khoẻ mạnh khoảng 37 độ C. Trên 37,5 độ C là bắt đầu sốt."
@@ -4090,12 +4090,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước sôi ở nhiệt độ nào?",
     "options": [
-      "100 độ C",
-      "0 độ C",
       "37 độ C",
-      "50 độ C"
+      "0 độ C",
+      "50 độ C",
+      "100 độ C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "100 độ C",
     "hint": "Nhiệt độ nước bốc hơi mạnh.",
     "explanation": "Ở điều kiện thường, nước sôi ở 100 độ C."
@@ -4111,12 +4111,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước đá tan ở nhiệt độ nào?",
     "options": [
-      "0 độ C",
-      "100 độ C",
       "37 độ C",
-      "10 độ C"
+      "0 độ C",
+      "10 độ C",
+      "100 độ C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "0 độ C",
     "hint": "Cũng là nhiệt độ nước đông đặc.",
     "explanation": "Nước đá nóng chảy thành nước ở 0 độ C, cũng chính là nhiệt độ nước đông đặc."
@@ -4133,9 +4133,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vật nào sau đây nóng hơn?",
     "options": [
       "Cốc nước 80 độ C",
-      "Cốc nước 40 độ C",
+      "Cốc nước 5 độ C",
       "Cốc nước 25 độ C",
-      "Cốc nước 5 độ C"
+      "Cốc nước 40 độ C"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cốc nước 80 độ C",
@@ -4155,8 +4155,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Nam đang bị sốt, cần báo người lớn",
       "Nam hoàn toàn khoẻ mạnh",
-      "Nam bị lạnh",
-      "Nhiệt kế bị hỏng"
+      "Nhiệt kế bị hỏng",
+      "Nam bị lạnh"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nam đang bị sốt, cần báo người lớn",
@@ -4174,12 +4174,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi đun nước, nhiệt độ của nước thay đổi thế nào?",
     "options": [
+      "Tăng rồi giảm ngay",
       "Tăng dần cho đến khi sôi",
       "Giảm dần",
-      "Không đổi",
-      "Tăng rồi giảm ngay"
+      "Không đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tăng dần cho đến khi sôi",
     "hint": "Nước nhận nhiệt từ bếp.",
     "explanation": "Khi đun, nước nhận nhiệt từ bếp nên nhiệt độ tăng dần cho tới 100 độ C thì sôi."
@@ -4195,12 +4195,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi bị sốt, người ta thường chườm khăn mát lên trán?",
     "options": [
+      "Vì khăn mát cung cấp nước cho não",
       "Vì khăn mát giúp lấy bớt nhiệt của cơ thể, hạ nhiệt độ",
       "Vì khăn mát diệt vi khuẩn",
-      "Vì khăn mát làm da đẹp hơn",
-      "Vì khăn mát cung cấp nước cho não"
+      "Vì khăn mát làm da đẹp hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì khăn mát giúp lấy bớt nhiệt của cơ thể, hạ nhiệt độ",
     "hint": "Nhiệt truyền từ nóng sang lạnh.",
     "explanation": "Nhiệt truyền từ vật nóng sang vật lạnh hơn. Khăn mát nhận bớt nhiệt từ cơ thể, giúp hạ nhiệt độ khi sốt."
@@ -4237,12 +4237,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi đo nhiệt độ cơ thể, ta phải giữ nhiệt kế ở nách vài phút mới đọc kết quả?",
     "options": [
-      "Vì cần thời gian để nhiệt từ cơ thể truyền sang nhiệt kế và ổn định",
-      "Vì nhiệt kế cần thời gian khởi động",
       "Vì phải chờ nhiệt kế nguội đi",
+      "Vì nhiệt kế cần thời gian khởi động",
+      "Vì cần thời gian để nhiệt từ cơ thể truyền sang nhiệt kế và ổn định",
       "Vì cơ thể cần thời gian nóng lên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì cần thời gian để nhiệt từ cơ thể truyền sang nhiệt kế và ổn định",
     "hint": "Nhiệt truyền cần thời gian.",
     "explanation": "Nhiệt cần thời gian để truyền từ cơ thể sang nhiệt kế cho tới khi hai bên có nhiệt độ bằng nhau. Đọc quá sớm sẽ cho kết quả thấp hơn thực tế."
@@ -4259,9 +4259,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vật nào sau đây dẫn nhiệt tốt?",
     "options": [
       "Thìa kim loại",
-      "Thìa nhựa",
+      "Miếng xốp",
       "Thìa gỗ",
-      "Miếng xốp"
+      "Thìa nhựa"
     ],
     "correctIndex": 0,
     "correctAnswer": "Thìa kim loại",
@@ -4300,12 +4300,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao quai nồi thường làm bằng nhựa hoặc gỗ?",
     "options": [
-      "Vì nhựa, gỗ cách nhiệt nên không làm bỏng tay",
-      "Vì nhựa, gỗ dẫn nhiệt tốt",
       "Vì nhựa, gỗ rẻ tiền hơn",
-      "Vì nhựa, gỗ nặng hơn kim loại"
+      "Vì nhựa, gỗ dẫn nhiệt tốt",
+      "Vì nhựa, gỗ nặng hơn kim loại",
+      "Vì nhựa, gỗ cách nhiệt nên không làm bỏng tay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nhựa, gỗ cách nhiệt nên không làm bỏng tay",
     "hint": "Cầm vào quai có nóng không?",
     "explanation": "Nhựa và gỗ là vật cách nhiệt, truyền nhiệt kém nên quai nồi không bị nóng, giúp ta cầm mà không bỏng tay."
@@ -4321,12 +4321,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao mùa đông ta mặc áo bông dày?",
     "options": [
-      "Vì áo bông giữ lại lớp không khí ấm, cách nhiệt tốt",
-      "Vì áo bông tự sinh ra nhiệt",
+      "Vì áo bông nặng nên ấm",
       "Vì áo bông hút nhiệt từ ngoài vào",
-      "Vì áo bông nặng nên ấm"
+      "Vì áo bông giữ lại lớp không khí ấm, cách nhiệt tốt",
+      "Vì áo bông tự sinh ra nhiệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì áo bông giữ lại lớp không khí ấm, cách nhiệt tốt",
     "hint": "Áo giữ nhiệt hay tạo nhiệt?",
     "explanation": "Áo bông chứa nhiều không khí bên trong nên cách nhiệt tốt, giữ lại nhiệt của cơ thể và ngăn khí lạnh bên ngoài, làm ta thấy ấm."
@@ -4365,8 +4365,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Nhờ lớp cách nhiệt ngăn nhiệt truyền ra ngoài",
       "Nhờ liên tục đun nóng nước",
-      "Nhờ vật liệu dẫn nhiệt tốt",
-      "Nhờ nắp bình rất nặng"
+      "Nhờ nắp bình rất nặng",
+      "Nhờ vật liệu dẫn nhiệt tốt"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nhờ lớp cách nhiệt ngăn nhiệt truyền ra ngoài",
@@ -4384,12 +4384,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nồi, chảo thường làm bằng kim loại?",
     "options": [
-      "Vì kim loại dẫn nhiệt tốt, giúp thức ăn nhanh chín",
-      "Vì kim loại cách nhiệt tốt",
       "Vì kim loại nhẹ hơn gỗ",
-      "Vì kim loại không dẫn điện"
+      "Vì kim loại dẫn nhiệt tốt, giúp thức ăn nhanh chín",
+      "Vì kim loại không dẫn điện",
+      "Vì kim loại cách nhiệt tốt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì kim loại dẫn nhiệt tốt, giúp thức ăn nhanh chín",
     "hint": "Nhiệt từ bếp truyền vào thức ăn.",
     "explanation": "Kim loại dẫn nhiệt tốt nên truyền nhanh nhiệt từ bếp vào thức ăn, giúp thức ăn mau chín."
@@ -4405,12 +4405,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao người ta bọc đá lạnh bằng giấy báo hoặc mùn cưa khi vận chuyển?",
     "options": [
-      "Vì giấy báo, mùn cưa cách nhiệt nên đá lâu tan",
+      "Vì giấy báo dẫn nhiệt tốt",
       "Vì giấy báo hút nước đá",
       "Vì giấy báo làm đá lạnh hơn",
-      "Vì giấy báo dẫn nhiệt tốt"
+      "Vì giấy báo, mùn cưa cách nhiệt nên đá lâu tan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì giấy báo, mùn cưa cách nhiệt nên đá lâu tan",
     "hint": "Ngăn nhiệt bên ngoài truyền vào đá.",
     "explanation": "Giấy báo và mùn cưa chứa nhiều không khí nên cách nhiệt tốt, ngăn nhiệt từ môi trường truyền vào đá, giúp đá lâu tan."
@@ -4447,12 +4447,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao chim thường xù lông vào những ngày rét đậm?",
     "options": [
-      "Vì xù lông giữ được nhiều không khí giữa các lớp lông, cách nhiệt tốt hơn",
+      "Vì xù lông giúp chim hút nhiệt từ mặt trời",
       "Vì xù lông làm chim to hơn nên ấm hơn",
-      "Vì lông xù tự sinh ra nhiệt",
-      "Vì xù lông giúp chim hút nhiệt từ mặt trời"
+      "Vì xù lông giữ được nhiều không khí giữa các lớp lông, cách nhiệt tốt hơn",
+      "Vì lông xù tự sinh ra nhiệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì xù lông giữ được nhiều không khí giữa các lớp lông, cách nhiệt tốt hơn",
     "hint": "Không khí giữa lớp lông có tác dụng gì?",
     "explanation": "Khi xù lông, giữa các lớp lông giữ lại nhiều không khí. Không khí truyền nhiệt kém nên tạo thành lớp cách nhiệt, giúp chim giữ ấm cơ thể."
@@ -4468,12 +4468,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Cây cần những yếu tố nào để sống?",
     "options": [
-      "Nước, không khí, ánh sáng, chất khoáng và nhiệt độ thích hợp",
-      "Chỉ cần nước",
       "Chỉ cần ánh sáng",
-      "Chỉ cần đất"
+      "Chỉ cần đất",
+      "Nước, không khí, ánh sáng, chất khoáng và nhiệt độ thích hợp",
+      "Chỉ cần nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nước, không khí, ánh sáng, chất khoáng và nhiệt độ thích hợp",
     "hint": "Kể đủ các nhu cầu của cây.",
     "explanation": "Cây cần nước, không khí, ánh sáng, chất khoáng trong đất và nhiệt độ thích hợp để sống và phát triển."
@@ -4489,12 +4489,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bộ phận nào của cây hút nước và chất khoáng?",
     "options": [
-      "Rễ",
-      "Lá",
+      "Quả",
       "Hoa",
-      "Quả"
+      "Lá",
+      "Rễ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Rễ",
     "hint": "Bộ phận nằm dưới đất.",
     "explanation": "Rễ cây hút nước và chất khoáng hoà tan trong đất rồi vận chuyển lên thân, lá."
@@ -4510,12 +4510,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bộ phận nào của cây thực hiện quang hợp?",
     "options": [
-      "Lá",
       "Rễ",
+      "Lá",
       "Thân",
       "Hoa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Lá",
     "hint": "Bộ phận màu xanh, dẹt.",
     "explanation": "Lá cây chứa chất diệp lục màu xanh, là nơi diễn ra quá trình quang hợp tạo chất dinh dưỡng cho cây."
@@ -4531,12 +4531,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Cây thiếu nước sẽ như thế nào?",
     "options": [
-      "Héo dần rồi chết",
+      "Không thay đổi",
       "Lớn nhanh hơn",
       "Ra nhiều hoa hơn",
-      "Không thay đổi"
+      "Héo dần rồi chết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Héo dần rồi chết",
     "hint": "Quên tưới cây vài ngày thì sao?",
     "explanation": "Thiếu nước, cây không vận chuyển được chất dinh dưỡng và không quang hợp được nên héo dần rồi chết."
@@ -4552,12 +4552,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi quang hợp, cây lấy vào khí gì và nhả ra khí gì?",
     "options": [
-      "Lấy khí các-bô-níc, nhả khí ô-xi",
+      "Lấy khí ni-tơ, nhả hơi nước",
       "Lấy khí ô-xi, nhả khí các-bô-níc",
       "Lấy và nhả đều là ô-xi",
-      "Lấy khí ni-tơ, nhả hơi nước"
+      "Lấy khí các-bô-níc, nhả khí ô-xi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Lấy khí các-bô-níc, nhả khí ô-xi",
     "hint": "Vì sao trồng cây giúp không khí trong lành?",
     "explanation": "Khi quang hợp dưới ánh sáng, cây lấy khí các-bô-níc và nhả ra khí ô-xi, nhờ vậy giúp không khí trong lành hơn."
@@ -4574,8 +4574,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Đặt một chậu cây gần cửa sổ, sau vài ngày cây nghiêng về phía cửa sổ. Vì sao?",
     "options": [
       "Vì cây hướng về phía có ánh sáng để quang hợp",
-      "Vì gió thổi cây nghiêng đi",
       "Vì đất trong chậu bị nghiêng",
+      "Vì gió thổi cây nghiêng đi",
       "Vì cây thích nhìn ra ngoài"
     ],
     "correctIndex": 0,
@@ -4594,12 +4594,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trồng cây trong bóng tối hoàn toàn thì điều gì xảy ra?",
     "options": [
-      "Cây vàng úa, còi cọc rồi chết vì không quang hợp được",
       "Cây lớn nhanh vì mát mẻ",
       "Cây vẫn phát triển bình thường",
+      "Cây vàng úa, còi cọc rồi chết vì không quang hợp được",
       "Cây ra nhiều hoa hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cây vàng úa, còi cọc rồi chết vì không quang hợp được",
     "hint": "Không có ánh sáng thì cây tạo thức ăn thế nào?",
     "explanation": "Không có ánh sáng, cây không quang hợp được nên không tạo ra chất dinh dưỡng, dẫn tới vàng úa, còi cọc rồi chết."
@@ -4615,12 +4615,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất khoáng cây cần được lấy từ đâu?",
     "options": [
-      "Từ đất, hoà tan trong nước và được rễ hút lên",
       "Từ không khí qua lá",
+      "Từ đất, hoà tan trong nước và được rễ hút lên",
       "Từ ánh sáng mặt trời",
       "Từ nước mưa rơi trên lá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Từ đất, hoà tan trong nước và được rễ hút lên",
     "hint": "Rễ hút gì từ đất?",
     "explanation": "Chất khoáng có trong đất, hoà tan trong nước và được rễ cây hút lên nuôi cây."
@@ -4657,12 +4657,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao người nông dân phải bón phân cho cây trồng?",
     "options": [
-      "Vì phân cung cấp thêm chất khoáng mà đất đã bị cây lấy đi qua các vụ",
       "Vì phân cung cấp nước cho cây",
+      "Vì phân giúp cây thở tốt hơn",
       "Vì phân giúp cây quang hợp thay ánh sáng",
-      "Vì phân giúp cây thở tốt hơn"
+      "Vì phân cung cấp thêm chất khoáng mà đất đã bị cây lấy đi qua các vụ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì phân cung cấp thêm chất khoáng mà đất đã bị cây lấy đi qua các vụ",
     "hint": "Đất trồng nhiều vụ thì còn nhiều chất khoáng không?",
     "explanation": "Qua mỗi vụ, cây lấy đi chất khoáng trong đất làm đất bạc màu. Bón phân bổ sung chất khoáng cần thiết để cây phát triển tốt và cho năng suất cao."
@@ -4680,8 +4680,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Sáng sớm hoặc chiều mát",
       "Giữa trưa nắng gắt",
-      "Chỉ tưới lúc nửa đêm",
-      "Không cần tưới"
+      "Không cần tưới",
+      "Chỉ tưới lúc nửa đêm"
     ],
     "correctIndex": 0,
     "correctAnswer": "Sáng sớm hoặc chiều mát",
@@ -4699,12 +4699,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phải nhổ cỏ dại trong vườn rau?",
     "options": [
-      "Vì cỏ dại tranh nước, chất khoáng và ánh sáng của cây trồng",
-      "Vì cỏ dại làm vườn xấu đi",
       "Vì cỏ dại có độc",
-      "Vì cỏ dại làm đất cứng lại"
+      "Vì cỏ dại tranh nước, chất khoáng và ánh sáng của cây trồng",
+      "Vì cỏ dại làm đất cứng lại",
+      "Vì cỏ dại làm vườn xấu đi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì cỏ dại tranh nước, chất khoáng và ánh sáng của cây trồng",
     "hint": "Cỏ dại cũng cần gì để sống?",
     "explanation": "Cỏ dại cũng cần nước, chất khoáng và ánh sáng nên cạnh tranh với cây trồng, làm cây trồng còi cọc, năng suất thấp."
@@ -4720,12 +4720,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phải xới đất tơi xốp quanh gốc cây?",
     "options": [
-      "Để đất thoáng khí, rễ cây hô hấp và hút nước tốt hơn",
-      "Để đất nặng hơn giữ cây chắc",
+      "Để cây không cần tưới nước",
       "Để diệt hết vi sinh vật trong đất",
-      "Để cây không cần tưới nước"
+      "Để đất thoáng khí, rễ cây hô hấp và hút nước tốt hơn",
+      "Để đất nặng hơn giữ cây chắc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Để đất thoáng khí, rễ cây hô hấp và hút nước tốt hơn",
     "hint": "Rễ cây cũng cần thở.",
     "explanation": "Xới đất giúp đất tơi xốp, thoáng khí, rễ cây hô hấp và hút nước, chất khoáng dễ dàng hơn."
@@ -4742,9 +4742,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Cây nào sau đây ưa bóng râm?",
     "options": [
       "Cây trầu bà",
-      "Cây lúa",
+      "Cây hướng dương",
       "Cây ngô",
-      "Cây hướng dương"
+      "Cây lúa"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cây trầu bà",
@@ -4762,12 +4762,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao người ta thường làm giàn cho cây bầu, bí, mướp?",
     "options": [
-      "Để cây leo lên cao, lá nhận được nhiều ánh sáng và quả không chạm đất",
       "Để cây mọc thấp cho dễ hái",
+      "Để cây không ra hoa",
       "Để cây không cần nước",
-      "Để cây không ra hoa"
+      "Để cây leo lên cao, lá nhận được nhiều ánh sáng và quả không chạm đất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Để cây leo lên cao, lá nhận được nhiều ánh sáng và quả không chạm đất",
     "hint": "Trên giàn thì lá nhận được gì?",
     "explanation": "Làm giàn giúp thân leo vươn cao, lá trải rộng đón nhiều ánh sáng để quang hợp, đồng thời quả treo trên giàn không chạm đất nên ít bị sâu bệnh và thối."
@@ -4784,9 +4784,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao phải trồng cây với khoảng cách hợp lí, không quá dày?",
     "options": [
       "Để mỗi cây đủ ánh sáng, nước và chất khoáng để phát triển",
-      "Để cho vườn đẹp mắt",
       "Để tiết kiệm hạt giống",
-      "Để dễ nhổ cỏ hơn"
+      "Để dễ nhổ cỏ hơn",
+      "Để cho vườn đẹp mắt"
     ],
     "correctIndex": 0,
     "correctAnswer": "Để mỗi cây đủ ánh sáng, nước và chất khoáng để phát triển",
@@ -4804,12 +4804,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vào mùa đông giá rét, người ta che phủ nilon cho luống rau non để làm gì?",
     "options": [
-      "Để giữ ấm, tránh rét làm cây chết",
       "Để cây không cần ánh sáng",
+      "Để cây mọc chậm lại",
       "Để ngăn cây hút nước",
-      "Để cây mọc chậm lại"
+      "Để giữ ấm, tránh rét làm cây chết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Để giữ ấm, tránh rét làm cây chết",
     "hint": "Cây cần nhiệt độ thế nào?",
     "explanation": "Cây cần nhiệt độ thích hợp để sống. Che nilon giữ ấm cho luống rau, bảo vệ cây non khỏi rét đậm, sương muối."
@@ -4825,12 +4825,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nên tưới nước vào gốc chứ không nên chỉ tưới lên lá?",
     "options": [
-      "Vì rễ mới là bộ phận hút nước cho cây",
       "Vì lá không chịu được nước",
-      "Vì tưới lên lá làm cây chết ngay",
-      "Vì nước trên lá làm cây nặng thêm"
+      "Vì rễ mới là bộ phận hút nước cho cây",
+      "Vì nước trên lá làm cây nặng thêm",
+      "Vì tưới lên lá làm cây chết ngay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì rễ mới là bộ phận hút nước cho cây",
     "hint": "Bộ phận nào hút nước?",
     "explanation": "Rễ là bộ phận hút nước và chất khoáng, nên phải tưới vào gốc để nước ngấm xuống vùng rễ. Tưới lên lá thì nước bay hơi nhanh, cây hấp thụ được rất ít."
@@ -4847,9 +4847,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Một luống rau bị vàng lá, cây nhỏ dù được tưới nước đầy đủ và có nắng. Nguyên nhân nào có khả năng nhất?",
     "options": [
       "Đất thiếu chất khoáng, cần bón thêm phân",
-      "Cây thừa ánh sáng",
+      "Cây không cần chất khoáng",
       "Cây bị tưới quá nhiều nắng",
-      "Cây không cần chất khoáng"
+      "Cây thừa ánh sáng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đất thiếu chất khoáng, cần bón thêm phân",
@@ -4867,12 +4867,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trong nhà kính người ta có thể trồng rau trái vụ?",
     "options": [
-      "Vì nhà kính điều chỉnh được nhiệt độ, ánh sáng và độ ẩm phù hợp với cây",
+      "Vì nhà kính diệt hết sâu bệnh nên cây tự lớn",
       "Vì trong nhà kính cây không cần nước",
-      "Vì nhà kính làm cây không cần ánh sáng",
-      "Vì nhà kính diệt hết sâu bệnh nên cây tự lớn"
+      "Vì nhà kính điều chỉnh được nhiệt độ, ánh sáng và độ ẩm phù hợp với cây",
+      "Vì nhà kính làm cây không cần ánh sáng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nhà kính điều chỉnh được nhiệt độ, ánh sáng và độ ẩm phù hợp với cây",
     "hint": "Nhà kính kiểm soát được yếu tố nào?",
     "explanation": "Nhà kính cho phép con người chủ động điều chỉnh nhiệt độ, ánh sáng, độ ẩm và dinh dưỡng, tạo điều kiện sống phù hợp nên cây trồng được cả khi ngoài trời không thuận lợi."
@@ -4889,8 +4889,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Động vật cần gì để sống?",
     "options": [
       "Thức ăn, nước, không khí và nơi ở phù hợp",
-      "Chỉ cần thức ăn",
       "Chỉ cần nước",
+      "Chỉ cần thức ăn",
       "Chỉ cần ánh sáng"
     ],
     "correctIndex": 0,
@@ -4930,12 +4930,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Con vật nào sau đây ăn cỏ?",
     "options": [
-      "Con trâu",
       "Con hổ",
-      "Con mèo",
-      "Con cá sấu"
+      "Con trâu",
+      "Con cá sấu",
+      "Con mèo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Con trâu",
     "hint": "Con vật hiền, kéo cày.",
     "explanation": "Trâu là động vật ăn cỏ (ăn thực vật). Hổ, mèo, cá sấu là động vật ăn thịt."
@@ -4951,12 +4951,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Cá thở bằng bộ phận nào?",
     "options": [
-      "Mang",
-      "Phổi",
       "Da",
-      "Vây"
+      "Vây",
+      "Phổi",
+      "Mang"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mang",
     "hint": "Bộ phận nằm hai bên đầu cá.",
     "explanation": "Cá thở bằng mang, lấy khí ô-xi hoà tan trong nước."
@@ -4972,12 +4972,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nhóm nào gồm toàn động vật ăn thịt?",
     "options": [
-      "Hổ, sư tử, cá sấu",
-      "Trâu, bò, dê",
+      "Thỏ, hươu, nai",
       "Gà, vịt, ngan",
-      "Thỏ, hươu, nai"
+      "Hổ, sư tử, cá sấu",
+      "Trâu, bò, dê"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Hổ, sư tử, cá sấu",
     "hint": "Con vật nào săn mồi?",
     "explanation": "Hổ, sư tử, cá sấu đều là động vật ăn thịt, săn bắt con mồi để ăn."
@@ -4993,12 +4993,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao cá đưa lên khỏi mặt nước một lúc thì chết?",
     "options": [
-      "Vì mang cá chỉ lấy được khí ô-xi hoà tan trong nước",
-      "Vì cá không chịu được ánh sáng",
+      "Vì cá bị lạnh",
       "Vì cá cần nước để ăn",
-      "Vì cá bị lạnh"
+      "Vì cá không chịu được ánh sáng",
+      "Vì mang cá chỉ lấy được khí ô-xi hoà tan trong nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mang cá chỉ lấy được khí ô-xi hoà tan trong nước",
     "hint": "Cá thở bằng gì và ở đâu?",
     "explanation": "Mang cá chỉ hoạt động được trong nước, lấy khí ô-xi hoà tan trong nước. Lên cạn mang bị khô và xẹp lại, cá không lấy được ô-xi nên chết."
@@ -5014,12 +5014,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Con vật nào sau đây ăn tạp (ăn cả thực vật và động vật)?",
     "options": [
-      "Con lợn",
+      "Con thỏ",
       "Con bò",
       "Con dê",
-      "Con thỏ"
+      "Con lợn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Con lợn",
     "hint": "Con vật ăn được cả rau và cám, cá.",
     "explanation": "Lợn là động vật ăn tạp, ăn được cả thức ăn thực vật và động vật. Bò, dê, thỏ chỉ ăn thực vật."
@@ -5077,12 +5077,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao khi nuôi gà, người ta phải làm chuồng khô ráo, thoáng và che chắn gió lùa?",
     "options": [
-      "Vì gà cần nơi ở sạch, thoáng khí và ấm để khoẻ mạnh, ít bệnh",
-      "Vì chuồng khô giúp gà không cần ăn",
       "Vì gà không cần không khí",
-      "Vì chuồng thoáng làm gà đẻ nhiều trứng ngay lập tức"
+      "Vì gà cần nơi ở sạch, thoáng khí và ấm để khoẻ mạnh, ít bệnh",
+      "Vì chuồng thoáng làm gà đẻ nhiều trứng ngay lập tức",
+      "Vì chuồng khô giúp gà không cần ăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì gà cần nơi ở sạch, thoáng khí và ấm để khoẻ mạnh, ít bệnh",
     "hint": "Nơi ở ảnh hưởng thế nào tới vật nuôi?",
     "explanation": "Nơi ở là một nhu cầu sống của động vật. Chuồng khô ráo, thoáng khí và tránh gió lùa giúp gà đủ không khí sạch, giữ ấm, hạn chế vi khuẩn nên ít bệnh và lớn nhanh."
@@ -5098,12 +5098,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc nào sau đây là chăm sóc vật nuôi đúng cách?",
     "options": [
-      "Cho ăn đủ, uống nước sạch và giữ chuồng sạch sẽ",
       "Bỏ đói vài ngày",
       "Nhốt trong chỗ tối và bẩn",
+      "Cho ăn đủ, uống nước sạch và giữ chuồng sạch sẽ",
       "Cho ăn thức ăn ôi thiu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cho ăn đủ, uống nước sạch và giữ chuồng sạch sẽ",
     "hint": "Đáp ứng nhu cầu sống của con vật.",
     "explanation": "Chăm sóc vật nuôi đúng cách là cho ăn đủ chất, uống nước sạch, giữ chuồng trại sạch sẽ, thoáng mát và tiêm phòng bệnh."
@@ -5120,8 +5120,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao phải cho vật nuôi uống nước sạch?",
     "options": [
       "Vì nước bẩn chứa vi khuẩn gây bệnh cho vật nuôi",
-      "Vì nước sạch làm vật nuôi đẹp hơn",
       "Vì nước bẩn quá đắt",
+      "Vì nước sạch làm vật nuôi đẹp hơn",
       "Vì vật nuôi không thích nước bẩn"
     ],
     "correctIndex": 0,
@@ -5140,12 +5140,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hành động nào bảo vệ động vật hoang dã?",
     "options": [
-      "Không mua bán, không sử dụng sản phẩm từ động vật hoang dã",
       "Săn bắt thú rừng làm cảnh",
+      "Phá rừng làm nương rẫy",
       "Mua ngà voi làm đồ trang trí",
-      "Phá rừng làm nương rẫy"
+      "Không mua bán, không sử dụng sản phẩm từ động vật hoang dã"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không mua bán, không sử dụng sản phẩm từ động vật hoang dã",
     "hint": "Việc nào giảm nhu cầu săn bắt?",
     "explanation": "Không mua bán và không sử dụng sản phẩm từ động vật hoang dã sẽ làm giảm nhu cầu săn bắt, góp phần bảo vệ chúng khỏi nguy cơ tuyệt chủng."
@@ -5161,12 +5161,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phải tiêm phòng cho vật nuôi?",
     "options": [
+      "Để vật nuôi đẹp hơn",
       "Để phòng các bệnh nguy hiểm cho vật nuôi và người",
       "Để vật nuôi lớn nhanh gấp đôi",
-      "Để vật nuôi không cần ăn",
-      "Để vật nuôi đẹp hơn"
+      "Để vật nuôi không cần ăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Để phòng các bệnh nguy hiểm cho vật nuôi và người",
     "hint": "Phòng bệnh hơn chữa bệnh.",
     "explanation": "Tiêm phòng giúp vật nuôi phòng được các bệnh nguy hiểm như dịch tả, cúm gia cầm, dại – vừa bảo vệ đàn vật nuôi vừa bảo vệ sức khoẻ con người."
@@ -5184,8 +5184,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Vì phân và chất thải tích tụ sinh vi khuẩn, mùi hôi gây bệnh",
       "Vì chuồng bẩn làm vật nuôi buồn",
-      "Vì dọn chuồng giúp vật nuôi biết bay",
-      "Vì chất thải làm chuồng nặng thêm"
+      "Vì chất thải làm chuồng nặng thêm",
+      "Vì dọn chuồng giúp vật nuôi biết bay"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì phân và chất thải tích tụ sinh vi khuẩn, mùi hôi gây bệnh",
@@ -5203,12 +5203,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phá rừng lại làm nhiều loài động vật hoang dã bị đe doạ?",
     "options": [
-      "Vì rừng là nơi ở và nguồn thức ăn của chúng",
       "Vì rừng cung cấp nước uống duy nhất",
       "Vì rừng làm động vật ấm hơn",
+      "Vì rừng là nơi ở và nguồn thức ăn của chúng",
       "Vì rừng tạo ra ô-xi cho riêng động vật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì rừng là nơi ở và nguồn thức ăn của chúng",
     "hint": "Mất rừng thì con vật mất gì?",
     "explanation": "Rừng là nơi ở và nguồn thức ăn của rất nhiều loài. Phá rừng làm chúng mất nơi trú ẩn, thiếu thức ăn nên số lượng giảm mạnh, có loài đứng trước nguy cơ tuyệt chủng."
@@ -5224,12 +5224,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Thức ăn cho gia súc, gia cầm nên như thế nào?",
     "options": [
-      "Sạch, không ôi mốc và đủ chất dinh dưỡng",
-      "Càng nhiều muối càng tốt",
       "Ôi thiu cũng được vì con vật không kén",
-      "Chỉ cần nước là đủ"
+      "Càng nhiều muối càng tốt",
+      "Chỉ cần nước là đủ",
+      "Sạch, không ôi mốc và đủ chất dinh dưỡng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Sạch, không ôi mốc và đủ chất dinh dưỡng",
     "hint": "Thức ăn mốc chứa gì?",
     "explanation": "Thức ăn phải sạch, không ôi mốc (thức ăn mốc chứa độc tố nguy hiểm) và đủ chất dinh dưỡng để vật nuôi khoẻ mạnh, lớn nhanh."
@@ -5245,12 +5245,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Việc nào KHÔNG nên làm với động vật?",
     "options": [
-      "Trêu chọc, ném đá vào con vật",
       "Cho vật nuôi ăn đúng bữa",
       "Vệ sinh chuồng trại",
+      "Trêu chọc, ném đá vào con vật",
       "Đưa vật nuôi đi tiêm phòng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Trêu chọc, ném đá vào con vật",
     "hint": "Hành vi nào gây đau đớn cho con vật?",
     "explanation": "Trêu chọc, ném đá làm con vật đau đớn, hoảng sợ và có thể bị thương. Đó là hành vi thiếu nhân đạo, không nên làm."
@@ -5266,12 +5266,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Đàn gà nuôi trong chuồng chật, ẩm ướt và ít được dọn dẹp thường hay ốm. Nguyên nhân chính là gì?",
     "options": [
-      "Chuồng chật ẩm bẩn khiến thiếu không khí sạch và vi khuẩn phát triển mạnh",
       "Gà không thích chuồng nhỏ nên bỏ ăn",
+      "Do gà không được nghe nhạc",
       "Chuồng chật làm gà không nhìn thấy nhau",
-      "Do gà không được nghe nhạc"
+      "Chuồng chật ẩm bẩn khiến thiếu không khí sạch và vi khuẩn phát triển mạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chuồng chật ẩm bẩn khiến thiếu không khí sạch và vi khuẩn phát triển mạnh",
     "hint": "Chuồng chật, ẩm thì môi trường ra sao?",
     "explanation": "Chuồng chật và ẩm khiến không khí ngột ngạt, thiếu ô-xi sạch, đồng thời phân ẩm là môi trường lí tưởng cho vi khuẩn, kí sinh trùng phát triển nên gà dễ mắc bệnh."
@@ -5287,12 +5287,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao việc thả rùa, cá phóng sinh không đúng loài, không đúng nơi lại có thể gây hại?",
     "options": [
-      "Vì loài lạ có thể không sống được hoặc phát triển quá mức, phá vỡ cân bằng nơi đó",
       "Vì phóng sinh luôn có hại",
       "Vì con vật sẽ quay lại nhà người thả",
-      "Vì nước sông không đủ ô-xi cho mọi loài"
+      "Vì nước sông không đủ ô-xi cho mọi loài",
+      "Vì loài lạ có thể không sống được hoặc phát triển quá mức, phá vỡ cân bằng nơi đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì loài lạ có thể không sống được hoặc phát triển quá mức, phá vỡ cân bằng nơi đó",
     "hint": "Loài lạ vào môi trường mới thì sao?",
     "explanation": "Nếu thả loài không phù hợp, con vật có thể chết vì không hợp môi trường; ngược lại có loài sinh sôi quá mạnh, cạnh tranh và tiêu diệt các loài bản địa, phá vỡ cân bằng sinh thái nơi đó."
@@ -5308,12 +5308,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nấm có phải là thực vật không?",
     "options": [
-      "Không, nấm không có chất diệp lục nên không quang hợp được",
+      "Có, vì nấm có màu xanh",
       "Có, vì nấm mọc từ đất",
-      "Có, vì nấm có thân và mũ",
-      "Có, vì nấm có màu xanh"
+      "Không, nấm không có chất diệp lục nên không quang hợp được",
+      "Có, vì nấm có thân và mũ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Không, nấm không có chất diệp lục nên không quang hợp được",
     "hint": "Nấm có tự tạo thức ăn không?",
     "explanation": "Nấm không có chất diệp lục nên không quang hợp được. Nấm lấy chất dinh dưỡng từ xác sinh vật hoặc vật chủ, vì vậy nấm không phải thực vật."
@@ -5329,12 +5329,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nấm thường mọc ở nơi có điều kiện thế nào?",
     "options": [
-      "Ẩm ướt, có chất hữu cơ mục nát",
-      "Khô ráo và nhiều nắng",
+      "Không có chất dinh dưỡng",
       "Rất lạnh và khô",
-      "Không có chất dinh dưỡng"
+      "Ẩm ướt, có chất hữu cơ mục nát",
+      "Khô ráo và nhiều nắng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ẩm ướt, có chất hữu cơ mục nát",
     "hint": "Nấm mốc mọc ở đâu trong nhà?",
     "explanation": "Nấm phát triển tốt ở nơi ẩm ướt, ấm và có chất hữu cơ mục nát để lấy dinh dưỡng."
@@ -5350,12 +5350,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Loại nấm nào sau đây ăn được?",
     "options": [
-      "Nấm rơm",
-      "Nấm độc đỏ",
+      "Nấm mốc trên tường",
       "Nấm mốc trên bánh mì",
-      "Nấm mốc trên tường"
+      "Nấm độc đỏ",
+      "Nấm rơm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nấm rơm",
     "hint": "Nấm bán ở chợ.",
     "explanation": "Nấm rơm là loại nấm ăn được, giàu dinh dưỡng. Nấm mốc và nấm độc không ăn được."
@@ -5371,12 +5371,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nấm men được dùng để làm gì?",
     "options": [
-      "Làm bánh mì nở xốp",
-      "Làm nước đá",
+      "Làm vải",
       "Làm giấy",
-      "Làm vải"
+      "Làm bánh mì nở xốp",
+      "Làm nước đá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Làm bánh mì nở xốp",
     "hint": "Bánh mì nở nhờ gì?",
     "explanation": "Nấm men được dùng trong làm bánh mì, giúp bột nở xốp; ngoài ra còn dùng trong lên men thực phẩm."
@@ -5393,9 +5393,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Nấm lấy chất dinh dưỡng bằng cách nào?",
     "options": [
       "Hút chất dinh dưỡng từ xác sinh vật hoặc vật chủ",
+      "Lấy từ ánh sáng mặt trời",
       "Tự quang hợp như cây xanh",
-      "Hút khí ô-xi qua lá",
-      "Lấy từ ánh sáng mặt trời"
+      "Hút khí ô-xi qua lá"
     ],
     "correctIndex": 0,
     "correctAnswer": "Hút chất dinh dưỡng từ xác sinh vật hoặc vật chủ",
@@ -5413,12 +5413,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Ích lợi nào sau đây là của nấm?",
     "options": [
-      "Làm thức ăn, làm thuốc và phân huỷ xác sinh vật",
-      "Tạo ra khí ô-xi cho không khí",
+      "Tạo ra ánh sáng ban đêm",
       "Hút nước cho đất",
-      "Tạo ra ánh sáng ban đêm"
+      "Làm thức ăn, làm thuốc và phân huỷ xác sinh vật",
+      "Tạo ra khí ô-xi cho không khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Làm thức ăn, làm thuốc và phân huỷ xác sinh vật",
     "hint": "Nấm giúp gì cho môi trường?",
     "explanation": "Nhiều loại nấm làm thức ăn (nấm rơm, nấm hương), làm thuốc (nấm linh chi), và nấm phân huỷ xác động thực vật giúp làm sạch môi trường, trả chất dinh dưỡng về đất."
@@ -5434,12 +5434,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao thức ăn để lâu ngoài không khí ẩm dễ bị mốc?",
     "options": [
-      "Vì bào tử nấm mốc trong không khí gặp môi trường ẩm và có dinh dưỡng thì phát triển",
+      "Vì thức ăn hút nấm từ đất lên",
       "Vì thức ăn tự sinh ra nấm",
       "Vì không khí biến thành nấm",
-      "Vì thức ăn hút nấm từ đất lên"
+      "Vì bào tử nấm mốc trong không khí gặp môi trường ẩm và có dinh dưỡng thì phát triển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì bào tử nấm mốc trong không khí gặp môi trường ẩm và có dinh dưỡng thì phát triển",
     "hint": "Bào tử nấm ở đâu?",
     "explanation": "Trong không khí luôn có bào tử nấm mốc. Khi gặp thức ăn ẩm, giàu dinh dưỡng và ấm, bào tử nảy mầm và phát triển thành nấm mốc."
@@ -5455,12 +5455,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nấm có bộ phận nào giống với cây xanh?",
     "options": [
-      "Không có bộ phận nào giống hoàn toàn; nấm không có rễ, thân, lá thật",
       "Nấm có lá thật",
+      "Không có bộ phận nào giống hoàn toàn; nấm không có rễ, thân, lá thật",
       "Nấm có rễ thật hút nước",
       "Nấm có hoa và quả"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không có bộ phận nào giống hoàn toàn; nấm không có rễ, thân, lá thật",
     "hint": "Nấm có lá xanh không?",
     "explanation": "Nấm không có rễ, thân, lá thật như thực vật. Phần \"mũ\" và \"cuống\" ta thấy chỉ là cơ quan sinh sản của nấm."
@@ -5497,12 +5497,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nếu không có nấm và vi khuẩn phân huỷ, xác động thực vật sẽ chất đống trong tự nhiên?",
     "options": [
+      "Vì nấm hút nước từ xác sinh vật",
       "Vì nấm và vi khuẩn là những sinh vật phân huỷ xác thành chất đơn giản trả lại cho đất",
       "Vì nấm ăn hết đất",
-      "Vì nấm tạo ra ô-xi làm xác biến mất",
-      "Vì nấm hút nước từ xác sinh vật"
+      "Vì nấm tạo ra ô-xi làm xác biến mất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì nấm và vi khuẩn là những sinh vật phân huỷ xác thành chất đơn giản trả lại cho đất",
     "hint": "Ai làm nhiệm vụ dọn dẹp trong tự nhiên?",
     "explanation": "Nấm và vi khuẩn đóng vai trò sinh vật phân huỷ: chúng phân giải xác động thực vật thành các chất đơn giản trả về đất. Không có chúng, xác sinh vật sẽ tích tụ và chất dinh dưỡng không quay lại được với đất."
@@ -5518,12 +5518,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Ăn thức ăn bị mốc có nguy hiểm không?",
     "options": [
-      "Rất nguy hiểm, vì nấm mốc sinh ra độc tố gây ngộ độc",
       "Không sao, chỉ cần cắt bỏ chỗ mốc",
-      "An toàn nếu nấu chín lại",
-      "An toàn nếu chỉ ăn ít"
+      "Rất nguy hiểm, vì nấm mốc sinh ra độc tố gây ngộ độc",
+      "An toàn nếu chỉ ăn ít",
+      "An toàn nếu nấu chín lại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Rất nguy hiểm, vì nấm mốc sinh ra độc tố gây ngộ độc",
     "hint": "Nấm mốc sinh ra chất gì?",
     "explanation": "Nấm mốc sinh ra độc tố nguy hiểm, có thể lan cả vào phần chưa thấy mốc và không bị phá huỷ hoàn toàn khi nấu, nên tuyệt đối không ăn thức ăn đã mốc."
@@ -5539,12 +5539,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Cách bảo quản nào giúp thức ăn lâu bị mốc?",
     "options": [
+      "Đậy kín khi còn nóng và ẩm",
       "Để nơi khô ráo, thoáng mát hoặc trong tủ lạnh",
       "Để nơi ẩm ướt",
-      "Đậy kín khi còn nóng và ẩm",
       "Để ngoài trời mưa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Để nơi khô ráo, thoáng mát hoặc trong tủ lạnh",
     "hint": "Nấm mốc ưa ẩm và ấm.",
     "explanation": "Nấm mốc phát triển ở nơi ẩm và ấm, nên bảo quản thức ăn ở nơi khô ráo, thoáng mát hoặc trong tủ lạnh sẽ hạn chế mốc."
@@ -5560,12 +5560,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi thấy nấm lạ mọc ở vườn hoặc trong rừng, em nên làm gì?",
     "options": [
-      "Không hái, không ăn và báo người lớn",
       "Hái về nấu ăn thử",
+      "Cho bạn ăn thử trước",
       "Nếm thử một chút xem có ngon không",
-      "Cho bạn ăn thử trước"
+      "Không hái, không ăn và báo người lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Không hái, không ăn và báo người lớn",
     "hint": "Nấm lạ có thể là nấm độc.",
     "explanation": "Nhiều loại nấm độc trông rất giống nấm ăn được. Tuyệt đối không hái, không nếm thử nấm lạ mà phải báo người lớn."
@@ -5582,9 +5582,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Nấm mốc trên tường nhà gây tác hại gì?",
     "options": [
       "Làm mất vệ sinh và có thể gây bệnh hô hấp, dị ứng",
-      "Làm tường chắc hơn",
       "Giúp nhà mát hơn",
-      "Không có tác hại gì"
+      "Không có tác hại gì",
+      "Làm tường chắc hơn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Làm mất vệ sinh và có thể gây bệnh hô hấp, dị ứng",
@@ -5602,12 +5602,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao cắt bỏ phần mốc rồi ăn phần còn lại vẫn nguy hiểm?",
     "options": [
-      "Vì sợi nấm và độc tố đã lan sâu vào phần chưa nhìn thấy mốc",
-      "Vì phần còn lại đã hết dinh dưỡng",
       "Vì phần còn lại quá cứng",
-      "Vì cắt xong thức ăn nhanh hỏng hơn"
+      "Vì phần còn lại đã hết dinh dưỡng",
+      "Vì cắt xong thức ăn nhanh hỏng hơn",
+      "Vì sợi nấm và độc tố đã lan sâu vào phần chưa nhìn thấy mốc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì sợi nấm và độc tố đã lan sâu vào phần chưa nhìn thấy mốc",
     "hint": "Phần nhìn thấy chỉ là phần nổi.",
     "explanation": "Phần mốc nhìn thấy chỉ là bề nổi; sợi nấm và độc tố đã lan sâu vào bên trong thực phẩm. Vì vậy phải bỏ toàn bộ chứ không cắt bỏ một phần."
@@ -5624,9 +5624,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Có thể nhận biết chắc chắn nấm độc bằng cách nhìn màu sắc không?",
     "options": [
       "Không, vì nhiều nấm độc có màu bình thường giống nấm ăn được",
-      "Có, nấm độc luôn có màu sặc sỡ",
       "Có, nấm độc luôn màu trắng",
-      "Có, nấm độc luôn màu đen"
+      "Có, nấm độc luôn màu đen",
+      "Có, nấm độc luôn có màu sặc sỡ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Không, vì nhiều nấm độc có màu bình thường giống nấm ăn được",
@@ -5645,8 +5645,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao gạo, lạc (đậu phộng) cần được phơi khô trước khi cất trữ?",
     "options": [
       "Vì độ ẩm cao dễ sinh nấm mốc sinh độc tố nguy hiểm",
-      "Vì phơi khô làm hạt to hơn",
       "Vì phơi khô làm hạt ngọt hơn",
+      "Vì phơi khô làm hạt to hơn",
       "Vì phơi khô giúp hạt nảy mầm"
     ],
     "correctIndex": 0,
@@ -5665,12 +5665,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi có người ăn nhầm nấm độc, cần làm gì đầu tiên?",
     "options": [
-      "Đưa ngay tới cơ sở y tế gần nhất",
-      "Cho uống thật nhiều nước ngọt rồi chờ",
       "Để người đó nằm nghỉ và theo dõi vài ngày",
-      "Cho ăn thêm cơm để loãng chất độc"
+      "Cho uống thật nhiều nước ngọt rồi chờ",
+      "Cho ăn thêm cơm để loãng chất độc",
+      "Đưa ngay tới cơ sở y tế gần nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đưa ngay tới cơ sở y tế gần nhất",
     "hint": "Ngộ độc nấm rất nguy hiểm.",
     "explanation": "Ngộ độc nấm có thể gây tử vong nhanh, cần đưa ngay người bị ngộ độc tới cơ sở y tế gần nhất, mang theo mẫu nấm nếu có để bác sĩ xác định."
@@ -5686,12 +5686,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao thức ăn cất trong tủ lạnh lâu bị mốc hơn để ngoài?",
     "options": [
+      "Vì tủ lạnh làm thức ăn khô hoàn toàn",
       "Vì nhiệt độ thấp làm nấm mốc phát triển rất chậm",
       "Vì tủ lạnh diệt sạch mọi bào tử nấm",
-      "Vì tủ lạnh làm thức ăn khô hoàn toàn",
       "Vì trong tủ lạnh không có không khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì nhiệt độ thấp làm nấm mốc phát triển rất chậm",
     "hint": "Nấm phát triển tốt ở nhiệt độ nào?",
     "explanation": "Nấm mốc phát triển mạnh ở nơi ấm. Nhiệt độ thấp trong tủ lạnh làm chậm mạnh sự phát triển của nấm, nhưng không diệt hết bào tử, nên thức ăn để quá lâu vẫn có thể mốc."
@@ -5707,12 +5707,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một bạn thấy ổ bánh mì có vài đốm mốc xanh nhỏ, bạn cắt bỏ đốm mốc rồi nướng lại thật kĩ và ăn. Nhận xét nào ĐÚNG?",
     "options": [
-      "Vẫn nguy hiểm, vì độc tố nấm mốc không bị phá huỷ hoàn toàn khi nướng và đã lan trong ruột bánh",
-      "An toàn, vì nướng kĩ đã diệt hết nấm",
       "An toàn, vì đã cắt bỏ chỗ mốc",
+      "An toàn, vì nướng kĩ đã diệt hết nấm",
+      "Vẫn nguy hiểm, vì độc tố nấm mốc không bị phá huỷ hoàn toàn khi nướng và đã lan trong ruột bánh",
       "An toàn nếu chỉ ăn một miếng nhỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vẫn nguy hiểm, vì độc tố nấm mốc không bị phá huỷ hoàn toàn khi nướng và đã lan trong ruột bánh",
     "hint": "Nhiệt có phá huỷ được độc tố không?",
     "explanation": "Nướng có thể diệt sợi nấm nhưng độc tố do nấm mốc sinh ra rất bền với nhiệt và đã thấm vào ruột bánh. Vì vậy phải bỏ toàn bộ ổ bánh, không được ăn."
@@ -5730,8 +5730,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Nhiệt kế",
       "Cân",
-      "Thước",
-      "Đồng hồ"
+      "Đồng hồ",
+      "Thước"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nhiệt kế",
@@ -5749,12 +5749,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vật nào dẫn nhiệt tốt?",
     "options": [
+      "Miếng xốp",
       "Thìa kim loại",
-      "Thìa gỗ",
       "Thìa nhựa",
-      "Miếng xốp"
+      "Thìa gỗ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thìa kim loại",
     "hint": "Vật nào nhanh nóng lên?",
     "explanation": "Kim loại dẫn nhiệt tốt nên thìa kim loại nhanh nóng khi nhúng vào nước nóng."
@@ -5770,12 +5770,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bộ phận nào của cây hút nước và chất khoáng?",
     "options": [
-      "Rễ",
       "Lá",
-      "Hoa",
-      "Quả"
+      "Quả",
+      "Rễ",
+      "Hoa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Rễ",
     "hint": "Bộ phận dưới đất.",
     "explanation": "Rễ cây hút nước và chất khoáng hoà tan trong đất."
@@ -5791,12 +5791,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nấm có phải thực vật không?",
     "options": [
-      "Không, vì nấm không có chất diệp lục",
       "Có, vì nấm mọc từ đất",
-      "Có, vì nấm có mũ và cuống",
-      "Có, vì nấm sống ngoài trời"
+      "Không, vì nấm không có chất diệp lục",
+      "Có, vì nấm sống ngoài trời",
+      "Có, vì nấm có mũ và cuống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không, vì nấm không có chất diệp lục",
     "hint": "Nấm có quang hợp không?",
     "explanation": "Nấm không có chất diệp lục nên không quang hợp được, vì vậy nấm không phải thực vật."
@@ -5812,12 +5812,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi quang hợp, cây lấy khí nào và nhả khí nào?",
     "options": [
-      "Lấy các-bô-níc, nhả ô-xi",
-      "Lấy ô-xi, nhả các-bô-níc",
       "Lấy và nhả đều là ô-xi",
-      "Lấy ni-tơ, nhả hơi nước"
+      "Lấy các-bô-níc, nhả ô-xi",
+      "Lấy ni-tơ, nhả hơi nước",
+      "Lấy ô-xi, nhả các-bô-níc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Lấy các-bô-níc, nhả ô-xi",
     "hint": "Vì sao trồng cây giúp không khí trong lành?",
     "explanation": "Khi quang hợp, cây lấy khí các-bô-níc và nhả khí ô-xi ra môi trường."
@@ -5833,12 +5833,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao cá lên cạn một lúc thì chết?",
     "options": [
-      "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
-      "Vì cá sợ ánh sáng",
       "Vì cá cần nước để ăn",
+      "Vì cá sợ ánh sáng",
+      "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
       "Vì cá bị lạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
     "hint": "Cá thở bằng gì?",
     "explanation": "Mang cá chỉ hoạt động trong nước để lấy khí ô-xi hoà tan. Lên cạn mang khô và xẹp lại nên cá không lấy được ô-xi và chết."
@@ -5854,12 +5854,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao quai nồi làm bằng nhựa hoặc gỗ?",
     "options": [
-      "Vì nhựa, gỗ cách nhiệt nên không làm bỏng tay",
       "Vì nhựa, gỗ dẫn nhiệt tốt",
       "Vì nhựa, gỗ rẻ hơn",
-      "Vì nhựa, gỗ nặng hơn"
+      "Vì nhựa, gỗ nặng hơn",
+      "Vì nhựa, gỗ cách nhiệt nên không làm bỏng tay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nhựa, gỗ cách nhiệt nên không làm bỏng tay",
     "hint": "Cầm quai có nóng không?",
     "explanation": "Nhựa và gỗ truyền nhiệt kém (cách nhiệt) nên quai nồi không nóng, giúp cầm mà không bỏng tay."
@@ -5919,8 +5919,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Vì lông xù giữ nhiều không khí giữa các lớp lông, cách nhiệt tốt hơn",
       "Vì lông xù tự sinh nhiệt",
-      "Vì xù lông làm chim to hơn nên ấm hơn",
-      "Vì lông xù hút nhiệt từ mặt trời"
+      "Vì lông xù hút nhiệt từ mặt trời",
+      "Vì xù lông làm chim to hơn nên ấm hơn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì lông xù giữ nhiều không khí giữa các lớp lông, cách nhiệt tốt hơn",
@@ -5938,12 +5938,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Thức ăn được chia thành mấy nhóm chất dinh dưỡng chính?",
     "options": [
-      "Bốn nhóm",
       "Hai nhóm",
-      "Ba nhóm",
-      "Sáu nhóm"
+      "Bốn nhóm",
+      "Sáu nhóm",
+      "Ba nhóm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bốn nhóm",
     "hint": "Bột đường, đạm, béo, vi-ta-min và khoáng.",
     "explanation": "Thức ăn được chia thành bốn nhóm chính: chất bột đường, chất đạm, chất béo, vi-ta-min và chất khoáng."
@@ -5960,9 +5960,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Nhóm chất nào cung cấp năng lượng chính cho cơ thể?",
     "options": [
       "Chất bột đường",
-      "Vi-ta-min",
       "Chất khoáng",
-      "Nước"
+      "Nước",
+      "Vi-ta-min"
     ],
     "correctIndex": 0,
     "correctAnswer": "Chất bột đường",
@@ -6001,12 +6001,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vi-ta-min và chất khoáng có nhiều trong nhóm thức ăn nào?",
     "options": [
-      "Rau xanh và trái cây",
-      "Dầu mỡ",
+      "Đường trắng",
       "Cơm gạo",
-      "Đường trắng"
+      "Dầu mỡ",
+      "Rau xanh và trái cây"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Rau xanh và trái cây",
     "hint": "Thức ăn nhiều màu sắc.",
     "explanation": "Rau xanh và trái cây là nguồn cung cấp vi-ta-min và chất khoáng dồi dào cho cơ thể."
@@ -6022,12 +6022,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất đạm có vai trò gì với cơ thể?",
     "options": [
-      "Xây dựng và đổi mới cơ thể, giúp lớn lên",
-      "Chỉ để tạo năng lượng",
       "Chỉ để giữ ấm",
-      "Chỉ để làm đẹp da"
+      "Chỉ để làm đẹp da",
+      "Xây dựng và đổi mới cơ thể, giúp lớn lên",
+      "Chỉ để tạo năng lượng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Xây dựng và đổi mới cơ thể, giúp lớn lên",
     "hint": "Trẻ em cần đạm để làm gì?",
     "explanation": "Chất đạm là nguyên liệu xây dựng và đổi mới các tế bào, giúp cơ thể lớn lên và phục hồi khi bị thương."
@@ -6043,12 +6043,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất béo có vai trò gì?",
     "options": [
-      "Cung cấp năng lượng và giúp hấp thụ một số vi-ta-min",
-      "Chỉ để làm thức ăn ngon hơn",
+      "Chỉ để tạo mỡ thừa",
       "Không có vai trò gì",
-      "Chỉ để tạo mỡ thừa"
+      "Chỉ để làm thức ăn ngon hơn",
+      "Cung cấp năng lượng và giúp hấp thụ một số vi-ta-min"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Cung cấp năng lượng và giúp hấp thụ một số vi-ta-min",
     "hint": "Vi-ta-min A, D tan trong gì?",
     "explanation": "Chất béo cung cấp nhiều năng lượng và giúp cơ thể hấp thụ các vi-ta-min tan trong dầu như A, D, E, K."
@@ -6065,9 +6065,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Thiếu vi-ta-min A có thể gây bệnh gì?",
     "options": [
       "Bệnh về mắt như quáng gà",
-      "Gãy xương",
+      "Cảm cúm",
       "Sâu răng",
-      "Cảm cúm"
+      "Gãy xương"
     ],
     "correctIndex": 0,
     "correctAnswer": "Bệnh về mắt như quáng gà",
@@ -6085,12 +6085,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chất khoáng nào giúp xương và răng chắc khoẻ?",
     "options": [
-      "Canxi",
       "Sắt",
       "I-ốt",
+      "Canxi",
       "Kẽm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Canxi",
     "hint": "Có nhiều trong sữa, tôm, cua.",
     "explanation": "Canxi là chất khoáng chính giúp xương và răng chắc khoẻ, có nhiều trong sữa, tôm, cua, cá nhỏ ăn cả xương."
@@ -6106,12 +6106,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một bạn chỉ ăn cơm với nước mắm suốt thời gian dài. Điều gì có thể xảy ra?",
     "options": [
-      "Thiếu đạm, chất béo, vi-ta-min và chất khoáng nên gầy yếu, chậm lớn, hay ốm",
-      "Vẫn khoẻ mạnh vì cơm đủ chất",
       "Tăng cân rất nhanh",
+      "Vẫn khoẻ mạnh vì cơm đủ chất",
+      "Thiếu đạm, chất béo, vi-ta-min và chất khoáng nên gầy yếu, chậm lớn, hay ốm",
       "Chỉ thiếu nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Thiếu đạm, chất béo, vi-ta-min và chất khoáng nên gầy yếu, chậm lớn, hay ốm",
     "hint": "Cơm chủ yếu cung cấp nhóm chất nào?",
     "explanation": "Cơm chủ yếu cung cấp chất bột đường. Chỉ ăn cơm với nước mắm sẽ thiếu đạm, chất béo, vi-ta-min và chất khoáng, khiến cơ thể gầy yếu, chậm lớn và dễ mắc bệnh."
@@ -6148,12 +6148,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một ngày nên ăn mấy bữa chính?",
     "options": [
-      "Ba bữa: sáng, trưa, tối",
+      "Năm bữa chính",
       "Một bữa",
-      "Hai bữa",
-      "Năm bữa chính"
+      "Ba bữa: sáng, trưa, tối",
+      "Hai bữa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ba bữa: sáng, trưa, tối",
     "hint": "Sáng, trưa, tối.",
     "explanation": "Nên ăn đủ ba bữa chính mỗi ngày: sáng, trưa và tối, có thể thêm bữa phụ."
@@ -6169,12 +6169,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao không nên bỏ bữa sáng?",
     "options": [
-      "Vì bữa sáng cung cấp năng lượng cho cả buổi học",
-      "Vì bữa sáng ngon nhất",
       "Vì bỏ bữa sáng làm mập hơn",
-      "Vì bữa sáng rẻ tiền nhất"
+      "Vì bữa sáng rẻ tiền nhất",
+      "Vì bữa sáng ngon nhất",
+      "Vì bữa sáng cung cấp năng lượng cho cả buổi học"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì bữa sáng cung cấp năng lượng cho cả buổi học",
     "hint": "Buổi sáng em học hay chơi?",
     "explanation": "Sau một đêm dài, cơ thể cần năng lượng cho buổi sáng học tập. Bỏ bữa sáng khiến mệt mỏi, mất tập trung và hạ đường huyết."
@@ -6190,12 +6190,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Mỗi ngày nên uống khoảng bao nhiêu nước?",
     "options": [
-      "Khoảng 1,5 – 2 lít",
       "Chỉ 1 cốc",
-      "Khoảng 5 lít",
-      "Không cần uống nếu ăn canh"
+      "Khoảng 1,5 – 2 lít",
+      "Không cần uống nếu ăn canh",
+      "Khoảng 5 lít"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Khoảng 1,5 – 2 lít",
     "hint": "Khoảng 6 – 8 cốc nước.",
     "explanation": "Trẻ em và người lớn nên uống khoảng 1,5 – 2 lít nước mỗi ngày, chia đều trong ngày, uống nhiều hơn khi trời nóng hoặc vận động nhiều."
@@ -6211,12 +6211,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Thói quen ăn uống nào KHÔNG tốt?",
     "options": [
-      "Ăn nhiều bánh kẹo ngọt và nước có ga",
       "Ăn nhiều rau xanh",
-      "Uống đủ nước",
-      "Ăn đúng bữa"
+      "Ăn nhiều bánh kẹo ngọt và nước có ga",
+      "Ăn đúng bữa",
+      "Uống đủ nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Ăn nhiều bánh kẹo ngọt và nước có ga",
     "hint": "Đồ ngọt nhiều đường thì sao?",
     "explanation": "Ăn nhiều bánh kẹo và nước có ga gây thừa đường, dễ sâu răng, béo phì và làm trẻ chán ăn bữa chính."
@@ -6232,12 +6232,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao cần ăn nhiều rau xanh và trái cây?",
     "options": [
-      "Vì cung cấp vi-ta-min, chất khoáng và chất xơ giúp tiêu hoá tốt",
-      "Vì rau quả cung cấp nhiều năng lượng nhất",
       "Vì rau quả thay được cơm",
-      "Vì rau quả chứa nhiều đạm nhất"
+      "Vì rau quả chứa nhiều đạm nhất",
+      "Vì rau quả cung cấp nhiều năng lượng nhất",
+      "Vì cung cấp vi-ta-min, chất khoáng và chất xơ giúp tiêu hoá tốt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì cung cấp vi-ta-min, chất khoáng và chất xơ giúp tiêu hoá tốt",
     "hint": "Chất xơ giúp gì cho tiêu hoá?",
     "explanation": "Rau xanh và trái cây cung cấp vi-ta-min, chất khoáng và chất xơ. Chất xơ giúp hệ tiêu hoá hoạt động tốt, phòng táo bón."
@@ -6253,12 +6253,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Ăn quá mặn kéo dài có hại gì?",
     "options": [
-      "Có hại cho thận và có thể gây bệnh huyết áp cao",
+      "Không có hại gì",
       "Giúp xương chắc hơn",
-      "Giúp mắt sáng hơn",
-      "Không có hại gì"
+      "Có hại cho thận và có thể gây bệnh huyết áp cao",
+      "Giúp mắt sáng hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Có hại cho thận và có thể gây bệnh huyết áp cao",
     "hint": "Muối ảnh hưởng tới cơ quan nào?",
     "explanation": "Ăn quá nhiều muối làm thận phải làm việc quá sức và là nguyên nhân gây bệnh huyết áp cao, bệnh tim mạch về sau."
@@ -6275,9 +6275,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao không nên vừa ăn vừa xem điện thoại, ti vi?",
     "options": [
       "Vì làm ăn không tập trung, ăn quá nhiều hoặc quá ít và tiêu hoá kém",
+      "Vì làm bữa ăn ngắn hơn",
       "Vì điện thoại làm thức ăn nhiễm khuẩn",
-      "Vì ti vi làm thức ăn nguội nhanh",
-      "Vì làm bữa ăn ngắn hơn"
+      "Vì ti vi làm thức ăn nguội nhanh"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì làm ăn không tập trung, ăn quá nhiều hoặc quá ít và tiêu hoá kém",
@@ -6295,12 +6295,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bữa ăn nào sau đây cân bằng nhất?",
     "options": [
-      "Cơm, thịt kho, canh rau và trái cây tráng miệng",
       "Chỉ có cơm trắng",
       "Chỉ có bánh kẹo và nước ngọt",
+      "Cơm, thịt kho, canh rau và trái cây tráng miệng",
       "Chỉ có thịt rán"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cơm, thịt kho, canh rau và trái cây tráng miệng",
     "hint": "Bữa nào có đủ bốn nhóm chất?",
     "explanation": "Cơm (bột đường), thịt (đạm và béo), canh rau và trái cây (vi-ta-min, khoáng, chất xơ) tạo thành bữa ăn có đủ bốn nhóm chất dinh dưỡng."
@@ -6316,12 +6316,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Bạn Lan chỉ thích ăn thịt, không ăn rau. Lan hay bị táo bón. Vì sao và nên khuyên Lan thế nào?",
     "options": [
-      "Vì thiếu chất xơ từ rau quả; nên khuyên Lan ăn thêm rau xanh, trái cây và uống đủ nước",
       "Vì Lan ăn quá nhiều rau",
+      "Vì thiếu chất xơ từ rau quả; nên khuyên Lan ăn thêm rau xanh, trái cây và uống đủ nước",
       "Vì Lan uống quá nhiều nước",
       "Vì thịt có nhiều chất xơ nên gây táo bón"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì thiếu chất xơ từ rau quả; nên khuyên Lan ăn thêm rau xanh, trái cây và uống đủ nước",
     "hint": "Chất xơ có ở đâu?",
     "explanation": "Rau quả cung cấp chất xơ giúp nhu động ruột hoạt động tốt. Không ăn rau dẫn tới thiếu chất xơ và táo bón; Lan nên ăn thêm rau xanh, trái cây và uống đủ nước."
@@ -6337,12 +6337,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trẻ em cần nhiều chất đạm và canxi hơn (so với cân nặng) so với người lớn tuổi?",
     "options": [
-      "Vì trẻ em đang lớn, cần nguyên liệu xây dựng cơ thể và phát triển xương",
-      "Vì trẻ em vận động ít hơn",
       "Vì trẻ em ăn ít bữa hơn",
-      "Vì trẻ em không cần vi-ta-min"
+      "Vì trẻ em không cần vi-ta-min",
+      "Vì trẻ em đang lớn, cần nguyên liệu xây dựng cơ thể và phát triển xương",
+      "Vì trẻ em vận động ít hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì trẻ em đang lớn, cần nguyên liệu xây dựng cơ thể và phát triển xương",
     "hint": "Cơ thể trẻ em đang làm gì?",
     "explanation": "Trẻ em đang trong giai đoạn lớn nhanh nên cần nhiều chất đạm để xây dựng tế bào mới và nhiều canxi để phát triển hệ xương, răng."
@@ -6358,12 +6358,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trước khi ăn, ta cần làm gì?",
     "options": [
+      "Chỉ cần thổi tay cho sạch",
       "Rửa tay sạch bằng xà phòng",
       "Chỉ cần lau tay vào áo",
-      "Không cần làm gì",
-      "Chỉ cần thổi tay cho sạch"
+      "Không cần làm gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Rửa tay sạch bằng xà phòng",
     "hint": "Vi khuẩn ở trên tay.",
     "explanation": "Rửa tay bằng xà phòng trước khi ăn giúp loại bỏ vi khuẩn, phòng các bệnh đường tiêu hoá."
@@ -6379,12 +6379,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Thực phẩm nào an toàn để ăn?",
     "options": [
-      "Rau đã rửa sạch và nấu chín",
-      "Thịt đã ôi có mùi",
+      "Thức ăn để ngoài trời cả ngày",
       "Đồ hộp bị phồng, méo",
-      "Thức ăn để ngoài trời cả ngày"
+      "Thịt đã ôi có mùi",
+      "Rau đã rửa sạch và nấu chín"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Rau đã rửa sạch và nấu chín",
     "hint": "Thức ăn nào không có dấu hiệu hỏng?",
     "explanation": "Rau rửa sạch và nấu chín là thực phẩm an toàn. Thịt ôi, đồ hộp phồng, thức ăn để lâu ngoài trời đều có nguy cơ gây ngộ độc."
@@ -6400,12 +6400,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao phải ăn chín, uống sôi?",
     "options": [
-      "Vì nhiệt độ cao diệt vi khuẩn gây bệnh",
       "Vì thức ăn chín ngon hơn",
+      "Vì nhiệt độ cao diệt vi khuẩn gây bệnh",
       "Vì nước sôi ngọt hơn",
       "Vì ăn chín no lâu hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì nhiệt độ cao diệt vi khuẩn gây bệnh",
     "hint": "Nhiệt độ cao làm gì với vi khuẩn?",
     "explanation": "Nấu chín và đun sôi tiêu diệt phần lớn vi khuẩn, kí sinh trùng gây bệnh có trong thức ăn, nước uống."
@@ -6421,12 +6421,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Dấu hiệu nào cho thấy thức ăn đã hỏng?",
     "options": [
-      "Có mùi lạ, nhớt, đổi màu hoặc mốc",
+      "Được bảo quản lạnh",
       "Có màu tươi và mùi thơm",
       "Còn hạn sử dụng",
-      "Được bảo quản lạnh"
+      "Có mùi lạ, nhớt, đổi màu hoặc mốc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Có mùi lạ, nhớt, đổi màu hoặc mốc",
     "hint": "Quan sát mùi, màu và bề mặt.",
     "explanation": "Thức ăn hỏng thường có mùi chua, hôi, bề mặt nhớt, đổi màu hoặc xuất hiện mốc. Tuyệt đối không ăn."
@@ -6442,12 +6442,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao không nên để thịt sống chung với rau đã rửa?",
     "options": [
-      "Vì vi khuẩn từ thịt sống có thể lây sang rau ăn sống gây bệnh",
-      "Vì thịt làm rau héo nhanh",
       "Vì rau làm thịt mất ngon",
-      "Vì để chung tốn diện tích"
+      "Vì vi khuẩn từ thịt sống có thể lây sang rau ăn sống gây bệnh",
+      "Vì để chung tốn diện tích",
+      "Vì thịt làm rau héo nhanh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì vi khuẩn từ thịt sống có thể lây sang rau ăn sống gây bệnh",
     "hint": "Rau này sẽ được ăn sống hay nấu chín?",
     "explanation": "Thịt sống chứa nhiều vi khuẩn. Nếu để chung, vi khuẩn lây nhiễm chéo sang rau, mà rau có thể ăn sống nên không qua nhiệt để diệt khuẩn, rất dễ gây ngộ độc."
@@ -6463,12 +6463,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao thức ăn thừa cần đun lại kĩ trước khi ăn?",
     "options": [
-      "Vì trong thời gian để nguội vi khuẩn đã sinh sôi",
       "Vì hâm lại làm thức ăn ngon hơn",
       "Vì thức ăn nguội mất hết chất",
+      "Vì trong thời gian để nguội vi khuẩn đã sinh sôi",
       "Vì hâm lại giúp thức ăn nhiều hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì trong thời gian để nguội vi khuẩn đã sinh sôi",
     "hint": "Thức ăn nguội để lâu thì sao?",
     "explanation": "Khi thức ăn nguội và để lâu, vi khuẩn sinh sôi nhanh. Đun lại thật kĩ giúp tiêu diệt vi khuẩn, giảm nguy cơ ngộ độc."
@@ -6484,12 +6484,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi mua thực phẩm đóng gói, cần chú ý điều gì?",
     "options": [
+      "Chỉ cần gói to",
       "Hạn sử dụng và bao bì còn nguyên vẹn",
       "Chỉ cần bao bì đẹp",
-      "Chỉ cần giá rẻ",
-      "Chỉ cần gói to"
+      "Chỉ cần giá rẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hạn sử dụng và bao bì còn nguyên vẹn",
     "hint": "Xem thông tin trên nhãn.",
     "explanation": "Cần xem hạn sử dụng, nguồn gốc và kiểm tra bao bì còn nguyên vẹn, không phồng, không rách để đảm bảo an toàn."
@@ -6505,12 +6505,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Biểu hiện nào cho thấy có thể bị ngộ độc thức ăn?",
     "options": [
-      "Đau bụng, buồn nôn, nôn và tiêu chảy",
-      "Đau răng",
+      "Ù tai",
       "Mỏi mắt",
-      "Ù tai"
+      "Đau răng",
+      "Đau bụng, buồn nôn, nôn và tiêu chảy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đau bụng, buồn nôn, nôn và tiêu chảy",
     "hint": "Triệu chứng ở đường tiêu hoá.",
     "explanation": "Ngộ độc thức ăn thường gây đau bụng, buồn nôn, nôn, tiêu chảy, có thể kèm sốt. Cần báo người lớn và tới cơ sở y tế ngay."
@@ -6527,9 +6527,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao rau sống phải rửa nhiều lần dưới vòi nước chảy chứ không chỉ ngâm trong chậu?",
     "options": [
       "Vì nước chảy cuốn trôi đất cát, trứng giun và hoá chất bám trên lá, còn ngâm thì bẩn vẫn lơ lửng bám lại",
-      "Vì ngâm làm rau mất chất",
       "Vì nước chảy làm rau tươi hơn",
-      "Vì ngâm lâu làm rau nhiễm khuẩn từ chậu"
+      "Vì ngâm lâu làm rau nhiễm khuẩn từ chậu",
+      "Vì ngâm làm rau mất chất"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì nước chảy cuốn trôi đất cát, trứng giun và hoá chất bám trên lá, còn ngâm thì bẩn vẫn lơ lửng bám lại",
@@ -6547,12 +6547,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Một gia đình nấu nhiều thức ăn, để nguội trên bàn suốt buổi chiều rồi tối ăn mà không hâm. Nguy cơ gì có thể xảy ra và cách phòng tránh?",
     "options": [
+      "Chỉ mất ngon chứ không hại",
       "Nguy cơ ngộ độc do vi khuẩn sinh sôi; nên cất tủ lạnh sớm và đun kĩ trước khi ăn",
       "Không có nguy cơ gì vì thức ăn đã nấu chín",
-      "Chỉ mất ngon chứ không hại",
       "Nguy cơ thức ăn hết chất dinh dưỡng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nguy cơ ngộ độc do vi khuẩn sinh sôi; nên cất tủ lạnh sớm và đun kĩ trước khi ăn",
     "hint": "Thức ăn để ở nhiệt độ phòng nhiều giờ thì sao?",
     "explanation": "Thức ăn nấu chín để ở nhiệt độ phòng nhiều giờ là điều kiện lí tưởng cho vi khuẩn sinh sôi, gây ngộ độc. Nên đậy kín, cất tủ lạnh sớm và đun sôi kĩ lại trước khi ăn."
@@ -6569,9 +6569,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Chỉ nên bơi ở đâu?",
     "options": [
       "Nơi có người lớn giám sát hoặc bể bơi an toàn",
+      "Hố nước công trường",
       "Ao hồ sâu vắng người",
-      "Sông đang chảy xiết",
-      "Hố nước công trường"
+      "Sông đang chảy xiết"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nơi có người lớn giám sát hoặc bể bơi an toàn",
@@ -6589,12 +6589,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi đi thuyền, đò, em phải làm gì?",
     "options": [
-      "Mặc áo phao và ngồi yên",
       "Đứng ở mạn thuyền cho thoáng",
+      "Mặc áo phao và ngồi yên",
       "Nghịch nước bên mạn thuyền",
       "Chạy nhảy trên thuyền"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mặc áo phao và ngồi yên",
     "hint": "Đồ bảo hộ khi đi trên nước.",
     "explanation": "Khi đi thuyền, đò phải mặc áo phao, ngồi ổn định, không đùa nghịch để tránh ngã xuống nước."
@@ -6631,12 +6631,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trước khi xuống nước bơi, cần làm gì?",
     "options": [
-      "Khởi động kĩ",
       "Ăn thật no",
-      "Chạy thật nhanh rồi nhảy xuống",
-      "Uống nước ngọt có ga"
+      "Uống nước ngọt có ga",
+      "Khởi động kĩ",
+      "Chạy thật nhanh rồi nhảy xuống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khởi động kĩ",
     "hint": "Tránh bị chuột rút.",
     "explanation": "Cần khởi động kĩ trước khi xuống nước để làm nóng cơ, tránh bị chuột rút gây nguy hiểm."
@@ -6696,8 +6696,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Đậy kín giếng, bể nước, chum vại",
       "Để bể nước mở cho thoáng",
-      "Cho trẻ chơi cạnh ao",
-      "Để xô nước đầy trong nhà tắm"
+      "Để xô nước đầy trong nhà tắm",
+      "Cho trẻ chơi cạnh ao"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đậy kín giếng, bể nước, chum vại",
@@ -6715,12 +6715,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khi trời mưa to, nước dâng ngập đường, em nên làm gì?",
     "options": [
+      "Bơi qua chỗ ngập",
       "Không lội qua chỗ nước chảy xiết, tìm đường an toàn hoặc chờ người lớn",
       "Lội qua thật nhanh",
-      "Bơi qua chỗ ngập",
       "Đi cạnh miệng cống cho dễ nhìn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không lội qua chỗ nước chảy xiết, tìm đường an toàn hoặc chờ người lớn",
     "hint": "Dưới nước ngập có gì nguy hiểm?",
     "explanation": "Nước ngập che khuất hố ga, cống mất nắp và dòng chảy xiết có thể cuốn người đi. Không được lội qua mà phải tìm đường an toàn hoặc chờ người lớn."
@@ -6778,12 +6778,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chuỗi thức ăn thường bắt đầu từ sinh vật nào?",
     "options": [
-      "Thực vật",
-      "Động vật ăn thịt",
+      "Nấm",
       "Con người",
-      "Nấm"
+      "Thực vật",
+      "Động vật ăn thịt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Thực vật",
     "hint": "Sinh vật nào tự tạo thức ăn?",
     "explanation": "Chuỗi thức ăn thường bắt đầu từ thực vật vì thực vật tự tạo được chất dinh dưỡng nhờ quang hợp."
@@ -6799,12 +6799,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trong chuỗi: Cỏ → Thỏ → Cáo, con thỏ ăn gì?",
     "options": [
-      "Cỏ",
-      "Cáo",
       "Nấm",
-      "Đất"
+      "Đất",
+      "Cáo",
+      "Cỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Cỏ",
     "hint": "Mũi tên chỉ hướng \"bị ăn bởi\".",
     "explanation": "Trong chuỗi thức ăn, mũi tên chỉ hướng vật chất được chuyển đi. Cỏ → Thỏ nghĩa là thỏ ăn cỏ."
@@ -6820,12 +6820,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trong chuỗi: Lúa → Chuột → Rắn, con rắn ăn gì?",
     "options": [
-      "Chuột",
-      "Lúa",
       "Cỏ",
-      "Đất"
+      "Đất",
+      "Chuột",
+      "Lúa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chuột",
     "hint": "Rắn đứng sau con nào?",
     "explanation": "Rắn đứng sau chuột trong chuỗi nên rắn ăn chuột. Chuột ăn lúa."
@@ -6842,9 +6842,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Sinh vật nào có vai trò phân huỷ xác động thực vật?",
     "options": [
       "Nấm và vi khuẩn",
-      "Thực vật",
       "Động vật ăn cỏ",
-      "Động vật ăn thịt"
+      "Động vật ăn thịt",
+      "Thực vật"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nấm và vi khuẩn",
@@ -6862,12 +6862,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chuỗi thức ăn nào sau đây ĐÚNG?",
     "options": [
-      "Cỏ → Trâu → Hổ",
-      "Hổ → Trâu → Cỏ",
       "Trâu → Cỏ → Hổ",
+      "Hổ → Trâu → Cỏ",
+      "Cỏ → Trâu → Hổ",
       "Cỏ → Hổ → Trâu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cỏ → Trâu → Hổ",
     "hint": "Bắt đầu từ thực vật, mũi tên chỉ \"bị ăn bởi\".",
     "explanation": "Chuỗi đúng bắt đầu từ thực vật: cỏ bị trâu ăn, trâu bị hổ ăn. Vậy chuỗi là Cỏ → Trâu → Hổ."
@@ -6883,12 +6883,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao thực vật được gọi là sinh vật sản xuất?",
     "options": [
-      "Vì thực vật tự tạo ra chất dinh dưỡng nhờ quang hợp",
       "Vì thực vật sản xuất ra động vật",
       "Vì thực vật tạo ra đất",
-      "Vì thực vật sản xuất ra nước"
+      "Vì thực vật sản xuất ra nước",
+      "Vì thực vật tự tạo ra chất dinh dưỡng nhờ quang hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thực vật tự tạo ra chất dinh dưỡng nhờ quang hợp",
     "hint": "Thực vật lấy thức ăn từ đâu?",
     "explanation": "Thực vật được gọi là sinh vật sản xuất vì chúng tự tạo ra chất hữu cơ (thức ăn) từ nước, khí các-bô-níc và ánh sáng qua quá trình quang hợp."
@@ -6905,9 +6905,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Trong chuỗi: Cỏ → Châu chấu → Ếch → Rắn, con nào là động vật ăn thực vật?",
     "options": [
       "Châu chấu",
-      "Ếch",
       "Rắn",
-      "Cỏ"
+      "Cỏ",
+      "Ếch"
     ],
     "correctIndex": 0,
     "correctAnswer": "Châu chấu",
@@ -6925,12 +6925,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Năng lượng trong chuỗi thức ăn có nguồn gốc từ đâu?",
     "options": [
-      "Từ ánh sáng Mặt Trời được cây xanh hấp thụ",
-      "Từ lòng đất",
       "Từ nước sông",
-      "Từ gió"
+      "Từ lòng đất",
+      "Từ gió",
+      "Từ ánh sáng Mặt Trời được cây xanh hấp thụ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Từ ánh sáng Mặt Trời được cây xanh hấp thụ",
     "hint": "Cây quang hợp nhờ gì?",
     "explanation": "Cây xanh hấp thụ năng lượng ánh sáng Mặt Trời để quang hợp, tạo ra chất hữu cơ. Năng lượng đó được truyền qua các mắt xích trong chuỗi thức ăn."
@@ -6946,12 +6946,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trong chuỗi Lúa → Chuột → Rắn → Đại bàng, nếu rắn bị săn bắt hết thì điều gì có khả năng xảy ra?",
     "options": [
-      "Chuột tăng nhanh phá hoại lúa, còn đại bàng thiếu thức ăn",
-      "Chuột giảm mạnh",
+      "Đại bàng tăng nhanh",
       "Lúa mọc tốt hơn",
-      "Đại bàng tăng nhanh"
+      "Chuột giảm mạnh",
+      "Chuột tăng nhanh phá hoại lúa, còn đại bàng thiếu thức ăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chuột tăng nhanh phá hoại lúa, còn đại bàng thiếu thức ăn",
     "hint": "Rắn ăn gì và bị ai ăn?",
     "explanation": "Mất rắn thì chuột không còn thiên địch nên sinh sôi nhanh, phá hoại mùa lúa; đồng thời đại bàng mất một nguồn thức ăn nên cũng bị ảnh hưởng."
@@ -6968,9 +6968,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao nói nếu không có thực vật thì hầu hết các chuỗi thức ăn trên cạn đều không tồn tại?",
     "options": [
       "Vì thực vật là mắt xích đầu tiên tạo ra chất hữu cơ nuôi mọi sinh vật phía sau",
-      "Vì thực vật là thức ăn duy nhất của mọi loài",
+      "Vì thực vật giữ nước cho động vật uống",
       "Vì thực vật tạo ra đất cho động vật ở",
-      "Vì thực vật giữ nước cho động vật uống"
+      "Vì thực vật là thức ăn duy nhất của mọi loài"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì thực vật là mắt xích đầu tiên tạo ra chất hữu cơ nuôi mọi sinh vật phía sau",
@@ -6988,12 +6988,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Thực vật có vai trò gì với không khí?",
     "options": [
-      "Hút khí các-bô-níc và nhả khí ô-xi",
-      "Hút khí ô-xi và nhả các-bô-níc",
       "Không ảnh hưởng tới không khí",
-      "Tạo ra khí ni-tơ"
+      "Hút khí các-bô-níc và nhả khí ô-xi",
+      "Tạo ra khí ni-tơ",
+      "Hút khí ô-xi và nhả các-bô-níc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hút khí các-bô-níc và nhả khí ô-xi",
     "hint": "Quang hợp lấy và thải khí gì?",
     "explanation": "Khi quang hợp, thực vật hút khí các-bô-níc và nhả khí ô-xi, giúp giữ cho bầu không khí trong lành."
@@ -7009,12 +7009,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Rừng có vai trò gì với đất?",
     "options": [
+      "Không ảnh hưởng gì tới đất",
       "Giữ đất, chống xói mòn và sạt lở",
       "Làm đất bạc màu",
-      "Làm đất khô cứng",
-      "Không ảnh hưởng gì tới đất"
+      "Làm đất khô cứng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Giữ đất, chống xói mòn và sạt lở",
     "hint": "Rễ cây bám vào đâu?",
     "explanation": "Rễ cây rừng bám chặt và giữ đất lại, hạn chế xói mòn, sạt lở khi mưa lớn."
@@ -7030,12 +7030,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hành động nào bảo vệ cây xanh?",
     "options": [
-      "Trồng và chăm sóc cây, không bẻ cành",
-      "Bẻ cành làm đồ chơi",
+      "Đốt lá dưới gốc cây",
       "Khắc tên lên thân cây",
-      "Đốt lá dưới gốc cây"
+      "Trồng và chăm sóc cây, không bẻ cành",
+      "Bẻ cành làm đồ chơi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Trồng và chăm sóc cây, không bẻ cành",
     "hint": "Việc nào giúp cây phát triển?",
     "explanation": "Trồng, chăm sóc cây và không bẻ cành, không khắc lên thân là những việc thiết thực bảo vệ cây xanh."
@@ -7051,12 +7051,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nói rừng là \"lá phổi xanh\" của Trái Đất?",
     "options": [
-      "Vì rừng tạo ra lượng lớn khí ô-xi và hút khí các-bô-níc",
       "Vì rừng có hình dạng giống lá phổi",
       "Vì rừng chứa nhiều nước",
-      "Vì rừng có nhiều động vật"
+      "Vì rừng có nhiều động vật",
+      "Vì rừng tạo ra lượng lớn khí ô-xi và hút khí các-bô-níc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì rừng tạo ra lượng lớn khí ô-xi và hút khí các-bô-níc",
     "hint": "Rừng làm gì với không khí?",
     "explanation": "Rừng có diện tích lá khổng lồ, quang hợp tạo ra lượng lớn khí ô-xi và hút khí các-bô-níc nên được ví như \"lá phổi xanh\" của Trái Đất."
@@ -7074,8 +7074,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Lũ lụt, sạt lở, mất nơi ở của động vật và không khí ô nhiễm hơn",
       "Đất trở nên màu mỡ hơn",
-      "Mưa nhiều hơn đều đặn hơn",
-      "Động vật sinh sôi nhiều hơn"
+      "Động vật sinh sôi nhiều hơn",
+      "Mưa nhiều hơn đều đặn hơn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Lũ lụt, sạt lở, mất nơi ở của động vật và không khí ô nhiễm hơn",
@@ -7094,8 +7094,8 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao rừng giúp hạn chế lũ lụt?",
     "options": [
       "Vì tán lá và rễ cây giữ nước mưa, làm nước ngấm từ từ xuống đất thay vì chảy tràn",
-      "Vì rừng hút hết nước mưa",
       "Vì rừng ngăn mưa rơi xuống",
+      "Vì rừng hút hết nước mưa",
       "Vì rừng làm nước bốc hơi hết"
     ],
     "correctIndex": 0,
@@ -7114,12 +7114,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trồng cây xanh trong thành phố mang lại lợi ích nào?",
     "options": [
-      "Tạo bóng mát, giảm bụi, giảm tiếng ồn và làm không khí trong lành",
-      "Làm thành phố nóng hơn",
       "Làm tăng bụi trong không khí",
-      "Làm tiếng ồn to hơn"
+      "Làm thành phố nóng hơn",
+      "Làm tiếng ồn to hơn",
+      "Tạo bóng mát, giảm bụi, giảm tiếng ồn và làm không khí trong lành"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tạo bóng mát, giảm bụi, giảm tiếng ồn và làm không khí trong lành",
     "hint": "Cây vừa che nắng vừa lọc bụi.",
     "explanation": "Cây xanh đô thị tạo bóng mát giảm nhiệt, lá giữ bụi, tán cây cản bớt tiếng ồn và quá trình quang hợp giúp không khí trong lành hơn."
@@ -7136,9 +7136,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vì sao cần bảo vệ đa dạng các loài sinh vật?",
     "options": [
       "Vì các loài liên hệ với nhau trong chuỗi thức ăn, mất một loài ảnh hưởng tới cả hệ",
-      "Vì loài nào cũng đẹp",
       "Vì càng nhiều loài càng dễ nuôi",
-      "Vì các loài không liên quan gì tới nhau"
+      "Vì các loài không liên quan gì tới nhau",
+      "Vì loài nào cũng đẹp"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì các loài liên hệ với nhau trong chuỗi thức ăn, mất một loài ảnh hưởng tới cả hệ",
@@ -7158,8 +7158,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Đất bị xói mòn, sạt lở và bạc màu",
       "Đất trở nên màu mỡ hơn",
-      "Đồi cao lên do đất bồi thêm",
-      "Không có thay đổi gì"
+      "Không có thay đổi gì",
+      "Đồi cao lên do đất bồi thêm"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đất bị xói mòn, sạt lở và bạc màu",
@@ -7177,12 +7177,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trồng rừng lại giúp giảm bớt hiện tượng Trái Đất nóng lên?",
     "options": [
-      "Vì cây hút khí các-bô-níc – loại khí giữ nhiệt – và giữ lại trong thân, đồng thời tạo bóng mát",
-      "Vì cây tạo ra gió lạnh",
       "Vì cây ngăn ánh sáng Mặt Trời chiếu tới Trái Đất",
-      "Vì cây hút hết hơi nóng từ lòng đất"
+      "Vì cây hút hết hơi nóng từ lòng đất",
+      "Vì cây hút khí các-bô-níc – loại khí giữ nhiệt – và giữ lại trong thân, đồng thời tạo bóng mát",
+      "Vì cây tạo ra gió lạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì cây hút khí các-bô-níc – loại khí giữ nhiệt – và giữ lại trong thân, đồng thời tạo bóng mát",
     "hint": "Khí nào giữ nhiệt cho Trái Đất?",
     "explanation": "Khí các-bô-níc giữ nhiệt làm Trái Đất nóng lên. Cây xanh hút khí các-bô-níc khi quang hợp và tích luỹ trong thân, cành, rễ; ngoài ra tán rừng còn tạo bóng mát và giữ ẩm, góp phần làm dịu khí hậu."
@@ -7198,12 +7198,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Khí nào cần cho sự thở và sự cháy?",
     "options": [
-      "Ô-xi",
       "Ni-tơ",
       "Các-bô-níc",
+      "Ô-xi",
       "Hơi nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Ô-xi",
     "hint": "Khí duy trì sự sống.",
     "explanation": "Khí ô-xi duy trì sự thở của người, động vật và duy trì sự cháy."
@@ -7240,12 +7240,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nhiệt độ cơ thể người khoẻ mạnh khoảng:",
     "options": [
-      "37 độ C",
       "20 độ C",
       "50 độ C",
+      "37 độ C",
       "100 độ C"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "37 độ C",
     "hint": "Đo bằng nhiệt kế y tế.",
     "explanation": "Nhiệt độ cơ thể người khoẻ mạnh khoảng 37 độ C."
@@ -7261,12 +7261,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Chuỗi thức ăn thường bắt đầu từ:",
     "options": [
-      "Thực vật",
       "Động vật ăn thịt",
+      "Thực vật",
       "Nấm",
       "Con người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thực vật",
     "hint": "Sinh vật tự tạo thức ăn.",
     "explanation": "Chuỗi thức ăn thường bắt đầu từ thực vật vì thực vật tự tạo được chất dinh dưỡng nhờ quang hợp."
@@ -7282,12 +7282,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Hiện tượng nào là sự ngưng tụ?",
     "options": [
-      "Sương đọng trên lá buổi sáng",
       "Quần áo phơi nắng khô",
+      "Sương đọng trên lá buổi sáng",
       "Nước đá tan",
       "Nước sôi bốc hơi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sương đọng trên lá buổi sáng",
     "hint": "Hơi nước thành nước.",
     "explanation": "Ban đêm nhiệt độ hạ, hơi nước trong không khí ngưng tụ thành sương đọng trên lá."
@@ -7303,12 +7303,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao áo bông giữ ấm vào mùa đông?",
     "options": [
-      "Vì áo bông chứa nhiều không khí, cách nhiệt tốt, giữ lại nhiệt của cơ thể",
       "Vì áo bông tự sinh ra nhiệt",
-      "Vì áo bông hút nhiệt từ ngoài",
-      "Vì áo bông nặng nên ấm"
+      "Vì áo bông nặng nên ấm",
+      "Vì áo bông chứa nhiều không khí, cách nhiệt tốt, giữ lại nhiệt của cơ thể",
+      "Vì áo bông hút nhiệt từ ngoài"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì áo bông chứa nhiều không khí, cách nhiệt tốt, giữ lại nhiệt của cơ thể",
     "hint": "Áo giữ nhiệt hay tạo nhiệt?",
     "explanation": "Áo bông chứa nhiều không khí bên trong, mà không khí truyền nhiệt kém, nên áo cách nhiệt tốt, giữ lại nhiệt của cơ thể."
@@ -7326,8 +7326,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Cỏ → Trâu → Hổ",
       "Hổ → Trâu → Cỏ",
-      "Trâu → Cỏ → Hổ",
-      "Cỏ → Hổ → Trâu"
+      "Cỏ → Hổ → Trâu",
+      "Trâu → Cỏ → Hổ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cỏ → Trâu → Hổ",
@@ -7366,12 +7366,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nước trong tự nhiên không cạn kiệt?",
     "options": [
-      "Nhờ vòng tuần hoàn: bay hơi, ngưng tụ rồi mưa trở lại",
       "Vì nước tự sinh thêm",
-      "Vì mặt trời tạo ra nước mới",
-      "Vì nước ngầm vô hạn"
+      "Vì nước ngầm vô hạn",
+      "Nhờ vòng tuần hoàn: bay hơi, ngưng tụ rồi mưa trở lại",
+      "Vì mặt trời tạo ra nước mới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nhờ vòng tuần hoàn: bay hơi, ngưng tụ rồi mưa trở lại",
     "hint": "Nước đi lên rồi quay lại.",
     "explanation": "Nhờ vòng tuần hoàn của nước (bay hơi → ngưng tụ thành mây → mưa rơi xuống) mà lượng nước trong tự nhiên được duy trì ổn định."
@@ -7387,12 +7387,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trong chuỗi Lúa → Chuột → Rắn → Đại bàng, nếu rắn bị bắt hết thì:",
     "options": [
-      "Chuột tăng nhanh phá hoại lúa, đại bàng thiếu thức ăn",
+      "Đại bàng tăng nhanh",
       "Chuột giảm mạnh",
-      "Lúa mọc tốt hơn",
-      "Đại bàng tăng nhanh"
+      "Chuột tăng nhanh phá hoại lúa, đại bàng thiếu thức ăn",
+      "Lúa mọc tốt hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chuột tăng nhanh phá hoại lúa, đại bàng thiếu thức ăn",
     "hint": "Rắn ăn gì, bị ai ăn?",
     "explanation": "Mất rắn thì chuột không còn thiên địch nên sinh sôi nhanh và phá hoại lúa; đồng thời đại bàng mất một nguồn thức ăn."
@@ -7408,12 +7408,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Nước tinh khiết có đặc điểm gì?",
     "options": [
-      "Không màu, không mùi, không vị",
       "Màu trắng, có mùi",
+      "Không màu, không mùi, không vị",
       "Màu xanh, vị ngọt",
       "Không màu, vị mặn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Không màu, không mùi, không vị",
     "hint": "Quan sát cốc nước sạch.",
     "explanation": "Nước tinh khiết không màu, không mùi, không vị."
@@ -7429,12 +7429,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Âm thanh phát ra khi nào?",
     "options": [
-      "Khi vật rung động",
+      "Khi vật phát sáng",
       "Khi vật đứng yên",
-      "Khi vật nóng lên",
-      "Khi vật phát sáng"
+      "Khi vật rung động",
+      "Khi vật nóng lên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khi vật rung động",
     "hint": "Sờ mặt trống khi gõ.",
     "explanation": "Âm thanh do vật rung động phát ra."
@@ -7451,9 +7451,9 @@ export const QUESTION_BANK_SCI4 = [
     "question": "Vật nào cách nhiệt tốt?",
     "options": [
       "Miếng xốp",
+      "Dây đồng",
       "Thanh sắt",
-      "Thìa nhôm",
-      "Dây đồng"
+      "Thìa nhôm"
     ],
     "correctIndex": 0,
     "correctAnswer": "Miếng xốp",
@@ -7471,12 +7471,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Trước khi ăn cần làm gì?",
     "options": [
-      "Rửa tay sạch bằng xà phòng",
       "Lau tay vào áo",
+      "Thổi tay cho sạch",
       "Không cần làm gì",
-      "Thổi tay cho sạch"
+      "Rửa tay sạch bằng xà phòng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Rửa tay sạch bằng xà phòng",
     "hint": "Vi khuẩn ở trên tay.",
     "explanation": "Rửa tay bằng xà phòng trước khi ăn giúp loại bỏ vi khuẩn, phòng bệnh đường tiêu hoá."
@@ -7492,12 +7492,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nước lọc trong vẫn phải đun sôi mới uống?",
     "options": [
-      "Vì lọc không diệt được vi khuẩn",
       "Vì nước lọc mất chất",
+      "Vì nước lọc có vị lạ",
       "Vì nước lọc quá lạnh",
-      "Vì nước lọc có vị lạ"
+      "Vì lọc không diệt được vi khuẩn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì lọc không diệt được vi khuẩn",
     "hint": "Vi khuẩn rất nhỏ.",
     "explanation": "Lọc chỉ giữ lại cặn bẩn không tan; vi khuẩn vẫn lọt qua nên phải đun sôi để diệt khuẩn."
@@ -7515,8 +7515,8 @@ export const QUESTION_BANK_SCI4 = [
     "options": [
       "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
       "Vì cá sợ ánh sáng",
-      "Vì cá cần nước để ăn",
-      "Vì cá bị lạnh"
+      "Vì cá bị lạnh",
+      "Vì cá cần nước để ăn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
@@ -7534,12 +7534,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao không được ăn thức ăn đã mốc?",
     "options": [
-      "Vì nấm mốc sinh độc tố nguy hiểm đã lan cả vào phần chưa thấy mốc",
       "Vì thức ăn mốc mất ngon",
-      "Vì mốc làm thức ăn cứng",
-      "Vì mốc làm thức ăn nhạt đi"
+      "Vì mốc làm thức ăn nhạt đi",
+      "Vì nấm mốc sinh độc tố nguy hiểm đã lan cả vào phần chưa thấy mốc",
+      "Vì mốc làm thức ăn cứng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nấm mốc sinh độc tố nguy hiểm đã lan cả vào phần chưa thấy mốc",
     "hint": "Độc tố nấm mốc bền với nhiệt.",
     "explanation": "Nấm mốc sinh độc tố rất nguy hiểm, đã lan sâu vào bên trong và bền với nhiệt nên không thể loại bỏ bằng cách cắt bỏ hay nấu lại."
@@ -7555,12 +7555,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao trồng rừng giúp hạn chế lũ lụt?",
     "options": [
-      "Vì tán lá và rễ cây giữ nước, cho nước ngấm từ từ xuống đất",
-      "Vì rừng hút hết nước mưa",
       "Vì rừng ngăn mưa rơi",
-      "Vì rừng làm nước bốc hơi hết"
+      "Vì rừng hút hết nước mưa",
+      "Vì rừng làm nước bốc hơi hết",
+      "Vì tán lá và rễ cây giữ nước, cho nước ngấm từ từ xuống đất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì tán lá và rễ cây giữ nước, cho nước ngấm từ từ xuống đất",
     "hint": "Nước chảy nhanh hay chậm khi có rừng?",
     "explanation": "Tán lá cản bớt hạt mưa, thảm mục và rễ cây giữ nước lại cho ngấm dần xuống đất thay vì chảy tràn, nhờ đó hạn chế lũ quét."
@@ -7597,12 +7597,12 @@ export const QUESTION_BANK_SCI4 = [
     "type": "multiple-choice",
     "question": "Vì sao nói nếu không có thực vật thì hầu hết chuỗi thức ăn trên cạn không tồn tại?",
     "options": [
+      "Vì thực vật giữ nước cho động vật uống",
       "Vì thực vật là mắt xích đầu tiên tạo ra chất hữu cơ nuôi mọi sinh vật phía sau",
-      "Vì thực vật là thức ăn duy nhất của mọi loài",
       "Vì thực vật tạo ra đất",
-      "Vì thực vật giữ nước cho động vật uống"
+      "Vì thực vật là thức ăn duy nhất của mọi loài"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì thực vật là mắt xích đầu tiên tạo ra chất hữu cơ nuôi mọi sinh vật phía sau",
     "hint": "Ai tạo ra chất hữu cơ đầu tiên?",
     "explanation": "Thực vật là sinh vật sản xuất, dùng ánh sáng Mặt Trời tạo ra chất hữu cơ đầu tiên. Mọi sinh vật phía sau đều phụ thuộc trực tiếp hoặc gián tiếp vào nguồn chất này."

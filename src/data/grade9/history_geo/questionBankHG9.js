@@ -258,12 +258,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cách mạng tháng Mười Nga bùng nổ và giành thắng lợi vào năm nào?",
     "options": [
-      "1917",
-      "1914",
       "1918",
+      "1914",
+      "1917",
       "1921"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "1917",
     "hint": "Sự kiện diễn ra trong năm Chiến tranh thế giới thứ nhất.",
     "explanation": "Cách mạng tháng Mười Nga bùng nổ và giành thắng lợi vào năm 1917, lật đổ Chính phủ tư sản lâm thời, thành lập Nhà nước Xô viết đầu tiên trên thế giới."
@@ -279,12 +279,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ai là người lãnh đạo Cách mạng tháng Mười Nga?",
     "options": [
-      "V.I. Lê-nin",
       "C. Mác",
-      "Xta-lin",
-      "Ăng-ghen"
+      "Ăng-ghen",
+      "V.I. Lê-nin",
+      "Xta-lin"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "V.I. Lê-nin",
     "hint": "Lãnh tụ của Đảng Bôn-sê-vích.",
     "explanation": "V.I. Lê-nin, lãnh tụ Đảng Bôn-sê-vích, là người trực tiếp lãnh đạo Cách mạng tháng Mười Nga năm 1917."
@@ -301,9 +301,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Cách mạng tháng Mười Nga lật đổ chính quyền nào?",
     "options": [
       "Chính phủ tư sản lâm thời",
-      "Chính quyền Nga hoàng",
       "Chính quyền Xô viết",
-      "Chính quyền phát xít"
+      "Chính quyền phát xít",
+      "Chính quyền Nga hoàng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Chính phủ tư sản lâm thời",
@@ -321,12 +321,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nhà nước ra đời sau Cách mạng tháng Mười Nga có tên gọi là gì?",
     "options": [
+      "Cộng hoà Pháp",
       "Nhà nước Xô viết",
       "Đế quốc Nga",
-      "Liên minh châu Âu",
-      "Cộng hoà Pháp"
+      "Liên minh châu Âu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nhà nước Xô viết",
     "hint": "Đây là kiểu nhà nước công nông đầu tiên.",
     "explanation": "Sau thắng lợi, nước Nga Xô viết ra đời - nhà nước công nông đầu tiên trên thế giới do những người Bôn-sê-vích lãnh đạo."
@@ -342,12 +342,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Cách mạng tháng Mười Nga được coi là cuộc cách mạng vô sản đầu tiên thành công trên thế giới?",
     "options": [
+      "Vì cách mạng không làm thay đổi chính quyền",
       "Vì giai cấp công nhân liên minh với nông dân lật đổ chính quyền tư sản, thiết lập chính quyền Xô viết",
-      "Vì đây là cuộc cách mạng đầu tiên trong lịch sử loài người",
       "Vì cách mạng chỉ có sự tham gia của quý tộc",
-      "Vì cách mạng không làm thay đổi chính quyền"
+      "Vì đây là cuộc cách mạng đầu tiên trong lịch sử loài người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì giai cấp công nhân liên minh với nông dân lật đổ chính quyền tư sản, thiết lập chính quyền Xô viết",
     "hint": "So sánh tính chất giai cấp lãnh đạo với các cuộc cách mạng tư sản trước đó.",
     "explanation": "Khác với các cuộc cách mạng tư sản, Cách mạng tháng Mười do giai cấp công nhân liên minh với nông dân lãnh đạo, lật đổ chính quyền tư sản và thiết lập chính quyền của công nông (Xô viết), nên được coi là cuộc cách mạng vô sản đầu tiên thành công."
@@ -364,9 +364,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Chính sách Cộng sản thời chiến được nước Nga Xô viết thực hiện nhằm mục đích gì?",
     "options": [
       "Huy động tối đa nguồn lực để chống thù trong giặc ngoài, bảo vệ chính quyền non trẻ",
-      "Phát triển kinh tế thị trường tự do",
       "Mở cửa thu hút đầu tư nước ngoài",
-      "Xoá bỏ hoàn toàn nền kinh tế"
+      "Xoá bỏ hoàn toàn nền kinh tế",
+      "Phát triển kinh tế thị trường tự do"
     ],
     "correctIndex": 0,
     "correctAnswer": "Huy động tối đa nguồn lực để chống thù trong giặc ngoài, bảo vệ chính quyền non trẻ",
@@ -384,12 +384,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chính sách Kinh tế mới (NEP) do Lê-nin đề xướng năm 1921 có điểm gì nổi bật?",
     "options": [
-      "Thay thế chế độ trưng thu lương thực thừa bằng thuế lương thực, cho phép tự do buôn bán",
-      "Xoá bỏ hoàn toàn quyền tư hữu",
+      "Quốc hữu hoá toàn bộ ruộng đất của nông dân",
       "Cấm mọi hình thức trao đổi hàng hoá",
-      "Quốc hữu hoá toàn bộ ruộng đất của nông dân"
+      "Thay thế chế độ trưng thu lương thực thừa bằng thuế lương thực, cho phép tự do buôn bán",
+      "Xoá bỏ hoàn toàn quyền tư hữu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Thay thế chế độ trưng thu lương thực thừa bằng thuế lương thực, cho phép tự do buôn bán",
     "hint": "NEP cho phép một phần kinh tế tư nhân tồn tại để phục hồi sản xuất.",
     "explanation": "Chính sách Kinh tế mới (NEP) thay thế trưng thu lương thực thừa bằng thuế lương thực cố định, cho phép tự do buôn bán, khôi phục lại một phần kinh tế tư nhân, giúp nền kinh tế Nga nhanh chóng phục hồi sau chiến tranh."
@@ -405,12 +405,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Liên bang Cộng hoà Xã hội chủ nghĩa Xô viết (Liên Xô) được thành lập vào năm nào?",
     "options": [
-      "1922",
       "1917",
-      "1930",
-      "1945"
+      "1922",
+      "1945",
+      "1930"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1922",
     "hint": "Sự kiện diễn ra 5 năm sau Cách mạng tháng Mười.",
     "explanation": "Năm 1922, Liên bang Cộng hoà Xã hội chủ nghĩa Xô viết (Liên Xô) được thành lập trên cơ sở liên minh tự nguyện của các nước cộng hoà Xô viết."
@@ -428,8 +428,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Cách mạng tháng Mười xoá bỏ chế độ người bóc lột người, thiết lập chính quyền công nông; Cách mạng Pháp chỉ thay thế chế độ phong kiến bằng chế độ tư bản",
       "Cách mạng tháng Mười diễn ra trước Cách mạng Pháp",
-      "Hai cuộc cách mạng có cùng mục tiêu và tính chất",
-      "Cách mạng Pháp do giai cấp công nhân lãnh đạo"
+      "Cách mạng Pháp do giai cấp công nhân lãnh đạo",
+      "Hai cuộc cách mạng có cùng mục tiêu và tính chất"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cách mạng tháng Mười xoá bỏ chế độ người bóc lột người, thiết lập chính quyền công nông; Cách mạng Pháp chỉ thay thế chế độ phong kiến bằng chế độ tư bản",
@@ -447,12 +447,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao nói Cách mạng tháng Mười Nga đã mở ra một thời kì mới trong lịch sử nhân loại?",
     "options": [
-      "Vì lần đầu tiên chủ nghĩa xã hội trở thành hiện thực ở một quốc gia, cổ vũ phong trào cách mạng thế giới và giải phóng dân tộc",
-      "Vì đây là cuộc chiến tranh lớn nhất trong lịch sử",
       "Vì nó chấm dứt hoàn toàn mọi cuộc chiến tranh trên thế giới",
-      "Vì nó chỉ có ảnh hưởng trong phạm vi nước Nga"
+      "Vì nó chỉ có ảnh hưởng trong phạm vi nước Nga",
+      "Vì đây là cuộc chiến tranh lớn nhất trong lịch sử",
+      "Vì lần đầu tiên chủ nghĩa xã hội trở thành hiện thực ở một quốc gia, cổ vũ phong trào cách mạng thế giới và giải phóng dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì lần đầu tiên chủ nghĩa xã hội trở thành hiện thực ở một quốc gia, cổ vũ phong trào cách mạng thế giới và giải phóng dân tộc",
     "hint": "Xem xét tác động của cách mạng đối với phong trào cách mạng và giải phóng dân tộc trên thế giới.",
     "explanation": "Cách mạng tháng Mười Nga đưa chủ nghĩa xã hội từ lí luận trở thành hiện thực ở một quốc gia rộng lớn, cổ vũ mạnh mẽ phong trào cách mạng vô sản và phong trào giải phóng dân tộc trên toàn thế giới, mở ra thời kì lịch sử thế giới hiện đại."
@@ -468,12 +468,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cuộc khủng hoảng kinh tế thế giới bùng nổ đầu tiên ở nước nào?",
     "options": [
-      "Mỹ",
       "Anh",
       "Pháp",
+      "Mỹ",
       "Đức"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mỹ",
     "hint": "Bắt đầu từ thị trường chứng khoán Niu Oóc.",
     "explanation": "Cuộc khủng hoảng kinh tế thế giới 1929-1933 bùng nổ đầu tiên ở Mỹ, khởi đầu từ sự sụp đổ của thị trường chứng khoán Niu Oóc tháng 10/1929."
@@ -489,12 +489,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chính sách mới của Tổng thống Ru-dơ-ven nhằm giải quyết vấn đề gì ở Mỹ?",
     "options": [
-      "Đưa nước Mỹ thoát khỏi khủng hoảng kinh tế 1929-1933",
+      "Xây dựng chủ nghĩa xã hội",
       "Chuẩn bị cho chiến tranh thế giới",
       "Mở rộng thuộc địa",
-      "Xây dựng chủ nghĩa xã hội"
+      "Đưa nước Mỹ thoát khỏi khủng hoảng kinh tế 1929-1933"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đưa nước Mỹ thoát khỏi khủng hoảng kinh tế 1929-1933",
     "hint": "Chính sách được thực hiện đầu những năm 1930.",
     "explanation": "Chính sách mới của Ru-dơ-ven (Tổng thống Mỹ) là hệ thống các biện pháp nhằm đưa nước Mỹ thoát khỏi cuộc khủng hoảng kinh tế 1929-1933, phục hồi sản xuất và giải quyết việc làm."
@@ -510,12 +510,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chủ nghĩa phát xít lên nắm quyền ở Đức vào năm nào?",
     "options": [
-      "1933",
-      "1929",
       "1939",
-      "1917"
+      "1929",
+      "1917",
+      "1933"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "1933",
     "hint": "Hít-le lên làm Thủ tướng Đức.",
     "explanation": "Năm 1933, Hít-le được cử làm Thủ tướng Đức, chủ nghĩa phát xít chính thức lên nắm quyền, thiết lập nền chuyên chính độc tài tàn bạo."
@@ -573,12 +573,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nội dung nào sau đây KHÔNG phải là biện pháp trong Chính sách mới của Ru-dơ-ven?",
     "options": [
+      "Tạo thêm việc làm, xoa dịu mâu thuẫn xã hội",
       "Phát động chiến tranh xâm lược thuộc địa",
-      "Ban hành các đạo luật phục hưng công nghiệp, nông nghiệp và ngân hàng",
       "Tăng cường vai trò kiểm soát, điều tiết của Nhà nước",
-      "Tạo thêm việc làm, xoa dịu mâu thuẫn xã hội"
+      "Ban hành các đạo luật phục hưng công nghiệp, nông nghiệp và ngân hàng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Phát động chiến tranh xâm lược thuộc địa",
     "hint": "Chính sách mới tập trung giải quyết khủng hoảng trong nước bằng biện pháp kinh tế - xã hội.",
     "explanation": "Chính sách mới của Ru-dơ-ven gồm các đạo luật phục hưng công nghiệp, nông nghiệp, ngân hàng, tăng cường vai trò điều tiết của Nhà nước và tạo việc làm; đây là giải pháp trong nước, không phải phát động chiến tranh xâm lược thuộc địa."
@@ -594,12 +594,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vai trò của Nhà nước trong Chính sách mới của Ru-dơ-ven có điểm gì nổi bật so với trước đó?",
     "options": [
+      "Nhà nước chỉ tập trung vào chính sách đối ngoại",
       "Nhà nước can thiệp tích cực vào đời sống kinh tế, điều tiết sản xuất và lưu thông hàng hoá",
       "Nhà nước hoàn toàn không can thiệp vào kinh tế",
-      "Nhà nước quốc hữu hoá toàn bộ nền kinh tế theo mô hình xã hội chủ nghĩa",
-      "Nhà nước chỉ tập trung vào chính sách đối ngoại"
+      "Nhà nước quốc hữu hoá toàn bộ nền kinh tế theo mô hình xã hội chủ nghĩa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nhà nước can thiệp tích cực vào đời sống kinh tế, điều tiết sản xuất và lưu thông hàng hoá",
     "hint": "So sánh với mô hình kinh tế tự do cạnh tranh trước khủng hoảng.",
     "explanation": "Khác với mô hình kinh tế tự do cạnh tranh trước đó, Chính sách mới tăng cường vai trò can thiệp tích cực của Nhà nước vào đời sống kinh tế, điều tiết sản xuất, lưu thông hàng hoá, cứu trợ người thất nghiệp, góp phần đưa nước Mỹ thoát khỏi khủng hoảng."
@@ -615,12 +615,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chủ nghĩa phát xít mang bản chất như thế nào?",
     "options": [
-      "Nền chuyên chính khủng bố công khai của các thế lực phản động, hiếu chiến nhất",
       "Một hình thức dân chủ tiến bộ",
       "Một chính sách kinh tế thị trường tự do",
+      "Nền chuyên chính khủng bố công khai của các thế lực phản động, hiếu chiến nhất",
       "Một tổ chức quốc tế vì hoà bình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nền chuyên chính khủng bố công khai của các thế lực phản động, hiếu chiến nhất",
     "hint": "Xem xét cách thức cai trị và mục tiêu bành trướng của chính quyền phát xít.",
     "explanation": "Chủ nghĩa phát xít là nền chuyên chính khủng bố công khai của các thế lực phản động, hiếu chiến nhất, thủ tiêu mọi quyền tự do dân chủ, thực hiện chính sách đối ngoại xâm lược, gây chiến tranh để chia lại thế giới."
@@ -636,12 +636,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao ở Mỹ - nước chịu ảnh hưởng nặng nề của khủng hoảng - không đi theo con đường phát xít hoá như Đức, Ý, Nhật?",
     "options": [
-      "Vì Mỹ có nền dân chủ tư sản, tiềm lực kinh tế mạnh, tài nguyên phong phú và thị trường tiêu thụ rộng lớn nên chọn con đường cải cách bằng Chính sách mới",
-      "Vì Mỹ không hề chịu ảnh hưởng gì của khủng hoảng kinh tế",
       "Vì Mỹ không có chính quyền trung ương thống nhất",
-      "Vì Mỹ đã áp dụng mô hình kinh tế xã hội chủ nghĩa"
+      "Vì Mỹ đã áp dụng mô hình kinh tế xã hội chủ nghĩa",
+      "Vì Mỹ không hề chịu ảnh hưởng gì của khủng hoảng kinh tế",
+      "Vì Mỹ có nền dân chủ tư sản, tiềm lực kinh tế mạnh, tài nguyên phong phú và thị trường tiêu thụ rộng lớn nên chọn con đường cải cách bằng Chính sách mới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì Mỹ có nền dân chủ tư sản, tiềm lực kinh tế mạnh, tài nguyên phong phú và thị trường tiêu thụ rộng lớn nên chọn con đường cải cách bằng Chính sách mới",
     "hint": "So sánh tiềm lực kinh tế và truyền thống chính trị của Mỹ với Đức, Ý, Nhật.",
     "explanation": "Nhờ tiềm lực kinh tế mạnh, tài nguyên phong phú, thị trường tiêu thụ rộng lớn và nền dân chủ tư sản đã được củng cố lâu đời, Mỹ chọn con đường cải cách kinh tế - xã hội (Chính sách mới) để thoát khỏi khủng hoảng, thay vì phát xít hoá như Đức, Ý, Nhật - những nước ít thuộc địa, thiếu vốn, nguyên liệu và thị trường."
@@ -679,8 +679,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Phong trào Ngũ Tứ ở Trung Quốc bùng nổ vào năm nào?",
     "options": [
       "1919",
-      "1917",
       "1921",
+      "1917",
       "1911"
     ],
     "correctIndex": 0,
@@ -699,12 +699,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đảng Cộng sản Trung Quốc được thành lập vào năm nào?",
     "options": [
-      "1921",
+      "1949",
       "1919",
-      "1927",
-      "1949"
+      "1921",
+      "1927"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "1921",
     "hint": "Ra đời 2 năm sau phong trào Ngũ Tứ.",
     "explanation": "Đảng Cộng sản Trung Quốc được thành lập tháng 7/1921, đánh dấu bước ngoặt quan trọng của cách mạng Trung Quốc."
@@ -720,12 +720,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ai là lãnh tụ của phong trào đấu tranh giành độc lập bằng phương pháp hoà bình, bất bạo động ở Ấn Độ?",
     "options": [
-      "M. Gan-đi",
-      "Mao Trạch Đông",
       "Xu-các-nô",
-      "Hồ Chí Minh"
+      "Hồ Chí Minh",
+      "M. Gan-đi",
+      "Mao Trạch Đông"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "M. Gan-đi",
     "hint": "Nhà lãnh đạo Đảng Quốc đại Ấn Độ.",
     "explanation": "M. Gan-đi, lãnh tụ Đảng Quốc đại, là người khởi xướng phương pháp đấu tranh hoà bình, bất bạo động chống thực dân Anh ở Ấn Độ."
@@ -742,9 +742,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đảng Cộng sản Việt Nam ra đời trong bối cảnh phong trào giải phóng dân tộc ở khu vực nào phát triển mạnh?",
     "options": [
       "Đông Nam Á",
+      "Châu Đại Dương",
       "Bắc Mỹ",
-      "Tây Âu",
-      "Châu Đại Dương"
+      "Tây Âu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đông Nam Á",
@@ -762,12 +762,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Điểm khác biệt trong phương pháp đấu tranh của M. Gan-đi ở Ấn Độ so với nhiều phong trào cách mạng khác cùng thời là gì?",
     "options": [
-      "Đấu tranh bằng phương pháp hoà bình, bất bạo động (bất hợp tác, tẩy chay hàng Anh)",
       "Đấu tranh vũ trang lật đổ chính quyền thực dân",
+      "Chỉ đấu tranh trên mặt trận ngoại giao quốc tế",
       "Dựa hoàn toàn vào sự giúp đỡ của nước ngoài",
-      "Chỉ đấu tranh trên mặt trận ngoại giao quốc tế"
+      "Đấu tranh bằng phương pháp hoà bình, bất bạo động (bất hợp tác, tẩy chay hàng Anh)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đấu tranh bằng phương pháp hoà bình, bất bạo động (bất hợp tác, tẩy chay hàng Anh)",
     "hint": "Gan-đi chủ trương không dùng bạo lực để đấu tranh.",
     "explanation": "Khác với nhiều phong trào đấu tranh vũ trang, M. Gan-đi chủ trương đấu tranh bằng phương pháp hoà bình, bất bạo động như bất hợp tác với chính quyền thực dân Anh, tẩy chay hàng hoá Anh, biểu tình hoà bình."
@@ -783,12 +783,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sự ra đời của Đảng Cộng sản Trung Quốc (1921) có ý nghĩa như thế nào đối với cách mạng Trung Quốc?",
     "options": [
-      "Mở ra một giai đoạn mới, cách mạng Trung Quốc có chính đảng của giai cấp vô sản lãnh đạo",
       "Chấm dứt hoàn toàn mọi cuộc đấu tranh ở Trung Quốc",
       "Đưa Trung Quốc trở thành thuộc địa của phương Tây",
-      "Không có ý nghĩa gì đáng kể"
+      "Không có ý nghĩa gì đáng kể",
+      "Mở ra một giai đoạn mới, cách mạng Trung Quốc có chính đảng của giai cấp vô sản lãnh đạo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mở ra một giai đoạn mới, cách mạng Trung Quốc có chính đảng của giai cấp vô sản lãnh đạo",
     "hint": "Đây là bước ngoặt về mặt lãnh đạo cách mạng.",
     "explanation": "Sự ra đời của Đảng Cộng sản Trung Quốc năm 1921 đánh dấu bước ngoặt quan trọng, từ đây cách mạng Trung Quốc có chính đảng của giai cấp vô sản trực tiếp lãnh đạo, mở ra giai đoạn phát triển mới của phong trào cách mạng."
@@ -804,12 +804,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phong trào độc lập dân tộc ở Đông Nam Á giữa hai cuộc chiến tranh thế giới có điểm gì nổi bật?",
     "options": [
-      "Xuất hiện khuynh hướng vô sản bên cạnh khuynh hướng dân chủ tư sản trong đấu tranh giành độc lập",
-      "Chỉ có duy nhất một khuynh hướng đấu tranh bạo lực vũ trang",
       "Hoàn toàn không có phong trào đấu tranh nào diễn ra",
-      "Chỉ diễn ra dưới hình thức đấu tranh nghị trường"
+      "Chỉ có duy nhất một khuynh hướng đấu tranh bạo lực vũ trang",
+      "Chỉ diễn ra dưới hình thức đấu tranh nghị trường",
+      "Xuất hiện khuynh hướng vô sản bên cạnh khuynh hướng dân chủ tư sản trong đấu tranh giành độc lập"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Xuất hiện khuynh hướng vô sản bên cạnh khuynh hướng dân chủ tư sản trong đấu tranh giành độc lập",
     "hint": "Nhiều đảng cộng sản đã ra đời ở khu vực này giai đoạn này.",
     "explanation": "Giai đoạn này, bên cạnh khuynh hướng dân chủ tư sản, khuynh hướng vô sản xuất hiện và phát triển ở Đông Nam Á với sự ra đời của nhiều đảng cộng sản như ở Việt Nam, Mã Lai, Xiêm, Phi-líp-pin, làm phong phú thêm phong trào đấu tranh giành độc lập dân tộc."
@@ -825,12 +825,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao phong trào Ngũ Tứ (1919) được coi là mốc mở đầu cao trào cách mạng chống đế quốc và phong kiến ở Trung Quốc?",
     "options": [
-      "Vì lần đầu tiên giai cấp công nhân xuất hiện trên vũ đài chính trị như một lực lượng cách mạng độc lập, cùng học sinh sinh viên đấu tranh",
       "Vì đây là phong trào đầu tiên trong lịch sử Trung Quốc",
+      "Vì phong trào không có sự tham gia của quần chúng nhân dân",
       "Vì phong trào này do triều đình phong kiến phát động",
-      "Vì phong trào không có sự tham gia của quần chúng nhân dân"
+      "Vì lần đầu tiên giai cấp công nhân xuất hiện trên vũ đài chính trị như một lực lượng cách mạng độc lập, cùng học sinh sinh viên đấu tranh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì lần đầu tiên giai cấp công nhân xuất hiện trên vũ đài chính trị như một lực lượng cách mạng độc lập, cùng học sinh sinh viên đấu tranh",
     "hint": "Xem vai trò lực lượng tham gia phong trào, đặc biệt là giai cấp công nhân.",
     "explanation": "Phong trào Ngũ Tứ đánh dấu lần đầu tiên giai cấp công nhân Trung Quốc xuất hiện trên vũ đài chính trị như một lực lượng cách mạng độc lập, cùng học sinh, sinh viên, trí thức đấu tranh chống đế quốc và phong kiến, mở đầu cao trào cách mạng mới ở Trung Quốc."
@@ -888,12 +888,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến tranh thế giới thứ hai bùng nổ vào năm nào?",
     "options": [
-      "1939",
+      "1918",
       "1929",
       "1945",
-      "1918"
+      "1939"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "1939",
     "hint": "Đức tấn công Ba Lan mở đầu chiến tranh.",
     "explanation": "Ngày 1/9/1939, Đức tấn công Ba Lan, mở đầu Chiến tranh thế giới thứ hai (1939-1945)."
@@ -909,12 +909,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến tranh thế giới thứ hai kết thúc vào năm nào?",
     "options": [
-      "1945",
-      "1943",
       "1939",
-      "1950"
+      "1945",
+      "1950",
+      "1943"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1945",
     "hint": "Phát xít Nhật đầu hàng Đồng minh.",
     "explanation": "Chiến tranh thế giới thứ hai kết thúc năm 1945 khi phát xít Đức (5/1945) và phát xít Nhật (8/1945) lần lượt đầu hàng Đồng minh vô điều kiện."
@@ -930,12 +930,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phe phát xít trong Chiến tranh thế giới thứ hai gồm những nước nào?",
     "options": [
-      "Đức, Ý, Nhật Bản",
       "Anh, Pháp, Mỹ",
       "Liên Xô, Trung Quốc, Việt Nam",
+      "Đức, Ý, Nhật Bản",
       "Anh, Đức, Ý"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đức, Ý, Nhật Bản",
     "hint": "Đây là ba nước gây chiến chủ yếu.",
     "explanation": "Phe phát xít (phe Trục) gồm ba nước Đức, Ý, Nhật Bản, là những nước gây ra Chiến tranh thế giới thứ hai nhằm chia lại thế giới."
@@ -951,12 +951,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sự kiện nào đánh dấu phát xít Đức chính thức đầu hàng Đồng minh?",
     "options": [
-      "Đức kí văn kiện đầu hàng không điều kiện ngày 9/5/1945",
+      "Nhật Bản đầu hàng ngày 15/8/1945",
       "Mỹ ném bom nguyên tử xuống Nhật Bản",
       "Liên Xô tấn công vào Béc-lin ngày 30/4/1945",
-      "Nhật Bản đầu hàng ngày 15/8/1945"
+      "Đức kí văn kiện đầu hàng không điều kiện ngày 9/5/1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đức kí văn kiện đầu hàng không điều kiện ngày 9/5/1945",
     "hint": "Sự kiện diễn ra sau khi Hồng quân Liên Xô đánh chiếm Béc-lin.",
     "explanation": "Sau khi Hồng quân Liên Xô đánh chiếm Béc-lin (30/4/1945), phát xít Đức kí văn kiện đầu hàng không điều kiện vào ngày 9/5/1945, chấm dứt chiến tranh ở châu Âu."
@@ -972,12 +972,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyên nhân sâu xa dẫn tới Chiến tranh thế giới thứ hai là gì?",
     "options": [
-      "Mâu thuẫn giữa các nước đế quốc về vấn đề thị trường và thuộc địa ngày càng gay gắt",
+      "Cuộc khủng hoảng kinh tế 1997-1998",
       "Sự phát triển vượt bậc của khoa học kĩ thuật",
-      "Sự ra đời của tổ chức Liên Hợp Quốc",
-      "Cuộc khủng hoảng kinh tế 1997-1998"
+      "Mâu thuẫn giữa các nước đế quốc về vấn đề thị trường và thuộc địa ngày càng gay gắt",
+      "Sự ra đời của tổ chức Liên Hợp Quốc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mâu thuẫn giữa các nước đế quốc về vấn đề thị trường và thuộc địa ngày càng gay gắt",
     "hint": "Đây là quy luật phát triển không đều của chủ nghĩa tư bản.",
     "explanation": "Nguyên nhân sâu xa của Chiến tranh thế giới thứ hai là mâu thuẫn giữa các nước đế quốc về vấn đề thị trường và thuộc địa ngày càng gay gắt, đặc biệt là các nước phát xít Đức, Ý, Nhật (ít thuộc địa) muốn dùng vũ lực để chia lại thế giới."
@@ -994,9 +994,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao trận Xta-lin-grát (1942-1943) được coi là bước ngoặt của Chiến tranh thế giới thứ hai?",
     "options": [
       "Vì từ sau trận này, Liên Xô và phe Đồng minh chuyển từ phòng thủ sang phản công, tấn công quân phát xít trên khắp các mặt trận",
-      "Vì đây là trận chiến duy nhất trong toàn bộ cuộc chiến",
       "Vì trận này diễn ra ở châu Á",
-      "Vì trận này không có ảnh hưởng gì đến cục diện chiến tranh"
+      "Vì trận này không có ảnh hưởng gì đến cục diện chiến tranh",
+      "Vì đây là trận chiến duy nhất trong toàn bộ cuộc chiến"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì từ sau trận này, Liên Xô và phe Đồng minh chuyển từ phòng thủ sang phản công, tấn công quân phát xít trên khắp các mặt trận",
@@ -1016,8 +1016,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Gây thiệt hại vô cùng nặng nề về người và của cho nhân dân Nhật Bản, để lại hậu quả lâu dài",
       "Không gây ra bất kì thiệt hại nào cho Nhật Bản",
-      "Giúp Nhật Bản phát triển kinh tế nhanh chóng",
-      "Chấm dứt hoàn toàn vũ khí hạt nhân trên thế giới"
+      "Chấm dứt hoàn toàn vũ khí hạt nhân trên thế giới",
+      "Giúp Nhật Bản phát triển kinh tế nhanh chóng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Gây thiệt hại vô cùng nặng nề về người và của cho nhân dân Nhật Bản, để lại hậu quả lâu dài",
@@ -1056,12 +1056,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao có thể khẳng định Liên Xô giữ vai trò quyết định trong việc tiêu diệt chủ nghĩa phát xít ở châu Âu?",
     "options": [
-      "Vì Liên Xô là lực lượng chủ chốt, đóng vai trò trụ cột, chịu tổn thất lớn nhất và trực tiếp đánh bại quân đội phát xít Đức, tiến vào giải phóng Béc-lin",
-      "Vì Liên Xô không tham gia vào cuộc chiến này",
       "Vì Mỹ mới là nước duy nhất đánh bại phát xít Đức",
-      "Vì Anh và Pháp mới là lực lượng quyết định thắng lợi"
+      "Vì Anh và Pháp mới là lực lượng quyết định thắng lợi",
+      "Vì Liên Xô không tham gia vào cuộc chiến này",
+      "Vì Liên Xô là lực lượng chủ chốt, đóng vai trò trụ cột, chịu tổn thất lớn nhất và trực tiếp đánh bại quân đội phát xít Đức, tiến vào giải phóng Béc-lin"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì Liên Xô là lực lượng chủ chốt, đóng vai trò trụ cột, chịu tổn thất lớn nhất và trực tiếp đánh bại quân đội phát xít Đức, tiến vào giải phóng Béc-lin",
     "hint": "Xem xét vai trò và tổn thất của Liên Xô trên mặt trận Xô - Đức so với các nước Đồng minh khác.",
     "explanation": "Liên Xô là lực lượng đi đầu, giữ vai trò trụ cột, chịu tổn thất nặng nề nhất (khoảng 27 triệu người chết) trong cuộc chiến chống phát xít Đức trên mặt trận Xô - Đức, và chính Hồng quân Liên Xô đã tiến vào tiêu diệt sào huyệt phát xít tại Béc-lin, buộc Đức đầu hàng, khẳng định vai trò quyết định của Liên Xô trong việc tiêu diệt chủ nghĩa phát xít ở châu Âu."
@@ -1077,12 +1077,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Bài học lịch sử quan trọng nhất được rút ra từ Chiến tranh thế giới thứ hai đối với nhân loại ngày nay là gì?",
     "options": [
-      "Cần đoàn kết quốc tế, ngăn chặn nguy cơ chiến tranh, giải quyết các tranh chấp bằng biện pháp hoà bình để bảo vệ hoà bình thế giới",
-      "Cần phát triển vũ khí huỷ diệt hàng loạt để răn đe lẫn nhau",
       "Chiến tranh là biện pháp duy nhất giải quyết mâu thuẫn giữa các quốc gia",
-      "Không cần rút ra bài học gì vì chiến tranh đã qua rất lâu"
+      "Cần đoàn kết quốc tế, ngăn chặn nguy cơ chiến tranh, giải quyết các tranh chấp bằng biện pháp hoà bình để bảo vệ hoà bình thế giới",
+      "Không cần rút ra bài học gì vì chiến tranh đã qua rất lâu",
+      "Cần phát triển vũ khí huỷ diệt hàng loạt để răn đe lẫn nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Cần đoàn kết quốc tế, ngăn chặn nguy cơ chiến tranh, giải quyết các tranh chấp bằng biện pháp hoà bình để bảo vệ hoà bình thế giới",
     "hint": "Liên hệ với sự ra đời của Liên Hợp Quốc sau chiến tranh nhằm mục đích gì.",
     "explanation": "Từ những hậu quả thảm khốc của Chiến tranh thế giới thứ hai, nhân loại rút ra bài học quan trọng: cần tăng cường đoàn kết quốc tế, kiên quyết ngăn chặn nguy cơ chiến tranh, giải quyết mọi tranh chấp bằng biện pháp hoà bình - đây cũng là lí do Liên Hợp Quốc được thành lập năm 1945 với mục tiêu duy trì hoà bình và an ninh thế giới."
@@ -1098,12 +1098,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Thực dân Pháp tiến hành cuộc khai thác thuộc địa lần thứ hai ở Việt Nam vào giai đoạn nào?",
     "options": [
-      "1919-1929",
       "1897-1914",
-      "1930-1945",
-      "1858-1884"
+      "1858-1884",
+      "1919-1929",
+      "1930-1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "1919-1929",
     "hint": "Diễn ra sau Chiến tranh thế giới thứ nhất.",
     "explanation": "Sau Chiến tranh thế giới thứ nhất, thực dân Pháp tiến hành cuộc khai thác thuộc địa lần thứ hai ở Việt Nam (1919-1929) để bù đắp thiệt hại chiến tranh."
@@ -1119,12 +1119,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Giai cấp công nhân Việt Nam ra đời và phát triển mạnh trong giai đoạn nào?",
     "options": [
+      "Sau khi kháng chiến chống Mỹ kết thúc",
       "Trong cuộc khai thác thuộc địa lần thứ hai của Pháp",
       "Trước khi Pháp xâm lược Việt Nam",
-      "Sau Cách mạng tháng Tám 1945",
-      "Sau khi kháng chiến chống Mỹ kết thúc"
+      "Sau Cách mạng tháng Tám 1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trong cuộc khai thác thuộc địa lần thứ hai của Pháp",
     "hint": "Gắn liền với sự phát triển của các đồn điền, hầm mỏ, nhà máy.",
     "explanation": "Giai cấp công nhân Việt Nam ra đời từ cuộc khai thác thuộc địa lần thứ nhất và phát triển nhanh trong cuộc khai thác thuộc địa lần thứ hai, khi Pháp mở rộng đồn điền, hầm mỏ, nhà máy."
@@ -1140,12 +1140,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Tổ chức nào do Phan Bội Châu và các nhà yêu nước theo khuynh hướng dân chủ tư sản lãnh đạo hoạt động ở Việt Nam đầu thế kỉ XX?",
     "options": [
+      "Mặt trận Việt Minh",
       "Việt Nam Quang phục hội",
-      "Đảng Cộng sản Việt Nam",
       "Việt Nam Quốc dân Đảng",
-      "Mặt trận Việt Minh"
+      "Đảng Cộng sản Việt Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việt Nam Quang phục hội",
     "hint": "Đây là tổ chức yêu nước theo khuynh hướng dân chủ tư sản trước 1930.",
     "explanation": "Việt Nam Quang phục hội là tổ chức yêu nước do Phan Bội Châu sáng lập, hoạt động theo khuynh hướng dân chủ tư sản, chủ trương dùng bạo động để giành độc lập."
@@ -1161,12 +1161,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Giai cấp tư sản Việt Nam phân hoá thành hai bộ phận nào trong giai đoạn 1919-1929?",
     "options": [
-      "Tư sản mại bản và tư sản dân tộc",
       "Tư sản công nghiệp và tư sản nông nghiệp",
       "Tư sản trong nước và tư sản nước ngoài",
+      "Tư sản mại bản và tư sản dân tộc",
       "Tư sản lớn và tư sản nhỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tư sản mại bản và tư sản dân tộc",
     "hint": "Phân hoá dựa trên mối quan hệ với thực dân Pháp.",
     "explanation": "Giai cấp tư sản Việt Nam phân hoá thành tư sản mại bản (có quyền lợi gắn với đế quốc) và tư sản dân tộc (có tinh thần dân tộc, dân chủ chống đế quốc, phong kiến ở mức độ nhất định)."
@@ -1182,12 +1182,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao phong trào công nhân Việt Nam giai đoạn 1919-1929 ngày càng phát triển và có bước tiến mới về chất?",
     "options": [
-      "Vì công nhân đấu tranh không chỉ vì quyền lợi kinh tế mà đã có ý thức chính trị rõ rệt hơn, tiêu biểu là cuộc bãi công Ba Son (1925)",
-      "Vì công nhân không có bất kì hoạt động đấu tranh nào",
+      "Vì công nhân hoàn toàn dựa vào sự lãnh đạo của thực dân Pháp",
       "Vì phong trào công nhân chỉ mang tính tự phát và không có tổ chức",
-      "Vì công nhân hoàn toàn dựa vào sự lãnh đạo của thực dân Pháp"
+      "Vì công nhân đấu tranh không chỉ vì quyền lợi kinh tế mà đã có ý thức chính trị rõ rệt hơn, tiêu biểu là cuộc bãi công Ba Son (1925)",
+      "Vì công nhân không có bất kì hoạt động đấu tranh nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì công nhân đấu tranh không chỉ vì quyền lợi kinh tế mà đã có ý thức chính trị rõ rệt hơn, tiêu biểu là cuộc bãi công Ba Son (1925)",
     "hint": "Cuộc bãi công Ba Son có mục tiêu chính trị (ngăn tàu chiến Pháp chở lính sang đàn áp cách mạng Trung Quốc).",
     "explanation": "Từ chỗ đấu tranh tự phát vì quyền lợi kinh tế, phong trào công nhân dần có ý thức chính trị rõ rệt; cuộc bãi công của công nhân Ba Son (Sài Gòn) năm 1925 nhằm ngăn cản tàu chiến Pháp chở lính sang đàn áp cách mạng Trung Quốc là mốc đánh dấu bước tiến mới - công nhân bước đầu đấu tranh có tổ chức và mục đích chính trị."
@@ -1203,12 +1203,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyễn Ái Quốc rời Việt Nam ra đi tìm đường cứu nước vào năm nào và từ đâu?",
     "options": [
-      "1911, từ bến cảng Nhà Rồng",
-      "1919, từ Pháp",
+      "1945, từ Cao Bằng",
       "1930, từ Hương Cảng (Trung Quốc)",
-      "1945, từ Cao Bằng"
+      "1911, từ bến cảng Nhà Rồng",
+      "1919, từ Pháp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "1911, từ bến cảng Nhà Rồng",
     "hint": "Người ra đi trên con tàu Đô đốc La-tu-sơ Tơ-rê-vin.",
     "explanation": "Ngày 5/6/1911, Nguyễn Tất Thành (Nguyễn Ái Quốc) rời bến cảng Nhà Rồng (Sài Gòn) ra đi tìm đường cứu nước, mở đầu hành trình tìm ra con đường giải phóng dân tộc cho Việt Nam."
@@ -1224,12 +1224,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Điểm hạn chế cơ bản của các phong trào yêu nước theo khuynh hướng dân chủ tư sản đầu thế kỉ XX (Phan Bội Châu, Phan Châu Trinh) là gì?",
     "options": [
-      "Chưa có đường lối và phương pháp đấu tranh đúng đắn nên đều thất bại, chưa giải quyết được yêu cầu giải phóng dân tộc",
+      "Có sự lãnh đạo chặt chẽ của một chính đảng vô sản",
       "Được đông đảo quần chúng nhân dân ủng hộ và giành thắng lợi hoàn toàn",
       "Đã lật đổ hoàn toàn ách thống trị của thực dân Pháp",
-      "Có sự lãnh đạo chặt chẽ của một chính đảng vô sản"
+      "Chưa có đường lối và phương pháp đấu tranh đúng đắn nên đều thất bại, chưa giải quyết được yêu cầu giải phóng dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chưa có đường lối và phương pháp đấu tranh đúng đắn nên đều thất bại, chưa giải quyết được yêu cầu giải phóng dân tộc",
     "hint": "Các phong trào này đều lần lượt thất bại trước khi Đảng Cộng sản Việt Nam ra đời.",
     "explanation": "Các phong trào yêu nước theo khuynh hướng dân chủ tư sản (như của Phan Bội Châu, Phan Châu Trinh) tuy thể hiện tinh thần yêu nước nhưng chưa có đường lối và phương pháp đấu tranh đúng đắn, thiếu một tổ chức lãnh đạo vững chắc nên cuối cùng đều thất bại, đặt ra yêu cầu tìm con đường cứu nước mới."
@@ -1245,12 +1245,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sự kiện nào đánh dấu Nguyễn Ái Quốc tìm thấy con đường cứu nước đúng đắn cho dân tộc Việt Nam?",
     "options": [
-      "Nguyễn Ái Quốc đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa của Lê-nin (1920)",
       "Nguyễn Ái Quốc thành lập Việt Nam Quang phục hội",
       "Nguyễn Ái Quốc tham gia sáng lập Đảng Xã hội Pháp",
+      "Nguyễn Ái Quốc đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa của Lê-nin (1920)",
       "Nguyễn Ái Quốc trở về nước lãnh đạo khởi nghĩa vũ trang"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nguyễn Ái Quốc đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa của Lê-nin (1920)",
     "hint": "Đây là bước ngoặt tư tưởng quan trọng của Nguyễn Ái Quốc.",
     "explanation": "Tháng 7/1920, Nguyễn Ái Quốc đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa của Lê-nin, từ đó Người khẳng định con đường giành độc lập dân tộc và tự do cho nhân dân Việt Nam là con đường cách mạng vô sản."
@@ -1289,8 +1289,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Vì đây là cuộc khởi nghĩa lớn nhất, quyết liệt nhất do Việt Nam Quốc dân Đảng (đại diện khuynh hướng tư sản) tổ chức nhưng thất bại hoàn toàn, chứng tỏ con đường cứu nước theo khuynh hướng tư sản không còn phù hợp trong bối cảnh Việt Nam",
       "Vì khởi nghĩa Yên Bái giành thắng lợi hoàn toàn và giải phóng đất nước",
-      "Vì Việt Nam Quốc dân Đảng chuyển sang theo khuynh hướng vô sản sau đó",
-      "Vì đây là cuộc khởi nghĩa không có bất kì ý nghĩa lịch sử nào"
+      "Vì đây là cuộc khởi nghĩa không có bất kì ý nghĩa lịch sử nào",
+      "Vì Việt Nam Quốc dân Đảng chuyển sang theo khuynh hướng vô sản sau đó"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì đây là cuộc khởi nghĩa lớn nhất, quyết liệt nhất do Việt Nam Quốc dân Đảng (đại diện khuynh hướng tư sản) tổ chức nhưng thất bại hoàn toàn, chứng tỏ con đường cứu nước theo khuynh hướng tư sản không còn phù hợp trong bối cảnh Việt Nam",
@@ -1309,8 +1309,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Hội Việt Nam Cách mạng Thanh niên được Nguyễn Ái Quốc thành lập vào năm nào, tại đâu?",
     "options": [
       "1925, tại Quảng Châu (Trung Quốc)",
-      "1920, tại Pháp",
       "1911, tại Sài Gòn",
+      "1920, tại Pháp",
       "1930, tại Hương Cảng"
     ],
     "correctIndex": 0,
@@ -1329,12 +1329,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ba tổ chức cộng sản được thành lập ở Việt Nam năm 1929 gồm những tổ chức nào?",
     "options": [
-      "Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn",
-      "Việt Nam Quốc dân Đảng, Việt Nam Quang phục hội, Tân Việt",
       "Đảng Lập hiến, Đảng Xã hội, Đảng Dân chủ",
-      "Mặt trận Việt Minh, Mặt trận Liên Việt, Mặt trận Tổ quốc"
+      "Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn",
+      "Mặt trận Việt Minh, Mặt trận Liên Việt, Mặt trận Tổ quốc",
+      "Việt Nam Quốc dân Đảng, Việt Nam Quang phục hội, Tân Việt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn",
     "hint": "Ba tổ chức này thống nhất thành Đảng Cộng sản Việt Nam đầu năm 1930.",
     "explanation": "Năm 1929, ba tổ chức cộng sản lần lượt ra đời là Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn, phản ánh sự phát triển mạnh mẽ của phong trào cách mạng theo khuynh hướng vô sản."
@@ -1350,12 +1350,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hội nghị hợp nhất các tổ chức cộng sản thành lập Đảng Cộng sản Việt Nam diễn ra vào thời gian nào?",
     "options": [
+      "Đầu năm 1945",
       "Đầu năm 1930",
       "Cuối năm 1925",
-      "Giữa năm 1911",
-      "Đầu năm 1945"
+      "Giữa năm 1911"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đầu năm 1930",
     "hint": "Do Nguyễn Ái Quốc chủ trì tại Hương Cảng.",
     "explanation": "Từ ngày 6/1 đến 7/2/1930, Hội nghị hợp nhất các tổ chức cộng sản do Nguyễn Ái Quốc chủ trì được tổ chức tại Cửu Long (Hương Cảng, Trung Quốc), thành lập Đảng Cộng sản Việt Nam."
@@ -1372,9 +1372,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Ai là người chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam đầu năm 1930?",
     "options": [
       "Nguyễn Ái Quốc",
+      "Tôn Đức Thắng",
       "Trần Phú",
-      "Phan Bội Châu",
-      "Tôn Đức Thắng"
+      "Phan Bội Châu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nguyễn Ái Quốc",
@@ -1393,8 +1393,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam (đầu năm 1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là gì?",
     "options": [
       "Làm cách mạng tư sản dân quyền và cách mạng ruộng đất để tiến lên chủ nghĩa xã hội",
-      "Chỉ tập trung phát triển kinh tế tư bản chủ nghĩa",
       "Duy trì chế độ phong kiến để ổn định xã hội",
+      "Chỉ tập trung phát triển kinh tế tư bản chủ nghĩa",
       "Hợp tác lâu dài với thực dân Pháp"
     ],
     "correctIndex": 0,
@@ -1413,12 +1413,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc thành lập Đảng Cộng sản Việt Nam (1930) được coi là bước ngoặt vĩ đại của lịch sử cách mạng Việt Nam?",
     "options": [
-      "Vì từ đây cách mạng Việt Nam có đường lối đúng đắn và một chính đảng của giai cấp công nhân đủ sức lãnh đạo cách mạng đi đến thắng lợi",
-      "Vì đây là lần đầu tiên có một tổ chức chính trị được thành lập ở Việt Nam",
       "Vì Đảng ra đời đã trực tiếp giành được độc lập ngay lập tức",
-      "Vì sự kiện này không có ảnh hưởng gì đến tiến trình cách mạng"
+      "Vì từ đây cách mạng Việt Nam có đường lối đúng đắn và một chính đảng của giai cấp công nhân đủ sức lãnh đạo cách mạng đi đến thắng lợi",
+      "Vì sự kiện này không có ảnh hưởng gì đến tiến trình cách mạng",
+      "Vì đây là lần đầu tiên có một tổ chức chính trị được thành lập ở Việt Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì từ đây cách mạng Việt Nam có đường lối đúng đắn và một chính đảng của giai cấp công nhân đủ sức lãnh đạo cách mạng đi đến thắng lợi",
     "hint": "So sánh vai trò lãnh đạo của Đảng với các tổ chức yêu nước trước đó.",
     "explanation": "Sự ra đời của Đảng Cộng sản Việt Nam chấm dứt tình trạng khủng hoảng về đường lối và giai cấp lãnh đạo cách mạng kéo dài từ cuối thế kỉ XIX; từ đây, cách mạng Việt Nam có đường lối đúng đắn (kết hợp độc lập dân tộc với chủ nghĩa xã hội) và một chính đảng của giai cấp công nhân, được vũ trang bởi chủ nghĩa Mác - Lê-nin, đủ sức lãnh đạo nhân dân đi đến những thắng lợi về sau."
@@ -1434,12 +1434,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hội nghị hợp nhất đầu năm 1930 đã thông qua những văn kiện quan trọng nào?",
     "options": [
-      "Chính cương vắn tắt, Sách lược vắn tắt do Nguyễn Ái Quốc soạn thảo",
       "Hiến pháp nước Việt Nam Dân chủ Cộng hoà",
+      "Chính cương vắn tắt, Sách lược vắn tắt do Nguyễn Ái Quốc soạn thảo",
       "Cương lĩnh xây dựng đất nước thời kì đổi mới",
       "Tuyên ngôn Độc lập"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Chính cương vắn tắt, Sách lược vắn tắt do Nguyễn Ái Quốc soạn thảo",
     "hint": "Đây là Cương lĩnh chính trị đầu tiên của Đảng.",
     "explanation": "Hội nghị hợp nhất đã thông qua Chính cương vắn tắt, Sách lược vắn tắt do Nguyễn Ái Quốc soạn thảo, được coi là Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam."
@@ -1455,12 +1455,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyễn Ái Quốc đã có vai trò như thế nào trong việc chuẩn bị thành lập Đảng Cộng sản Việt Nam?",
     "options": [
-      "Chuẩn bị về chính trị, tư tưởng và tổ chức thông qua việc truyền bá chủ nghĩa Mác - Lê-nin và sáng lập, huấn luyện Hội Việt Nam Cách mạng Thanh niên",
       "Không có vai trò gì trong quá trình thành lập Đảng",
       "Chỉ tham gia với tư cách một đảng viên bình thường",
+      "Chuẩn bị về chính trị, tư tưởng và tổ chức thông qua việc truyền bá chủ nghĩa Mác - Lê-nin và sáng lập, huấn luyện Hội Việt Nam Cách mạng Thanh niên",
       "Chỉ chuẩn bị về mặt quân sự cho cách mạng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chuẩn bị về chính trị, tư tưởng và tổ chức thông qua việc truyền bá chủ nghĩa Mác - Lê-nin và sáng lập, huấn luyện Hội Việt Nam Cách mạng Thanh niên",
     "hint": "Xem lại các hoạt động của Nguyễn Ái Quốc từ 1920 đến 1930.",
     "explanation": "Từ năm 1920 (tiếp thu chủ nghĩa Mác - Lê-nin) đến 1930, Nguyễn Ái Quốc đã tích cực chuẩn bị về chính trị (truyền bá lí luận cách mạng), tư tưởng (qua báo chí, tài liệu) và tổ chức (thành lập, huấn luyện Hội Việt Nam Cách mạng Thanh niên năm 1925), tạo tiền đề trực tiếp cho sự ra đời của Đảng Cộng sản Việt Nam."
@@ -1476,12 +1476,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Nguyễn Ái Quốc phải triệu tập và chủ trì hội nghị hợp nhất ba tổ chức cộng sản thành một đảng duy nhất vào đầu năm 1930?",
     "options": [
-      "Vì sự tồn tại của ba tổ chức cộng sản riêng rẽ, hoạt động phân tán và công kích lẫn nhau có nguy cơ dẫn đến chia rẽ lớn trong phong trào cách mạng, cần thống nhất để tăng cường sức mạnh lãnh đạo",
+      "Vì việc hợp nhất không có ý nghĩa quan trọng nào đối với cách mạng",
       "Vì ba tổ chức cộng sản đã tự nguyện giải tán trước đó",
-      "Vì thực dân Pháp yêu cầu các tổ chức phải hợp nhất",
-      "Vì việc hợp nhất không có ý nghĩa quan trọng nào đối với cách mạng"
+      "Vì sự tồn tại của ba tổ chức cộng sản riêng rẽ, hoạt động phân tán và công kích lẫn nhau có nguy cơ dẫn đến chia rẽ lớn trong phong trào cách mạng, cần thống nhất để tăng cường sức mạnh lãnh đạo",
+      "Vì thực dân Pháp yêu cầu các tổ chức phải hợp nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì sự tồn tại của ba tổ chức cộng sản riêng rẽ, hoạt động phân tán và công kích lẫn nhau có nguy cơ dẫn đến chia rẽ lớn trong phong trào cách mạng, cần thống nhất để tăng cường sức mạnh lãnh đạo",
     "hint": "Ba tổ chức cộng sản cùng hoạt động riêng rẽ, thậm chí tranh giành ảnh hưởng trong quần chúng.",
     "explanation": "Sự tồn tại cùng lúc ba tổ chức cộng sản (Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn) hoạt động riêng rẽ, thiếu thống nhất, thậm chí công kích, tranh giành ảnh hưởng lẫn nhau, có nguy cơ gây chia rẽ lớn trong phong trào công nhân và phong trào yêu nước; nhận thấy yêu cầu cấp thiết đó, Nguyễn Ái Quốc đã chủ động triệu tập hội nghị hợp nhất thành một đảng duy nhất - Đảng Cộng sản Việt Nam."
@@ -1497,12 +1497,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cương lĩnh chính trị đầu tiên của Đảng thể hiện sự sáng tạo trong việc vận dụng chủ nghĩa Mác - Lê-nin vào hoàn cảnh Việt Nam như thế nào?",
     "options": [
-      "Đặt nhiệm vụ chống đế quốc, giành độc lập dân tộc lên hàng đầu, kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp phù hợp với một nước thuộc địa như Việt Nam, thay vì chỉ tập trung đấu tranh giai cấp như một số nơi khác",
+      "Không hề đề cập đến vấn đề độc lập dân tộc trong cương lĩnh",
       "Sao chép hoàn toàn nguyên vẹn mô hình cách mạng của nước Nga mà không có điều chỉnh gì",
       "Chỉ tập trung duy nhất vào vấn đề đấu tranh giai cấp, bỏ qua vấn đề dân tộc",
-      "Không hề đề cập đến vấn đề độc lập dân tộc trong cương lĩnh"
+      "Đặt nhiệm vụ chống đế quốc, giành độc lập dân tộc lên hàng đầu, kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp phù hợp với một nước thuộc địa như Việt Nam, thay vì chỉ tập trung đấu tranh giai cấp như một số nơi khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đặt nhiệm vụ chống đế quốc, giành độc lập dân tộc lên hàng đầu, kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp phù hợp với một nước thuộc địa như Việt Nam, thay vì chỉ tập trung đấu tranh giai cấp như một số nơi khác",
     "hint": "So sánh với việc một số đảng cộng sản khác chỉ nhấn mạnh đấu tranh giai cấp.",
     "explanation": "Khác với việc áp dụng máy móc lí luận đấu tranh giai cấp thuần tuý, Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo đã sáng tạo khi đặt nhiệm vụ chống đế quốc, giải phóng dân tộc lên hàng đầu, kết hợp hài hoà vấn đề dân tộc với vấn đề giai cấp - phù hợp với đặc điểm của một nước thuộc địa nửa phong kiến như Việt Nam, nơi mâu thuẫn dân tộc (với đế quốc Pháp) là mâu thuẫn chủ yếu, gay gắt nhất."
@@ -1518,12 +1518,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việt Nam là quốc gia đông dân, đứng thứ mấy ở khu vực Đông Nam Á (theo số liệu gần đây)?",
     "options": [
-      "Thứ 3",
       "Thứ 1",
+      "Thứ 3",
       "Thứ 10",
       "Thứ 5"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thứ 3",
     "hint": "Sau In-đô-nê-xi-a và Phi-líp-pin.",
     "explanation": "Việt Nam là nước đông dân, đứng thứ 3 trong khu vực Đông Nam Á (sau In-đô-nê-xi-a và Phi-líp-pin) và thứ 15 trên thế giới."
@@ -1539,12 +1539,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Dân cư nước ta phân bố không đều, tập trung đông đúc chủ yếu ở đâu?",
     "options": [
-      "Đồng bằng và ven biển",
       "Miền núi và trung du",
       "Cao nguyên",
+      "Đồng bằng và ven biển",
       "Hải đảo xa bờ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đồng bằng và ven biển",
     "hint": "Đây là nơi có điều kiện tự nhiên thuận lợi cho sản xuất và sinh sống.",
     "explanation": "Do điều kiện tự nhiên thuận lợi, đất đai màu mỡ, giao thông phát triển, dân cư nước ta tập trung đông đúc ở vùng đồng bằng và ven biển, trong khi miền núi và cao nguyên dân cư thưa thớt."
@@ -1560,12 +1560,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cơ cấu dân số theo tuổi của Việt Nam hiện nay đang chuyển dịch theo xu hướng nào?",
     "options": [
-      "Từ dân số trẻ sang giai đoạn già hoá dân số",
       "Ngày càng trẻ hoá nhanh chóng",
       "Không có bất kì sự thay đổi nào",
-      "Tăng đột biến tỉ lệ trẻ sơ sinh"
+      "Tăng đột biến tỉ lệ trẻ sơ sinh",
+      "Từ dân số trẻ sang giai đoạn già hoá dân số"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Từ dân số trẻ sang giai đoạn già hoá dân số",
     "hint": "Tỉ lệ người cao tuổi đang tăng dần.",
     "explanation": "Việt Nam đang trong giai đoạn cơ cấu dân số vàng nhưng cũng bắt đầu chuyển sang xu hướng già hoá dân số, với tỉ lệ người từ 65 tuổi trở lên ngày càng tăng."
@@ -1581,12 +1581,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng nào ở nước ta có mật độ dân số cao nhất?",
     "options": [
-      "Đồng bằng sông Hồng",
       "Tây Nguyên",
+      "Vùng biển đảo",
       "Trung du và miền núi Bắc Bộ",
-      "Vùng biển đảo"
+      "Đồng bằng sông Hồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đồng bằng sông Hồng",
     "hint": "Đây là vùng có lịch sử khai thác lâu đời và đất đai màu mỡ.",
     "explanation": "Đồng bằng sông Hồng có mật độ dân số cao nhất cả nước do lịch sử khai thác định cư lâu đời, đất đai màu mỡ, thuận lợi cho sản xuất nông nghiệp và các hoạt động kinh tế khác."
@@ -1602,12 +1602,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao dân cư nước ta lại phân bố không đồng đều giữa đồng bằng và miền núi?",
     "options": [
-      "Vì đồng bằng có điều kiện tự nhiên thuận lợi, kinh tế phát triển, còn miền núi địa hình hiểm trở, giao thông khó khăn, kinh tế chậm phát triển hơn",
+      "Vì đồng bằng có diện tích lớn hơn nhiều lần miền núi",
       "Vì miền núi có khí hậu tốt hơn đồng bằng nên thu hút dân cư nhiều hơn",
-      "Vì Nhà nước cấm người dân sinh sống ở miền núi",
-      "Vì đồng bằng có diện tích lớn hơn nhiều lần miền núi"
+      "Vì đồng bằng có điều kiện tự nhiên thuận lợi, kinh tế phát triển, còn miền núi địa hình hiểm trở, giao thông khó khăn, kinh tế chậm phát triển hơn",
+      "Vì Nhà nước cấm người dân sinh sống ở miền núi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì đồng bằng có điều kiện tự nhiên thuận lợi, kinh tế phát triển, còn miền núi địa hình hiểm trở, giao thông khó khăn, kinh tế chậm phát triển hơn",
     "hint": "So sánh điều kiện tự nhiên, kinh tế - xã hội giữa hai khu vực địa hình.",
     "explanation": "Đồng bằng có địa hình bằng phẳng, đất phù sa màu mỡ, nguồn nước dồi dào, giao thông thuận lợi nên kinh tế - xã hội phát triển, thu hút dân cư đông đúc; trong khi miền núi địa hình hiểm trở, giao thông khó khăn, điều kiện sản xuất hạn chế nên dân cư thưa thớt hơn nhiều."
@@ -1623,12 +1623,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Tỉ lệ gia tăng dân số tự nhiên của Việt Nam trong những năm gần đây có xu hướng như thế nào?",
     "options": [
-      "Giảm dần nhờ thực hiện tốt chính sách dân số - kế hoạch hoá gia đình",
       "Tăng nhanh không kiểm soát được",
+      "Giảm dần nhờ thực hiện tốt chính sách dân số - kế hoạch hoá gia đình",
       "Không thay đổi trong suốt nhiều thập kỉ",
       "Tăng gấp đôi mỗi năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Giảm dần nhờ thực hiện tốt chính sách dân số - kế hoạch hoá gia đình",
     "hint": "Chính sách kế hoạch hoá gia đình đã được thực hiện từ lâu.",
     "explanation": "Nhờ thực hiện tốt chính sách dân số - kế hoạch hoá gia đình, tỉ lệ gia tăng dân số tự nhiên của Việt Nam đã giảm đáng kể so với trước đây, góp phần ổn định quy mô dân số và nâng cao chất lượng cuộc sống."
@@ -1644,12 +1644,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cơ cấu dân số vàng mang lại thuận lợi gì cho phát triển kinh tế - xã hội nước ta?",
     "options": [
-      "Nguồn lao động dồi dào, là lợi thế lớn để phát triển kinh tế nếu biết tận dụng tốt",
-      "Chỉ gây ra khó khăn cho phát triển kinh tế",
+      "Không có tác động gì đến kinh tế - xã hội",
       "Làm giảm nguồn lao động của đất nước",
-      "Không có tác động gì đến kinh tế - xã hội"
+      "Nguồn lao động dồi dào, là lợi thế lớn để phát triển kinh tế nếu biết tận dụng tốt",
+      "Chỉ gây ra khó khăn cho phát triển kinh tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nguồn lao động dồi dào, là lợi thế lớn để phát triển kinh tế nếu biết tận dụng tốt",
     "hint": "Cơ cấu dân số vàng là khi tỉ lệ người trong độ tuổi lao động chiếm ưu thế.",
     "explanation": "Cơ cấu dân số vàng nghĩa là tỉ lệ người trong độ tuổi lao động (15-64 tuổi) chiếm tỉ trọng lớn, mang lại nguồn lao động dồi dào - đây là lợi thế to lớn để phát triển kinh tế nếu có chính sách đào tạo, sử dụng lao động hợp lí."
@@ -1665,12 +1665,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phân bố lại dân cư và lao động giữa các vùng lại có ý nghĩa quan trọng đối với phát triển kinh tế - xã hội nước ta?",
     "options": [
-      "Vì giúp khai thác hợp lí hơn tài nguyên, giảm sức ép dân số ở đồng bằng, tăng cường nguồn lực phát triển cho miền núi",
       "Vì việc này không có tác động gì đến phát triển kinh tế",
+      "Vì miền núi hoàn toàn không cần thêm nguồn lao động nào",
       "Vì dân cư đã được phân bố đồng đều hoàn hảo giữa các vùng",
-      "Vì miền núi hoàn toàn không cần thêm nguồn lao động nào"
+      "Vì giúp khai thác hợp lí hơn tài nguyên, giảm sức ép dân số ở đồng bằng, tăng cường nguồn lực phát triển cho miền núi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì giúp khai thác hợp lí hơn tài nguyên, giảm sức ép dân số ở đồng bằng, tăng cường nguồn lực phát triển cho miền núi",
     "hint": "Xem xét sự chênh lệch tài nguyên và mật độ dân số giữa các vùng.",
     "explanation": "Việc phân bố lại dân cư, lao động (như các chương trình di dân, xây dựng vùng kinh tế mới) giúp giảm sức ép dân số, việc làm ở vùng đồng bằng đông đúc, đồng thời bổ sung nguồn lao động, khai thác hiệu quả hơn tài nguyên thiên nhiên phong phú ở miền núi, trung du - nơi mật độ dân số còn thấp."
@@ -1686,12 +1686,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việc dân cư tập trung quá đông ở các đô thị lớn như Hà Nội, Thành phố Hồ Chí Minh có thể gây ra những vấn đề gì cần giải quyết?",
     "options": [
-      "Sức ép lên hạ tầng giao thông, nhà ở, y tế, giáo dục, môi trường, gia tăng tình trạng ùn tắc giao thông và ô nhiễm",
-      "Không gây ra bất kì vấn đề gì đáng lo ngại",
       "Giúp giải quyết hoàn toàn vấn đề việc làm cho người dân",
+      "Không gây ra bất kì vấn đề gì đáng lo ngại",
+      "Sức ép lên hạ tầng giao thông, nhà ở, y tế, giáo dục, môi trường, gia tăng tình trạng ùn tắc giao thông và ô nhiễm",
       "Làm giảm hoàn toàn các tệ nạn xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Sức ép lên hạ tầng giao thông, nhà ở, y tế, giáo dục, môi trường, gia tăng tình trạng ùn tắc giao thông và ô nhiễm",
     "hint": "Liên hệ thực tế về áp lực đô thị hoá tại các thành phố lớn của Việt Nam.",
     "explanation": "Dân cư tập trung quá đông tại các đô thị lớn gây sức ép nghiêm trọng lên hệ thống hạ tầng (giao thông, nhà ở, cấp thoát nước), các dịch vụ công (y tế, giáo dục) và môi trường sống, dẫn đến tình trạng ùn tắc giao thông, ô nhiễm, quá tải trường học, bệnh viện - đòi hỏi phải có quy hoạch đô thị hợp lí và chính sách phân bố dân cư phù hợp."
@@ -1707,12 +1707,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất giải pháp chủ yếu nào để giải quyết tình trạng phân bố dân cư không đồng đều ở nước ta hiện nay?",
     "options": [
-      "Đẩy mạnh phát triển kinh tế, xây dựng cơ sở hạ tầng ở miền núi và nông thôn để thu hút, giữ chân lao động, đồng thời quy hoạch hợp lí các đô thị lớn",
-      "Cấm người dân di chuyển giữa các vùng miền",
+      "Không cần thực hiện bất kì giải pháp nào vì tình trạng này sẽ tự điều chỉnh",
       "Chỉ tập trung phát triển các thành phố lớn, bỏ qua khu vực nông thôn, miền núi",
-      "Không cần thực hiện bất kì giải pháp nào vì tình trạng này sẽ tự điều chỉnh"
+      "Đẩy mạnh phát triển kinh tế, xây dựng cơ sở hạ tầng ở miền núi và nông thôn để thu hút, giữ chân lao động, đồng thời quy hoạch hợp lí các đô thị lớn",
+      "Cấm người dân di chuyển giữa các vùng miền"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đẩy mạnh phát triển kinh tế, xây dựng cơ sở hạ tầng ở miền núi và nông thôn để thu hút, giữ chân lao động, đồng thời quy hoạch hợp lí các đô thị lớn",
     "hint": "Giải pháp cần hướng đến cả việc phát triển vùng khó khăn và quy hoạch vùng đông dân.",
     "explanation": "Để giải quyết tình trạng phân bố dân cư không đồng đều, cần đẩy mạnh phát triển kinh tế - xã hội, xây dựng cơ sở hạ tầng (giao thông, y tế, giáo dục) ở miền núi, trung du và nông thôn nhằm thu hút, giữ chân lao động tại chỗ; đồng thời quy hoạch hợp lí các đô thị lớn, giãn dân ra các đô thị vệ tinh để giảm sức ép dân số."
@@ -1728,12 +1728,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguồn lao động nước ta được đánh giá là dồi dào, chủ yếu do đâu?",
     "options": [
-      "Quy mô dân số đông và cơ cấu dân số trẻ",
       "Diện tích lãnh thổ rộng lớn",
       "Khí hậu nhiệt đới ẩm gió mùa",
-      "Tài nguyên khoáng sản phong phú"
+      "Tài nguyên khoáng sản phong phú",
+      "Quy mô dân số đông và cơ cấu dân số trẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Quy mô dân số đông và cơ cấu dân số trẻ",
     "hint": "Nguồn lao động liên quan trực tiếp đến quy mô và cơ cấu dân số.",
     "explanation": "Nhờ quy mô dân số đông và cơ cấu dân số trẻ (tỉ lệ người trong độ tuổi lao động cao), nguồn lao động nước ta rất dồi dào, tăng nhanh hằng năm."
@@ -1749,12 +1749,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cơ cấu lao động theo ngành kinh tế của nước ta đang chuyển dịch theo hướng nào?",
     "options": [
-      "Giảm tỉ trọng lao động nông - lâm - ngư nghiệp, tăng tỉ trọng lao động công nghiệp - xây dựng và dịch vụ",
       "Giữ nguyên không thay đổi qua các năm",
-      "Tăng hoàn toàn lao động trong nông nghiệp",
-      "Giảm toàn bộ lao động trong lĩnh vực dịch vụ"
+      "Giảm tỉ trọng lao động nông - lâm - ngư nghiệp, tăng tỉ trọng lao động công nghiệp - xây dựng và dịch vụ",
+      "Giảm toàn bộ lao động trong lĩnh vực dịch vụ",
+      "Tăng hoàn toàn lao động trong nông nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Giảm tỉ trọng lao động nông - lâm - ngư nghiệp, tăng tỉ trọng lao động công nghiệp - xây dựng và dịch vụ",
     "hint": "Đây là xu hướng chung của quá trình công nghiệp hoá, hiện đại hoá.",
     "explanation": "Cùng với quá trình công nghiệp hoá, hiện đại hoá, cơ cấu lao động nước ta chuyển dịch theo hướng giảm tỉ trọng lao động khu vực nông - lâm - ngư nghiệp, tăng tỉ trọng lao động khu vực công nghiệp - xây dựng và dịch vụ."
@@ -1771,9 +1771,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vấn đề việc làm hiện nay ở nước ta đặt ra gay gắt hơn ở khu vực nào?",
     "options": [
       "Thành thị",
-      "Nông thôn",
       "Miền núi",
-      "Hải đảo"
+      "Hải đảo",
+      "Nông thôn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Thành thị",
@@ -1791,12 +1791,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chất lượng cuộc sống của người dân được đánh giá qua các chỉ tiêu nào?",
     "options": [
-      "Thu nhập, giáo dục, y tế, nhà ở và môi trường sống",
-      "Chỉ duy nhất qua thu nhập bình quân đầu người",
       "Chỉ duy nhất qua diện tích lãnh thổ quốc gia",
-      "Chỉ duy nhất qua số lượng dân số"
+      "Chỉ duy nhất qua số lượng dân số",
+      "Thu nhập, giáo dục, y tế, nhà ở và môi trường sống",
+      "Chỉ duy nhất qua thu nhập bình quân đầu người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Thu nhập, giáo dục, y tế, nhà ở và môi trường sống",
     "hint": "Chất lượng cuộc sống là một khái niệm tổng hợp nhiều mặt.",
     "explanation": "Chất lượng cuộc sống được đánh giá tổng hợp qua nhiều chỉ tiêu như thu nhập bình quân đầu người, trình độ giáo dục, chăm sóc y tế, điều kiện nhà ở và môi trường sống."
@@ -1814,8 +1814,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Là thế mạnh vì cung cấp nhân lực cho phát triển kinh tế, nhưng cũng là thách thức vì tạo sức ép lớn về giải quyết việc làm",
       "Chỉ là thế mạnh, hoàn toàn không có bất kì thách thức nào",
-      "Chỉ là thách thức, hoàn toàn không mang lại lợi ích gì",
-      "Không liên quan gì đến vấn đề phát triển kinh tế của đất nước"
+      "Không liên quan gì đến vấn đề phát triển kinh tế của đất nước",
+      "Chỉ là thách thức, hoàn toàn không mang lại lợi ích gì"
     ],
     "correctIndex": 0,
     "correctAnswer": "Là thế mạnh vì cung cấp nhân lực cho phát triển kinh tế, nhưng cũng là thách thức vì tạo sức ép lớn về giải quyết việc làm",
@@ -1833,12 +1833,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chất lượng nguồn lao động nước ta hiện nay còn hạn chế chủ yếu ở điểm nào?",
     "options": [
-      "Tỉ lệ lao động đã qua đào tạo còn thấp so với yêu cầu phát triển",
-      "Số lượng lao động quá ít so với nhu cầu của nền kinh tế",
       "Lao động nước ta hoàn toàn không có bất kì kĩ năng nào",
+      "Số lượng lao động quá ít so với nhu cầu của nền kinh tế",
+      "Tỉ lệ lao động đã qua đào tạo còn thấp so với yêu cầu phát triển",
       "Chất lượng lao động đã đạt mức cao nhất thế giới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tỉ lệ lao động đã qua đào tạo còn thấp so với yêu cầu phát triển",
     "hint": "Đây là hạn chế phổ biến được đề cập khi phân tích nguồn lao động Việt Nam.",
     "explanation": "Mặc dù dồi dào về số lượng, chất lượng nguồn lao động nước ta còn hạn chế do tỉ lệ lao động đã qua đào tạo (có bằng cấp, chứng chỉ nghề) còn thấp so với yêu cầu phát triển kinh tế trong giai đoạn hội nhập và công nghiệp hoá, hiện đại hoá."
@@ -1854,12 +1854,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Giải pháp nào giúp giải quyết việc làm và nâng cao chất lượng cuộc sống cho người lao động ở nông thôn hiện nay?",
     "options": [
+      "Giảm đầu tư cho giáo dục và y tế ở nông thôn",
       "Đa dạng hoá các hoạt động sản xuất, phát triển các ngành nghề thủ công, dịch vụ ở nông thôn",
-      "Cấm người dân nông thôn di cư ra thành phố tìm việc làm",
       "Chỉ tập trung phát triển duy nhất ngành trồng lúa nước",
-      "Giảm đầu tư cho giáo dục và y tế ở nông thôn"
+      "Cấm người dân nông thôn di cư ra thành phố tìm việc làm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đa dạng hoá các hoạt động sản xuất, phát triển các ngành nghề thủ công, dịch vụ ở nông thôn",
     "hint": "Đa dạng hoá kinh tế nông thôn giúp tạo thêm nhiều việc làm.",
     "explanation": "Đa dạng hoá các hoạt động sản xuất ở nông thôn (phát triển ngành nghề thủ công, chăn nuôi, dịch vụ, tiểu thủ công nghiệp) bên cạnh trồng trọt giúp tạo thêm nhiều việc làm, tăng thu nhập, từ đó nâng cao chất lượng cuộc sống cho người lao động nông thôn."
@@ -1875,12 +1875,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc nâng cao chất lượng nguồn lao động được coi là nhiệm vụ cấp thiết đối với nước ta hiện nay?",
     "options": [
-      "Vì đây là điều kiện để nâng cao năng suất lao động, tăng khả năng cạnh tranh của nền kinh tế trong bối cảnh hội nhập quốc tế",
-      "Vì nguồn lao động nước ta hiện đã đạt chất lượng cao nhất thế giới",
       "Vì việc này không ảnh hưởng gì đến phát triển kinh tế đất nước",
-      "Vì nước ta không cần tham gia vào quá trình hội nhập kinh tế quốc tế"
+      "Vì nước ta không cần tham gia vào quá trình hội nhập kinh tế quốc tế",
+      "Vì đây là điều kiện để nâng cao năng suất lao động, tăng khả năng cạnh tranh của nền kinh tế trong bối cảnh hội nhập quốc tế",
+      "Vì nguồn lao động nước ta hiện đã đạt chất lượng cao nhất thế giới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì đây là điều kiện để nâng cao năng suất lao động, tăng khả năng cạnh tranh của nền kinh tế trong bối cảnh hội nhập quốc tế",
     "hint": "Liên hệ giữa chất lượng lao động với năng suất và sức cạnh tranh của nền kinh tế.",
     "explanation": "Trong bối cảnh hội nhập quốc tế và cuộc cách mạng công nghiệp mới, chất lượng nguồn lao động (trình độ chuyên môn, kĩ năng, ngoại ngữ, tác phong công nghiệp) quyết định năng suất lao động và khả năng cạnh tranh của nền kinh tế, nên việc nâng cao chất lượng nguồn lao động là nhiệm vụ cấp thiết."
@@ -1896,12 +1896,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích mối quan hệ giữa chuyển dịch cơ cấu lao động theo ngành với quá trình công nghiệp hoá, hiện đại hoá đất nước.",
     "options": [
-      "Chuyển dịch cơ cấu lao động (giảm nông - lâm - ngư nghiệp, tăng công nghiệp - dịch vụ) vừa là kết quả vừa là điều kiện thúc đẩy công nghiệp hoá, hiện đại hoá, vì lao động dịch chuyển sang các ngành có năng suất và giá trị gia tăng cao hơn",
-      "Chuyển dịch cơ cấu lao động hoàn toàn không liên quan đến công nghiệp hoá, hiện đại hoá",
       "Công nghiệp hoá chỉ làm tăng lao động trong nông nghiệp",
-      "Hiện đại hoá đất nước không cần đến sự thay đổi cơ cấu lao động"
+      "Chuyển dịch cơ cấu lao động hoàn toàn không liên quan đến công nghiệp hoá, hiện đại hoá",
+      "Hiện đại hoá đất nước không cần đến sự thay đổi cơ cấu lao động",
+      "Chuyển dịch cơ cấu lao động (giảm nông - lâm - ngư nghiệp, tăng công nghiệp - dịch vụ) vừa là kết quả vừa là điều kiện thúc đẩy công nghiệp hoá, hiện đại hoá, vì lao động dịch chuyển sang các ngành có năng suất và giá trị gia tăng cao hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chuyển dịch cơ cấu lao động (giảm nông - lâm - ngư nghiệp, tăng công nghiệp - dịch vụ) vừa là kết quả vừa là điều kiện thúc đẩy công nghiệp hoá, hiện đại hoá, vì lao động dịch chuyển sang các ngành có năng suất và giá trị gia tăng cao hơn",
     "hint": "Xem xét mối quan hệ hai chiều giữa cơ cấu kinh tế và cơ cấu lao động.",
     "explanation": "Quá trình công nghiệp hoá, hiện đại hoá làm cơ cấu kinh tế chuyển dịch theo hướng tăng tỉ trọng công nghiệp - dịch vụ, kéo theo lao động cũng dịch chuyển từ khu vực nông - lâm - ngư nghiệp (năng suất thấp) sang khu vực công nghiệp - dịch vụ (năng suất, giá trị gia tăng cao hơn); ngược lại, việc có nguồn lao động chất lượng phù hợp cũng là điều kiện để thúc đẩy công nghiệp hoá, hiện đại hoá diễn ra nhanh và hiệu quả hơn."
@@ -1917,12 +1917,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao nói nâng cao chất lượng cuộc sống người dân vừa là mục tiêu vừa là động lực của phát triển kinh tế - xã hội?",
     "options": [
-      "Vì phát triển kinh tế nhằm mục đích cuối cùng là nâng cao đời sống nhân dân (mục tiêu), đồng thời khi đời sống được cải thiện, sức khoẻ và trình độ dân trí tăng lên sẽ tạo ra nguồn nhân lực tốt hơn, thúc đẩy kinh tế tiếp tục phát triển (động lực)",
-      "Vì chất lượng cuộc sống không có mối liên hệ nào với phát triển kinh tế",
       "Vì phát triển kinh tế chỉ nhằm mục đích tăng trưởng GDP mà không quan tâm đến đời sống người dân",
-      "Vì nâng cao chất lượng cuộc sống sẽ luôn kìm hãm sự phát triển kinh tế"
+      "Vì phát triển kinh tế nhằm mục đích cuối cùng là nâng cao đời sống nhân dân (mục tiêu), đồng thời khi đời sống được cải thiện, sức khoẻ và trình độ dân trí tăng lên sẽ tạo ra nguồn nhân lực tốt hơn, thúc đẩy kinh tế tiếp tục phát triển (động lực)",
+      "Vì nâng cao chất lượng cuộc sống sẽ luôn kìm hãm sự phát triển kinh tế",
+      "Vì chất lượng cuộc sống không có mối liên hệ nào với phát triển kinh tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì phát triển kinh tế nhằm mục đích cuối cùng là nâng cao đời sống nhân dân (mục tiêu), đồng thời khi đời sống được cải thiện, sức khoẻ và trình độ dân trí tăng lên sẽ tạo ra nguồn nhân lực tốt hơn, thúc đẩy kinh tế tiếp tục phát triển (động lực)",
     "hint": "Xem xét mối quan hệ hai chiều giữa phát triển kinh tế và chất lượng cuộc sống, nguồn nhân lực.",
     "explanation": "Nâng cao chất lượng cuộc sống (thu nhập, giáo dục, y tế) là mục tiêu cuối cùng mà mọi hoạt động phát triển kinh tế - xã hội hướng tới; đồng thời, khi đời sống người dân được cải thiện, sức khoẻ, trình độ dân trí và tay nghề của lực lượng lao động cũng được nâng cao, tạo ra nguồn nhân lực chất lượng tốt hơn, từ đó trở thành động lực thúc đẩy nền kinh tế tiếp tục tăng trưởng và phát triển bền vững."
@@ -1938,12 +1938,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cách mạng tháng Mười Nga diễn ra vào năm nào?",
     "options": [
+      "1945",
       "1917",
-      "1929",
       "1939",
-      "1945"
+      "1929"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1917",
     "hint": "Đã học ở tuần 1.",
     "explanation": "Cách mạng tháng Mười Nga diễn ra và giành thắng lợi năm 1917 do V.I. Lê-nin lãnh đạo."
@@ -1960,8 +1960,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Chiến tranh thế giới thứ hai kéo dài trong khoảng thời gian nào?",
     "options": [
       "1939-1945",
-      "1929-1933",
       "1918-1921",
+      "1929-1933",
       "1945-1954"
     ],
     "correctIndex": 0,
@@ -1980,12 +1980,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên vào năm nào?",
     "options": [
-      "1925",
-      "1920",
       "1930",
-      "1911"
+      "1925",
+      "1911",
+      "1920"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1925",
     "hint": "Đã học ở tuần 6.",
     "explanation": "Năm 1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu (Trung Quốc)."
@@ -2001,12 +2001,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đảng Cộng sản Việt Nam được thành lập vào thời gian nào?",
     "options": [
-      "Đầu năm 1930",
-      "Cuối năm 1929",
+      "Đầu năm 1945",
       "Giữa năm 1925",
-      "Đầu năm 1945"
+      "Đầu năm 1930",
+      "Cuối năm 1929"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đầu năm 1930",
     "hint": "Đã học ở tuần 6.",
     "explanation": "Đầu năm 1930 (6/1-7/2/1930), Đảng Cộng sản Việt Nam được thành lập trên cơ sở hợp nhất ba tổ chức cộng sản."
@@ -2022,12 +2022,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đâu là điểm chung giữa khủng hoảng kinh tế 1929-1933 và Chiến tranh thế giới thứ hai?",
     "options": [
-      "Khủng hoảng kinh tế là một trong những nguyên nhân sâu xa dẫn tới nguy cơ và sự bùng nổ của Chiến tranh thế giới thứ hai",
-      "Hai sự kiện này không có mối liên hệ nào với nhau",
       "Chiến tranh thế giới thứ hai nổ ra trước khủng hoảng kinh tế",
-      "Khủng hoảng kinh tế chỉ xảy ra sau khi chiến tranh kết thúc"
+      "Khủng hoảng kinh tế chỉ xảy ra sau khi chiến tranh kết thúc",
+      "Khủng hoảng kinh tế là một trong những nguyên nhân sâu xa dẫn tới nguy cơ và sự bùng nổ của Chiến tranh thế giới thứ hai",
+      "Hai sự kiện này không có mối liên hệ nào với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khủng hoảng kinh tế là một trong những nguyên nhân sâu xa dẫn tới nguy cơ và sự bùng nổ của Chiến tranh thế giới thứ hai",
     "hint": "Xem lại nguyên nhân các nước phát xít hoá để đối phó khủng hoảng.",
     "explanation": "Khủng hoảng kinh tế 1929-1933 khiến một số nước (Đức, Ý, Nhật) chọn con đường phát xít hoá, phát động chiến tranh xâm lược để chia lại thị trường, thuộc địa - đây là một trong những nguyên nhân sâu xa dẫn đến sự bùng nổ của Chiến tranh thế giới thứ hai."
@@ -2043,12 +2043,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nội dung Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam có điểm gì nổi bật?",
     "options": [
-      "Kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu",
+      "Không đề cập gì đến vấn đề ruộng đất cho nông dân",
       "Chỉ tập trung vào vấn đề đấu tranh giai cấp mà bỏ qua vấn đề dân tộc",
-      "Chủ trương duy trì chế độ thuộc địa lâu dài",
-      "Không đề cập gì đến vấn đề ruộng đất cho nông dân"
+      "Kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu",
+      "Chủ trương duy trì chế độ thuộc địa lâu dài"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu",
     "hint": "Đã học ở tuần 6.",
     "explanation": "Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo đã kết hợp đúng đắn vấn đề dân tộc với vấn đề giai cấp, đặt nhiệm vụ chống đế quốc, giải phóng dân tộc lên hàng đầu, phù hợp với hoàn cảnh một nước thuộc địa như Việt Nam."
@@ -2064,12 +2064,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao dân cư nước ta phân bố tập trung đông đúc ở đồng bằng và ven biển?",
     "options": [
-      "Vì nơi đây có điều kiện tự nhiên thuận lợi, đất đai màu mỡ và kinh tế phát triển hơn miền núi",
+      "Vì đồng bằng có diện tích lớn hơn miền núi rất nhiều lần",
       "Vì Nhà nước quy định bắt buộc người dân phải sinh sống ở đồng bằng",
-      "Vì miền núi hoàn toàn không có người sinh sống",
-      "Vì đồng bằng có diện tích lớn hơn miền núi rất nhiều lần"
+      "Vì nơi đây có điều kiện tự nhiên thuận lợi, đất đai màu mỡ và kinh tế phát triển hơn miền núi",
+      "Vì miền núi hoàn toàn không có người sinh sống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nơi đây có điều kiện tự nhiên thuận lợi, đất đai màu mỡ và kinh tế phát triển hơn miền núi",
     "hint": "Đã học ở tuần 7.",
     "explanation": "Đồng bằng và ven biển có điều kiện tự nhiên thuận lợi (đất phù sa màu mỡ, nguồn nước dồi dào, giao thông phát triển) nên kinh tế phát triển mạnh, thu hút dân cư tập trung đông đúc hơn nhiều so với miền núi."
@@ -2085,12 +2085,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguồn lao động nước ta hiện nay có đặc điểm nổi bật nào cần khắc phục?",
     "options": [
+      "Không có bất kì hạn chế nào cần khắc phục",
       "Dồi dào về số lượng nhưng tỉ lệ lao động qua đào tạo còn thấp",
-      "Chất lượng lao động đã đạt mức cao nhất trong khu vực",
       "Số lượng lao động quá ít so với yêu cầu phát triển kinh tế",
-      "Không có bất kì hạn chế nào cần khắc phục"
+      "Chất lượng lao động đã đạt mức cao nhất trong khu vực"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Dồi dào về số lượng nhưng tỉ lệ lao động qua đào tạo còn thấp",
     "hint": "Đã học ở tuần 8.",
     "explanation": "Nguồn lao động nước ta dồi dào về số lượng nhưng tỉ lệ lao động đã qua đào tạo còn thấp so với yêu cầu phát triển kinh tế trong giai đoạn công nghiệp hoá, hiện đại hoá và hội nhập quốc tế."
@@ -2107,8 +2107,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "So sánh vai trò lãnh đạo cách mạng Việt Nam trước và sau khi Đảng Cộng sản Việt Nam ra đời (1930).",
     "options": [
       "Trước 1930, cách mạng thiếu đường lối đúng đắn và một chính đảng vững mạnh nên các phong trào đều thất bại; sau 1930, có Đảng Cộng sản lãnh đạo với đường lối đúng đắn, cách mạng Việt Nam có bước phát triển mới",
-      "Trước và sau 1930 không có gì khác biệt về vai trò lãnh đạo cách mạng",
       "Trước 1930, cách mạng đã giành được độc lập hoàn toàn",
+      "Trước và sau 1930 không có gì khác biệt về vai trò lãnh đạo cách mạng",
       "Sau 1930, phong trào cách mạng Việt Nam hoàn toàn chấm dứt"
     ],
     "correctIndex": 0,
@@ -2127,12 +2127,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việc phân bố dân cư không đồng đều và chất lượng nguồn lao động còn hạn chế đặt ra yêu cầu gì đối với chính sách phát triển kinh tế - xã hội của nước ta?",
     "options": [
-      "Cần có chính sách phân bố lại dân cư, lao động hợp lí giữa các vùng đồng thời đẩy mạnh đào tạo nghề, nâng cao chất lượng nguồn nhân lực để phát huy tối đa lợi thế và hạn chế các thách thức",
-      "Không cần thực hiện bất kì chính sách điều chỉnh nào",
+      "Cấm hoàn toàn việc di chuyển lao động giữa các vùng miền",
       "Chỉ cần tập trung phát triển các thành phố lớn, bỏ qua các vùng khác",
-      "Cấm hoàn toàn việc di chuyển lao động giữa các vùng miền"
+      "Cần có chính sách phân bố lại dân cư, lao động hợp lí giữa các vùng đồng thời đẩy mạnh đào tạo nghề, nâng cao chất lượng nguồn nhân lực để phát huy tối đa lợi thế và hạn chế các thách thức",
+      "Không cần thực hiện bất kì chính sách điều chỉnh nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cần có chính sách phân bố lại dân cư, lao động hợp lí giữa các vùng đồng thời đẩy mạnh đào tạo nghề, nâng cao chất lượng nguồn nhân lực để phát huy tối đa lợi thế và hạn chế các thách thức",
     "hint": "Tổng hợp kiến thức các tuần 7 và 8.",
     "explanation": "Từ thực trạng phân bố dân cư không đồng đều và chất lượng lao động còn hạn chế, cần có chính sách phân bố lại dân cư, lao động hợp lí giữa các vùng (phát triển kinh tế miền núi, nông thôn để giữ chân lao động) đồng thời đẩy mạnh đào tạo nghề, nâng cao chất lượng nguồn nhân lực nhằm phát huy lợi thế dân số và đáp ứng yêu cầu phát triển kinh tế - xã hội bền vững."
@@ -2148,12 +2148,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đỉnh cao của phong trào cách mạng 1930-1931 ở Việt Nam là sự kiện nào?",
     "options": [
-      "Xô viết Nghệ - Tĩnh",
-      "Khởi nghĩa Yên Bái",
       "Cách mạng tháng Tám",
-      "Khởi nghĩa Bắc Sơn"
+      "Khởi nghĩa Yên Bái",
+      "Khởi nghĩa Bắc Sơn",
+      "Xô viết Nghệ - Tĩnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Xô viết Nghệ - Tĩnh",
     "hint": "Diễn ra tại hai tỉnh Nghệ An và Hà Tĩnh.",
     "explanation": "Xô viết Nghệ - Tĩnh (1930-1931) là đỉnh cao của phong trào cách mạng 1930-1931, khi chính quyền Xô viết được thành lập ở một số xã thuộc hai tỉnh Nghệ An, Hà Tĩnh."
@@ -2170,9 +2170,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Xô viết Nghệ - Tĩnh được coi là hình thức chính quyền kiểu mới vì lí do gì?",
     "options": [
       "Là chính quyền của công nông, thực hiện nhiều chính sách tiến bộ cho nhân dân",
+      "Là chính quyền tồn tại vĩnh viễn cho đến ngày nay",
       "Là chính quyền do thực dân Pháp dựng lên",
-      "Là chính quyền của giai cấp địa chủ phong kiến",
-      "Là chính quyền tồn tại vĩnh viễn cho đến ngày nay"
+      "Là chính quyền của giai cấp địa chủ phong kiến"
     ],
     "correctIndex": 0,
     "correctAnswer": "Là chính quyền của công nông, thực hiện nhiều chính sách tiến bộ cho nhân dân",
@@ -2190,12 +2190,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đảng Cộng sản Việt Nam ra đời có vai trò như thế nào đối với phong trào 1930-1931?",
     "options": [
-      "Trực tiếp lãnh đạo phong trào cách mạng của công nhân và nông dân",
-      "Không có vai trò gì đối với phong trào này",
       "Kìm hãm sự phát triển của phong trào cách mạng",
-      "Chỉ tham gia với vai trò quan sát"
+      "Trực tiếp lãnh đạo phong trào cách mạng của công nhân và nông dân",
+      "Chỉ tham gia với vai trò quan sát",
+      "Không có vai trò gì đối với phong trào này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trực tiếp lãnh đạo phong trào cách mạng của công nhân và nông dân",
     "hint": "Đảng vừa mới ra đời đầu năm 1930.",
     "explanation": "Ngay sau khi ra đời (đầu 1930), Đảng Cộng sản Việt Nam đã trực tiếp lãnh đạo phong trào đấu tranh của công nhân và nông dân trong cả nước, đỉnh cao là phong trào 1930-1931."
@@ -2211,12 +2211,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phong trào cách mạng 1930-1931 bị thực dân Pháp đàn áp và tạm thời lắng xuống vào năm nào?",
     "options": [
-      "1931",
       "1930",
+      "1931",
       "1936",
       "1939"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1931",
     "hint": "Cuộc khủng bố trắng của Pháp diễn ra sau cao trào.",
     "explanation": "Từ giữa năm 1931, thực dân Pháp thực hiện chính sách khủng bố trắng tàn bạo, phong trào cách mạng 1930-1931 tạm thời lắng xuống."
@@ -2232,12 +2232,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao phong trào cách mạng 1930-1931 lại bùng nổ mạnh mẽ ngay sau khi Đảng Cộng sản Việt Nam ra đời?",
     "options": [
-      "Vì tác động của khủng hoảng kinh tế thế giới 1929-1933 làm đời sống nhân dân cực khổ, cùng với sự lãnh đạo trực tiếp của Đảng mới thành lập",
-      "Vì thực dân Pháp đã tự nguyện trao trả độc lập cho Việt Nam",
       "Vì đời sống nhân dân đã được cải thiện hoàn toàn",
-      "Vì không có bất kì mâu thuẫn xã hội nào tồn tại"
+      "Vì không có bất kì mâu thuẫn xã hội nào tồn tại",
+      "Vì tác động của khủng hoảng kinh tế thế giới 1929-1933 làm đời sống nhân dân cực khổ, cùng với sự lãnh đạo trực tiếp của Đảng mới thành lập",
+      "Vì thực dân Pháp đã tự nguyện trao trả độc lập cho Việt Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì tác động của khủng hoảng kinh tế thế giới 1929-1933 làm đời sống nhân dân cực khổ, cùng với sự lãnh đạo trực tiếp của Đảng mới thành lập",
     "hint": "Xem xét cả nguyên nhân khách quan (khủng hoảng kinh tế) và chủ quan (có Đảng lãnh đạo).",
     "explanation": "Ảnh hưởng của khủng hoảng kinh tế thế giới 1929-1933 khiến đời sống các tầng lớp nhân dân, đặc biệt công nhân và nông dân, vô cùng cực khổ; cùng với sự lãnh đạo trực tiếp, kịp thời của Đảng Cộng sản Việt Nam vừa mới thành lập, mâu thuẫn xã hội bùng lên thành phong trào đấu tranh mạnh mẽ 1930-1931."
@@ -2253,12 +2253,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ý nghĩa lịch sử quan trọng nhất của phong trào cách mạng 1930-1931 và Xô viết Nghệ - Tĩnh là gì?",
     "options": [
-      "Khẳng định đường lối lãnh đạo đúng đắn của Đảng, là cuộc tập dượt đầu tiên cho Cách mạng tháng Tám sau này",
-      "Đã giành được độc lập hoàn toàn cho dân tộc ngay lúc đó",
       "Chấm dứt hoàn toàn sự thống trị của thực dân Pháp tại Việt Nam",
-      "Không để lại bất kì ý nghĩa lịch sử nào"
+      "Không để lại bất kì ý nghĩa lịch sử nào",
+      "Khẳng định đường lối lãnh đạo đúng đắn của Đảng, là cuộc tập dượt đầu tiên cho Cách mạng tháng Tám sau này",
+      "Đã giành được độc lập hoàn toàn cho dân tộc ngay lúc đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khẳng định đường lối lãnh đạo đúng đắn của Đảng, là cuộc tập dượt đầu tiên cho Cách mạng tháng Tám sau này",
     "hint": "Đây là bước tập dượt cho tổng khởi nghĩa sau này.",
     "explanation": "Mặc dù bị đàn áp và tạm thời thất bại, phong trào 1930-1931 và Xô viết Nghệ - Tĩnh đã khẳng định đường lối lãnh đạo đúng đắn của Đảng, khối liên minh công nông vững chắc, được coi là cuộc tập dượt đầu tiên chuẩn bị cho thắng lợi của Cách mạng tháng Tám năm 1945."
@@ -2274,12 +2274,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao thực dân Pháp lại thẳng tay đàn áp phong trào Xô viết Nghệ - Tĩnh một cách tàn bạo?",
     "options": [
-      "Vì phong trào đe doạ trực tiếp đến quyền thống trị của thực dân Pháp và tay sai ở Đông Dương",
       "Vì phong trào không có bất kì ảnh hưởng gì đến chính quyền thực dân",
-      "Vì thực dân Pháp muốn giúp đỡ phong trào phát triển",
-      "Vì phong trào chỉ diễn ra trong phạm vi rất nhỏ, không đáng lo ngại"
+      "Vì phong trào chỉ diễn ra trong phạm vi rất nhỏ, không đáng lo ngại",
+      "Vì phong trào đe doạ trực tiếp đến quyền thống trị của thực dân Pháp và tay sai ở Đông Dương",
+      "Vì thực dân Pháp muốn giúp đỡ phong trào phát triển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì phong trào đe doạ trực tiếp đến quyền thống trị của thực dân Pháp và tay sai ở Đông Dương",
     "hint": "Xô viết Nghệ - Tĩnh là hình thức chính quyền cách mạng đầu tiên do nhân dân thành lập.",
     "explanation": "Sự ra đời của chính quyền Xô viết (dù ở phạm vi một số xã) là biểu hiện rõ ràng của một chính quyền cách mạng kiểu mới do công nông làm chủ, đe doạ trực tiếp đến nền thống trị của thực dân Pháp và tay sai, nên chúng thẳng tay đàn áp bằng chính sách khủng bố trắng tàn bạo."
@@ -2295,12 +2295,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Trong thời kì thoái trào (1931-1935), Đảng Cộng sản Việt Nam đã có hoạt động gì để khôi phục lực lượng cách mạng?",
     "options": [
-      "Kiên trì xây dựng lại tổ chức đảng và phong trào quần chúng, đấu tranh đòi tự do dân chủ",
+      "Chuyển hướng hoàn toàn sang đấu tranh bằng vũ trang quy mô lớn",
       "Ngừng hoàn toàn mọi hoạt động cách mạng cho đến năm 1945",
       "Tuyên bố giải tán Đảng Cộng sản Việt Nam",
-      "Chuyển hướng hoàn toàn sang đấu tranh bằng vũ trang quy mô lớn"
+      "Kiên trì xây dựng lại tổ chức đảng và phong trào quần chúng, đấu tranh đòi tự do dân chủ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Kiên trì xây dựng lại tổ chức đảng và phong trào quần chúng, đấu tranh đòi tự do dân chủ",
     "hint": "Đảng phải hoạt động bí mật do bị khủng bố gắt gao.",
     "explanation": "Trong thời kì bị khủng bố trắng gắt gao (1931-1935), Đảng Cộng sản Việt Nam vẫn kiên trì hoạt động bí mật, từng bước khôi phục lại hệ thống tổ chức đảng và phong trào quần chúng, chuẩn bị cho giai đoạn đấu tranh mới."
@@ -2358,12 +2358,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phong trào dân chủ 1936-1939 diễn ra trong bối cảnh quốc tế nào?",
     "options": [
-      "Chủ nghĩa phát xít xuất hiện, đe doạ hoà bình thế giới",
+      "Chiến tranh thế giới thứ nhất đang diễn ra",
       "Chiến tranh thế giới thứ hai đã bùng nổ",
       "Cách mạng tháng Mười Nga vừa giành thắng lợi",
-      "Chiến tranh thế giới thứ nhất đang diễn ra"
+      "Chủ nghĩa phát xít xuất hiện, đe doạ hoà bình thế giới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chủ nghĩa phát xít xuất hiện, đe doạ hoà bình thế giới",
     "hint": "Đại hội VII Quốc tế Cộng sản (1935) đề ra chủ trương mới.",
     "explanation": "Giữa những năm 1930, chủ nghĩa phát xít xuất hiện ở một số nước, đe doạ hoà bình an ninh thế giới; Đại hội VII Quốc tế Cộng sản (1935) đã đề ra chủ trương thành lập Mặt trận Nhân dân chống phát xít."
@@ -2380,9 +2380,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Mặt trận nào được thành lập ở Việt Nam trong phong trào dân chủ 1936-1939?",
     "options": [
       "Mặt trận Dân chủ Đông Dương",
+      "Mặt trận Tổ quốc Việt Nam",
       "Mặt trận Việt Minh",
-      "Mặt trận Liên Việt",
-      "Mặt trận Tổ quốc Việt Nam"
+      "Mặt trận Liên Việt"
     ],
     "correctIndex": 0,
     "correctAnswer": "Mặt trận Dân chủ Đông Dương",
@@ -2400,12 +2400,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hình thức đấu tranh chủ yếu trong phong trào dân chủ 1936-1939 là gì?",
     "options": [
+      "Ám sát cá nhân quan chức thực dân",
       "Đấu tranh công khai, hợp pháp và nửa hợp pháp",
-      "Khởi nghĩa vũ trang giành chính quyền",
       "Đấu tranh ngoại giao đơn thuần",
-      "Ám sát cá nhân quan chức thực dân"
+      "Khởi nghĩa vũ trang giành chính quyền"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đấu tranh công khai, hợp pháp và nửa hợp pháp",
     "hint": "Khác với các giai đoạn đấu tranh bí mật trước và sau đó.",
     "explanation": "Phong trào 1936-1939 chủ yếu sử dụng các hình thức đấu tranh công khai, hợp pháp và nửa hợp pháp như mít tinh, biểu tình, đưa \"dân nguyện\", đấu tranh nghị trường."
@@ -2421,12 +2421,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phong trào Đông Dương Đại hội (1936) nhằm mục đích gì?",
     "options": [
+      "Thành lập chính quyền cách mạng thay thế thực dân Pháp",
       "Thu thập nguyện vọng của nhân dân để đưa yêu sách gửi phái đoàn Chính phủ Pháp",
       "Chuẩn bị lực lượng cho một cuộc khởi nghĩa vũ trang lớn",
-      "Thành lập chính quyền cách mạng thay thế thực dân Pháp",
       "Kêu gọi nhân dân tẩy chay hoàn toàn mọi hoạt động chính trị"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thu thập nguyện vọng của nhân dân để đưa yêu sách gửi phái đoàn Chính phủ Pháp",
     "hint": "Đây là phong trào đấu tranh đòi dân sinh dân chủ tiêu biểu.",
     "explanation": "Phong trào Đông Dương Đại hội (1936) được tổ chức nhằm thu thập nguyện vọng, \"dân nguyện\" của các tầng lớp nhân dân để gửi tới phái đoàn của Chính phủ Pháp sang điều tra tình hình Đông Dương."
@@ -2442,12 +2442,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đảng ta chủ trương chuyển hướng đấu tranh từ bí mật, bất hợp pháp sang công khai, hợp pháp trong giai đoạn 1936-1939?",
     "options": [
-      "Vì Chính phủ Mặt trận Nhân dân Pháp lên cầm quyền, ban hành một số chính sách nới lỏng cho các nước thuộc địa, tạo điều kiện thuận lợi hơn cho đấu tranh công khai",
       "Vì thực dân Pháp đã hoàn toàn trao trả độc lập cho Việt Nam",
+      "Vì Chính phủ Mặt trận Nhân dân Pháp lên cầm quyền, ban hành một số chính sách nới lỏng cho các nước thuộc địa, tạo điều kiện thuận lợi hơn cho đấu tranh công khai",
       "Vì Đảng Cộng sản Việt Nam đã tuyên bố tự giải tán",
       "Vì không còn bất kì mâu thuẫn nào giữa nhân dân Việt Nam và thực dân Pháp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì Chính phủ Mặt trận Nhân dân Pháp lên cầm quyền, ban hành một số chính sách nới lỏng cho các nước thuộc địa, tạo điều kiện thuận lợi hơn cho đấu tranh công khai",
     "hint": "Chính phủ Mặt trận Nhân dân Pháp (1936) có chủ trương tiến bộ hơn với thuộc địa.",
     "explanation": "Sự kiện Mặt trận Nhân dân Pháp (gồm cả Đảng Cộng sản Pháp) lên cầm quyền năm 1936 đã ban hành một số chính sách tiến bộ, nới lỏng ở các nước thuộc địa, tạo điều kiện khách quan thuận lợi để Đảng ta chuyển hướng chỉ đạo chiến lược, đấu tranh công khai, hợp pháp đòi các quyền dân sinh, dân chủ."
@@ -2463,12 +2463,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ý nghĩa của phong trào dân chủ 1936-1939 đối với cách mạng Việt Nam là gì?",
     "options": [
-      "Là cuộc tập dượt lần thứ hai, chuẩn bị lực lượng chính trị đông đảo cho Cách mạng tháng Tám sau này",
       "Đã giành được độc lập hoàn toàn cho Việt Nam ngay trong giai đoạn này",
       "Là cuộc khởi nghĩa vũ trang đầu tiên giành chính quyền",
-      "Không có bất kì ý nghĩa nào đối với tiến trình cách mạng"
+      "Không có bất kì ý nghĩa nào đối với tiến trình cách mạng",
+      "Là cuộc tập dượt lần thứ hai, chuẩn bị lực lượng chính trị đông đảo cho Cách mạng tháng Tám sau này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Là cuộc tập dượt lần thứ hai, chuẩn bị lực lượng chính trị đông đảo cho Cách mạng tháng Tám sau này",
     "hint": "So sánh với vai trò của phong trào 1930-1931 (tập dượt lần thứ nhất).",
     "explanation": "Phong trào dân chủ 1936-1939 được coi là cuộc tập dượt lần thứ hai (sau phong trào 1930-1931), giúp Đảng ta tích luỹ kinh nghiệm đấu tranh công khai, xây dựng lực lượng chính trị quần chúng rộng rãi, chuẩn bị trực tiếp cho thắng lợi của Cách mạng tháng Tám năm 1945."
@@ -2484,12 +2484,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đến năm 1939, tình hình thế giới thay đổi như thế nào khiến phong trào dân chủ 1936-1939 phải kết thúc?",
     "options": [
-      "Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thi hành chính sách phản động, thẳng tay đàn áp phong trào cách mạng",
       "Chủ nghĩa phát xít hoàn toàn bị tiêu diệt trên thế giới",
-      "Việt Nam đã giành được độc lập hoàn toàn",
-      "Chính phủ Mặt trận Nhân dân Pháp càng ngày càng ủng hộ phong trào cách mạng Đông Dương"
+      "Chính phủ Mặt trận Nhân dân Pháp càng ngày càng ủng hộ phong trào cách mạng Đông Dương",
+      "Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thi hành chính sách phản động, thẳng tay đàn áp phong trào cách mạng",
+      "Việt Nam đã giành được độc lập hoàn toàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương thi hành chính sách phản động, thẳng tay đàn áp phong trào cách mạng",
     "hint": "Chiến tranh thế giới thứ hai bùng nổ tháng 9/1939 làm thay đổi chính sách của Pháp ở thuộc địa.",
     "explanation": "Tháng 9/1939, Chiến tranh thế giới thứ hai bùng nổ, thực dân Pháp ở Đông Dương chuyển sang thi hành chính sách thời chiến phản động, thẳng tay đàn áp phong trào cách mạng, khiến phong trào dân chủ 1936-1939 phải chấm dứt, cách mạng Việt Nam chuyển sang giai đoạn đấu tranh mới."
@@ -2506,8 +2506,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao nói phong trào 1936-1939 đã góp phần mở rộng ảnh hưởng của Đảng Cộng sản Đông Dương trong quần chúng?",
     "options": [
       "Vì thông qua đấu tranh công khai, hợp pháp, Đảng có điều kiện tuyên truyền chủ trương, giáo dục chính trị cho đông đảo quần chúng nhân dân",
-      "Vì Đảng đã hoàn toàn công khai tổ chức, không cần hoạt động bí mật nữa",
       "Vì phong trào không có bất kì tác động gì đến uy tín của Đảng",
+      "Vì Đảng đã hoàn toàn công khai tổ chức, không cần hoạt động bí mật nữa",
       "Vì thực dân Pháp đã tự nguyện tuyên truyền giúp cho Đảng Cộng sản"
     ],
     "correctIndex": 0,
@@ -2568,12 +2568,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hội nghị Trung ương Đảng lần thứ 8 (5/1941) quyết định thành lập mặt trận nào?",
     "options": [
-      "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh)",
+      "Mặt trận Tổ quốc Việt Nam",
       "Mặt trận Dân chủ Đông Dương",
       "Mặt trận Liên Việt",
-      "Mặt trận Tổ quốc Việt Nam"
+      "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh)",
     "hint": "Do lãnh tụ Nguyễn Ái Quốc (Hồ Chí Minh) chủ trì hội nghị.",
     "explanation": "Hội nghị Trung ương Đảng lần thứ 8 (tháng 5/1941) do Nguyễn Ái Quốc chủ trì đã quyết định thành lập Mặt trận Việt Nam Độc lập Đồng minh (gọi tắt là Việt Minh) nhằm tập hợp toàn dân đánh Pháp, đuổi Nhật."
@@ -2590,9 +2590,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập vào thời gian nào?",
     "options": [
       "22/12/1944",
+      "6/1/1930",
       "19/8/1945",
-      "2/9/1945",
-      "6/1/1930"
+      "2/9/1945"
     ],
     "correctIndex": 0,
     "correctAnswer": "22/12/1944",
@@ -2610,12 +2610,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nạn đói khủng khiếp cuối năm 1944 đầu năm 1945 ở miền Bắc Việt Nam làm bao nhiêu người chết?",
     "options": [
-      "Khoảng 2 triệu người",
       "Khoảng 200 nghìn người",
       "Khoảng 20 triệu người",
-      "Khoảng 2 nghìn người"
+      "Khoảng 2 nghìn người",
+      "Khoảng 2 triệu người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Khoảng 2 triệu người",
     "hint": "Đây là hậu quả của chính sách vơ vét của Nhật - Pháp.",
     "explanation": "Do chính sách vơ vét, bóc lột tàn bạo của phát xít Nhật và thực dân Pháp, nạn đói cuối năm 1944 đầu năm 1945 đã làm khoảng 2 triệu đồng bào ta chết đói."
@@ -2631,12 +2631,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sự kiện Nhật đảo chính Pháp diễn ra vào ngày nào?",
     "options": [
-      "9/3/1945",
       "19/8/1945",
       "2/9/1945",
-      "22/12/1944"
+      "22/12/1944",
+      "9/3/1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "9/3/1945",
     "hint": "Nhật độc chiếm Đông Dương.",
     "explanation": "Đêm 9/3/1945, Nhật tiến hành đảo chính lật đổ Pháp để độc chiếm Đông Dương, tạo ra tình thế mới cho cách mạng Việt Nam."
@@ -2652,12 +2652,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Hội nghị Trung ương lần thứ 8 (5/1941) quyết định đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, tạm gác khẩu hiệu cách mạng ruộng đất?",
     "options": [
-      "Vì mâu thuẫn giữa toàn thể dân tộc Việt Nam với phát xít Nhật - Pháp trở thành mâu thuẫn chủ yếu, gay gắt nhất lúc bấy giờ",
-      "Vì vấn đề ruộng đất đã được giải quyết hoàn toàn trước đó",
+      "Vì không còn tồn tại mâu thuẫn dân tộc nào ở Việt Nam lúc này",
       "Vì Đảng chủ trương từ bỏ hoàn toàn quyền lợi của giai cấp nông dân",
-      "Vì không còn tồn tại mâu thuẫn dân tộc nào ở Việt Nam lúc này"
+      "Vì mâu thuẫn giữa toàn thể dân tộc Việt Nam với phát xít Nhật - Pháp trở thành mâu thuẫn chủ yếu, gay gắt nhất lúc bấy giờ",
+      "Vì vấn đề ruộng đất đã được giải quyết hoàn toàn trước đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì mâu thuẫn giữa toàn thể dân tộc Việt Nam với phát xít Nhật - Pháp trở thành mâu thuẫn chủ yếu, gay gắt nhất lúc bấy giờ",
     "hint": "Xem lại bối cảnh Việt Nam dưới ách thống trị của cả Nhật và Pháp.",
     "explanation": "Trong bối cảnh nhân dân ta chịu cảnh \"một cổ hai tròng\" áp bức của cả phát xít Nhật và thực dân Pháp, mâu thuẫn giữa toàn thể dân tộc Việt Nam với Nhật - Pháp trở thành mâu thuẫn chủ yếu, gay gắt nhất; do đó Hội nghị Trung ương 8 quyết định đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, tạm gác khẩu hiệu cách mạng ruộng đất để tập trung, đoàn kết mọi lực lượng đánh đuổi Nhật - Pháp."
@@ -2673,12 +2673,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cao trào kháng Nhật cứu nước (từ sau 9/3/1945) diễn ra dưới nhiều hình thức phong phú, tiêu biểu là gì?",
     "options": [
-      "Phong trào phá kho thóc Nhật giải quyết nạn đói, khởi nghĩa từng phần ở nhiều địa phương",
-      "Chỉ có duy nhất hình thức đấu tranh nghị trường",
       "Chỉ có duy nhất hình thức đấu tranh ngoại giao",
-      "Không có bất kì hoạt động đấu tranh nào diễn ra trong giai đoạn này"
+      "Chỉ có duy nhất hình thức đấu tranh nghị trường",
+      "Không có bất kì hoạt động đấu tranh nào diễn ra trong giai đoạn này",
+      "Phong trào phá kho thóc Nhật giải quyết nạn đói, khởi nghĩa từng phần ở nhiều địa phương"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Phong trào phá kho thóc Nhật giải quyết nạn đói, khởi nghĩa từng phần ở nhiều địa phương",
     "hint": "Cao trào gắn liền với việc giải quyết nạn đói đang hoành hành.",
     "explanation": "Sau sự kiện Nhật đảo chính Pháp (9/3/1945), cao trào kháng Nhật cứu nước bùng lên mạnh mẽ với nhiều hình thức phong phú, tiêu biểu là phong trào \"phá kho thóc, giải quyết nạn đói\" thu hút đông đảo quần chúng và các cuộc khởi nghĩa từng phần ở nhiều địa phương."
@@ -2694,12 +2694,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việc thành lập Mặt trận Việt Minh (1941) có ý nghĩa như thế nào đối với cách mạng Việt Nam?",
     "options": [
-      "Tập hợp, đoàn kết mọi lực lượng yêu nước không phân biệt giai cấp, tôn giáo trong cuộc đấu tranh giành độc lập dân tộc",
-      "Chỉ tập hợp riêng lực lượng công nhân, loại trừ các giai cấp khác",
       "Làm suy yếu khối đại đoàn kết dân tộc",
-      "Không có bất kì ý nghĩa nào đối với cách mạng Việt Nam"
+      "Chỉ tập hợp riêng lực lượng công nhân, loại trừ các giai cấp khác",
+      "Không có bất kì ý nghĩa nào đối với cách mạng Việt Nam",
+      "Tập hợp, đoàn kết mọi lực lượng yêu nước không phân biệt giai cấp, tôn giáo trong cuộc đấu tranh giành độc lập dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tập hợp, đoàn kết mọi lực lượng yêu nước không phân biệt giai cấp, tôn giáo trong cuộc đấu tranh giành độc lập dân tộc",
     "hint": "Mặt trận Việt Minh có tính chất là mặt trận dân tộc thống nhất rộng rãi.",
     "explanation": "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh) là mặt trận dân tộc thống nhất rộng rãi, tập hợp, đoàn kết mọi tầng lớp nhân dân, không phân biệt giai cấp, tôn giáo, dân tộc, tạo nên sức mạnh to lớn cho cuộc đấu tranh giành độc lập dân tộc, chuẩn bị trực tiếp cho Tổng khởi nghĩa tháng Tám."
@@ -2715,12 +2715,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sự kiện Nhật đảo chính Pháp (9/3/1945) đã tạo ra thời cơ gì cho cách mạng Việt Nam?",
     "options": [
-      "Làm suy yếu kẻ thù, tạo điều kiện để Đảng phát động cao trào kháng Nhật cứu nước, tiến tới chuẩn bị Tổng khởi nghĩa",
-      "Chấm dứt hoàn toàn mọi ách thống trị của ngoại bang tại Việt Nam",
+      "Không tạo ra bất kì thay đổi nào cho tình hình cách mạng",
       "Làm cho tình hình Việt Nam trở nên ổn định hơn bao giờ hết",
-      "Không tạo ra bất kì thay đổi nào cho tình hình cách mạng"
+      "Làm suy yếu kẻ thù, tạo điều kiện để Đảng phát động cao trào kháng Nhật cứu nước, tiến tới chuẩn bị Tổng khởi nghĩa",
+      "Chấm dứt hoàn toàn mọi ách thống trị của ngoại bang tại Việt Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Làm suy yếu kẻ thù, tạo điều kiện để Đảng phát động cao trào kháng Nhật cứu nước, tiến tới chuẩn bị Tổng khởi nghĩa",
     "hint": "Sự kiện làm thay đổi tương quan lực lượng giữa các thế lực thống trị.",
     "explanation": "Sự kiện Nhật đảo chính Pháp làm cho kẻ thù của cách mạng chỉ còn lại phát xít Nhật, tạo ra tình thế khủng hoảng chính trị sâu sắc, thời cơ thuận lợi để Đảng phát động cao trào kháng Nhật cứu nước sôi nổi, tích cực chuẩn bị lực lượng tiến tới Tổng khởi nghĩa giành chính quyền."
@@ -2736,12 +2736,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao có thể nói việc chuyển hướng chỉ đạo chiến lược tại Hội nghị Trung ương 8 (5/1941) là bước phát triển hoàn chỉnh của Đảng về đường lối giải phóng dân tộc?",
     "options": [
-      "Vì Hội nghị đã giải quyết đúng đắn mối quan hệ giữa nhiệm vụ dân tộc và dân chủ, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, đồng thời xác định hình thái khởi nghĩa và chuẩn bị lực lượng vũ trang, chính trị đầy đủ cho Tổng khởi nghĩa",
+      "Vì Hội nghị chỉ tập trung duy nhất vào vấn đề ruộng đất cho nông dân",
       "Vì Hội nghị hoàn toàn không đưa ra bất kì chủ trương mới nào",
-      "Vì Hội nghị quyết định từ bỏ hoàn toàn con đường đấu tranh vũ trang",
-      "Vì Hội nghị chỉ tập trung duy nhất vào vấn đề ruộng đất cho nông dân"
+      "Vì Hội nghị đã giải quyết đúng đắn mối quan hệ giữa nhiệm vụ dân tộc và dân chủ, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, đồng thời xác định hình thái khởi nghĩa và chuẩn bị lực lượng vũ trang, chính trị đầy đủ cho Tổng khởi nghĩa",
+      "Vì Hội nghị quyết định từ bỏ hoàn toàn con đường đấu tranh vũ trang"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì Hội nghị đã giải quyết đúng đắn mối quan hệ giữa nhiệm vụ dân tộc và dân chủ, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, đồng thời xác định hình thái khởi nghĩa và chuẩn bị lực lượng vũ trang, chính trị đầy đủ cho Tổng khởi nghĩa",
     "hint": "Xem xét tính toàn diện của các quyết sách tại hội nghị: mặt trận, nhiệm vụ, lực lượng vũ trang.",
     "explanation": "Hội nghị Trung ương 8 không chỉ đặt đúng nhiệm vụ giải phóng dân tộc lên hàng đầu mà còn quyết định thành lập Mặt trận Việt Minh để tập hợp lực lượng chính trị, đồng thời chú trọng xây dựng lực lượng vũ trang và căn cứ địa cách mạng - đây là sự chuẩn bị toàn diện cả về đường lối, lực lượng chính trị và vũ trang, thể hiện bước phát triển hoàn chỉnh trong tư duy chỉ đạo chiến lược của Đảng, trực tiếp dẫn đến thắng lợi của Cách mạng tháng Tám."
@@ -2757,12 +2757,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích mối quan hệ giữa nạn đói năm 1945 với cao trào kháng Nhật cứu nước và quá trình chuẩn bị Tổng khởi nghĩa tháng Tám.",
     "options": [
-      "Nạn đói khủng khiếp do chính sách vơ vét của Nhật - Pháp làm gia tăng căm phẫn trong nhân dân, trở thành động lực thúc đẩy phong trào phá kho thóc và các cuộc đấu tranh khác trong cao trào kháng Nhật, qua đó rèn luyện lực lượng quần chúng và tạo khí thế cách mạng sục sôi chuẩn bị cho Tổng khởi nghĩa",
       "Nạn đói không có mối liên hệ nào với cao trào kháng Nhật cứu nước",
+      "Cao trào kháng Nhật cứu nước diễn ra hoàn toàn độc lập, không liên quan gì đến nạn đói",
       "Nạn đói làm nhân dân hoàn toàn mất niềm tin vào cách mạng và Đảng",
-      "Cao trào kháng Nhật cứu nước diễn ra hoàn toàn độc lập, không liên quan gì đến nạn đói"
+      "Nạn đói khủng khiếp do chính sách vơ vét của Nhật - Pháp làm gia tăng căm phẫn trong nhân dân, trở thành động lực thúc đẩy phong trào phá kho thóc và các cuộc đấu tranh khác trong cao trào kháng Nhật, qua đó rèn luyện lực lượng quần chúng và tạo khí thế cách mạng sục sôi chuẩn bị cho Tổng khởi nghĩa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nạn đói khủng khiếp do chính sách vơ vét của Nhật - Pháp làm gia tăng căm phẫn trong nhân dân, trở thành động lực thúc đẩy phong trào phá kho thóc và các cuộc đấu tranh khác trong cao trào kháng Nhật, qua đó rèn luyện lực lượng quần chúng và tạo khí thế cách mạng sục sôi chuẩn bị cho Tổng khởi nghĩa",
     "hint": "Xem xét vai trò của phong trào phá kho thóc Nhật trong cao trào kháng Nhật cứu nước.",
     "explanation": "Nạn đói năm 1945 do chính sách vơ vét tàn bạo của Nhật - Pháp đã đẩy mâu thuẫn dân tộc lên đỉnh điểm, làm bùng lên lòng căm phẫn sâu sắc trong quần chúng nhân dân; nắm bắt tình hình đó, Đảng phát động phong trào \"phá kho thóc, giải quyết nạn đói\" thu hút đông đảo quần chúng tham gia, qua đó rèn luyện, tập dượt lực lượng cách mạng, tạo nên khí thế sục sôi trong cao trào kháng Nhật cứu nước, chuẩn bị trực tiếp về lực lượng chính trị và tinh thần cho thắng lợi của Tổng khởi nghĩa tháng Tám năm 1945."
@@ -2778,12 +2778,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cách mạng tháng Tám năm 1945 diễn ra và giành thắng lợi trong khoảng thời gian nào?",
     "options": [
+      "Từ năm 1939 đến năm 1941",
       "Từ giữa tháng 8 đến ngày 2/9/1945",
       "Từ tháng 1 đến tháng 5/1945",
-      "Từ năm 1930 đến năm 1931",
-      "Từ năm 1939 đến năm 1941"
+      "Từ năm 1930 đến năm 1931"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Từ giữa tháng 8 đến ngày 2/9/1945",
     "hint": "Bắt đầu từ khi Nhật đầu hàng Đồng minh.",
     "explanation": "Cách mạng tháng Tám diễn ra nhanh chóng từ giữa tháng 8/1945 (sau khi Nhật đầu hàng Đồng minh) đến ngày 2/9/1945 khi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập."
@@ -2800,8 +2800,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Hội nghị toàn quốc của Đảng và Đại hội Quốc dân quyết định Tổng khởi nghĩa được tổ chức ở đâu?",
     "options": [
       "Tân Trào (Tuyên Quang)",
-      "Hà Nội",
       "Hương Cảng (Trung Quốc)",
+      "Hà Nội",
       "Sài Gòn"
     ],
     "correctIndex": 0,
@@ -2820,12 +2820,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hà Nội giành chính quyền thắng lợi vào ngày nào?",
     "options": [
-      "19/8/1945",
-      "23/8/1945",
+      "2/9/1945",
       "25/8/1945",
-      "2/9/1945"
+      "23/8/1945",
+      "19/8/1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "19/8/1945",
     "hint": "Đây là mốc quan trọng cổ vũ cả nước.",
     "explanation": "Ngày 19/8/1945, cuộc khởi nghĩa giành chính quyền ở Hà Nội giành thắng lợi, có tác động cổ vũ mạnh mẽ nhân dân cả nước đứng lên khởi nghĩa."
@@ -2862,12 +2862,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đảng ta xác định thời cơ Tổng khởi nghĩa tháng Tám năm 1945 là \"ngàn năm có một\"?",
     "options": [
-      "Vì phát xít Nhật đầu hàng Đồng minh làm kẻ thù trực tiếp của nhân dân ta gục ngã, trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo ra khoảng trống quyền lực thuận lợi chưa từng có",
       "Vì đây là lần đầu tiên có một cuộc khởi nghĩa xảy ra ở Việt Nam",
-      "Vì thực dân Pháp đã tự nguyện trao trả độc lập cho Việt Nam",
-      "Vì quân Đồng minh trực tiếp giúp Việt Nam giành chính quyền"
+      "Vì phát xít Nhật đầu hàng Đồng minh làm kẻ thù trực tiếp của nhân dân ta gục ngã, trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo ra khoảng trống quyền lực thuận lợi chưa từng có",
+      "Vì quân Đồng minh trực tiếp giúp Việt Nam giành chính quyền",
+      "Vì thực dân Pháp đã tự nguyện trao trả độc lập cho Việt Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì phát xít Nhật đầu hàng Đồng minh làm kẻ thù trực tiếp của nhân dân ta gục ngã, trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo ra khoảng trống quyền lực thuận lợi chưa từng có",
     "hint": "Xem xét khoảng thời gian ngắn ngủi giữa việc Nhật đầu hàng và quân Đồng minh vào giải giáp.",
     "explanation": "Thời cơ \"ngàn năm có một\" xuất hiện khi phát xít Nhật tuyên bố đầu hàng Đồng minh (giữa tháng 8/1945), kẻ thù trực tiếp và nguy hiểm nhất của nhân dân ta gục ngã, trong khi các thế lực khác (quân Đồng minh, thực dân Pháp) chưa kịp vào Đông Dương - đây là khoảng thời gian ngắn ngủi, thuận lợi hiếm có để nhân dân ta vùng lên giành chính quyền trước khi thế lực ngoại bang khác kịp can thiệp."
@@ -2885,8 +2885,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Sự lãnh đạo đúng đắn, sáng suốt của Đảng Cộng sản Đông Dương và Chủ tịch Hồ Chí Minh",
       "Sự giúp đỡ hoàn toàn của quân đội nước ngoài",
-      "Chỉ do yếu tố thời cơ khách quan quyết định, không có sự chuẩn bị từ trước",
-      "Do thực dân Pháp tự nguyện trao trả độc lập cho Việt Nam"
+      "Do thực dân Pháp tự nguyện trao trả độc lập cho Việt Nam",
+      "Chỉ do yếu tố thời cơ khách quan quyết định, không có sự chuẩn bị từ trước"
     ],
     "correctIndex": 0,
     "correctAnswer": "Sự lãnh đạo đúng đắn, sáng suốt của Đảng Cộng sản Đông Dương và Chủ tịch Hồ Chí Minh",
@@ -2904,12 +2904,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cách mạng tháng Tám năm 1945 có ý nghĩa quốc tế như thế nào?",
     "options": [
-      "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa và phụ thuộc trên thế giới",
+      "Chỉ có ý nghĩa duy nhất trong phạm vi lãnh thổ Việt Nam",
       "Không có bất kì ảnh hưởng nào đến phong trào cách mạng thế giới",
-      "Chấm dứt hoàn toàn chủ nghĩa thực dân trên toàn thế giới ngay lập tức",
-      "Chỉ có ý nghĩa duy nhất trong phạm vi lãnh thổ Việt Nam"
+      "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa và phụ thuộc trên thế giới",
+      "Chấm dứt hoàn toàn chủ nghĩa thực dân trên toàn thế giới ngay lập tức"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa và phụ thuộc trên thế giới",
     "hint": "Đây là thắng lợi đầu tiên của một dân tộc thuộc địa nhỏ bé trước chủ nghĩa đế quốc.",
     "explanation": "Là thắng lợi đầu tiên trong thời đại mới của một dân tộc thuộc địa tự giải phóng khỏi ách đế quốc, thực dân, phong kiến, Cách mạng tháng Tám đã cổ vũ mạnh mẽ tinh thần đấu tranh của nhân dân các nước thuộc địa và phụ thuộc trên thế giới, đặc biệt là ở châu Á, châu Phi và Mỹ La-tinh."
@@ -2925,12 +2925,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cách mạng tháng Tám năm 1945 đã lật đổ những thế lực thống trị nào ở Việt Nam?",
     "options": [
-      "Ách thống trị của thực dân Pháp, phát xít Nhật và chế độ phong kiến",
-      "Chỉ lật đổ duy nhất chế độ phong kiến",
       "Chỉ lật đổ duy nhất ách thống trị của thực dân Pháp",
-      "Không lật đổ được bất kì thế lực thống trị nào"
+      "Không lật đổ được bất kì thế lực thống trị nào",
+      "Chỉ lật đổ duy nhất chế độ phong kiến",
+      "Ách thống trị của thực dân Pháp, phát xít Nhật và chế độ phong kiến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Ách thống trị của thực dân Pháp, phát xít Nhật và chế độ phong kiến",
     "hint": "Cách mạng tháng Tám giải quyết đồng thời nhiều mâu thuẫn xã hội.",
     "explanation": "Thắng lợi của Cách mạng tháng Tám đã lật đổ đồng thời ách thống trị của thực dân Pháp gần 100 năm, ách thống trị của phát xít Nhật và xoá bỏ chế độ quân chủ chuyên chế tồn tại hàng nghìn năm ở Việt Nam, mở ra kỉ nguyên độc lập, tự do cho dân tộc."
@@ -2948,8 +2948,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Yếu tố khách quan (Nhật đầu hàng) chỉ tạo ra thời cơ, còn yếu tố chủ quan (15 năm chuẩn bị lực lượng chính trị, vũ trang qua các phong trào 1930-1931, 1936-1939, 1939-1945) mới là điều kiện quyết định để Đảng ta chớp đúng thời cơ, phát động thành công Tổng khởi nghĩa trong thời gian ngắn",
       "Chỉ có yếu tố khách quan quyết định, không cần bất kì sự chuẩn bị nào từ trước",
-      "Chỉ có yếu tố chủ quan quyết định, thời cơ khách quan không có vai trò gì",
-      "Hai yếu tố này hoàn toàn không có mối liên hệ nào với nhau"
+      "Hai yếu tố này hoàn toàn không có mối liên hệ nào với nhau",
+      "Chỉ có yếu tố chủ quan quyết định, thời cơ khách quan không có vai trò gì"
     ],
     "correctIndex": 0,
     "correctAnswer": "Yếu tố khách quan (Nhật đầu hàng) chỉ tạo ra thời cơ, còn yếu tố chủ quan (15 năm chuẩn bị lực lượng chính trị, vũ trang qua các phong trào 1930-1931, 1936-1939, 1939-1945) mới là điều kiện quyết định để Đảng ta chớp đúng thời cơ, phát động thành công Tổng khởi nghĩa trong thời gian ngắn",
@@ -2968,9 +2968,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao nói Cách mạng tháng Tám năm 1945 đã mở ra bước ngoặt vĩ đại trong lịch sử dân tộc Việt Nam?",
     "options": [
       "Vì đã chấm dứt hơn 80 năm ách thống trị của thực dân, phát xít và chế độ phong kiến, đưa nhân dân từ thân phận nô lệ trở thành người làm chủ đất nước, mở ra kỉ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-      "Vì đây chỉ là một cuộc khởi nghĩa nhỏ, không có tác động lớn đến vận mệnh dân tộc",
       "Vì cách mạng này không làm thay đổi bất kì điều gì về thể chế chính trị",
-      "Vì Việt Nam vẫn tiếp tục là thuộc địa sau cách mạng này"
+      "Vì Việt Nam vẫn tiếp tục là thuộc địa sau cách mạng này",
+      "Vì đây chỉ là một cuộc khởi nghĩa nhỏ, không có tác động lớn đến vận mệnh dân tộc"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì đã chấm dứt hơn 80 năm ách thống trị của thực dân, phát xít và chế độ phong kiến, đưa nhân dân từ thân phận nô lệ trở thành người làm chủ đất nước, mở ra kỉ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội",
@@ -2988,12 +2988,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ngành nào giữ vai trò chủ đạo trong cơ cấu ngành nông nghiệp (theo nghĩa rộng) ở nước ta hiện nay?",
     "options": [
-      "Trồng trọt",
       "Chăn nuôi",
+      "Lâm nghiệp",
       "Khai thác thuỷ sản",
-      "Lâm nghiệp"
+      "Trồng trọt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Trồng trọt",
     "hint": "Đây vẫn là ngành sản xuất chính, chiếm tỉ trọng lớn.",
     "explanation": "Trồng trọt vẫn giữ vai trò chủ đạo trong cơ cấu ngành nông nghiệp nước ta, trong đó cây lương thực (đặc biệt là lúa gạo) chiếm vị trí quan trọng hàng đầu."
@@ -3009,12 +3009,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việt Nam là một trong những nước xuất khẩu mặt hàng nông sản nào hàng đầu thế giới?",
     "options": [
-      "Gạo",
       "Than đá",
-      "Sắt thép",
-      "Ô tô"
+      "Gạo",
+      "Ô tô",
+      "Sắt thép"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Gạo",
     "hint": "Sản phẩm chủ lực từ ngành trồng lúa nước.",
     "explanation": "Nhờ điều kiện tự nhiên thuận lợi và trình độ thâm canh cao, Việt Nam là một trong những nước xuất khẩu gạo hàng đầu thế giới, cùng với Ấn Độ và Thái Lan."
@@ -3030,12 +3030,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng nào là vựa lúa lớn nhất cả nước?",
     "options": [
-      "Đồng bằng sông Cửu Long",
       "Trung du và miền núi Bắc Bộ",
-      "Tây Nguyên",
-      "Đông Nam Bộ"
+      "Đồng bằng sông Cửu Long",
+      "Đông Nam Bộ",
+      "Tây Nguyên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đồng bằng sông Cửu Long",
     "hint": "Đây là đồng bằng châu thổ rộng lớn nhất Việt Nam.",
     "explanation": "Đồng bằng sông Cửu Long là vựa lúa lớn nhất cả nước nhờ diện tích rộng, đất phù sa màu mỡ, khí hậu nóng ẩm quanh năm thuận lợi cho canh tác lúa nước."
@@ -3051,12 +3051,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cây công nghiệp lâu năm nào được trồng nhiều nhất ở vùng Tây Nguyên?",
     "options": [
-      "Cà phê",
-      "Lúa nước",
       "Chè",
-      "Mía"
+      "Mía",
+      "Cà phê",
+      "Lúa nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cà phê",
     "hint": "Tây Nguyên có đất badan màu mỡ thích hợp loại cây này.",
     "explanation": "Nhờ diện tích đất badan rộng lớn, màu mỡ, Tây Nguyên là vùng trồng cà phê lớn nhất cả nước, đưa Việt Nam trở thành một trong những nước xuất khẩu cà phê hàng đầu thế giới."
@@ -3072,12 +3072,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao ngành chăn nuôi ở nước ta ngày càng được chú trọng phát triển và dần chiếm tỉ trọng cao hơn trong nông nghiệp?",
     "options": [
-      "Vì nguồn thức ăn cho chăn nuôi được đảm bảo tốt hơn và nhu cầu thị trường về thực phẩm (thịt, trứng, sữa) ngày càng tăng",
       "Vì trồng trọt đã hoàn toàn không còn phát triển được nữa",
       "Vì chăn nuôi không cần bất kì điều kiện thuận lợi nào để phát triển",
-      "Vì nhu cầu thị trường về sản phẩm chăn nuôi ngày càng giảm"
+      "Vì nhu cầu thị trường về sản phẩm chăn nuôi ngày càng giảm",
+      "Vì nguồn thức ăn cho chăn nuôi được đảm bảo tốt hơn và nhu cầu thị trường về thực phẩm (thịt, trứng, sữa) ngày càng tăng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nguồn thức ăn cho chăn nuôi được đảm bảo tốt hơn và nhu cầu thị trường về thực phẩm (thịt, trứng, sữa) ngày càng tăng",
     "hint": "Chăn nuôi phát triển gắn liền với nguồn thức ăn và nhu cầu tiêu dùng.",
     "explanation": "Cơ sở thức ăn cho chăn nuôi được đảm bảo tốt hơn từ hoa màu, phụ phẩm ngành trồng trọt, thức ăn công nghiệp; đồng thời nhu cầu thị trường trong nước và xuất khẩu về sản phẩm chăn nuôi (thịt, trứng, sữa) ngày càng tăng, thúc đẩy ngành chăn nuôi ở nước ta phát triển và chiếm tỉ trọng cao hơn trong cơ cấu nông nghiệp."
@@ -3093,12 +3093,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phát triển các vùng chuyên canh cây công nghiệp lại có ý nghĩa quan trọng đối với nông nghiệp nước ta?",
     "options": [
-      "Giúp khai thác hiệu quả thế mạnh về đất đai, khí hậu từng vùng, tạo ra nguồn nguyên liệu ổn định cho công nghiệp chế biến và xuất khẩu",
+      "Chỉ có ý nghĩa đối với một vài hộ nông dân nhỏ lẻ",
       "Không mang lại bất kì lợi ích kinh tế nào cho đất nước",
       "Làm giảm hoàn toàn diện tích trồng cây lương thực trên cả nước",
-      "Chỉ có ý nghĩa đối với một vài hộ nông dân nhỏ lẻ"
+      "Giúp khai thác hiệu quả thế mạnh về đất đai, khí hậu từng vùng, tạo ra nguồn nguyên liệu ổn định cho công nghiệp chế biến và xuất khẩu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Giúp khai thác hiệu quả thế mạnh về đất đai, khí hậu từng vùng, tạo ra nguồn nguyên liệu ổn định cho công nghiệp chế biến và xuất khẩu",
     "hint": "Vùng chuyên canh giúp sản xuất quy mô lớn, gắn với chế biến.",
     "explanation": "Việc hình thành các vùng chuyên canh cây công nghiệp (như cà phê ở Tây Nguyên, cao su ở Đông Nam Bộ, chè ở trung du miền núi Bắc Bộ) giúp khai thác hiệu quả thế mạnh đất đai, khí hậu của từng vùng, tạo ra khối lượng nông sản hàng hoá lớn, ổn định, làm nguyên liệu cho công nghiệp chế biến và phục vụ xuất khẩu, nâng cao hiệu quả kinh tế nông nghiệp."
@@ -3114,12 +3114,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Biến đổi khí hậu tác động như thế nào đến sản xuất nông nghiệp ở Đồng bằng sông Cửu Long?",
     "options": [
-      "Gây xâm nhập mặn, hạn hán, ngập lụt, ảnh hưởng nghiêm trọng đến diện tích và năng suất cây trồng",
       "Hoàn toàn không có tác động gì đến sản xuất nông nghiệp tại vùng này",
+      "Gây xâm nhập mặn, hạn hán, ngập lụt, ảnh hưởng nghiêm trọng đến diện tích và năng suất cây trồng",
       "Giúp tăng năng suất cây trồng lên gấp nhiều lần",
       "Chỉ ảnh hưởng đến ngành công nghiệp, không liên quan đến nông nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Gây xâm nhập mặn, hạn hán, ngập lụt, ảnh hưởng nghiêm trọng đến diện tích và năng suất cây trồng",
     "hint": "Đồng bằng sông Cửu Long là vùng đất thấp, chịu ảnh hưởng lớn của nước biển dâng.",
     "explanation": "Do địa hình thấp, ven biển, Đồng bằng sông Cửu Long chịu tác động nặng nề của biến đổi khí hậu như xâm nhập mặn sâu vào nội đồng, hạn hán kéo dài mùa khô, ngập lụt vào mùa mưa, gây ảnh hưởng nghiêm trọng đến diện tích canh tác và năng suất cây trồng, đặc biệt là lúa gạo."
@@ -3135,12 +3135,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Xu hướng chuyển dịch cơ cấu ngành trồng trọt ở nước ta hiện nay diễn ra theo hướng nào?",
     "options": [
-      "Giảm tỉ trọng cây lương thực, tăng tỉ trọng cây công nghiệp và cây ăn quả có giá trị kinh tế cao",
       "Chỉ tập trung duy nhất vào phát triển cây lương thực",
-      "Xoá bỏ hoàn toàn việc trồng cây công nghiệp",
-      "Không có bất kì sự chuyển dịch nào trong cơ cấu cây trồng"
+      "Không có bất kì sự chuyển dịch nào trong cơ cấu cây trồng",
+      "Giảm tỉ trọng cây lương thực, tăng tỉ trọng cây công nghiệp và cây ăn quả có giá trị kinh tế cao",
+      "Xoá bỏ hoàn toàn việc trồng cây công nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Giảm tỉ trọng cây lương thực, tăng tỉ trọng cây công nghiệp và cây ăn quả có giá trị kinh tế cao",
     "hint": "Xu hướng chuyển dịch gắn liền với việc đa dạng hoá sản phẩm nông nghiệp theo hướng hàng hoá.",
     "explanation": "Nhằm nâng cao hiệu quả sử dụng đất và giá trị sản xuất, cơ cấu ngành trồng trọt nước ta đang chuyển dịch theo hướng giảm dần tỉ trọng cây lương thực, tăng tỉ trọng cây công nghiệp (đặc biệt cây lâu năm) và cây ăn quả - những loại cây có giá trị kinh tế cao và thị trường xuất khẩu rộng lớn."
@@ -3156,12 +3156,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc ứng dụng khoa học - công nghệ vào sản xuất nông nghiệp lại trở thành yêu cầu cấp thiết đối với nước ta hiện nay?",
     "options": [
-      "Vì diện tích đất nông nghiệp có hạn trong khi dân số tăng, cần nâng cao năng suất, chất lượng nông sản để đảm bảo an ninh lương thực và tăng sức cạnh tranh trên thị trường quốc tế trong bối cảnh biến đổi khí hậu",
-      "Vì diện tích đất nông nghiệp nước ta đang tăng lên vô hạn",
       "Vì nông sản nước ta hiện đã có chất lượng và sức cạnh tranh cao nhất thế giới",
-      "Vì biến đổi khí hậu không hề ảnh hưởng đến sản xuất nông nghiệp"
+      "Vì biến đổi khí hậu không hề ảnh hưởng đến sản xuất nông nghiệp",
+      "Vì diện tích đất nông nghiệp có hạn trong khi dân số tăng, cần nâng cao năng suất, chất lượng nông sản để đảm bảo an ninh lương thực và tăng sức cạnh tranh trên thị trường quốc tế trong bối cảnh biến đổi khí hậu",
+      "Vì diện tích đất nông nghiệp nước ta đang tăng lên vô hạn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì diện tích đất nông nghiệp có hạn trong khi dân số tăng, cần nâng cao năng suất, chất lượng nông sản để đảm bảo an ninh lương thực và tăng sức cạnh tranh trên thị trường quốc tế trong bối cảnh biến đổi khí hậu",
     "hint": "Liên hệ giữa hạn chế về đất đai, thách thức biến đổi khí hậu với yêu cầu nâng cao năng suất.",
     "explanation": "Trong điều kiện diện tích đất nông nghiệp có hạn, dân số vẫn tăng và biến đổi khí hậu ngày càng phức tạp (hạn hán, xâm nhập mặn), việc ứng dụng khoa học - công nghệ (giống mới, tưới tiêu tiết kiệm, cơ giới hoá, công nghệ sau thu hoạch) là yêu cầu cấp thiết để nâng cao năng suất, chất lượng nông sản, đảm bảo an ninh lương thực quốc gia và tăng sức cạnh tranh của nông sản Việt Nam trên thị trường quốc tế."
@@ -3178,9 +3178,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Phân tích vì sao Đồng bằng sông Hồng và Đồng bằng sông Cửu Long đều là vựa lúa lớn nhưng có sự khác biệt về quy mô sản xuất lúa gạo hàng hoá.",
     "options": [
       "Đồng bằng sông Cửu Long có diện tích rộng hơn, đất đai màu mỡ hơn do được bồi đắp phù sa hằng năm, ít bị chia cắt bởi đô thị hoá nên có quy mô sản xuất lúa gạo hàng hoá lớn hơn nhiều so với Đồng bằng sông Hồng - nơi đất chật người đông, quá trình đô thị hoá, công nghiệp hoá diễn ra mạnh làm thu hẹp diện tích đất nông nghiệp",
-      "Hai đồng bằng có quy mô sản xuất lúa gạo hoàn toàn giống hệt nhau",
       "Đồng bằng sông Hồng có quy mô sản xuất lúa gạo hàng hoá lớn hơn nhiều so với Đồng bằng sông Cửu Long",
-      "Sự khác biệt không liên quan gì đến diện tích đất và mật độ dân số của hai vùng"
+      "Sự khác biệt không liên quan gì đến diện tích đất và mật độ dân số của hai vùng",
+      "Hai đồng bằng có quy mô sản xuất lúa gạo hoàn toàn giống hệt nhau"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đồng bằng sông Cửu Long có diện tích rộng hơn, đất đai màu mỡ hơn do được bồi đắp phù sa hằng năm, ít bị chia cắt bởi đô thị hoá nên có quy mô sản xuất lúa gạo hàng hoá lớn hơn nhiều so với Đồng bằng sông Hồng - nơi đất chật người đông, quá trình đô thị hoá, công nghiệp hoá diễn ra mạnh làm thu hẹp diện tích đất nông nghiệp",
@@ -3198,12 +3198,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ngành công nghiệp nào được coi là ngành công nghiệp trọng điểm, đi trước một bước ở nước ta?",
     "options": [
+      "Công nghiệp sản xuất hàng thủ công mĩ nghệ",
       "Công nghiệp năng lượng (điện, dầu khí)",
       "Công nghiệp dệt may",
-      "Công nghiệp chế biến gỗ",
-      "Công nghiệp sản xuất hàng thủ công mĩ nghệ"
+      "Công nghiệp chế biến gỗ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Công nghiệp năng lượng (điện, dầu khí)",
     "hint": "Đây là ngành cung cấp năng lượng cho toàn bộ nền kinh tế.",
     "explanation": "Công nghiệp năng lượng (điện, khai thác than, dầu khí) được coi là ngành công nghiệp trọng điểm, cần đi trước một bước để cung cấp năng lượng cho sự phát triển của các ngành kinh tế khác."
@@ -3219,12 +3219,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hai trung tâm công nghiệp lớn nhất cả nước hiện nay là những thành phố nào?",
     "options": [
-      "Thành phố Hồ Chí Minh và Hà Nội",
-      "Đà Nẵng và Cần Thơ",
       "Hải Phòng và Huế",
-      "Vũng Tàu và Nha Trang"
+      "Đà Nẵng và Cần Thơ",
+      "Vũng Tàu và Nha Trang",
+      "Thành phố Hồ Chí Minh và Hà Nội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Thành phố Hồ Chí Minh và Hà Nội",
     "hint": "Đây là hai đô thị đặc biệt, trung tâm kinh tế lớn nhất cả nước.",
     "explanation": "Thành phố Hồ Chí Minh và Hà Nội là hai trung tâm công nghiệp lớn nhất cả nước, có cơ cấu ngành công nghiệp đa dạng và giá trị sản xuất công nghiệp cao nhất."
@@ -3241,8 +3241,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vùng nào tập trung nhiều khu công nghiệp, khu chế xuất lớn nhất cả nước?",
     "options": [
       "Đông Nam Bộ",
-      "Tây Bắc",
       "Tây Nguyên",
+      "Tây Bắc",
       "Đồng bằng sông Cửu Long"
     ],
     "correctIndex": 0,
@@ -3262,9 +3262,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Than đá được khai thác nhiều nhất ở khu vực nào của nước ta?",
     "options": [
       "Quảng Ninh",
-      "Cà Mau",
+      "Ninh Thuận",
       "Lâm Đồng",
-      "Ninh Thuận"
+      "Cà Mau"
     ],
     "correctIndex": 0,
     "correctAnswer": "Quảng Ninh",
@@ -3282,12 +3282,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao ngành công nghiệp chế biến lương thực, thực phẩm lại phát triển mạnh và phân bố rộng khắp cả nước?",
     "options": [
-      "Vì nguồn nguyên liệu tại chỗ từ nông - lâm - ngư nghiệp phong phú và thị trường tiêu thụ rộng lớn ở khắp mọi vùng",
-      "Vì đây là ngành công nghiệp đòi hỏi vốn đầu tư và công nghệ cao nhất",
       "Vì ngành này chỉ tập trung duy nhất ở một vùng kinh tế",
-      "Vì nguyên liệu cho ngành này hoàn toàn phải nhập khẩu từ nước ngoài"
+      "Vì nguyên liệu cho ngành này hoàn toàn phải nhập khẩu từ nước ngoài",
+      "Vì nguồn nguyên liệu tại chỗ từ nông - lâm - ngư nghiệp phong phú và thị trường tiêu thụ rộng lớn ở khắp mọi vùng",
+      "Vì đây là ngành công nghiệp đòi hỏi vốn đầu tư và công nghệ cao nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nguồn nguyên liệu tại chỗ từ nông - lâm - ngư nghiệp phong phú và thị trường tiêu thụ rộng lớn ở khắp mọi vùng",
     "hint": "Ngành công nghiệp này gắn liền chặt chẽ với vùng nguyên liệu nông - lâm - ngư nghiệp.",
     "explanation": "Nhờ có nguồn nguyên liệu tại chỗ dồi dào từ các vùng sản xuất nông - lâm - ngư nghiệp trên khắp cả nước, cùng với thị trường tiêu thụ rộng lớn (dân số đông), ngành công nghiệp chế biến lương thực, thực phẩm phát triển mạnh và phân bố khá rộng khắp các địa phương."
@@ -3303,12 +3303,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đông Nam Bộ trở thành vùng công nghiệp phát triển nhất cả nước?",
     "options": [
-      "Vì có vị trí địa lí thuận lợi, hạ tầng giao thông - cảng biển phát triển, nguồn lao động có tay nghề cao và thu hút vốn đầu tư trong, ngoài nước lớn",
+      "Vì vùng này hoàn toàn không cần đến nguồn vốn đầu tư nước ngoài",
       "Vì vùng này có trữ lượng khoáng sản lớn nhất cả nước",
       "Vì vùng này có diện tích lãnh thổ rộng lớn nhất cả nước",
-      "Vì vùng này hoàn toàn không cần đến nguồn vốn đầu tư nước ngoài"
+      "Vì có vị trí địa lí thuận lợi, hạ tầng giao thông - cảng biển phát triển, nguồn lao động có tay nghề cao và thu hút vốn đầu tư trong, ngoài nước lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì có vị trí địa lí thuận lợi, hạ tầng giao thông - cảng biển phát triển, nguồn lao động có tay nghề cao và thu hút vốn đầu tư trong, ngoài nước lớn",
     "hint": "Tổng hợp các nhân tố vị trí, hạ tầng, lao động và vốn đầu tư.",
     "explanation": "Đông Nam Bộ hội tụ nhiều điều kiện thuận lợi: vị trí địa lí gần các tuyến hàng hải quốc tế, hệ thống cảng biển và giao thông phát triển, nguồn lao động dồi dào có tay nghề, cùng khả năng thu hút mạnh mẽ vốn đầu tư trong và ngoài nước, nhờ đó trở thành vùng công nghiệp phát triển nhất cả nước."
@@ -3324,12 +3324,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việc phát triển các khu công nghiệp tập trung ở nước ta mang lại lợi ích gì?",
     "options": [
-      "Thu hút vốn đầu tư, tạo việc làm, chuyển giao công nghệ và thúc đẩy công nghiệp hoá, hiện đại hoá đất nước",
+      "Làm giảm hoàn toàn nguồn thu ngân sách của Nhà nước",
       "Không mang lại bất kì lợi ích kinh tế - xã hội nào cho địa phương",
       "Chỉ gây ra ô nhiễm môi trường mà không có lợi ích gì khác",
-      "Làm giảm hoàn toàn nguồn thu ngân sách của Nhà nước"
+      "Thu hút vốn đầu tư, tạo việc làm, chuyển giao công nghệ và thúc đẩy công nghiệp hoá, hiện đại hoá đất nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Thu hút vốn đầu tư, tạo việc làm, chuyển giao công nghệ và thúc đẩy công nghiệp hoá, hiện đại hoá đất nước",
     "hint": "Khu công nghiệp tập trung giúp thu hút đầu tư và tạo việc làm quy mô lớn.",
     "explanation": "Các khu công nghiệp tập trung giúp thu hút mạnh mẽ vốn đầu tư trong và ngoài nước, tạo ra nhiều việc làm cho người lao động, thúc đẩy chuyển giao công nghệ hiện đại và góp phần quan trọng vào quá trình công nghiệp hoá, hiện đại hoá đất nước, tuy nhiên cũng cần chú trọng quản lí để hạn chế tác động đến môi trường."
@@ -3345,12 +3345,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cơ cấu ngành công nghiệp nước ta đang chuyển dịch theo hướng nào để phù hợp với xu thế hội nhập quốc tế?",
     "options": [
-      "Tăng tỉ trọng công nghiệp chế biến, chế tạo có hàm lượng công nghệ và giá trị gia tăng cao, giảm dần công nghiệp khai thác thô",
       "Chỉ tập trung duy nhất vào công nghiệp khai thác tài nguyên thô",
+      "Tăng tỉ trọng công nghiệp chế biến, chế tạo có hàm lượng công nghệ và giá trị gia tăng cao, giảm dần công nghiệp khai thác thô",
       "Xoá bỏ hoàn toàn ngành công nghiệp chế biến, chế tạo",
       "Không có bất kì sự chuyển dịch nào trong cơ cấu ngành công nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tăng tỉ trọng công nghiệp chế biến, chế tạo có hàm lượng công nghệ và giá trị gia tăng cao, giảm dần công nghiệp khai thác thô",
     "hint": "Xu hướng chuyển dịch nhằm nâng cao giá trị gia tăng của sản phẩm công nghiệp.",
     "explanation": "Để nâng cao hiệu quả và sức cạnh tranh, cơ cấu ngành công nghiệp nước ta đang chuyển dịch theo hướng tăng tỉ trọng các ngành công nghiệp chế biến, chế tạo có hàm lượng công nghệ và giá trị gia tăng cao (điện tử, cơ khí chính xác), đồng thời giảm dần tỉ trọng công nghiệp khai thác tài nguyên thô."
@@ -3387,12 +3387,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất giải pháp để phát triển công nghiệp nước ta theo hướng bền vững, hạn chế tác động tiêu cực đến môi trường.",
     "options": [
-      "Đẩy mạnh đổi mới công nghệ theo hướng sạch, tiết kiệm năng lượng, xử lí chất thải công nghiệp đạt chuẩn trước khi thải ra môi trường, đồng thời quy hoạch hợp lí các khu công nghiệp gắn với bảo vệ môi trường sinh thái",
-      "Ngừng hoàn toàn hoạt động sản xuất công nghiệp trên cả nước",
       "Không cần quan tâm đến vấn đề xử lí chất thải công nghiệp",
-      "Chỉ tập trung phát triển công nghiệp mà không cần quan tâm đến quy hoạch không gian"
+      "Chỉ tập trung phát triển công nghiệp mà không cần quan tâm đến quy hoạch không gian",
+      "Đẩy mạnh đổi mới công nghệ theo hướng sạch, tiết kiệm năng lượng, xử lí chất thải công nghiệp đạt chuẩn trước khi thải ra môi trường, đồng thời quy hoạch hợp lí các khu công nghiệp gắn với bảo vệ môi trường sinh thái",
+      "Ngừng hoàn toàn hoạt động sản xuất công nghiệp trên cả nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đẩy mạnh đổi mới công nghệ theo hướng sạch, tiết kiệm năng lượng, xử lí chất thải công nghiệp đạt chuẩn trước khi thải ra môi trường, đồng thời quy hoạch hợp lí các khu công nghiệp gắn với bảo vệ môi trường sinh thái",
     "hint": "Giải pháp cần cân bằng giữa phát triển kinh tế và bảo vệ môi trường.",
     "explanation": "Để phát triển công nghiệp bền vững, cần đẩy mạnh đổi mới công nghệ sản xuất theo hướng sạch hơn, tiết kiệm năng lượng và tài nguyên, đầu tư hệ thống xử lí chất thải công nghiệp đạt tiêu chuẩn trước khi thải ra môi trường; đồng thời quy hoạch các khu, cụm công nghiệp hợp lí, gắn phát triển kinh tế với bảo vệ môi trường sinh thái và sức khoẻ cộng đồng."
@@ -3408,12 +3408,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Loại hình giao thông vận tải nào giữ vai trò quan trọng nhất trong vận chuyển hàng hoá và hành khách nội địa ở nước ta?",
     "options": [
-      "Đường bộ (đường ô tô)",
-      "Đường sắt",
+      "Đường ống",
       "Đường hàng không",
-      "Đường ống"
+      "Đường sắt",
+      "Đường bộ (đường ô tô)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đường bộ (đường ô tô)",
     "hint": "Đây là loại hình có mạng lưới rộng khắp, linh hoạt nhất.",
     "explanation": "Đường bộ (đường ô tô) giữ vai trò quan trọng nhất trong vận chuyển hàng hoá và hành khách nội địa nhờ mạng lưới rộng khắp, tính cơ động và linh hoạt cao, kết nối thuận tiện giữa các vùng."
@@ -3429,12 +3429,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vịnh Hạ Long - một trong những kì quan thiên nhiên nổi tiếng của Việt Nam - thuộc tỉnh nào?",
     "options": [
-      "Quảng Ninh",
-      "Khánh Hoà",
       "Kiên Giang",
-      "Thừa Thiên Huế"
+      "Thừa Thiên Huế",
+      "Quảng Ninh",
+      "Khánh Hoà"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Quảng Ninh",
     "hint": "Đây là di sản thiên nhiên thế giới được UNESCO công nhận.",
     "explanation": "Vịnh Hạ Long thuộc tỉnh Quảng Ninh, được UNESCO công nhận là Di sản Thiên nhiên Thế giới, là điểm đến du lịch nổi tiếng bậc nhất của Việt Nam."
@@ -3450,12 +3450,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ngành dịch vụ nào có tiềm năng phát triển lớn nhờ đường bờ biển dài và nhiều danh lam thắng cảnh của nước ta?",
     "options": [
+      "Bảo hiểm",
       "Du lịch",
-      "Bưu chính viễn thông",
       "Tài chính - ngân hàng",
-      "Bảo hiểm"
+      "Bưu chính viễn thông"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Du lịch",
     "hint": "Việt Nam có đường bờ biển dài hơn 3.260 km.",
     "explanation": "Với đường bờ biển dài hơn 3.260 km cùng nhiều danh lam thắng cảnh, di sản văn hoá và thiên nhiên phong phú, ngành du lịch nước ta có tiềm năng phát triển rất lớn."
@@ -3472,9 +3472,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Sân bay quốc tế lớn nhất miền Bắc nước ta là sân bay nào?",
     "options": [
       "Nội Bài",
-      "Tân Sơn Nhất",
       "Đà Nẵng",
-      "Cam Ranh"
+      "Cam Ranh",
+      "Tân Sơn Nhất"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nội Bài",
@@ -3513,12 +3513,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao ngành du lịch được xác định là một trong những ngành kinh tế mũi nhọn của nước ta?",
     "options": [
-      "Vì có tiềm năng tài nguyên du lịch tự nhiên và nhân văn phong phú, mang lại nguồn thu ngoại tệ lớn và tạo nhiều việc làm",
       "Vì ngành du lịch không mang lại bất kì lợi ích kinh tế nào",
       "Vì nước ta hoàn toàn không có tài nguyên du lịch nào đáng chú ý",
-      "Vì du lịch là ngành duy nhất tồn tại trong cơ cấu kinh tế dịch vụ"
+      "Vì du lịch là ngành duy nhất tồn tại trong cơ cấu kinh tế dịch vụ",
+      "Vì có tiềm năng tài nguyên du lịch tự nhiên và nhân văn phong phú, mang lại nguồn thu ngoại tệ lớn và tạo nhiều việc làm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì có tiềm năng tài nguyên du lịch tự nhiên và nhân văn phong phú, mang lại nguồn thu ngoại tệ lớn và tạo nhiều việc làm",
     "hint": "Việt Nam có nhiều di sản thiên nhiên, văn hoá được UNESCO công nhận.",
     "explanation": "Nhờ sở hữu nguồn tài nguyên du lịch tự nhiên (biển đảo, hang động, vườn quốc gia) và nhân văn (di tích lịch sử, lễ hội, di sản văn hoá) vô cùng phong phú, ngành du lịch nước ta có tiềm năng lớn để phát triển, mang lại nguồn thu ngoại tệ đáng kể, tạo nhiều việc làm và thúc đẩy các ngành dịch vụ khác cùng phát triển, vì vậy được xác định là ngành kinh tế mũi nhọn."
@@ -3534,12 +3534,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phát triển hệ thống cảng biển có ý nghĩa đặc biệt quan trọng đối với ngoại thương nước ta?",
     "options": [
-      "Vì phần lớn hàng hoá xuất nhập khẩu của nước ta được vận chuyển bằng đường biển, hệ thống cảng biển hiện đại giúp giảm chi phí và thời gian vận chuyển",
       "Vì nước ta hoàn toàn không có hoạt động ngoại thương nào",
       "Vì đường biển không được sử dụng để vận chuyển hàng hoá xuất nhập khẩu",
+      "Vì phần lớn hàng hoá xuất nhập khẩu của nước ta được vận chuyển bằng đường biển, hệ thống cảng biển hiện đại giúp giảm chi phí và thời gian vận chuyển",
       "Vì hệ thống cảng biển không có bất kì vai trò gì đối với hoạt động thương mại quốc tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì phần lớn hàng hoá xuất nhập khẩu của nước ta được vận chuyển bằng đường biển, hệ thống cảng biển hiện đại giúp giảm chi phí và thời gian vận chuyển",
     "hint": "Việt Nam có đường bờ biển dài, thuận lợi cho vận tải biển quốc tế.",
     "explanation": "Với đường bờ biển dài và vị trí nằm trên các tuyến hàng hải quốc tế quan trọng, phần lớn khối lượng hàng hoá xuất nhập khẩu của nước ta được vận chuyển bằng đường biển; việc xây dựng, hiện đại hoá hệ thống cảng biển (như Hải Phòng, Đà Nẵng, Sài Gòn, Cái Mép - Thị Vải) giúp giảm chi phí, rút ngắn thời gian vận chuyển, nâng cao sức cạnh tranh cho hàng hoá xuất khẩu của Việt Nam."
@@ -3555,12 +3555,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần đa dạng hoá các loại hình du lịch (sinh thái, văn hoá, nghỉ dưỡng, mạo hiểm...) thay vì chỉ tập trung vào một loại hình duy nhất?",
     "options": [
-      "Vì giúp khai thác hiệu quả tiềm năng du lịch đa dạng của từng vùng, đáp ứng nhu cầu ngày càng phong phú của du khách và kéo dài thời gian lưu trú",
-      "Vì chỉ có một loại hình du lịch duy nhất mới thu hút được khách du lịch",
       "Vì việc đa dạng hoá loại hình du lịch sẽ làm giảm nguồn thu từ ngành này",
-      "Vì du khách chỉ có nhu cầu duy nhất là tắm biển"
+      "Vì chỉ có một loại hình du lịch duy nhất mới thu hút được khách du lịch",
+      "Vì du khách chỉ có nhu cầu duy nhất là tắm biển",
+      "Vì giúp khai thác hiệu quả tiềm năng du lịch đa dạng của từng vùng, đáp ứng nhu cầu ngày càng phong phú của du khách và kéo dài thời gian lưu trú"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì giúp khai thác hiệu quả tiềm năng du lịch đa dạng của từng vùng, đáp ứng nhu cầu ngày càng phong phú của du khách và kéo dài thời gian lưu trú",
     "hint": "Mỗi vùng miền có thế mạnh tài nguyên du lịch khác nhau.",
     "explanation": "Mỗi vùng miền của nước ta có thế mạnh tài nguyên du lịch khác nhau (biển đảo, núi rừng, di tích lịch sử, văn hoá bản địa); việc đa dạng hoá các loại hình du lịch giúp khai thác hiệu quả những tiềm năng đó, đáp ứng nhu cầu tham quan, trải nghiệm ngày càng phong phú của du khách trong và ngoài nước, đồng thời kéo dài thời gian lưu trú, tăng nguồn thu cho ngành du lịch."
@@ -3576,12 +3576,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích mối quan hệ giữa phát triển giao thông vận tải với sự phát triển của ngành du lịch ở nước ta.",
     "options": [
-      "Giao thông vận tải thuận lợi giúp du khách tiếp cận dễ dàng các điểm đến, rút ngắn thời gian di chuyển, từ đó thúc đẩy ngành du lịch phát triển; ngược lại, nhu cầu du lịch tăng cũng thúc đẩy đầu tư nâng cấp hạ tầng giao thông tại các điểm du lịch",
-      "Giao thông vận tải và du lịch là hai ngành hoàn toàn độc lập, không có mối liên hệ nào với nhau",
       "Giao thông vận tải phát triển sẽ luôn kìm hãm sự phát triển của ngành du lịch",
-      "Chỉ có ngành du lịch tác động đến giao thông vận tải mà không có chiều ngược lại"
+      "Giao thông vận tải và du lịch là hai ngành hoàn toàn độc lập, không có mối liên hệ nào với nhau",
+      "Chỉ có ngành du lịch tác động đến giao thông vận tải mà không có chiều ngược lại",
+      "Giao thông vận tải thuận lợi giúp du khách tiếp cận dễ dàng các điểm đến, rút ngắn thời gian di chuyển, từ đó thúc đẩy ngành du lịch phát triển; ngược lại, nhu cầu du lịch tăng cũng thúc đẩy đầu tư nâng cấp hạ tầng giao thông tại các điểm du lịch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Giao thông vận tải thuận lợi giúp du khách tiếp cận dễ dàng các điểm đến, rút ngắn thời gian di chuyển, từ đó thúc đẩy ngành du lịch phát triển; ngược lại, nhu cầu du lịch tăng cũng thúc đẩy đầu tư nâng cấp hạ tầng giao thông tại các điểm du lịch",
     "hint": "Xem xét mối quan hệ hai chiều giữa hạ tầng giao thông và điểm đến du lịch.",
     "explanation": "Hệ thống giao thông vận tải thuận tiện (đường bộ, đường sắt, hàng không, đường biển) giúp du khách trong và ngoài nước dễ dàng tiếp cận các điểm du lịch, rút ngắn thời gian và chi phí di chuyển, qua đó thúc đẩy ngành du lịch phát triển mạnh mẽ; ngược lại, khi nhu cầu du lịch tại một địa phương tăng cao, điều này cũng tạo động lực để đầu tư, nâng cấp hạ tầng giao thông (sân bay, đường cao tốc, cảng du lịch) tại khu vực đó, tạo nên mối quan hệ tương hỗ, cùng thúc đẩy nhau phát triển giữa hai ngành."
@@ -3597,12 +3597,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất giải pháp phát triển du lịch bền vững gắn với bảo vệ tài nguyên và môi trường tại các điểm du lịch nổi tiếng của nước ta.",
     "options": [
+      "Không cần bất kì biện pháp bảo vệ môi trường nào tại các khu du lịch",
       "Quy hoạch hợp lí sức chứa du khách, nâng cao ý thức bảo vệ môi trường của cả du khách và cộng đồng địa phương, đầu tư hạ tầng xử lí chất thải, đồng thời phát triển các mô hình du lịch sinh thái, du lịch cộng đồng gắn với bảo tồn tài nguyên thiên nhiên và văn hoá bản địa",
       "Khai thác tối đa tài nguyên du lịch mà không cần quan tâm đến khả năng chịu tải của môi trường",
-      "Cấm hoàn toàn mọi hoạt động du lịch tại các điểm đến nổi tiếng",
-      "Không cần bất kì biện pháp bảo vệ môi trường nào tại các khu du lịch"
+      "Cấm hoàn toàn mọi hoạt động du lịch tại các điểm đến nổi tiếng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Quy hoạch hợp lí sức chứa du khách, nâng cao ý thức bảo vệ môi trường của cả du khách và cộng đồng địa phương, đầu tư hạ tầng xử lí chất thải, đồng thời phát triển các mô hình du lịch sinh thái, du lịch cộng đồng gắn với bảo tồn tài nguyên thiên nhiên và văn hoá bản địa",
     "hint": "Cân bằng giữa khai thác kinh tế du lịch và bảo tồn tài nguyên lâu dài.",
     "explanation": "Để phát triển du lịch bền vững, cần quy hoạch hợp lí sức chứa du khách tại từng điểm đến, tránh tình trạng quá tải gây ô nhiễm và xuống cấp tài nguyên; nâng cao ý thức bảo vệ môi trường của du khách và cộng đồng địa phương; đầu tư đồng bộ hạ tầng xử lí rác thải, nước thải; đồng thời khuyến khích phát triển các mô hình du lịch sinh thái, du lịch cộng đồng gắn liền với bảo tồn tài nguyên thiên nhiên và bản sắc văn hoá địa phương, đảm bảo lợi ích kinh tế lâu dài song hành với bảo vệ môi trường."
@@ -3618,12 +3618,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cách mạng tháng Mười Nga do ai lãnh đạo?",
     "options": [
+      "Xta-lin",
       "V.I. Lê-nin",
       "Nguyễn Ái Quốc",
-      "C. Mác",
-      "Xta-lin"
+      "C. Mác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "V.I. Lê-nin",
     "hint": "Đã học ở tuần 1.",
     "explanation": "V.I. Lê-nin là lãnh tụ trực tiếp lãnh đạo Cách mạng tháng Mười Nga năm 1917."
@@ -3639,12 +3639,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đảng Cộng sản Việt Nam được thành lập vào năm nào?",
     "options": [
+      "1945",
       "1930",
-      "1925",
       "1911",
-      "1945"
+      "1925"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1930",
     "hint": "Đã học ở tuần 6.",
     "explanation": "Đảng Cộng sản Việt Nam được thành lập đầu năm 1930 trên cơ sở hợp nhất ba tổ chức cộng sản."
@@ -3661,8 +3661,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đỉnh cao của phong trào cách mạng 1930-1931 là sự kiện nào?",
     "options": [
       "Xô viết Nghệ - Tĩnh",
-      "Cách mạng tháng Tám",
       "Khởi nghĩa Yên Bái",
+      "Cách mạng tháng Tám",
       "Phong trào Đông Dương Đại hội"
     ],
     "correctIndex": 0,
@@ -3681,12 +3681,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập vào ngày nào?",
     "options": [
+      "9/3/1945",
       "2/9/1945",
       "19/8/1945",
-      "9/3/1945",
       "22/12/1944"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "2/9/1945",
     "hint": "Đã học ở tuần 13.",
     "explanation": "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hoà."
@@ -3703,9 +3703,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Mặt trận Việt Minh được thành lập tại Hội nghị Trung ương Đảng nào?",
     "options": [
       "Hội nghị Trung ương lần thứ 8 (5/1941)",
+      "Hội nghị Tân Trào (8/1945)",
       "Hội nghị hợp nhất các tổ chức cộng sản (1930)",
-      "Hội nghị Đông Dương Đại hội (1936)",
-      "Hội nghị Tân Trào (8/1945)"
+      "Hội nghị Đông Dương Đại hội (1936)"
     ],
     "correctIndex": 0,
     "correctAnswer": "Hội nghị Trung ương lần thứ 8 (5/1941)",
@@ -3725,8 +3725,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Vì Nhật đầu hàng Đồng minh trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo khoảng trống quyền lực thuận lợi hiếm có",
       "Vì đây là lần đầu tiên nhân dân ta tổ chức đấu tranh chống thực dân Pháp",
-      "Vì thực dân Pháp tự nguyện trao trả độc lập cho Việt Nam",
-      "Vì quân Đồng minh trực tiếp giúp đỡ giành chính quyền"
+      "Vì quân Đồng minh trực tiếp giúp đỡ giành chính quyền",
+      "Vì thực dân Pháp tự nguyện trao trả độc lập cho Việt Nam"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì Nhật đầu hàng Đồng minh trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo khoảng trống quyền lực thuận lợi hiếm có",
@@ -3744,12 +3744,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đồng bằng sông Cửu Long được coi là vựa lúa lớn nhất cả nước?",
     "options": [
+      "Vì vùng này có khí hậu lạnh giá quanh năm",
       "Vì có diện tích rộng, đất phù sa màu mỡ được bồi đắp thường xuyên, khí hậu thuận lợi cho canh tác lúa nước quanh năm",
-      "Vì đây là vùng có mật độ dân số cao nhất cả nước",
       "Vì vùng này tập trung nhiều khu công nghiệp nhất cả nước",
-      "Vì vùng này có khí hậu lạnh giá quanh năm"
+      "Vì đây là vùng có mật độ dân số cao nhất cả nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì có diện tích rộng, đất phù sa màu mỡ được bồi đắp thường xuyên, khí hậu thuận lợi cho canh tác lúa nước quanh năm",
     "hint": "Đã học ở tuần 14.",
     "explanation": "Đồng bằng sông Cửu Long có diện tích rộng lớn, đất phù sa màu mỡ được bồi đắp hằng năm, khí hậu nóng ẩm thuận lợi, là vựa lúa lớn nhất cả nước."
@@ -3765,12 +3765,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đông Nam Bộ trở thành vùng công nghiệp phát triển nhất cả nước?",
     "options": [
-      "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn",
-      "Vì vùng này có trữ lượng than đá lớn nhất cả nước",
       "Vì vùng này có khí hậu lạnh quanh năm thuận lợi cho công nghiệp nặng",
-      "Vì vùng này không cần đến nguồn vốn đầu tư nước ngoài"
+      "Vì vùng này có trữ lượng than đá lớn nhất cả nước",
+      "Vì vùng này không cần đến nguồn vốn đầu tư nước ngoài",
+      "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn",
     "hint": "Đã học ở tuần 15.",
     "explanation": "Đông Nam Bộ có vị trí địa lí thuận lợi, hạ tầng giao thông - cảng biển phát triển, nguồn lao động có tay nghề và khả năng thu hút vốn đầu tư lớn, trở thành vùng công nghiệp phát triển nhất cả nước."
@@ -3828,12 +3828,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến tranh thế giới thứ hai bùng nổ vào năm nào?",
     "options": [
-      "1939",
+      "1945",
       "1929",
-      "1917",
-      "1945"
+      "1939",
+      "1917"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "1939",
     "hint": "Đã học ở tuần 4.",
     "explanation": "Ngày 1/9/1939, Đức tấn công Ba Lan, mở đầu Chiến tranh thế giới thứ hai."
@@ -3851,8 +3851,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "1911",
       "1920",
-      "1930",
-      "1941"
+      "1941",
+      "1930"
     ],
     "correctIndex": 0,
     "correctAnswer": "1911",
@@ -3870,12 +3870,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đội Việt Nam Tuyên truyền Giải phóng quân thành lập vào ngày nào?",
     "options": [
-      "22/12/1944",
-      "19/8/1945",
       "9/3/1945",
-      "2/9/1945"
+      "2/9/1945",
+      "19/8/1945",
+      "22/12/1944"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "22/12/1944",
     "hint": "Đã học ở tuần 12.",
     "explanation": "Ngày 22/12/1944, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập, tiền thân của Quân đội nhân dân Việt Nam."
@@ -3891,12 +3891,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng nào là vựa lúa lớn nhất cả nước?",
     "options": [
-      "Đồng bằng sông Cửu Long",
       "Đông Nam Bộ",
+      "Trung du miền núi Bắc Bộ",
       "Tây Nguyên",
-      "Trung du miền núi Bắc Bộ"
+      "Đồng bằng sông Cửu Long"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đồng bằng sông Cửu Long",
     "hint": "Đã học ở tuần 14.",
     "explanation": "Đồng bằng sông Cửu Long là vựa lúa lớn nhất cả nước nhờ diện tích rộng và đất phù sa màu mỡ."
@@ -3912,12 +3912,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Cách mạng tháng Mười Nga được coi là cuộc cách mạng vô sản đầu tiên thành công trên thế giới?",
     "options": [
+      "Vì cách mạng này không làm thay đổi bất kì thể chế chính trị nào",
       "Vì giai cấp công nhân liên minh với nông dân lật đổ chính quyền tư sản, lập nên chính quyền Xô viết của công nông",
       "Vì đây là cuộc cách mạng đầu tiên trong lịch sử loài người",
-      "Vì cách mạng này không làm thay đổi bất kì thể chế chính trị nào",
       "Vì cách mạng do giai cấp tư sản lãnh đạo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì giai cấp công nhân liên minh với nông dân lật đổ chính quyền tư sản, lập nên chính quyền Xô viết của công nông",
     "hint": "Đã học ở tuần 1.",
     "explanation": "Cách mạng tháng Mười do giai cấp công nhân liên minh với nông dân lãnh đạo, lật đổ chính quyền tư sản, thiết lập chính quyền Xô viết của công nông, nên được coi là cuộc cách mạng vô sản đầu tiên thành công trên thế giới."
@@ -3933,12 +3933,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sự kiện nào tạo ra thời cơ \"ngàn năm có một\" để Đảng ta phát động Tổng khởi nghĩa tháng Tám 1945?",
     "options": [
-      "Phát xít Nhật đầu hàng Đồng minh (giữa tháng 8/1945)",
-      "Nhật đảo chính Pháp (9/3/1945)",
       "Hội nghị Trung ương lần thứ 8 (5/1941)",
-      "Chiến tranh thế giới thứ hai bùng nổ (1939)"
+      "Nhật đảo chính Pháp (9/3/1945)",
+      "Chiến tranh thế giới thứ hai bùng nổ (1939)",
+      "Phát xít Nhật đầu hàng Đồng minh (giữa tháng 8/1945)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Phát xít Nhật đầu hàng Đồng minh (giữa tháng 8/1945)",
     "hint": "Đã học ở tuần 13.",
     "explanation": "Sự kiện phát xít Nhật đầu hàng Đồng minh giữa tháng 8/1945 tạo ra khoảng trống quyền lực thuận lợi hiếm có để Đảng ta phát động Tổng khởi nghĩa giành chính quyền."
@@ -3954,12 +3954,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần đẩy mạnh chuyển dịch cơ cấu lao động và nâng cao chất lượng nguồn nhân lực ở nước ta?",
     "options": [
-      "Vì lao động qua đào tạo còn thấp trong khi yêu cầu công nghiệp hoá, hiện đại hoá và hội nhập quốc tế ngày càng cao",
-      "Vì nguồn lao động nước ta đã đạt chất lượng cao nhất thế giới",
       "Vì nước ta không cần tham gia hội nhập kinh tế quốc tế",
+      "Vì nguồn lao động nước ta đã đạt chất lượng cao nhất thế giới",
+      "Vì lao động qua đào tạo còn thấp trong khi yêu cầu công nghiệp hoá, hiện đại hoá và hội nhập quốc tế ngày càng cao",
       "Vì cơ cấu lao động nước ta đã hoàn toàn hợp lí, không cần thay đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì lao động qua đào tạo còn thấp trong khi yêu cầu công nghiệp hoá, hiện đại hoá và hội nhập quốc tế ngày càng cao",
     "hint": "Đã học ở tuần 8.",
     "explanation": "Trong bối cảnh công nghiệp hoá, hiện đại hoá và hội nhập quốc tế, trong khi tỉ lệ lao động qua đào tạo ở nước ta còn thấp, cần đẩy mạnh chuyển dịch cơ cấu lao động và nâng cao chất lượng nguồn nhân lực để đáp ứng yêu cầu phát triển."
@@ -3975,12 +3975,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Điểm nổi bật trong Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam là gì?",
     "options": [
-      "Kết hợp đúng đắn vấn đề dân tộc và giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu",
-      "Chỉ tập trung đấu tranh giai cấp, bỏ qua vấn đề dân tộc",
       "Chủ trương duy trì lâu dài chế độ thuộc địa",
-      "Không đề cập đến vấn đề ruộng đất của nông dân"
+      "Không đề cập đến vấn đề ruộng đất của nông dân",
+      "Kết hợp đúng đắn vấn đề dân tộc và giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu",
+      "Chỉ tập trung đấu tranh giai cấp, bỏ qua vấn đề dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Kết hợp đúng đắn vấn đề dân tộc và giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu",
     "hint": "Đã học ở tuần 6.",
     "explanation": "Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo kết hợp đúng đắn vấn đề dân tộc với vấn đề giai cấp, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, phù hợp với hoàn cảnh Việt Nam là nước thuộc địa."
@@ -4017,12 +4017,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất định hướng phát triển kinh tế - xã hội bền vững cho nước ta trên cơ sở kết hợp hợp lí giữa nông nghiệp, công nghiệp và dịch vụ.",
     "options": [
-      "Đẩy mạnh ứng dụng khoa học công nghệ để nâng cao năng suất nông nghiệp, phát triển công nghiệp chế biến gắn với vùng nguyên liệu, đồng thời mở rộng các ngành dịch vụ (giao thông, du lịch, thương mại) hỗ trợ lưu thông sản phẩm, tạo chuỗi giá trị khép kín và bền vững giữa ba khu vực kinh tế",
       "Chỉ tập trung phát triển duy nhất một ngành kinh tế, bỏ qua hai ngành còn lại",
-      "Phát triển ba ngành kinh tế hoàn toàn tách biệt, không có sự liên kết",
-      "Không cần quan tâm đến yếu tố bền vững trong phát triển kinh tế"
+      "Đẩy mạnh ứng dụng khoa học công nghệ để nâng cao năng suất nông nghiệp, phát triển công nghiệp chế biến gắn với vùng nguyên liệu, đồng thời mở rộng các ngành dịch vụ (giao thông, du lịch, thương mại) hỗ trợ lưu thông sản phẩm, tạo chuỗi giá trị khép kín và bền vững giữa ba khu vực kinh tế",
+      "Không cần quan tâm đến yếu tố bền vững trong phát triển kinh tế",
+      "Phát triển ba ngành kinh tế hoàn toàn tách biệt, không có sự liên kết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đẩy mạnh ứng dụng khoa học công nghệ để nâng cao năng suất nông nghiệp, phát triển công nghiệp chế biến gắn với vùng nguyên liệu, đồng thời mở rộng các ngành dịch vụ (giao thông, du lịch, thương mại) hỗ trợ lưu thông sản phẩm, tạo chuỗi giá trị khép kín và bền vững giữa ba khu vực kinh tế",
     "hint": "Tổng hợp kiến thức các tuần 14, 15, 16.",
     "explanation": "Để phát triển kinh tế - xã hội bền vững, cần đẩy mạnh ứng dụng khoa học công nghệ nâng cao năng suất, chất lượng nông sản; phát triển công nghiệp chế biến gắn chặt với vùng nguyên liệu nông - lâm - ngư nghiệp để nâng cao giá trị gia tăng; đồng thời mở rộng các ngành dịch vụ (giao thông vận tải, thương mại, du lịch) nhằm kết nối, thúc đẩy lưu thông sản phẩm giữa các vùng miền - từ đó hình thành chuỗi giá trị khép kín, hiệu quả và bền vững giữa ba khu vực kinh tế nông nghiệp, công nghiệp và dịch vụ."
@@ -4038,12 +4038,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Trật tự thế giới được hình thành sau Chiến tranh thế giới thứ hai gọi là gì?",
     "options": [
-      "Trật tự hai cực Ianta",
-      "Trật tự đa cực",
       "Trật tự Véc-xai - Oa-sinh-tơn",
-      "Trật tự đơn cực"
+      "Trật tự đa cực",
+      "Trật tự đơn cực",
+      "Trật tự hai cực Ianta"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Trật tự hai cực Ianta",
     "hint": "Được xác lập tại Hội nghị Ianta năm 1945.",
     "explanation": "Trật tự hai cực Ianta được hình thành sau Chiến tranh thế giới thứ hai, do hai siêu cường Liên Xô và Mỹ đứng đầu hai phe, chi phối quan hệ quốc tế trong nhiều thập kỉ."
@@ -4080,12 +4080,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Mục tiêu hàng đầu của tổ chức Liên Hợp Quốc là gì?",
     "options": [
-      "Duy trì hoà bình và an ninh thế giới",
       "Chỉ hỗ trợ phát triển kinh tế cho các nước lớn",
-      "Thành lập một chính phủ chung cho toàn thế giới",
-      "Xoá bỏ hoàn toàn biên giới giữa các quốc gia"
+      "Duy trì hoà bình và an ninh thế giới",
+      "Xoá bỏ hoàn toàn biên giới giữa các quốc gia",
+      "Thành lập một chính phủ chung cho toàn thế giới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Duy trì hoà bình và an ninh thế giới",
     "hint": "Đây là mục tiêu cốt lõi được ghi trong Hiến chương.",
     "explanation": "Theo Hiến chương, mục tiêu hàng đầu của Liên Hợp Quốc là duy trì hoà bình và an ninh thế giới, phát triển mối quan hệ hữu nghị giữa các dân tộc và thúc đẩy hợp tác quốc tế."
@@ -4101,12 +4101,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến tranh lạnh là cuộc đối đầu căng thẳng giữa hai cường quốc nào?",
     "options": [
-      "Mỹ và Liên Xô",
+      "Trung Quốc và Ấn Độ",
       "Anh và Pháp",
       "Đức và Nhật Bản",
-      "Trung Quốc và Ấn Độ"
+      "Mỹ và Liên Xô"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mỹ và Liên Xô",
     "hint": "Đây là hai cường quốc đứng đầu hai phe đối lập sau 1945.",
     "explanation": "Chiến tranh lạnh là cuộc đối đầu căng thẳng, kéo dài giữa hai siêu cường Mỹ và Liên Xô cùng hai phe tư bản chủ nghĩa và xã hội chủ nghĩa sau Chiến tranh thế giới thứ hai."
@@ -4143,12 +4143,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao nói Chiến tranh lạnh đã gây ra tình trạng \"vừa đối đầu vừa kiềm chế\" trong quan hệ quốc tế?",
     "options": [
-      "Vì hai phe chạy đua vũ trang, đối đầu gay gắt về ý thức hệ nhưng đồng thời tránh xảy ra một cuộc chiến tranh thế giới trực tiếp giữa hai siêu cường",
-      "Vì hai phe hoàn toàn không có bất kì mâu thuẫn nào với nhau",
+      "Vì đây là giai đoạn hoà bình tuyệt đối, không có xung đột nào xảy ra",
       "Vì chiến tranh lạnh đã dẫn đến một cuộc chiến tranh thế giới thứ ba thực sự",
-      "Vì đây là giai đoạn hoà bình tuyệt đối, không có xung đột nào xảy ra"
+      "Vì hai phe hoàn toàn không có bất kì mâu thuẫn nào với nhau",
+      "Vì hai phe chạy đua vũ trang, đối đầu gay gắt về ý thức hệ nhưng đồng thời tránh xảy ra một cuộc chiến tranh thế giới trực tiếp giữa hai siêu cường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì hai phe chạy đua vũ trang, đối đầu gay gắt về ý thức hệ nhưng đồng thời tránh xảy ra một cuộc chiến tranh thế giới trực tiếp giữa hai siêu cường",
     "hint": "Chiến tranh lạnh diễn ra chủ yếu thông qua chạy đua vũ trang, chiến tranh cục bộ, không trực tiếp đối đầu quân sự giữa Mỹ và Liên Xô.",
     "explanation": "Trong thời kì Chiến tranh lạnh, Mỹ và Liên Xô cùng hai phe đối đầu gay gắt về ý thức hệ, chạy đua vũ trang, lập các khối quân sự và can thiệp vào nhiều cuộc chiến tranh cục bộ (như ở Việt Nam, Triều Tiên); tuy nhiên hai siêu cường luôn kiềm chế, tránh xảy ra xung đột quân sự trực tiếp có thể dẫn tới chiến tranh hạt nhân huỷ diệt, tạo nên tình trạng \"vừa đối đầu vừa kiềm chế\" kéo dài suốt nhiều thập kỉ."
@@ -4164,12 +4164,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyên tắc hoạt động cơ bản của tổ chức Liên Hợp Quốc là gì?",
     "options": [
-      "Bình đẳng chủ quyền giữa các quốc gia và quyền tự quyết của các dân tộc, không can thiệp vào công việc nội bộ của bất kì nước nào",
-      "Chỉ các nước lớn mới có quyền quyết định mọi vấn đề quốc tế",
       "Cho phép các nước lớn can thiệp tuỳ ý vào công việc nội bộ nước khác",
-      "Xoá bỏ hoàn toàn chủ quyền của các quốc gia thành viên"
+      "Bình đẳng chủ quyền giữa các quốc gia và quyền tự quyết của các dân tộc, không can thiệp vào công việc nội bộ của bất kì nước nào",
+      "Xoá bỏ hoàn toàn chủ quyền của các quốc gia thành viên",
+      "Chỉ các nước lớn mới có quyền quyết định mọi vấn đề quốc tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bình đẳng chủ quyền giữa các quốc gia và quyền tự quyết của các dân tộc, không can thiệp vào công việc nội bộ của bất kì nước nào",
     "hint": "Đây là những nguyên tắc nền tảng được ghi trong Hiến chương Liên Hợp Quốc.",
     "explanation": "Hiến chương Liên Hợp Quốc quy định các nguyên tắc hoạt động cơ bản như bình đẳng chủ quyền giữa các quốc gia, tôn trọng quyền tự quyết của các dân tộc, không can thiệp vào công việc nội bộ của bất kì nước nào và giải quyết tranh chấp quốc tế bằng biện pháp hoà bình."
@@ -4185,12 +4185,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việt Nam gia nhập tổ chức Liên Hợp Quốc vào năm nào?",
     "options": [
-      "1977",
-      "1945",
       "1954",
-      "1995"
+      "1995",
+      "1977",
+      "1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "1977",
     "hint": "Sau khi đất nước thống nhất.",
     "explanation": "Năm 1977, hai năm sau khi đất nước hoàn toàn thống nhất, Việt Nam chính thức trở thành thành viên của tổ chức Liên Hợp Quốc."
@@ -4206,12 +4206,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao có thể coi trật tự hai cực Ianta là một trong những nhân tố quan trọng chi phối các mối quan hệ quốc tế trong gần nửa thế kỉ sau Chiến tranh thế giới thứ hai?",
     "options": [
-      "Vì trật tự này phân chia thế giới thành hai phe đối lập về ý thức hệ do hai siêu cường đứng đầu, mọi biến động chính trị, quân sự lớn trên thế giới (chiến tranh cục bộ, phong trào giải phóng dân tộc) đều gắn liền hoặc chịu tác động của cuộc đối đầu Đông - Tây này",
-      "Vì trật tự này không có bất kì ảnh hưởng nào đến quan hệ quốc tế",
       "Vì trật tự này chỉ tồn tại trong một thời gian rất ngắn, không quá một năm",
-      "Vì trật tự này chỉ ảnh hưởng đến duy nhất khu vực châu Âu"
+      "Vì trật tự này chỉ ảnh hưởng đến duy nhất khu vực châu Âu",
+      "Vì trật tự này không có bất kì ảnh hưởng nào đến quan hệ quốc tế",
+      "Vì trật tự này phân chia thế giới thành hai phe đối lập về ý thức hệ do hai siêu cường đứng đầu, mọi biến động chính trị, quân sự lớn trên thế giới (chiến tranh cục bộ, phong trào giải phóng dân tộc) đều gắn liền hoặc chịu tác động của cuộc đối đầu Đông - Tây này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì trật tự này phân chia thế giới thành hai phe đối lập về ý thức hệ do hai siêu cường đứng đầu, mọi biến động chính trị, quân sự lớn trên thế giới (chiến tranh cục bộ, phong trào giải phóng dân tộc) đều gắn liền hoặc chịu tác động của cuộc đối đầu Đông - Tây này",
     "hint": "Xem xét phạm vi và thời gian ảnh hưởng của cục diện hai cực trong lịch sử thế giới hiện đại.",
     "explanation": "Trật tự hai cực Ianta phân chia thế giới thành hai phe tư bản chủ nghĩa (do Mỹ đứng đầu) và xã hội chủ nghĩa (do Liên Xô đứng đầu), tồn tại kéo dài từ 1945 đến khi Liên Xô tan rã (1991); trong suốt thời gian đó, hầu hết các sự kiện chính trị, quân sự lớn trên thế giới như các cuộc chiến tranh cục bộ, phong trào giải phóng dân tộc đều ít nhiều chịu tác động, chi phối bởi cuộc đối đầu Đông - Tây giữa hai phe, khẳng định vai trò chi phối sâu rộng của trật tự này đối với quan hệ quốc tế trong gần nửa thế kỉ."
@@ -4227,12 +4227,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đánh giá vai trò của Liên Hợp Quốc đối với hoà bình, an ninh thế giới và sự phát triển của các quốc gia thành viên, trong đó có Việt Nam.",
     "options": [
-      "Liên Hợp Quốc đã góp phần quan trọng ngăn chặn nhiều cuộc xung đột leo thang thành chiến tranh lớn, hỗ trợ giải quyết các vấn đề toàn cầu (nhân đạo, môi trường, y tế) và hỗ trợ Việt Nam trong công cuộc tái thiết, phát triển kinh tế - xã hội sau chiến tranh",
-      "Liên Hợp Quốc hoàn toàn không có bất kì vai trò nào đối với hoà bình thế giới",
+      "Liên Hợp Quốc là nguyên nhân trực tiếp gây ra mọi cuộc chiến tranh trên thế giới",
       "Liên Hợp Quốc chỉ mang lại lợi ích cho các nước lớn, không hỗ trợ gì cho Việt Nam",
-      "Liên Hợp Quốc là nguyên nhân trực tiếp gây ra mọi cuộc chiến tranh trên thế giới"
+      "Liên Hợp Quốc hoàn toàn không có bất kì vai trò nào đối với hoà bình thế giới",
+      "Liên Hợp Quốc đã góp phần quan trọng ngăn chặn nhiều cuộc xung đột leo thang thành chiến tranh lớn, hỗ trợ giải quyết các vấn đề toàn cầu (nhân đạo, môi trường, y tế) và hỗ trợ Việt Nam trong công cuộc tái thiết, phát triển kinh tế - xã hội sau chiến tranh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Liên Hợp Quốc đã góp phần quan trọng ngăn chặn nhiều cuộc xung đột leo thang thành chiến tranh lớn, hỗ trợ giải quyết các vấn đề toàn cầu (nhân đạo, môi trường, y tế) và hỗ trợ Việt Nam trong công cuộc tái thiết, phát triển kinh tế - xã hội sau chiến tranh",
     "hint": "Liên hệ vai trò của các tổ chức thuộc Liên Hợp Quốc (UNICEF, WHO, UNDP...) đối với Việt Nam.",
     "explanation": "Trong hơn 75 năm hoạt động, Liên Hợp Quốc đã góp phần quan trọng vào việc duy trì hoà bình, ngăn chặn nhiều cuộc xung đột leo thang, thúc đẩy giải quyết các vấn đề toàn cầu như xoá đói giảm nghèo, y tế, môi trường, biến đổi khí hậu; đối với Việt Nam, từ khi gia nhập năm 1977, các tổ chức thuộc Liên Hợp Quốc (như UNICEF, WHO, UNDP, FAO) đã hỗ trợ tích cực cho công cuộc tái thiết đất nước sau chiến tranh và phát triển kinh tế - xã hội, xoá đói giảm nghèo, nâng cao chất lượng cuộc sống người dân."
@@ -4248,12 +4248,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sau Chiến tranh thế giới thứ hai, phong trào giải phóng dân tộc phát triển mạnh mẽ nhất ở khu vực nào?",
     "options": [
-      "Á, Phi và Mỹ La-tinh",
       "Bắc Mỹ và Tây Âu",
       "Bắc Âu",
-      "Châu Đại Dương"
+      "Châu Đại Dương",
+      "Á, Phi và Mỹ La-tinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Á, Phi và Mỹ La-tinh",
     "hint": "Đây là các khu vực từng là thuộc địa của thực dân phương Tây.",
     "explanation": "Sau Chiến tranh thế giới thứ hai, phong trào giải phóng dân tộc phát triển mạnh mẽ ở châu Á, châu Phi và khu vực Mỹ La-tinh, lần lượt đánh đổ ách thống trị của chủ nghĩa thực dân."
@@ -4290,12 +4290,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nước Cộng hoà Nhân dân Trung Hoa được thành lập vào năm nào?",
     "options": [
+      "1911",
       "1949",
-      "1945",
       "1954",
-      "1911"
+      "1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1949",
     "hint": "Sau thắng lợi của cách mạng dân tộc dân chủ nhân dân.",
     "explanation": "Ngày 1/10/1949, nước Cộng hoà Nhân dân Trung Hoa được thành lập, kết thúc hơn 100 năm bị đế quốc nô dịch và hàng nghìn năm chế độ phong kiến."
@@ -4311,12 +4311,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phong trào giải phóng dân tộc ở châu Phi diễn ra sớm và mạnh mẽ nhất ở khu vực nào?",
     "options": [
-      "Bắc Phi",
-      "Nam Phi",
       "Đông Phi",
-      "Trung Phi"
+      "Trung Phi",
+      "Bắc Phi",
+      "Nam Phi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bắc Phi",
     "hint": "Ai Cập là một trong những nước tiêu biểu của khu vực này.",
     "explanation": "Bắc Phi là khu vực có phong trào giải phóng dân tộc diễn ra sớm và mạnh mẽ, tiêu biểu là cuộc đấu tranh giành độc lập của Ai Cập, An-giê-ri."
@@ -4332,12 +4332,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao phong trào giải phóng dân tộc ở Á, Phi, Mỹ La-tinh sau Chiến tranh thế giới thứ hai lại phát triển mạnh mẽ hơn giai đoạn trước?",
     "options": [
-      "Vì các nước đế quốc bị suy yếu nghiêm trọng sau chiến tranh, đồng thời phong trào được cổ vũ bởi thắng lợi của Cách mạng tháng Mười Nga và Chiến tranh thế giới thứ hai",
+      "Vì các nước Á, Phi, Mỹ La-tinh nhận được sự viện trợ hoàn toàn từ các nước đế quốc",
       "Vì các nước đế quốc chủ động trao trả độc lập ngay sau chiến tranh mà không có bất kì sự đấu tranh nào",
-      "Vì phong trào giải phóng dân tộc không hề tồn tại trước Chiến tranh thế giới thứ hai",
-      "Vì các nước Á, Phi, Mỹ La-tinh nhận được sự viện trợ hoàn toàn từ các nước đế quốc"
+      "Vì các nước đế quốc bị suy yếu nghiêm trọng sau chiến tranh, đồng thời phong trào được cổ vũ bởi thắng lợi của Cách mạng tháng Mười Nga và Chiến tranh thế giới thứ hai",
+      "Vì phong trào giải phóng dân tộc không hề tồn tại trước Chiến tranh thế giới thứ hai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì các nước đế quốc bị suy yếu nghiêm trọng sau chiến tranh, đồng thời phong trào được cổ vũ bởi thắng lợi của Cách mạng tháng Mười Nga và Chiến tranh thế giới thứ hai",
     "hint": "Xem xét sự suy yếu của các nước đế quốc thực dân sau chiến tranh và tác động cổ vũ từ các sự kiện cách mạng lớn.",
     "explanation": "Sau Chiến tranh thế giới thứ hai, các nước đế quốc thực dân (Anh, Pháp) bị suy yếu nghiêm trọng cả về kinh tế lẫn quân sự; cùng với đó, thắng lợi của Cách mạng tháng Mười Nga trước đó và tinh thần dân tộc được hun đúc qua chiến tranh đã cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa, khiến phong trào phát triển sôi nổi, rộng khắp hơn nhiều so với giai đoạn trước."
@@ -4354,9 +4354,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Thắng lợi của cách mạng Trung Quốc (1949) có ý nghĩa quốc tế như thế nào?",
     "options": [
       "Kết thúc ách nô dịch của đế quốc và chế độ phong kiến, tăng cường lực lượng cho hệ thống xã hội chủ nghĩa và cổ vũ phong trào giải phóng dân tộc châu Á",
-      "Không có bất kì ý nghĩa quốc tế nào đáng chú ý",
+      "Chấm dứt hoàn toàn mọi phong trào cách mạng ở châu Á",
       "Làm suy yếu hoàn toàn hệ thống xã hội chủ nghĩa thế giới",
-      "Chấm dứt hoàn toàn mọi phong trào cách mạng ở châu Á"
+      "Không có bất kì ý nghĩa quốc tế nào đáng chú ý"
     ],
     "correctIndex": 0,
     "correctAnswer": "Kết thúc ách nô dịch của đế quốc và chế độ phong kiến, tăng cường lực lượng cho hệ thống xã hội chủ nghĩa và cổ vũ phong trào giải phóng dân tộc châu Á",
@@ -4375,8 +4375,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao khu vực Mỹ La-tinh được mệnh danh là \"Lục địa bùng cháy\" trong phong trào đấu tranh giải phóng dân tộc và dân chủ nửa sau thế kỉ XX?",
     "options": [
       "Vì phong trào đấu tranh chống chế độ độc tài thân Mỹ và giành độc lập, dân chủ diễn ra sôi nổi, liên tục ở hầu khắp các nước trong khu vực này",
-      "Vì khu vực này thường xuyên xảy ra cháy rừng do khí hậu khô hạn",
       "Vì đây là khu vực duy nhất trên thế giới không có bất kì phong trào đấu tranh nào",
+      "Vì khu vực này thường xuyên xảy ra cháy rừng do khí hậu khô hạn",
       "Vì các nước Mỹ La-tinh hoàn toàn ủng hộ chính sách của Mỹ trong khu vực"
     ],
     "correctIndex": 0,
@@ -4395,12 +4395,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Sau khi giành độc lập, nhiều nước Á, Phi, Mỹ La-tinh phải đối mặt với những khó khăn, thách thức nào?",
     "options": [
-      "Nghèo đói, lạc hậu, nợ nần, xung đột sắc tộc, tôn giáo và tình trạng bất ổn chính trị",
       "Không phải đối mặt với bất kì khó khăn nào sau khi giành độc lập",
       "Ngay lập tức trở thành các cường quốc kinh tế hàng đầu thế giới",
+      "Nghèo đói, lạc hậu, nợ nần, xung đột sắc tộc, tôn giáo và tình trạng bất ổn chính trị",
       "Hoàn toàn không còn chịu ảnh hưởng từ các nước lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nghèo đói, lạc hậu, nợ nần, xung đột sắc tộc, tôn giáo và tình trạng bất ổn chính trị",
     "hint": "Độc lập chính trị không đồng nghĩa với phát triển kinh tế - xã hội ngay lập tức.",
     "explanation": "Sau khi giành được độc lập về chính trị, nhiều nước Á, Phi, Mỹ La-tinh vẫn phải đối mặt với muôn vàn khó khăn như nền kinh tế nghèo nàn, lạc hậu, nợ nần chồng chất, xung đột sắc tộc, tôn giáo và tình trạng bất ổn chính trị kéo dài, đặt ra thách thức lớn trong công cuộc xây dựng và phát triển đất nước."
@@ -4437,12 +4437,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nhận xét về ý nghĩa của phong trào giải phóng dân tộc ở Á, Phi, Mỹ La-tinh đối với cục diện chính trị thế giới nửa sau thế kỉ XX.",
     "options": [
-      "Làm sụp đổ hệ thống thuộc địa của chủ nghĩa thực dân cũ, làm xuất hiện hơn 100 quốc gia độc lập mới, góp phần làm thay đổi căn bản bản đồ chính trị thế giới và tác động sâu sắc đến cục diện quan hệ quốc tế thời kì Chiến tranh lạnh",
       "Không có bất kì tác động nào đến cục diện chính trị thế giới",
       "Củng cố vững chắc hơn hệ thống thuộc địa của chủ nghĩa thực dân",
+      "Làm sụp đổ hệ thống thuộc địa của chủ nghĩa thực dân cũ, làm xuất hiện hơn 100 quốc gia độc lập mới, góp phần làm thay đổi căn bản bản đồ chính trị thế giới và tác động sâu sắc đến cục diện quan hệ quốc tế thời kì Chiến tranh lạnh",
       "Chỉ ảnh hưởng trong phạm vi nội bộ từng quốc gia, không có ý nghĩa quốc tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Làm sụp đổ hệ thống thuộc địa của chủ nghĩa thực dân cũ, làm xuất hiện hơn 100 quốc gia độc lập mới, góp phần làm thay đổi căn bản bản đồ chính trị thế giới và tác động sâu sắc đến cục diện quan hệ quốc tế thời kì Chiến tranh lạnh",
     "hint": "Xem xét quy mô và tác động lâu dài của làn sóng phi thực dân hoá đối với bản đồ chính trị thế giới.",
     "explanation": "Phong trào giải phóng dân tộc mạnh mẽ ở Á, Phi, Mỹ La-tinh nửa sau thế kỉ XX đã làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân cũ, dẫn tới sự ra đời của hơn 100 quốc gia độc lập mới trên thế giới, làm thay đổi căn bản bản đồ chính trị thế giới; đồng thời các quốc gia mới độc lập này (phần lớn theo phong trào Không liên kết) cũng trở thành một lực lượng chính trị quan trọng, có tác động đáng kể đến cục diện quan hệ quốc tế trong thời kì Chiến tranh lạnh."
@@ -4458,12 +4458,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Toàn quốc kháng chiến chống thực dân Pháp bùng nổ vào ngày nào?",
     "options": [
-      "19/12/1946",
-      "23/9/1945",
       "2/9/1945",
+      "23/9/1945",
+      "19/12/1946",
       "7/5/1954"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "19/12/1946",
     "hint": "Sau lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh.",
     "explanation": "Đêm 19/12/1946, hưởng ứng Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh, nhân dân cả nước đồng loạt đứng lên kháng chiến chống thực dân Pháp."
@@ -4479,12 +4479,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến dịch nào đã làm phá sản hoàn toàn kế hoạch \"đánh nhanh thắng nhanh\" của thực dân Pháp?",
     "options": [
-      "Chiến dịch Việt Bắc thu - đông 1947",
-      "Chiến dịch Biên giới thu - đông 1950",
       "Chiến dịch Điện Biên Phủ 1954",
-      "Chiến dịch Hồ Chí Minh 1975"
+      "Chiến dịch Hồ Chí Minh 1975",
+      "Chiến dịch Việt Bắc thu - đông 1947",
+      "Chiến dịch Biên giới thu - đông 1950"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chiến dịch Việt Bắc thu - đông 1947",
     "hint": "Diễn ra ngay trong giai đoạn đầu của cuộc kháng chiến.",
     "explanation": "Chiến thắng Việt Bắc thu - đông 1947 đã làm phá sản hoàn toàn kế hoạch \"đánh nhanh thắng nhanh\" của thực dân Pháp, buộc chúng phải chuyển sang đánh lâu dài."
@@ -4521,12 +4521,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hiệp định nào được kí kết năm 1954 công nhận các quyền dân tộc cơ bản của Việt Nam, Lào, Cam-pu-chia?",
     "options": [
-      "Hiệp định Giơ-ne-vơ",
       "Hiệp định Sơ bộ",
       "Hiệp định Pa-ri",
-      "Hiệp định Ianta"
+      "Hiệp định Ianta",
+      "Hiệp định Giơ-ne-vơ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hiệp định Giơ-ne-vơ",
     "hint": "Được kí sau chiến thắng Điện Biên Phủ.",
     "explanation": "Hiệp định Giơ-ne-vơ về Đông Dương được kí kết năm 1954, công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam, Lào và Cam-pu-chia."
@@ -4542,12 +4542,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đảng và Chủ tịch Hồ Chí Minh phát động toàn quốc kháng chiến vào tháng 12/1946?",
     "options": [
+      "Vì đây là hành động không có nguyên nhân cụ thể nào",
       "Vì thực dân Pháp bội ước, liên tiếp gây hấn và gửi tối hậu thư đòi tước vũ khí của quân đội ta, đe doạ trực tiếp nền độc lập vừa giành được",
       "Vì thực dân Pháp đã tự nguyện rút quân khỏi Việt Nam",
-      "Vì nhân dân ta muốn chủ động gây chiến tranh với Pháp trước",
-      "Vì đây là hành động không có nguyên nhân cụ thể nào"
+      "Vì nhân dân ta muốn chủ động gây chiến tranh với Pháp trước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì thực dân Pháp bội ước, liên tiếp gây hấn và gửi tối hậu thư đòi tước vũ khí của quân đội ta, đe doạ trực tiếp nền độc lập vừa giành được",
     "hint": "Xem xét các hành động khiêu khích của Pháp trước ngày 19/12/1946.",
     "explanation": "Mặc dù ta đã kí Hiệp định Sơ bộ (6/3/1946) và Tạm ước (14/9/1946) để tránh chiến tranh, thực dân Pháp vẫn bội ước, liên tiếp gây hấn ở nhiều nơi và ngày 18/12/1946 gửi tối hậu thư đòi ta phải giải tán lực lượng tự vệ chiến đấu, trao quyền kiểm soát thủ đô cho chúng; trước nguy cơ mất nước, Đảng và Chủ tịch Hồ Chí Minh đã phát động toàn quốc kháng chiến để bảo vệ nền độc lập."
@@ -4564,9 +4564,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đường lối kháng chiến chống thực dân Pháp của Đảng ta được xác định như thế nào?",
     "options": [
       "Toàn dân, toàn diện, trường kì và tự lực cánh sinh",
-      "Chỉ dựa hoàn toàn vào sự giúp đỡ của nước ngoài",
       "Đánh nhanh thắng nhanh trong thời gian ngắn nhất",
-      "Chỉ đấu tranh trên mặt trận ngoại giao mà không cần đấu tranh vũ trang"
+      "Chỉ đấu tranh trên mặt trận ngoại giao mà không cần đấu tranh vũ trang",
+      "Chỉ dựa hoàn toàn vào sự giúp đỡ của nước ngoài"
     ],
     "correctIndex": 0,
     "correctAnswer": "Toàn dân, toàn diện, trường kì và tự lực cánh sinh",
@@ -4584,12 +4584,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến thắng Biên giới thu - đông 1950 có ý nghĩa như thế nào đối với cuộc kháng chiến chống Pháp?",
     "options": [
-      "Khai thông biên giới Việt - Trung, giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ",
-      "Kết thúc hoàn toàn cuộc kháng chiến chống thực dân Pháp",
+      "Khiến quân ta phải rút lui hoàn toàn khỏi Bắc Bộ",
       "Không có ý nghĩa đáng kể nào đối với cục diện chiến tranh",
-      "Khiến quân ta phải rút lui hoàn toàn khỏi Bắc Bộ"
+      "Khai thông biên giới Việt - Trung, giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ",
+      "Kết thúc hoàn toàn cuộc kháng chiến chống thực dân Pháp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khai thông biên giới Việt - Trung, giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ",
     "hint": "Đây là chiến dịch chủ động tiến công lớn đầu tiên của quân ta.",
     "explanation": "Chiến thắng Biên giới thu - đông 1950 đã khai thông tuyến biên giới Việt - Trung, phá vỡ thế bao vây, cô lập của địch, đồng thời giúp quân ta giành được quyền chủ động chiến lược trên chiến trường chính (Bắc Bộ), tạo bước ngoặt quan trọng cho cuộc kháng chiến."
@@ -4606,9 +4606,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao Điện Biên Phủ được thực dân Pháp xây dựng thành một tập đoàn cứ điểm mạnh nhất Đông Dương?",
     "options": [
       "Vì Pháp muốn biến nơi đây thành \"pháo đài bất khả xâm phạm\" để thu hút và tiêu diệt chủ lực quân đội ta, xoay chuyển cục diện chiến tranh",
-      "Vì Điện Biên Phủ không có bất kì vị trí chiến lược quan trọng nào",
+      "Vì Điện Biên Phủ là thủ đô của Việt Nam lúc bấy giờ",
       "Vì đây là nơi Pháp muốn rút toàn bộ quân đội về nghỉ ngơi",
-      "Vì Điện Biên Phủ là thủ đô của Việt Nam lúc bấy giờ"
+      "Vì Điện Biên Phủ không có bất kì vị trí chiến lược quan trọng nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì Pháp muốn biến nơi đây thành \"pháo đài bất khả xâm phạm\" để thu hút và tiêu diệt chủ lực quân đội ta, xoay chuyển cục diện chiến tranh",
@@ -4669,8 +4669,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Sau Hiệp định Giơ-ne-vơ (1954), nước Việt Nam tạm thời bị chia cắt thành hai miền lấy ranh giới nào?",
     "options": [
       "Vĩ tuyến 17",
-      "Vĩ tuyến 38",
       "Vĩ tuyến 20",
+      "Vĩ tuyến 38",
       "Sông Bến Hải và cầu Hiền Lương ở Cà Mau"
     ],
     "correctIndex": 0,
@@ -4689,12 +4689,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phong trào Đồng khởi ở miền Nam bùng nổ mạnh mẽ vào năm nào?",
     "options": [
+      "1975",
       "1959-1960",
       "1954",
-      "1965",
-      "1975"
+      "1965"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1959-1960",
     "hint": "Tiêu biểu là cuộc nổi dậy ở Bến Tre.",
     "explanation": "Phong trào Đồng khởi bùng nổ mạnh mẽ trong những năm 1959-1960, tiêu biểu là cuộc nổi dậy ở Bến Tre, lan rộng ra khắp các tỉnh Nam Bộ, Tây Nguyên và Trung Trung Bộ."
@@ -4711,9 +4711,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam được thành lập vào năm nào?",
     "options": [
       "1960",
+      "1975",
       "1954",
-      "1965",
-      "1975"
+      "1965"
     ],
     "correctIndex": 0,
     "correctAnswer": "1960",
@@ -4752,12 +4752,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao đế quốc Mỹ nhảy vào thay chân thực dân Pháp ở miền Nam Việt Nam sau năm 1954?",
     "options": [
-      "Vì Mỹ âm mưu biến miền Nam Việt Nam thành thuộc địa kiểu mới, căn cứ quân sự nhằm ngăn chặn chủ nghĩa xã hội lan rộng xuống Đông Nam Á",
-      "Vì Mỹ muốn giúp Việt Nam thống nhất đất nước theo đúng Hiệp định Giơ-ne-vơ",
       "Vì thực dân Pháp mời Mỹ vào để giúp phát triển kinh tế cho miền Nam",
-      "Vì Mỹ không có bất kì mục đích chiến lược nào tại khu vực Đông Nam Á"
+      "Vì Mỹ không có bất kì mục đích chiến lược nào tại khu vực Đông Nam Á",
+      "Vì Mỹ âm mưu biến miền Nam Việt Nam thành thuộc địa kiểu mới, căn cứ quân sự nhằm ngăn chặn chủ nghĩa xã hội lan rộng xuống Đông Nam Á",
+      "Vì Mỹ muốn giúp Việt Nam thống nhất đất nước theo đúng Hiệp định Giơ-ne-vơ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì Mỹ âm mưu biến miền Nam Việt Nam thành thuộc địa kiểu mới, căn cứ quân sự nhằm ngăn chặn chủ nghĩa xã hội lan rộng xuống Đông Nam Á",
     "hint": "Đây là một phần trong chiến lược toàn cầu ngăn chặn chủ nghĩa cộng sản của Mỹ thời Chiến tranh lạnh.",
     "explanation": "Trong chiến lược toàn cầu nhằm ngăn chặn sự lan rộng của chủ nghĩa xã hội thời Chiến tranh lạnh, đế quốc Mỹ đã nhảy vào thay chân thực dân Pháp, dựng lên chính quyền tay sai Ngô Đình Diệm, biến miền Nam Việt Nam thành thuộc địa kiểu mới và căn cứ quân sự quan trọng ở Đông Nam Á."
@@ -4773,12 +4773,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyên nhân trực tiếp dẫn đến phong trào Đồng khởi (1959-1960) là gì?",
     "options": [
+      "Do chính quyền Ngô Đình Diệm chủ động trao trả độc lập cho nhân dân miền Nam",
       "Chính sách \"tố cộng, diệt cộng\" và Luật 10-59 (lê máy chém đi khắp miền Nam) của chính quyền Ngô Đình Diệm đã đẩy mâu thuẫn giữa nhân dân với chính quyền tay sai lên đỉnh điểm",
       "Do quân đội miền Bắc trực tiếp tấn công vào miền Nam",
-      "Do chính quyền Ngô Đình Diệm chủ động trao trả độc lập cho nhân dân miền Nam",
       "Do không có bất kì mâu thuẫn xã hội nào tồn tại ở miền Nam lúc bấy giờ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Chính sách \"tố cộng, diệt cộng\" và Luật 10-59 (lê máy chém đi khắp miền Nam) của chính quyền Ngô Đình Diệm đã đẩy mâu thuẫn giữa nhân dân với chính quyền tay sai lên đỉnh điểm",
     "hint": "Chính sách khủng bố tàn bạo của chính quyền Diệm đã đẩy nhân dân đến bước đường phải nổi dậy.",
     "explanation": "Chính sách \"tố cộng, diệt cộng\" cùng Luật 10-59 (cho phép lê máy chém khắp miền Nam để đàn áp, tàn sát những người kháng chiến cũ và nhân dân yêu nước) của chính quyền Ngô Đình Diệm đã gây ra làn sóng căm phẫn tột độ trong nhân dân, trở thành nguyên nhân trực tiếp bùng nổ phong trào Đồng khởi."
@@ -4794,12 +4794,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ý nghĩa của phong trào Đồng khởi (1959-1960) đối với cách mạng miền Nam là gì?",
     "options": [
-      "Giáng đòn nặng nề vào chính sách thực dân mới của Mỹ, làm lung lay tận gốc chính quyền tay sai Ngô Đình Diệm, đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
       "Không có bất kì ý nghĩa nào đối với cách mạng miền Nam",
       "Kết thúc hoàn toàn cuộc kháng chiến chống Mỹ ngay sau đó",
+      "Giáng đòn nặng nề vào chính sách thực dân mới của Mỹ, làm lung lay tận gốc chính quyền tay sai Ngô Đình Diệm, đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
       "Khiến cách mạng miền Nam hoàn toàn suy yếu, tan rã lực lượng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Giáng đòn nặng nề vào chính sách thực dân mới của Mỹ, làm lung lay tận gốc chính quyền tay sai Ngô Đình Diệm, đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
     "hint": "Phong trào đánh dấu bước ngoặt chuyển từ thế giữ gìn lực lượng sang thế tiến công của cách mạng miền Nam.",
     "explanation": "Phong trào Đồng khởi đã giáng một đòn nặng nề vào chính sách thực dân mới của Mỹ, làm lung lay tận gốc chính quyền tay sai Ngô Đình Diệm, đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam: chuyển từ thế giữ gìn lực lượng sang thế tiến công, đồng thời dẫn tới sự ra đời của Mặt trận Dân tộc Giải phóng miền Nam Việt Nam."
@@ -4857,12 +4857,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đánh giá mối quan hệ giữa nhiệm vụ cách mạng ở hai miền Nam - Bắc trong giai đoạn 1954-1965.",
     "options": [
-      "Miền Bắc xây dựng chủ nghĩa xã hội, trở thành hậu phương lớn chi viện sức người, sức của cho tiền tuyến; miền Nam trực tiếp đấu tranh chống Mỹ và tay sai, là tiền tuyến lớn - hai nhiệm vụ chiến lược khác nhau nhưng có mối quan hệ khăng khít, cùng hướng tới mục tiêu chung là giải phóng miền Nam, thống nhất đất nước",
-      "Hai miền thực hiện hoàn toàn cùng một nhiệm vụ cách mạng giống hệt nhau",
+      "Miền Nam đóng vai trò hậu phương, còn miền Bắc là tiền tuyến trực tiếp chiến đấu",
       "Miền Bắc và miền Nam không có bất kì mối liên hệ nào với nhau trong giai đoạn này",
-      "Miền Nam đóng vai trò hậu phương, còn miền Bắc là tiền tuyến trực tiếp chiến đấu"
+      "Hai miền thực hiện hoàn toàn cùng một nhiệm vụ cách mạng giống hệt nhau",
+      "Miền Bắc xây dựng chủ nghĩa xã hội, trở thành hậu phương lớn chi viện sức người, sức của cho tiền tuyến; miền Nam trực tiếp đấu tranh chống Mỹ và tay sai, là tiền tuyến lớn - hai nhiệm vụ chiến lược khác nhau nhưng có mối quan hệ khăng khít, cùng hướng tới mục tiêu chung là giải phóng miền Nam, thống nhất đất nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Miền Bắc xây dựng chủ nghĩa xã hội, trở thành hậu phương lớn chi viện sức người, sức của cho tiền tuyến; miền Nam trực tiếp đấu tranh chống Mỹ và tay sai, là tiền tuyến lớn - hai nhiệm vụ chiến lược khác nhau nhưng có mối quan hệ khăng khít, cùng hướng tới mục tiêu chung là giải phóng miền Nam, thống nhất đất nước",
     "hint": "Xem xét vai trò \"hậu phương lớn - tiền tuyến lớn\" trong chiến lược cách mạng chung của cả nước.",
     "explanation": "Trong giai đoạn 1954-1965, cách mạng nước ta thực hiện đồng thời hai nhiệm vụ chiến lược khác nhau nhưng gắn bó khăng khít: miền Bắc tiến hành cách mạng xã hội chủ nghĩa, xây dựng cơ sở vật chất - kĩ thuật, trở thành hậu phương lớn, chi viện sức người, sức của cho miền Nam; miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân, trực tiếp đấu tranh chống đế quốc Mỹ và chính quyền tay sai, là tiền tuyến lớn của cả nước - mối quan hệ \"hậu phương lớn - tiền tuyến lớn\" này là nhân tố quyết định thắng lợi của sự nghiệp giải phóng miền Nam, thống nhất đất nước sau này."
@@ -4899,12 +4899,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Miền Nam hoàn toàn giải phóng, đất nước thống nhất vào ngày nào?",
     "options": [
-      "30/4/1975",
-      "19/8/1945",
       "7/5/1954",
-      "2/9/1945"
+      "2/9/1945",
+      "19/8/1945",
+      "30/4/1975"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "30/4/1975",
     "hint": "Sự kiện xe tăng quân giải phóng tiến vào Dinh Độc Lập.",
     "explanation": "Ngày 30/4/1975, Dinh Độc Lập bị chiếm, Tổng thống Dương Văn Minh tuyên bố đầu hàng không điều kiện, miền Nam hoàn toàn giải phóng."
@@ -4920,12 +4920,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam được kí kết vào năm nào?",
     "options": [
+      "1975",
       "1973",
-      "1968",
       "1972",
-      "1975"
+      "1968"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1973",
     "hint": "Kí kết sau thắng lợi của trận \"Điện Biên Phủ trên không\".",
     "explanation": "Hiệp định Pa-ri được kí kết ngày 27/1/1973, quy định Mỹ phải rút hết quân viễn chinh khỏi Việt Nam, công nhận các quyền dân tộc cơ bản của nhân dân Việt Nam."
@@ -4941,12 +4941,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân diễn ra vào năm nào?",
     "options": [
-      "1968",
       "1972",
+      "1975",
       "1965",
-      "1975"
+      "1968"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "1968",
     "hint": "Đây là cuộc tổng tiến công đồng loạt trên toàn miền Nam.",
     "explanation": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân (1968) đánh đồng loạt vào các đô thị trên toàn miền Nam, làm lung lay ý chí xâm lược của đế quốc Mỹ."
@@ -4963,8 +4963,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao trận \"Điện Biên Phủ trên không\" (cuối 1972) lại buộc Mỹ phải kí Hiệp định Pa-ri?",
     "options": [
       "Vì quân dân miền Bắc đã đánh bại hoàn toàn cuộc tập kích chiến lược bằng máy bay B-52 của Mỹ, làm phá sản âm mưu \"đàm phán trên thế mạnh\"",
-      "Vì Mỹ tự nguyện muốn kí kết hiệp định mà không có bất kì áp lực quân sự nào",
       "Vì cuộc tập kích của Mỹ đã giành thắng lợi hoàn toàn, buộc ta phải đầu hàng",
+      "Vì Mỹ tự nguyện muốn kí kết hiệp định mà không có bất kì áp lực quân sự nào",
       "Vì đây chỉ là một cuộc diễn tập quân sự không có ý nghĩa thực tế"
     ],
     "correctIndex": 0,
@@ -4983,12 +4983,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Ý nghĩa của cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 là gì?",
     "options": [
-      "Làm lung lay ý chí xâm lược, buộc Mỹ phải xuống thang chiến tranh, chấp nhận ngồi vào bàn đàm phán ở Pa-ri",
-      "Giành thắng lợi hoàn toàn, kết thúc ngay cuộc kháng chiến chống Mỹ",
       "Không có bất kì tác động nào đến chiến lược chiến tranh của Mỹ",
-      "Khiến quân đội ta phải rút lui hoàn toàn khỏi miền Nam"
+      "Giành thắng lợi hoàn toàn, kết thúc ngay cuộc kháng chiến chống Mỹ",
+      "Khiến quân đội ta phải rút lui hoàn toàn khỏi miền Nam",
+      "Làm lung lay ý chí xâm lược, buộc Mỹ phải xuống thang chiến tranh, chấp nhận ngồi vào bàn đàm phán ở Pa-ri"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Làm lung lay ý chí xâm lược, buộc Mỹ phải xuống thang chiến tranh, chấp nhận ngồi vào bàn đàm phán ở Pa-ri",
     "hint": "Sự kiện làm thay đổi cục diện chiến lược của cuộc chiến tranh.",
     "explanation": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 đã giáng đòn bất ngờ vào cơ quan đầu não của địch tại các đô thị, làm lung lay ý chí xâm lược của đế quốc Mỹ, buộc Mỹ phải tuyên bố \"phi Mỹ hoá\" chiến tranh, chấp nhận ngồi vào bàn đàm phán tại Hội nghị Pa-ri."
@@ -5004,12 +5004,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đảng ta chọn Tây Nguyên làm hướng tiến công mở đầu cho cuộc Tổng tiến công và nổi dậy Xuân 1975?",
     "options": [
-      "Vì Tây Nguyên là địa bàn chiến lược quan trọng nhưng lực lượng địch tương đối mỏng, dễ tạo bất ngờ và mở ra bước ngoặt cho toàn bộ cuộc tổng tiến công",
-      "Vì Tây Nguyên là nơi có lực lượng quân địch mạnh nhất toàn miền Nam",
       "Vì Tây Nguyên không có bất kì vị trí chiến lược nào quan trọng",
-      "Vì đây là nơi duy nhất quân ta có thể tấn công trên toàn miền Nam"
+      "Vì đây là nơi duy nhất quân ta có thể tấn công trên toàn miền Nam",
+      "Vì Tây Nguyên là địa bàn chiến lược quan trọng nhưng lực lượng địch tương đối mỏng, dễ tạo bất ngờ và mở ra bước ngoặt cho toàn bộ cuộc tổng tiến công",
+      "Vì Tây Nguyên là nơi có lực lượng quân địch mạnh nhất toàn miền Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì Tây Nguyên là địa bàn chiến lược quan trọng nhưng lực lượng địch tương đối mỏng, dễ tạo bất ngờ và mở ra bước ngoặt cho toàn bộ cuộc tổng tiến công",
     "hint": "Chiến dịch Tây Nguyên (mở đầu bằng trận Buôn Ma Thuột) tạo bước ngoặt cho cuộc tổng tiến công.",
     "explanation": "Tây Nguyên có vị trí chiến lược quan trọng (khống chế cả Đông Dương) nhưng lực lượng phòng thủ của địch ở đây tương đối mỏng và bố trí sơ hở; nhận định đúng điểm yếu này, Bộ Chính trị quyết định chọn Tây Nguyên, mở đầu bằng trận đánh then chốt Buôn Ma Thuột, tạo bất ngờ lớn, giành thắng lợi nhanh chóng, mở ra bước ngoặt của cuộc Tổng tiến công và nổi dậy Xuân 1975."
@@ -5025,12 +5025,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 diễn ra qua những chiến dịch lớn nào?",
     "options": [
-      "Chiến dịch Tây Nguyên, chiến dịch Huế - Đà Nẵng và chiến dịch Hồ Chí Minh",
-      "Chỉ có duy nhất chiến dịch Điện Biên Phủ",
+      "Chiến dịch Mậu Thân và chiến dịch Điện Biên Phủ trên không",
       "Chiến dịch Việt Bắc và chiến dịch Biên giới",
-      "Chiến dịch Mậu Thân và chiến dịch Điện Biên Phủ trên không"
+      "Chỉ có duy nhất chiến dịch Điện Biên Phủ",
+      "Chiến dịch Tây Nguyên, chiến dịch Huế - Đà Nẵng và chiến dịch Hồ Chí Minh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chiến dịch Tây Nguyên, chiến dịch Huế - Đà Nẵng và chiến dịch Hồ Chí Minh",
     "hint": "Ba chiến dịch nối tiếp nhau trong vòng gần hai tháng.",
     "explanation": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 diễn ra qua ba chiến dịch lớn nối tiếp nhau: chiến dịch Tây Nguyên (mở màn), chiến dịch Huế - Đà Nẵng và chiến dịch Hồ Chí Minh lịch sử (kết thúc), giải phóng hoàn toàn miền Nam chỉ trong gần hai tháng."
@@ -5046,12 +5046,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích nguyên nhân thắng lợi quan trọng nhất của cuộc kháng chiến chống Mỹ, cứu nước.",
     "options": [
-      "Sự lãnh đạo sáng suốt của Đảng với đường lối chính trị, quân sự độc lập, tự chủ, đúng đắn, sáng tạo, kết hợp sức mạnh dân tộc với sức mạnh thời đại, phát huy được hậu phương lớn miền Bắc và tiền tuyến lớn miền Nam",
-      "Hoàn toàn do sự viện trợ của các nước xã hội chủ nghĩa quyết định, nhân dân ta không có vai trò gì",
       "Do đế quốc Mỹ tự nguyện rút quân mà không có bất kì áp lực nào từ phía ta",
-      "Do yếu tố may mắn ngẫu nhiên trong quá trình chiến tranh"
+      "Sự lãnh đạo sáng suốt của Đảng với đường lối chính trị, quân sự độc lập, tự chủ, đúng đắn, sáng tạo, kết hợp sức mạnh dân tộc với sức mạnh thời đại, phát huy được hậu phương lớn miền Bắc và tiền tuyến lớn miền Nam",
+      "Do yếu tố may mắn ngẫu nhiên trong quá trình chiến tranh",
+      "Hoàn toàn do sự viện trợ của các nước xã hội chủ nghĩa quyết định, nhân dân ta không có vai trò gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sự lãnh đạo sáng suốt của Đảng với đường lối chính trị, quân sự độc lập, tự chủ, đúng đắn, sáng tạo, kết hợp sức mạnh dân tộc với sức mạnh thời đại, phát huy được hậu phương lớn miền Bắc và tiền tuyến lớn miền Nam",
     "hint": "Xem xét vai trò của đường lối lãnh đạo kết hợp sức mạnh dân tộc và thời đại.",
     "explanation": "Nguyên nhân quan trọng nhất, có ý nghĩa quyết định là sự lãnh đạo sáng suốt của Đảng, với đường lối chính trị, quân sự độc lập, tự chủ, đúng đắn và sáng tạo, biết kết hợp sức mạnh của dân tộc (đoàn kết toàn dân, phát huy vai trò hậu phương lớn miền Bắc, tiền tuyến lớn miền Nam) với sức mạnh của thời đại (sự đoàn kết, ủng hộ của các nước xã hội chủ nghĩa và nhân dân yêu chuộng hoà bình trên thế giới), tạo nên sức mạnh tổng hợp để đánh bại kẻ thù có tiềm lực quân sự, kinh tế mạnh hơn nhiều lần."
@@ -5067,12 +5067,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cuộc kháng chiến chống Mỹ, cứu nước (1954-1975) được coi là \"cuộc đụng đầu lịch sử\" có tầm vóc và ý nghĩa to lớn không chỉ với dân tộc Việt Nam mà còn với thế giới?",
     "options": [
-      "Vì đây là cuộc chiến giữa một dân tộc nhỏ với đế quốc hùng mạnh nhất thế giới lúc bấy giờ, thắng lợi của Việt Nam đã đánh bại hoàn toàn chiến lược toàn cầu phản cách mạng của Mỹ, cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên toàn thế giới",
-      "Vì đây chỉ là cuộc xung đột nhỏ, không có ý nghĩa quốc tế nào",
+      "Vì Mỹ đã giành thắng lợi hoàn toàn trong cuộc chiến này",
       "Vì cuộc chiến này không liên quan gì đến cục diện Chiến tranh lạnh trên thế giới",
-      "Vì Mỹ đã giành thắng lợi hoàn toàn trong cuộc chiến này"
+      "Vì đây chỉ là cuộc xung đột nhỏ, không có ý nghĩa quốc tế nào",
+      "Vì đây là cuộc chiến giữa một dân tộc nhỏ với đế quốc hùng mạnh nhất thế giới lúc bấy giờ, thắng lợi của Việt Nam đã đánh bại hoàn toàn chiến lược toàn cầu phản cách mạng của Mỹ, cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên toàn thế giới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì đây là cuộc chiến giữa một dân tộc nhỏ với đế quốc hùng mạnh nhất thế giới lúc bấy giờ, thắng lợi của Việt Nam đã đánh bại hoàn toàn chiến lược toàn cầu phản cách mạng của Mỹ, cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên toàn thế giới",
     "hint": "So sánh tương quan lực lượng giữa Việt Nam và Mỹ, đồng thời xem xét tác động quốc tế của thắng lợi.",
     "explanation": "Cuộc kháng chiến chống Mỹ là cuộc đụng đầu lịch sử giữa một dân tộc nhỏ, kinh tế còn nghèo nàn với đế quốc Mỹ - siêu cường có tiềm lực quân sự, kinh tế mạnh nhất thế giới lúc bấy giờ; thắng lợi vẻ vang của nhân dân ta không chỉmở ra kỉ nguyên độc lập, thống nhất, đi lên chủ nghĩa xã hội cho dân tộc Việt Nam, mà còn đánh bại hoàn toàn chiến lược toàn cầu phản cách mạng của đế quốc Mỹ, cổ vũ mạnh mẽ phong trào đấu tranh giải phóng dân tộc, vì hoà bình, độc lập, dân chủ và tiến bộ xã hội trên toàn thế giới, có tầm vóc và ý nghĩa lịch sử vô cùng to lớn."
@@ -5088,12 +5088,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng Trung du và miền núi Bắc Bộ giáp với những quốc gia nào?",
     "options": [
+      "Chỉ giáp Trung Quốc",
       "Trung Quốc và Lào",
       "Cam-pu-chia và Lào",
-      "Chỉ giáp Trung Quốc",
       "Chỉ giáp Lào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trung Quốc và Lào",
     "hint": "Đây là vùng biên giới phía Bắc và Tây Bắc của nước ta.",
     "explanation": "Trung du và miền núi Bắc Bộ là vùng lãnh thổ phía Bắc nước ta, có đường biên giới giáp với Trung Quốc ở phía Bắc và Lào ở phía Tây."
@@ -5110,9 +5110,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Thế mạnh nổi bật nhất về khoáng sản của vùng Trung du và miền núi Bắc Bộ là gì?",
     "options": [
       "Than đá (Quảng Ninh)",
-      "Dầu khí",
+      "Ti-tan",
       "Bô-xít nhôm",
-      "Ti-tan"
+      "Dầu khí"
     ],
     "correctIndex": 0,
     "correctAnswer": "Than đá (Quảng Ninh)",
@@ -5130,12 +5130,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cây công nghiệp nào được trồng nhiều ở vùng trung du của Trung du và miền núi Bắc Bộ?",
     "options": [
-      "Chè",
-      "Cà phê",
+      "Hồ tiêu",
       "Cao su",
-      "Hồ tiêu"
+      "Cà phê",
+      "Chè"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chè",
     "hint": "Đây là cây công nghiệp đặc trưng của vùng đất feralit trung du.",
     "explanation": "Chè là cây công nghiệp đặc trưng, được trồng nhiều ở vùng trung du của Trung du và miền núi Bắc Bộ, nổi tiếng với các vùng chè Thái Nguyên, Phú Thọ."
@@ -5151,12 +5151,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng Trung du và miền núi Bắc Bộ có tiềm năng lớn để phát triển loại hình năng lượng nào?",
     "options": [
-      "Thuỷ điện",
       "Điện gió ngoài khơi",
-      "Điện mặt trời áp mái",
-      "Điện hạt nhân"
+      "Thuỷ điện",
+      "Điện hạt nhân",
+      "Điện mặt trời áp mái"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Thuỷ điện",
     "hint": "Nhờ địa hình đồi núi, nhiều sông lớn có độ dốc cao.",
     "explanation": "Với địa hình đồi núi, nhiều hệ thống sông lớn có độ dốc cao (sông Đà, sông Lô), vùng Trung du và miền núi Bắc Bộ có tiềm năng thuỷ điện rất lớn, tiêu biểu là các nhà máy thuỷ điện Hoà Bình, Sơn La."
@@ -5172,12 +5172,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao vùng Trung du và miền núi Bắc Bộ có thế mạnh đặc biệt về phát triển cây công nghiệp và cây ăn quả cận nhiệt, ôn đới?",
     "options": [
-      "Vì có khí hậu nhiệt đới ẩm gió mùa nhưng chịu ảnh hưởng mạnh của gió mùa Đông Bắc, có mùa đông lạnh nhất cả nước, cùng đất feralit trên đá phiến, đá vôi",
       "Vì vùng này có khí hậu nóng ẩm quanh năm giống hệt Nam Bộ",
-      "Vì vùng này không có bất kì loại đất nào phù hợp với cây trồng",
-      "Vì đây là vùng đồng bằng thấp trũng quanh năm ngập nước"
+      "Vì có khí hậu nhiệt đới ẩm gió mùa nhưng chịu ảnh hưởng mạnh của gió mùa Đông Bắc, có mùa đông lạnh nhất cả nước, cùng đất feralit trên đá phiến, đá vôi",
+      "Vì đây là vùng đồng bằng thấp trũng quanh năm ngập nước",
+      "Vì vùng này không có bất kì loại đất nào phù hợp với cây trồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì có khí hậu nhiệt đới ẩm gió mùa nhưng chịu ảnh hưởng mạnh của gió mùa Đông Bắc, có mùa đông lạnh nhất cả nước, cùng đất feralit trên đá phiến, đá vôi",
     "hint": "Đặc điểm khí hậu có mùa đông lạnh là điều kiện đặc trưng của vùng núi phía Bắc.",
     "explanation": "Nhờ vị trí nằm ở vĩ độ cao, chịu ảnh hưởng mạnh của gió mùa Đông Bắc, vùng Trung du và miền núi Bắc Bộ có mùa đông lạnh nhất cả nước, kết hợp với đất feralit trên đá phiến, đá vôi ở vùng núi cao, tạo điều kiện thuận lợi để phát triển các cây công nghiệp, cây ăn quả có nguồn gốc cận nhiệt và ôn đới (chè, hồi, mận, đào, lê) mà các vùng khác trong cả nước khó có được."
@@ -5193,12 +5193,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phát triển giao thông vận tải ở vùng Trung du và miền núi Bắc Bộ gặp nhiều khó khăn?",
     "options": [
-      "Vì địa hình chia cắt phức tạp, núi cao hiểm trở, thường xuyên chịu ảnh hưởng của thiên tai như sạt lở đất, lũ quét",
       "Vì vùng này có địa hình bằng phẳng nhất cả nước",
       "Vì vùng này không có bất kì con sông nào chảy qua",
-      "Vì dân cư ở vùng này quá đông đúc gây cản trở giao thông"
+      "Vì dân cư ở vùng này quá đông đúc gây cản trở giao thông",
+      "Vì địa hình chia cắt phức tạp, núi cao hiểm trở, thường xuyên chịu ảnh hưởng của thiên tai như sạt lở đất, lũ quét"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì địa hình chia cắt phức tạp, núi cao hiểm trở, thường xuyên chịu ảnh hưởng của thiên tai như sạt lở đất, lũ quét",
     "hint": "Địa hình đồi núi hiểm trở là đặc trưng chính của vùng.",
     "explanation": "Địa hình đồi núi chia cắt phức tạp, nhiều nơi núi cao hiểm trở, cùng với việc thường xuyên chịu ảnh hưởng của thiên tai (sạt lở đất, lũ quét, mưa đá) khiến việc xây dựng và phát triển hệ thống giao thông vận tải ở vùng Trung du và miền núi Bắc Bộ gặp nhiều khó khăn, tốn kém hơn so với vùng đồng bằng."
@@ -5215,9 +5215,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Việc phát triển thuỷ điện ở vùng Trung du và miền núi Bắc Bộ mang lại lợi ích tổng hợp nào?",
     "options": [
       "Cung cấp điện năng, điều tiết lũ cho hạ du, cung cấp nước tưới tiêu mùa khô và phát triển nuôi trồng thuỷ sản trên hồ chứa",
-      "Chỉ có duy nhất tác dụng cung cấp điện năng, không có lợi ích nào khác",
       "Gây ra hoàn toàn tác động tiêu cực mà không mang lại bất kì lợi ích nào",
-      "Chỉ có tác dụng phục vụ tưới tiêu mà không cung cấp được điện năng"
+      "Chỉ có tác dụng phục vụ tưới tiêu mà không cung cấp được điện năng",
+      "Chỉ có duy nhất tác dụng cung cấp điện năng, không có lợi ích nào khác"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cung cấp điện năng, điều tiết lũ cho hạ du, cung cấp nước tưới tiêu mùa khô và phát triển nuôi trồng thuỷ sản trên hồ chứa",
@@ -5235,12 +5235,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần đẩy mạnh xoá đói giảm nghèo và nâng cao dân trí cho đồng bào các dân tộc thiểu số ở vùng Trung du và miền núi Bắc Bộ?",
     "options": [
-      "Vì đây là vùng còn nhiều khó khăn, tỉ lệ hộ nghèo cao, trình độ dân trí còn hạn chế so với mặt bằng chung cả nước, cần được ưu tiên đầu tư phát triển",
       "Vì đây là vùng có mức sống cao nhất cả nước, không cần hỗ trợ thêm",
+      "Vì đây là vùng còn nhiều khó khăn, tỉ lệ hộ nghèo cao, trình độ dân trí còn hạn chế so với mặt bằng chung cả nước, cần được ưu tiên đầu tư phát triển",
       "Vì đồng bào dân tộc thiểu số ở đây đã có trình độ dân trí cao nhất cả nước",
       "Vì vùng này không có bất kì hộ nghèo nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đây là vùng còn nhiều khó khăn, tỉ lệ hộ nghèo cao, trình độ dân trí còn hạn chế so với mặt bằng chung cả nước, cần được ưu tiên đầu tư phát triển",
     "hint": "Đây là vùng có điều kiện kinh tế - xã hội còn khó khăn so với các vùng khác của cả nước.",
     "explanation": "Do địa hình hiểm trở, giao thông khó khăn, kinh tế chậm phát triển, vùng Trung du và miền núi Bắc Bộ - nơi cư trú của nhiều đồng bào dân tộc thiểu số - vẫn còn tỉ lệ hộ nghèo cao và trình độ dân trí hạn chế so với mặt bằng chung cả nước; do đó cần đẩy mạnh đầu tư xoá đói giảm nghèo, phát triển giáo dục, y tế nhằm nâng cao đời sống vật chất và tinh thần cho đồng bào nơi đây."
@@ -5258,8 +5258,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Khai thác than đá mang lại nguồn thu lớn và nguyên liệu cho ngành năng lượng nhưng nếu không quản lí tốt sẽ gây ô nhiễm không khí, nguồn nước, sụt lún đất và phá huỷ cảnh quan, đòi hỏi phải kết hợp khai thác hợp lí với các biện pháp hoàn nguyên môi trường sau khai thác",
       "Khai thác than đá hoàn toàn không gây ra bất kì tác động nào đến môi trường",
-      "Khai thác than đá chỉ mang lại lợi ích kinh tế mà không cần quan tâm đến môi trường",
-      "Việc bảo vệ môi trường hoàn toàn không liên quan gì đến hoạt động khai thác khoáng sản"
+      "Việc bảo vệ môi trường hoàn toàn không liên quan gì đến hoạt động khai thác khoáng sản",
+      "Khai thác than đá chỉ mang lại lợi ích kinh tế mà không cần quan tâm đến môi trường"
     ],
     "correctIndex": 0,
     "correctAnswer": "Khai thác than đá mang lại nguồn thu lớn và nguyên liệu cho ngành năng lượng nhưng nếu không quản lí tốt sẽ gây ô nhiễm không khí, nguồn nước, sụt lún đất và phá huỷ cảnh quan, đòi hỏi phải kết hợp khai thác hợp lí với các biện pháp hoàn nguyên môi trường sau khai thác",
@@ -5277,12 +5277,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất định hướng phát huy thế mạnh của vùng Trung du và miền núi Bắc Bộ trong bối cảnh hội nhập kinh tế quốc tế hiện nay.",
     "options": [
-      "Đẩy mạnh phát triển kinh tế cửa khẩu với Trung Quốc, xây dựng các vùng chuyên canh cây công nghiệp, cây ăn quả chất lượng cao gắn với công nghiệp chế biến, phát triển du lịch sinh thái, cộng đồng gắn với bảo tồn văn hoá các dân tộc thiểu số, đồng thời đầu tư hạ tầng giao thông kết nối với các vùng kinh tế trọng điểm",
       "Chỉ tập trung khai thác tài nguyên khoáng sản mà không phát triển bất kì ngành kinh tế nào khác",
-      "Hạn chế tối đa việc giao thương với các quốc gia láng giềng",
-      "Không cần đầu tư phát triển cơ sở hạ tầng giao thông trong vùng"
+      "Không cần đầu tư phát triển cơ sở hạ tầng giao thông trong vùng",
+      "Đẩy mạnh phát triển kinh tế cửa khẩu với Trung Quốc, xây dựng các vùng chuyên canh cây công nghiệp, cây ăn quả chất lượng cao gắn với công nghiệp chế biến, phát triển du lịch sinh thái, cộng đồng gắn với bảo tồn văn hoá các dân tộc thiểu số, đồng thời đầu tư hạ tầng giao thông kết nối với các vùng kinh tế trọng điểm",
+      "Hạn chế tối đa việc giao thương với các quốc gia láng giềng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đẩy mạnh phát triển kinh tế cửa khẩu với Trung Quốc, xây dựng các vùng chuyên canh cây công nghiệp, cây ăn quả chất lượng cao gắn với công nghiệp chế biến, phát triển du lịch sinh thái, cộng đồng gắn với bảo tồn văn hoá các dân tộc thiểu số, đồng thời đầu tư hạ tầng giao thông kết nối với các vùng kinh tế trọng điểm",
     "hint": "Kết hợp các thế mạnh về vị trí biên giới, tài nguyên và văn hoá đa dạng của vùng.",
     "explanation": "Để phát huy hiệu quả tiềm năng, thế mạnh trong bối cảnh hội nhập, vùng Trung du và miền núi Bắc Bộ cần đẩy mạnh phát triển kinh tế cửa khẩu, thương mại biên giới với Trung Quốc; xây dựng các vùng chuyên canh cây công nghiệp (chè), cây ăn quả (mận, đào, cam) chất lượng cao gắn với công nghiệp chế biến; phát triển du lịch sinh thái, du lịch cộng đồng gắn với bảo tồn bản sắc văn hoá đa dạng của đồng bào các dân tộc thiểu số; đồng thời đầu tư đồng bộ hạ tầng giao thông để kết nối thuận lợi hơn với các vùng kinh tế trọng điểm trong cả nước."
@@ -5298,12 +5298,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đồng bằng sông Hồng là đồng bằng châu thổ được bồi đắp chủ yếu bởi hệ thống sông nào?",
     "options": [
+      "Sông Đà Rằng và sông Trà Khúc",
       "Sông Hồng và sông Thái Bình",
       "Sông Cửu Long và sông Đồng Nai",
-      "Sông Mã và sông Cả",
-      "Sông Đà Rằng và sông Trà Khúc"
+      "Sông Mã và sông Cả"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sông Hồng và sông Thái Bình",
     "hint": "Đây là hai hệ thống sông lớn ở miền Bắc.",
     "explanation": "Đồng bằng sông Hồng được bồi đắp chủ yếu bởi phù sa của hệ thống sông Hồng và sông Thái Bình, tạo nên vùng đất phù sa màu mỡ, bằng phẳng."
@@ -5319,12 +5319,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đồng bằng sông Hồng là vùng có đặc điểm dân cư nổi bật nào?",
     "options": [
-      "Mật độ dân số cao nhất cả nước",
-      "Mật độ dân số thấp nhất cả nước",
+      "Chủ yếu là dân cư sống du canh du cư",
       "Dân cư thưa thớt, phân bố rải rác",
-      "Chủ yếu là dân cư sống du canh du cư"
+      "Mật độ dân số cao nhất cả nước",
+      "Mật độ dân số thấp nhất cả nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mật độ dân số cao nhất cả nước",
     "hint": "Đây là vùng có lịch sử định cư lâu đời và điều kiện sản xuất thuận lợi.",
     "explanation": "Nhờ lịch sử khai thác lâu đời, đất đai màu mỡ, Đồng bằng sông Hồng là vùng có mật độ dân số cao nhất cả nước."
@@ -5340,12 +5340,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đồng bằng sông Hồng là nơi có nền văn minh nào phát triển rực rỡ trong lịch sử dân tộc?",
     "options": [
-      "Văn minh sông Hồng (văn minh lúa nước)",
-      "Văn minh Óc Eo",
       "Văn minh Chăm-pa",
-      "Văn minh Đông Sơn ở Tây Nguyên"
+      "Văn minh Đông Sơn ở Tây Nguyên",
+      "Văn minh Óc Eo",
+      "Văn minh sông Hồng (văn minh lúa nước)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Văn minh sông Hồng (văn minh lúa nước)",
     "hint": "Đây là cái nôi của nền văn minh lúa nước Việt Nam.",
     "explanation": "Đồng bằng sông Hồng được coi là cái nôi của nền văn minh lúa nước, nơi hình thành và phát triển rực rỡ nền văn hoá Việt cổ từ hàng nghìn năm trước."
@@ -5363,8 +5363,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Đồng bằng sông Hồng",
       "Đông Nam Bộ",
-      "Tây Nguyên",
-      "Trung du và miền núi Bắc Bộ"
+      "Trung du và miền núi Bắc Bộ",
+      "Tây Nguyên"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đồng bằng sông Hồng",
@@ -5383,9 +5383,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao Đồng bằng sông Hồng phải đối mặt với sức ép rất lớn về vấn đề giải quyết việc làm?",
     "options": [
       "Vì dân số quá đông trong khi diện tích đất nông nghiệp bình quân đầu người ngày càng thu hẹp do đô thị hoá và công nghiệp hoá",
-      "Vì vùng này có diện tích đất đai rộng lớn nhất cả nước",
+      "Vì vùng này hoàn toàn không có bất kì hoạt động kinh tế nào",
       "Vì dân số của vùng này đang giảm nhanh chóng qua từng năm",
-      "Vì vùng này hoàn toàn không có bất kì hoạt động kinh tế nào"
+      "Vì vùng này có diện tích đất đai rộng lớn nhất cả nước"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì dân số quá đông trong khi diện tích đất nông nghiệp bình quân đầu người ngày càng thu hẹp do đô thị hoá và công nghiệp hoá",
@@ -5403,12 +5403,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đồng bằng sông Hồng có điều kiện thuận lợi để phát triển vụ đông với các loại rau, cây thực phẩm ưa lạnh?",
     "options": [
-      "Vì có mùa đông lạnh kéo dài do ảnh hưởng của gió mùa Đông Bắc, tạo điều kiện cho cây trồng ưa lạnh phát triển tốt",
-      "Vì vùng này có khí hậu nóng quanh năm, không có mùa đông",
+      "Vì vùng này chỉ có thể trồng được duy nhất cây lúa nước",
       "Vì đất đai ở đây hoàn toàn không phù hợp với việc trồng trọt",
-      "Vì vùng này chỉ có thể trồng được duy nhất cây lúa nước"
+      "Vì có mùa đông lạnh kéo dài do ảnh hưởng của gió mùa Đông Bắc, tạo điều kiện cho cây trồng ưa lạnh phát triển tốt",
+      "Vì vùng này có khí hậu nóng quanh năm, không có mùa đông"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì có mùa đông lạnh kéo dài do ảnh hưởng của gió mùa Đông Bắc, tạo điều kiện cho cây trồng ưa lạnh phát triển tốt",
     "hint": "Vụ đông là một thế mạnh đặc trưng của Đồng bằng sông Hồng nhờ khí hậu có mùa đông lạnh.",
     "explanation": "Nhờ chịu ảnh hưởng của gió mùa Đông Bắc, Đồng bằng sông Hồng có một mùa đông lạnh kéo dài (khoảng 3 tháng nhiệt độ dưới 18°C), tạo điều kiện thuận lợi để phát triển vụ đông với nhiều loại rau, cây thực phẩm ưa lạnh (su hào, bắp cải, cà chua, khoai tây) có giá trị kinh tế cao, là một thế mạnh nông nghiệp đặc trưng của vùng."
@@ -5424,12 +5424,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần chuyển dịch cơ cấu kinh tế theo hướng giảm tỉ trọng nông nghiệp, tăng tỉ trọng công nghiệp và dịch vụ ở Đồng bằng sông Hồng?",
     "options": [
-      "Vì diện tích đất nông nghiệp có hạn trong khi dân số đông, cần phát triển các ngành có năng suất, giá trị gia tăng cao hơn để nâng cao hiệu quả sử dụng lao động và đất đai",
       "Vì nông nghiệp không còn đóng vai trò gì trong nền kinh tế của vùng",
       "Vì vùng này cần xoá bỏ hoàn toàn ngành công nghiệp và dịch vụ",
-      "Vì cơ cấu kinh tế của vùng đã đạt mức tối ưu, không cần thay đổi"
+      "Vì cơ cấu kinh tế của vùng đã đạt mức tối ưu, không cần thay đổi",
+      "Vì diện tích đất nông nghiệp có hạn trong khi dân số đông, cần phát triển các ngành có năng suất, giá trị gia tăng cao hơn để nâng cao hiệu quả sử dụng lao động và đất đai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì diện tích đất nông nghiệp có hạn trong khi dân số đông, cần phát triển các ngành có năng suất, giá trị gia tăng cao hơn để nâng cao hiệu quả sử dụng lao động và đất đai",
     "hint": "Đây là xu hướng chuyển dịch phù hợp với đặc điểm \"đất chật người đông\" của vùng.",
     "explanation": "Trong điều kiện diện tích đất nông nghiệp có hạn, mật độ dân số rất cao, việc chuyển dịch cơ cấu kinh tế theo hướng giảm tỉ trọng nông nghiệp, tăng tỉ trọng công nghiệp và dịch vụ giúp nâng cao hiệu quả sử dụng đất đai, tạo thêm nhiều việc làm có năng suất và giá trị gia tăng cao hơn cho lực lượng lao động dồi dào của vùng."
@@ -5466,12 +5466,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích những thách thức mà Đồng bằng sông Hồng phải đối mặt trong quá trình đô thị hoá, công nghiệp hoá nhanh chóng hiện nay.",
     "options": [
+      "Đô thị hoá làm tăng diện tích đất nông nghiệp của vùng lên nhiều lần",
       "Sức ép về việc làm, nhà ở, hạ tầng giao thông, ô nhiễm môi trường do tập trung dân cư, công nghiệp cao, đồng thời diện tích đất nông nghiệp bị thu hẹp nhanh chóng, đe doạ an ninh lương thực tại chỗ",
-      "Không có bất kì thách thức nào phát sinh trong quá trình đô thị hoá, công nghiệp hoá",
       "Quá trình đô thị hoá chỉ mang lại lợi ích mà không có bất kì tác động tiêu cực nào",
-      "Đô thị hoá làm tăng diện tích đất nông nghiệp của vùng lên nhiều lần"
+      "Không có bất kì thách thức nào phát sinh trong quá trình đô thị hoá, công nghiệp hoá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sức ép về việc làm, nhà ở, hạ tầng giao thông, ô nhiễm môi trường do tập trung dân cư, công nghiệp cao, đồng thời diện tích đất nông nghiệp bị thu hẹp nhanh chóng, đe doạ an ninh lương thực tại chỗ",
     "hint": "Xem xét cả mặt tích cực và tiêu cực của quá trình đô thị hoá nhanh tại vùng đất chật người đông.",
     "explanation": "Quá trình đô thị hoá, công nghiệp hoá nhanh chóng ở Đồng bằng sông Hồng, bên cạnh việc thúc đẩy tăng trưởng kinh tế, cũng đặt ra nhiều thách thức như sức ép về giải quyết việc làm, nhà ở, quá tải hạ tầng giao thông, gia tăng ô nhiễm môi trường do tập trung dân cư và các khu công nghiệp; đồng thời diện tích đất nông nghiệp bị thu hẹp nhanh chóng do chuyển đổi mục đích sử dụng đất, đặt ra vấn đề cần cân đối giữa phát triển công nghiệp, đô thị với đảm bảo an ninh lương thực tại chỗ."
@@ -5487,12 +5487,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "So sánh đặc điểm phát triển kinh tế nông nghiệp giữa Đồng bằng sông Hồng và Đồng bằng sông Cửu Long, giải thích nguyên nhân sự khác biệt.",
     "options": [
-      "Đồng bằng sông Hồng có quy mô sản xuất nông nghiệp nhỏ hơn, thâm canh cao độ, đa dạng hoá sản phẩm (lúa, vụ đông, rau màu) do đất chật người đông và có mùa đông lạnh; Đồng bằng sông Cửu Long có quy mô sản xuất lớn, chuyên canh lúa gạo hàng hoá và thuỷ sản do diện tích rộng, khí hậu nóng ẩm quanh năm và mạng lưới sông ngòi, kênh rạch chằng chịt",
+      "Sự khác biệt giữa hai vùng không liên quan gì đến điều kiện tự nhiên và mật độ dân số",
       "Hai vùng đồng bằng có đặc điểm phát triển nông nghiệp hoàn toàn giống nhau",
-      "Đồng bằng sông Hồng có quy mô sản xuất nông nghiệp lớn hơn nhiều so với Đồng bằng sông Cửu Long",
-      "Sự khác biệt giữa hai vùng không liên quan gì đến điều kiện tự nhiên và mật độ dân số"
+      "Đồng bằng sông Hồng có quy mô sản xuất nông nghiệp nhỏ hơn, thâm canh cao độ, đa dạng hoá sản phẩm (lúa, vụ đông, rau màu) do đất chật người đông và có mùa đông lạnh; Đồng bằng sông Cửu Long có quy mô sản xuất lớn, chuyên canh lúa gạo hàng hoá và thuỷ sản do diện tích rộng, khí hậu nóng ẩm quanh năm và mạng lưới sông ngòi, kênh rạch chằng chịt",
+      "Đồng bằng sông Hồng có quy mô sản xuất nông nghiệp lớn hơn nhiều so với Đồng bằng sông Cửu Long"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đồng bằng sông Hồng có quy mô sản xuất nông nghiệp nhỏ hơn, thâm canh cao độ, đa dạng hoá sản phẩm (lúa, vụ đông, rau màu) do đất chật người đông và có mùa đông lạnh; Đồng bằng sông Cửu Long có quy mô sản xuất lớn, chuyên canh lúa gạo hàng hoá và thuỷ sản do diện tích rộng, khí hậu nóng ẩm quanh năm và mạng lưới sông ngòi, kênh rạch chằng chịt",
     "hint": "So sánh diện tích, khí hậu, mật độ dân số và tập quán canh tác của hai vùng đồng bằng.",
     "explanation": "Do đất chật người đông và có mùa đông lạnh, Đồng bằng sông Hồng phát triển nền nông nghiệp thâm canh cao độ trên quy mô nhỏ, đa dạng hoá sản phẩm với cơ cấu mùa vụ phong phú (lúa, vụ đông với rau màu ưa lạnh); trong khi đó, Đồng bằng sông Cửu Long với diện tích rộng lớn, khí hậu nóng ẩm quanh năm và hệ thống sông ngòi, kênh rạch chằng chịt, phát triển nền nông nghiệp chuyên canh quy mô lớn, chủ yếu là lúa gạo hàng hoá xuất khẩu kết hợp nuôi trồng thuỷ sản - sự khác biệt này bắt nguồn từ đặc điểm khác nhau về diện tích đất đai, khí hậu và mật độ dân số của hai vùng."
@@ -5508,12 +5508,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ có đặc điểm hình dạng lãnh thổ như thế nào?",
     "options": [
-      "Hẹp ngang, kéo dài dọc theo bờ biển",
-      "Rất rộng, hình khối vuông vắn",
       "Là một hòn đảo tách biệt hoàn toàn với đất liền",
-      "Chỉ bao gồm các đồng bằng châu thổ rộng lớn"
+      "Chỉ bao gồm các đồng bằng châu thổ rộng lớn",
+      "Hẹp ngang, kéo dài dọc theo bờ biển",
+      "Rất rộng, hình khối vuông vắn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Hẹp ngang, kéo dài dọc theo bờ biển",
     "hint": "Đây là dải đất hẹp nằm giữa dãy Trường Sơn và Biển Đông.",
     "explanation": "Vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ có hình dạng lãnh thổ hẹp ngang, kéo dài theo hướng Bắc - Nam dọc theo bờ biển, nằm giữa dãy Trường Sơn ở phía Tây và Biển Đông ở phía Đông."
@@ -5531,8 +5531,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Đánh bắt và nuôi trồng thuỷ sản, làm muối",
       "Khai thác than đá",
-      "Trồng cây cà phê quy mô lớn",
-      "Phát triển chăn nuôi gia súc lớn ở vùng núi cao"
+      "Phát triển chăn nuôi gia súc lớn ở vùng núi cao",
+      "Trồng cây cà phê quy mô lớn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Đánh bắt và nuôi trồng thuỷ sản, làm muối",
@@ -5550,12 +5550,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vịnh Cam Ranh (Khánh Hoà) có giá trị đặc biệt trong lĩnh vực nào?",
     "options": [
-      "Cảng biển nước sâu, có ý nghĩa quân sự và kinh tế quan trọng",
-      "Chỉ có giá trị duy nhất về du lịch tắm biển",
+      "Nuôi trồng cây công nghiệp lâu năm",
       "Khai thác than đá",
-      "Nuôi trồng cây công nghiệp lâu năm"
+      "Cảng biển nước sâu, có ý nghĩa quân sự và kinh tế quan trọng",
+      "Chỉ có giá trị duy nhất về du lịch tắm biển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cảng biển nước sâu, có ý nghĩa quân sự và kinh tế quan trọng",
     "hint": "Đây là một trong những vịnh biển tự nhiên tốt nhất Đông Nam Á.",
     "explanation": "Vịnh Cam Ranh (Khánh Hoà) là một trong những vịnh biển kín gió, nước sâu tốt nhất Đông Nam Á, có giá trị to lớn để xây dựng cảng biển nước sâu, có ý nghĩa cả về kinh tế và quốc phòng, an ninh."
@@ -5573,8 +5573,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Gió phơn Tây Nam khô nóng",
       "Sương muối và mưa tuyết",
-      "Rét đậm, rét hại kéo dài",
-      "Động đất mạnh"
+      "Động đất mạnh",
+      "Rét đậm, rét hại kéo dài"
     ],
     "correctIndex": 0,
     "correctAnswer": "Gió phơn Tây Nam khô nóng",
@@ -5592,12 +5592,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ được coi là \"mặt tiền\" hướng ra Biển Đông của cả nước?",
     "options": [
-      "Vì có đường bờ biển dài nhất so với các vùng khác, tập trung nhiều cảng biển nước sâu và ngư trường lớn, thuận lợi cho phát triển kinh tế biển và giao thương quốc tế",
-      "Vì vùng này hoàn toàn không tiếp giáp với biển",
+      "Vì vùng này chỉ có thế mạnh về nông nghiệp trên đất liền",
       "Vì đây là vùng có diện tích lãnh thổ rộng lớn nhất cả nước",
-      "Vì vùng này chỉ có thế mạnh về nông nghiệp trên đất liền"
+      "Vì có đường bờ biển dài nhất so với các vùng khác, tập trung nhiều cảng biển nước sâu và ngư trường lớn, thuận lợi cho phát triển kinh tế biển và giao thương quốc tế",
+      "Vì vùng này hoàn toàn không tiếp giáp với biển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì có đường bờ biển dài nhất so với các vùng khác, tập trung nhiều cảng biển nước sâu và ngư trường lớn, thuận lợi cho phát triển kinh tế biển và giao thương quốc tế",
     "hint": "Vùng có đường bờ biển dài, nhiều vịnh nước sâu thuận lợi xây dựng cảng biển.",
     "explanation": "Nhờ có đường bờ biển dài nhất trong các vùng kinh tế của cả nước, cùng nhiều vịnh biển kín gió, nước sâu (Cam Ranh, Dung Quất, Chân Mây) thuận lợi xây dựng cảng biển nước sâu và nhiều ngư trường lớn, vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ được coi là \"mặt tiền\" hướng ra Biển Đông, có vai trò quan trọng trong phát triển kinh tế biển và giao thương quốc tế của cả nước."
@@ -5634,12 +5634,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phát triển kinh tế biển ở Duyên hải Nam Trung Bộ (cảng biển, đóng tàu, du lịch biển, khai thác thuỷ sản) lại có ý nghĩa quan trọng đối với cả nước?",
     "options": [
-      "Vì khai thác hiệu quả tiềm năng biển đảo phong phú của vùng, đóng góp lớn vào phát triển kinh tế đất nước đồng thời góp phần bảo vệ chủ quyền biển đảo quốc gia",
       "Vì kinh tế biển không có bất kì đóng góp nào cho nền kinh tế quốc dân",
+      "Vì việc phát triển kinh tế biển không liên quan gì đến vấn đề chủ quyền quốc gia",
       "Vì vùng này hoàn toàn không có tiềm năng gì về biển đảo",
-      "Vì việc phát triển kinh tế biển không liên quan gì đến vấn đề chủ quyền quốc gia"
+      "Vì khai thác hiệu quả tiềm năng biển đảo phong phú của vùng, đóng góp lớn vào phát triển kinh tế đất nước đồng thời góp phần bảo vệ chủ quyền biển đảo quốc gia"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì khai thác hiệu quả tiềm năng biển đảo phong phú của vùng, đóng góp lớn vào phát triển kinh tế đất nước đồng thời góp phần bảo vệ chủ quyền biển đảo quốc gia",
     "hint": "Kinh tế biển gắn liền với cả lợi ích kinh tế và an ninh - quốc phòng.",
     "explanation": "Việc phát triển tổng hợp kinh tế biển (cảng biển, đóng tàu, khai thác - nuôi trồng thuỷ sản, du lịch biển đảo) ở Duyên hải Nam Trung Bộ không chỉ khai thác hiệu quả tiềm năng to lớn về biển đảo, đóng góp quan trọng vào tăng trưởng kinh tế đất nước, mà còn góp phần khẳng định và bảo vệ chủ quyền biển đảo thiêng liêng của Tổ quốc."
@@ -5676,12 +5676,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích vì sao vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ phải xây dựng cơ cấu kinh tế theo hướng kết hợp nông - lâm - ngư nghiệp với công nghiệp và dịch vụ, thay vì chỉ tập trung một ngành duy nhất.",
     "options": [
-      "Vì địa hình vùng này đa dạng (núi, đồng bằng hẹp, biển) tạo ra nhiều tiềm năng khác nhau (lâm nghiệp ở vùng núi phía Tây, nông nghiệp ở dải đồng bằng hẹp, ngư nghiệp và du lịch ở ven biển), việc kết hợp đa ngành giúp khai thác tổng hợp thế mạnh lãnh thổ và giảm thiểu rủi ro khi một ngành gặp bất lợi do thiên tai",
-      "Vì vùng này chỉ có duy nhất một dạng địa hình đồng nhất trên toàn lãnh thổ",
       "Vì việc kết hợp nhiều ngành kinh tế sẽ làm giảm hiệu quả kinh tế của vùng",
+      "Vì vùng này chỉ có duy nhất một dạng địa hình đồng nhất trên toàn lãnh thổ",
+      "Vì địa hình vùng này đa dạng (núi, đồng bằng hẹp, biển) tạo ra nhiều tiềm năng khác nhau (lâm nghiệp ở vùng núi phía Tây, nông nghiệp ở dải đồng bằng hẹp, ngư nghiệp và du lịch ở ven biển), việc kết hợp đa ngành giúp khai thác tổng hợp thế mạnh lãnh thổ và giảm thiểu rủi ro khi một ngành gặp bất lợi do thiên tai",
       "Vì vùng này không có bất kì tiềm năng nào về lâm nghiệp hay ngư nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì địa hình vùng này đa dạng (núi, đồng bằng hẹp, biển) tạo ra nhiều tiềm năng khác nhau (lâm nghiệp ở vùng núi phía Tây, nông nghiệp ở dải đồng bằng hẹp, ngư nghiệp và du lịch ở ven biển), việc kết hợp đa ngành giúp khai thác tổng hợp thế mạnh lãnh thổ và giảm thiểu rủi ro khi một ngành gặp bất lợi do thiên tai",
     "hint": "Vùng có cấu trúc lãnh thổ theo chiều ngang từ núi (Tây) - đồng bằng hẹp (giữa) - biển (Đông).",
     "explanation": "Với cấu trúc lãnh thổ theo chiều ngang từ núi ở phía Tây, dải đồng bằng hẹp ở giữa đến vùng biển rộng lớn ở phía Đông, vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ sở hữu tiềm năng đa dạng: lâm nghiệp ở vùng núi, nông nghiệp (lúa, cây công nghiệp) ở dải đồng bằng hẹp ven biển, và ngư nghiệp, du lịch, công nghiệp cảng biển ở vùng ven biển; việc xây dựng cơ cấu kinh tế kết hợp nông - lâm - ngư nghiệp với công nghiệp và dịch vụ giúp khai thác tổng hợp, hiệu quả các thế mạnh đa dạng theo từng dải lãnh thổ, đồng thời giảm thiểu rủi ro kinh tế khi một ngành gặp bất lợi do thiên tai thường xuyên xảy ra ở đây."
@@ -5697,12 +5697,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất giải pháp thích ứng với thiên tai (bão, hạn hán) để phát triển bền vững kinh tế - xã hội vùng Bắc Trung Bộ và Duyên hải Nam Trung Bộ.",
     "options": [
-      "Xây dựng hệ thống cảnh báo sớm thiên tai, kiên cố hoá nhà cửa, đê kè chống bão lũ, phát triển các giống cây trồng chịu hạn, xây dựng hồ chứa nước đa mục tiêu, đồng thời trồng và bảo vệ rừng phòng hộ ven biển để giảm thiểu tác động của thiên tai",
-      "Di dời toàn bộ dân cư ra khỏi vùng này để tránh thiên tai",
+      "Chỉ tập trung phát triển kinh tế mà bỏ qua hoàn toàn công tác phòng chống thiên tai",
       "Không cần thực hiện bất kì biện pháp phòng chống thiên tai nào",
-      "Chỉ tập trung phát triển kinh tế mà bỏ qua hoàn toàn công tác phòng chống thiên tai"
+      "Di dời toàn bộ dân cư ra khỏi vùng này để tránh thiên tai",
+      "Xây dựng hệ thống cảnh báo sớm thiên tai, kiên cố hoá nhà cửa, đê kè chống bão lũ, phát triển các giống cây trồng chịu hạn, xây dựng hồ chứa nước đa mục tiêu, đồng thời trồng và bảo vệ rừng phòng hộ ven biển để giảm thiểu tác động của thiên tai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Xây dựng hệ thống cảnh báo sớm thiên tai, kiên cố hoá nhà cửa, đê kè chống bão lũ, phát triển các giống cây trồng chịu hạn, xây dựng hồ chứa nước đa mục tiêu, đồng thời trồng và bảo vệ rừng phòng hộ ven biển để giảm thiểu tác động của thiên tai",
     "hint": "Giải pháp cần toàn diện, kết hợp công trình và phi công trình để thích ứng lâu dài với thiên tai.",
     "explanation": "Để phát triển bền vững trong điều kiện thường xuyên chịu ảnh hưởng thiên tai, vùng cần xây dựng và hoàn thiện hệ thống cảnh báo sớm bão, lũ; kiên cố hoá nhà cửa, hệ thống đê kè ven biển, ven sông; nghiên cứu, đưa vào sản xuất các giống cây trồng chịu hạn, chịu mặn tốt; đầu tư xây dựng hồ chứa nước đa mục tiêu (vừa cấp nước, vừa điều tiết lũ); đồng thời đẩy mạnh trồng và bảo vệ rừng phòng hộ ven biển nhằm chắn gió, chắn cát, giảm thiểu tác động tiêu cực của thiên tai đến đời sống và sản xuất của người dân."
@@ -5718,12 +5718,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Trật tự thế giới hình thành sau Chiến tranh thế giới thứ hai gọi là gì?",
     "options": [
-      "Trật tự hai cực Ianta",
       "Trật tự đơn cực",
+      "Trật tự hai cực Ianta",
       "Trật tự Véc-xai - Oa-sinh-tơn",
       "Trật tự đa cực"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trật tự hai cực Ianta",
     "hint": "Đã học ở tuần 19.",
     "explanation": "Trật tự hai cực Ianta do Liên Xô và Mỹ đứng đầu hai phe được hình thành sau Chiến tranh thế giới thứ hai."
@@ -5739,12 +5739,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến thắng nào đã kết thúc cuộc kháng chiến chống thực dân Pháp?",
     "options": [
+      "Chiến dịch Tây Nguyên (1975)",
       "Chiến dịch Điện Biên Phủ (1954)",
       "Chiến dịch Hồ Chí Minh (1975)",
-      "Chiến dịch Biên giới (1950)",
-      "Chiến dịch Tây Nguyên (1975)"
+      "Chiến dịch Biên giới (1950)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Chiến dịch Điện Biên Phủ (1954)",
     "hint": "Đã học ở tuần 21.",
     "explanation": "Chiến thắng Điện Biên Phủ (1954) đã kết thúc thắng lợi cuộc kháng chiến chống thực dân Pháp, buộc Pháp phải kí Hiệp định Giơ-ne-vơ."
@@ -5760,12 +5760,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến dịch nào giải phóng hoàn toàn miền Nam, thống nhất đất nước?",
     "options": [
-      "Chiến dịch Hồ Chí Minh (1975)",
-      "Chiến dịch Điện Biên Phủ (1954)",
       "Chiến dịch Việt Bắc (1947)",
-      "Trận Điện Biên Phủ trên không (1972)"
+      "Chiến dịch Hồ Chí Minh (1975)",
+      "Trận Điện Biên Phủ trên không (1972)",
+      "Chiến dịch Điện Biên Phủ (1954)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Chiến dịch Hồ Chí Minh (1975)",
     "hint": "Đã học ở tuần 23.",
     "explanation": "Chiến dịch Hồ Chí Minh (4/1975) là chiến dịch quyết định, giải phóng hoàn toàn miền Nam, thống nhất đất nước."
@@ -5781,12 +5781,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng nào có mật độ dân số cao nhất cả nước?",
     "options": [
-      "Đồng bằng sông Hồng",
       "Trung du và miền núi Bắc Bộ",
-      "Tây Nguyên",
-      "Duyên hải Nam Trung Bộ"
+      "Đồng bằng sông Hồng",
+      "Duyên hải Nam Trung Bộ",
+      "Tây Nguyên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đồng bằng sông Hồng",
     "hint": "Đã học ở tuần 25.",
     "explanation": "Đồng bằng sông Hồng là vùng có mật độ dân số cao nhất cả nước nhờ lịch sử khai thác lâu đời và đất đai màu mỡ."
@@ -5802,12 +5802,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao phong trào giải phóng dân tộc ở Á, Phi, Mỹ La-tinh phát triển mạnh mẽ sau Chiến tranh thế giới thứ hai?",
     "options": [
+      "Vì các nước thuộc địa nhận viện trợ hoàn toàn từ chính quốc",
       "Vì các nước đế quốc bị suy yếu nghiêm trọng sau chiến tranh và được cổ vũ bởi thắng lợi của Cách mạng tháng Mười Nga",
       "Vì các nước đế quốc chủ động trao trả độc lập mà không có bất kì đấu tranh nào",
-      "Vì phong trào này không hề tồn tại trước đó",
-      "Vì các nước thuộc địa nhận viện trợ hoàn toàn từ chính quốc"
+      "Vì phong trào này không hề tồn tại trước đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì các nước đế quốc bị suy yếu nghiêm trọng sau chiến tranh và được cổ vũ bởi thắng lợi của Cách mạng tháng Mười Nga",
     "hint": "Đã học ở tuần 20.",
     "explanation": "Sau chiến tranh, các nước đế quốc thực dân suy yếu nghiêm trọng, cùng với sự cổ vũ từ thắng lợi Cách mạng tháng Mười Nga, phong trào giải phóng dân tộc ở Á, Phi, Mỹ La-tinh phát triển mạnh mẽ, dẫn tới sự sụp đổ của hệ thống thuộc địa."
@@ -5824,9 +5824,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao Đảng ta phát động toàn quốc kháng chiến vào tháng 12/1946?",
     "options": [
       "Vì thực dân Pháp bội ước, liên tiếp gây hấn và gửi tối hậu thư đe doạ trực tiếp nền độc lập vừa giành được",
-      "Vì thực dân Pháp đã tự nguyện rút khỏi Việt Nam",
       "Vì nhân dân ta chủ động muốn gây chiến tranh trước",
-      "Vì đây là quyết định không có nguyên nhân cụ thể"
+      "Vì đây là quyết định không có nguyên nhân cụ thể",
+      "Vì thực dân Pháp đã tự nguyện rút khỏi Việt Nam"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì thực dân Pháp bội ước, liên tiếp gây hấn và gửi tối hậu thư đe doạ trực tiếp nền độc lập vừa giành được",
@@ -5845,9 +5845,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao chính quyền Ngô Đình Diệm ban hành Luật 10-59 lại dẫn tới phong trào Đồng khởi bùng nổ?",
     "options": [
       "Vì luật này cho phép đàn áp, tàn sát dã man người kháng chiến và nhân dân yêu nước, đẩy mâu thuẫn xã hội lên đỉnh điểm",
-      "Vì luật này mang lại quyền lợi to lớn cho nhân dân miền Nam",
+      "Vì luật này được nhân dân miền Nam hoàn toàn ủng hộ",
       "Vì luật này không có bất kì tác động nào đến đời sống nhân dân",
-      "Vì luật này được nhân dân miền Nam hoàn toàn ủng hộ"
+      "Vì luật này mang lại quyền lợi to lớn cho nhân dân miền Nam"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì luật này cho phép đàn áp, tàn sát dã man người kháng chiến và nhân dân yêu nước, đẩy mâu thuẫn xã hội lên đỉnh điểm",
@@ -5865,12 +5865,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đồng bằng sông Hồng có thể phát triển vụ đông với các cây trồng ưa lạnh?",
     "options": [
-      "Vì có mùa đông lạnh kéo dài do ảnh hưởng của gió mùa Đông Bắc",
-      "Vì vùng này có khí hậu nóng quanh năm",
       "Vì đất đai vùng này không phù hợp với bất kì loại cây trồng nào",
-      "Vì vùng này chỉ trồng được duy nhất cây lúa nước"
+      "Vì có mùa đông lạnh kéo dài do ảnh hưởng của gió mùa Đông Bắc",
+      "Vì vùng này chỉ trồng được duy nhất cây lúa nước",
+      "Vì vùng này có khí hậu nóng quanh năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì có mùa đông lạnh kéo dài do ảnh hưởng của gió mùa Đông Bắc",
     "hint": "Đã học ở tuần 25.",
     "explanation": "Nhờ ảnh hưởng của gió mùa Đông Bắc, Đồng bằng sông Hồng có mùa đông lạnh kéo dài, thuận lợi phát triển vụ đông với các cây trồng ưa lạnh."
@@ -5928,12 +5928,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cuộc Tổng tuyển cử bầu Quốc hội chung của cả nước sau ngày thống nhất diễn ra vào năm nào?",
     "options": [
+      "1986",
       "1976",
       "1975",
-      "1954",
-      "1986"
+      "1954"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1976",
     "hint": "Diễn ra sau khi miền Nam được giải phóng hoàn toàn.",
     "explanation": "Ngày 25/4/1976, cuộc Tổng tuyển cử bầu Quốc hội chung được tổ chức trong cả nước, hoàn thành việc thống nhất đất nước về mặt nhà nước."
@@ -5951,8 +5951,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "1976",
       "1975",
-      "1954",
-      "1986"
+      "1986",
+      "1954"
     ],
     "correctIndex": 0,
     "correctAnswer": "1976",
@@ -5970,12 +5970,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đường lối Đổi mới toàn diện đất nước được Đảng ta đề ra tại Đại hội nào?",
     "options": [
-      "Đại hội Đảng lần thứ VI (1986)",
       "Đại hội Đảng lần thứ IV (1976)",
-      "Đại hội Đảng lần thứ II (1951)",
-      "Đại hội Đảng lần thứ III (1960)"
+      "Đại hội Đảng lần thứ III (1960)",
+      "Đại hội Đảng lần thứ VI (1986)",
+      "Đại hội Đảng lần thứ II (1951)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đại hội Đảng lần thứ VI (1986)",
     "hint": "Đây là mốc mở đầu công cuộc Đổi mới của Việt Nam.",
     "explanation": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12/1986) đã đề ra đường lối Đổi mới toàn diện đất nước, mở ra bước ngoặt quan trọng cho sự phát triển kinh tế - xã hội Việt Nam."
@@ -5991,12 +5991,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Trọng tâm của công cuộc Đổi mới do Đảng ta khởi xướng là đổi mới lĩnh vực nào?",
     "options": [
-      "Kinh tế",
+      "Chỉ duy nhất về giáo dục",
       "Chỉ duy nhất về quân sự",
       "Chỉ duy nhất về văn hoá",
-      "Chỉ duy nhất về giáo dục"
+      "Kinh tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Kinh tế",
     "hint": "Đổi mới kinh tế là trọng tâm, gắn với đổi mới từng bước về chính trị.",
     "explanation": "Đổi mới kinh tế được xác định là trọng tâm của công cuộc Đổi mới, chuyển từ nền kinh tế kế hoạch hoá tập trung, quan liêu, bao cấp sang nền kinh tế thị trường định hướng xã hội chủ nghĩa."
@@ -6012,12 +6012,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc hoàn thành thống nhất đất nước về mặt nhà nước (1976) lại có ý nghĩa quan trọng?",
     "options": [
+      "Vì việc này khiến đất nước bị chia cắt trở lại thành hai miền",
       "Vì tạo cơ sở pháp lí để cả nước cùng thực hiện một nhiệm vụ chiến lược chung là xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa",
       "Vì đây là bước đi không có bất kì ý nghĩa thực tiễn nào",
-      "Vì việc này khiến đất nước bị chia cắt trở lại thành hai miền",
       "Vì đây chỉ là một thủ tục hành chính đơn thuần, không liên quan đến phát triển đất nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì tạo cơ sở pháp lí để cả nước cùng thực hiện một nhiệm vụ chiến lược chung là xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa",
     "hint": "Việc thống nhất về nhà nước tạo nền tảng pháp lí và tổ chức bộ máy thống nhất trên cả nước.",
     "explanation": "Sau khi miền Nam hoàn toàn giải phóng (1975), việc hoàn thành thống nhất đất nước về mặt nhà nước (bầu Quốc hội chung, thống nhất bộ máy hành chính, tên nước, quốc kì, quốc ca) đã tạo cơ sở pháp lí vững chắc để cả nước cùng thực hiện chung một nhiệm vụ chiến lược là xây dựng và bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa."
@@ -6035,8 +6035,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp kéo dài không còn phù hợp",
       "Vì nền kinh tế nước ta đã phát triển đến mức cao nhất thế giới",
-      "Vì không có bất kì khó khăn nào trong đời sống kinh tế - xã hội lúc bấy giờ",
-      "Vì các nước khác trên thế giới yêu cầu Việt Nam phải đổi mới"
+      "Vì các nước khác trên thế giới yêu cầu Việt Nam phải đổi mới",
+      "Vì không có bất kì khó khăn nào trong đời sống kinh tế - xã hội lúc bấy giờ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp kéo dài không còn phù hợp",
@@ -6054,12 +6054,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nội dung cơ bản của đường lối Đổi mới về kinh tế là gì?",
     "options": [
-      "Xây dựng nền kinh tế hàng hoá nhiều thành phần, vận hành theo cơ chế thị trường có sự quản lí của Nhà nước, theo định hướng xã hội chủ nghĩa",
       "Xoá bỏ hoàn toàn vai trò quản lí của Nhà nước đối với nền kinh tế",
       "Duy trì nguyên vẹn cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp",
+      "Xây dựng nền kinh tế hàng hoá nhiều thành phần, vận hành theo cơ chế thị trường có sự quản lí của Nhà nước, theo định hướng xã hội chủ nghĩa",
       "Chỉ phát triển duy nhất thành phần kinh tế nhà nước, xoá bỏ mọi thành phần kinh tế khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Xây dựng nền kinh tế hàng hoá nhiều thành phần, vận hành theo cơ chế thị trường có sự quản lí của Nhà nước, theo định hướng xã hội chủ nghĩa",
     "hint": "Đây là bước chuyển đổi mô hình kinh tế căn bản của công cuộc Đổi mới.",
     "explanation": "Đường lối Đổi mới về kinh tế chủ trương xây dựng nền kinh tế hàng hoá nhiều thành phần (kinh tế nhà nước, tập thể, tư nhân, có vốn đầu tư nước ngoài...), vận hành theo cơ chế thị trường có sự quản lí của Nhà nước, theo định hướng xã hội chủ nghĩa, thay thế cho cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp trước đây."
@@ -6076,9 +6076,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Sau hơn 35 năm Đổi mới, Việt Nam đã đạt được những thành tựu nổi bật nào?",
     "options": [
       "Kinh tế tăng trưởng liên tục, đời sống nhân dân được cải thiện rõ rệt, vị thế đất nước trên trường quốc tế ngày càng được nâng cao",
-      "Nền kinh tế hoàn toàn không có bất kì sự thay đổi nào so với trước Đổi mới",
+      "Việt Nam hoàn toàn bị cô lập với các nước trên thế giới",
       "Đời sống nhân dân ngày càng khó khăn hơn so với thời kì trước Đổi mới",
-      "Việt Nam hoàn toàn bị cô lập với các nước trên thế giới"
+      "Nền kinh tế hoàn toàn không có bất kì sự thay đổi nào so với trước Đổi mới"
     ],
     "correctIndex": 0,
     "correctAnswer": "Kinh tế tăng trưởng liên tục, đời sống nhân dân được cải thiện rõ rệt, vị thế đất nước trên trường quốc tế ngày càng được nâng cao",
@@ -6096,12 +6096,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích vì sao công cuộc Đổi mới (từ 1986) được coi là một bước ngoặt có ý nghĩa lịch sử trọng đại đối với sự phát triển của đất nước.",
     "options": [
+      "Vì đây chỉ là một chính sách tạm thời, ngắn hạn không có tầm ảnh hưởng lâu dài",
       "Vì đã đưa đất nước thoát khỏi khủng hoảng kinh tế - xã hội nghiêm trọng, chuyển đổi thành công sang nền kinh tế thị trường định hướng xã hội chủ nghĩa, hội nhập sâu rộng với thế giới và đạt được những thành tựu to lớn, toàn diện về mọi mặt sau gần 40 năm thực hiện",
       "Vì công cuộc Đổi mới không mang lại bất kì thay đổi nào cho đất nước",
-      "Vì đây chỉ là một chính sách tạm thời, ngắn hạn không có tầm ảnh hưởng lâu dài",
       "Vì công cuộc Đổi mới đã làm cho nền kinh tế nước ta suy thoái nghiêm trọng hơn trước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đã đưa đất nước thoát khỏi khủng hoảng kinh tế - xã hội nghiêm trọng, chuyển đổi thành công sang nền kinh tế thị trường định hướng xã hội chủ nghĩa, hội nhập sâu rộng với thế giới và đạt được những thành tựu to lớn, toàn diện về mọi mặt sau gần 40 năm thực hiện",
     "hint": "Xem xét sự chuyển đổi mô hình kinh tế và những thành tựu đạt được qua các giai đoạn của công cuộc Đổi mới.",
     "explanation": "Công cuộc Đổi mới được coi là bước ngoặt có ý nghĩa lịch sử trọng đại vì đã đưa đất nước thoát khỏi cuộc khủng hoảng kinh tế - xã hội nghiêm trọng cuối những năm 1970, đầu 1980; chuyển đổi thành công từ cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp sang nền kinh tế thị trường định hướng xã hội chủ nghĩa, chủ động hội nhập sâu rộng vào nền kinh tế thế giới; qua đó đạt được những thành tựu to lớn, toàn diện, có ý nghĩa lịch sử trên mọi lĩnh vực kinh tế, xã hội, đối ngoại sau gần 40 năm thực hiện, khẳng định đường lối đúng đắn, sáng tạo của Đảng."
@@ -6118,9 +6118,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đánh giá mối quan hệ giữa việc hoàn thành thống nhất đất nước về mặt nhà nước (1976) với việc thực hiện thành công công cuộc Đổi mới (từ 1986).",
     "options": [
       "Việc thống nhất đất nước về mặt nhà nước tạo tiền đề chính trị - pháp lí cơ bản, giúp cả nước tập trung nguồn lực, thống nhất trong lãnh đạo và tổ chức thực hiện đường lối Đổi mới một cách đồng bộ, hiệu quả trên phạm vi toàn quốc",
+      "Công cuộc Đổi mới hoàn toàn không cần đến nền tảng thống nhất đất nước trước đó",
       "Hai sự kiện này hoàn toàn không có mối liên hệ nào với nhau",
-      "Việc thống nhất đất nước gây cản trở cho việc thực hiện công cuộc Đổi mới sau này",
-      "Công cuộc Đổi mới hoàn toàn không cần đến nền tảng thống nhất đất nước trước đó"
+      "Việc thống nhất đất nước gây cản trở cho việc thực hiện công cuộc Đổi mới sau này"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc thống nhất đất nước về mặt nhà nước tạo tiền đề chính trị - pháp lí cơ bản, giúp cả nước tập trung nguồn lực, thống nhất trong lãnh đạo và tổ chức thực hiện đường lối Đổi mới một cách đồng bộ, hiệu quả trên phạm vi toàn quốc",
@@ -6138,12 +6138,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Tây Nguyên là vùng duy nhất ở nước ta không giáp với đối tượng địa lí nào?",
     "options": [
-      "Biển",
       "Lào",
-      "Cam-pu-chia",
-      "Các vùng kinh tế khác trong nước"
+      "Các vùng kinh tế khác trong nước",
+      "Biển",
+      "Cam-pu-chia"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Biển",
     "hint": "Đây là vùng nằm sâu trong nội địa.",
     "explanation": "Tây Nguyên là vùng duy nhất trong 7 vùng kinh tế của nước ta không giáp biển, nằm sâu trong nội địa, tiếp giáp với Lào và Cam-pu-chia ở phía Tây."
@@ -6159,12 +6159,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Loại đất chiếm diện tích lớn nhất và có giá trị nhất ở Tây Nguyên là loại đất nào?",
     "options": [
-      "Đất badan",
-      "Đất phù sa",
       "Đất phèn",
-      "Đất cát ven biển"
+      "Đất cát ven biển",
+      "Đất badan",
+      "Đất phù sa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đất badan",
     "hint": "Đây là loại đất hình thành từ đá mẹ badan núi lửa.",
     "explanation": "Đất badan màu mỡ, hình thành từ hoạt động phun trào núi lửa cổ, chiếm diện tích lớn nhất ở Tây Nguyên, rất thích hợp để phát triển các cây công nghiệp lâu năm."
@@ -6180,12 +6180,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cây công nghiệp nào là thế mạnh số một của vùng Tây Nguyên, đưa Việt Nam trở thành nước xuất khẩu hàng đầu thế giới?",
     "options": [
-      "Cà phê",
       "Chè",
-      "Cói",
-      "Mía"
+      "Mía",
+      "Cà phê",
+      "Cói"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cà phê",
     "hint": "Đây là sản phẩm nông nghiệp xuất khẩu chủ lực của vùng.",
     "explanation": "Cà phê là cây công nghiệp thế mạnh số một của Tây Nguyên, chiếm phần lớn diện tích và sản lượng cà phê cả nước, đưa Việt Nam trở thành một trong những nước xuất khẩu cà phê hàng đầu thế giới."
@@ -6201,12 +6201,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Tây Nguyên có tiềm năng lớn để phát triển loại hình năng lượng nào nhờ địa hình cao nguyên xếp tầng?",
     "options": [
-      "Thuỷ điện",
-      "Điện gió ngoài khơi",
       "Điện thuỷ triều",
-      "Nhiệt điện than"
+      "Nhiệt điện than",
+      "Điện gió ngoài khơi",
+      "Thuỷ điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Thuỷ điện",
     "hint": "Đây là vùng đầu nguồn của nhiều hệ thống sông lớn.",
     "explanation": "Với địa hình cao nguyên xếp tầng và là đầu nguồn của nhiều hệ thống sông lớn (sông Xê Xan, Xrê Pốk, Đồng Nai), Tây Nguyên có tiềm năng thuỷ điện rất lớn."
@@ -6222,12 +6222,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Tây Nguyên có thế mạnh đặc biệt về phát triển cây công nghiệp lâu năm (cà phê, cao su, hồ tiêu)?",
     "options": [
-      "Vì có diện tích đất badan rộng lớn, màu mỡ cùng khí hậu cận xích đạo với một mùa mưa, một mùa khô rõ rệt, thuận lợi cho việc phơi sấy, bảo quản nông sản",
       "Vì vùng này có khí hậu lạnh giá quanh năm giống vùng núi phía Bắc",
+      "Vì đây là vùng đồng bằng thấp trũng ven biển",
       "Vì đất đai ở đây hoàn toàn không có bất kì giá trị nông nghiệp nào",
-      "Vì đây là vùng đồng bằng thấp trũng ven biển"
+      "Vì có diện tích đất badan rộng lớn, màu mỡ cùng khí hậu cận xích đạo với một mùa mưa, một mùa khô rõ rệt, thuận lợi cho việc phơi sấy, bảo quản nông sản"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì có diện tích đất badan rộng lớn, màu mỡ cùng khí hậu cận xích đạo với một mùa mưa, một mùa khô rõ rệt, thuận lợi cho việc phơi sấy, bảo quản nông sản",
     "hint": "Kết hợp yếu tố đất badan màu mỡ với đặc điểm khí hậu cận xích đạo có mùa khô rõ rệt.",
     "explanation": "Tây Nguyên có diện tích đất badan rộng lớn, màu mỡ, tầng phong hoá sâu, cùng khí hậu cận xích đạo với một mùa mưa và một mùa khô rõ rệt - mùa khô thuận lợi cho việc phơi sấy, bảo quản nông sản sau thu hoạch; những điều kiện này tạo nên thế mạnh đặc biệt để Tây Nguyên phát triển các cây công nghiệp lâu năm có giá trị kinh tế cao như cà phê, cao su, hồ tiêu, điều."
@@ -6244,8 +6244,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao vấn đề bảo vệ và phát triển rừng có ý nghĩa đặc biệt quan trọng đối với vùng Tây Nguyên?",
     "options": [
       "Vì Tây Nguyên là vùng đầu nguồn của nhiều hệ thống sông lớn chảy về các vùng đồng bằng, rừng bị suy giảm sẽ gây ra hạn hán, lũ lụt nghiêm trọng cho cả vùng hạ du",
-      "Vì Tây Nguyên không có bất kì hệ thống sông ngòi nào chảy qua",
       "Vì rừng ở Tây Nguyên không có bất kì vai trò gì đối với môi trường",
+      "Vì Tây Nguyên không có bất kì hệ thống sông ngòi nào chảy qua",
       "Vì việc bảo vệ rừng chỉ có ý nghĩa đối với riêng vùng Tây Nguyên, không liên quan đến vùng khác"
     ],
     "correctIndex": 0,
@@ -6265,9 +6265,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao cần đẩy mạnh công nghiệp chế biến nông sản (cà phê, cao su, hồ tiêu) ngay tại Tây Nguyên thay vì chỉ xuất bán nguyên liệu thô?",
     "options": [
       "Vì giúp nâng cao giá trị gia tăng của sản phẩm, tạo thêm việc làm tại chỗ và giảm chi phí, rủi ro khi phải vận chuyển nguyên liệu thô đi xa để chế biến",
-      "Vì việc chế biến tại chỗ không mang lại bất kì lợi ích kinh tế nào",
+      "Vì Tây Nguyên không có bất kì điều kiện nào để phát triển công nghiệp chế biến",
       "Vì nguyên liệu thô luôn có giá trị kinh tế cao hơn sản phẩm đã qua chế biến",
-      "Vì Tây Nguyên không có bất kì điều kiện nào để phát triển công nghiệp chế biến"
+      "Vì việc chế biến tại chỗ không mang lại bất kì lợi ích kinh tế nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì giúp nâng cao giá trị gia tăng của sản phẩm, tạo thêm việc làm tại chỗ và giảm chi phí, rủi ro khi phải vận chuyển nguyên liệu thô đi xa để chế biến",
@@ -6285,12 +6285,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đồng bào các dân tộc thiểu số ở Tây Nguyên có vai trò như thế nào trong việc gìn giữ bản sắc văn hoá đặc trưng của vùng?",
     "options": [
-      "Là chủ thể sáng tạo và gìn giữ những giá trị văn hoá độc đáo như cồng chiêng, nhà rông, lễ hội truyền thống, góp phần làm phong phú nền văn hoá đa dạng của dân tộc Việt Nam",
-      "Không có bất kì vai trò nào trong việc gìn giữ văn hoá của vùng",
       "Đồng bào dân tộc thiểu số ở Tây Nguyên không có bất kì nét văn hoá đặc trưng nào",
-      "Văn hoá Tây Nguyên hoàn toàn giống hệt văn hoá của vùng đồng bằng"
+      "Là chủ thể sáng tạo và gìn giữ những giá trị văn hoá độc đáo như cồng chiêng, nhà rông, lễ hội truyền thống, góp phần làm phong phú nền văn hoá đa dạng của dân tộc Việt Nam",
+      "Văn hoá Tây Nguyên hoàn toàn giống hệt văn hoá của vùng đồng bằng",
+      "Không có bất kì vai trò nào trong việc gìn giữ văn hoá của vùng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Là chủ thể sáng tạo và gìn giữ những giá trị văn hoá độc đáo như cồng chiêng, nhà rông, lễ hội truyền thống, góp phần làm phong phú nền văn hoá đa dạng của dân tộc Việt Nam",
     "hint": "Không gian văn hoá Cồng chiêng Tây Nguyên được UNESCO công nhận là di sản văn hoá phi vật thể.",
     "explanation": "Đồng bào các dân tộc thiểu số ở Tây Nguyên (Ê-đê, Gia-rai, Ba-na, Cơ-ho...) là chủ thể sáng tạo và gìn giữ nhiều giá trị văn hoá độc đáo như Không gian văn hoá Cồng chiêng Tây Nguyên (được UNESCO công nhận là Di sản văn hoá phi vật thể đại diện của nhân loại), kiến trúc nhà rông, nhà dài và các lễ hội truyền thống, góp phần làm phong phú thêm nền văn hoá đa dạng, giàu bản sắc của dân tộc Việt Nam."
@@ -6306,12 +6306,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích những thách thức đặt ra đối với việc phát triển bền vững cây công nghiệp lâu năm ở Tây Nguyên hiện nay.",
     "options": [
-      "Tình trạng phá rừng để mở rộng diện tích trồng cây công nghiệp gây suy giảm tài nguyên rừng, cạn kiệt nguồn nước ngầm vào mùa khô, đồng thời giá cả nông sản biến động thất thường trên thị trường thế giới ảnh hưởng đến thu nhập của người nông dân",
-      "Không có bất kì thách thức nào đặt ra đối với việc phát triển cây công nghiệp ở Tây Nguyên",
       "Diện tích rừng ở Tây Nguyên đang tăng lên nhanh chóng nhờ mở rộng diện tích cây công nghiệp",
-      "Giá cả nông sản trên thị trường thế giới luôn ổn định, không có biến động"
+      "Tình trạng phá rừng để mở rộng diện tích trồng cây công nghiệp gây suy giảm tài nguyên rừng, cạn kiệt nguồn nước ngầm vào mùa khô, đồng thời giá cả nông sản biến động thất thường trên thị trường thế giới ảnh hưởng đến thu nhập của người nông dân",
+      "Giá cả nông sản trên thị trường thế giới luôn ổn định, không có biến động",
+      "Không có bất kì thách thức nào đặt ra đối với việc phát triển cây công nghiệp ở Tây Nguyên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tình trạng phá rừng để mở rộng diện tích trồng cây công nghiệp gây suy giảm tài nguyên rừng, cạn kiệt nguồn nước ngầm vào mùa khô, đồng thời giá cả nông sản biến động thất thường trên thị trường thế giới ảnh hưởng đến thu nhập của người nông dân",
     "hint": "Xem xét cả thách thức về môi trường (rừng, nước) và thách thức về thị trường tiêu thụ.",
     "explanation": "Việc mở rộng diện tích trồng cây công nghiệp lâu năm một cách ồ ạt, thiếu quy hoạch ở Tây Nguyên trong nhiều năm qua đã dẫn đến tình trạng phá rừng nghiêm trọng, làm suy giảm tài nguyên rừng và gây cạn kiệt nguồn nước ngầm, thiếu nước tưới trầm trọng vào mùa khô; bên cạnh đó, giá cả các mặt hàng nông sản (cà phê, hồ tiêu) thường xuyên biến động thất thường trên thị trường thế giới, ảnh hưởng trực tiếp đến thu nhập và đời sống của người nông dân - đây là những thách thức lớn đặt ra cho sự phát triển bền vững của vùng."
@@ -6327,12 +6327,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất giải pháp phát triển bền vững vùng Tây Nguyên, kết hợp hài hoà giữa phát triển kinh tế, bảo vệ tài nguyên rừng và giữ gìn bản sắc văn hoá các dân tộc.",
     "options": [
+      "Không cần quan tâm đến việc gìn giữ bản sắc văn hoá của đồng bào các dân tộc thiểu số",
       "Quy hoạch hợp lí diện tích trồng cây công nghiệp gắn với bảo vệ, phục hồi rừng đầu nguồn; đầu tư công nghệ tưới tiết kiệm nước; xây dựng chuỗi liên kết sản xuất - chế biến - tiêu thụ nông sản ổn định; đồng thời phát triển du lịch văn hoá cộng đồng gắn với bảo tồn không gian văn hoá cồng chiêng và đời sống của đồng bào các dân tộc",
-      "Chỉ tập trung mở rộng tối đa diện tích cây công nghiệp mà không cần quan tâm đến bảo vệ rừng",
       "Xoá bỏ hoàn toàn hoạt động trồng cây công nghiệp ở Tây Nguyên",
-      "Không cần quan tâm đến việc gìn giữ bản sắc văn hoá của đồng bào các dân tộc thiểu số"
+      "Chỉ tập trung mở rộng tối đa diện tích cây công nghiệp mà không cần quan tâm đến bảo vệ rừng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Quy hoạch hợp lí diện tích trồng cây công nghiệp gắn với bảo vệ, phục hồi rừng đầu nguồn; đầu tư công nghệ tưới tiết kiệm nước; xây dựng chuỗi liên kết sản xuất - chế biến - tiêu thụ nông sản ổn định; đồng thời phát triển du lịch văn hoá cộng đồng gắn với bảo tồn không gian văn hoá cồng chiêng và đời sống của đồng bào các dân tộc",
     "hint": "Giải pháp cần cân bằng đồng thời ba mục tiêu: kinh tế, môi trường và văn hoá - xã hội.",
     "explanation": "Để phát triển bền vững, Tây Nguyên cần quy hoạch hợp lí diện tích trồng cây công nghiệp lâu năm gắn chặt với bảo vệ và phục hồi diện tích rừng đầu nguồn; đầu tư công nghệ tưới tiết kiệm nước để ứng phó tình trạng khô hạn; xây dựng chuỗi liên kết sản xuất - chế biến - tiêu thụ nông sản bền vững nhằm ổn định đầu ra và giá cả cho nông dân; đồng thời chú trọng phát triển du lịch văn hoá, du lịch cộng đồng gắn với việc bảo tồn không gian văn hoá cồng chiêng và đời sống văn hoá đặc sắc của đồng bào các dân tộc thiểu số, đảm bảo hài hoà giữa phát triển kinh tế với bảo vệ môi trường và gìn giữ bản sắc văn hoá."
@@ -6348,12 +6348,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đông Nam Bộ là vùng có đặc điểm kinh tế nổi bật nào so với cả nước?",
     "options": [
-      "Vùng phát triển kinh tế năng động nhất cả nước, có GRDP bình quân đầu người cao nhất",
-      "Vùng có mật độ dân số thấp nhất cả nước",
       "Vùng chuyên canh cây lương thực lớn nhất cả nước",
-      "Vùng không có bất kì hoạt động công nghiệp nào"
+      "Vùng phát triển kinh tế năng động nhất cả nước, có GRDP bình quân đầu người cao nhất",
+      "Vùng không có bất kì hoạt động công nghiệp nào",
+      "Vùng có mật độ dân số thấp nhất cả nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vùng phát triển kinh tế năng động nhất cả nước, có GRDP bình quân đầu người cao nhất",
     "hint": "Đây là vùng kinh tế trọng điểm phía Nam, đóng góp lớn cho GDP cả nước.",
     "explanation": "Đông Nam Bộ là vùng kinh tế phát triển năng động nhất cả nước, có GRDP bình quân đầu người và tỉ trọng đóng góp vào GDP cả nước cao nhất trong 7 vùng kinh tế."
@@ -6370,8 +6370,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Cây công nghiệp lâu năm nào được trồng nhiều nhất ở Đông Nam Bộ?",
     "options": [
       "Cao su",
-      "Chè",
       "Cà phê",
+      "Chè",
       "Hồi"
     ],
     "correctIndex": 0,
@@ -6390,12 +6390,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Thành phố nào là trung tâm kinh tế, tài chính lớn nhất của vùng Đông Nam Bộ và cả nước?",
     "options": [
-      "Thành phố Hồ Chí Minh",
-      "Cần Thơ",
       "Đà Lạt",
-      "Vũng Tàu"
+      "Vũng Tàu",
+      "Cần Thơ",
+      "Thành phố Hồ Chí Minh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Thành phố Hồ Chí Minh",
     "hint": "Đây là đô thị đặc biệt, đầu tàu kinh tế của cả nước.",
     "explanation": "Thành phố Hồ Chí Minh là trung tâm kinh tế, tài chính, thương mại, dịch vụ lớn nhất của vùng Đông Nam Bộ và cả nước."
@@ -6412,8 +6412,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đông Nam Bộ có thế mạnh đặc biệt về khai thác tài nguyên nào ở vùng thềm lục địa?",
     "options": [
       "Dầu khí",
-      "Than đá",
       "Bô-xít",
+      "Than đá",
       "Đá vôi"
     ],
     "correctIndex": 0,
@@ -6432,12 +6432,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đông Nam Bộ trở thành vùng kinh tế phát triển năng động, dẫn đầu cả nước?",
     "options": [
-      "Nhờ vị trí địa lí thuận lợi, tài nguyên phong phú (đất, dầu khí), hạ tầng giao thông - cảng biển hiện đại và nguồn lao động dồi dào, có trình độ, thu hút vốn đầu tư lớn",
-      "Vì đây là vùng duy nhất có hoạt động sản xuất công nghiệp trên cả nước",
+      "Vì vùng này hoàn toàn không cần đến nguồn lao động để phát triển kinh tế",
       "Vì vùng này có diện tích lãnh thổ lớn nhất trong các vùng kinh tế",
-      "Vì vùng này hoàn toàn không cần đến nguồn lao động để phát triển kinh tế"
+      "Vì đây là vùng duy nhất có hoạt động sản xuất công nghiệp trên cả nước",
+      "Nhờ vị trí địa lí thuận lợi, tài nguyên phong phú (đất, dầu khí), hạ tầng giao thông - cảng biển hiện đại và nguồn lao động dồi dào, có trình độ, thu hút vốn đầu tư lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nhờ vị trí địa lí thuận lợi, tài nguyên phong phú (đất, dầu khí), hạ tầng giao thông - cảng biển hiện đại và nguồn lao động dồi dào, có trình độ, thu hút vốn đầu tư lớn",
     "hint": "Tổng hợp các nhân tố về vị trí, tài nguyên, hạ tầng và nguồn nhân lực.",
     "explanation": "Đông Nam Bộ hội tụ nhiều điều kiện thuận lợi vượt trội: vị trí địa lí bản lề giữa Tây Nguyên, Duyên hải Nam Trung Bộ với Đồng bằng sông Cửu Long và thông ra biển; tài nguyên đất badan, đất xám phù sa cổ rộng lớn cùng trữ lượng dầu khí lớn; hệ thống cảng biển, sân bay hiện đại; nguồn lao động dồi dào, có trình độ và tay nghề cao, thu hút mạnh mẽ vốn đầu tư trong và ngoài nước - tất cả tạo nên một vùng kinh tế phát triển năng động, dẫn đầu cả nước."
@@ -6453,12 +6453,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việc phát triển ngành công nghiệp khai thác và chế biến dầu khí ở Đông Nam Bộ có ý nghĩa như thế nào đối với nền kinh tế nước ta?",
     "options": [
-      "Đóng góp nguồn thu ngoại tệ, ngân sách lớn, cung cấp nguyên, nhiên liệu quan trọng cho các ngành công nghiệp khác và thúc đẩy phát triển các ngành công nghiệp phụ trợ liên quan",
       "Không mang lại bất kì đóng góp kinh tế nào cho đất nước",
       "Chỉ có ý nghĩa duy nhất đối với đời sống của một số ít hộ dân địa phương",
-      "Ngành dầu khí hoàn toàn tách biệt, không liên quan đến các ngành công nghiệp khác"
+      "Ngành dầu khí hoàn toàn tách biệt, không liên quan đến các ngành công nghiệp khác",
+      "Đóng góp nguồn thu ngoại tệ, ngân sách lớn, cung cấp nguyên, nhiên liệu quan trọng cho các ngành công nghiệp khác và thúc đẩy phát triển các ngành công nghiệp phụ trợ liên quan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đóng góp nguồn thu ngoại tệ, ngân sách lớn, cung cấp nguyên, nhiên liệu quan trọng cho các ngành công nghiệp khác và thúc đẩy phát triển các ngành công nghiệp phụ trợ liên quan",
     "hint": "Dầu khí là một trong những mặt hàng xuất khẩu chủ lực, đóng góp lớn cho ngân sách nhà nước.",
     "explanation": "Ngành công nghiệp khai thác và chế biến dầu khí ở thềm lục địa Đông Nam Bộ (Bà Rịa - Vũng Tàu) đóng góp nguồn thu ngoại tệ và ngân sách nhà nước rất lớn, đồng thời cung cấp nguyên, nhiên liệu quan trọng (khí đốt, xăng dầu) cho sản xuất điện, phân bón, hoá chất và nhiều ngành công nghiệp khác, có ý nghĩa quan trọng trong chiến lược phát triển kinh tế biển của cả nước."
@@ -6474,12 +6474,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao vấn đề bảo vệ môi trường lại đặt ra cấp thiết đối với Đông Nam Bộ trong quá trình công nghiệp hoá nhanh?",
     "options": [
-      "Vì mật độ khu công nghiệp, đô thị dày đặc dễ gây ô nhiễm không khí, nguồn nước nếu không được quản lí, xử lí chất thải tốt",
       "Vì vùng này hoàn toàn không có bất kì hoạt động công nghiệp nào",
-      "Vì quá trình công nghiệp hoá không gây ra bất kì tác động nào đến môi trường",
-      "Vì đây là vùng có mật độ dân số và công nghiệp thấp nhất cả nước"
+      "Vì đây là vùng có mật độ dân số và công nghiệp thấp nhất cả nước",
+      "Vì mật độ khu công nghiệp, đô thị dày đặc dễ gây ô nhiễm không khí, nguồn nước nếu không được quản lí, xử lí chất thải tốt",
+      "Vì quá trình công nghiệp hoá không gây ra bất kì tác động nào đến môi trường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì mật độ khu công nghiệp, đô thị dày đặc dễ gây ô nhiễm không khí, nguồn nước nếu không được quản lí, xử lí chất thải tốt",
     "hint": "Mật độ cao các khu công nghiệp, khu chế xuất tại vùng này tạo áp lực lớn lên môi trường.",
     "explanation": "Là vùng tập trung mật độ khu công nghiệp, khu chế xuất và đô thị dày đặc nhất cả nước, Đông Nam Bộ phải đối mặt với nguy cơ ô nhiễm không khí, ô nhiễm nguồn nước nghiêm trọng nếu công tác quản lí, xử lí chất thải công nghiệp và sinh hoạt không được thực hiện tốt, đặt ra yêu cầu cấp thiết về bảo vệ môi trường song hành với quá trình công nghiệp hoá."
@@ -6516,12 +6516,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích vì sao Đông Nam Bộ được xác định là vùng kinh tế trọng điểm, có vai trò đầu tàu dẫn dắt sự phát triển kinh tế của cả nước.",
     "options": [
-      "Vì đây là vùng có tỉ trọng đóng góp GDP, giá trị sản xuất công nghiệp, thu hút vốn đầu tư nước ngoài và xuất khẩu lớn nhất cả nước, đồng thời là nơi tiên phong thử nghiệm nhiều mô hình phát triển kinh tế mới, tạo động lực lan toả cho các vùng kinh tế xung quanh",
       "Vì đây là vùng có diện tích lãnh thổ rộng lớn nhất trong 7 vùng kinh tế của cả nước",
-      "Vì vùng này không có bất kì đóng góp nào cho GDP cả nước",
-      "Vì đây là vùng duy nhất trong cả nước có hoạt động sản xuất kinh tế"
+      "Vì đây là vùng duy nhất trong cả nước có hoạt động sản xuất kinh tế",
+      "Vì đây là vùng có tỉ trọng đóng góp GDP, giá trị sản xuất công nghiệp, thu hút vốn đầu tư nước ngoài và xuất khẩu lớn nhất cả nước, đồng thời là nơi tiên phong thử nghiệm nhiều mô hình phát triển kinh tế mới, tạo động lực lan toả cho các vùng kinh tế xung quanh",
+      "Vì vùng này không có bất kì đóng góp nào cho GDP cả nước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì đây là vùng có tỉ trọng đóng góp GDP, giá trị sản xuất công nghiệp, thu hút vốn đầu tư nước ngoài và xuất khẩu lớn nhất cả nước, đồng thời là nơi tiên phong thử nghiệm nhiều mô hình phát triển kinh tế mới, tạo động lực lan toả cho các vùng kinh tế xung quanh",
     "hint": "Xem xét tỉ trọng đóng góp thực tế của vùng vào các chỉ tiêu kinh tế quan trọng của cả nước.",
     "explanation": "Mặc dù có diện tích không lớn, Đông Nam Bộ luôn dẫn đầu cả nước về tỉ trọng đóng góp GDP, giá trị sản xuất công nghiệp, kim ngạch xuất khẩu và thu hút vốn đầu tư trực tiếp nước ngoài; đây cũng là nơi tiên phong thử nghiệm nhiều mô hình phát triển kinh tế mới (khu công nghiệp, khu chế xuất, khu công nghệ cao) trước khi nhân rộng ra cả nước, đồng thời tạo động lực lan toả, thúc đẩy sự phát triển của các vùng kinh tế lân cận thông qua liên kết vùng - vì vậy Đông Nam Bộ được xác định là vùng kinh tế trọng điểm, có vai trò đầu tàu dẫn dắt sự phát triển kinh tế của cả nước."
@@ -6537,12 +6537,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đề xuất giải pháp để Đông Nam Bộ phát triển bền vững, khắc phục tình trạng quá tải hạ tầng và ô nhiễm môi trường do tốc độ đô thị hoá, công nghiệp hoá quá nhanh.",
     "options": [
+      "Tập trung toàn bộ dân cư và công nghiệp vào duy nhất Thành phố Hồ Chí Minh mà không giãn ra các khu vực khác",
       "Đầu tư đồng bộ, hiện đại hoá hạ tầng giao thông kết nối vùng (đường vành đai, cao tốc, cảng biển, sân bay), quy hoạch giãn bớt các khu công nghiệp ra các đô thị vệ tinh, đồng thời nâng cấp hệ thống xử lí nước thải, chất thải công nghiệp đạt chuẩn và khuyến khích chuyển đổi sang công nghệ sản xuất sạch hơn",
-      "Ngừng hoàn toàn hoạt động sản xuất công nghiệp và xây dựng tại vùng Đông Nam Bộ",
       "Không cần đầu tư thêm bất kì hạ tầng giao thông nào cho vùng này",
-      "Tập trung toàn bộ dân cư và công nghiệp vào duy nhất Thành phố Hồ Chí Minh mà không giãn ra các khu vực khác"
+      "Ngừng hoàn toàn hoạt động sản xuất công nghiệp và xây dựng tại vùng Đông Nam Bộ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đầu tư đồng bộ, hiện đại hoá hạ tầng giao thông kết nối vùng (đường vành đai, cao tốc, cảng biển, sân bay), quy hoạch giãn bớt các khu công nghiệp ra các đô thị vệ tinh, đồng thời nâng cấp hệ thống xử lí nước thải, chất thải công nghiệp đạt chuẩn và khuyến khích chuyển đổi sang công nghệ sản xuất sạch hơn",
     "hint": "Giải pháp cần đồng bộ giữa quy hoạch không gian, hạ tầng giao thông và công nghệ xử lí môi trường.",
     "explanation": "Để phát triển bền vững, Đông Nam Bộ cần đầu tư đồng bộ, hiện đại hoá hệ thống hạ tầng giao thông kết nối vùng (đường vành đai, đường cao tốc, mở rộng cảng biển, sân bay) nhằm giảm ùn tắc và tăng khả năng lưu thông hàng hoá; quy hoạch giãn bớt các khu công nghiệp từ trung tâm ra các đô thị vệ tinh để giảm áp lực dân số, hạ tầng tại Thành phố Hồ Chí Minh; đồng thời nâng cấp hệ thống xử lí nước thải, chất thải công nghiệp đạt tiêu chuẩn và khuyến khích doanh nghiệp chuyển đổi sang công nghệ sản xuất sạch hơn, tiết kiệm năng lượng, hướng tới phát triển kinh tế xanh, bền vững."
@@ -6558,12 +6558,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đồng bằng sông Cửu Long là vùng trọng điểm sản xuất mặt hàng nông sản nào của cả nước?",
     "options": [
-      "Lúa gạo và thuỷ sản",
-      "Cà phê và cao su",
       "Than đá và dầu khí",
-      "Chè và hồi"
+      "Cà phê và cao su",
+      "Chè và hồi",
+      "Lúa gạo và thuỷ sản"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Lúa gạo và thuỷ sản",
     "hint": "Đây là vựa lúa và vùng nuôi trồng thuỷ sản lớn nhất cả nước.",
     "explanation": "Đồng bằng sông Cửu Long là vùng trọng điểm sản xuất lúa gạo lớn nhất và cũng là vùng nuôi trồng, khai thác thuỷ sản lớn nhất cả nước."
@@ -6579,12 +6579,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Quần đảo Hoàng Sa và Trường Sa là bộ phận lãnh thổ thiêng liêng thuộc chủ quyền của quốc gia nào?",
     "options": [
-      "Việt Nam",
-      "Trung Quốc",
       "Phi-líp-pin",
-      "Ma-lai-xi-a"
+      "Việt Nam",
+      "Ma-lai-xi-a",
+      "Trung Quốc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việt Nam",
     "hint": "Việt Nam có đầy đủ bằng chứng lịch sử và pháp lí về chủ quyền đối với hai quần đảo này.",
     "explanation": "Hoàng Sa và Trường Sa là hai quần đảo thuộc chủ quyền thiêng liêng, không thể tranh cãi của Việt Nam, được xác lập và thực thi chủ quyền liên tục qua nhiều thế kỉ."
@@ -6600,12 +6600,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Biển Đông có vai trò như thế nào đối với sự phát triển kinh tế và an ninh quốc phòng của Việt Nam?",
     "options": [
-      "Có vai trò chiến lược đặc biệt quan trọng cả về kinh tế và an ninh, quốc phòng",
       "Không có bất kì vai trò nào đáng chú ý",
+      "Là vùng biển hoàn toàn không có giá trị kinh tế",
       "Chỉ có vai trò về du lịch, không có ý nghĩa gì khác",
-      "Là vùng biển hoàn toàn không có giá trị kinh tế"
+      "Có vai trò chiến lược đặc biệt quan trọng cả về kinh tế và an ninh, quốc phòng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Có vai trò chiến lược đặc biệt quan trọng cả về kinh tế và an ninh, quốc phòng",
     "hint": "Biển Đông là không gian sinh tồn và phát triển quan trọng của dân tộc.",
     "explanation": "Biển Đông có vai trò chiến lược đặc biệt quan trọng đối với Việt Nam cả về kinh tế (thuỷ sản, dầu khí, giao thông hàng hải, du lịch) lẫn an ninh, quốc phòng, là không gian sinh tồn và phát triển lâu dài của dân tộc."
@@ -6621,12 +6621,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Rừng ngập mặn có vai trò quan trọng nào đối với vùng ven biển Đồng bằng sông Cửu Long?",
     "options": [
-      "Chắn sóng, chống xói lở bờ biển và là nơi sinh sản của nhiều loài thuỷ sản",
       "Không có bất kì vai trò nào đối với môi trường ven biển",
+      "Gây cản trở hoàn toàn cho hoạt động nuôi trồng thuỷ sản",
       "Chỉ có tác dụng làm cảnh quan du lịch",
-      "Gây cản trở hoàn toàn cho hoạt động nuôi trồng thuỷ sản"
+      "Chắn sóng, chống xói lở bờ biển và là nơi sinh sản của nhiều loài thuỷ sản"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Chắn sóng, chống xói lở bờ biển và là nơi sinh sản của nhiều loài thuỷ sản",
     "hint": "Đây là hệ sinh thái đặc trưng, quan trọng ở vùng ven biển đồng bằng.",
     "explanation": "Rừng ngập mặn ven biển Đồng bằng sông Cửu Long có vai trò quan trọng trong việc chắn sóng, chống xói lở bờ biển, đồng thời là nơi sinh sản, cư trú của nhiều loài thuỷ sản, góp phần duy trì hệ sinh thái ven biển và nguồn lợi thuỷ sản bền vững."
@@ -6642,12 +6642,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao xâm nhập mặn là vấn đề môi trường nghiêm trọng và ngày càng gia tăng ở Đồng bằng sông Cửu Long?",
     "options": [
-      "Do tác động của biến đổi khí hậu, nước biển dâng kết hợp với việc suy giảm lượng nước từ thượng nguồn sông Mê Công do các đập thuỷ điện, khiến nước mặn xâm nhập sâu vào nội đồng, đặc biệt vào mùa khô",
-      "Vì Đồng bằng sông Cửu Long nằm ở vùng núi cao, xa biển",
+      "Vì đây là vấn đề không có bất kì nguyên nhân nào liên quan đến biến đổi khí hậu",
       "Vì lượng nước từ thượng nguồn sông Mê Công đổ về ngày càng tăng lên nhiều lần",
-      "Vì đây là vấn đề không có bất kì nguyên nhân nào liên quan đến biến đổi khí hậu"
+      "Do tác động của biến đổi khí hậu, nước biển dâng kết hợp với việc suy giảm lượng nước từ thượng nguồn sông Mê Công do các đập thuỷ điện, khiến nước mặn xâm nhập sâu vào nội đồng, đặc biệt vào mùa khô",
+      "Vì Đồng bằng sông Cửu Long nằm ở vùng núi cao, xa biển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Do tác động của biến đổi khí hậu, nước biển dâng kết hợp với việc suy giảm lượng nước từ thượng nguồn sông Mê Công do các đập thuỷ điện, khiến nước mặn xâm nhập sâu vào nội đồng, đặc biệt vào mùa khô",
     "hint": "Kết hợp yếu tố biến đổi khí hậu (nước biển dâng) với tác động của các đập thuỷ điện ở thượng nguồn.",
     "explanation": "Xâm nhập mặn ở Đồng bằng sông Cửu Long gia tăng nghiêm trọng do tác động kép: biến đổi khí hậu làm nước biển dâng, xâm nhập sâu vào các cửa sông; đồng thời việc xây dựng nhiều đập thuỷ điện ở thượng nguồn sông Mê Công làm suy giảm lượng nước và phù sa đổ về hạ lưu, đặc biệt vào mùa khô, khiến nước mặn có điều kiện xâm nhập sâu hơn vào nội đồng, ảnh hưởng nghiêm trọng đến sản xuất nông nghiệp và đời sống người dân."
@@ -6663,12 +6663,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần chuyển đổi cơ cấu sản xuất nông nghiệp (từ độc canh lúa sang mô hình lúa - tôm hoặc lúa - cá) ở nhiều vùng ven biển Đồng bằng sông Cửu Long?",
     "options": [
-      "Vì phù hợp hơn với điều kiện nước lợ, nước mặn xâm nhập theo mùa, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu và nâng cao hiệu quả kinh tế trên cùng diện tích đất",
-      "Vì mô hình lúa - tôm hoàn toàn không mang lại hiệu quả kinh tế nào",
       "Vì việc trồng lúa độc canh luôn cho hiệu quả kinh tế cao hơn mọi mô hình khác",
-      "Vì các vùng ven biển này hoàn toàn không chịu ảnh hưởng của xâm nhập mặn"
+      "Vì các vùng ven biển này hoàn toàn không chịu ảnh hưởng của xâm nhập mặn",
+      "Vì mô hình lúa - tôm hoàn toàn không mang lại hiệu quả kinh tế nào",
+      "Vì phù hợp hơn với điều kiện nước lợ, nước mặn xâm nhập theo mùa, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu và nâng cao hiệu quả kinh tế trên cùng diện tích đất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì phù hợp hơn với điều kiện nước lợ, nước mặn xâm nhập theo mùa, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu và nâng cao hiệu quả kinh tế trên cùng diện tích đất",
     "hint": "Mô hình lúa - tôm giúp thích ứng với điều kiện nước lợ theo mùa ở vùng ven biển.",
     "explanation": "Ở nhiều vùng ven biển Đồng bằng sông Cửu Long, tình trạng nước mặn xâm nhập theo mùa khiến việc trồng lúa độc canh quanh năm gặp khó khăn; mô hình luân canh lúa - tôm (hoặc lúa - cá) tận dụng được cả mùa nước ngọt (trồng lúa) và mùa nước lợ, mặn (nuôi tôm), giúp nông dân thích ứng linh hoạt với biến đổi khí hậu, đồng thời nâng cao hiệu quả kinh tế trên cùng một diện tích đất canh tác."
@@ -6684,12 +6684,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Việt Nam kiên quyết, kiên trì đấu tranh bảo vệ chủ quyền biển đảo bằng các biện pháp hoà bình, phù hợp với luật pháp quốc tế?",
     "options": [
+      "Vì đấu tranh bằng biện pháp hoà bình thể hiện sự yếu thế của Việt Nam",
       "Vì đây là chủ trương nhất quán nhằm bảo vệ vững chắc chủ quyền quốc gia đồng thời giữ vững môi trường hoà bình, ổn định để phát triển đất nước, phù hợp với xu thế chung của thời đại",
       "Vì Việt Nam không có bất kì chủ quyền nào đối với các vùng biển đảo",
-      "Vì đấu tranh bằng biện pháp hoà bình thể hiện sự yếu thế của Việt Nam",
       "Vì luật pháp quốc tế không có bất kì quy định nào liên quan đến vấn đề biển đảo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đây là chủ trương nhất quán nhằm bảo vệ vững chắc chủ quyền quốc gia đồng thời giữ vững môi trường hoà bình, ổn định để phát triển đất nước, phù hợp với xu thế chung của thời đại",
     "hint": "Việt Nam luôn khẳng định lập trường giải quyết tranh chấp bằng biện pháp hoà bình, tuân thủ luật pháp quốc tế (UNCLOS 1982).",
     "explanation": "Việt Nam luôn kiên quyết, kiên trì đấu tranh bảo vệ chủ quyền, quyền chủ quyền và quyền tài phán đối với các vùng biển đảo bằng các biện pháp hoà bình, trên cơ sở luật pháp quốc tế (đặc biệt là Công ước Liên Hợp Quốc về Luật Biển - UNCLOS 1982), nhằm bảo vệ vững chắc chủ quyền, toàn vẹn lãnh thổ quốc gia, đồng thời giữ vững môi trường hoà bình, ổn định - điều kiện tiên quyết để phát triển kinh tế - xã hội đất nước, phù hợp với xu thế hoà bình, hợp tác của thời đại."
@@ -6705,12 +6705,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Việc phát triển kinh tế biển đảo (khai thác thuỷ sản, du lịch, dầu khí) gắn với bảo vệ chủ quyền có ý nghĩa như thế nào?",
     "options": [
-      "Vừa mang lại lợi ích kinh tế to lớn, vừa góp phần khẳng định sự hiện diện, quản lí thực tế và bảo vệ chủ quyền biển đảo quốc gia một cách bền vững",
+      "Việc khai thác kinh tế biển đảo sẽ làm suy yếu chủ quyền quốc gia đối với các vùng biển",
       "Chỉ mang lại lợi ích kinh tế mà không có bất kì ý nghĩa nào đối với chủ quyền quốc gia",
       "Việc phát triển kinh tế biển đảo hoàn toàn không liên quan gì đến vấn đề chủ quyền",
-      "Việc khai thác kinh tế biển đảo sẽ làm suy yếu chủ quyền quốc gia đối với các vùng biển"
+      "Vừa mang lại lợi ích kinh tế to lớn, vừa góp phần khẳng định sự hiện diện, quản lí thực tế và bảo vệ chủ quyền biển đảo quốc gia một cách bền vững"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vừa mang lại lợi ích kinh tế to lớn, vừa góp phần khẳng định sự hiện diện, quản lí thực tế và bảo vệ chủ quyền biển đảo quốc gia một cách bền vững",
     "hint": "Việc dân cư, tàu thuyền, các hoạt động kinh tế hiện diện thường xuyên trên biển góp phần khẳng định chủ quyền thực tế.",
     "explanation": "Việc đẩy mạnh phát triển kinh tế biển đảo như khai thác, nuôi trồng thuỷ sản, du lịch biển đảo, thăm dò khai thác dầu khí không chỉ mang lại nguồn lợi kinh tế to lớn cho đất nước, mà còn góp phần quan trọng khẳng định sự hiện diện thường xuyên, quản lí thực tế của Nhà nước Việt Nam trên các vùng biển, đảo, qua đó góp phần bảo vệ vững chắc chủ quyền biển đảo thiêng liêng của Tổ quốc một cách bền vững, hiệu quả."
@@ -6726,12 +6726,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích mối quan hệ giữa biến đổi khí hậu, nước biển dâng với chiến lược phát triển bền vững của Đồng bằng sông Cửu Long trong tương lai.",
     "options": [
-      "Biến đổi khí hậu, nước biển dâng đe doạ nghiêm trọng diện tích đất canh tác, nguồn nước ngọt và đời sống hàng chục triệu người dân, đòi hỏi phải chuyển đổi mô hình phát triển theo hướng \"thuận thiên\" - thích ứng chủ động với điều kiện tự nhiên thay vì chỉ tập trung ngăn mặn, giữ ngọt bằng công trình cứng",
-      "Biến đổi khí hậu không có bất kì tác động nào đến Đồng bằng sông Cửu Long",
       "Nước biển dâng sẽ làm tăng diện tích đất canh tác lúa của vùng lên nhiều lần",
-      "Chiến lược phát triển của vùng hoàn toàn không cần điều chỉnh trước tác động của biến đổi khí hậu"
+      "Biến đổi khí hậu, nước biển dâng đe doạ nghiêm trọng diện tích đất canh tác, nguồn nước ngọt và đời sống hàng chục triệu người dân, đòi hỏi phải chuyển đổi mô hình phát triển theo hướng \"thuận thiên\" - thích ứng chủ động với điều kiện tự nhiên thay vì chỉ tập trung ngăn mặn, giữ ngọt bằng công trình cứng",
+      "Chiến lược phát triển của vùng hoàn toàn không cần điều chỉnh trước tác động của biến đổi khí hậu",
+      "Biến đổi khí hậu không có bất kì tác động nào đến Đồng bằng sông Cửu Long"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Biến đổi khí hậu, nước biển dâng đe doạ nghiêm trọng diện tích đất canh tác, nguồn nước ngọt và đời sống hàng chục triệu người dân, đòi hỏi phải chuyển đổi mô hình phát triển theo hướng \"thuận thiên\" - thích ứng chủ động với điều kiện tự nhiên thay vì chỉ tập trung ngăn mặn, giữ ngọt bằng công trình cứng",
     "hint": "Liên hệ với định hướng phát triển \"thuận thiên\" theo Nghị quyết về phát triển bền vững Đồng bằng sông Cửu Long thích ứng với biến đổi khí hậu.",
     "explanation": "Là vùng đất thấp, chịu ảnh hưởng trực tiếp và nặng nề của nước biển dâng, xâm nhập mặn, biến đổi khí hậu đe doạ nghiêm trọng đến diện tích đất canh tác, nguồn nước ngọt sinh hoạt và sản xuất, cũng như đời sống của hàng chục triệu người dân Đồng bằng sông Cửu Long; trước thực trạng đó, chiến lược phát triển của vùng cần chuyển đổi theo hướng \"thuận thiên\" - chủ động thích ứng, \"sống chung\" một cách khoa học với lũ, hạn, mặn (như chuyển đổi cơ cấu cây trồng, vật nuôi phù hợp theo từng vùng sinh thái mặn - lợ - ngọt) thay vì chỉ dựa vào các công trình đê, đập cứng để ngăn mặn, giữ ngọt một cách cứng nhắc, tốn kém và thiếu bền vững lâu dài."
@@ -6748,9 +6748,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đánh giá tầm quan trọng chiến lược của việc phát triển kinh tế biển kết hợp bảo vệ chủ quyền biển đảo trong bối cảnh hội nhập quốc tế hiện nay.",
     "options": [
       "Biển đảo vừa là nguồn lực kinh tế quan trọng cho sự phát triển đất nước (thuỷ sản, dầu khí, du lịch, giao thông hàng hải), vừa là không gian chiến lược về an ninh, quốc phòng, nên phát triển kinh tế biển bền vững gắn chặt với bảo vệ chủ quyền là nhiệm vụ vừa cấp bách vừa lâu dài của toàn Đảng, toàn dân và toàn quân",
-      "Biển đảo không có bất kì vai trò quan trọng nào đối với sự phát triển của đất nước",
+      "Chỉ cần quan tâm đến bảo vệ chủ quyền mà không cần phát triển kinh tế biển",
       "Chỉ cần quan tâm đến phát triển kinh tế biển mà không cần quan tâm đến vấn đề chủ quyền",
-      "Chỉ cần quan tâm đến bảo vệ chủ quyền mà không cần phát triển kinh tế biển"
+      "Biển đảo không có bất kì vai trò quan trọng nào đối với sự phát triển của đất nước"
     ],
     "correctIndex": 0,
     "correctAnswer": "Biển đảo vừa là nguồn lực kinh tế quan trọng cho sự phát triển đất nước (thuỷ sản, dầu khí, du lịch, giao thông hàng hải), vừa là không gian chiến lược về an ninh, quốc phòng, nên phát triển kinh tế biển bền vững gắn chặt với bảo vệ chủ quyền là nhiệm vụ vừa cấp bách vừa lâu dài của toàn Đảng, toàn dân và toàn quân",
@@ -6769,9 +6769,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Chiến dịch nào giải phóng hoàn toàn miền Nam, thống nhất đất nước năm 1975?",
     "options": [
       "Chiến dịch Hồ Chí Minh",
-      "Chiến dịch Điện Biên Phủ",
       "Chiến dịch Biên giới",
-      "Chiến dịch Việt Bắc"
+      "Chiến dịch Việt Bắc",
+      "Chiến dịch Điện Biên Phủ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Chiến dịch Hồ Chí Minh",
@@ -6789,12 +6789,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đường lối Đổi mới toàn diện đất nước được đề ra tại Đại hội Đảng lần thứ mấy?",
     "options": [
-      "Đại hội VI (1986)",
       "Đại hội IV (1976)",
+      "Đại hội VI (1986)",
       "Đại hội III (1960)",
       "Đại hội II (1951)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đại hội VI (1986)",
     "hint": "Đã học ở tuần 28.",
     "explanation": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (1986) đã đề ra đường lối Đổi mới toàn diện đất nước."
@@ -6810,12 +6810,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Cây công nghiệp nào là thế mạnh số một của vùng Tây Nguyên?",
     "options": [
-      "Cà phê",
-      "Chè",
+      "Mía",
       "Cói",
-      "Mía"
+      "Cà phê",
+      "Chè"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Cà phê",
     "hint": "Đã học ở tuần 29.",
     "explanation": "Cà phê là cây công nghiệp thế mạnh số một của Tây Nguyên, đưa Việt Nam trở thành nước xuất khẩu cà phê hàng đầu thế giới."
@@ -6831,12 +6831,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vùng nào là vùng kinh tế phát triển năng động nhất cả nước?",
     "options": [
-      "Đông Nam Bộ",
-      "Tây Bắc",
       "Tây Nguyên",
-      "Bắc Trung Bộ"
+      "Đông Nam Bộ",
+      "Bắc Trung Bộ",
+      "Tây Bắc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đông Nam Bộ",
     "hint": "Đã học ở tuần 30.",
     "explanation": "Đông Nam Bộ là vùng kinh tế phát triển năng động nhất cả nước, có GRDP bình quân đầu người cao nhất."
@@ -6852,12 +6852,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đảng ta phải tiến hành công cuộc Đổi mới đất nước từ năm 1986?",
     "options": [
-      "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp không còn phù hợp",
       "Vì nền kinh tế nước ta đã phát triển đến mức cao nhất thế giới",
-      "Vì không có bất kì khó khăn nào trong đời sống kinh tế - xã hội lúc bấy giờ",
-      "Vì các nước khác yêu cầu Việt Nam phải đổi mới"
+      "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp không còn phù hợp",
+      "Vì các nước khác yêu cầu Việt Nam phải đổi mới",
+      "Vì không có bất kì khó khăn nào trong đời sống kinh tế - xã hội lúc bấy giờ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp không còn phù hợp",
     "hint": "Đã học ở tuần 28.",
     "explanation": "Cuối những năm 1970, đầu 1980, đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế cũ không còn phù hợp, đặt ra yêu cầu cấp thiết phải đổi mới toàn diện."
@@ -6873,12 +6873,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Tây Nguyên có thế mạnh đặc biệt về phát triển cây công nghiệp lâu năm?",
     "options": [
-      "Vì có diện tích đất badan rộng lớn, màu mỡ cùng khí hậu cận xích đạo có mùa khô rõ rệt thuận lợi phơi sấy nông sản",
-      "Vì vùng này có khí hậu lạnh giá quanh năm",
+      "Vì đây là vùng đồng bằng thấp trũng ven biển",
       "Vì đất đai ở đây hoàn toàn không có giá trị nông nghiệp",
-      "Vì đây là vùng đồng bằng thấp trũng ven biển"
+      "Vì có diện tích đất badan rộng lớn, màu mỡ cùng khí hậu cận xích đạo có mùa khô rõ rệt thuận lợi phơi sấy nông sản",
+      "Vì vùng này có khí hậu lạnh giá quanh năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì có diện tích đất badan rộng lớn, màu mỡ cùng khí hậu cận xích đạo có mùa khô rõ rệt thuận lợi phơi sấy nông sản",
     "hint": "Đã học ở tuần 29.",
     "explanation": "Đất badan màu mỡ cùng khí hậu cận xích đạo có mùa khô rõ rệt tạo điều kiện thuận lợi để Tây Nguyên phát triển cây công nghiệp lâu năm như cà phê, cao su, hồ tiêu."
@@ -6894,12 +6894,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao xâm nhập mặn ngày càng nghiêm trọng ở Đồng bằng sông Cửu Long?",
     "options": [
-      "Do biến đổi khí hậu làm nước biển dâng kết hợp suy giảm nước từ thượng nguồn sông Mê Công do các đập thuỷ điện",
-      "Vì vùng này nằm ở khu vực núi cao, xa biển",
+      "Vì đây là vấn đề không liên quan gì đến biến đổi khí hậu",
       "Vì lượng nước từ thượng nguồn đổ về ngày càng tăng lên",
-      "Vì đây là vấn đề không liên quan gì đến biến đổi khí hậu"
+      "Vì vùng này nằm ở khu vực núi cao, xa biển",
+      "Do biến đổi khí hậu làm nước biển dâng kết hợp suy giảm nước từ thượng nguồn sông Mê Công do các đập thuỷ điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Do biến đổi khí hậu làm nước biển dâng kết hợp suy giảm nước từ thượng nguồn sông Mê Công do các đập thuỷ điện",
     "hint": "Đã học ở tuần 31.",
     "explanation": "Biến đổi khí hậu làm nước biển dâng, kết hợp việc các đập thuỷ điện ở thượng nguồn làm giảm lượng nước đổ về, khiến xâm nhập mặn ở Đồng bằng sông Cửu Long ngày càng nghiêm trọng."
@@ -6915,12 +6915,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đông Nam Bộ trở thành vùng kinh tế phát triển năng động, dẫn đầu cả nước?",
     "options": [
-      "Nhờ vị trí thuận lợi, tài nguyên phong phú, hạ tầng hiện đại và nguồn lao động có trình độ, thu hút vốn đầu tư lớn",
-      "Vì đây là vùng duy nhất có hoạt động sản xuất công nghiệp",
       "Vì vùng này có diện tích lãnh thổ lớn nhất cả nước",
+      "Vì đây là vùng duy nhất có hoạt động sản xuất công nghiệp",
+      "Nhờ vị trí thuận lợi, tài nguyên phong phú, hạ tầng hiện đại và nguồn lao động có trình độ, thu hút vốn đầu tư lớn",
       "Vì vùng này không cần đến nguồn lao động để phát triển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nhờ vị trí thuận lợi, tài nguyên phong phú, hạ tầng hiện đại và nguồn lao động có trình độ, thu hút vốn đầu tư lớn",
     "hint": "Đã học ở tuần 30.",
     "explanation": "Vị trí thuận lợi, tài nguyên (đất, dầu khí) phong phú, hạ tầng hiện đại và nguồn lao động có trình độ giúp Đông Nam Bộ trở thành vùng kinh tế phát triển năng động, dẫn đầu cả nước."
@@ -6958,9 +6958,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "So sánh đặc điểm và định hướng phát triển kinh tế giữa ba vùng Tây Nguyên, Đông Nam Bộ và Đồng bằng sông Cửu Long.",
     "options": [
       "Tây Nguyên có thế mạnh về cây công nghiệp lâu năm và thuỷ điện nhờ đất badan và địa hình cao nguyên; Đông Nam Bộ phát triển công nghiệp, dịch vụ năng động nhờ vị trí và hạ tầng; Đồng bằng sông Cửu Long là vựa lúa, vựa thuỷ sản lớn nhất nước nhờ đất phù sa và hệ thống sông ngòi dày đặc - mỗi vùng cần định hướng phát triển phù hợp với thế mạnh tự nhiên riêng, đồng thời tăng cường liên kết vùng để bổ trợ lẫn nhau",
-      "Ba vùng có đặc điểm và định hướng phát triển kinh tế hoàn toàn giống nhau",
+      "Ba vùng này không có bất kì mối liên hệ kinh tế nào với nhau",
       "Chỉ có một trong ba vùng có thế mạnh kinh tế đáng chú ý",
-      "Ba vùng này không có bất kì mối liên hệ kinh tế nào với nhau"
+      "Ba vùng có đặc điểm và định hướng phát triển kinh tế hoàn toàn giống nhau"
     ],
     "correctIndex": 0,
     "correctAnswer": "Tây Nguyên có thế mạnh về cây công nghiệp lâu năm và thuỷ điện nhờ đất badan và địa hình cao nguyên; Đông Nam Bộ phát triển công nghiệp, dịch vụ năng động nhờ vị trí và hạ tầng; Đồng bằng sông Cửu Long là vựa lúa, vựa thuỷ sản lớn nhất nước nhờ đất phù sa và hệ thống sông ngòi dày đặc - mỗi vùng cần định hướng phát triển phù hợp với thế mạnh tự nhiên riêng, đồng thời tăng cường liên kết vùng để bổ trợ lẫn nhau",
@@ -6979,9 +6979,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Cách mạng tháng Mười Nga diễn ra vào năm nào?",
     "options": [
       "1917",
-      "1929",
+      "1945",
       "1939",
-      "1945"
+      "1929"
     ],
     "correctIndex": 0,
     "correctAnswer": "1917",
@@ -7000,9 +7000,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Đảng Cộng sản Việt Nam được thành lập vào năm nào?",
     "options": [
       "1930",
+      "1945",
       "1925",
-      "1911",
-      "1945"
+      "1911"
     ],
     "correctIndex": 0,
     "correctAnswer": "1930",
@@ -7020,12 +7020,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến dịch Điện Biên Phủ kết thúc thắng lợi vào năm nào?",
     "options": [
+      "1930",
       "1954",
-      "1945",
       "1975",
-      "1930"
+      "1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1954",
     "hint": "Đã học ở tuần 21.",
     "explanation": "Chiến dịch Điện Biên Phủ (3-5/1954) kết thúc thắng lợi, buộc Pháp phải kí Hiệp định Giơ-ne-vơ."
@@ -7062,12 +7062,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao thời cơ Tổng khởi nghĩa tháng Tám 1945 được coi là \"ngàn năm có một\"?",
     "options": [
-      "Vì Nhật đầu hàng Đồng minh trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo khoảng trống quyền lực thuận lợi hiếm có",
       "Vì đây là lần đầu tiên nhân dân ta đấu tranh chống thực dân Pháp",
-      "Vì thực dân Pháp tự nguyện trao trả độc lập",
-      "Vì quân Đồng minh trực tiếp giúp đỡ giành chính quyền"
+      "Vì Nhật đầu hàng Đồng minh trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo khoảng trống quyền lực thuận lợi hiếm có",
+      "Vì quân Đồng minh trực tiếp giúp đỡ giành chính quyền",
+      "Vì thực dân Pháp tự nguyện trao trả độc lập"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì Nhật đầu hàng Đồng minh trong khi quân Đồng minh chưa kịp vào Đông Dương, tạo khoảng trống quyền lực thuận lợi hiếm có",
     "hint": "Đã học ở tuần 13.",
     "explanation": "Thời cơ xuất hiện khi Nhật đầu hàng Đồng minh trong khi các thế lực khác chưa kịp vào Đông Dương, tạo khoảng trống quyền lực thuận lợi hiếm có cho Tổng khởi nghĩa."
@@ -7083,12 +7083,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Nguyên nhân quan trọng nhất quyết định thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước là gì?",
     "options": [
-      "Sự lãnh đạo sáng suốt của Đảng với đường lối độc lập, tự chủ, kết hợp sức mạnh dân tộc với sức mạnh thời đại",
-      "Hoàn toàn do sự viện trợ của nước ngoài quyết định",
       "Do đế quốc Mỹ tự nguyện rút quân",
-      "Do yếu tố may mắn ngẫu nhiên"
+      "Do yếu tố may mắn ngẫu nhiên",
+      "Hoàn toàn do sự viện trợ của nước ngoài quyết định",
+      "Sự lãnh đạo sáng suốt của Đảng với đường lối độc lập, tự chủ, kết hợp sức mạnh dân tộc với sức mạnh thời đại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Sự lãnh đạo sáng suốt của Đảng với đường lối độc lập, tự chủ, kết hợp sức mạnh dân tộc với sức mạnh thời đại",
     "hint": "Đã học ở tuần 23.",
     "explanation": "Sự lãnh đạo sáng suốt của Đảng với đường lối độc lập, tự chủ, kết hợp sức mạnh dân tộc và thời đại là nguyên nhân quan trọng nhất quyết định thắng lợi."
@@ -7104,12 +7104,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Đông Nam Bộ trở thành vùng công nghiệp phát triển nhất cả nước?",
     "options": [
-      "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn",
       "Vì vùng này có trữ lượng than đá lớn nhất cả nước",
+      "Vì vùng này không cần đến vốn đầu tư nước ngoài",
       "Vì vùng này có khí hậu lạnh quanh năm",
-      "Vì vùng này không cần đến vốn đầu tư nước ngoài"
+      "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn",
     "hint": "Đã học ở tuần 15 và tuần 30.",
     "explanation": "Vị trí thuận lợi, hạ tầng phát triển, lao động tay nghề cao và khả năng thu hút vốn đầu tư lớn giúp Đông Nam Bộ dẫn đầu cả nước về công nghiệp."
@@ -7125,12 +7125,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần đẩy mạnh phát triển kinh tế biển gắn với bảo vệ chủ quyền biển đảo Việt Nam?",
     "options": [
-      "Vì biển đảo vừa mang lại nguồn lợi kinh tế lớn vừa là không gian chiến lược an ninh, quốc phòng cần được bảo vệ vững chắc",
       "Vì biển đảo không có bất kì vai trò gì đối với phát triển kinh tế đất nước",
       "Vì Việt Nam không có chủ quyền đối với bất kì vùng biển đảo nào",
+      "Vì biển đảo vừa mang lại nguồn lợi kinh tế lớn vừa là không gian chiến lược an ninh, quốc phòng cần được bảo vệ vững chắc",
       "Vì phát triển kinh tế biển không liên quan gì đến vấn đề chủ quyền"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì biển đảo vừa mang lại nguồn lợi kinh tế lớn vừa là không gian chiến lược an ninh, quốc phòng cần được bảo vệ vững chắc",
     "hint": "Đã học ở tuần 31.",
     "explanation": "Biển đảo vừa là nguồn lực kinh tế quan trọng, vừa là không gian chiến lược an ninh, quốc phòng, nên phát triển kinh tế biển cần gắn chặt với bảo vệ chủ quyền."
@@ -7188,12 +7188,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Chiến tranh thế giới thứ hai kết thúc vào năm nào?",
     "options": [
-      "1945",
+      "1918",
       "1939",
       "1929",
-      "1918"
+      "1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "1945",
     "hint": "Đã học ở tuần 4.",
     "explanation": "Chiến tranh thế giới thứ hai kết thúc năm 1945 khi phát xít Đức và Nhật lần lượt đầu hàng Đồng minh."
@@ -7210,9 +7210,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập vào ngày nào?",
     "options": [
       "2/9/1945",
-      "19/8/1945",
+      "22/12/1944",
       "9/3/1945",
-      "22/12/1944"
+      "19/8/1945"
     ],
     "correctIndex": 0,
     "correctAnswer": "2/9/1945",
@@ -7230,12 +7230,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Hiệp định Pa-ri về Việt Nam được kí kết vào năm nào?",
     "options": [
+      "1975",
       "1973",
       "1954",
-      "1968",
-      "1975"
+      "1968"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "1973",
     "hint": "Đã học ở tuần 23.",
     "explanation": "Hiệp định Pa-ri được kí kết ngày 27/1/1973, buộc Mỹ phải rút hết quân viễn chinh khỏi Việt Nam."
@@ -7252,8 +7252,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "Cây công nghiệp nào là thế mạnh lớn nhất ở Đông Nam Bộ?",
     "options": [
       "Cao su",
-      "Cà phê",
       "Chè",
+      "Cà phê",
       "Hồi"
     ],
     "correctIndex": 0,
@@ -7273,9 +7273,9 @@ export const QUESTION_BANK_HG9 = [
     "question": "Vì sao Đảng ta đặt nhiệm vụ giải phóng dân tộc lên hàng đầu tại Hội nghị Trung ương lần thứ 8 (5/1941)?",
     "options": [
       "Vì mâu thuẫn giữa toàn thể dân tộc Việt Nam với phát xít Nhật - Pháp trở thành mâu thuẫn chủ yếu, gay gắt nhất lúc bấy giờ",
-      "Vì vấn đề ruộng đất đã được giải quyết hoàn toàn trước đó",
       "Vì Đảng chủ trương từ bỏ hoàn toàn quyền lợi giai cấp nông dân",
-      "Vì không còn mâu thuẫn dân tộc nào ở Việt Nam lúc này"
+      "Vì không còn mâu thuẫn dân tộc nào ở Việt Nam lúc này",
+      "Vì vấn đề ruộng đất đã được giải quyết hoàn toàn trước đó"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì mâu thuẫn giữa toàn thể dân tộc Việt Nam với phát xít Nhật - Pháp trở thành mâu thuẫn chủ yếu, gay gắt nhất lúc bấy giờ",
@@ -7293,12 +7293,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao chiến thắng \"Điện Biên Phủ trên không\" (cuối 1972) buộc Mỹ phải kí Hiệp định Pa-ri?",
     "options": [
-      "Vì quân dân miền Bắc đánh bại hoàn toàn cuộc tập kích B-52 của Mỹ, làm phá sản âm mưu \"đàm phán trên thế mạnh\"",
-      "Vì Mỹ tự nguyện muốn kí kết hiệp định mà không có áp lực quân sự nào",
       "Vì cuộc tập kích của Mỹ giành thắng lợi hoàn toàn",
-      "Vì đây chỉ là một cuộc diễn tập quân sự không có ý nghĩa"
+      "Vì Mỹ tự nguyện muốn kí kết hiệp định mà không có áp lực quân sự nào",
+      "Vì đây chỉ là một cuộc diễn tập quân sự không có ý nghĩa",
+      "Vì quân dân miền Bắc đánh bại hoàn toàn cuộc tập kích B-52 của Mỹ, làm phá sản âm mưu \"đàm phán trên thế mạnh\""
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì quân dân miền Bắc đánh bại hoàn toàn cuộc tập kích B-52 của Mỹ, làm phá sản âm mưu \"đàm phán trên thế mạnh\"",
     "hint": "Đã học ở tuần 23.",
     "explanation": "Chiến thắng \"Điện Biên Phủ trên không\" đã đập tan âm mưu \"đàm phán trên thế mạnh\" của Mỹ, buộc Mỹ phải kí Hiệp định Pa-ri, chấm dứt chiến tranh."
@@ -7314,12 +7314,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần đẩy mạnh công nghiệp chế biến nông sản ngay tại Tây Nguyên?",
     "options": [
-      "Vì giúp nâng cao giá trị gia tăng sản phẩm, tạo việc làm tại chỗ và giảm chi phí, rủi ro vận chuyển nguyên liệu thô đi xa",
       "Vì việc chế biến tại chỗ không mang lại lợi ích kinh tế nào",
       "Vì nguyên liệu thô luôn có giá trị cao hơn sản phẩm chế biến",
+      "Vì giúp nâng cao giá trị gia tăng sản phẩm, tạo việc làm tại chỗ và giảm chi phí, rủi ro vận chuyển nguyên liệu thô đi xa",
       "Vì Tây Nguyên không có điều kiện phát triển công nghiệp chế biến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì giúp nâng cao giá trị gia tăng sản phẩm, tạo việc làm tại chỗ và giảm chi phí, rủi ro vận chuyển nguyên liệu thô đi xa",
     "hint": "Đã học ở tuần 29.",
     "explanation": "Chế biến nông sản tại chỗ giúp nâng cao giá trị gia tăng, tạo việc làm và giảm chi phí, rủi ro khi vận chuyển nguyên liệu thô đi xa."
@@ -7335,12 +7335,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao cần chuyển đổi mô hình sản xuất lúa - tôm ở nhiều vùng ven biển Đồng bằng sông Cửu Long?",
     "options": [
-      "Vì phù hợp với điều kiện nước lợ, mặn xâm nhập theo mùa, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu",
+      "Vì các vùng ven biển này không chịu ảnh hưởng của xâm nhập mặn",
       "Vì mô hình lúa - tôm không mang lại hiệu quả kinh tế nào",
       "Vì trồng lúa độc canh luôn cho hiệu quả cao hơn",
-      "Vì các vùng ven biển này không chịu ảnh hưởng của xâm nhập mặn"
+      "Vì phù hợp với điều kiện nước lợ, mặn xâm nhập theo mùa, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì phù hợp với điều kiện nước lợ, mặn xâm nhập theo mùa, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu",
     "hint": "Đã học ở tuần 31.",
     "explanation": "Mô hình lúa - tôm tận dụng cả mùa nước ngọt và mùa nước lợ, mặn, giúp nông dân thích ứng linh hoạt với biến đổi khí hậu và nâng cao hiệu quả kinh tế."
@@ -7356,12 +7356,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Phân tích vai trò của yếu tố \"kết hợp sức mạnh dân tộc với sức mạnh thời đại\" trong các thắng lợi của cách mạng Việt Nam thế kỉ XX.",
     "options": [
-      "Sức mạnh dân tộc (đoàn kết toàn dân, ý chí độc lập tự chủ) kết hợp với sức mạnh thời đại (sự ủng hộ của phong trào cách mạng thế giới, các nước xã hội chủ nghĩa) đã tạo nên sức mạnh tổng hợp to lớn, giúp Việt Nam đánh thắng cả thực dân Pháp và đế quốc Mỹ dù tương quan lực lượng ban đầu chênh lệch",
       "Chỉ có sức mạnh dân tộc mới quyết định thắng lợi, sức mạnh thời đại không có vai trò gì",
-      "Chỉ có sức mạnh thời đại mới quyết định thắng lợi, sức mạnh dân tộc không có vai trò gì",
-      "Hai yếu tố này hoàn toàn không có mối liên hệ nào với nhau"
+      "Hai yếu tố này hoàn toàn không có mối liên hệ nào với nhau",
+      "Sức mạnh dân tộc (đoàn kết toàn dân, ý chí độc lập tự chủ) kết hợp với sức mạnh thời đại (sự ủng hộ của phong trào cách mạng thế giới, các nước xã hội chủ nghĩa) đã tạo nên sức mạnh tổng hợp to lớn, giúp Việt Nam đánh thắng cả thực dân Pháp và đế quốc Mỹ dù tương quan lực lượng ban đầu chênh lệch",
+      "Chỉ có sức mạnh thời đại mới quyết định thắng lợi, sức mạnh dân tộc không có vai trò gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Sức mạnh dân tộc (đoàn kết toàn dân, ý chí độc lập tự chủ) kết hợp với sức mạnh thời đại (sự ủng hộ của phong trào cách mạng thế giới, các nước xã hội chủ nghĩa) đã tạo nên sức mạnh tổng hợp to lớn, giúp Việt Nam đánh thắng cả thực dân Pháp và đế quốc Mỹ dù tương quan lực lượng ban đầu chênh lệch",
     "hint": "Tổng hợp kiến thức các tuần 21, 22, 23.",
     "explanation": "Trong cả hai cuộc kháng chiến chống Pháp và chống Mỹ, Đảng ta luôn biết kết hợp nhuần nhuyễn sức mạnh dân tộc (tinh thần đoàn kết toàn dân, ý chí độc lập, tự chủ, tự lực cánh sinh) với sức mạnh thời đại (sự đồng tình, ủng hộ, giúp đỡ của các nước xã hội chủ nghĩa và phong trào đấu tranh vì hoà bình, tiến bộ trên thế giới), tạo nên sức mạnh tổng hợp to lớn giúp một dân tộc nhỏ, kinh tế còn nghèo có thể đánh thắng những đế quốc hùng mạnh hơn nhiều lần về tiềm lực quân sự, kinh tế."
@@ -7378,8 +7378,8 @@ export const QUESTION_BANK_HG9 = [
     "question": "So sánh thế mạnh và hạn chế trong phát triển kinh tế giữa vùng Tây Nguyên và vùng Đồng bằng sông Cửu Long.",
     "options": [
       "Tây Nguyên có thế mạnh về cây công nghiệp lâu năm và thuỷ điện nhưng hạn chế do không giáp biển, xa thị trường tiêu thụ lớn và nguy cơ mất rừng; Đồng bằng sông Cửu Long có thế mạnh về lúa gạo, thuỷ sản nhờ đất phù sa và sông ngòi dày đặc nhưng đối mặt hạn chế lớn từ xâm nhập mặn, sạt lở do biến đổi khí hậu",
-      "Hai vùng có thế mạnh và hạn chế hoàn toàn giống nhau",
       "Tây Nguyên không có bất kì hạn chế nào trong phát triển kinh tế",
+      "Hai vùng có thế mạnh và hạn chế hoàn toàn giống nhau",
       "Đồng bằng sông Cửu Long không có bất kì thế mạnh nào về nông nghiệp"
     ],
     "correctIndex": 0,
@@ -7398,12 +7398,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đảng Cộng sản Việt Nam thành lập vào thời gian nào?",
     "options": [
-      "Đầu năm 1930",
       "Cuối năm 1929",
       "Giữa năm 1925",
-      "Đầu năm 1945"
+      "Đầu năm 1945",
+      "Đầu năm 1930"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đầu năm 1930",
     "hint": "Đã học ở tuần 6.",
     "explanation": "Đảng Cộng sản Việt Nam được thành lập đầu năm 1930 trên cơ sở hợp nhất ba tổ chức cộng sản."
@@ -7419,12 +7419,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Miền Nam hoàn toàn giải phóng vào ngày nào?",
     "options": [
-      "30/4/1975",
-      "19/8/1945",
       "7/5/1954",
+      "19/8/1945",
+      "30/4/1975",
       "2/9/1945"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "30/4/1975",
     "hint": "Đã học ở tuần 23.",
     "explanation": "Ngày 30/4/1975, chiến dịch Hồ Chí Minh toàn thắng, miền Nam hoàn toàn giải phóng, đất nước thống nhất."
@@ -7463,8 +7463,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Việt Nam",
       "Trung Quốc",
-      "Phi-líp-pin",
-      "Ma-lai-xi-a"
+      "Ma-lai-xi-a",
+      "Phi-líp-pin"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việt Nam",
@@ -7482,12 +7482,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao Cách mạng tháng Tám năm 1945 được coi là bước ngoặt vĩ đại của lịch sử dân tộc Việt Nam?",
     "options": [
-      "Vì đã chấm dứt ách thống trị của thực dân, phát xít và chế độ phong kiến, đưa nhân dân từ thân phận nô lệ trở thành người làm chủ đất nước",
       "Vì đây chỉ là một cuộc khởi nghĩa nhỏ, không tác động đến vận mệnh dân tộc",
-      "Vì cách mạng này không làm thay đổi thể chế chính trị nào",
-      "Vì Việt Nam vẫn tiếp tục là thuộc địa sau cách mạng này"
+      "Vì đã chấm dứt ách thống trị của thực dân, phát xít và chế độ phong kiến, đưa nhân dân từ thân phận nô lệ trở thành người làm chủ đất nước",
+      "Vì Việt Nam vẫn tiếp tục là thuộc địa sau cách mạng này",
+      "Vì cách mạng này không làm thay đổi thể chế chính trị nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đã chấm dứt ách thống trị của thực dân, phát xít và chế độ phong kiến, đưa nhân dân từ thân phận nô lệ trở thành người làm chủ đất nước",
     "hint": "Đã học ở tuần 13.",
     "explanation": "Cách mạng tháng Tám chấm dứt ách thống trị của thực dân, phát xít và chế độ phong kiến, mở ra kỉ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội."
@@ -7503,12 +7503,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao nguồn lao động dồi dào vừa là thế mạnh vừa là thách thức đối với nước ta?",
     "options": [
-      "Là thế mạnh vì cung cấp nhân lực cho phát triển kinh tế, nhưng cũng là thách thức vì tạo sức ép về giải quyết việc làm",
       "Chỉ là thế mạnh, không có thách thức nào",
-      "Chỉ là thách thức, không mang lại lợi ích gì",
-      "Không liên quan gì đến phát triển kinh tế đất nước"
+      "Là thế mạnh vì cung cấp nhân lực cho phát triển kinh tế, nhưng cũng là thách thức vì tạo sức ép về giải quyết việc làm",
+      "Không liên quan gì đến phát triển kinh tế đất nước",
+      "Chỉ là thách thức, không mang lại lợi ích gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Là thế mạnh vì cung cấp nhân lực cho phát triển kinh tế, nhưng cũng là thách thức vì tạo sức ép về giải quyết việc làm",
     "hint": "Đã học ở tuần 8.",
     "explanation": "Nguồn lao động dồi dào là thế mạnh cho phát triển kinh tế nhưng cũng tạo sức ép lớn về giải quyết việc làm hằng năm."
@@ -7545,12 +7545,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Đánh giá tổng quát vai trò của Đảng Cộng sản Việt Nam trong tiến trình lịch sử dân tộc từ 1930 đến nay.",
     "options": [
-      "Đảng đã lãnh đạo nhân dân ta lần lượt giành độc lập dân tộc (Cách mạng tháng Tám), thống nhất đất nước (kháng chiến chống Pháp, Mỹ) và đổi mới, phát triển đất nước theo hướng công nghiệp hoá, hiện đại hoá, hội nhập quốc tế, khẳng định vai trò lãnh đạo đúng đắn, xuyên suốt",
       "Đảng chỉ có vai trò trong một giai đoạn lịch sử ngắn, không có ảnh hưởng lâu dài",
+      "Đảng đã lãnh đạo nhân dân ta lần lượt giành độc lập dân tộc (Cách mạng tháng Tám), thống nhất đất nước (kháng chiến chống Pháp, Mỹ) và đổi mới, phát triển đất nước theo hướng công nghiệp hoá, hiện đại hoá, hội nhập quốc tế, khẳng định vai trò lãnh đạo đúng đắn, xuyên suốt",
       "Vai trò của Đảng hoàn toàn không có ý nghĩa gì đối với tiến trình lịch sử dân tộc",
       "Đảng chỉ lãnh đạo thành công trong lĩnh vực quân sự, không có vai trò gì trong phát triển kinh tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đảng đã lãnh đạo nhân dân ta lần lượt giành độc lập dân tộc (Cách mạng tháng Tám), thống nhất đất nước (kháng chiến chống Pháp, Mỹ) và đổi mới, phát triển đất nước theo hướng công nghiệp hoá, hiện đại hoá, hội nhập quốc tế, khẳng định vai trò lãnh đạo đúng đắn, xuyên suốt",
     "hint": "Tổng hợp toàn bộ kiến thức lịch sử Việt Nam trong chương trình lớp 9.",
     "explanation": "Từ khi thành lập năm 1930 đến nay, Đảng Cộng sản Việt Nam đã lãnh đạo nhân dân ta giành độc lập dân tộc qua Cách mạng tháng Tám 1945, tiếp đó lãnh đạo hai cuộc kháng chiến trường kì chống thực dân Pháp và đế quốc Mỹ giành thắng lợi, thống nhất đất nước năm 1975, và từ 1986 lãnh đạo công cuộc Đổi mới toàn diện, đưa đất nước phát triển theo hướng công nghiệp hoá, hiện đại hoá và hội nhập quốc tế sâu rộng - khẳng định vai trò lãnh đạo đúng đắn, sáng tạo và xuyên suốt của Đảng trong toàn bộ tiến trình lịch sử hiện đại của dân tộc Việt Nam."
@@ -7568,8 +7568,8 @@ export const QUESTION_BANK_HG9 = [
     "options": [
       "Tiếp tục đẩy mạnh công cuộc Đổi mới, phát huy thế mạnh đặc trưng của từng vùng kinh tế, đẩy mạnh liên kết vùng và ứng dụng khoa học công nghệ; đồng thời kiên quyết, kiên trì bảo vệ chủ quyền biển đảo bằng biện pháp hoà bình và chủ động thích ứng với biến đổi khí hậu để phát triển bền vững, toàn diện đất nước",
       "Chỉ cần tập trung phát triển kinh tế mà không cần quan tâm đến chủ quyền biển đảo hay biến đổi khí hậu",
-      "Nên dừng hoàn toàn công cuộc Đổi mới và quay trở lại mô hình kinh tế cũ",
-      "Không cần đẩy mạnh liên kết giữa các vùng kinh tế trong cả nước"
+      "Không cần đẩy mạnh liên kết giữa các vùng kinh tế trong cả nước",
+      "Nên dừng hoàn toàn công cuộc Đổi mới và quay trở lại mô hình kinh tế cũ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Tiếp tục đẩy mạnh công cuộc Đổi mới, phát huy thế mạnh đặc trưng của từng vùng kinh tế, đẩy mạnh liên kết vùng và ứng dụng khoa học công nghệ; đồng thời kiên quyết, kiên trì bảo vệ chủ quyền biển đảo bằng biện pháp hoà bình và chủ động thích ứng với biến đổi khí hậu để phát triển bền vững, toàn diện đất nước",
@@ -7587,12 +7587,12 @@ export const QUESTION_BANK_HG9 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phát triển kinh tế biển đảo cần gắn liền với bảo vệ môi trường biển ở nước ta hiện nay?",
     "options": [
+      "Vì việc bảo vệ môi trường biển sẽ luôn kìm hãm sự phát triển của kinh tế biển",
       "Vì môi trường biển bị ô nhiễm, suy thoái sẽ làm cạn kiệt nguồn lợi thuỷ sản và ảnh hưởng lâu dài đến các ngành kinh tế biển khác như du lịch, khai thác dầu khí",
-      "Vì môi trường biển hoàn toàn không liên quan gì đến các hoạt động kinh tế biển",
       "Vì nguồn lợi thuỷ sản trên biển là vô hạn, không bao giờ cạn kiệt",
-      "Vì việc bảo vệ môi trường biển sẽ luôn kìm hãm sự phát triển của kinh tế biển"
+      "Vì môi trường biển hoàn toàn không liên quan gì đến các hoạt động kinh tế biển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì môi trường biển bị ô nhiễm, suy thoái sẽ làm cạn kiệt nguồn lợi thuỷ sản và ảnh hưởng lâu dài đến các ngành kinh tế biển khác như du lịch, khai thác dầu khí",
     "hint": "Đã học ở tuần 31, liên hệ với phát triển kinh tế biển bền vững.",
     "explanation": "Nếu môi trường biển bị ô nhiễm, suy thoái do khai thác quá mức hoặc xả thải không kiểm soát, nguồn lợi thuỷ sản sẽ cạn kiệt, đồng thời ảnh hưởng tiêu cực đến các ngành kinh tế biển khác như du lịch, nuôi trồng thuỷ sản; vì vậy phát triển kinh tế biển đảo cần gắn liền với bảo vệ môi trường để đảm bảo tính bền vững lâu dài."

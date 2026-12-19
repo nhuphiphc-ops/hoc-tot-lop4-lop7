@@ -1172,7 +1172,7 @@ export const STAGE_4_MATH6_QUESTIONS = [
       "0.5",
       "-0.5",
       "1.5",
-      "-0.5"
+      "2.5"
     ],
     "correctIndex": 0,
     "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
@@ -1362,7 +1362,7 @@ export const STAGE_4_MATH6_QUESTIONS = [
       "0.5",
       "-0.5",
       "1.5",
-      "-0.5"
+      "2.5"
     ],
     "correctIndex": 0,
     "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",

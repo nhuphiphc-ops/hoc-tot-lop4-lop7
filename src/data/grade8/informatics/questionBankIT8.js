@@ -263,12 +263,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thế hệ máy tính điện tử đầu tiên sử dụng linh kiện gì?",
     "options": [
-      "Đèn điện tử chân không",
-      "Bóng bán dẫn (transistor)",
       "Vi mạch (IC)",
-      "Vi xử lý (microprocessor)"
+      "Vi xử lý (microprocessor)",
+      "Đèn điện tử chân không",
+      "Bóng bán dẫn (transistor)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đèn điện tử chân không",
     "hint": "Thế hệ thứ nhất (1945-1955) sử dụng đèn điện tử chân không.",
     "explanation": "Thế hệ máy tính điện tử đầu tiên (1945-1955) sử dụng đèn điện tử chân không làm linh kiện chính, các máy tính này có kích thước rất lớn, toả nhiều nhiệt và tiêu thụ điện năng khổng lồ."
@@ -285,9 +285,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
     "options": [
       "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-      "chữ viết tay trên giấy",
       "âm thanh tự nhiên phát ra trực tiếp",
-      "hình vẽ trên bảng phấn"
+      "hình vẽ trên bảng phấn",
+      "chữ viết tay trên giấy"
     ],
     "correctIndex": 0,
     "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
@@ -305,12 +305,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Ưu điểm nổi bật của việc số hoá thông tin là",
     "options": [
-      "dễ dàng lưu trữ, sao chép, truyền tải với tốc độ nhanh, ít hao hụt chất lượng",
       "chỉ có thể lưu trữ trên giấy, không thể sao chép",
-      "làm giảm chất lượng thông tin mỗi khi sao chép",
-      "không thể truyền tải qua mạng Internet"
+      "dễ dàng lưu trữ, sao chép, truyền tải với tốc độ nhanh, ít hao hụt chất lượng",
+      "không thể truyền tải qua mạng Internet",
+      "làm giảm chất lượng thông tin mỗi khi sao chép"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "dễ dàng lưu trữ, sao chép, truyền tải với tốc độ nhanh, ít hao hụt chất lượng",
     "hint": "Số hoá thông tin giúp dễ dàng lưu trữ, sao chép, truyền tải với tốc độ nhanh, ít hao hụt chất lượng.",
     "explanation": "Ưu điểm nổi bật của việc số hoá thông tin là có thể lưu trữ trên nhiều loại thiết bị khác nhau, sao chép, truyền tải với tốc độ nhanh qua mạng, đồng thời hầu như không bị hao hụt chất lượng qua mỗi lần sao chép, khác với thông tin tương tự truyền thống."
@@ -327,9 +327,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Máy tính thế hệ thứ ba sử dụng linh kiện chính là",
     "options": [
       "vi mạch tích hợp (IC)",
-      "đèn điện tử chân không",
       "bóng bán dẫn rời rạc",
-      "bộ vi xử lý đa nhân hiện đại"
+      "bộ vi xử lý đa nhân hiện đại",
+      "đèn điện tử chân không"
     ],
     "correctIndex": 0,
     "correctAnswer": "vi mạch tích hợp (IC)",
@@ -368,12 +368,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao thông tin số hoá lại thuận lợi hơn nhiều cho việc xử lí tự động bằng máy tính so với thông tin tương tự (analog) truyền thống?",
     "options": [
+      "Vì máy tính hoàn toàn không có bất kì sự khác biệt nào trong việc xử lí hai loại thông tin này",
       "Vì thông tin số hoá được biểu diễn thống nhất dưới dạng dãy bit 0 và 1, phù hợp trực tiếp với nguyên lí hoạt động của mạch điện tử trong máy tính (chỉ có hai trạng thái bật/tắt), giúp máy tính có thể xử lí, tính toán một cách chính xác, nhanh chóng",
-      "Vì thông tin tương tự luôn luôn dễ xử lí bằng máy tính hơn thông tin số hoá",
       "Vì thông tin số hoá hoàn toàn không thể được máy tính xử lí dưới bất kì hình thức nào",
-      "Vì máy tính hoàn toàn không có bất kì sự khác biệt nào trong việc xử lí hai loại thông tin này"
+      "Vì thông tin tương tự luôn luôn dễ xử lí bằng máy tính hơn thông tin số hoá"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì thông tin số hoá được biểu diễn thống nhất dưới dạng dãy bit 0 và 1, phù hợp trực tiếp với nguyên lí hoạt động của mạch điện tử trong máy tính (chỉ có hai trạng thái bật/tắt), giúp máy tính có thể xử lí, tính toán một cách chính xác, nhanh chóng",
     "hint": "Thông tin số hoá được biểu diễn thống nhất dưới dạng dãy bit 0 và 1, phù hợp trực tiếp với nguyên lí hoạt động bật/tắt của mạch điện tử trong máy tính.",
     "explanation": "Thông tin số hoá thuận lợi hơn nhiều cho việc xử lí tự động bằng máy tính vì nó được biểu diễn một cách thống nhất dưới dạng dãy bit chỉ gồm hai kí hiệu 0 và 1, điều này phù hợp hoàn toàn với nguyên lí hoạt động vật lí của các mạch điện tử bên trong máy tính, vốn chỉ có hai trạng thái cơ bản là có dòng điện (1) hoặc không có dòng điện (0); nhờ sự tương thích này, máy tính có thể lưu trữ, tính toán, xử lí thông tin số hoá một cách chính xác, nhanh chóng, trong khi thông tin tương tự (dạng sóng liên tục) cần phải được chuyển đổi sang dạng số trước khi máy tính có thể xử lí được."
@@ -389,12 +389,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao sự phát triển từ máy tính thế hệ thứ ba (dùng IC) sang thế hệ thứ tư (dùng vi xử lý) lại tạo ra một bước ngoặt lớn, đưa máy tính đến gần hơn với người dùng cá nhân?",
     "options": [
-      "Vì vi xử lý (bộ xử lý trung tâm được tích hợp trên một chip duy nhất) giúp thu nhỏ đáng kể kích thước, giảm chi phí sản xuất máy tính, từ đó lần đầu tiên cho phép sản xuất máy tính cá nhân với giá thành hợp lí, phù hợp để nhiều gia đình, cá nhân có thể sở hữu, sử dụng",
+      "Vì máy tính thế hệ thứ tư hoàn toàn không được sử dụng bởi bất kì cá nhân nào",
       "Vì vi xử lý khiến máy tính trở nên đắt đỏ hơn nhiều, chỉ phù hợp cho các tổ chức lớn",
-      "Vì sự phát triển này hoàn toàn không có bất kì ảnh hưởng nào đến kích thước hay giá thành của máy tính",
-      "Vì máy tính thế hệ thứ tư hoàn toàn không được sử dụng bởi bất kì cá nhân nào"
+      "Vì vi xử lý (bộ xử lý trung tâm được tích hợp trên một chip duy nhất) giúp thu nhỏ đáng kể kích thước, giảm chi phí sản xuất máy tính, từ đó lần đầu tiên cho phép sản xuất máy tính cá nhân với giá thành hợp lí, phù hợp để nhiều gia đình, cá nhân có thể sở hữu, sử dụng",
+      "Vì sự phát triển này hoàn toàn không có bất kì ảnh hưởng nào đến kích thước hay giá thành của máy tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì vi xử lý (bộ xử lý trung tâm được tích hợp trên một chip duy nhất) giúp thu nhỏ đáng kể kích thước, giảm chi phí sản xuất máy tính, từ đó lần đầu tiên cho phép sản xuất máy tính cá nhân với giá thành hợp lí, phù hợp để nhiều gia đình, cá nhân có thể sở hữu, sử dụng",
     "hint": "Vi xử lý tích hợp bộ xử lý trung tâm trên một chip duy nhất, giúp thu nhỏ kích thước, giảm chi phí sản xuất, lần đầu tiên cho phép sản xuất máy tính cá nhân với giá thành hợp lí.",
     "explanation": "Sự phát triển sang thế hệ máy tính thứ tư tạo ra bước ngoặt lớn vì việc phát minh ra vi xử lý (bộ xử lý trung tâm được tích hợp hoàn chỉnh trên một chip bán dẫn duy nhất) giúp giảm mạnh kích thước vật lí cũng như chi phí sản xuất tổng thể của một chiếc máy tính; nhờ đó, lần đầu tiên trong lịch sử, các công ty có thể sản xuất hàng loạt máy tính cá nhân (PC) với giá thành đủ hợp lí để nhiều gia đình, cá nhân có thể mua sắm, sử dụng tại nhà hoặc nơi làm việc, thay vì máy tính chỉ giới hạn trong phạm vi các tổ chức lớn, viện nghiên cứu như trước đây, đây chính là bước ngoặt đưa máy tính đến gần hơn với đời sống của đông đảo người dùng cá nhân."
@@ -431,12 +431,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Máy tính thế hệ thứ hai sử dụng linh kiện chính là",
     "options": [
-      "bóng bán dẫn (transistor)",
       "đèn điện tử chân không",
       "vi mạch tích hợp (IC)",
+      "bóng bán dẫn (transistor)",
       "bộ vi xử lý hiện đại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bóng bán dẫn (transistor)",
     "hint": "Máy tính thế hệ thứ hai (1955-1965) sử dụng bóng bán dẫn làm linh kiện chính.",
     "explanation": "Máy tính thế hệ thứ hai sử dụng bóng bán dẫn (transistor) làm linh kiện chính, thay thế cho đèn điện tử chân không cồng kềnh của thế hệ trước, giúp máy tính nhỏ gọn, tin cậy hơn."
@@ -452,12 +452,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Máy tính thế hệ thứ tư (hiện đại) sử dụng linh kiện chính là",
     "options": [
-      "bộ vi xử lý (microprocessor)",
-      "đèn điện tử chân không",
       "bóng bán dẫn rời rạc",
-      "bánh xe cơ khí"
+      "bộ vi xử lý (microprocessor)",
+      "bánh xe cơ khí",
+      "đèn điện tử chân không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "bộ vi xử lý (microprocessor)",
     "hint": "Máy tính thế hệ thứ tư sử dụng bộ vi xử lý làm linh kiện chính.",
     "explanation": "Máy tính thế hệ thứ tư (từ khoảng 1971 đến nay) sử dụng bộ vi xử lý (microprocessor), tích hợp toàn bộ đơn vị xử lý trung tâm trên một chip duy nhất, mở đường cho sự ra đời của máy tính cá nhân."
@@ -473,12 +473,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Mạng máy tính là gì?",
     "options": [
-      "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên, dữ liệu",
       "Một máy tính đơn lẻ, không kết nối với bất kì thiết bị nào",
+      "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên, dữ liệu",
       "Tập hợp các cuốn sách được lưu trữ trong thư viện",
       "Một chương trình phần mềm duy nhất chạy trên máy tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên, dữ liệu",
     "hint": "Mạng máy tính là tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên, dữ liệu.",
     "explanation": "Mạng máy tính là tập hợp các máy tính và thiết bị được kết nối với nhau thông qua các phương tiện truyền dẫn (dây cáp, sóng vô tuyến), cho phép chia sẻ tài nguyên (máy in, dữ liệu) và trao đổi thông tin với nhau."
@@ -495,8 +495,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Thiết bị nào có chức năng kết nối nhiều máy tính trong cùng một mạng cục bộ (LAN)?",
     "options": [
       "Bộ chuyển mạch (switch)",
-      "Bàn phím",
       "Chuột máy tính",
+      "Bàn phím",
       "Loa máy tính"
     ],
     "correctIndex": 0,
@@ -515,12 +515,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bộ định tuyến (router) có chức năng chính là",
     "options": [
-      "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau (như giữa mạng gia đình và Internet)",
-      "chỉ dùng để hiển thị hình ảnh trên màn hình",
       "chỉ dùng để in tài liệu ra giấy",
-      "chỉ dùng để phát ra âm thanh từ máy tính"
+      "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau (như giữa mạng gia đình và Internet)",
+      "chỉ dùng để phát ra âm thanh từ máy tính",
+      "chỉ dùng để hiển thị hình ảnh trên màn hình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau (như giữa mạng gia đình và Internet)",
     "hint": "Bộ định tuyến (router) có chức năng định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau.",
     "explanation": "Bộ định tuyến (router) có chức năng chính là định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau, ví dụ như kết nối mạng nội bộ trong gia đình với mạng Internet toàn cầu."
@@ -536,12 +536,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Giao thức mạng (protocol) là gì?",
     "options": [
-      "Tập hợp các quy tắc chuẩn để các thiết bị trong mạng có thể giao tiếp, trao đổi dữ liệu với nhau",
-      "Một loại dây cáp dùng để kết nối máy tính",
       "Tên gọi khác của bộ định tuyến",
-      "Một loại phần mềm diệt virus máy tính"
+      "Một loại dây cáp dùng để kết nối máy tính",
+      "Một loại phần mềm diệt virus máy tính",
+      "Tập hợp các quy tắc chuẩn để các thiết bị trong mạng có thể giao tiếp, trao đổi dữ liệu với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tập hợp các quy tắc chuẩn để các thiết bị trong mạng có thể giao tiếp, trao đổi dữ liệu với nhau",
     "hint": "Giao thức mạng là tập hợp các quy tắc chuẩn để các thiết bị trong mạng giao tiếp, trao đổi dữ liệu với nhau.",
     "explanation": "Giao thức mạng (protocol) là tập hợp các quy tắc, chuẩn mực được thống nhất để các thiết bị khác nhau trong mạng có thể giao tiếp, hiểu và trao đổi dữ liệu với nhau một cách chính xác, ví dụ như giao thức TCP/IP."
@@ -557,12 +557,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng giao thức mạng chuẩn (như TCP/IP) lại có ý nghĩa quan trọng đối với hoạt động của Internet toàn cầu?",
     "options": [
-      "Vì giao thức chuẩn đảm bảo mọi thiết bị, dù được sản xuất bởi các hãng khác nhau, chạy hệ điều hành khác nhau, đều có thể hiểu và trao đổi dữ liệu với nhau theo cùng một quy tắc thống nhất, tạo nên khả năng kết nối liên thông trên phạm vi toàn cầu của Internet",
-      "Vì giao thức mạng hoàn toàn không có bất kì vai trò nào đối với hoạt động của Internet",
+      "Vì Internet có thể hoạt động hiệu quả mà không cần đến bất kì giao thức mạng nào",
       "Vì mỗi hãng sản xuất thiết bị nên sử dụng một giao thức mạng hoàn toàn riêng biệt, không cần thống nhất",
-      "Vì Internet có thể hoạt động hiệu quả mà không cần đến bất kì giao thức mạng nào"
+      "Vì giao thức mạng hoàn toàn không có bất kì vai trò nào đối với hoạt động của Internet",
+      "Vì giao thức chuẩn đảm bảo mọi thiết bị, dù được sản xuất bởi các hãng khác nhau, chạy hệ điều hành khác nhau, đều có thể hiểu và trao đổi dữ liệu với nhau theo cùng một quy tắc thống nhất, tạo nên khả năng kết nối liên thông trên phạm vi toàn cầu của Internet"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì giao thức chuẩn đảm bảo mọi thiết bị, dù được sản xuất bởi các hãng khác nhau, chạy hệ điều hành khác nhau, đều có thể hiểu và trao đổi dữ liệu với nhau theo cùng một quy tắc thống nhất, tạo nên khả năng kết nối liên thông trên phạm vi toàn cầu của Internet",
     "hint": "Giao thức chuẩn đảm bảo mọi thiết bị, dù khác hãng sản xuất, khác hệ điều hành, đều có thể hiểu và trao đổi dữ liệu theo cùng quy tắc thống nhất, tạo khả năng kết nối liên thông toàn cầu.",
     "explanation": "Việc sử dụng giao thức mạng chuẩn như TCP/IP có ý nghĩa quan trọng đối với hoạt động của Internet toàn cầu vì giao thức chuẩn đóng vai trò như một \"ngôn ngữ chung\" được thống nhất, đảm bảo rằng bất kể thiết bị được sản xuất bởi hãng nào, chạy hệ điều hành gì, đều có thể hiểu và trao đổi dữ liệu với nhau một cách chính xác theo cùng một bộ quy tắc; chính nhờ sự thống nhất về giao thức này mà hàng tỉ thiết bị khác nhau trên khắp thế giới mới có thể kết nối, liên thông với nhau thành một mạng lưới Internet rộng khắp toàn cầu như hiện nay."
@@ -579,9 +579,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao mạng cục bộ (LAN) trong một trường học thường sử dụng bộ chuyển mạch (switch) thay vì kết nối trực tiếp từng máy tính với nhau?",
     "options": [
       "Vì bộ chuyển mạch cho phép kết nối nhiều máy tính vào cùng một mạng một cách gọn gàng, có tổ chức, đồng thời quản lí, định tuyến dữ liệu giữa các máy hiệu quả hơn nhiều so với việc phải nối dây trực tiếp giữa từng cặp máy tính với nhau (gây phức tạp, tốn kém khi số lượng máy tăng lên)",
-      "Vì bộ chuyển mạch hoàn toàn không có bất kì lợi ích nào so với kết nối trực tiếp",
       "Vì việc nối dây trực tiếp giữa từng cặp máy tính luôn luôn đơn giản, hiệu quả hơn dùng switch",
-      "Vì số lượng máy tính trong một mạng không có bất kì ảnh hưởng nào đến cách thức kết nối phù hợp"
+      "Vì số lượng máy tính trong một mạng không có bất kì ảnh hưởng nào đến cách thức kết nối phù hợp",
+      "Vì bộ chuyển mạch hoàn toàn không có bất kì lợi ích nào so với kết nối trực tiếp"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì bộ chuyển mạch cho phép kết nối nhiều máy tính vào cùng một mạng một cách gọn gàng, có tổ chức, đồng thời quản lí, định tuyến dữ liệu giữa các máy hiệu quả hơn nhiều so với việc phải nối dây trực tiếp giữa từng cặp máy tính với nhau (gây phức tạp, tốn kém khi số lượng máy tăng lên)",
@@ -599,12 +599,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao sự phát triển từ mạng có dây truyền thống sang mạng không dây (Wi-Fi) lại tạo ra thay đổi lớn trong cách con người sử dụng, tương tác với mạng máy tính trong đời sống hằng ngày.",
     "options": [
-      "Mạng không dây loại bỏ sự ràng buộc về vị trí vật lí cố định (không cần cắm dây trực tiếp), cho phép người dùng kết nối Internet linh hoạt từ nhiều vị trí, nhiều thiết bị di động khác nhau (điện thoại, máy tính bảng), thúc đẩy sự phát triển của các ứng dụng, dịch vụ di động, thay đổi căn bản thói quen sử dụng công nghệ của con người theo hướng linh hoạt, mọi lúc mọi nơi hơn",
+      "Sự phát triển của mạng không dây hoàn toàn không liên quan gì đến sự phổ biến của thiết bị di động",
       "Mạng không dây hoàn toàn không mang lại bất kì thay đổi nào so với mạng có dây truyền thống",
       "Mạng có dây truyền thống luôn luôn tiện lợi hơn nhiều so với mạng không dây trong mọi hoàn cảnh",
-      "Sự phát triển của mạng không dây hoàn toàn không liên quan gì đến sự phổ biến của thiết bị di động"
+      "Mạng không dây loại bỏ sự ràng buộc về vị trí vật lí cố định (không cần cắm dây trực tiếp), cho phép người dùng kết nối Internet linh hoạt từ nhiều vị trí, nhiều thiết bị di động khác nhau (điện thoại, máy tính bảng), thúc đẩy sự phát triển của các ứng dụng, dịch vụ di động, thay đổi căn bản thói quen sử dụng công nghệ của con người theo hướng linh hoạt, mọi lúc mọi nơi hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mạng không dây loại bỏ sự ràng buộc về vị trí vật lí cố định (không cần cắm dây trực tiếp), cho phép người dùng kết nối Internet linh hoạt từ nhiều vị trí, nhiều thiết bị di động khác nhau (điện thoại, máy tính bảng), thúc đẩy sự phát triển của các ứng dụng, dịch vụ di động, thay đổi căn bản thói quen sử dụng công nghệ của con người theo hướng linh hoạt, mọi lúc mọi nơi hơn",
     "hint": "Mạng không dây loại bỏ ràng buộc vị trí vật lí, cho phép kết nối linh hoạt từ nhiều vị trí, thiết bị di động khác nhau, thúc đẩy phát triển ứng dụng di động, thay đổi thói quen sử dụng công nghệ theo hướng linh hoạt hơn.",
     "explanation": "Sự phát triển từ mạng có dây sang mạng không dây (Wi-Fi) tạo ra thay đổi lớn vì mạng không dây loại bỏ hoàn toàn sự ràng buộc về vị trí vật lí cố định vốn có của mạng có dây (phải cắm dây cáp trực tiếp vào thiết bị), cho phép người dùng có thể kết nối Internet một cách linh hoạt từ nhiều vị trí khác nhau trong phạm vi phủ sóng, sử dụng nhiều loại thiết bị di động đa dạng như điện thoại thông minh, máy tính bảng, laptop mà không bị giới hạn bởi độ dài dây cáp; sự linh hoạt này đã thúc đẩy mạnh mẽ sự phát triển của vô số ứng dụng, dịch vụ hướng đến thiết bị di động (như mạng xã hội di động, thanh toán di động, học tập trực tuyến mọi lúc mọi nơi), từ đó thay đổi căn bản thói quen, cách thức con người tương tác, sử dụng công nghệ trong đời sống hằng ngày theo hướng linh hoạt, tức thời, không còn bị ràng buộc bởi một vị trí cố định như trước đây."
@@ -620,12 +620,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Mạng diện rộng (WAN) khác với mạng cục bộ (LAN) chủ yếu ở điểm",
     "options": [
+      "không thể kết nối với Internet dưới bất kì hình thức nào",
       "phạm vi kết nối rộng lớn hơn nhiều, có thể trải dài qua nhiều thành phố, quốc gia",
       "chỉ kết nối được tối đa hai máy tính duy nhất",
-      "không thể kết nối với Internet dưới bất kì hình thức nào",
       "chỉ tồn tại trong phạm vi một căn phòng nhỏ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "phạm vi kết nối rộng lớn hơn nhiều, có thể trải dài qua nhiều thành phố, quốc gia",
     "hint": "Mạng diện rộng (WAN) có phạm vi kết nối rộng lớn hơn nhiều so với mạng LAN, có thể trải dài qua nhiều thành phố, quốc gia.",
     "explanation": "Mạng diện rộng (WAN) khác với mạng cục bộ (LAN) chủ yếu ở phạm vi kết nối rộng lớn hơn nhiều, có thể trải dài qua nhiều thành phố, thậm chí nhiều quốc gia, trong khi LAN thường chỉ giới hạn trong một toà nhà hoặc khuôn viên nhỏ."
@@ -641,12 +641,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Dây cáp mạng (như cáp quang) có chức năng chính là",
     "options": [
-      "truyền dẫn tín hiệu dữ liệu giữa các thiết bị trong mạng có dây",
+      "chỉ dùng để trang trí bên ngoài máy tính",
       "chỉ dùng để cấp nguồn điện cho máy tính",
-      "chỉ dùng để kết nối bàn phím với máy tính",
-      "chỉ dùng để trang trí bên ngoài máy tính"
+      "truyền dẫn tín hiệu dữ liệu giữa các thiết bị trong mạng có dây",
+      "chỉ dùng để kết nối bàn phím với máy tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "truyền dẫn tín hiệu dữ liệu giữa các thiết bị trong mạng có dây",
     "hint": "Dây cáp mạng có chức năng chính là truyền dẫn tín hiệu dữ liệu giữa các thiết bị trong mạng có dây.",
     "explanation": "Dây cáp mạng, đặc biệt là cáp quang, có chức năng chính là truyền dẫn tín hiệu dữ liệu với tốc độ cao giữa các thiết bị trong mạng có dây, đóng vai trò là phương tiện truyền dẫn vật lí quan trọng của mạng máy tính."
@@ -662,12 +662,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao cáp quang lại có khả năng truyền dữ liệu với tốc độ nhanh hơn nhiều so với cáp đồng truyền thống?",
     "options": [
-      "Vì cáp quang truyền tín hiệu dưới dạng ánh sáng thay vì tín hiệu điện, ánh sáng có thể truyền đi với tốc độ rất cao và ít bị suy hao, nhiễu hơn nhiều so với tín hiệu điện trong cáp đồng, đặc biệt trên khoảng cách xa",
       "Vì cáp quang hoàn toàn không có bất kì khả năng truyền dữ liệu nào",
+      "Vì cáp quang truyền tín hiệu dưới dạng ánh sáng thay vì tín hiệu điện, ánh sáng có thể truyền đi với tốc độ rất cao và ít bị suy hao, nhiễu hơn nhiều so với tín hiệu điện trong cáp đồng, đặc biệt trên khoảng cách xa",
       "Vì cáp đồng luôn luôn truyền dữ liệu nhanh hơn nhiều so với cáp quang",
       "Vì tốc độ truyền dữ liệu hoàn toàn không phụ thuộc vào loại cáp được sử dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì cáp quang truyền tín hiệu dưới dạng ánh sáng thay vì tín hiệu điện, ánh sáng có thể truyền đi với tốc độ rất cao và ít bị suy hao, nhiễu hơn nhiều so với tín hiệu điện trong cáp đồng, đặc biệt trên khoảng cách xa",
     "hint": "Cáp quang truyền tín hiệu dưới dạng ánh sáng thay vì tín hiệu điện, ánh sáng truyền với tốc độ rất cao và ít bị suy hao, nhiễu hơn nhiều so với tín hiệu điện trong cáp đồng, đặc biệt trên khoảng cách xa.",
     "explanation": "Cáp quang truyền dữ liệu nhanh hơn nhiều vì tín hiệu được truyền dưới dạng ánh sáng đi qua sợi thuỷ tinh mỏng, thay vì tín hiệu điện truyền qua dây đồng; ánh sáng có tốc độ truyền rất cao và ít bị suy hao, nhiễu bởi các yếu tố bên ngoài (như nhiễu điện từ) hơn nhiều so với tín hiệu điện, đặc biệt là khi truyền trên khoảng cách xa, điều này giúp cáp quang đạt được tốc độ, độ ổn định vượt trội so với cáp đồng truyền thống."
@@ -683,12 +683,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "World Wide Web (WWW) là gì?",
     "options": [
-      "Hệ thống các trang thông tin (website) được liên kết với nhau trên Internet",
+      "Một chương trình soạn thảo văn bản",
       "Tên gọi khác của bộ định tuyến (router)",
       "Một loại virus máy tính nguy hiểm",
-      "Một chương trình soạn thảo văn bản"
+      "Hệ thống các trang thông tin (website) được liên kết với nhau trên Internet"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hệ thống các trang thông tin (website) được liên kết với nhau trên Internet",
     "hint": "World Wide Web (WWW) là hệ thống các trang thông tin (website) được liên kết với nhau trên Internet.",
     "explanation": "World Wide Web (WWW), thường được gọi tắt là Web, là hệ thống các trang thông tin (website) được liên kết với nhau thông qua các siêu liên kết (hyperlink), cho phép người dùng truy cập, duyệt thông tin trên Internet."
@@ -704,12 +704,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trình duyệt web (web browser) là",
     "options": [
-      "phần mềm dùng để truy cập, hiển thị các trang thông tin trên World Wide Web",
-      "thiết bị phần cứng dùng để kết nối mạng",
+      "phần mềm dùng để soạn thảo văn bản",
       "một loại virus máy tính",
-      "phần mềm dùng để soạn thảo văn bản"
+      "thiết bị phần cứng dùng để kết nối mạng",
+      "phần mềm dùng để truy cập, hiển thị các trang thông tin trên World Wide Web"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phần mềm dùng để truy cập, hiển thị các trang thông tin trên World Wide Web",
     "hint": "Trình duyệt web là phần mềm dùng để truy cập, hiển thị các trang thông tin trên World Wide Web.",
     "explanation": "Trình duyệt web (web browser) là phần mềm ứng dụng dùng để truy cập, hiển thị nội dung các trang thông tin trên World Wide Web, ví dụ như Chrome, Firefox, Edge."
@@ -725,12 +725,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Máy tìm kiếm (search engine) có chức năng chính là",
     "options": [
-      "giúp người dùng tìm kiếm thông tin, trang web phù hợp với từ khoá đã nhập",
       "chỉ dùng để soạn thảo văn bản",
-      "chỉ dùng để nghe nhạc trực tuyến",
-      "chỉ dùng để chỉnh sửa hình ảnh"
+      "giúp người dùng tìm kiếm thông tin, trang web phù hợp với từ khoá đã nhập",
+      "chỉ dùng để chỉnh sửa hình ảnh",
+      "chỉ dùng để nghe nhạc trực tuyến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giúp người dùng tìm kiếm thông tin, trang web phù hợp với từ khoá đã nhập",
     "hint": "Máy tìm kiếm giúp người dùng tìm kiếm thông tin, trang web phù hợp với từ khoá đã nhập.",
     "explanation": "Máy tìm kiếm (search engine, ví dụ Google) có chức năng chính là giúp người dùng tìm kiếm thông tin, các trang web phù hợp dựa trên từ khoá mà người dùng nhập vào, sắp xếp kết quả theo mức độ liên quan."
@@ -746,12 +746,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Để tìm kiếm thông tin hiệu quả trên Internet, người dùng nên",
     "options": [
-      "sử dụng từ khoá cụ thể, chính xác, liên quan trực tiếp đến nội dung cần tìm",
       "sử dụng những từ khoá càng mơ hồ, chung chung càng tốt",
       "chỉ tin tưởng hoàn toàn vào kết quả đầu tiên mà không cần kiểm chứng",
+      "sử dụng từ khoá cụ thể, chính xác, liên quan trực tiếp đến nội dung cần tìm",
       "không cần sử dụng bất kì từ khoá nào khi tìm kiếm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "sử dụng từ khoá cụ thể, chính xác, liên quan trực tiếp đến nội dung cần tìm",
     "hint": "Để tìm kiếm hiệu quả, nên sử dụng từ khoá cụ thể, chính xác, liên quan trực tiếp đến nội dung cần tìm.",
     "explanation": "Để tìm kiếm thông tin hiệu quả trên Internet, người dùng nên sử dụng từ khoá cụ thể, chính xác, mô tả đúng nội dung cần tìm, tránh sử dụng từ khoá quá mơ hồ, chung chung sẽ khiến kết quả trả về không chính xác, khó chọn lọc."
@@ -830,12 +830,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Địa chỉ trang web (URL) có chức năng",
     "options": [
-      "xác định vị trí duy nhất của một trang web trên Internet",
-      "chỉ dùng để đặt tên cho máy tính cá nhân",
+      "chỉ dùng để hiển thị ngày giờ hệ thống",
       "chỉ dùng để lưu trữ mật khẩu đăng nhập",
-      "chỉ dùng để hiển thị ngày giờ hệ thống"
+      "xác định vị trí duy nhất của một trang web trên Internet",
+      "chỉ dùng để đặt tên cho máy tính cá nhân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "xác định vị trí duy nhất của một trang web trên Internet",
     "hint": "Địa chỉ trang web (URL) xác định vị trí duy nhất của một trang web trên Internet.",
     "explanation": "Địa chỉ trang web (URL - Uniform Resource Locator) có chức năng xác định vị trí duy nhất của một trang web cụ thể trên Internet, giúp trình duyệt tìm và tải đúng nội dung trang đó."
@@ -853,8 +853,8 @@ export const QUESTION_BANK_IT8 = [
     "options": [
       "nhấp chuột để chuyển đến một trang web hoặc nội dung khác có liên quan",
       "chỉ dùng để phát ra âm thanh",
-      "chỉ dùng để in tài liệu ra giấy",
-      "chỉ dùng để thay đổi màu nền của trang web"
+      "chỉ dùng để thay đổi màu nền của trang web",
+      "chỉ dùng để in tài liệu ra giấy"
     ],
     "correctIndex": 0,
     "correctAnswer": "nhấp chuột để chuyển đến một trang web hoặc nội dung khác có liên quan",
@@ -872,12 +872,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc đọc kĩ nội dung một bài viết (thay vì chỉ đọc tiêu đề) lại quan trọng khi đánh giá độ tin cậy của thông tin tìm được trên Internet?",
     "options": [
-      "Vì tiêu đề bài viết đôi khi được viết theo hướng giật gân, gây chú ý nhưng không phản ánh chính xác, đầy đủ nội dung thực sự bên trong, việc chỉ đọc tiêu đề có thể dẫn đến hiểu sai, hiểu thiếu về vấn đề được đề cập",
       "Vì tiêu đề bài viết luôn luôn phản ánh chính xác, đầy đủ toàn bộ nội dung bên trong bài viết",
-      "Vì việc đọc nội dung bài viết hoàn toàn không mang lại bất kì lợi ích nào so với chỉ đọc tiêu đề",
-      "Vì mọi bài viết trên Internet đều có tiêu đề hoàn toàn trung thực, không gây hiểu lầm"
+      "Vì tiêu đề bài viết đôi khi được viết theo hướng giật gân, gây chú ý nhưng không phản ánh chính xác, đầy đủ nội dung thực sự bên trong, việc chỉ đọc tiêu đề có thể dẫn đến hiểu sai, hiểu thiếu về vấn đề được đề cập",
+      "Vì mọi bài viết trên Internet đều có tiêu đề hoàn toàn trung thực, không gây hiểu lầm",
+      "Vì việc đọc nội dung bài viết hoàn toàn không mang lại bất kì lợi ích nào so với chỉ đọc tiêu đề"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì tiêu đề bài viết đôi khi được viết theo hướng giật gân, gây chú ý nhưng không phản ánh chính xác, đầy đủ nội dung thực sự bên trong, việc chỉ đọc tiêu đề có thể dẫn đến hiểu sai, hiểu thiếu về vấn đề được đề cập",
     "hint": "Tiêu đề bài viết đôi khi được viết theo hướng giật gân, gây chú ý nhưng không phản ánh chính xác, đầy đủ nội dung thực sự bên trong, việc chỉ đọc tiêu đề có thể dẫn đến hiểu sai, hiểu thiếu.",
     "explanation": "Việc đọc kĩ nội dung bài viết quan trọng vì tiêu đề đôi khi được viết theo hướng giật gân, gây chú ý (câu view) nhưng không phản ánh đầy đủ, chính xác nội dung thực sự bên trong bài viết, thậm chí có thể gây hiểu lầm hoàn toàn về bản chất vấn đề; nếu chỉ dựa vào tiêu đề để đánh giá, đưa ra kết luận hay chia sẻ thông tin, người đọc có nguy cơ hiểu sai, hiểu thiếu, hoặc vô tình lan truyền thông tin không chính xác."
@@ -894,9 +894,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Thông tin cá nhân bao gồm những loại thông tin nào?",
     "options": [
       "Họ tên, ngày sinh, địa chỉ, số điện thoại, hình ảnh của một cá nhân cụ thể",
+      "Chỉ bao gồm thông tin về các sự kiện lịch sử",
       "Chỉ bao gồm tên của các loài động vật",
-      "Chỉ bao gồm thông tin về thời tiết",
-      "Chỉ bao gồm thông tin về các sự kiện lịch sử"
+      "Chỉ bao gồm thông tin về thời tiết"
     ],
     "correctIndex": 0,
     "correctAnswer": "Họ tên, ngày sinh, địa chỉ, số điện thoại, hình ảnh của một cá nhân cụ thể",
@@ -915,9 +915,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Mật khẩu mạnh, an toàn nên có đặc điểm",
     "options": [
       "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
-      "chỉ gồm những con số đơn giản, dễ nhớ như ngày sinh",
       "giống hệt với tên đăng nhập để dễ nhớ",
-      "càng ngắn càng tốt để dễ gõ nhanh"
+      "càng ngắn càng tốt để dễ gõ nhanh",
+      "chỉ gồm những con số đơn giản, dễ nhớ như ngày sinh"
     ],
     "correctIndex": 0,
     "correctAnswer": "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
@@ -935,12 +935,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hành vi nào sau đây có thể gây nguy cơ mất an toàn thông tin cá nhân?",
     "options": [
-      "Chia sẻ mật khẩu tài khoản cho người lạ trên mạng",
-      "Sử dụng mật khẩu mạnh, thay đổi định kì",
+      "Kiểm tra kĩ trước khi nhấp vào các đường liên kết lạ",
       "Không chia sẻ thông tin cá nhân nhạy cảm với người lạ",
-      "Kiểm tra kĩ trước khi nhấp vào các đường liên kết lạ"
+      "Chia sẻ mật khẩu tài khoản cho người lạ trên mạng",
+      "Sử dụng mật khẩu mạnh, thay đổi định kì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chia sẻ mật khẩu tài khoản cho người lạ trên mạng",
     "hint": "Chia sẻ mật khẩu tài khoản cho người lạ trên mạng có thể gây nguy cơ mất an toàn thông tin cá nhân.",
     "explanation": "Chia sẻ mật khẩu tài khoản cho người lạ trên mạng là hành vi nguy hiểm, có thể khiến kẻ xấu chiếm đoạt tài khoản, đánh cắp thông tin cá nhân hoặc thực hiện các hành vi lừa đảo dưới danh nghĩa của người dùng."
@@ -998,12 +998,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao học sinh cần thận trọng khi được yêu cầu cung cấp thông tin cá nhân (như địa chỉ nhà, số điện thoại) khi đăng kí sử dụng một ứng dụng hoặc trang web mới?",
     "options": [
-      "Vì không phải mọi ứng dụng, trang web đều bảo mật thông tin người dùng một cách an toàn, việc cung cấp thông tin cá nhân không cần thiết có thể tạo cơ hội cho kẻ xấu lợi dụng, sử dụng sai mục đích (như lừa đảo, quấy rối) nếu thông tin bị rò rỉ hoặc bị lạm dụng",
       "Vì mọi ứng dụng, trang web đều hoàn toàn bảo mật thông tin người dùng một cách tuyệt đối an toàn",
-      "Vì việc cung cấp thông tin cá nhân hoàn toàn không tiềm ẩn bất kì rủi ro nào",
-      "Vì thông tin cá nhân của học sinh hoàn toàn không có bất kì giá trị nào đối với kẻ xấu"
+      "Vì không phải mọi ứng dụng, trang web đều bảo mật thông tin người dùng một cách an toàn, việc cung cấp thông tin cá nhân không cần thiết có thể tạo cơ hội cho kẻ xấu lợi dụng, sử dụng sai mục đích (như lừa đảo, quấy rối) nếu thông tin bị rò rỉ hoặc bị lạm dụng",
+      "Vì thông tin cá nhân của học sinh hoàn toàn không có bất kì giá trị nào đối với kẻ xấu",
+      "Vì việc cung cấp thông tin cá nhân hoàn toàn không tiềm ẩn bất kì rủi ro nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì không phải mọi ứng dụng, trang web đều bảo mật thông tin người dùng một cách an toàn, việc cung cấp thông tin cá nhân không cần thiết có thể tạo cơ hội cho kẻ xấu lợi dụng, sử dụng sai mục đích (như lừa đảo, quấy rối) nếu thông tin bị rò rỉ hoặc bị lạm dụng",
     "hint": "Không phải mọi ứng dụng, trang web đều bảo mật thông tin người dùng an toàn, cung cấp thông tin cá nhân không cần thiết có thể tạo cơ hội cho kẻ xấu lợi dụng nếu thông tin bị rò rỉ hoặc lạm dụng.",
     "explanation": "Học sinh cần thận trọng khi cung cấp thông tin cá nhân vì không phải mọi ứng dụng, trang web trên Internet đều có hệ thống bảo mật đủ tốt để bảo vệ thông tin người dùng khỏi nguy cơ bị rò rỉ, đánh cắp; nếu thông tin cá nhân nhạy cảm (địa chỉ nhà, số điện thoại) bị lộ ra ngoài, kẻ xấu có thể lợi dụng để thực hiện các hành vi nguy hiểm như lừa đảo qua điện thoại, quấy rối, thậm chí đe doạ đến sự an toàn của bản thân và gia đình; do đó, học sinh nên cân nhắc kĩ, chỉ cung cấp những thông tin thực sự cần thiết và tìm hiểu về chính sách bảo mật của ứng dụng, trang web trước khi cung cấp thông tin cá nhân."
@@ -1020,9 +1020,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao việc xây dựng thói quen bảo vệ thông tin cá nhân từ khi còn là học sinh lại có ý nghĩa quan trọng, mang tính nền tảng cho toàn bộ cuộc sống số của một người trong tương lai.",
     "options": [
       "Những thói quen an toàn số được hình thành từ sớm (như đặt mật khẩu mạnh, thận trọng khi chia sẻ thông tin, cảnh giác trước các đường liên kết lạ) có xu hướng trở thành phản xạ tự nhiên, bền vững theo thời gian, giúp một người duy trì được mức độ an toàn thông tin cao trong suốt cuộc đời, khi họ ngày càng sử dụng nhiều dịch vụ số quan trọng hơn (tài khoản ngân hàng, hồ sơ công việc) với hậu quả tiềm tàng nghiêm trọng hơn nếu bị xâm phạm",
+      "Mức độ nghiêm trọng của việc bị xâm phạm thông tin cá nhân hoàn toàn không thay đổi theo từng giai đoạn cuộc đời",
       "Việc xây dựng thói quen bảo vệ thông tin cá nhân từ khi còn là học sinh hoàn toàn không có bất kì ý nghĩa nào cho tương lai",
-      "Thói quen an toàn số hoàn toàn không có khả năng duy trì bền vững theo thời gian",
-      "Mức độ nghiêm trọng của việc bị xâm phạm thông tin cá nhân hoàn toàn không thay đổi theo từng giai đoạn cuộc đời"
+      "Thói quen an toàn số hoàn toàn không có khả năng duy trì bền vững theo thời gian"
     ],
     "correctIndex": 0,
     "correctAnswer": "Những thói quen an toàn số được hình thành từ sớm (như đặt mật khẩu mạnh, thận trọng khi chia sẻ thông tin, cảnh giác trước các đường liên kết lạ) có xu hướng trở thành phản xạ tự nhiên, bền vững theo thời gian, giúp một người duy trì được mức độ an toàn thông tin cao trong suốt cuộc đời, khi họ ngày càng sử dụng nhiều dịch vụ số quan trọng hơn (tài khoản ngân hàng, hồ sơ công việc) với hậu quả tiềm tàng nghiêm trọng hơn nếu bị xâm phạm",
@@ -1040,12 +1040,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Xác thực hai yếu tố (2FA) là biện pháp bảo mật",
     "options": [
-      "yêu cầu thêm một bước xác minh danh tính bổ sung ngoài mật khẩu (như mã OTP gửi về điện thoại)",
+      "chỉ áp dụng được cho tài khoản email, không áp dụng cho tài khoản khác",
       "hoàn toàn thay thế mật khẩu, không cần mật khẩu nữa",
-      "làm giảm đáng kể mức độ an toàn của tài khoản",
-      "chỉ áp dụng được cho tài khoản email, không áp dụng cho tài khoản khác"
+      "yêu cầu thêm một bước xác minh danh tính bổ sung ngoài mật khẩu (như mã OTP gửi về điện thoại)",
+      "làm giảm đáng kể mức độ an toàn của tài khoản"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "yêu cầu thêm một bước xác minh danh tính bổ sung ngoài mật khẩu (như mã OTP gửi về điện thoại)",
     "hint": "Xác thực hai yếu tố yêu cầu thêm một bước xác minh danh tính bổ sung ngoài mật khẩu.",
     "explanation": "Xác thực hai yếu tố (2FA) là biện pháp bảo mật yêu cầu thêm một bước xác minh danh tính bổ sung ngoài mật khẩu, ví dụ như mã OTP gửi về điện thoại, giúp tăng cường đáng kể mức độ an toàn cho tài khoản."
@@ -1061,12 +1061,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc nhấp vào các đường liên kết lạ, không rõ nguồn gốc trong email hoặc tin nhắn có thể dẫn đến nguy cơ",
     "options": [
+      "hoàn toàn không có bất kì rủi ro nào",
       "bị lừa đảo, đánh cắp thông tin cá nhân hoặc lây nhiễm mã độc vào thiết bị",
       "luôn luôn mang lại lợi ích, phần thưởng có giá trị",
-      "hoàn toàn không có bất kì rủi ro nào",
       "giúp tăng cường bảo mật cho tài khoản cá nhân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "bị lừa đảo, đánh cắp thông tin cá nhân hoặc lây nhiễm mã độc vào thiết bị",
     "hint": "Việc này có thể dẫn đến nguy cơ bị lừa đảo, đánh cắp thông tin cá nhân hoặc lây nhiễm mã độc.",
     "explanation": "Việc nhấp vào các đường liên kết lạ, không rõ nguồn gốc có thể dẫn đến nguy cơ bị lừa đảo (phishing) nhằm đánh cắp thông tin cá nhân, mật khẩu, hoặc khiến thiết bị bị lây nhiễm mã độc, virus gây hại."
@@ -1082,12 +1082,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao xác thực hai yếu tố (2FA) lại giúp tăng cường đáng kể mức độ an toàn cho tài khoản, ngay cả khi mật khẩu đã bị lộ?",
     "options": [
-      "Vì kẻ xấu dù đã có được mật khẩu vẫn cần thêm yếu tố xác minh thứ hai (như mã OTP chỉ gửi đến điện thoại của chủ tài khoản) để có thể đăng nhập thành công, điều này rất khó để kẻ xấu có được nếu không chiếm được cả thiết bị của nạn nhân",
       "Vì xác thực hai yếu tố hoàn toàn không có bất kì tác dụng bảo mật nào",
-      "Vì mật khẩu bị lộ hoàn toàn không gây ra bất kì rủi ro nào nếu không có xác thực hai yếu tố",
-      "Vì kẻ xấu luôn luôn có thể vượt qua xác thực hai yếu tố một cách dễ dàng"
+      "Vì kẻ xấu luôn luôn có thể vượt qua xác thực hai yếu tố một cách dễ dàng",
+      "Vì kẻ xấu dù đã có được mật khẩu vẫn cần thêm yếu tố xác minh thứ hai (như mã OTP chỉ gửi đến điện thoại của chủ tài khoản) để có thể đăng nhập thành công, điều này rất khó để kẻ xấu có được nếu không chiếm được cả thiết bị của nạn nhân",
+      "Vì mật khẩu bị lộ hoàn toàn không gây ra bất kì rủi ro nào nếu không có xác thực hai yếu tố"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì kẻ xấu dù đã có được mật khẩu vẫn cần thêm yếu tố xác minh thứ hai (như mã OTP chỉ gửi đến điện thoại của chủ tài khoản) để có thể đăng nhập thành công, điều này rất khó để kẻ xấu có được nếu không chiếm được cả thiết bị của nạn nhân",
     "hint": "Kẻ xấu dù có mật khẩu vẫn cần thêm yếu tố xác minh thứ hai (như mã OTP chỉ gửi đến điện thoại chủ tài khoản), rất khó có được nếu không chiếm được cả thiết bị của nạn nhân.",
     "explanation": "Xác thực hai yếu tố tăng cường đáng kể mức độ an toàn vì ngay cả khi kẻ xấu đã có được mật khẩu của tài khoản (do bị lộ, rò rỉ), họ vẫn cần phải vượt qua thêm một bước xác minh bổ sung, thường là mã OTP chỉ được gửi đến điện thoại di động hoặc email riêng của chủ tài khoản; để có được yếu tố xác minh thứ hai này, kẻ xấu sẽ cần phải chiếm đoạt được cả thiết bị vật lí của nạn nhân, đây là một rào cản bổ sung đáng kể, khiến việc đăng nhập trái phép trở nên khó khăn hơn nhiều so với chỉ cần biết mật khẩu."
@@ -1103,12 +1103,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bản quyền phần mềm là gì?",
     "options": [
-      "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
       "Quyền tự do sao chép, phân phối phần mềm cho bất kì ai không cần xin phép",
+      "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
       "Một loại virus máy tính",
       "Tên gọi khác của trình duyệt web"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
     "hint": "Bản quyền phần mềm là quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm.",
     "explanation": "Bản quyền phần mềm là quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với sản phẩm phần mềm mà họ đã tạo ra, được pháp luật bảo hộ, người khác muốn sử dụng, sao chép, phân phối cần được sự cho phép hoặc mua bản quyền hợp pháp."
@@ -1124,12 +1124,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hành vi nào sau đây là vi phạm bản quyền phần mềm?",
     "options": [
-      "Sao chép, sử dụng phần mềm có bản quyền mà không trả phí, không được phép của tác giả",
-      "Mua phần mềm có bản quyền hợp pháp để sử dụng",
       "Sử dụng phần mềm miễn phí, mã nguồn mở theo đúng giấy phép quy định",
-      "Tự viết phần mềm mới của riêng mình"
+      "Sao chép, sử dụng phần mềm có bản quyền mà không trả phí, không được phép của tác giả",
+      "Tự viết phần mềm mới của riêng mình",
+      "Mua phần mềm có bản quyền hợp pháp để sử dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Sao chép, sử dụng phần mềm có bản quyền mà không trả phí, không được phép của tác giả",
     "hint": "Sao chép, sử dụng phần mềm có bản quyền mà không trả phí, không được phép là hành vi vi phạm bản quyền.",
     "explanation": "Sao chép, sử dụng phần mềm có bản quyền mà không trả phí, không được sự cho phép hợp pháp của tác giả hoặc chủ sở hữu là hành vi vi phạm bản quyền, có thể bị xử lí theo quy định của pháp luật."
@@ -1145,12 +1145,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Phần mềm mã nguồn mở (open source) là",
     "options": [
-      "phần mềm cho phép người dùng xem, chỉnh sửa mã nguồn theo giấy phép quy định",
       "phần mềm bắt buộc phải trả phí rất cao mới được sử dụng",
       "một loại virus máy tính nguy hiểm",
-      "phần mềm hoàn toàn không có bất kì giấy phép sử dụng nào"
+      "phần mềm hoàn toàn không có bất kì giấy phép sử dụng nào",
+      "phần mềm cho phép người dùng xem, chỉnh sửa mã nguồn theo giấy phép quy định"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phần mềm cho phép người dùng xem, chỉnh sửa mã nguồn theo giấy phép quy định",
     "hint": "Phần mềm mã nguồn mở cho phép người dùng xem, chỉnh sửa mã nguồn theo giấy phép quy định.",
     "explanation": "Phần mềm mã nguồn mở (open source) là loại phần mềm cho phép người dùng xem, tải về, chỉnh sửa mã nguồn của phần mềm theo các điều khoản của giấy phép mã nguồn mở cụ thể, khác với phần mềm thương mại đóng mã nguồn."
@@ -1166,12 +1166,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng hình ảnh, video của người khác trên mạng cho mục đích thương mại mà không xin phép có thể vi phạm",
     "options": [
-      "quyền tác giả, bản quyền của người tạo ra nội dung đó",
-      "không vi phạm bất kì quy định pháp luật nào",
       "chỉ vi phạm khi hình ảnh, video đó có chất lượng thấp",
-      "chỉ vi phạm khi người tạo ra nội dung đã qua đời"
+      "chỉ vi phạm khi người tạo ra nội dung đã qua đời",
+      "không vi phạm bất kì quy định pháp luật nào",
+      "quyền tác giả, bản quyền của người tạo ra nội dung đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "quyền tác giả, bản quyền của người tạo ra nội dung đó",
     "hint": "Việc này có thể vi phạm quyền tác giả, bản quyền của người tạo ra nội dung đó.",
     "explanation": "Việc sử dụng hình ảnh, video của người khác trên mạng cho mục đích thương mại mà không xin phép có thể vi phạm quyền tác giả, bản quyền của người tạo ra nội dung đó, đây là hành vi bị pháp luật về sở hữu trí tuệ nghiêm cấm."
@@ -1208,12 +1208,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng phần mềm mã nguồn mở lại được nhiều tổ chức giáo dục, cơ quan nhà nước ưu tiên lựa chọn trong một số trường hợp?",
     "options": [
-      "Vì phần mềm mã nguồn mở thường miễn phí hoặc chi phí thấp hơn nhiều so với phần mềm thương mại đóng mã nguồn, đồng thời cho phép tuỳ chỉnh linh hoạt theo nhu cầu cụ thể, giúp tiết kiệm chi phí đáng kể cho các tổ chức có ngân sách hạn chế như trường học",
       "Vì phần mềm mã nguồn mở luôn luôn có chất lượng kém hơn nhiều so với phần mềm thương mại",
-      "Vì phần mềm mã nguồn mở hoàn toàn không được phép sử dụng bởi bất kì tổ chức nào",
-      "Vì các tổ chức giáo dục, cơ quan nhà nước hoàn toàn không quan tâm đến vấn đề chi phí phần mềm"
+      "Vì các tổ chức giáo dục, cơ quan nhà nước hoàn toàn không quan tâm đến vấn đề chi phí phần mềm",
+      "Vì phần mềm mã nguồn mở thường miễn phí hoặc chi phí thấp hơn nhiều so với phần mềm thương mại đóng mã nguồn, đồng thời cho phép tuỳ chỉnh linh hoạt theo nhu cầu cụ thể, giúp tiết kiệm chi phí đáng kể cho các tổ chức có ngân sách hạn chế như trường học",
+      "Vì phần mềm mã nguồn mở hoàn toàn không được phép sử dụng bởi bất kì tổ chức nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì phần mềm mã nguồn mở thường miễn phí hoặc chi phí thấp hơn nhiều so với phần mềm thương mại đóng mã nguồn, đồng thời cho phép tuỳ chỉnh linh hoạt theo nhu cầu cụ thể, giúp tiết kiệm chi phí đáng kể cho các tổ chức có ngân sách hạn chế như trường học",
     "hint": "Phần mềm mã nguồn mở thường miễn phí hoặc chi phí thấp hơn nhiều so với phần mềm thương mại, đồng thời cho phép tuỳ chỉnh linh hoạt, giúp tiết kiệm chi phí đáng kể cho các tổ chức có ngân sách hạn chế.",
     "explanation": "Phần mềm mã nguồn mở được nhiều tổ chức giáo dục, cơ quan nhà nước ưu tiên lựa chọn vì loại phần mềm này thường được cung cấp miễn phí hoặc với chi phí thấp hơn đáng kể so với các phần mềm thương mại đóng mã nguồn tương đương, giúp các tổ chức có ngân sách hạn chế như trường học có thể tiết kiệm được một khoản chi phí đáng kể cho việc trang bị phần mềm; bên cạnh đó, tính chất mở của mã nguồn còn cho phép các tổ chức có thể tuỳ chỉnh, điều chỉnh phần mềm linh hoạt hơn để phù hợp với nhu cầu sử dụng đặc thù của riêng mình, đây là những lợi ích quan trọng khiến phần mềm mã nguồn mở trở thành lựa chọn phù hợp trong nhiều trường hợp."
@@ -1250,12 +1250,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Giấy phép Creative Commons là",
     "options": [
+      "một loại phần mềm diệt virus",
       "một loại giấy phép cho phép tác giả quy định rõ điều kiện người khác được phép sử dụng lại tác phẩm của mình",
-      "một loại virus máy tính nguy hiểm",
       "tên gọi khác của trình duyệt web phổ biến",
-      "một loại phần mềm diệt virus"
+      "một loại virus máy tính nguy hiểm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "một loại giấy phép cho phép tác giả quy định rõ điều kiện người khác được phép sử dụng lại tác phẩm của mình",
     "hint": "Giấy phép Creative Commons cho phép tác giả quy định rõ điều kiện người khác được phép sử dụng lại tác phẩm của mình.",
     "explanation": "Giấy phép Creative Commons là một loại giấy phép cho phép tác giả quy định rõ ràng các điều kiện (như có cần ghi công, có được phép sử dụng cho mục đích thương mại hay không) mà người khác được phép sử dụng lại tác phẩm của mình một cách hợp pháp."
@@ -1315,8 +1315,8 @@ export const QUESTION_BANK_IT8 = [
     "options": [
       "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
       "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
-      "Tên gọi khác của một loại phần mềm diệt virus",
-      "Một loại thiết bị phần cứng dùng để kết nối mạng"
+      "Một loại thiết bị phần cứng dùng để kết nối mạng",
+      "Tên gọi khác của một loại phần mềm diệt virus"
     ],
     "correctIndex": 0,
     "correctAnswer": "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
@@ -1335,9 +1335,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Để nhận diện tin giả, người đọc nên",
     "options": [
       "kiểm tra nguồn gốc, đối chiếu với nhiều nguồn tin cậy khác trước khi tin tưởng",
-      "tin tưởng ngay lập tức vào mọi thông tin đọc được trên mạng xã hội",
+      "chỉ cần xem tiêu đề bài viết mà không cần đọc nội dung",
       "chia sẻ ngay thông tin cho nhiều người khác mà không cần kiểm chứng",
-      "chỉ cần xem tiêu đề bài viết mà không cần đọc nội dung"
+      "tin tưởng ngay lập tức vào mọi thông tin đọc được trên mạng xã hội"
     ],
     "correctIndex": 0,
     "correctAnswer": "kiểm tra nguồn gốc, đối chiếu với nhiều nguồn tin cậy khác trước khi tin tưởng",
@@ -1356,9 +1356,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Ứng xử có văn hoá trên mạng xã hội bao gồm",
     "options": [
       "tôn trọng ý kiến người khác, không sử dụng ngôn từ xúc phạm, không lan truyền tin giả",
-      "sử dụng ngôn từ thô tục, xúc phạm người khác một cách tự do",
+      "công kích, bắt nạt người khác trên không gian mạng",
       "chia sẻ mọi thông tin mà không cần quan tâm đến tính chính xác hay hậu quả",
-      "công kích, bắt nạt người khác trên không gian mạng"
+      "sử dụng ngôn từ thô tục, xúc phạm người khác một cách tự do"
     ],
     "correctIndex": 0,
     "correctAnswer": "tôn trọng ý kiến người khác, không sử dụng ngôn từ xúc phạm, không lan truyền tin giả",
@@ -1376,12 +1376,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bắt nạt trực tuyến (cyberbullying) là hành vi",
     "options": [
-      "sử dụng công nghệ số để quấy rối, đe doạ, xúc phạm người khác một cách có chủ đích, lặp đi lặp lại",
-      "giúp đỡ, động viên bạn bè trên mạng xã hội",
+      "báo cáo, ngăn chặn các nội dung xấu độc trên mạng",
       "chia sẻ những nội dung tích cực, hữu ích cho cộng đồng mạng",
-      "báo cáo, ngăn chặn các nội dung xấu độc trên mạng"
+      "sử dụng công nghệ số để quấy rối, đe doạ, xúc phạm người khác một cách có chủ đích, lặp đi lặp lại",
+      "giúp đỡ, động viên bạn bè trên mạng xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "sử dụng công nghệ số để quấy rối, đe doạ, xúc phạm người khác một cách có chủ đích, lặp đi lặp lại",
     "hint": "Bắt nạt trực tuyến là hành vi sử dụng công nghệ số để quấy rối, đe doạ, xúc phạm người khác một cách có chủ đích, lặp đi lặp lại.",
     "explanation": "Bắt nạt trực tuyến (cyberbullying) là hành vi sử dụng công nghệ số (mạng xã hội, tin nhắn) để quấy rối, đe doạ, xúc phạm người khác một cách có chủ đích và thường lặp đi lặp lại, gây tổn thương tâm lí nghiêm trọng cho nạn nhân."
@@ -1397,12 +1397,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao tin giả trên mạng xã hội thường có khả năng lan truyền nhanh hơn nhiều so với thông tin chính xác, đã được kiểm chứng?",
     "options": [
-      "Vì tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh (như sợ hãi, tức giận) của người đọc, khiến họ có xu hướng chia sẻ ngay lập tức mà không kiểm chứng, trong khi thông tin chính xác thường được trình bày một cách khách quan, điềm tĩnh hơn nên ít gây được sự chú ý, chia sẻ tức thời",
-      "Vì tin giả luôn luôn có nội dung chính xác hơn nhiều so với thông tin đã được kiểm chứng",
+      "Vì người đọc luôn luôn có khả năng nhận diện, phân biệt chính xác tin giả ngay từ lần đọc đầu tiên",
       "Vì tin giả hoàn toàn không có bất kì khả năng lan truyền nào trên mạng xã hội",
-      "Vì người đọc luôn luôn có khả năng nhận diện, phân biệt chính xác tin giả ngay từ lần đọc đầu tiên"
+      "Vì tin giả luôn luôn có nội dung chính xác hơn nhiều so với thông tin đã được kiểm chứng",
+      "Vì tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh (như sợ hãi, tức giận) của người đọc, khiến họ có xu hướng chia sẻ ngay lập tức mà không kiểm chứng, trong khi thông tin chính xác thường được trình bày một cách khách quan, điềm tĩnh hơn nên ít gây được sự chú ý, chia sẻ tức thời"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh (như sợ hãi, tức giận) của người đọc, khiến họ có xu hướng chia sẻ ngay lập tức mà không kiểm chứng, trong khi thông tin chính xác thường được trình bày một cách khách quan, điềm tĩnh hơn nên ít gây được sự chú ý, chia sẻ tức thời",
     "hint": "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng, trong khi thông tin chính xác thường khách quan, điềm tĩnh hơn.",
     "explanation": "Tin giả thường lan truyền nhanh hơn nhiều so với thông tin chính xác vì những người tạo ra tin giả thường cố ý thiết kế tiêu đề, nội dung mang tính giật gân, gây sốc, hoặc đánh mạnh vào cảm xúc tiêu cực của người đọc như sự sợ hãi, tức giận, phẫn nộ; những nội dung có tính chất kích động cảm xúc mạnh như vậy thường khiến người đọc có phản ứng chia sẻ ngay lập tức một cách bản năng, theo cảm tính mà không dừng lại để kiểm chứng tính xác thực của thông tin; trong khi đó, thông tin chính xác, đã qua kiểm chứng thường được trình bày theo cách khách quan, điềm tĩnh, cân nhắc kĩ lưỡng hơn, do đó ít gây được hiệu ứng cảm xúc mạnh mẽ, tức thời để thúc đẩy hành vi chia sẻ nhanh chóng như tin giả."
@@ -1418,12 +1418,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc bình luận, chia sẻ nội dung một cách thiếu suy nghĩ, không kiểm chứng trên mạng xã hội lại có thể gây ra hậu quả nghiêm trọng, vượt ra ngoài dự tính ban đầu của người đăng?",
     "options": [
-      "Vì mạng xã hội có tốc độ lan truyền thông tin cực kì nhanh và phạm vi tiếp cận rộng lớn, một bình luận hay nội dung chia sẻ thiếu suy nghĩ có thể nhanh chóng được lan truyền đến rất nhiều người, gây ra hiểu lầm, tổn thương tâm lí nghiêm trọng cho người bị nhắc đến, thậm chí có thể dẫn đến hậu quả pháp lí nếu vi phạm quy định về an ninh mạng",
-      "Vì mọi bình luận, chia sẻ trên mạng xã hội hoàn toàn không thể lan truyền ra ngoài phạm vi ban đầu",
       "Vì việc bình luận, chia sẻ nội dung trên mạng xã hội hoàn toàn không gây ra bất kì hậu quả nào",
-      "Vì mạng xã hội hoàn toàn không có khả năng kết nối, lan truyền thông tin đến nhiều người"
+      "Vì mọi bình luận, chia sẻ trên mạng xã hội hoàn toàn không thể lan truyền ra ngoài phạm vi ban đầu",
+      "Vì mạng xã hội hoàn toàn không có khả năng kết nối, lan truyền thông tin đến nhiều người",
+      "Vì mạng xã hội có tốc độ lan truyền thông tin cực kì nhanh và phạm vi tiếp cận rộng lớn, một bình luận hay nội dung chia sẻ thiếu suy nghĩ có thể nhanh chóng được lan truyền đến rất nhiều người, gây ra hiểu lầm, tổn thương tâm lí nghiêm trọng cho người bị nhắc đến, thậm chí có thể dẫn đến hậu quả pháp lí nếu vi phạm quy định về an ninh mạng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mạng xã hội có tốc độ lan truyền thông tin cực kì nhanh và phạm vi tiếp cận rộng lớn, một bình luận hay nội dung chia sẻ thiếu suy nghĩ có thể nhanh chóng được lan truyền đến rất nhiều người, gây ra hiểu lầm, tổn thương tâm lí nghiêm trọng cho người bị nhắc đến, thậm chí có thể dẫn đến hậu quả pháp lí nếu vi phạm quy định về an ninh mạng",
     "hint": "Mạng xã hội có tốc độ lan truyền cực nhanh và phạm vi tiếp cận rộng, một bình luận thiếu suy nghĩ có thể lan truyền đến rất nhiều người, gây hiểu lầm, tổn thương tâm lí, thậm chí hậu quả pháp lí.",
     "explanation": "Việc bình luận, chia sẻ nội dung thiếu suy nghĩ trên mạng xã hội có thể gây hậu quả nghiêm trọng vì đặc tính của mạng xã hội là có tốc độ lan truyền thông tin cực kì nhanh chóng cùng phạm vi tiếp cận rất rộng lớn, khiến một bình luận hay nội dung chia sẻ tưởng chừng nhỏ nhặt, thiếu cân nhắc ban đầu có thể nhanh chóng được lan truyền đến một số lượng lớn người xem trong thời gian ngắn, vượt xa dự tính ban đầu của người đăng; điều này có thể gây ra những hiểu lầm không đáng có, tổn thương tâm lí nghiêm trọng cho những người bị nhắc đến trong nội dung, thậm chí trong một số trường hợp nghiêm trọng còn có thể dẫn đến hậu quả pháp lí nếu nội dung đó vi phạm các quy định của Luật An ninh mạng hoặc các quy định pháp luật liên quan khác."
@@ -1439,12 +1439,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc trang bị cho học sinh khả năng tư duy phản biện khi tiếp nhận thông tin trên mạng lại quan trọng hơn nhiều so với việc chỉ đơn thuần cấm đoán học sinh sử dụng mạng xã hội.",
     "options": [
+      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại",
       "Trong bối cảnh mạng xã hội và Internet đã trở thành một phần không thể tách rời của đời sống hiện đại, việc cấm đoán hoàn toàn là không thực tế và không bền vững; thay vào đó, trang bị khả năng tư duy phản biện, kĩ năng đánh giá thông tin giúp học sinh có thể tự bảo vệ mình một cách chủ động, lâu dài trước những nguy cơ (tin giả, bắt nạt trực tuyến) trong suốt quá trình sử dụng mạng xã hội, kể cả khi không còn sự giám sát trực tiếp của người lớn",
       "Việc cấm đoán hoàn toàn học sinh sử dụng mạng xã hội luôn luôn là giải pháp hiệu quả, bền vững nhất",
-      "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng",
-      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại"
+      "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trong bối cảnh mạng xã hội và Internet đã trở thành một phần không thể tách rời của đời sống hiện đại, việc cấm đoán hoàn toàn là không thực tế và không bền vững; thay vào đó, trang bị khả năng tư duy phản biện, kĩ năng đánh giá thông tin giúp học sinh có thể tự bảo vệ mình một cách chủ động, lâu dài trước những nguy cơ (tin giả, bắt nạt trực tuyến) trong suốt quá trình sử dụng mạng xã hội, kể cả khi không còn sự giám sát trực tiếp của người lớn",
     "hint": "Trong bối cảnh mạng xã hội đã là một phần đời sống hiện đại, cấm đoán hoàn toàn là không thực tế; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp.",
     "explanation": "Việc trang bị khả năng tư duy phản biện quan trọng hơn việc cấm đoán vì trong bối cảnh hiện nay, mạng xã hội và Internet đã trở thành một phần không thể tách rời của đời sống học tập, giao tiếp, giải trí của giới trẻ, việc cấm đoán hoàn toàn không những khó khả thi trong thực tế (học sinh vẫn có nhiều cách để tiếp cận) mà còn không mang tính bền vững lâu dài, vì học sinh rồi sẽ trưởng thành và phải tự mình đối mặt với môi trường mạng mà không còn sự giám sát, cấm đoán từ người lớn; ngược lại, việc trang bị cho học sinh khả năng tư duy phản biện, kĩ năng nhận diện tin giả, đánh giá độ tin cậy của thông tin, cũng như ý thức ứng xử có văn hoá trên mạng, giúp các em hình thành được một năng lực tự bảo vệ mang tính chủ động, nội tại, có thể áp dụng một cách bền vững trong suốt cuộc đời khi tiếp tục sử dụng mạng xã hội, thay vì chỉ phụ thuộc vào sự cấm đoán, giám sát từ bên ngoài vốn không thể duy trì mãi mãi."
@@ -1460,12 +1460,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Để báo cáo một nội dung xấu, độc hại trên mạng xã hội, người dùng nên",
     "options": [
-      "sử dụng chức năng báo cáo (report) có sẵn trên nền tảng mạng xã hội đó",
-      "tự mình bình luận công kích lại người đăng nội dung xấu",
       "chia sẻ nội dung xấu đó cho nhiều người khác để cảnh báo",
-      "hoàn toàn phớt lờ, không có bất kì hành động nào"
+      "hoàn toàn phớt lờ, không có bất kì hành động nào",
+      "sử dụng chức năng báo cáo (report) có sẵn trên nền tảng mạng xã hội đó",
+      "tự mình bình luận công kích lại người đăng nội dung xấu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "sử dụng chức năng báo cáo (report) có sẵn trên nền tảng mạng xã hội đó",
     "hint": "Nên sử dụng chức năng báo cáo (report) có sẵn trên nền tảng mạng xã hội đó.",
     "explanation": "Để báo cáo một nội dung xấu, độc hại trên mạng xã hội, người dùng nên sử dụng chức năng báo cáo (report) có sẵn trên nền tảng đó, giúp đội ngũ quản trị nền tảng xem xét, xử lí nội dung vi phạm một cách phù hợp."
@@ -1482,9 +1482,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Việc lan truyền tin giả trên mạng xã hội có thể gây ra hậu quả",
     "options": [
       "gây hoang mang, hiểu lầm trong cộng đồng, ảnh hưởng tiêu cực đến uy tín, danh dự của cá nhân, tổ chức liên quan",
+      "chỉ ảnh hưởng đến người tạo ra tin giả, không ảnh hưởng đến ai khác",
       "luôn luôn mang lại lợi ích tích cực cho toàn xã hội",
-      "hoàn toàn không gây ra bất kì hậu quả nào",
-      "chỉ ảnh hưởng đến người tạo ra tin giả, không ảnh hưởng đến ai khác"
+      "hoàn toàn không gây ra bất kì hậu quả nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "gây hoang mang, hiểu lầm trong cộng đồng, ảnh hưởng tiêu cực đến uy tín, danh dự của cá nhân, tổ chức liên quan",
@@ -1502,12 +1502,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc dừng lại suy nghĩ vài giây trước khi bấm nút chia sẻ một nội dung trên mạng xã hội lại được coi là một thói quen ứng xử có văn hoá quan trọng?",
     "options": [
-      "Vì khoảng thời gian ngắn ngủi để suy nghĩ, cân nhắc giúp người dùng có cơ hội đánh giá lại tính chính xác, phù hợp của nội dung trước khi chia sẻ, từ đó giảm đáng kể nguy cơ vô tình lan truyền thông tin sai lệch hoặc gây tổn thương cho người khác",
-      "Vì việc suy nghĩ trước khi chia sẻ hoàn toàn không mang lại bất kì lợi ích nào",
       "Vì mọi nội dung trên mạng xã hội đều hoàn toàn chính xác, không cần bất kì sự cân nhắc nào trước khi chia sẻ",
-      "Vì việc chia sẻ nội dung ngay lập tức, không cần suy nghĩ luôn luôn là cách ứng xử tốt nhất"
+      "Vì việc chia sẻ nội dung ngay lập tức, không cần suy nghĩ luôn luôn là cách ứng xử tốt nhất",
+      "Vì khoảng thời gian ngắn ngủi để suy nghĩ, cân nhắc giúp người dùng có cơ hội đánh giá lại tính chính xác, phù hợp của nội dung trước khi chia sẻ, từ đó giảm đáng kể nguy cơ vô tình lan truyền thông tin sai lệch hoặc gây tổn thương cho người khác",
+      "Vì việc suy nghĩ trước khi chia sẻ hoàn toàn không mang lại bất kì lợi ích nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì khoảng thời gian ngắn ngủi để suy nghĩ, cân nhắc giúp người dùng có cơ hội đánh giá lại tính chính xác, phù hợp của nội dung trước khi chia sẻ, từ đó giảm đáng kể nguy cơ vô tình lan truyền thông tin sai lệch hoặc gây tổn thương cho người khác",
     "hint": "Khoảng thời gian ngắn để suy nghĩ, cân nhắc giúp người dùng có cơ hội đánh giá lại tính chính xác, phù hợp của nội dung trước khi chia sẻ, giảm nguy cơ vô tình lan truyền thông tin sai lệch.",
     "explanation": "Việc dừng lại suy nghĩ trước khi chia sẻ được coi là thói quen quan trọng vì khoảng thời gian ngắn ngủi đó tạo cơ hội để người dùng đánh giá lại một cách tỉnh táo, khách quan hơn về tính chính xác của thông tin, cũng như tác động, hậu quả có thể xảy ra khi nội dung đó được lan truyền rộng rãi, thay vì hành động theo phản xạ cảm tính tức thời; thói quen này giúp giảm đáng kể nguy cơ vô tình góp phần lan truyền tin giả hoặc gây tổn thương không đáng có cho người khác."
@@ -1523,12 +1523,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Phần mềm mô phỏng là gì?",
     "options": [
+      "Phần mềm chỉ dùng để soạn thảo văn bản",
       "Phần mềm tái hiện, mô phỏng lại một hiện tượng, quá trình trong thực tế trên máy tính",
       "Phần mềm chỉ dùng để nghe nhạc trực tuyến",
-      "Một loại virus máy tính gây hại cho hệ thống",
-      "Phần mềm chỉ dùng để soạn thảo văn bản"
+      "Một loại virus máy tính gây hại cho hệ thống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Phần mềm tái hiện, mô phỏng lại một hiện tượng, quá trình trong thực tế trên máy tính",
     "hint": "Phần mềm mô phỏng là phần mềm tái hiện, mô phỏng lại một hiện tượng, quá trình trong thực tế trên máy tính.",
     "explanation": "Phần mềm mô phỏng là phần mềm được thiết kế để tái hiện, mô phỏng lại một hiện tượng, quá trình trong thực tế (như thí nghiệm hoá học, hiện tượng vật lí) trên máy tính, giúp người học quan sát, tương tác mà không cần thiết bị thực tế."
@@ -1544,12 +1544,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Một lợi ích của phần mềm mô phỏng thí nghiệm hoá học là",
     "options": [
-      "giúp học sinh thực hành các thí nghiệm nguy hiểm một cách an toàn, không cần hoá chất thật",
-      "khiến học sinh không bao giờ cần thực hành thí nghiệm thực tế nữa",
+      "không mang lại bất kì lợi ích học tập nào",
       "chỉ có thể sử dụng để xem video giải trí",
-      "không mang lại bất kì lợi ích học tập nào"
+      "khiến học sinh không bao giờ cần thực hành thí nghiệm thực tế nữa",
+      "giúp học sinh thực hành các thí nghiệm nguy hiểm một cách an toàn, không cần hoá chất thật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp học sinh thực hành các thí nghiệm nguy hiểm một cách an toàn, không cần hoá chất thật",
     "hint": "Phần mềm mô phỏng thí nghiệm hoá học giúp học sinh thực hành các thí nghiệm nguy hiểm một cách an toàn, không cần hoá chất thật.",
     "explanation": "Một lợi ích quan trọng của phần mềm mô phỏng thí nghiệm hoá học là giúp học sinh có thể thực hành, quan sát các thí nghiệm có tính nguy hiểm (như phản ứng với hoá chất độc hại) một cách an toàn trên máy tính, mà không cần sử dụng hoá chất thật, tránh được rủi ro tai nạn."
@@ -1565,12 +1565,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Phần mềm học tập trực tuyến (như hệ thống bài giảng, bài tập online) mang lại lợi ích",
     "options": [
-      "giúp học sinh học tập linh hoạt về thời gian, địa điểm, tự ôn luyện theo tốc độ của bản thân",
-      "chỉ có thể sử dụng tại một địa điểm cố định duy nhất",
+      "chỉ phù hợp cho việc giải trí, không phục vụ học tập",
       "hoàn toàn không mang lại bất kì lợi ích học tập nào",
-      "chỉ phù hợp cho việc giải trí, không phục vụ học tập"
+      "giúp học sinh học tập linh hoạt về thời gian, địa điểm, tự ôn luyện theo tốc độ của bản thân",
+      "chỉ có thể sử dụng tại một địa điểm cố định duy nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp học sinh học tập linh hoạt về thời gian, địa điểm, tự ôn luyện theo tốc độ của bản thân",
     "hint": "Phần mềm học tập trực tuyến giúp học sinh học tập linh hoạt về thời gian, địa điểm, tự ôn luyện theo tốc độ của bản thân.",
     "explanation": "Phần mềm học tập trực tuyến mang lại lợi ích giúp học sinh có thể học tập một cách linh hoạt về thời gian, địa điểm, tự ôn luyện, ôn tập lại bài học theo tốc độ tiếp thu của riêng bản thân mình, không bị giới hạn bởi khung giờ học truyền thống."
@@ -1586,12 +1586,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Một ví dụ về phần mềm mô phỏng phổ biến trong giáo dục là",
     "options": [
-      "phần mềm mô phỏng thí nghiệm vật lí, hoá học ảo",
+      "phần mềm chỉ dùng để gửi email",
       "phần mềm chỉ dùng để chơi trò chơi giải trí đơn thuần",
       "phần mềm diệt virus máy tính",
-      "phần mềm chỉ dùng để gửi email"
+      "phần mềm mô phỏng thí nghiệm vật lí, hoá học ảo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phần mềm mô phỏng thí nghiệm vật lí, hoá học ảo",
     "hint": "Phần mềm mô phỏng thí nghiệm vật lí, hoá học ảo là một ví dụ phổ biến trong giáo dục.",
     "explanation": "Một ví dụ phổ biến về phần mềm mô phỏng trong giáo dục là các phần mềm mô phỏng thí nghiệm vật lí, hoá học ảo, cho phép học sinh quan sát, tương tác với các hiện tượng khoa học trên máy tính một cách trực quan, sinh động."
@@ -1691,12 +1691,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trò chơi giáo dục (educational game) có mục đích chính là",
     "options": [
-      "kết hợp yếu tố giải trí với nội dung học tập nhằm tăng hứng thú, hiệu quả tiếp thu kiến thức",
       "chỉ nhằm mục đích giải trí thuần tuý, không có bất kì giá trị giáo dục nào",
-      "khiến học sinh xao nhãng hoàn toàn khỏi việc học tập",
-      "hoàn toàn không liên quan đến bất kì môn học nào"
+      "hoàn toàn không liên quan đến bất kì môn học nào",
+      "kết hợp yếu tố giải trí với nội dung học tập nhằm tăng hứng thú, hiệu quả tiếp thu kiến thức",
+      "khiến học sinh xao nhãng hoàn toàn khỏi việc học tập"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kết hợp yếu tố giải trí với nội dung học tập nhằm tăng hứng thú, hiệu quả tiếp thu kiến thức",
     "hint": "Trò chơi giáo dục kết hợp yếu tố giải trí với nội dung học tập nhằm tăng hứng thú, hiệu quả tiếp thu kiến thức.",
     "explanation": "Trò chơi giáo dục (educational game) có mục đích chính là kết hợp yếu tố giải trí, tương tác hấp dẫn với nội dung kiến thức học tập cụ thể, nhằm tăng cường hứng thú và hiệu quả tiếp thu kiến thức của người học so với phương pháp học tập truyền thống đơn thuần."
@@ -1754,12 +1754,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc đặt tên tệp tin, thư mục một cách rõ ràng, có quy tắc thống nhất giúp",
     "options": [
-      "dễ dàng tìm kiếm, quản lí dữ liệu hơn khi số lượng tệp tin tăng lên",
-      "khiến máy tính chạy chậm hơn đáng kể",
       "không mang lại bất kì lợi ích nào cho việc quản lí dữ liệu",
-      "chỉ có tác dụng về mặt hình thức, không ảnh hưởng đến việc tìm kiếm"
+      "chỉ có tác dụng về mặt hình thức, không ảnh hưởng đến việc tìm kiếm",
+      "khiến máy tính chạy chậm hơn đáng kể",
+      "dễ dàng tìm kiếm, quản lí dữ liệu hơn khi số lượng tệp tin tăng lên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "dễ dàng tìm kiếm, quản lí dữ liệu hơn khi số lượng tệp tin tăng lên",
     "hint": "Đặt tên tệp tin, thư mục rõ ràng, có quy tắc thống nhất giúp dễ dàng tìm kiếm, quản lí dữ liệu hơn.",
     "explanation": "Việc đặt tên tệp tin, thư mục một cách rõ ràng, có quy tắc thống nhất (ví dụ theo môn học, theo ngày tháng) giúp người dùng dễ dàng tìm kiếm, quản lí dữ liệu hơn rất nhiều, đặc biệt khi số lượng tệp tin trên máy tính tăng lên theo thời gian."
@@ -1775,12 +1775,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Ổ đĩa lưu trữ ngoài (như USB, ổ cứng di động) có công dụng chính là",
     "options": [
-      "lưu trữ, sao lưu dữ liệu, có thể mang theo và kết nối với nhiều máy tính khác nhau",
-      "chỉ dùng để kết nối mạng không dây",
+      "chỉ dùng để phát ra âm thanh từ loa máy tính",
       "chỉ dùng để hiển thị hình ảnh trên màn hình máy tính",
-      "chỉ dùng để phát ra âm thanh từ loa máy tính"
+      "chỉ dùng để kết nối mạng không dây",
+      "lưu trữ, sao lưu dữ liệu, có thể mang theo và kết nối với nhiều máy tính khác nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lưu trữ, sao lưu dữ liệu, có thể mang theo và kết nối với nhiều máy tính khác nhau",
     "hint": "Ổ đĩa lưu trữ ngoài có công dụng chính là lưu trữ, sao lưu dữ liệu, có thể mang theo và kết nối với nhiều máy tính khác nhau.",
     "explanation": "Ổ đĩa lưu trữ ngoài (như USB, ổ cứng di động) có công dụng chính là lưu trữ, sao lưu dữ liệu quan trọng, đồng thời có tính di động cao, cho phép mang theo và kết nối để trao đổi dữ liệu với nhiều máy tính khác nhau."
@@ -1797,9 +1797,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Việc sao lưu (backup) dữ liệu định kì có ý nghĩa quan trọng vì",
     "options": [
       "giúp khôi phục lại dữ liệu nếu máy tính gặp sự cố, hỏng hóc hoặc bị mất dữ liệu",
+      "chỉ cần thực hiện một lần duy nhất trong suốt vòng đời sử dụng máy tính",
       "khiến dữ liệu gốc trên máy tính bị xoá hoàn toàn",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho người dùng",
-      "chỉ cần thực hiện một lần duy nhất trong suốt vòng đời sử dụng máy tính"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho người dùng"
     ],
     "correctIndex": 0,
     "correctAnswer": "giúp khôi phục lại dữ liệu nếu máy tính gặp sự cố, hỏng hóc hoặc bị mất dữ liệu",
@@ -1860,9 +1860,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao kĩ năng tổ chức, quản lí dữ liệu số một cách khoa học lại được coi là một kĩ năng nền tảng quan trọng, có ảnh hưởng đến hiệu quả làm việc của một người trong hầu hết mọi lĩnh vực nghề nghiệp ở thời đại số hiện nay.",
     "options": [
       "Trong thời đại số hiện nay, hầu hết mọi công việc, ngành nghề đều phải xử lí một lượng lớn dữ liệu số dưới nhiều hình thức khác nhau; khả năng tổ chức, quản lí dữ liệu một cách khoa học, có hệ thống giúp tiết kiệm đáng kể thời gian tìm kiếm, tránh thất lạc, mất mát dữ liệu quan trọng, từ đó nâng cao đáng kể hiệu quả, năng suất làm việc, đây là một kĩ năng nền tảng có giá trị ứng dụng rộng rãi, không giới hạn trong một lĩnh vực nghề nghiệp cụ thể nào",
-      "Kĩ năng tổ chức, quản lí dữ liệu số hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả làm việc trong bất kì lĩnh vực nghề nghiệp nào",
       "Chỉ có những người làm việc trực tiếp trong lĩnh vực công nghệ thông tin mới cần đến kĩ năng tổ chức, quản lí dữ liệu số",
-      "Trong thời đại số hiện nay, hầu hết công việc hoàn toàn không cần xử lí bất kì dữ liệu số nào"
+      "Trong thời đại số hiện nay, hầu hết công việc hoàn toàn không cần xử lí bất kì dữ liệu số nào",
+      "Kĩ năng tổ chức, quản lí dữ liệu số hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả làm việc trong bất kì lĩnh vực nghề nghiệp nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Trong thời đại số hiện nay, hầu hết mọi công việc, ngành nghề đều phải xử lí một lượng lớn dữ liệu số dưới nhiều hình thức khác nhau; khả năng tổ chức, quản lí dữ liệu một cách khoa học, có hệ thống giúp tiết kiệm đáng kể thời gian tìm kiếm, tránh thất lạc, mất mát dữ liệu quan trọng, từ đó nâng cao đáng kể hiệu quả, năng suất làm việc, đây là một kĩ năng nền tảng có giá trị ứng dụng rộng rãi, không giới hạn trong một lĩnh vực nghề nghiệp cụ thể nào",
@@ -1880,12 +1880,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đường dẫn (path) của một tệp tin cho biết",
     "options": [
-      "vị trí chính xác của tệp tin đó trong cấu trúc thư mục trên máy tính",
       "nội dung chi tiết bên trong tệp tin đó",
+      "ngày giờ tệp tin đó được tạo ra lần đầu tiên",
       "dung lượng của tệp tin đó tính theo byte",
-      "ngày giờ tệp tin đó được tạo ra lần đầu tiên"
+      "vị trí chính xác của tệp tin đó trong cấu trúc thư mục trên máy tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "vị trí chính xác của tệp tin đó trong cấu trúc thư mục trên máy tính",
     "hint": "Đường dẫn của một tệp tin cho biết vị trí chính xác của tệp tin đó trong cấu trúc thư mục.",
     "explanation": "Đường dẫn (path) của một tệp tin cho biết vị trí chính xác của tệp tin đó trong cấu trúc thư mục trên máy tính, thường được biểu diễn dưới dạng chuỗi các thư mục phân cấp dẫn đến tệp tin đó."
@@ -1901,12 +1901,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Dịch vụ lưu trữ đám mây (cloud storage) cho phép",
     "options": [
-      "lưu trữ dữ liệu trên máy chủ từ xa, có thể truy cập từ nhiều thiết bị khác nhau qua Internet",
-      "chỉ lưu trữ dữ liệu trên duy nhất một thiết bị vật lí cố định",
+      "chỉ dùng để nghe nhạc trực tuyến, không dùng để lưu trữ dữ liệu",
       "hoàn toàn không thể truy cập dữ liệu qua Internet",
-      "chỉ dùng để nghe nhạc trực tuyến, không dùng để lưu trữ dữ liệu"
+      "chỉ lưu trữ dữ liệu trên duy nhất một thiết bị vật lí cố định",
+      "lưu trữ dữ liệu trên máy chủ từ xa, có thể truy cập từ nhiều thiết bị khác nhau qua Internet"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lưu trữ dữ liệu trên máy chủ từ xa, có thể truy cập từ nhiều thiết bị khác nhau qua Internet",
     "hint": "Dịch vụ lưu trữ đám mây cho phép lưu trữ dữ liệu trên máy chủ từ xa, có thể truy cập từ nhiều thiết bị khác nhau qua Internet.",
     "explanation": "Dịch vụ lưu trữ đám mây (cloud storage) cho phép người dùng lưu trữ dữ liệu trên các máy chủ từ xa do nhà cung cấp dịch vụ quản lí, và có thể truy cập, đồng bộ dữ liệu đó từ nhiều thiết bị khác nhau miễn là có kết nối Internet."
@@ -1943,12 +1943,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
     "options": [
+      "âm thanh tự nhiên phát ra trực tiếp",
       "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
       "chữ viết tay trên giấy",
-      "âm thanh tự nhiên phát ra trực tiếp",
       "hình vẽ trên bảng phấn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
     "hint": "Thông tin số hoá được biểu diễn dưới dạng dãy bit gồm hai kí hiệu 0 và 1.",
     "explanation": "Thông tin số hoá là thông tin được biểu diễn dưới dạng dãy bit, chỉ gồm hai kí hiệu 0 và 1, đây là dạng duy nhất mà máy tính có thể lưu trữ, xử lí được."
@@ -1965,9 +1965,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Bộ định tuyến (router) có chức năng chính là",
     "options": [
       "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau",
-      "chỉ dùng để hiển thị hình ảnh trên màn hình",
       "chỉ dùng để in tài liệu ra giấy",
-      "chỉ dùng để phát ra âm thanh từ máy tính"
+      "chỉ dùng để phát ra âm thanh từ máy tính",
+      "chỉ dùng để hiển thị hình ảnh trên màn hình"
     ],
     "correctIndex": 0,
     "correctAnswer": "định tuyến, chuyển tiếp dữ liệu giữa các mạng khác nhau",
@@ -1985,12 +1985,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Mật khẩu mạnh, an toàn nên có đặc điểm",
     "options": [
-      "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
       "chỉ gồm những con số đơn giản, dễ nhớ như ngày sinh",
-      "giống hệt với tên đăng nhập để dễ nhớ",
-      "càng ngắn càng tốt để dễ gõ nhanh"
+      "càng ngắn càng tốt để dễ gõ nhanh",
+      "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
+      "giống hệt với tên đăng nhập để dễ nhớ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán",
     "hint": "Mật khẩu mạnh nên kết hợp chữ hoa, chữ thường, số và kí tự đặc biệt, đủ dài và không dễ đoán.",
     "explanation": "Mật khẩu mạnh nên kết hợp chữ hoa, chữ thường, số, kí tự đặc biệt, đủ dài, không dùng thông tin dễ đoán như ngày sinh."
@@ -2008,8 +2008,8 @@ export const QUESTION_BANK_IT8 = [
     "options": [
       "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
       "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
-      "Tên gọi khác của một loại phần mềm diệt virus",
-      "Một loại thiết bị phần cứng dùng để kết nối mạng"
+      "Một loại thiết bị phần cứng dùng để kết nối mạng",
+      "Tên gọi khác của một loại phần mềm diệt virus"
     ],
     "correctIndex": 0,
     "correctAnswer": "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
@@ -2048,12 +2048,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao tin giả trên mạng xã hội thường có khả năng lan truyền nhanh hơn nhiều so với thông tin chính xác, đã được kiểm chứng?",
     "options": [
-      "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng, trong khi thông tin chính xác thường khách quan, điềm tĩnh hơn",
+      "Vì người đọc luôn luôn có khả năng nhận diện, phân biệt chính xác tin giả ngay từ lần đọc đầu tiên",
       "Vì tin giả luôn luôn có nội dung chính xác hơn nhiều so với thông tin đã được kiểm chứng",
-      "Vì tin giả hoàn toàn không có bất kì khả năng lan truyền nào trên mạng xã hội",
-      "Vì người đọc luôn luôn có khả năng nhận diện, phân biệt chính xác tin giả ngay từ lần đọc đầu tiên"
+      "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng, trong khi thông tin chính xác thường khách quan, điềm tĩnh hơn",
+      "Vì tin giả hoàn toàn không có bất kì khả năng lan truyền nào trên mạng xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng, trong khi thông tin chính xác thường khách quan, điềm tĩnh hơn",
     "hint": "Tin giả thường được thiết kế với tiêu đề, nội dung giật gân, gây sốc, đánh vào cảm xúc mạnh của người đọc, khiến họ chia sẻ ngay mà không kiểm chứng.",
     "explanation": "Tin giả thường có tiêu đề, nội dung giật gân, đánh mạnh vào cảm xúc, khiến người đọc chia sẻ ngay theo bản năng mà không kiểm chứng, trong khi tin chính xác thường điềm tĩnh, khách quan hơn."
@@ -2071,8 +2071,8 @@ export const QUESTION_BANK_IT8 = [
     "options": [
       "Trong bối cảnh mạng xã hội đã là một phần đời sống hiện đại, cấm đoán hoàn toàn là không thực tế; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
       "Việc cấm đoán hoàn toàn học sinh sử dụng mạng xã hội luôn luôn là giải pháp hiệu quả, bền vững nhất",
-      "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng",
-      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại"
+      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại",
+      "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Trong bối cảnh mạng xã hội đã là một phần đời sống hiện đại, cấm đoán hoàn toàn là không thực tế; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
@@ -2090,12 +2090,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao kĩ năng tổ chức, quản lí dữ liệu số một cách khoa học lại được coi là một kĩ năng nền tảng quan trọng trong thời đại số hiện nay.",
     "options": [
+      "Trong thời đại số hiện nay, hầu hết công việc hoàn toàn không cần xử lí bất kì dữ liệu số nào",
       "Hầu hết mọi công việc, ngành nghề hiện nay đều phải xử lí lượng lớn dữ liệu số; khả năng tổ chức, quản lí dữ liệu khoa học giúp tiết kiệm thời gian tìm kiếm, tránh thất lạc, nâng cao hiệu quả làm việc, có giá trị ứng dụng rộng rãi",
-      "Kĩ năng tổ chức, quản lí dữ liệu số hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả làm việc trong bất kì lĩnh vực nghề nghiệp nào",
       "Chỉ có những người làm việc trực tiếp trong lĩnh vực công nghệ thông tin mới cần đến kĩ năng tổ chức, quản lí dữ liệu số",
-      "Trong thời đại số hiện nay, hầu hết công việc hoàn toàn không cần xử lí bất kì dữ liệu số nào"
+      "Kĩ năng tổ chức, quản lí dữ liệu số hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả làm việc trong bất kì lĩnh vực nghề nghiệp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hầu hết mọi công việc, ngành nghề hiện nay đều phải xử lí lượng lớn dữ liệu số; khả năng tổ chức, quản lí dữ liệu khoa học giúp tiết kiệm thời gian tìm kiếm, tránh thất lạc, nâng cao hiệu quả làm việc, có giá trị ứng dụng rộng rãi",
     "hint": "Hầu hết mọi công việc, ngành nghề hiện nay đều phải xử lí lượng lớn dữ liệu số; khả năng tổ chức, quản lí dữ liệu khoa học giúp tiết kiệm thời gian, tránh thất lạc, nâng cao hiệu quả làm việc.",
     "explanation": "Trong thời đại số, hầu hết ngành nghề đều xử lí lượng lớn dữ liệu; kĩ năng tổ chức khoa học giúp tiết kiệm thời gian tìm kiếm, tránh mất mát dữ liệu, có giá trị ứng dụng rộng rãi không giới hạn ở lĩnh vực công nghệ thông tin."
@@ -2111,12 +2111,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khoá công khai và khoá riêng tư (public key, private key) là khái niệm liên quan đến",
     "options": [
-      "kĩ thuật mã hoá thông tin nhằm bảo mật dữ liệu khi truyền qua mạng",
+      "một loại virus máy tính nguy hiểm",
       "tên gọi khác của tên đăng nhập và mật khẩu thông thường",
-      "một loại thiết bị phần cứng dùng để kết nối mạng",
-      "một loại virus máy tính nguy hiểm"
+      "kĩ thuật mã hoá thông tin nhằm bảo mật dữ liệu khi truyền qua mạng",
+      "một loại thiết bị phần cứng dùng để kết nối mạng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kĩ thuật mã hoá thông tin nhằm bảo mật dữ liệu khi truyền qua mạng",
     "hint": "Khoá công khai và khoá riêng tư là khái niệm liên quan đến kĩ thuật mã hoá thông tin nhằm bảo mật dữ liệu khi truyền qua mạng.",
     "explanation": "Khoá công khai và khoá riêng tư (public key, private key) là khái niệm liên quan đến kĩ thuật mã hoá thông tin bất đối xứng, được sử dụng rộng rãi để bảo mật dữ liệu khi truyền qua mạng, ví dụ trong giao thức HTTPS bảo mật trang web."
@@ -2153,12 +2153,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hàm IF trong bảng tính được sử dụng để",
     "options": [
-      "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
       "chỉ dùng để đếm số lượng ô trống trong bảng tính",
+      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
+      "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
       "chỉ dùng để định dạng màu sắc cho ô tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
     "hint": "Hàm IF được sử dụng để kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai.",
     "explanation": "Hàm IF trong bảng tính được sử dụng để kiểm tra một điều kiện logic cụ thể, sau đó trả về một giá trị nếu điều kiện đó đúng và một giá trị khác nếu điều kiện đó sai, đây là hàm cơ bản, quan trọng trong việc xử lí dữ liệu có điều kiện."
@@ -2175,9 +2175,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Cú pháp cơ bản của hàm IF là",
     "options": [
       "IF(điều_kiện, giá_trị_nếu_đúng, giá_trị_nếu_sai)",
-      "IF(giá_trị_1, giá_trị_2, giá_trị_3, giá_trị_4)",
       "IF() không cần bất kì tham số nào",
-      "IF(tổng_các_giá_trị)"
+      "IF(tổng_các_giá_trị)",
+      "IF(giá_trị_1, giá_trị_2, giá_trị_3, giá_trị_4)"
     ],
     "correctIndex": 0,
     "correctAnswer": "IF(điều_kiện, giá_trị_nếu_đúng, giá_trị_nếu_sai)",
@@ -2195,12 +2195,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Công thức =IF(A1>=5,\"Đạt\",\"Chưa đạt\") sẽ trả về \"Đạt\" khi",
     "options": [
-      "giá trị trong ô A1 lớn hơn hoặc bằng 5",
       "giá trị trong ô A1 nhỏ hơn 5",
       "ô A1 hoàn toàn trống, không có giá trị",
-      "giá trị trong ô A1 là một chuỗi văn bản bất kì"
+      "giá trị trong ô A1 là một chuỗi văn bản bất kì",
+      "giá trị trong ô A1 lớn hơn hoặc bằng 5"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giá trị trong ô A1 lớn hơn hoặc bằng 5",
     "hint": "Công thức này trả về \"Đạt\" khi giá trị trong ô A1 lớn hơn hoặc bằng 5.",
     "explanation": "Công thức =IF(A1>=5,\"Đạt\",\"Chưa đạt\") sẽ kiểm tra điều kiện A1>=5, nếu đúng (giá trị trong ô A1 lớn hơn hoặc bằng 5) thì trả về kết quả \"Đạt\", ngược lại trả về \"Chưa đạt\"."
@@ -2216,12 +2216,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Có thể lồng nhiều hàm IF vào nhau (IF lồng nhau) để",
     "options": [
-      "kiểm tra nhiều điều kiện phức tạp hơn, phân loại kết quả thành nhiều mức khác nhau",
-      "chỉ có thể kiểm tra duy nhất một điều kiện đơn giản",
+      "hoàn toàn không được phần mềm bảng tính hỗ trợ",
       "khiến công thức luôn luôn bị lỗi khi tính toán",
-      "hoàn toàn không được phần mềm bảng tính hỗ trợ"
+      "chỉ có thể kiểm tra duy nhất một điều kiện đơn giản",
+      "kiểm tra nhiều điều kiện phức tạp hơn, phân loại kết quả thành nhiều mức khác nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "kiểm tra nhiều điều kiện phức tạp hơn, phân loại kết quả thành nhiều mức khác nhau",
     "hint": "IF lồng nhau cho phép kiểm tra nhiều điều kiện phức tạp hơn, phân loại kết quả thành nhiều mức khác nhau.",
     "explanation": "Có thể lồng nhiều hàm IF vào nhau (IF lồng nhau) để kiểm tra nhiều điều kiện phức tạp hơn, ví dụ phân loại học lực thành nhiều mức (Giỏi, Khá, Trung bình, Yếu) dựa trên các khoảng điểm số khác nhau."
@@ -2280,9 +2280,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao việc thành thạo sử dụng hàm IF trong bảng tính lại là một kĩ năng có tính ứng dụng thực tiễn cao, vượt ra ngoài phạm vi môn học Tin học ở trường phổ thông.",
     "options": [
       "Kĩ năng sử dụng hàm IF để xử lí dữ liệu có điều kiện là một kĩ năng nền tảng được ứng dụng rộng rãi trong hầu hết các lĩnh vực công việc liên quan đến quản lí, phân tích dữ liệu (kế toán, quản lí nhân sự, kinh doanh), giúp tự động hoá các quy trình phân loại, đánh giá dữ liệu vốn nếu làm thủ công sẽ tốn rất nhiều thời gian, công sức và dễ xảy ra sai sót",
-      "Kĩ năng sử dụng hàm IF hoàn toàn chỉ có giá trị trong phạm vi bài kiểm tra môn Tin học ở trường phổ thông, không có bất kì ứng dụng thực tiễn nào khác",
       "Việc xử lí dữ liệu có điều kiện hoàn toàn không xuất hiện trong bất kì lĩnh vực công việc thực tế nào",
-      "Các lĩnh vực công việc như kế toán, quản lí nhân sự hoàn toàn không cần đến kĩ năng sử dụng bảng tính hay hàm logic"
+      "Các lĩnh vực công việc như kế toán, quản lí nhân sự hoàn toàn không cần đến kĩ năng sử dụng bảng tính hay hàm logic",
+      "Kĩ năng sử dụng hàm IF hoàn toàn chỉ có giá trị trong phạm vi bài kiểm tra môn Tin học ở trường phổ thông, không có bất kì ứng dụng thực tiễn nào khác"
     ],
     "correctIndex": 0,
     "correctAnswer": "Kĩ năng sử dụng hàm IF để xử lí dữ liệu có điều kiện là một kĩ năng nền tảng được ứng dụng rộng rãi trong hầu hết các lĩnh vực công việc liên quan đến quản lí, phân tích dữ liệu (kế toán, quản lí nhân sự, kinh doanh), giúp tự động hoá các quy trình phân loại, đánh giá dữ liệu vốn nếu làm thủ công sẽ tốn rất nhiều thời gian, công sức và dễ xảy ra sai sót",
@@ -2364,9 +2364,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Hàm SUMIF được sử dụng để",
     "options": [
       "tính tổng các giá trị trong một dãy ô thoả mãn một điều kiện cụ thể",
+      "chỉ dùng để định dạng màu sắc cho ô tính",
       "chỉ dùng để đếm số lượng ô trong một dãy, không quan tâm điều kiện",
-      "chỉ dùng để tìm giá trị lớn nhất trong một dãy ô",
-      "chỉ dùng để định dạng màu sắc cho ô tính"
+      "chỉ dùng để tìm giá trị lớn nhất trong một dãy ô"
     ],
     "correctIndex": 0,
     "correctAnswer": "tính tổng các giá trị trong một dãy ô thoả mãn một điều kiện cụ thể",
@@ -2385,8 +2385,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Hàm COUNTIF được sử dụng để",
     "options": [
       "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể",
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
       "chỉ dùng để tìm giá trị nhỏ nhất trong một dãy ô",
+      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
       "chỉ dùng để sắp xếp dữ liệu theo thứ tự tăng dần"
     ],
     "correctIndex": 0,
@@ -2405,12 +2405,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Cú pháp cơ bản của hàm COUNTIF là",
     "options": [
-      "COUNTIF(dãy_ô, điều_kiện)",
-      "COUNTIF(điều_kiện) không cần dãy ô",
+      "COUNTIF(giá_trị_1, giá_trị_2, giá_trị_3)",
       "COUNTIF() không cần bất kì tham số nào",
-      "COUNTIF(giá_trị_1, giá_trị_2, giá_trị_3)"
+      "COUNTIF(dãy_ô, điều_kiện)",
+      "COUNTIF(điều_kiện) không cần dãy ô"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "COUNTIF(dãy_ô, điều_kiện)",
     "hint": "Cú pháp cơ bản của hàm COUNTIF là COUNTIF(dãy_ô, điều_kiện).",
     "explanation": "Cú pháp cơ bản của hàm COUNTIF là COUNTIF(dãy_ô, điều_kiện), trong đó dãy_ô là phạm vi các ô cần đếm và điều_kiện là tiêu chí để xác định ô nào được tính vào kết quả đếm."
@@ -2447,12 +2447,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao hàm SUMIF lại hiệu quả hơn nhiều so với việc cộng thủ công từng giá trị khi cần tính tổng doanh số chỉ của một mặt hàng cụ thể trong một danh sách có hàng trăm dòng dữ liệu hỗn hợp nhiều mặt hàng?",
     "options": [
-      "Vì hàm SUMIF tự động quét qua toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định (đúng mặt hàng cần tính) chỉ trong một công thức duy nhất, trong khi cộng thủ công đòi hỏi phải rà soát, xác định thủ công từng dòng phù hợp rồi mới cộng lại, vừa tốn thời gian vừa dễ xảy ra sai sót, bỏ sót dữ liệu",
+      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào",
       "Vì hàm SUMIF chỉ có thể áp dụng cho dãy dữ liệu có tối đa 10 dòng",
       "Vì việc cộng thủ công từng giá trị luôn luôn nhanh hơn, chính xác hơn nhiều so với sử dụng hàm SUMIF",
-      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào"
+      "Vì hàm SUMIF tự động quét qua toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định (đúng mặt hàng cần tính) chỉ trong một công thức duy nhất, trong khi cộng thủ công đòi hỏi phải rà soát, xác định thủ công từng dòng phù hợp rồi mới cộng lại, vừa tốn thời gian vừa dễ xảy ra sai sót, bỏ sót dữ liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì hàm SUMIF tự động quét qua toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định (đúng mặt hàng cần tính) chỉ trong một công thức duy nhất, trong khi cộng thủ công đòi hỏi phải rà soát, xác định thủ công từng dòng phù hợp rồi mới cộng lại, vừa tốn thời gian vừa dễ xảy ra sai sót, bỏ sót dữ liệu",
     "hint": "Hàm SUMIF tự động quét qua toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định chỉ trong một công thức duy nhất, trong khi cộng thủ công đòi hỏi rà soát từng dòng, dễ sai sót, bỏ sót.",
     "explanation": "Hàm SUMIF hiệu quả hơn nhiều so với cộng thủ công vì hàm này tự động quét qua toàn bộ dãy dữ liệu được chỉ định, tự động xác định và chỉ cộng những giá trị thoả mãn đúng điều kiện lọc (ví dụ đúng tên mặt hàng cần tính tổng), tất cả chỉ trong một công thức duy nhất được nhập một lần; trong khi đó, nếu thực hiện thủ công, người dùng phải tự mình rà soát qua toàn bộ hàng trăm dòng dữ liệu, xác định chính xác dòng nào thuộc mặt hàng cần tính, sau đó mới cộng các giá trị đó lại với nhau, quá trình này không chỉ tốn rất nhiều thời gian mà còn dễ xảy ra sai sót do bỏ sót hoặc tính nhầm dòng dữ liệu, đặc biệt khi khối lượng dữ liệu lớn."
@@ -2469,9 +2469,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao việc kết hợp hàm COUNTIF với hàm IF trong cùng một bảng tính lại giúp tạo ra những báo cáo tổng hợp, phân tích dữ liệu mạnh mẽ hơn so với chỉ sử dụng riêng lẻ từng hàm?",
     "options": [
       "Vì hàm IF có thể dùng để phân loại, gán nhãn cho từng dòng dữ liệu dựa trên điều kiện cụ thể, sau đó hàm COUNTIF có thể đếm số lượng dòng thuộc mỗi nhãn phân loại đó, tạo ra một báo cáo thống kê tổng hợp theo từng nhóm, mức phân loại một cách nhanh chóng, tự động",
+      "Vì chỉ nên sử dụng duy nhất một trong hai hàm này, việc kết hợp sẽ luôn luôn gây ra lỗi tính toán",
       "Vì việc kết hợp hai hàm này với nhau hoàn toàn không mang lại bất kì lợi ích bổ sung nào",
-      "Vì hàm IF và hàm COUNTIF hoàn toàn không thể được sử dụng cùng lúc trong cùng một bảng tính",
-      "Vì chỉ nên sử dụng duy nhất một trong hai hàm này, việc kết hợp sẽ luôn luôn gây ra lỗi tính toán"
+      "Vì hàm IF và hàm COUNTIF hoàn toàn không thể được sử dụng cùng lúc trong cùng một bảng tính"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì hàm IF có thể dùng để phân loại, gán nhãn cho từng dòng dữ liệu dựa trên điều kiện cụ thể, sau đó hàm COUNTIF có thể đếm số lượng dòng thuộc mỗi nhãn phân loại đó, tạo ra một báo cáo thống kê tổng hợp theo từng nhóm, mức phân loại một cách nhanh chóng, tự động",
@@ -2510,12 +2510,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hàm AVERAGEIF trong bảng tính dùng để",
     "options": [
-      "tính giá trị trung bình cộng của các giá trị trong một dãy ô thoả mãn một điều kiện cụ thể",
       "chỉ dùng để đếm số lượng ô thoả mãn điều kiện, không tính trung bình",
       "chỉ dùng để tìm giá trị lớn nhất trong một dãy ô",
-      "chỉ dùng để sắp xếp dữ liệu theo thứ tự giảm dần"
+      "chỉ dùng để sắp xếp dữ liệu theo thứ tự giảm dần",
+      "tính giá trị trung bình cộng của các giá trị trong một dãy ô thoả mãn một điều kiện cụ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tính giá trị trung bình cộng của các giá trị trong một dãy ô thoả mãn một điều kiện cụ thể",
     "hint": "Hàm AVERAGEIF dùng để tính giá trị trung bình cộng của các giá trị trong một dãy ô thoả mãn một điều kiện cụ thể.",
     "explanation": "Hàm AVERAGEIF trong bảng tính dùng để tính giá trị trung bình cộng của các giá trị trong một dãy ô, nhưng chỉ tính những giá trị thoả mãn một điều kiện cụ thể được chỉ định, ví dụ tính điểm trung bình chỉ của các học sinh nam."
@@ -2553,8 +2553,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao việc không sử dụng địa chỉ ô tuyệt đối khi cần tham chiếu đến một ô cố định (như ô chứa ngưỡng điều kiện chung) trong công thức SUMIF có thể dẫn đến kết quả sai khi sao chép công thức xuống nhiều dòng?",
     "options": [
       "Vì nếu sử dụng địa chỉ ô tương đối (không có dấu $), địa chỉ tham chiếu sẽ tự động dịch chuyển theo từng dòng khi công thức được sao chép, khiến công thức ở các dòng sau vô tình tham chiếu đến một ô hoàn toàn khác (thường là ô trống hoặc chứa dữ liệu không liên quan) thay vì ô chứa ngưỡng điều kiện cố định ban đầu, dẫn đến kết quả tính toán sai lệch",
-      "Vì địa chỉ ô tương đối và địa chỉ ô tuyệt đối luôn luôn cho ra kết quả hoàn toàn giống nhau khi sao chép công thức",
       "Vì việc sử dụng địa chỉ ô tương đối hoàn toàn không có bất kì ảnh hưởng nào đến kết quả tính toán khi sao chép công thức",
+      "Vì địa chỉ ô tương đối và địa chỉ ô tuyệt đối luôn luôn cho ra kết quả hoàn toàn giống nhau khi sao chép công thức",
       "Vì công thức SUMIF hoàn toàn không thể sao chép xuống nhiều dòng dưới bất kì hình thức nào"
     ],
     "correctIndex": 0,
@@ -2573,12 +2573,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Chức năng sắp xếp (sort) dữ liệu trong bảng tính dùng để",
     "options": [
+      "chỉ dùng để tính tổng các giá trị trong bảng",
       "sắp xếp lại thứ tự các dòng dữ liệu theo một tiêu chí cụ thể (tăng dần hoặc giảm dần)",
       "chỉ dùng để tô màu nền cho các ô tính",
-      "chỉ dùng để tính tổng các giá trị trong bảng",
       "chỉ dùng để chèn thêm hình ảnh vào bảng tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "sắp xếp lại thứ tự các dòng dữ liệu theo một tiêu chí cụ thể (tăng dần hoặc giảm dần)",
     "hint": "Chức năng sắp xếp dùng để sắp xếp lại thứ tự các dòng dữ liệu theo một tiêu chí cụ thể.",
     "explanation": "Chức năng sắp xếp (sort) dữ liệu trong bảng tính dùng để sắp xếp lại thứ tự các dòng dữ liệu theo một tiêu chí cụ thể, ví dụ sắp xếp danh sách học sinh theo điểm số tăng dần hoặc giảm dần."
@@ -2594,12 +2594,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Chức năng lọc (filter) dữ liệu trong bảng tính dùng để",
     "options": [
+      "chỉ dùng để tạo biểu đồ minh hoạ dữ liệu",
       "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại",
-      "xoá vĩnh viễn những dòng dữ liệu không thoả mãn điều kiện",
       "chỉ dùng để tính trung bình cộng của một dãy giá trị",
-      "chỉ dùng để tạo biểu đồ minh hoạ dữ liệu"
+      "xoá vĩnh viễn những dòng dữ liệu không thoả mãn điều kiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại",
     "hint": "Chức năng lọc dùng để chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại.",
     "explanation": "Chức năng lọc (filter) dữ liệu trong bảng tính dùng để chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể được chọn, tạm thời ẩn đi các dòng không thoả mãn, giúp người dùng dễ dàng quan sát tập con dữ liệu quan tâm."
@@ -2615,12 +2615,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi sắp xếp dữ liệu theo nhiều tiêu chí (ví dụ sắp xếp theo lớp, sau đó theo điểm số trong mỗi lớp), cần",
     "options": [
-      "chọn đúng thứ tự ưu tiên các tiêu chí sắp xếp (tiêu chí chính trước, tiêu chí phụ sau)",
-      "chỉ có thể sắp xếp theo duy nhất một tiêu chí, không thể kết hợp nhiều tiêu chí",
       "sắp xếp ngẫu nhiên, không cần quan tâm đến thứ tự ưu tiên",
+      "chỉ có thể sắp xếp theo duy nhất một tiêu chí, không thể kết hợp nhiều tiêu chí",
+      "chọn đúng thứ tự ưu tiên các tiêu chí sắp xếp (tiêu chí chính trước, tiêu chí phụ sau)",
       "xoá hết dữ liệu cũ trước khi thực hiện sắp xếp mới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "chọn đúng thứ tự ưu tiên các tiêu chí sắp xếp (tiêu chí chính trước, tiêu chí phụ sau)",
     "hint": "Cần chọn đúng thứ tự ưu tiên các tiêu chí sắp xếp, tiêu chí chính trước, tiêu chí phụ sau.",
     "explanation": "Khi sắp xếp dữ liệu theo nhiều tiêu chí, cần chọn đúng thứ tự ưu tiên: tiêu chí chính (ví dụ theo lớp) được sắp xếp trước, sau đó trong mỗi nhóm giá trị giống nhau của tiêu chí chính, dữ liệu sẽ được sắp xếp tiếp theo tiêu chí phụ (ví dụ theo điểm số)."
@@ -2637,8 +2637,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Sau khi lọc dữ liệu, việc bỏ lọc (xoá bộ lọc) sẽ",
     "options": [
       "hiển thị lại toàn bộ dữ liệu ban đầu, bao gồm cả những dòng đã bị ẩn tạm thời trước đó",
-      "xoá vĩnh viễn những dòng dữ liệu đã bị ẩn đi trong quá trình lọc",
       "chỉ hiển thị duy nhất những dòng dữ liệu đã được lọc trước đó",
+      "xoá vĩnh viễn những dòng dữ liệu đã bị ẩn đi trong quá trình lọc",
       "hoàn toàn không có bất kì tác dụng nào đối với bảng tính"
     ],
     "correctIndex": 0,
@@ -2657,12 +2657,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sắp xếp dữ liệu theo điểm số trước khi in bảng xếp hạng học sinh lại giúp việc trình bày, đọc hiểu bảng dữ liệu trở nên trực quan, dễ dàng hơn nhiều?",
     "options": [
-      "Vì khi dữ liệu đã được sắp xếp theo thứ tự điểm số giảm dần, người xem có thể ngay lập tức nhận biết được vị trí xếp hạng của từng học sinh (học sinh xếp đầu bảng có điểm cao nhất) mà không cần phải tự mình rà soát, so sánh thủ công điểm số của từng học sinh trong một danh sách chưa được sắp xếp theo bất kì thứ tự nào",
-      "Vì việc sắp xếp dữ liệu hoàn toàn không mang lại bất kì lợi ích nào cho việc trình bày bảng xếp hạng",
       "Vì dữ liệu chưa được sắp xếp luôn luôn dễ đọc hiểu hơn nhiều so với dữ liệu đã được sắp xếp",
-      "Vì việc xếp hạng học sinh hoàn toàn không liên quan gì đến thứ tự sắp xếp của dữ liệu điểm số"
+      "Vì việc sắp xếp dữ liệu hoàn toàn không mang lại bất kì lợi ích nào cho việc trình bày bảng xếp hạng",
+      "Vì việc xếp hạng học sinh hoàn toàn không liên quan gì đến thứ tự sắp xếp của dữ liệu điểm số",
+      "Vì khi dữ liệu đã được sắp xếp theo thứ tự điểm số giảm dần, người xem có thể ngay lập tức nhận biết được vị trí xếp hạng của từng học sinh (học sinh xếp đầu bảng có điểm cao nhất) mà không cần phải tự mình rà soát, so sánh thủ công điểm số của từng học sinh trong một danh sách chưa được sắp xếp theo bất kì thứ tự nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì khi dữ liệu đã được sắp xếp theo thứ tự điểm số giảm dần, người xem có thể ngay lập tức nhận biết được vị trí xếp hạng của từng học sinh (học sinh xếp đầu bảng có điểm cao nhất) mà không cần phải tự mình rà soát, so sánh thủ công điểm số của từng học sinh trong một danh sách chưa được sắp xếp theo bất kì thứ tự nào",
     "hint": "Khi dữ liệu đã sắp xếp theo thứ tự điểm số giảm dần, người xem có thể ngay lập tức nhận biết vị trí xếp hạng của từng học sinh mà không cần rà soát, so sánh thủ công trong danh sách chưa sắp xếp.",
     "explanation": "Việc sắp xếp dữ liệu theo điểm số trước khi in bảng xếp hạng giúp trình bày trực quan hơn nhiều vì khi dữ liệu đã được sắp xếp theo thứ tự giảm dần từ cao xuống thấp, vị trí xuất hiện của mỗi học sinh trong bảng đã trực tiếp phản ánh thứ hạng của em đó (học sinh ở dòng đầu tiên chính là người có điểm cao nhất, đứng thứ hạng cao nhất), giúp người xem có thể nhận biết ngay lập tức thứ hạng mà không cần phải tự mình rà soát, so sánh thủ công điểm số của từng học sinh trong một danh sách chưa được sắp xếp theo bất kì trật tự nào, vốn sẽ tốn nhiều thời gian, công sức hơn và dễ gây nhầm lẫn."
@@ -2721,9 +2721,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Việc sắp xếp dữ liệu tăng dần (ascending) nghĩa là",
     "options": [
       "dữ liệu được sắp xếp từ giá trị nhỏ nhất đến giá trị lớn nhất",
+      "dữ liệu hoàn toàn không thay đổi vị trí so với ban đầu",
       "dữ liệu được sắp xếp từ giá trị lớn nhất đến giá trị nhỏ nhất",
-      "dữ liệu được sắp xếp hoàn toàn ngẫu nhiên, không theo bất kì quy tắc nào",
-      "dữ liệu hoàn toàn không thay đổi vị trí so với ban đầu"
+      "dữ liệu được sắp xếp hoàn toàn ngẫu nhiên, không theo bất kì quy tắc nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "dữ liệu được sắp xếp từ giá trị nhỏ nhất đến giá trị lớn nhất",
@@ -2741,12 +2741,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bộ lọc nâng cao (advanced filter) trong bảng tính cho phép",
     "options": [
-      "lọc dữ liệu theo nhiều điều kiện phức tạp kết hợp với nhau cùng lúc",
-      "chỉ có thể lọc theo duy nhất một điều kiện đơn giản",
+      "chỉ áp dụng được cho dữ liệu dạng văn bản, không áp dụng cho số",
       "hoàn toàn không thể kết hợp nhiều điều kiện lọc với nhau",
-      "chỉ áp dụng được cho dữ liệu dạng văn bản, không áp dụng cho số"
+      "chỉ có thể lọc theo duy nhất một điều kiện đơn giản",
+      "lọc dữ liệu theo nhiều điều kiện phức tạp kết hợp với nhau cùng lúc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lọc dữ liệu theo nhiều điều kiện phức tạp kết hợp với nhau cùng lúc",
     "hint": "Bộ lọc nâng cao cho phép lọc dữ liệu theo nhiều điều kiện phức tạp kết hợp với nhau cùng lúc.",
     "explanation": "Bộ lọc nâng cao (advanced filter) trong bảng tính cho phép người dùng lọc dữ liệu theo nhiều điều kiện phức tạp kết hợp với nhau cùng lúc, ví dụ lọc học sinh có điểm Toán trên 8 và đồng thời thuộc lớp 8A."
@@ -2783,12 +2783,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Định dạng có điều kiện (conditional formatting) trong bảng tính dùng để",
     "options": [
+      "chỉ dùng để sắp xếp lại thứ tự các dòng dữ liệu",
       "tự động thay đổi định dạng hiển thị (màu sắc, kiểu chữ) của ô tính dựa trên điều kiện quy định",
       "chỉ dùng để tính tổng các giá trị trong một dãy ô",
-      "chỉ dùng để sắp xếp lại thứ tự các dòng dữ liệu",
       "chỉ dùng để chèn thêm ảnh vào bảng tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tự động thay đổi định dạng hiển thị (màu sắc, kiểu chữ) của ô tính dựa trên điều kiện quy định",
     "hint": "Định dạng có điều kiện dùng để tự động thay đổi định dạng hiển thị của ô tính dựa trên điều kiện quy định.",
     "explanation": "Định dạng có điều kiện (conditional formatting) trong bảng tính dùng để tự động thay đổi định dạng hiển thị (như màu nền, màu chữ, kiểu chữ) của ô tính dựa trên một điều kiện được quy định trước, ví dụ tự động tô màu đỏ cho các ô có điểm số dưới 5."
@@ -2804,12 +2804,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng định dạng có điều kiện để tô màu các ô có giá trị âm giúp",
     "options": [
+      "chỉ có tác dụng trang trí, không liên quan đến việc phân tích dữ liệu",
       "nhanh chóng nhận biết trực quan những giá trị bất thường mà không cần đọc kĩ từng con số",
-      "khiến bảng tính chạy chậm hơn đáng kể",
       "không mang lại bất kì lợi ích nào cho việc quan sát dữ liệu",
-      "chỉ có tác dụng trang trí, không liên quan đến việc phân tích dữ liệu"
+      "khiến bảng tính chạy chậm hơn đáng kể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "nhanh chóng nhận biết trực quan những giá trị bất thường mà không cần đọc kĩ từng con số",
     "hint": "Việc này giúp nhanh chóng nhận biết trực quan những giá trị bất thường mà không cần đọc kĩ từng con số.",
     "explanation": "Việc sử dụng định dạng có điều kiện để tô màu các ô có giá trị âm giúp người xem nhanh chóng nhận biết trực quan những giá trị bất thường (như số dư âm, lỗ) chỉ bằng cách nhìn lướt qua bảng tính, mà không cần đọc kĩ, so sánh từng con số một cách thủ công."
@@ -2825,12 +2825,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thang màu (color scale) trong định dạng có điều kiện dùng để",
     "options": [
-      "thể hiện trực quan mức độ lớn nhỏ của giá trị thông qua sự biến đổi màu sắc dần dần",
-      "chỉ có một màu duy nhất áp dụng cho toàn bộ dãy dữ liệu",
       "chỉ dùng để tô màu cho tiêu đề của bảng tính",
-      "hoàn toàn không thể hiện bất kì thông tin nào về giá trị dữ liệu"
+      "thể hiện trực quan mức độ lớn nhỏ của giá trị thông qua sự biến đổi màu sắc dần dần",
+      "hoàn toàn không thể hiện bất kì thông tin nào về giá trị dữ liệu",
+      "chỉ có một màu duy nhất áp dụng cho toàn bộ dãy dữ liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "thể hiện trực quan mức độ lớn nhỏ của giá trị thông qua sự biến đổi màu sắc dần dần",
     "hint": "Thang màu dùng để thể hiện trực quan mức độ lớn nhỏ của giá trị thông qua sự biến đổi màu sắc dần dần.",
     "explanation": "Thang màu (color scale) trong định dạng có điều kiện dùng để thể hiện trực quan mức độ lớn nhỏ của giá trị dữ liệu thông qua sự biến đổi màu sắc dần dần (ví dụ từ màu đỏ cho giá trị thấp đến màu xanh cho giá trị cao), giúp người xem dễ dàng nhận biết xu hướng dữ liệu."
@@ -2847,9 +2847,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Thanh dữ liệu (data bar) trong định dạng có điều kiện giúp",
     "options": [
       "trực quan hoá độ lớn của giá trị bằng một thanh màu có chiều dài tỉ lệ với giá trị đó ngay trong ô tính",
-      "chỉ hiển thị chữ số mà không có bất kì yếu tố đồ hoạ nào",
       "xoá bỏ hoàn toàn giá trị số gốc trong ô tính",
-      "chỉ áp dụng được cho dữ liệu dạng văn bản, không áp dụng cho số"
+      "chỉ áp dụng được cho dữ liệu dạng văn bản, không áp dụng cho số",
+      "chỉ hiển thị chữ số mà không có bất kì yếu tố đồ hoạ nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "trực quan hoá độ lớn của giá trị bằng một thanh màu có chiều dài tỉ lệ với giá trị đó ngay trong ô tính",
@@ -2888,12 +2888,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lạm dụng quá nhiều màu sắc, định dạng có điều kiện trong một bảng tính lại có thể phản tác dụng, làm giảm hiệu quả truyền đạt thông tin thay vì tăng cường?",
     "options": [
-      "Vì khi có quá nhiều màu sắc, kiểu định dạng khác nhau được áp dụng đồng thời trên cùng một bảng tính, mắt người xem sẽ khó tập trung phân biệt đâu mới thực sự là thông tin quan trọng cần chú ý, gây rối mắt, làm loãng đi hiệu quả nổi bật vốn có của định dạng có điều kiện khi được sử dụng có chọn lọc, hợp lí",
       "Vì việc sử dụng càng nhiều màu sắc, định dạng luôn luôn giúp tăng cường hiệu quả truyền đạt thông tin",
       "Vì định dạng có điều kiện hoàn toàn không có bất kì giới hạn nào về số lượng có thể áp dụng",
+      "Vì khi có quá nhiều màu sắc, kiểu định dạng khác nhau được áp dụng đồng thời trên cùng một bảng tính, mắt người xem sẽ khó tập trung phân biệt đâu mới thực sự là thông tin quan trọng cần chú ý, gây rối mắt, làm loãng đi hiệu quả nổi bật vốn có của định dạng có điều kiện khi được sử dụng có chọn lọc, hợp lí",
       "Vì việc lạm dụng màu sắc hoàn toàn không gây ra bất kì ảnh hưởng nào đến khả năng đọc hiểu bảng dữ liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì khi có quá nhiều màu sắc, kiểu định dạng khác nhau được áp dụng đồng thời trên cùng một bảng tính, mắt người xem sẽ khó tập trung phân biệt đâu mới thực sự là thông tin quan trọng cần chú ý, gây rối mắt, làm loãng đi hiệu quả nổi bật vốn có của định dạng có điều kiện khi được sử dụng có chọn lọc, hợp lí",
     "hint": "Khi có quá nhiều màu sắc, kiểu định dạng khác nhau áp dụng đồng thời, mắt người xem khó tập trung phân biệt đâu là thông tin quan trọng, gây rối mắt, làm loãng hiệu quả nổi bật vốn có khi sử dụng có chọn lọc.",
     "explanation": "Việc lạm dụng quá nhiều màu sắc, định dạng có điều kiện có thể phản tác dụng vì nguyên lí cơ bản của việc làm nổi bật thông tin bằng thị giác là tạo ra sự tương phản, khác biệt rõ rệt giữa phần cần chú ý và phần còn lại; nếu áp dụng quá nhiều loại màu sắc, kiểu định dạng khác nhau một cách tràn lan trên cùng một bảng tính, mọi phần của bảng dữ liệu đều trở nên \"nổi bật\" theo cách nào đó, khiến sự tương phản cần thiết bị triệt tiêu, mắt người xem sẽ cảm thấy rối, khó xác định ngay đâu mới thực sự là thông tin quan trọng, cần ưu tiên chú ý nhất; điều này làm giảm đáng kể, thậm chí phản tác dụng hoàn toàn hiệu quả truyền đạt thông tin trực quan mà định dạng có điều kiện đáng lẽ mang lại nếu được sử dụng một cách có chọn lọc, tập trung vào những trường hợp thực sự cần làm nổi bật."
@@ -2909,12 +2909,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc sử dụng các công cụ trực quan hoá dữ liệu như định dạng có điều kiện lại có ý nghĩa quan trọng trong việc giao tiếp, truyền đạt thông tin hiệu quả giữa những người không có chuyên môn sâu về phân tích số liệu.",
     "options": [
-      "Các công cụ trực quan hoá dữ liệu chuyển đổi những con số, dữ liệu thô khô khan thành hình ảnh, màu sắc dễ tiếp nhận, giúp cả những người không có chuyên môn sâu về phân tích số liệu vẫn có thể nhanh chóng nắm bắt được xu hướng, điểm bất thường quan trọng trong dữ liệu chỉ qua quan sát trực quan, từ đó thu hẹp khoảng cách trong việc hiểu, sử dụng thông tin dữ liệu giữa các đối tượng có trình độ chuyên môn khác nhau",
+      "Việc trực quan hoá dữ liệu bằng màu sắc, hình ảnh luôn luôn kém hiệu quả hơn nhiều so với trình bày bằng số liệu thô",
       "Các công cụ trực quan hoá dữ liệu hoàn toàn không có bất kì vai trò nào trong việc truyền đạt thông tin",
       "Chỉ những người có chuyên môn sâu về phân tích số liệu mới có khả năng đọc hiểu bất kì loại dữ liệu nào",
-      "Việc trực quan hoá dữ liệu bằng màu sắc, hình ảnh luôn luôn kém hiệu quả hơn nhiều so với trình bày bằng số liệu thô"
+      "Các công cụ trực quan hoá dữ liệu chuyển đổi những con số, dữ liệu thô khô khan thành hình ảnh, màu sắc dễ tiếp nhận, giúp cả những người không có chuyên môn sâu về phân tích số liệu vẫn có thể nhanh chóng nắm bắt được xu hướng, điểm bất thường quan trọng trong dữ liệu chỉ qua quan sát trực quan, từ đó thu hẹp khoảng cách trong việc hiểu, sử dụng thông tin dữ liệu giữa các đối tượng có trình độ chuyên môn khác nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Các công cụ trực quan hoá dữ liệu chuyển đổi những con số, dữ liệu thô khô khan thành hình ảnh, màu sắc dễ tiếp nhận, giúp cả những người không có chuyên môn sâu về phân tích số liệu vẫn có thể nhanh chóng nắm bắt được xu hướng, điểm bất thường quan trọng trong dữ liệu chỉ qua quan sát trực quan, từ đó thu hẹp khoảng cách trong việc hiểu, sử dụng thông tin dữ liệu giữa các đối tượng có trình độ chuyên môn khác nhau",
     "hint": "Các công cụ trực quan hoá chuyển đổi con số, dữ liệu thô khô khan thành hình ảnh, màu sắc dễ tiếp nhận, giúp cả người không có chuyên môn sâu vẫn nắm bắt được xu hướng, điểm bất thường quan trọng qua quan sát trực quan.",
     "explanation": "Việc sử dụng các công cụ trực quan hoá dữ liệu như định dạng có điều kiện có ý nghĩa quan trọng trong giao tiếp thông tin vì những công cụ này có khả năng chuyển đổi những dữ liệu số thô, vốn có thể khô khan, khó nắm bắt trực tiếp đối với người không có nền tảng chuyên môn sâu về phân tích số liệu, thành những tín hiệu hình ảnh, màu sắc trực quan, dễ tiếp nhận hơn nhiều thông qua thị giác; nhờ sự chuyển đổi này, ngay cả những người không thông thạo về các phương pháp phân tích thống kê phức tạp vẫn có thể nhanh chóng nắm bắt được những xu hướng chung, cũng như nhận diện được các điểm dữ liệu bất thường quan trọng chỉ thông qua việc quan sát trực quan màu sắc, hình ảnh được thể hiện, mà không cần phải hiểu sâu về ý nghĩa toán học đằng sau từng con số cụ thể; nhờ khả năng \"phổ cập hoá\" việc hiểu dữ liệu này, các công cụ trực quan hoá góp phần quan trọng vào việc thu hẹp khoảng cách trong khả năng tiếp cận, sử dụng thông tin dữ liệu giữa những đối tượng có trình độ chuyên môn khác nhau trong một tổ chức hay cộng đồng, giúp việc giao tiếp, ra quyết định dựa trên dữ liệu trở nên hiệu quả, bao trùm hơn."
@@ -2951,12 +2951,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bộ biểu tượng (icon set) trong định dạng có điều kiện dùng để",
     "options": [
-      "hiển thị các biểu tượng trực quan (như mũi tên, đèn giao thông) tương ứng với mức độ của giá trị",
-      "chỉ hiển thị chữ số mà không có bất kì yếu tố hình ảnh nào",
+      "chỉ dùng để trang trí, không phản ánh bất kì thông tin nào về dữ liệu",
       "hoàn toàn không thể áp dụng cho bất kì loại dữ liệu số nào",
-      "chỉ dùng để trang trí, không phản ánh bất kì thông tin nào về dữ liệu"
+      "hiển thị các biểu tượng trực quan (như mũi tên, đèn giao thông) tương ứng với mức độ của giá trị",
+      "chỉ hiển thị chữ số mà không có bất kì yếu tố hình ảnh nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "hiển thị các biểu tượng trực quan (như mũi tên, đèn giao thông) tương ứng với mức độ của giá trị",
     "hint": "Bộ biểu tượng dùng để hiển thị các biểu tượng trực quan tương ứng với mức độ của giá trị.",
     "explanation": "Bộ biểu tượng (icon set) trong định dạng có điều kiện dùng để hiển thị các biểu tượng trực quan (như mũi tên lên/xuống, đèn giao thông xanh/vàng/đỏ) tương ứng với mức độ của giá trị dữ liệu, giúp người xem nhanh chóng nhận biết xu hướng, mức độ đạt yêu cầu."
@@ -2972,12 +2972,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng bộ biểu tượng (icon set) để phân loại mức độ đạt yêu cầu (như đèn giao thông xanh/vàng/đỏ cho kết quả học tập) lại trực quan, dễ hiểu hơn so với chỉ hiển thị con số thuần tuý?",
     "options": [
-      "Vì các biểu tượng trực quan như đèn giao thông đã mang sẵn ý nghĩa quen thuộc, phổ biến trong nhận thức chung của con người (xanh là tốt, đỏ là cần chú ý), giúp người xem có thể diễn giải ngay ý nghĩa của dữ liệu chỉ bằng cách nhìn màu sắc, hình dạng biểu tượng mà không cần phải tính toán, so sánh con số với ngưỡng nào đó trong đầu",
       "Vì việc hiển thị con số thuần tuý luôn luôn trực quan, dễ hiểu hơn nhiều so với sử dụng bộ biểu tượng",
       "Vì bộ biểu tượng hoàn toàn không mang bất kì ý nghĩa nhận thức nào đối với người xem",
-      "Vì con người hoàn toàn không có bất kì liên tưởng nào giữa màu sắc, hình dạng biểu tượng với ý nghĩa cụ thể"
+      "Vì con người hoàn toàn không có bất kì liên tưởng nào giữa màu sắc, hình dạng biểu tượng với ý nghĩa cụ thể",
+      "Vì các biểu tượng trực quan như đèn giao thông đã mang sẵn ý nghĩa quen thuộc, phổ biến trong nhận thức chung của con người (xanh là tốt, đỏ là cần chú ý), giúp người xem có thể diễn giải ngay ý nghĩa của dữ liệu chỉ bằng cách nhìn màu sắc, hình dạng biểu tượng mà không cần phải tính toán, so sánh con số với ngưỡng nào đó trong đầu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì các biểu tượng trực quan như đèn giao thông đã mang sẵn ý nghĩa quen thuộc, phổ biến trong nhận thức chung của con người (xanh là tốt, đỏ là cần chú ý), giúp người xem có thể diễn giải ngay ý nghĩa của dữ liệu chỉ bằng cách nhìn màu sắc, hình dạng biểu tượng mà không cần phải tính toán, so sánh con số với ngưỡng nào đó trong đầu",
     "hint": "Các biểu tượng trực quan như đèn giao thông đã mang sẵn ý nghĩa quen thuộc, phổ biến trong nhận thức chung (xanh là tốt, đỏ là cần chú ý), giúp diễn giải ngay ý nghĩa dữ liệu mà không cần tính toán, so sánh con số.",
     "explanation": "Việc sử dụng bộ biểu tượng trực quan, dễ hiểu hơn vì những biểu tượng như đèn giao thông đã mang sẵn một ý nghĩa quy ước, phổ biến, quen thuộc trong nhận thức chung của con người từ trước (màu xanh thường được liên tưởng đến sự an toàn, tốt đẹp; màu đỏ thường được liên tưởng đến sự nguy hiểm, cần chú ý); khi áp dụng những biểu tượng mang ý nghĩa quy ước sẵn có này vào việc phân loại dữ liệu, người xem có thể ngay lập tức diễn giải, hiểu được ý nghĩa của dữ liệu chỉ đơn thuần bằng cách quan sát màu sắc, hình dạng biểu tượng, mà không cần phải dừng lại để tính toán, so sánh con số cụ thể với một ngưỡng giá trị nào đó trong đầu, điều này giúp quá trình tiếp nhận, hiểu thông tin diễn ra nhanh chóng, trực quan hơn nhiều so với chỉ hiển thị con số thuần tuý."
@@ -2993,12 +2993,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biểu đồ cột (bar/column chart) thường phù hợp để",
     "options": [
-      "so sánh giá trị giữa các nhóm dữ liệu khác nhau một cách trực quan",
-      "chỉ dùng để thể hiện tỉ lệ phần trăm của các thành phần trong một tổng thể",
       "chỉ dùng để hiển thị xu hướng biến đổi liên tục theo thời gian",
-      "hoàn toàn không thể sử dụng để so sánh bất kì loại dữ liệu nào"
+      "chỉ dùng để thể hiện tỉ lệ phần trăm của các thành phần trong một tổng thể",
+      "hoàn toàn không thể sử dụng để so sánh bất kì loại dữ liệu nào",
+      "so sánh giá trị giữa các nhóm dữ liệu khác nhau một cách trực quan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "so sánh giá trị giữa các nhóm dữ liệu khác nhau một cách trực quan",
     "hint": "Biểu đồ cột thường phù hợp để so sánh giá trị giữa các nhóm dữ liệu khác nhau một cách trực quan.",
     "explanation": "Biểu đồ cột (bar/column chart) thường phù hợp để so sánh giá trị giữa các nhóm dữ liệu khác nhau một cách trực quan, ví dụ so sánh doanh số bán hàng giữa các tháng hoặc giữa các sản phẩm khác nhau."
@@ -3014,12 +3014,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biểu đồ tròn (pie chart) thường phù hợp để",
     "options": [
-      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
-      "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
+      "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào",
       "chỉ dùng để thể hiện xu hướng biến đổi theo thời gian",
-      "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào"
+      "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
+      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
     "hint": "Biểu đồ tròn thường phù hợp để thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể.",
     "explanation": "Biểu đồ tròn (pie chart) thường phù hợp để thể hiện tỉ lệ phần trăm đóng góp của từng thành phần riêng lẻ trong một tổng thể chung, ví dụ thể hiện tỉ lệ phân bổ ngân sách cho các hạng mục chi tiêu khác nhau."
@@ -3035,12 +3035,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biểu đồ đường (line chart) thường phù hợp để",
     "options": [
+      "chỉ dùng để so sánh giá trị tại một thời điểm duy nhất, không có yếu tố thời gian",
       "thể hiện xu hướng biến đổi của một đại lượng liên tục theo thời gian",
       "chỉ dùng để thể hiện tỉ lệ phần trăm của các thành phần trong một tổng thể",
-      "chỉ dùng để so sánh giá trị tại một thời điểm duy nhất, không có yếu tố thời gian",
       "hoàn toàn không thể hiện được bất kì xu hướng biến đổi nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "thể hiện xu hướng biến đổi của một đại lượng liên tục theo thời gian",
     "hint": "Biểu đồ đường thường phù hợp để thể hiện xu hướng biến đổi của một đại lượng liên tục theo thời gian.",
     "explanation": "Biểu đồ đường (line chart) thường phù hợp để thể hiện xu hướng biến đổi của một đại lượng liên tục theo thời gian, ví dụ thể hiện sự biến đổi nhiệt độ trong một ngày hoặc doanh thu qua các tháng trong năm."
@@ -3057,8 +3057,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Trước khi tạo biểu đồ, người dùng cần",
     "options": [
       "chọn đúng vùng dữ liệu cần thể hiện trên biểu đồ",
-      "xoá toàn bộ dữ liệu gốc trong bảng tính trước",
       "không cần thực hiện bất kì thao tác chuẩn bị nào",
+      "xoá toàn bộ dữ liệu gốc trong bảng tính trước",
       "chỉ cần chọn một ô tính duy nhất, không cần chọn cả vùng dữ liệu"
     ],
     "correctIndex": 0,
@@ -3119,12 +3119,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng lựa chọn, thiết kế biểu đồ phù hợp với từng loại dữ liệu, mục đích trình bày lại được coi là một kĩ năng giao tiếp dữ liệu (data communication) quan trọng, không kém phần cần thiết so với khả năng tính toán, xử lí dữ liệu.",
     "options": [
-      "Việc tính toán, xử lí dữ liệu chính xác chỉ là bước đầu trong quy trình phân tích, nếu kết quả không được trình bày một cách trực quan, dễ hiểu, phù hợp với đối tượng người xem, giá trị của toàn bộ công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người ra quyết định hay người tiếp nhận thông tin, do đó kĩ năng lựa chọn, thiết kế biểu đồ phù hợp đóng vai trò như \"cầu nối\" quan trọng giữa kết quả phân tích và người tiếp nhận",
+      "Người xem luôn luôn có thể hiểu chính xác kết quả phân tích dữ liệu bất kể cách thức trình bày như thế nào",
       "Việc tính toán, xử lí dữ liệu chính xác luôn luôn quan trọng hơn nhiều so với cách thức trình bày kết quả",
       "Kĩ năng lựa chọn, thiết kế biểu đồ hoàn toàn không có bất kì vai trò nào trong việc truyền đạt kết quả phân tích dữ liệu",
-      "Người xem luôn luôn có thể hiểu chính xác kết quả phân tích dữ liệu bất kể cách thức trình bày như thế nào"
+      "Việc tính toán, xử lí dữ liệu chính xác chỉ là bước đầu trong quy trình phân tích, nếu kết quả không được trình bày một cách trực quan, dễ hiểu, phù hợp với đối tượng người xem, giá trị của toàn bộ công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người ra quyết định hay người tiếp nhận thông tin, do đó kĩ năng lựa chọn, thiết kế biểu đồ phù hợp đóng vai trò như \"cầu nối\" quan trọng giữa kết quả phân tích và người tiếp nhận"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc tính toán, xử lí dữ liệu chính xác chỉ là bước đầu trong quy trình phân tích, nếu kết quả không được trình bày một cách trực quan, dễ hiểu, phù hợp với đối tượng người xem, giá trị của toàn bộ công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người ra quyết định hay người tiếp nhận thông tin, do đó kĩ năng lựa chọn, thiết kế biểu đồ phù hợp đóng vai trò như \"cầu nối\" quan trọng giữa kết quả phân tích và người tiếp nhận",
     "hint": "Tính toán, xử lí dữ liệu chính xác chỉ là bước đầu, nếu kết quả không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận.",
     "explanation": "Khả năng lựa chọn, thiết kế biểu đồ phù hợp được coi là kĩ năng giao tiếp dữ liệu quan trọng vì quy trình phân tích dữ liệu không kết thúc ở bước tính toán, xử lí ra được những con số, kết quả chính xác, mà còn cần một bước quan trọng không kém là truyền đạt những kết quả đó đến người tiếp nhận (người ra quyết định, đồng nghiệp, khách hàng) một cách hiệu quả, dễ hiểu; nếu kết quả phân tích dù chính xác đến đâu nhưng được trình bày bằng một loại biểu đồ không phù hợp, hoặc thiếu các yếu tố hỗ trợ như tiêu đề, chú thích rõ ràng, người tiếp nhận thông tin có thể gặp khó khăn trong việc nắm bắt, hiểu đúng ý nghĩa, thậm chí hiểu sai hoàn toàn thông điệp mà dữ liệu muốn truyền tải, khiến toàn bộ công sức phân tích trước đó không phát huy được giá trị thực sự của nó trong việc thuyết phục, hỗ trợ ra quyết định; chính vì đóng vai trò như một \"cầu nối\" thiết yếu, không thể thiếu giữa kết quả phân tích kĩ thuật và khả năng tiếp nhận, hiểu đúng của con người, kĩ năng lựa chọn, thiết kế biểu đồ phù hợp với từng loại dữ liệu, mục đích và đối tượng trình bày cụ thể được coi là một kĩ năng giao tiếp dữ liệu quan trọng, có giá trị ngang hàng với khả năng tính toán, xử lí dữ liệu về mặt tạo ra giá trị thực tiễn cuối cùng."
@@ -3161,12 +3161,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi tạo biểu đồ, việc lựa chọn đúng cột/hàng làm nhãn trục (axis label) giúp",
     "options": [
-      "người xem hiểu đúng các giá trị trên biểu đồ đang đại diện cho đối tượng, thời điểm nào",
       "hoàn toàn không ảnh hưởng đến khả năng đọc hiểu biểu đồ",
       "khiến biểu đồ không thể hiển thị được bất kì dữ liệu nào",
-      "chỉ có tác dụng trang trí, không liên quan đến nội dung dữ liệu"
+      "chỉ có tác dụng trang trí, không liên quan đến nội dung dữ liệu",
+      "người xem hiểu đúng các giá trị trên biểu đồ đang đại diện cho đối tượng, thời điểm nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "người xem hiểu đúng các giá trị trên biểu đồ đang đại diện cho đối tượng, thời điểm nào",
     "hint": "Việc này giúp người xem hiểu đúng các giá trị trên biểu đồ đang đại diện cho đối tượng, thời điểm nào.",
     "explanation": "Khi tạo biểu đồ, việc lựa chọn đúng cột/hàng làm nhãn trục giúp người xem hiểu đúng các giá trị trên biểu đồ đang đại diện cho đối tượng, thời điểm cụ thể nào (ví dụ trục hoành thể hiện các tháng, trục tung thể hiện doanh số), tránh gây nhầm lẫn khi đọc biểu đồ."
@@ -3203,12 +3203,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hiệu ứng xuất hiện (entrance animation) trong phần mềm trình chiếu dùng để",
     "options": [
-      "tạo hiệu ứng chuyển động khi một đối tượng (văn bản, hình ảnh) xuất hiện trên slide",
       "chỉ dùng để xoá vĩnh viễn một đối tượng khỏi slide",
+      "tạo hiệu ứng chuyển động khi một đối tượng (văn bản, hình ảnh) xuất hiện trên slide",
       "chỉ dùng để thay đổi kích thước của toàn bộ tệp trình chiếu",
       "hoàn toàn không có bất kì tác dụng hiển thị nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tạo hiệu ứng chuyển động khi một đối tượng (văn bản, hình ảnh) xuất hiện trên slide",
     "hint": "Hiệu ứng xuất hiện dùng để tạo hiệu ứng chuyển động khi một đối tượng xuất hiện trên slide.",
     "explanation": "Hiệu ứng xuất hiện (entrance animation) trong phần mềm trình chiếu dùng để tạo hiệu ứng chuyển động sinh động khi một đối tượng như văn bản, hình ảnh bắt đầu xuất hiện trên slide, giúp bài trình chiếu thêm phần hấp dẫn."
@@ -3225,8 +3225,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Hiệu ứng chuyển slide (slide transition) là",
     "options": [
       "hiệu ứng chuyển động khi chuyển từ slide này sang slide tiếp theo",
-      "hiệu ứng chỉ áp dụng cho văn bản bên trong một slide duy nhất",
       "chỉ dùng để thay đổi màu nền của toàn bộ bài trình chiếu",
+      "hiệu ứng chỉ áp dụng cho văn bản bên trong một slide duy nhất",
       "hoàn toàn không liên quan đến việc chuyển đổi giữa các slide"
     ],
     "correctIndex": 0,
@@ -3268,8 +3268,8 @@ export const QUESTION_BANK_IT8 = [
     "options": [
       "phù hợp, không quá nhanh gây khó theo dõi cũng không quá chậm gây mất thời gian chờ đợi",
       "luôn luôn ở mức nhanh nhất có thể, bất kể nội dung",
-      "luôn luôn ở mức chậm nhất có thể, bất kể nội dung",
-      "không cần quan tâm đến thời gian hay tốc độ của hiệu ứng"
+      "không cần quan tâm đến thời gian hay tốc độ của hiệu ứng",
+      "luôn luôn ở mức chậm nhất có thể, bất kể nội dung"
     ],
     "correctIndex": 0,
     "correctAnswer": "phù hợp, không quá nhanh gây khó theo dõi cũng không quá chậm gây mất thời gian chờ đợi",
@@ -3308,12 +3308,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao hiệu ứng chuyển slide quá phức tạp, kéo dài lại có thể gây khó chịu cho người xem trong một buổi thuyết trình quan trọng, có giới hạn thời gian?",
     "options": [
-      "Vì mỗi hiệu ứng chuyển slide phức tạp, kéo dài sẽ chiếm dụng một khoảng thời gian đáng kể trước khi nội dung slide tiếp theo thực sự được hiển thị đầy đủ, nếu lặp lại qua nhiều slide trong một bài trình chiếu có giới hạn thời gian chặt chẽ, tổng thời gian bị \"lãng phí\" cho hiệu ứng chuyển động có thể tích luỹ đáng kể, làm giảm thời gian thực tế dành cho nội dung, đồng thời có thể khiến người xem cảm thấy sốt ruột, mất kiên nhẫn",
-      "Vì hiệu ứng chuyển slide phức tạp, kéo dài luôn luôn giúp tiết kiệm thời gian trình bày hơn so với chuyển slide đơn giản",
       "Vì thời gian của buổi thuyết trình hoàn toàn không bị ảnh hưởng bởi độ phức tạp của hiệu ứng chuyển slide",
-      "Vì người xem luôn luôn cảm thấy hài lòng, kiên nhẫn với bất kì độ dài, độ phức tạp nào của hiệu ứng chuyển slide"
+      "Vì mỗi hiệu ứng chuyển slide phức tạp, kéo dài sẽ chiếm dụng một khoảng thời gian đáng kể trước khi nội dung slide tiếp theo thực sự được hiển thị đầy đủ, nếu lặp lại qua nhiều slide trong một bài trình chiếu có giới hạn thời gian chặt chẽ, tổng thời gian bị \"lãng phí\" cho hiệu ứng chuyển động có thể tích luỹ đáng kể, làm giảm thời gian thực tế dành cho nội dung, đồng thời có thể khiến người xem cảm thấy sốt ruột, mất kiên nhẫn",
+      "Vì người xem luôn luôn cảm thấy hài lòng, kiên nhẫn với bất kì độ dài, độ phức tạp nào của hiệu ứng chuyển slide",
+      "Vì hiệu ứng chuyển slide phức tạp, kéo dài luôn luôn giúp tiết kiệm thời gian trình bày hơn so với chuyển slide đơn giản"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì mỗi hiệu ứng chuyển slide phức tạp, kéo dài sẽ chiếm dụng một khoảng thời gian đáng kể trước khi nội dung slide tiếp theo thực sự được hiển thị đầy đủ, nếu lặp lại qua nhiều slide trong một bài trình chiếu có giới hạn thời gian chặt chẽ, tổng thời gian bị \"lãng phí\" cho hiệu ứng chuyển động có thể tích luỹ đáng kể, làm giảm thời gian thực tế dành cho nội dung, đồng thời có thể khiến người xem cảm thấy sốt ruột, mất kiên nhẫn",
     "hint": "Mỗi hiệu ứng phức tạp, kéo dài chiếm dụng thời gian đáng kể trước khi nội dung slide tiếp theo hiển thị đầy đủ, nếu lặp lại qua nhiều slide trong bài trình bày có giới hạn thời gian, tổng thời gian lãng phí tích luỹ đáng kể.",
     "explanation": "Hiệu ứng chuyển slide quá phức tạp, kéo dài có thể gây khó chịu vì mỗi lần chuyển slide có sử dụng hiệu ứng phức tạp sẽ tiêu tốn một khoảng thời gian nhất định trước khi nội dung của slide tiếp theo được hiển thị hoàn chỉnh, sẵn sàng để người trình bày tiếp tục truyền đạt thông tin; trong một buổi thuyết trình quan trọng có giới hạn thời gian chặt chẽ, nếu hiệu ứng chuyển slide phức tạp, kéo dài này được lặp lại đều đặn qua hàng chục slide khác nhau trong toàn bộ bài trình chiếu, tổng thời gian bị tiêu tốn một cách không cần thiết cho các hiệu ứng chuyển động này có thể tích luỹ lại thành một khoảng thời gian đáng kể, làm giảm thời gian thực tế còn lại để trình bày, giải thích nội dung cốt lõi; đồng thời, việc phải chờ đợi lặp đi lặp lại qua từng lần chuyển slide cũng có thể khiến người xem dần cảm thấy sốt ruột, mất kiên nhẫn, ảnh hưởng tiêu cực đến trải nghiệm theo dõi tổng thể của buổi thuyết trình."
@@ -3371,12 +3371,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hiệu ứng thoát (exit animation) trong phần mềm trình chiếu dùng để",
     "options": [
-      "tạo hiệu ứng chuyển động khi một đối tượng biến mất khỏi slide",
       "chỉ dùng khi một đối tượng lần đầu xuất hiện trên slide",
+      "hoàn toàn không liên quan đến việc một đối tượng biến mất hay xuất hiện",
       "chỉ dùng để làm nổi bật một đối tượng đã có sẵn mà không biến mất",
-      "hoàn toàn không liên quan đến việc một đối tượng biến mất hay xuất hiện"
+      "tạo hiệu ứng chuyển động khi một đối tượng biến mất khỏi slide"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tạo hiệu ứng chuyển động khi một đối tượng biến mất khỏi slide",
     "hint": "Hiệu ứng thoát dùng để tạo hiệu ứng chuyển động khi một đối tượng biến mất khỏi slide.",
     "explanation": "Hiệu ứng thoát (exit animation) trong phần mềm trình chiếu dùng để tạo hiệu ứng chuyển động sinh động khi một đối tượng như văn bản, hình ảnh biến mất khỏi slide, thường được dùng trước khi chuyển sang nội dung tiếp theo."
@@ -3413,12 +3413,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi thực hiện một dự án tổng hợp kết hợp bảng tính và trình chiếu, bước đầu tiên nên là",
     "options": [
-      "xác định rõ mục tiêu, nội dung cần trình bày trước khi bắt tay vào thao tác trên phần mềm",
-      "bắt đầu ngay việc thêm hiệu ứng động mà không cần xác định nội dung trước",
       "chỉ cần sao chép nguyên bản dự án của người khác mà không cần điều chỉnh",
+      "bắt đầu ngay việc thêm hiệu ứng động mà không cần xác định nội dung trước",
+      "xác định rõ mục tiêu, nội dung cần trình bày trước khi bắt tay vào thao tác trên phần mềm",
       "bỏ qua hoàn toàn bước lập kế hoạch, thực hiện ngẫu nhiên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "xác định rõ mục tiêu, nội dung cần trình bày trước khi bắt tay vào thao tác trên phần mềm",
     "hint": "Bước đầu tiên nên là xác định rõ mục tiêu, nội dung cần trình bày trước khi bắt tay vào thao tác trên phần mềm.",
     "explanation": "Khi thực hiện một dự án tổng hợp, bước đầu tiên nên là xác định rõ mục tiêu, nội dung cốt lõi cần trình bày, sau đó mới quyết định cách thức sử dụng bảng tính để xử lí dữ liệu và trình chiếu để trình bày kết quả một cách phù hợp."
@@ -3434,12 +3434,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc chèn một biểu đồ đã tạo từ phần mềm bảng tính vào phần mềm trình chiếu giúp",
     "options": [
-      "trực tiếp minh hoạ, hỗ trợ trình bày kết quả phân tích dữ liệu một cách trực quan",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc trình bày",
       "khiến tệp trình chiếu không thể mở được nữa",
-      "chỉ có thể thực hiện được nếu xoá bỏ toàn bộ nội dung văn bản khác trên slide"
+      "chỉ có thể thực hiện được nếu xoá bỏ toàn bộ nội dung văn bản khác trên slide",
+      "trực tiếp minh hoạ, hỗ trợ trình bày kết quả phân tích dữ liệu một cách trực quan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "trực tiếp minh hoạ, hỗ trợ trình bày kết quả phân tích dữ liệu một cách trực quan",
     "hint": "Việc chèn biểu đồ giúp trực tiếp minh hoạ, hỗ trợ trình bày kết quả phân tích dữ liệu một cách trực quan.",
     "explanation": "Việc chèn một biểu đồ đã tạo từ phần mềm bảng tính vào phần mềm trình chiếu giúp trực tiếp minh hoạ, hỗ trợ trình bày kết quả phân tích dữ liệu một cách trực quan, sinh động ngay trong bài thuyết trình mà không cần chuyển đổi định dạng phức tạp."
@@ -3455,12 +3455,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi trình bày kết quả một dự án phân tích dữ liệu trước lớp, người trình bày nên",
     "options": [
-      "chuẩn bị kĩ nội dung, tập luyện trước để trình bày rõ ràng, mạch lạc, đúng thời gian quy định",
-      "hoàn toàn không cần chuẩn bị hay tập luyện trước khi trình bày",
       "trình bày càng dài dòng, càng nhiều chi tiết không liên quan càng tốt",
+      "hoàn toàn không cần chuẩn bị hay tập luyện trước khi trình bày",
+      "chuẩn bị kĩ nội dung, tập luyện trước để trình bày rõ ràng, mạch lạc, đúng thời gian quy định",
       "chỉ cần đọc nguyên văn toàn bộ nội dung trên slide mà không cần giải thích thêm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "chuẩn bị kĩ nội dung, tập luyện trước để trình bày rõ ràng, mạch lạc, đúng thời gian quy định",
     "hint": "Người trình bày nên chuẩn bị kĩ nội dung, tập luyện trước để trình bày rõ ràng, mạch lạc, đúng thời gian quy định.",
     "explanation": "Khi trình bày kết quả một dự án trước lớp, người trình bày nên chuẩn bị kĩ nội dung, tập luyện trước để có thể trình bày một cách rõ ràng, mạch lạc, đúng thời gian quy định, đồng thời sẵn sàng trả lời các câu hỏi có thể phát sinh từ người nghe."
@@ -3476,12 +3476,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc kiểm tra lại toàn bộ bài trình chiếu, bảng tính trước khi nộp/trình bày chính thức giúp",
     "options": [
-      "phát hiện và sửa chữa kịp thời các lỗi sai sót về nội dung, định dạng trước khi quá muộn",
-      "hoàn toàn không mang lại bất kì lợi ích nào",
       "chỉ nên thực hiện sau khi đã trình bày xong, không cần kiểm tra trước",
+      "hoàn toàn không mang lại bất kì lợi ích nào",
+      "phát hiện và sửa chữa kịp thời các lỗi sai sót về nội dung, định dạng trước khi quá muộn",
       "khiến dự án trở nên phức tạp hơn một cách không cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "phát hiện và sửa chữa kịp thời các lỗi sai sót về nội dung, định dạng trước khi quá muộn",
     "hint": "Việc kiểm tra lại giúp phát hiện và sửa chữa kịp thời các lỗi sai sót về nội dung, định dạng trước khi quá muộn.",
     "explanation": "Việc kiểm tra lại toàn bộ bài trình chiếu, bảng tính trước khi nộp hoặc trình bày chính thức giúp phát hiện và kịp thời sửa chữa các lỗi sai sót về nội dung, công thức tính toán, hay định dạng trước khi quá muộn, tránh những sai sót đáng tiếc trong buổi trình bày chính thức."
@@ -3518,12 +3518,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phân công nhiệm vụ rõ ràng, hợp lí giữa các thành viên khi thực hiện một dự án nhóm (kết hợp bảng tính, trình chiếu) lại quan trọng đối với hiệu quả, chất lượng của dự án cuối cùng?",
     "options": [
-      "Vì sự phân công rõ ràng giúp mỗi thành viên biết chính xác phần việc mình cần chịu trách nhiệm, tránh tình trạng chồng chéo công việc hoặc bỏ sót nhiệm vụ do không ai đảm nhận, đồng thời tận dụng được thế mạnh, sở trường riêng của từng thành viên (như người giỏi xử lí dữ liệu, người giỏi thiết kế trình bày) để nâng cao chất lượng tổng thể của dự án",
+      "Vì một dự án nhóm luôn luôn đạt hiệu quả cao nhất khi không có bất kì sự phân công nhiệm vụ rõ ràng nào",
       "Vì việc phân công nhiệm vụ hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả của dự án nhóm",
-      "Vì mỗi thành viên trong nhóm nên tự ý làm bất kì phần việc nào mình thích mà không cần có sự phân công thống nhất",
-      "Vì một dự án nhóm luôn luôn đạt hiệu quả cao nhất khi không có bất kì sự phân công nhiệm vụ rõ ràng nào"
+      "Vì sự phân công rõ ràng giúp mỗi thành viên biết chính xác phần việc mình cần chịu trách nhiệm, tránh tình trạng chồng chéo công việc hoặc bỏ sót nhiệm vụ do không ai đảm nhận, đồng thời tận dụng được thế mạnh, sở trường riêng của từng thành viên (như người giỏi xử lí dữ liệu, người giỏi thiết kế trình bày) để nâng cao chất lượng tổng thể của dự án",
+      "Vì mỗi thành viên trong nhóm nên tự ý làm bất kì phần việc nào mình thích mà không cần có sự phân công thống nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì sự phân công rõ ràng giúp mỗi thành viên biết chính xác phần việc mình cần chịu trách nhiệm, tránh tình trạng chồng chéo công việc hoặc bỏ sót nhiệm vụ do không ai đảm nhận, đồng thời tận dụng được thế mạnh, sở trường riêng của từng thành viên (như người giỏi xử lí dữ liệu, người giỏi thiết kế trình bày) để nâng cao chất lượng tổng thể của dự án",
     "hint": "Sự phân công rõ ràng giúp mỗi thành viên biết chính xác phần việc mình cần chịu trách nhiệm, tránh chồng chéo hoặc bỏ sót nhiệm vụ, đồng thời tận dụng được thế mạnh, sở trường riêng của từng thành viên.",
     "explanation": "Việc phân công nhiệm vụ rõ ràng, hợp lí giữa các thành viên quan trọng đối với hiệu quả của dự án nhóm vì khi mỗi thành viên biết chính xác phần việc cụ thể mình cần chịu trách nhiệm thực hiện, tình trạng chồng chéo công việc (nhiều người cùng làm một việc, gây lãng phí nguồn lực) hoặc bỏ sót nhiệm vụ (không ai đảm nhận một phần việc quan trọng nào đó) có thể được hạn chế đáng kể; hơn nữa, sự phân công hợp lí còn cho phép nhóm tận dụng tối đa thế mạnh, sở trường riêng biệt của từng thành viên, ví dụ giao nhiệm vụ xử lí, phân tích dữ liệu bằng bảng tính cho thành viên giỏi về tính toán, logic, trong khi giao nhiệm vụ thiết kế, trình bày nội dung trên phần mềm trình chiếu cho thành viên có khiếu thẩm mĩ, trình bày tốt hơn, nhờ đó chất lượng tổng thể của sản phẩm dự án cuối cùng thường được nâng cao đáng kể so với khi phân công nhiệm vụ một cách ngẫu nhiên, không cân nhắc đến năng lực, sở trường của từng cá nhân."
@@ -3539,12 +3539,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao kĩ năng thực hiện một dự án tổng hợp, kết hợp nhiều công cụ phần mềm khác nhau (bảng tính, trình chiếu) lại phản ánh một năng lực bậc cao hơn so với việc chỉ thành thạo sử dụng riêng lẻ từng công cụ.",
     "options": [
+      "Không có bất kì sự khác biệt nào về mức độ năng lực giữa việc thành thạo riêng lẻ từng công cụ và việc thực hiện một dự án tổng hợp",
       "Việc thực hiện thành công một dự án tổng hợp đòi hỏi không chỉ kĩ năng thao tác thành thạo từng phần mềm riêng lẻ, mà còn đòi hỏi năng lực tư duy hệ thống để lập kế hoạch tổng thể, xác định cách thức các công cụ khác nhau bổ trợ, kết nối với nhau trong một quy trình làm việc thống nhất (từ thu thập, xử lí dữ liệu bằng bảng tính đến trình bày kết quả bằng trình chiếu), đây là một năng lực tổng hợp, phản ánh khả năng giải quyết vấn đề toàn diện, gần với những yêu cầu thực tế của công việc chuyên nghiệp hơn nhiều so với việc chỉ thành thạo một kĩ năng đơn lẻ, tách biệt",
       "Việc thành thạo sử dụng riêng lẻ từng công cụ phần mềm luôn luôn phản ánh năng lực cao hơn nhiều so với việc thực hiện một dự án tổng hợp",
-      "Việc thực hiện một dự án tổng hợp hoàn toàn không đòi hỏi bất kì năng lực tư duy nào vượt trội hơn so với sử dụng riêng lẻ từng công cụ",
-      "Không có bất kì sự khác biệt nào về mức độ năng lực giữa việc thành thạo riêng lẻ từng công cụ và việc thực hiện một dự án tổng hợp"
+      "Việc thực hiện một dự án tổng hợp hoàn toàn không đòi hỏi bất kì năng lực tư duy nào vượt trội hơn so với sử dụng riêng lẻ từng công cụ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việc thực hiện thành công một dự án tổng hợp đòi hỏi không chỉ kĩ năng thao tác thành thạo từng phần mềm riêng lẻ, mà còn đòi hỏi năng lực tư duy hệ thống để lập kế hoạch tổng thể, xác định cách thức các công cụ khác nhau bổ trợ, kết nối với nhau trong một quy trình làm việc thống nhất (từ thu thập, xử lí dữ liệu bằng bảng tính đến trình bày kết quả bằng trình chiếu), đây là một năng lực tổng hợp, phản ánh khả năng giải quyết vấn đề toàn diện, gần với những yêu cầu thực tế của công việc chuyên nghiệp hơn nhiều so với việc chỉ thành thạo một kĩ năng đơn lẻ, tách biệt",
     "hint": "Thực hiện dự án tổng hợp đòi hỏi không chỉ kĩ năng thao tác từng phần mềm mà còn năng lực tư duy hệ thống để lập kế hoạch tổng thể, xác định cách các công cụ bổ trợ nhau trong một quy trình làm việc thống nhất, gần với yêu cầu công việc chuyên nghiệp hơn.",
     "explanation": "Kĩ năng thực hiện một dự án tổng hợp phản ánh năng lực bậc cao hơn vì việc hoàn thành thành công một dự án như vậy không chỉ đòi hỏi khả năng thao tác thành thạo về mặt kĩ thuật đối với từng phần mềm riêng lẻ (biết cách viết công thức trong bảng tính, biết cách tạo hiệu ứng trong trình chiếu), mà quan trọng hơn còn đòi hỏi một năng lực tư duy hệ thống ở tầm cao hơn, đó là khả năng lập kế hoạch tổng thể cho toàn bộ dự án, xác định được logic, trình tự công việc hợp lí (thu thập dữ liệu thô, xử lí, phân tích dữ liệu bằng các công cụ, hàm tính toán trong bảng tính, sau đó chọn lọc, trình bày kết quả một cách trực quan, thuyết phục thông qua phần mềm trình chiếu), cũng như khả năng nhận diện, kết nối cách thức mà các công cụ phần mềm khác nhau có thể bổ trợ, phối hợp hiệu quả với nhau trong một quy trình làm việc thống nhất, xuyên suốt; năng lực tư duy hệ thống, khả năng giải quyết vấn đề một cách toàn diện này gần gũi, tương đồng hơn nhiều với những yêu cầu thực tế mà một người sẽ gặp phải trong môi trường công việc chuyên nghiệp sau này (nơi hiếm khi một nhiệm vụ chỉ đòi hỏi sử dụng một công cụ đơn lẻ, tách biệt), so với việc chỉ đơn thuần thành thạo thao tác kĩ thuật của riêng lẻ từng công cụ mà thiếu đi khả năng kết nối, vận dụng chúng một cách tổng thể, có hệ thống để giải quyết một vấn đề, dự án thực tế cụ thể."
@@ -3560,12 +3560,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc lưu tệp bảng tính và tệp trình chiếu theo tên gọi rõ ràng, có quy tắc thống nhất khi thực hiện dự án nhóm giúp",
     "options": [
-      "các thành viên trong nhóm dễ dàng tìm kiếm, quản lí, tránh nhầm lẫn giữa các phiên bản khác nhau",
       "khiến các thành viên trong nhóm không thể mở được tệp của nhau",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc làm việc nhóm",
+      "các thành viên trong nhóm dễ dàng tìm kiếm, quản lí, tránh nhầm lẫn giữa các phiên bản khác nhau",
       "chỉ có tác dụng khi làm việc cá nhân, không có tác dụng khi làm việc nhóm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "các thành viên trong nhóm dễ dàng tìm kiếm, quản lí, tránh nhầm lẫn giữa các phiên bản khác nhau",
     "hint": "Việc này giúp các thành viên trong nhóm dễ dàng tìm kiếm, quản lí, tránh nhầm lẫn giữa các phiên bản khác nhau.",
     "explanation": "Việc lưu tệp theo tên gọi rõ ràng, có quy tắc thống nhất (ví dụ ghi rõ tên nhóm, ngày cập nhật) khi thực hiện dự án nhóm giúp các thành viên dễ dàng tìm kiếm, quản lí, tránh nhầm lẫn giữa nhiều phiên bản tệp khác nhau trong quá trình làm việc chung."
@@ -3581,12 +3581,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc thống nhất định dạng, phong cách trình bày (font chữ, màu sắc, bố cục) giữa các thành viên trong nhóm trước khi ghép nối các phần việc lại với nhau lại là một bước quan trọng, không nên bỏ qua?",
     "options": [
-      "Vì nếu mỗi thành viên tự do sử dụng phong cách trình bày khác nhau mà không có sự thống nhất trước, sản phẩm cuối cùng khi ghép nối lại sẽ trông thiếu nhất quán, thiếu chuyên nghiệp, gây khó chịu cho người xem do sự thay đổi đột ngột về hình thức giữa các phần khác nhau của cùng một bài trình chiếu hay bảng tính",
-      "Vì việc thống nhất định dạng, phong cách trình bày hoàn toàn không ảnh hưởng đến chất lượng của sản phẩm cuối cùng",
+      "Vì sản phẩm cuối cùng luôn luôn trông chuyên nghiệp bất kể có sự thống nhất về định dạng hay không",
       "Vì mỗi thành viên nên tự do sử dụng phong cách trình bày hoàn toàn khác nhau để tạo sự đa dạng cho sản phẩm",
-      "Vì sản phẩm cuối cùng luôn luôn trông chuyên nghiệp bất kể có sự thống nhất về định dạng hay không"
+      "Vì việc thống nhất định dạng, phong cách trình bày hoàn toàn không ảnh hưởng đến chất lượng của sản phẩm cuối cùng",
+      "Vì nếu mỗi thành viên tự do sử dụng phong cách trình bày khác nhau mà không có sự thống nhất trước, sản phẩm cuối cùng khi ghép nối lại sẽ trông thiếu nhất quán, thiếu chuyên nghiệp, gây khó chịu cho người xem do sự thay đổi đột ngột về hình thức giữa các phần khác nhau của cùng một bài trình chiếu hay bảng tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nếu mỗi thành viên tự do sử dụng phong cách trình bày khác nhau mà không có sự thống nhất trước, sản phẩm cuối cùng khi ghép nối lại sẽ trông thiếu nhất quán, thiếu chuyên nghiệp, gây khó chịu cho người xem do sự thay đổi đột ngột về hình thức giữa các phần khác nhau của cùng một bài trình chiếu hay bảng tính",
     "hint": "Nếu mỗi thành viên tự do sử dụng phong cách khác nhau mà không thống nhất trước, sản phẩm cuối cùng khi ghép nối sẽ thiếu nhất quán, thiếu chuyên nghiệp, gây khó chịu do thay đổi đột ngột về hình thức.",
     "explanation": "Việc thống nhất định dạng, phong cách trình bày trước khi ghép nối các phần việc là bước quan trọng vì nếu mỗi thành viên trong nhóm tự do lựa chọn font chữ, màu sắc, bố cục theo sở thích cá nhân mà không có sự thống nhất chung từ trước, khi các phần việc riêng lẻ được ghép nối lại thành một sản phẩm hoàn chỉnh, sự khác biệt, thiếu đồng nhất về mặt hình thức giữa các phần khác nhau sẽ trở nên rất rõ rệt, khiến sản phẩm cuối cùng trông rời rạc, thiếu tính chuyên nghiệp; đặc biệt đối với người xem, sự thay đổi đột ngột, không nhất quán về hình thức trình bày giữa các phần khác nhau của cùng một bài trình chiếu hay bảng tính có thể gây cảm giác khó chịu, phân tán sự chú ý khỏi nội dung chính, làm giảm ấn tượng, hiệu quả tổng thể của sản phẩm nhóm."
@@ -3602,12 +3602,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc lưu trữ dự án nhóm trên dịch vụ lưu trữ đám mây dùng chung (thay vì chỉ trên máy của một thành viên) giúp",
     "options": [
-      "mọi thành viên trong nhóm đều có thể truy cập, cập nhật cùng một phiên bản dữ liệu",
       "chỉ duy nhất một thành viên có thể truy cập được dữ liệu dự án",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc làm việc nhóm",
+      "mọi thành viên trong nhóm đều có thể truy cập, cập nhật cùng một phiên bản dữ liệu",
       "khiến dữ liệu dự án dễ bị mất mát hơn nhiều so với lưu trên một máy duy nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "mọi thành viên trong nhóm đều có thể truy cập, cập nhật cùng một phiên bản dữ liệu",
     "hint": "Việc này giúp mọi thành viên trong nhóm đều có thể truy cập, cập nhật cùng một phiên bản dữ liệu.",
     "explanation": "Việc lưu trữ dự án nhóm trên dịch vụ lưu trữ đám mây dùng chung giúp mọi thành viên trong nhóm đều có thể truy cập, cập nhật cùng một phiên bản dữ liệu từ bất kì thiết bị nào có kết nối Internet, tránh tình trạng nhiều phiên bản dữ liệu khác nhau tồn tại rời rạc trên máy của từng thành viên."
@@ -3623,12 +3623,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thế hệ máy tính điện tử đầu tiên sử dụng linh kiện gì?",
     "options": [
+      "Vi mạch (IC)",
       "Đèn điện tử chân không",
       "Bóng bán dẫn (transistor)",
-      "Vi mạch (IC)",
       "Vi xử lý (microprocessor)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Đèn điện tử chân không",
     "hint": "Thế hệ thứ nhất sử dụng đèn điện tử chân không.",
     "explanation": "Thế hệ máy tính điện tử đầu tiên (1945-1955) sử dụng đèn điện tử chân không làm linh kiện chính."
@@ -3644,12 +3644,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hàm IF trong bảng tính được sử dụng để",
     "options": [
-      "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
       "chỉ dùng để tính tổng các giá trị trong một dãy ô",
+      "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
       "chỉ dùng để đếm số lượng ô trống trong bảng tính",
       "chỉ dùng để định dạng màu sắc cho ô tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đó đúng hay sai",
     "hint": "Hàm IF được sử dụng để kiểm tra một điều kiện và trả về một trong hai giá trị.",
     "explanation": "Hàm IF kiểm tra một điều kiện logic, trả về một giá trị nếu đúng và một giá trị khác nếu sai."
@@ -3665,12 +3665,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Tin giả (fake news) là gì?",
     "options": [
-      "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
       "Tên gọi khác của một loại phần mềm diệt virus",
+      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
+      "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
       "Một loại thiết bị phần cứng dùng để kết nối mạng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
     "hint": "Tin giả là thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc.",
     "explanation": "Tin giả là thông tin sai sự thật, thường được cố ý tạo ra, lan truyền với mục đích lừa dối, gây hiểu lầm."
@@ -3686,12 +3686,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biểu đồ tròn (pie chart) thường phù hợp để",
     "options": [
-      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
       "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
       "chỉ dùng để thể hiện xu hướng biến đổi theo thời gian",
+      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
       "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
     "hint": "Biểu đồ tròn thường phù hợp để thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể.",
     "explanation": "Biểu đồ tròn phù hợp thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể chung."
@@ -3707,12 +3707,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc chuyển từ đèn điện tử chân không sang bóng bán dẫn ở thế hệ máy tính thứ hai lại được coi là một bước tiến quan trọng?",
     "options": [
-      "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không",
-      "Vì bóng bán dẫn có kích thước lớn hơn nhiều so với đèn điện tử chân không",
+      "Vì việc chuyển đổi linh kiện không có bất kì ảnh hưởng nào đến hiệu năng máy tính",
       "Vì bóng bán dẫn hoàn toàn không có bất kì ưu điểm nào so với đèn điện tử chân không",
-      "Vì việc chuyển đổi linh kiện không có bất kì ảnh hưởng nào đến hiệu năng máy tính"
+      "Vì bóng bán dẫn có kích thước lớn hơn nhiều so với đèn điện tử chân không",
+      "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không",
     "hint": "Bóng bán dẫn nhỏ hơn, tiêu thụ ít điện hơn, toả ít nhiệt hơn và tin cậy hơn nhiều so với đèn điện tử chân không.",
     "explanation": "Bóng bán dẫn nhỏ gọn, tiêu thụ ít điện, toả ít nhiệt và bền hơn nhiều so với đèn điện tử chân không, giúp máy tính nhỏ gọn, ổn định hơn."
@@ -3728,12 +3728,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao hàm SUMIF lại hiệu quả hơn nhiều so với cộng thủ công khi cần tính tổng doanh số một mặt hàng cụ thể trong danh sách có hàng trăm dòng dữ liệu hỗn hợp?",
     "options": [
-      "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất",
-      "Vì hàm SUMIF chỉ có thể áp dụng cho dãy dữ liệu có tối đa 10 dòng",
       "Vì việc cộng thủ công từng giá trị luôn luôn nhanh hơn, chính xác hơn nhiều so với sử dụng hàm SUMIF",
-      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào"
+      "Vì hàm SUMIF chỉ có thể áp dụng cho dãy dữ liệu có tối đa 10 dòng",
+      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào",
+      "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất",
     "hint": "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất, trong khi cộng thủ công tốn thời gian, dễ sai sót.",
     "explanation": "Hàm SUMIF tự động quét, chỉ cộng giá trị thoả mãn điều kiện trong một công thức duy nhất, tiết kiệm nhiều thời gian, công sức so với rà soát, cộng thủ công từng dòng dữ liệu."
@@ -3749,12 +3749,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc trang bị cho học sinh khả năng tư duy phản biện khi tiếp nhận thông tin trên mạng lại quan trọng hơn việc chỉ cấm đoán sử dụng mạng xã hội.",
     "options": [
-      "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
       "Việc cấm đoán hoàn toàn học sinh sử dụng mạng xã hội luôn luôn là giải pháp hiệu quả, bền vững nhất",
       "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng",
-      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại"
+      "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại",
+      "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
     "hint": "Cấm đoán không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ chủ động, lâu dài.",
     "explanation": "Mạng xã hội đã là phần không thể tách rời của đời sống hiện đại, cấm đoán không khả thi lâu dài; tư duy phản biện giúp tự bảo vệ bền vững hơn dựa vào cấm đoán từ bên ngoài."
@@ -3770,12 +3770,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng lựa chọn, thiết kế biểu đồ phù hợp lại được coi là một kĩ năng giao tiếp dữ liệu quan trọng, không kém phần cần thiết so với khả năng tính toán, xử lí dữ liệu.",
     "options": [
-      "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
-      "Việc tính toán, xử lí dữ liệu chính xác luôn luôn quan trọng hơn nhiều so với cách thức trình bày kết quả",
       "Kĩ năng lựa chọn, thiết kế biểu đồ hoàn toàn không có bất kì vai trò nào trong việc truyền đạt kết quả phân tích dữ liệu",
-      "Người xem luôn luôn có thể hiểu chính xác kết quả phân tích dữ liệu bất kể cách thức trình bày như thế nào"
+      "Người xem luôn luôn có thể hiểu chính xác kết quả phân tích dữ liệu bất kể cách thức trình bày như thế nào",
+      "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
+      "Việc tính toán, xử lí dữ liệu chính xác luôn luôn quan trọng hơn nhiều so với cách thức trình bày kết quả"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
     "hint": "Nếu kết quả phân tích không được trình bày trực quan, phù hợp, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận thông tin.",
     "explanation": "Biểu đồ đóng vai trò cầu nối giữa kết quả phân tích kĩ thuật và khả năng tiếp nhận của con người, việc lựa chọn sai loại biểu đồ có thể khiến người xem hiểu sai hoặc không nắm bắt được thông điệp dù dữ liệu chính xác."
@@ -3812,12 +3812,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng địa chỉ ô tuyệt đối trong công thức khi cần tham chiếu đến một ô cố định lại quan trọng khi sao chép công thức xuống nhiều dòng?",
     "options": [
+      "Vì việc sử dụng địa chỉ ô tương đối hoàn toàn không có bất kì ảnh hưởng nào đến kết quả tính toán khi sao chép công thức",
       "Nếu dùng địa chỉ tương đối, địa chỉ tham chiếu sẽ tự động dịch chuyển theo từng dòng khi sao chép, khiến công thức vô tình tham chiếu đến một ô hoàn toàn khác, dẫn đến kết quả sai lệch",
       "Vì địa chỉ ô tương đối và địa chỉ ô tuyệt đối luôn luôn cho ra kết quả hoàn toàn giống nhau khi sao chép công thức",
-      "Vì việc sử dụng địa chỉ ô tương đối hoàn toàn không có bất kì ảnh hưởng nào đến kết quả tính toán khi sao chép công thức",
       "Vì công thức hoàn toàn không thể sao chép xuống nhiều dòng dưới bất kì hình thức nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nếu dùng địa chỉ tương đối, địa chỉ tham chiếu sẽ tự động dịch chuyển theo từng dòng khi sao chép, khiến công thức vô tình tham chiếu đến một ô hoàn toàn khác, dẫn đến kết quả sai lệch",
     "hint": "Nếu dùng địa chỉ tương đối, địa chỉ tham chiếu tự động dịch chuyển theo từng dòng khi sao chép, khiến công thức tham chiếu sai ô, dẫn đến kết quả sai lệch.",
     "explanation": "Địa chỉ ô tuyệt đối giữ nguyên tham chiếu đến ô cố định (như ô chứa ngưỡng điều kiện chung) khi sao chép công thức, tránh lỗi tham chiếu sai lệch có thể xảy ra với địa chỉ tương đối."
@@ -3833,12 +3833,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
     "options": [
-      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-      "chữ viết tay trên giấy",
       "âm thanh tự nhiên phát ra trực tiếp",
+      "chữ viết tay trên giấy",
+      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
       "hình vẽ trên bảng phấn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
     "hint": "Thông tin số hoá được biểu diễn dưới dạng dãy bit gồm hai kí hiệu 0 và 1.",
     "explanation": "Thông tin số hoá là thông tin được biểu diễn dưới dạng dãy bit, dạng duy nhất mà máy tính có thể lưu trữ, xử lí."
@@ -3875,12 +3875,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Chức năng lọc (filter) dữ liệu trong bảng tính dùng để",
     "options": [
-      "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại",
       "xoá vĩnh viễn những dòng dữ liệu không thoả mãn điều kiện",
+      "chỉ dùng để tạo biểu đồ minh hoạ dữ liệu",
       "chỉ dùng để tính trung bình cộng của một dãy giá trị",
-      "chỉ dùng để tạo biểu đồ minh hoạ dữ liệu"
+      "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại",
     "hint": "Chức năng lọc chỉ hiển thị những dòng dữ liệu thoả mãn một điều kiện cụ thể, ẩn tạm thời các dòng còn lại.",
     "explanation": "Chức năng lọc chỉ hiển thị dòng dữ liệu thoả mãn điều kiện được chọn, tạm ẩn các dòng không thoả mãn."
@@ -3896,12 +3896,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bản quyền phần mềm là gì?",
     "options": [
-      "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
       "Quyền tự do sao chép, phân phối phần mềm cho bất kì ai không cần xin phép",
+      "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
       "Một loại virus máy tính",
       "Tên gọi khác của trình duyệt web"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm",
     "hint": "Bản quyền phần mềm là quyền sở hữu hợp pháp của tác giả hoặc tổ chức đối với một sản phẩm phần mềm.",
     "explanation": "Bản quyền phần mềm là quyền sở hữu hợp pháp được pháp luật bảo hộ đối với sản phẩm phần mềm đã tạo ra."
@@ -3959,12 +3959,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc theo dõi lịch sử phát triển các thế hệ máy tính lại giúp học sinh hiểu được quy luật chung về sự phát triển của công nghệ.",
     "options": [
-      "Lịch sử máy tính cho thấy quy luật chung: công nghệ phát triển theo hướng thu nhỏ kích thước, tăng hiệu năng, giảm chi phí, mở rộng khả năng tiếp cận, đây là quy luật phổ biến ở nhiều lĩnh vực công nghệ khác",
-      "Lịch sử phát triển máy tính hoàn toàn không phản ánh bất kì quy luật chung nào về sự phát triển công nghệ",
       "Công nghệ luôn luôn phát triển theo hướng tăng kích thước, giảm hiệu năng qua từng giai đoạn",
-      "Việc nghiên cứu lịch sử phát triển máy tính hoàn toàn không có ý nghĩa giáo dục nào"
+      "Lịch sử phát triển máy tính hoàn toàn không phản ánh bất kì quy luật chung nào về sự phát triển công nghệ",
+      "Việc nghiên cứu lịch sử phát triển máy tính hoàn toàn không có ý nghĩa giáo dục nào",
+      "Lịch sử máy tính cho thấy quy luật chung: công nghệ phát triển theo hướng thu nhỏ kích thước, tăng hiệu năng, giảm chi phí, mở rộng khả năng tiếp cận, đây là quy luật phổ biến ở nhiều lĩnh vực công nghệ khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Lịch sử máy tính cho thấy quy luật chung: công nghệ phát triển theo hướng thu nhỏ kích thước, tăng hiệu năng, giảm chi phí, mở rộng khả năng tiếp cận, đây là quy luật phổ biến ở nhiều lĩnh vực công nghệ khác",
     "hint": "Lịch sử máy tính cho thấy quy luật chung: công nghệ phát triển theo hướng thu nhỏ kích thước, tăng hiệu năng, giảm chi phí, mở rộng khả năng tiếp cận.",
     "explanation": "Xu hướng thu nhỏ, tăng hiệu năng, giảm chi phí qua từng thế hệ máy tính phản ánh quy luật phổ biến có thể quan sát ở nhiều công nghệ khác, giúp dự đoán xu hướng phát triển công nghệ trong tương lai."
@@ -4043,12 +4043,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán là gì?",
     "options": [
+      "Một loại virus máy tính",
       "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
-      "Một loại ngôn ngữ lập trình cụ thể",
       "Một loại phần cứng máy tính",
-      "Một loại virus máy tính"
+      "Một loại ngôn ngữ lập trình cụ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
     "hint": "Thuật toán là một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể.",
     "explanation": "Thuật toán là một dãy các bước hữu hạn, được sắp xếp theo một trình tự rõ ràng, cụ thể nhằm giải quyết một vấn đề hoặc bài toán nhất định, thuật toán là nền tảng của mọi chương trình máy tính."
@@ -4064,12 +4064,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Một thuật toán tốt cần có đặc điểm",
     "options": [
-      "rõ ràng, chính xác, hữu hạn (kết thúc sau một số bước xác định)",
       "mơ hồ, không rõ ràng về các bước thực hiện",
-      "kéo dài vô hạn, không bao giờ kết thúc",
-      "không cần cho ra kết quả chính xác"
+      "rõ ràng, chính xác, hữu hạn (kết thúc sau một số bước xác định)",
+      "không cần cho ra kết quả chính xác",
+      "kéo dài vô hạn, không bao giờ kết thúc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "rõ ràng, chính xác, hữu hạn (kết thúc sau một số bước xác định)",
     "hint": "Một thuật toán tốt cần rõ ràng, chính xác, hữu hạn (kết thúc sau một số bước xác định).",
     "explanation": "Một thuật toán tốt cần có các đặc điểm quan trọng: rõ ràng (mỗi bước được mô tả cụ thể, không mơ hồ), chính xác (cho ra kết quả đúng), và hữu hạn (kết thúc sau một số bước xác định, không lặp vô hạn)."
@@ -4086,8 +4086,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Sơ đồ khối (flowchart) là",
     "options": [
       "một cách biểu diễn thuật toán bằng các hình khối, mũi tên thể hiện trình tự các bước",
-      "chỉ dùng để vẽ hình ảnh trang trí, không liên quan đến thuật toán",
       "một loại ngôn ngữ lập trình cụ thể",
+      "chỉ dùng để vẽ hình ảnh trang trí, không liên quan đến thuật toán",
       "chỉ dùng để biểu diễn dữ liệu dạng bảng tính"
     ],
     "correctIndex": 0,
@@ -4106,12 +4106,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Liệt kê các bước (bằng ngôn ngữ tự nhiên) là một cách",
     "options": [
-      "biểu diễn thuật toán bằng cách mô tả từng bước bằng lời văn theo trình tự thực hiện",
-      "chỉ dùng để viết mã nguồn chương trình trực tiếp",
       "chỉ áp dụng được cho các bài toán không có bất kì bước giải quyết nào",
+      "chỉ dùng để viết mã nguồn chương trình trực tiếp",
+      "biểu diễn thuật toán bằng cách mô tả từng bước bằng lời văn theo trình tự thực hiện",
       "hoàn toàn không liên quan đến việc biểu diễn thuật toán"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "biểu diễn thuật toán bằng cách mô tả từng bước bằng lời văn theo trình tự thực hiện",
     "hint": "Liệt kê các bước là cách biểu diễn thuật toán bằng cách mô tả từng bước bằng lời văn theo trình tự thực hiện.",
     "explanation": "Liệt kê các bước (bằng ngôn ngữ tự nhiên) là một cách biểu diễn thuật toán đơn giản, dễ hiểu bằng cách mô tả tuần tự từng bước cần thực hiện bằng lời văn thông thường, phù hợp cho những bài toán đơn giản, dễ diễn đạt."
@@ -4127,12 +4127,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao tính chất \"hữu hạn\" (kết thúc sau một số bước xác định) lại là một yêu cầu bắt buộc đối với một thuật toán đúng nghĩa, thay vì chỉ là một đặc điểm tuỳ chọn?",
     "options": [
-      "Vì nếu một dãy các bước không có tính hữu hạn (có thể lặp lại vô hạn mà không bao giờ dừng), nó sẽ không thể cho ra một kết quả cụ thể trong một khoảng thời gian xác định, không thể được coi là đã \"giải quyết\" được vấn đề đặt ra, do đó tính hữu hạn là điều kiện tiên quyết để một dãy các bước được công nhận là một thuật toán thực sự",
       "Vì tính hữu hạn hoàn toàn không phải là một yêu cầu cần thiết đối với thuật toán",
+      "Vì việc một thuật toán kéo dài vô hạn không bao giờ gây ra bất kì vấn đề nào trong thực tế",
       "Vì mọi dãy các bước, kể cả lặp vô hạn, đều luôn luôn được coi là thuật toán hợp lệ",
-      "Vì việc một thuật toán kéo dài vô hạn không bao giờ gây ra bất kì vấn đề nào trong thực tế"
+      "Vì nếu một dãy các bước không có tính hữu hạn (có thể lặp lại vô hạn mà không bao giờ dừng), nó sẽ không thể cho ra một kết quả cụ thể trong một khoảng thời gian xác định, không thể được coi là đã \"giải quyết\" được vấn đề đặt ra, do đó tính hữu hạn là điều kiện tiên quyết để một dãy các bước được công nhận là một thuật toán thực sự"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nếu một dãy các bước không có tính hữu hạn (có thể lặp lại vô hạn mà không bao giờ dừng), nó sẽ không thể cho ra một kết quả cụ thể trong một khoảng thời gian xác định, không thể được coi là đã \"giải quyết\" được vấn đề đặt ra, do đó tính hữu hạn là điều kiện tiên quyết để một dãy các bước được công nhận là một thuật toán thực sự",
     "hint": "Nếu một dãy các bước không có tính hữu hạn, nó sẽ không thể cho ra một kết quả cụ thể trong khoảng thời gian xác định, không thể được coi là đã giải quyết được vấn đề đặt ra.",
     "explanation": "Tính chất \"hữu hạn\" là yêu cầu bắt buộc đối với một thuật toán đúng nghĩa vì mục đích cốt lõi của một thuật toán là giải quyết một vấn đề cụ thể và đưa ra kết quả trong một khoảng thời gian xác định; nếu một dãy các bước có khả năng lặp lại vô hạn mà không bao giờ kết thúc (ví dụ do một lỗi logic khiến điều kiện dừng không bao giờ được thoả mãn), nó sẽ không bao giờ cho ra được kết quả cuối cùng, chương trình chạy thuật toán đó sẽ bị \"treo\" mãi mãi, không thể hoàn thành được nhiệm vụ đặt ra ban đầu; chính vì lí do này, tính hữu hạn được coi là một điều kiện tiên quyết, không thể thiếu để một dãy các bước có thể được công nhận là một thuật toán thực sự, đúng nghĩa, khác với một quy trình có khả năng chạy mãi mãi không dừng."
@@ -4211,12 +4211,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bài toán \"tính tổng hai số\" là một ví dụ về thuật toán chỉ sử dụng cấu trúc",
     "options": [
-      "tuần tự (các bước thực hiện lần lượt, không có rẽ nhánh hay lặp lại)",
-      "lặp vô hạn, không bao giờ kết thúc",
       "rẽ nhánh phức tạp với nhiều điều kiện lồng nhau",
-      "không thể biểu diễn được bằng bất kì cấu trúc nào"
+      "không thể biểu diễn được bằng bất kì cấu trúc nào",
+      "tuần tự (các bước thực hiện lần lượt, không có rẽ nhánh hay lặp lại)",
+      "lặp vô hạn, không bao giờ kết thúc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tuần tự (các bước thực hiện lần lượt, không có rẽ nhánh hay lặp lại)",
     "hint": "Đây là ví dụ về thuật toán chỉ sử dụng cấu trúc tuần tự.",
     "explanation": "Bài toán \"tính tổng hai số\" (nhập số thứ nhất, nhập số thứ hai, cộng hai số, hiển thị kết quả) là một ví dụ điển hình về thuật toán chỉ sử dụng cấu trúc tuần tự đơn giản, các bước được thực hiện lần lượt mà không cần rẽ nhánh hay lặp lại."
@@ -4253,12 +4253,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Cấu trúc tuần tự trong thuật toán là",
     "options": [
-      "các bước được thực hiện lần lượt theo đúng thứ tự đã được sắp xếp, không có bất kì sự rẽ nhánh nào",
       "các bước được thực hiện theo thứ tự hoàn toàn ngẫu nhiên, không cố định",
+      "các bước được thực hiện lần lượt theo đúng thứ tự đã được sắp xếp, không có bất kì sự rẽ nhánh nào",
       "chỉ có duy nhất một bước được thực hiện, không có bước nào khác",
       "các bước luôn luôn được lặp lại vô hạn lần"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "các bước được thực hiện lần lượt theo đúng thứ tự đã được sắp xếp, không có bất kì sự rẽ nhánh nào",
     "hint": "Cấu trúc tuần tự là các bước được thực hiện lần lượt theo đúng thứ tự đã được sắp xếp.",
     "explanation": "Cấu trúc tuần tự trong thuật toán là các bước được thực hiện lần lượt theo đúng thứ tự đã được sắp xếp từ trước, mỗi bước hoàn thành xong mới chuyển sang bước tiếp theo, không có bất kì sự rẽ nhánh hay lặp lại nào."
@@ -4274,12 +4274,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Cấu trúc rẽ nhánh (if-else) trong thuật toán cho phép",
     "options": [
-      "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
+      "chỉ có thể thực hiện chính xác một bước duy nhất trong mọi trường hợp",
       "luôn luôn thực hiện duy nhất một chuỗi các bước cố định, không có bất kì lựa chọn nào khác",
-      "hoàn toàn không kiểm tra bất kì điều kiện nào trước khi thực hiện",
-      "chỉ có thể thực hiện chính xác một bước duy nhất trong mọi trường hợp"
+      "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
+      "hoàn toàn không kiểm tra bất kì điều kiện nào trước khi thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
     "hint": "Cấu trúc rẽ nhánh cho phép thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai.",
     "explanation": "Cấu trúc rẽ nhánh (if-else) trong thuật toán cho phép chương trình kiểm tra một điều kiện cụ thể, sau đó thực hiện một trong hai (hoặc nhiều) chuỗi bước khác nhau tuỳ thuộc vào việc điều kiện đó đúng hay sai."
@@ -4295,12 +4295,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong khối lệnh Scratch, khối \"nếu... thì...\" (if... then...) thuộc nhóm lệnh",
     "options": [
-      "điều khiển (control), thực hiện cấu trúc rẽ nhánh",
       "chuyển động (motion), chỉ dùng để di chuyển nhân vật",
+      "hiển thị (looks), chỉ dùng để thay đổi hình dạng nhân vật",
       "âm thanh (sound), chỉ dùng để phát ra âm thanh",
-      "hiển thị (looks), chỉ dùng để thay đổi hình dạng nhân vật"
+      "điều khiển (control), thực hiện cấu trúc rẽ nhánh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "điều khiển (control), thực hiện cấu trúc rẽ nhánh",
     "hint": "Khối \"nếu... thì...\" thuộc nhóm lệnh điều khiển, thực hiện cấu trúc rẽ nhánh.",
     "explanation": "Trong khối lệnh Scratch, khối \"nếu... thì...\" (if... then...) thuộc nhóm lệnh điều khiển (control), được sử dụng để thực hiện cấu trúc rẽ nhánh, kiểm tra một điều kiện trước khi quyết định có thực hiện các lệnh bên trong khối đó hay không."
@@ -4337,12 +4337,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao cấu trúc rẽ nhánh lại là một thành phần thiết yếu, không thể thiếu trong hầu hết các chương trình máy tính thực tế, thay vì chỉ dựa hoàn toàn vào cấu trúc tuần tự đơn giản?",
     "options": [
+      "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
       "Vì hầu hết các vấn đề trong thực tế đều đòi hỏi chương trình phải có khả năng phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể xảy ra (ví dụ trò chơi cần phản ứng khác nhau khi nhân vật va chạm với các đối tượng khác nhau), cấu trúc rẽ nhánh cho phép chương trình có được khả năng linh hoạt này, điều mà cấu trúc tuần tự đơn thuần (chỉ thực hiện một chuỗi bước cố định, không thay đổi) không thể đáp ứng được",
       "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế, không cần đến cấu trúc rẽ nhánh",
-      "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
       "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì hầu hết các vấn đề trong thực tế đều đòi hỏi chương trình phải có khả năng phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể xảy ra (ví dụ trò chơi cần phản ứng khác nhau khi nhân vật va chạm với các đối tượng khác nhau), cấu trúc rẽ nhánh cho phép chương trình có được khả năng linh hoạt này, điều mà cấu trúc tuần tự đơn thuần (chỉ thực hiện một chuỗi bước cố định, không thay đổi) không thể đáp ứng được",
     "hint": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này, điều mà cấu trúc tuần tự đơn thuần không thể đáp ứng.",
     "explanation": "Cấu trúc rẽ nhánh là thành phần thiết yếu vì hầu hết các vấn đề, tình huống trong thực tế mà một chương trình máy tính cần xử lí đều có tính chất đa dạng, phức tạp, đòi hỏi chương trình phải có khả năng đưa ra những phản ứng, hành động khác nhau tuỳ thuộc vào từng điều kiện, tình huống cụ thể xảy ra tại thời điểm chạy chương trình, chứ không phải lúc nào cũng thực hiện đúng một chuỗi các bước cố định giống hệt nhau; ví dụ trong một trò chơi Scratch, nhân vật cần có phản ứng khác nhau tuỳ thuộc vào việc va chạm với đối tượng nào (nếu va chạm với vật cản thì dừng lại, nếu va chạm với phần thưởng thì cộng điểm); cấu trúc tuần tự đơn thuần, vốn chỉ thực hiện một chuỗi bước cố định theo đúng thứ tự đã định sẵn mà không có bất kì sự phân nhánh, lựa chọn nào, hoàn toàn không có khả năng đáp ứng được yêu cầu phản ứng linh hoạt, đa dạng này; chính cấu trúc rẽ nhánh mới trang bị cho chương trình khả năng \"quyết định\" thực hiện những hành động khác nhau dựa trên việc kiểm tra các điều kiện cụ thể, đây là lí do cấu trúc này trở thành một thành phần không thể thiếu trong hầu hết các chương trình máy tính có tính ứng dụng thực tế."
@@ -4379,12 +4379,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng thiết kế đúng đắn cấu trúc rẽ nhánh cho một chương trình lại phản ánh mức độ hiểu sâu sắc về logic và yêu cầu thực tế của bài toán, chứ không chỉ đơn thuần là kĩ năng thao tác kĩ thuật với công cụ lập trình.",
     "options": [
-      "Để thiết kế đúng đắn cấu trúc rẽ nhánh, người lập trình cần phân tích kĩ lưỡng, đầy đủ mọi tình huống, trường hợp có thể xảy ra trong thực tế của bài toán, xác định chính xác điều kiện cần kiểm tra và hành động tương ứng phù hợp cho từng trường hợp, đây là một quá trình đòi hỏi tư duy phân tích logic sâu sắc về bản chất của vấn đề, không chỉ đơn thuần là biết cách sử dụng đúng cú pháp, thao tác kĩ thuật của khối lệnh rẽ nhánh trên phần mềm",
-      "Việc thiết kế cấu trúc rẽ nhánh hoàn toàn chỉ là một kĩ năng thao tác kĩ thuật đơn thuần, không đòi hỏi bất kì sự hiểu biết sâu sắc nào về bài toán",
       "Mọi bài toán trong thực tế đều có cấu trúc rẽ nhánh hoàn toàn giống hệt nhau, không cần bất kì sự phân tích riêng biệt nào",
-      "Việc phân tích các tình huống, trường hợp có thể xảy ra trong thực tế hoàn toàn không liên quan gì đến việc thiết kế cấu trúc rẽ nhánh"
+      "Việc thiết kế cấu trúc rẽ nhánh hoàn toàn chỉ là một kĩ năng thao tác kĩ thuật đơn thuần, không đòi hỏi bất kì sự hiểu biết sâu sắc nào về bài toán",
+      "Việc phân tích các tình huống, trường hợp có thể xảy ra trong thực tế hoàn toàn không liên quan gì đến việc thiết kế cấu trúc rẽ nhánh",
+      "Để thiết kế đúng đắn cấu trúc rẽ nhánh, người lập trình cần phân tích kĩ lưỡng, đầy đủ mọi tình huống, trường hợp có thể xảy ra trong thực tế của bài toán, xác định chính xác điều kiện cần kiểm tra và hành động tương ứng phù hợp cho từng trường hợp, đây là một quá trình đòi hỏi tư duy phân tích logic sâu sắc về bản chất của vấn đề, không chỉ đơn thuần là biết cách sử dụng đúng cú pháp, thao tác kĩ thuật của khối lệnh rẽ nhánh trên phần mềm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Để thiết kế đúng đắn cấu trúc rẽ nhánh, người lập trình cần phân tích kĩ lưỡng, đầy đủ mọi tình huống, trường hợp có thể xảy ra trong thực tế của bài toán, xác định chính xác điều kiện cần kiểm tra và hành động tương ứng phù hợp cho từng trường hợp, đây là một quá trình đòi hỏi tư duy phân tích logic sâu sắc về bản chất của vấn đề, không chỉ đơn thuần là biết cách sử dụng đúng cú pháp, thao tác kĩ thuật của khối lệnh rẽ nhánh trên phần mềm",
     "hint": "Để thiết kế đúng đắn cấu trúc rẽ nhánh, cần phân tích kĩ lưỡng mọi tình huống có thể xảy ra trong thực tế, xác định chính xác điều kiện cần kiểm tra và hành động tương ứng, đây là quá trình đòi hỏi tư duy phân tích logic sâu sắc, không chỉ là kĩ năng thao tác kĩ thuật.",
     "explanation": "Khả năng thiết kế đúng đắn cấu trúc rẽ nhánh phản ánh mức độ hiểu sâu sắc về logic và yêu cầu thực tế của bài toán vì để xây dựng được một cấu trúc rẽ nhánh chính xác, phù hợp, người lập trình trước tiên cần thực hiện một quá trình phân tích kĩ lưỡng, toàn diện về bài toán thực tế cần giải quyết, bao gồm việc xác định đầy đủ mọi tình huống, trường hợp khác nhau có khả năng xảy ra trong thực tế mà chương trình cần phải xử lí, xác định chính xác điều kiện cụ thể nào cần được kiểm tra để phân biệt giữa các tình huống đó, và cuối cùng là xác định hành động, phản ứng phù hợp, chính xác tương ứng với từng tình huống đã được xác định; quá trình phân tích này đòi hỏi một khả năng tư duy logic sâu sắc, khả năng hình dung, dự đoán đầy đủ các kịch bản có thể xảy ra trong thực tế của bài toán, đây là một năng lực tư duy mang tính bản chất, khác biệt hoàn toàn so với việc chỉ đơn thuần biết cách sử dụng đúng cú pháp, thao tác kĩ thuật để tạo ra một khối lệnh rẽ nhánh trên phần mềm lập trình; nếu quá trình phân tích logic ban đầu này không được thực hiện đầy đủ, cẩn thận (ví dụ bỏ sót một tình huống quan trọng có thể xảy ra), dù người lập trình có thao tác kĩ thuật thành thạo đến đâu, cấu trúc rẽ nhánh được tạo ra vẫn có nguy cơ không xử lí đúng, đầy đủ mọi tình huống thực tế của bài toán, dẫn đến chương trình hoạt động sai hoặc không như mong đợi trong một số trường hợp cụ thể."
@@ -4400,12 +4400,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, khối lệnh \"chờ cho đến khi...\" (wait until) sẽ",
     "options": [
-      "tạm dừng chương trình cho đến khi một điều kiện cụ thể trở thành đúng thì mới tiếp tục thực hiện các lệnh tiếp theo",
-      "luôn luôn thực hiện ngay lập tức các lệnh tiếp theo mà không quan tâm đến bất kì điều kiện nào",
+      "hoàn toàn không liên quan đến việc kiểm tra bất kì điều kiện nào",
       "chỉ có tác dụng dừng chương trình vĩnh viễn, không bao giờ tiếp tục thực hiện được nữa",
-      "hoàn toàn không liên quan đến việc kiểm tra bất kì điều kiện nào"
+      "luôn luôn thực hiện ngay lập tức các lệnh tiếp theo mà không quan tâm đến bất kì điều kiện nào",
+      "tạm dừng chương trình cho đến khi một điều kiện cụ thể trở thành đúng thì mới tiếp tục thực hiện các lệnh tiếp theo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tạm dừng chương trình cho đến khi một điều kiện cụ thể trở thành đúng thì mới tiếp tục thực hiện các lệnh tiếp theo",
     "hint": "Khối lệnh này tạm dừng chương trình cho đến khi một điều kiện cụ thể trở thành đúng thì mới tiếp tục.",
     "explanation": "Trong Scratch, khối lệnh \"chờ cho đến khi...\" (wait until) sẽ tạm dừng việc thực hiện các lệnh tiếp theo trong chương trình cho đến khi một điều kiện cụ thể trở thành đúng, khi đó chương trình mới tiếp tục thực hiện các lệnh phía sau."
@@ -4421,12 +4421,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bài toán \"kiểm tra một số là số chẵn hay số lẻ\" là ví dụ điển hình cần sử dụng cấu trúc",
     "options": [
-      "rẽ nhánh (if-else), kiểm tra điều kiện số đó chia hết cho 2 hay không",
       "chỉ tuần tự đơn giản, không cần kiểm tra bất kì điều kiện nào",
-      "lặp vô hạn, không bao giờ có thể kết thúc được",
-      "hoàn toàn không thể giải quyết được bằng bất kì cấu trúc điều khiển nào"
+      "rẽ nhánh (if-else), kiểm tra điều kiện số đó chia hết cho 2 hay không",
+      "hoàn toàn không thể giải quyết được bằng bất kì cấu trúc điều khiển nào",
+      "lặp vô hạn, không bao giờ có thể kết thúc được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "rẽ nhánh (if-else), kiểm tra điều kiện số đó chia hết cho 2 hay không",
     "hint": "Đây là ví dụ điển hình cần sử dụng cấu trúc rẽ nhánh, kiểm tra điều kiện số đó chia hết cho 2 hay không.",
     "explanation": "Bài toán \"kiểm tra một số là số chẵn hay số lẻ\" là ví dụ điển hình cần sử dụng cấu trúc rẽ nhánh (if-else), kiểm tra điều kiện số đó chia hết cho 2 hay không để đưa ra kết luận tương ứng."
@@ -4464,9 +4464,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Cấu trúc lặp trong thuật toán cho phép",
     "options": [
       "thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định",
-      "chỉ thực hiện duy nhất một lần một chuỗi các bước cố định",
+      "luôn luôn dừng lại ngay sau bước đầu tiên",
       "hoàn toàn không thể thực hiện lại bất kì bước nào",
-      "luôn luôn dừng lại ngay sau bước đầu tiên"
+      "chỉ thực hiện duy nhất một lần một chuỗi các bước cố định"
     ],
     "correctIndex": 0,
     "correctAnswer": "thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định",
@@ -4484,12 +4484,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khối lệnh \"lặp lại N lần\" trong Scratch dùng để",
     "options": [
-      "thực hiện lặp lại các lệnh bên trong khối đó đúng N lần, với N là một số xác định trước",
+      "hoàn toàn không liên quan đến bất kì cấu trúc lặp nào",
       "thực hiện lặp lại vô hạn, không bao giờ dừng lại",
-      "chỉ thực hiện duy nhất một lần, không lặp lại thêm bất kì lần nào",
-      "hoàn toàn không liên quan đến bất kì cấu trúc lặp nào"
+      "thực hiện lặp lại các lệnh bên trong khối đó đúng N lần, với N là một số xác định trước",
+      "chỉ thực hiện duy nhất một lần, không lặp lại thêm bất kì lần nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "thực hiện lặp lại các lệnh bên trong khối đó đúng N lần, với N là một số xác định trước",
     "hint": "Khối lệnh này thực hiện lặp lại các lệnh bên trong đúng N lần, với N là một số xác định trước.",
     "explanation": "Khối lệnh \"lặp lại N lần\" trong Scratch dùng để thực hiện lặp lại các lệnh được đặt bên trong khối đó đúng N lần, với N là một số cụ thể được xác định trước khi chạy chương trình."
@@ -4505,12 +4505,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khối lệnh \"lặp lại cho đến khi...\" (repeat until) trong Scratch dùng để",
     "options": [
-      "lặp lại các lệnh bên trong cho đến khi một điều kiện cụ thể trở thành đúng thì dừng lại",
+      "hoàn toàn không kiểm tra bất kì điều kiện nào trong suốt quá trình lặp",
       "chỉ lặp lại đúng một số lần cố định đã biết trước",
-      "luôn luôn lặp lại vô hạn, không bao giờ có thể dừng lại được",
-      "hoàn toàn không kiểm tra bất kì điều kiện nào trong suốt quá trình lặp"
+      "lặp lại các lệnh bên trong cho đến khi một điều kiện cụ thể trở thành đúng thì dừng lại",
+      "luôn luôn lặp lại vô hạn, không bao giờ có thể dừng lại được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lặp lại các lệnh bên trong cho đến khi một điều kiện cụ thể trở thành đúng thì dừng lại",
     "hint": "Khối lệnh này lặp lại các lệnh bên trong cho đến khi một điều kiện cụ thể trở thành đúng thì dừng lại.",
     "explanation": "Khối lệnh \"lặp lại cho đến khi...\" (repeat until) trong Scratch dùng để lặp lại các lệnh bên trong khối đó liên tục cho đến khi một điều kiện cụ thể được kiểm tra là đúng, khi đó vòng lặp sẽ dừng lại."
@@ -4590,9 +4590,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao việc lựa chọn đúng loại cấu trúc lặp phù hợp (giữa \"lặp N lần\" và \"lặp cho đến khi...\") cho từng tình huống cụ thể lại phản ánh khả năng phân tích chính xác bản chất của bài toán cần giải quyết.",
     "options": [
       "Việc lựa chọn đúng loại cấu trúc lặp đòi hỏi người lập trình phải phân tích chính xác bản chất của bài toán để xác định xem số lần lặp có thể biết trước một cách cố định hay không, hay việc dừng lặp phụ thuộc vào một điều kiện động, thay đổi trong quá trình chạy chương trình, sự phân tích chính xác này quyết định trực tiếp đến việc chương trình có hoạt động đúng như mong đợi hay không, phản ánh mức độ hiểu sâu sắc về logic của bài toán chứ không chỉ là việc ghi nhớ cú pháp của hai loại khối lệnh",
-      "Việc lựa chọn giữa hai loại cấu trúc lặp hoàn toàn không có bất kì ảnh hưởng nào đến kết quả hoạt động của chương trình",
+      "Việc phân tích bản chất của bài toán hoàn toàn không liên quan gì đến việc lựa chọn loại cấu trúc lặp phù hợp",
       "Hai loại cấu trúc lặp này hoàn toàn có thể được sử dụng thay thế cho nhau trong mọi tình huống mà không gây ra bất kì sự khác biệt nào",
-      "Việc phân tích bản chất của bài toán hoàn toàn không liên quan gì đến việc lựa chọn loại cấu trúc lặp phù hợp"
+      "Việc lựa chọn giữa hai loại cấu trúc lặp hoàn toàn không có bất kì ảnh hưởng nào đến kết quả hoạt động của chương trình"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc lựa chọn đúng loại cấu trúc lặp đòi hỏi người lập trình phải phân tích chính xác bản chất của bài toán để xác định xem số lần lặp có thể biết trước một cách cố định hay không, hay việc dừng lặp phụ thuộc vào một điều kiện động, thay đổi trong quá trình chạy chương trình, sự phân tích chính xác này quyết định trực tiếp đến việc chương trình có hoạt động đúng như mong đợi hay không, phản ánh mức độ hiểu sâu sắc về logic của bài toán chứ không chỉ là việc ghi nhớ cú pháp của hai loại khối lệnh",
@@ -4610,12 +4610,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, khối lệnh \"lặp lại cho đến khi chạm biên\" có thể được xây dựng bằng cách kết hợp",
     "options": [
-      "khối \"lặp lại cho đến khi...\" với khối cảm biến \"chạm vào cạnh?\" làm điều kiện dừng",
       "chỉ sử dụng duy nhất khối \"lặp lại N lần\" mà không cần bất kì khối cảm biến nào",
       "chỉ sử dụng khối thay đổi màu sắc, không liên quan đến việc di chuyển hay dừng lại",
+      "khối \"lặp lại cho đến khi...\" với khối cảm biến \"chạm vào cạnh?\" làm điều kiện dừng",
       "hoàn toàn không thể thực hiện được trong Scratch dưới bất kì hình thức nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "khối \"lặp lại cho đến khi...\" với khối cảm biến \"chạm vào cạnh?\" làm điều kiện dừng",
     "hint": "Có thể xây dựng bằng cách kết hợp khối \"lặp lại cho đến khi...\" với khối cảm biến \"chạm vào cạnh?\" làm điều kiện dừng.",
     "explanation": "Trong Scratch, hiệu ứng \"lặp lại cho đến khi chạm biên\" có thể được xây dựng bằng cách kết hợp khối \"lặp lại cho đến khi...\" với khối cảm biến \"chạm vào cạnh?\" làm điều kiện dừng của vòng lặp, khi nhân vật chạm vào cạnh sân khấu, vòng lặp sẽ dừng lại."
@@ -4631,12 +4631,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vòng lặp \"lặp lại N lần\" với N là một biến (thay vì một số cố định) cho phép",
     "options": [
-      "số lần lặp được xác định linh hoạt dựa trên giá trị hiện tại của biến đó, có thể thay đổi tuỳ tình huống",
       "số lần lặp luôn luôn cố định, không thể thay đổi trong bất kì trường hợp nào",
-      "hoàn toàn không thể sử dụng biến làm số lần lặp trong Scratch",
-      "chỉ có thể sử dụng giá trị 0 làm số lần lặp duy nhất được chấp nhận"
+      "chỉ có thể sử dụng giá trị 0 làm số lần lặp duy nhất được chấp nhận",
+      "số lần lặp được xác định linh hoạt dựa trên giá trị hiện tại của biến đó, có thể thay đổi tuỳ tình huống",
+      "hoàn toàn không thể sử dụng biến làm số lần lặp trong Scratch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "số lần lặp được xác định linh hoạt dựa trên giá trị hiện tại của biến đó, có thể thay đổi tuỳ tình huống",
     "hint": "Việc này cho phép số lần lặp được xác định linh hoạt dựa trên giá trị hiện tại của biến đó.",
     "explanation": "Vòng lặp \"lặp lại N lần\" với N là một biến cho phép số lần lặp được xác định một cách linh hoạt, dựa trên giá trị hiện tại của biến đó tại thời điểm vòng lặp bắt đầu chạy, thay vì luôn cố định một con số duy nhất, giúp chương trình linh hoạt hơn tuỳ theo tình huống cụ thể."
@@ -4673,12 +4673,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biến (variable) trong lập trình là gì?",
     "options": [
+      "Một loại lệnh chỉ dùng để vẽ hình trên sân khấu Scratch",
       "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
       "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình",
-      "Một loại lệnh chỉ dùng để vẽ hình trên sân khấu Scratch",
       "Một loại âm thanh được phát ra khi chạy chương trình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
     "hint": "Biến là một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình.",
     "explanation": "Biến (variable) trong lập trình là một vùng nhớ được đặt tên riêng để lưu trữ một giá trị, giá trị này có thể được thay đổi trong quá trình chạy chương trình, ví dụ biến \"điểm số\" trong một trò chơi có thể tăng lên khi người chơi đạt được điểm."
@@ -4694,12 +4694,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, để tạo một biến mới, người dùng cần vào nhóm lệnh",
     "options": [
-      "Biến (Variables)",
-      "Chuyển động (Motion)",
       "Âm thanh (Sound)",
-      "Hiển thị (Looks)"
+      "Hiển thị (Looks)",
+      "Biến (Variables)",
+      "Chuyển động (Motion)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Biến (Variables)",
     "hint": "Để tạo một biến mới, người dùng cần vào nhóm lệnh Biến (Variables).",
     "explanation": "Trong Scratch, để tạo một biến mới, người dùng cần vào nhóm lệnh Biến (Variables) và chọn chức năng \"Tạo một biến\" (Make a Variable), sau đó đặt tên cho biến đó."
@@ -4716,9 +4716,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Khối lệnh \"gán [biến] thành [giá trị]\" (set variable to) trong Scratch dùng để",
     "options": [
       "gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ (nếu có) của biến đó",
-      "chỉ dùng để hiển thị giá trị hiện tại của biến trên màn hình mà không thay đổi giá trị",
+      "chỉ dùng để tạo mới một biến, không thể gán giá trị",
       "chỉ dùng để xoá vĩnh viễn biến đó khỏi chương trình",
-      "chỉ dùng để tạo mới một biến, không thể gán giá trị"
+      "chỉ dùng để hiển thị giá trị hiện tại của biến trên màn hình mà không thay đổi giá trị"
     ],
     "correctIndex": 0,
     "correctAnswer": "gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ (nếu có) của biến đó",
@@ -4736,12 +4736,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khối lệnh \"thay đổi [biến] một lượng [giá trị]\" (change variable by) trong Scratch dùng để",
     "options": [
-      "tăng hoặc giảm giá trị hiện tại của biến thêm một lượng nhất định, thay vì gán hẳn giá trị mới",
       "luôn luôn đặt lại giá trị của biến về 0 bất kể giá trị hiện tại là gì",
       "chỉ dùng để hiển thị tên của biến trên màn hình",
-      "hoàn toàn không có bất kì ảnh hưởng nào đến giá trị hiện tại của biến"
+      "hoàn toàn không có bất kì ảnh hưởng nào đến giá trị hiện tại của biến",
+      "tăng hoặc giảm giá trị hiện tại của biến thêm một lượng nhất định, thay vì gán hẳn giá trị mới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tăng hoặc giảm giá trị hiện tại của biến thêm một lượng nhất định, thay vì gán hẳn giá trị mới",
     "hint": "Khối lệnh này tăng hoặc giảm giá trị hiện tại của biến thêm một lượng nhất định.",
     "explanation": "Khối lệnh \"thay đổi [biến] một lượng [giá trị]\" (change variable by) dùng để tăng hoặc giảm giá trị hiện tại của biến thêm một lượng nhất định (ví dụ tăng thêm 1), khác với khối \"gán... thành...\" là gán hẳn một giá trị mới hoàn toàn."
@@ -4757,12 +4757,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao biến \"điểm số\" trong một trò chơi Scratch cần được khởi tạo (gán giá trị ban đầu, thường là 0) ngay khi trò chơi bắt đầu, trước khi sử dụng khối \"thay đổi một lượng\" để cộng điểm trong quá trình chơi?",
     "options": [
-      "Vì nếu không khởi tạo giá trị ban đầu rõ ràng cho biến, giá trị của biến có thể vẫn còn giữ lại từ lần chạy chương trình trước đó (nếu có), khiến điểm số hiển thị ngay từ đầu ván chơi mới không chính xác, không bắt đầu từ 0 như mong đợi",
+      "Vì việc khởi tạo giá trị ban đầu chỉ cần thiết cho các biến không liên quan đến điểm số trong trò chơi",
       "Vì việc khởi tạo giá trị ban đầu cho biến hoàn toàn không cần thiết, biến luôn luôn tự động có giá trị 0 khi chương trình bắt đầu chạy",
-      "Vì khối lệnh \"thay đổi một lượng\" hoàn toàn không thể sử dụng được nếu biến chưa được khởi tạo giá trị ban đầu",
-      "Vì việc khởi tạo giá trị ban đầu chỉ cần thiết cho các biến không liên quan đến điểm số trong trò chơi"
+      "Vì nếu không khởi tạo giá trị ban đầu rõ ràng cho biến, giá trị của biến có thể vẫn còn giữ lại từ lần chạy chương trình trước đó (nếu có), khiến điểm số hiển thị ngay từ đầu ván chơi mới không chính xác, không bắt đầu từ 0 như mong đợi",
+      "Vì khối lệnh \"thay đổi một lượng\" hoàn toàn không thể sử dụng được nếu biến chưa được khởi tạo giá trị ban đầu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nếu không khởi tạo giá trị ban đầu rõ ràng cho biến, giá trị của biến có thể vẫn còn giữ lại từ lần chạy chương trình trước đó (nếu có), khiến điểm số hiển thị ngay từ đầu ván chơi mới không chính xác, không bắt đầu từ 0 như mong đợi",
     "hint": "Nếu không khởi tạo giá trị ban đầu rõ ràng, giá trị của biến có thể vẫn còn giữ lại từ lần chạy chương trình trước đó, khiến điểm số hiển thị ngay từ đầu ván chơi mới không chính xác, không bắt đầu từ 0.",
     "explanation": "Biến \"điểm số\" cần được khởi tạo giá trị ban đầu ngay khi trò chơi bắt đầu vì trong nhiều môi trường lập trình bao gồm Scratch, giá trị của một biến có thể vẫn được giữ nguyên từ lần chạy chương trình trước đó nếu không có bước gán lại giá trị ban đầu một cách rõ ràng khi bắt đầu một phiên chạy mới; nếu bỏ qua bước khởi tạo này và chỉ sử dụng khối \"thay đổi một lượng\" ngay từ đầu để cộng điểm, giá trị điểm số ban đầu của ván chơi mới có thể không chính xác bắt đầu từ 0 như mong đợi, mà có thể tiếp tục cộng dồn thêm vào giá trị còn sót lại từ lần chơi trước, gây ra lỗi logic nghiêm trọng, khiến kết quả hiển thị cho người chơi không chính xác ngay từ đầu; do đó, việc sử dụng khối \"gán... thành 0\" ngay khi bắt đầu chương trình để khởi tạo rõ ràng giá trị ban đầu cho biến điểm số là một bước quan trọng, cần thiết để đảm bảo tính chính xác, đáng tin cậy của chương trình."
@@ -4778,12 +4778,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc đặt tên biến một cách rõ ràng, có ý nghĩa (ví dụ \"diem_so\" thay vì \"a\" hay \"x1\") lại giúp chương trình dễ đọc, dễ bảo trì hơn, đặc biệt khi chương trình có nhiều biến khác nhau?",
     "options": [
+      "Vì chương trình chạy nhanh hơn đáng kể khi sử dụng tên biến ngắn gọn thay vì tên biến có ý nghĩa rõ ràng",
       "Vì tên biến rõ ràng, có ý nghĩa giúp người đọc mã (bao gồm cả chính người viết chương trình khi quay lại xem sau này) ngay lập tức hiểu được mục đích, vai trò của biến đó mà không cần phải suy đoán hay dò lại từng đoạn lệnh, đặc biệt hữu ích khi chương trình có nhiều biến khác nhau, dễ gây nhầm lẫn nếu tên biến không rõ ràng",
       "Vì tên biến hoàn toàn không có bất kì ảnh hưởng nào đến khả năng đọc hiểu, bảo trì chương trình",
-      "Vì việc đặt tên biến ngắn gọn, không có ý nghĩa cụ thể (như \"a\", \"x1\") luôn luôn tốt hơn nhiều so với đặt tên rõ ràng, có ý nghĩa",
-      "Vì chương trình chạy nhanh hơn đáng kể khi sử dụng tên biến ngắn gọn thay vì tên biến có ý nghĩa rõ ràng"
+      "Vì việc đặt tên biến ngắn gọn, không có ý nghĩa cụ thể (như \"a\", \"x1\") luôn luôn tốt hơn nhiều so với đặt tên rõ ràng, có ý nghĩa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì tên biến rõ ràng, có ý nghĩa giúp người đọc mã (bao gồm cả chính người viết chương trình khi quay lại xem sau này) ngay lập tức hiểu được mục đích, vai trò của biến đó mà không cần phải suy đoán hay dò lại từng đoạn lệnh, đặc biệt hữu ích khi chương trình có nhiều biến khác nhau, dễ gây nhầm lẫn nếu tên biến không rõ ràng",
     "hint": "Tên biến rõ ràng, có ý nghĩa giúp người đọc mã ngay lập tức hiểu được mục đích, vai trò của biến đó mà không cần suy đoán hay dò lại từng đoạn lệnh, đặc biệt hữu ích khi chương trình có nhiều biến khác nhau.",
     "explanation": "Việc đặt tên biến rõ ràng, có ý nghĩa giúp chương trình dễ đọc, dễ bảo trì hơn vì khi tên biến phản ánh trực tiếp mục đích, vai trò của nó trong chương trình (như \"diem_so\" thể hiện rõ đây là biến lưu điểm số), bất kì ai đọc lại mã chương trình, kể cả chính người viết ban đầu sau một khoảng thời gian dài không xem lại, cũng có thể ngay lập tức hiểu được biến đó dùng để làm gì mà không cần phải mất công suy đoán, dò lại toàn bộ các đoạn lệnh liên quan để tìm hiểu mục đích sử dụng của biến; điều này đặc biệt quan trọng, có giá trị rõ rệt khi chương trình trở nên phức tạp hơn, có nhiều biến khác nhau cùng tồn tại, nếu các biến này được đặt tên một cách mơ hồ, không có ý nghĩa cụ thể (như chỉ đặt tên \"a\", \"b\", \"x1\"), người đọc mã sẽ rất dễ bị nhầm lẫn giữa các biến với nhau, gây khó khăn đáng kể cho việc đọc hiểu, kiểm tra lỗi, hay chỉnh sửa, mở rộng chương trình sau này."
@@ -4799,12 +4799,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng sử dụng biến một cách hiệu quả lại được coi là bước ngoặt quan trọng, đánh dấu sự chuyển đổi từ việc chỉ tạo ra các chương trình đơn giản, cố định sang khả năng xây dựng những chương trình linh hoạt, có khả năng lưu trữ và xử lí trạng thái thay đổi theo thời gian.",
     "options": [
-      "Biến cho phép chương trình lưu trữ, theo dõi được các thông tin, trạng thái có thể thay đổi trong suốt quá trình chạy chương trình (như điểm số, vị trí, số lần thực hiện), đây là năng lực nền tảng để xây dựng những chương trình phức tạp, có tính tương tác cao (như trò chơi, ứng dụng quản lí dữ liệu), khác biệt căn bản so với những chương trình đơn giản chỉ thực hiện một chuỗi hành động cố định, không có khả năng ghi nhớ hay phản ánh sự thay đổi của trạng thái theo thời gian",
-      "Việc sử dụng biến hoàn toàn không mang lại bất kì khả năng mới nào cho chương trình so với việc không sử dụng biến",
       "Mọi chương trình, dù đơn giản hay phức tạp, đều hoàn toàn không cần đến khái niệm biến để hoạt động",
-      "Khả năng lưu trữ, theo dõi trạng thái thay đổi theo thời gian hoàn toàn không có bất kì ý nghĩa nào đối với một chương trình máy tính"
+      "Khả năng lưu trữ, theo dõi trạng thái thay đổi theo thời gian hoàn toàn không có bất kì ý nghĩa nào đối với một chương trình máy tính",
+      "Việc sử dụng biến hoàn toàn không mang lại bất kì khả năng mới nào cho chương trình so với việc không sử dụng biến",
+      "Biến cho phép chương trình lưu trữ, theo dõi được các thông tin, trạng thái có thể thay đổi trong suốt quá trình chạy chương trình (như điểm số, vị trí, số lần thực hiện), đây là năng lực nền tảng để xây dựng những chương trình phức tạp, có tính tương tác cao (như trò chơi, ứng dụng quản lí dữ liệu), khác biệt căn bản so với những chương trình đơn giản chỉ thực hiện một chuỗi hành động cố định, không có khả năng ghi nhớ hay phản ánh sự thay đổi của trạng thái theo thời gian"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Biến cho phép chương trình lưu trữ, theo dõi được các thông tin, trạng thái có thể thay đổi trong suốt quá trình chạy chương trình (như điểm số, vị trí, số lần thực hiện), đây là năng lực nền tảng để xây dựng những chương trình phức tạp, có tính tương tác cao (như trò chơi, ứng dụng quản lí dữ liệu), khác biệt căn bản so với những chương trình đơn giản chỉ thực hiện một chuỗi hành động cố định, không có khả năng ghi nhớ hay phản ánh sự thay đổi của trạng thái theo thời gian",
     "hint": "Biến cho phép chương trình lưu trữ, theo dõi thông tin, trạng thái có thể thay đổi trong suốt quá trình chạy, là năng lực nền tảng để xây dựng chương trình phức tạp, có tính tương tác cao, khác biệt căn bản so với chương trình chỉ thực hiện chuỗi hành động cố định.",
     "explanation": "Khả năng sử dụng biến một cách hiệu quả được coi là bước ngoặt quan trọng vì biến trang bị cho chương trình một năng lực căn bản mà một chương trình không có biến, chỉ thực hiện một chuỗi hành động cố định, không thể có được - đó là khả năng lưu trữ, ghi nhớ và cập nhật các thông tin, trạng thái có tính chất thay đổi theo thời gian trong suốt quá trình chương trình đang chạy; nhờ có biến, chương trình có thể theo dõi được những giá trị quan trọng như điểm số hiện tại của người chơi (thay đổi liên tục khi họ ghi điểm), vị trí hiện tại của một nhân vật trên màn hình (thay đổi khi nhân vật di chuyển), hay số lần một hành động đã được thực hiện, và sử dụng những thông tin trạng thái được cập nhật liên tục này để đưa ra những quyết định, phản ứng phù hợp trong các bước tiếp theo của chương trình; chính năng lực lưu trữ, xử lí trạng thái động này là nền tảng thiết yếu để có thể xây dựng nên những chương trình có tính tương tác cao, phức tạp hơn nhiều như trò chơi điện tử (nơi điểm số, mạng sống, cấp độ liên tục thay đổi), hay các ứng dụng quản lí, xử lí dữ liệu (nơi cần theo dõi, cập nhật liên tục các thông tin biến động); sự khác biệt căn bản này, từ chỗ chỉ có khả năng thực hiện một chuỗi hành động cố định, lặp đi lặp lại giống hệt nhau, đến khả năng ghi nhớ, phản ánh và phản ứng linh hoạt với sự thay đổi trạng thái theo thời gian nhờ có biến, chính là bước ngoặt quan trọng, đánh dấu sự chuyển đổi từ lập trình đơn giản sang lập trình có khả năng xử lí những bài toán, ứng dụng thực tế phức tạp hơn nhiều."
@@ -4821,9 +4821,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Trong Scratch, có thể tạo nhiều biến khác nhau trong cùng một chương trình để",
     "options": [
       "lưu trữ nhiều loại thông tin, trạng thái khác nhau một cách độc lập, không bị lẫn lộn với nhau",
-      "chỉ có thể lưu trữ duy nhất một loại thông tin cho toàn bộ chương trình",
       "khiến chương trình hoàn toàn không thể chạy được",
-      "chỉ áp dụng được cho chương trình có duy nhất một nhân vật"
+      "chỉ áp dụng được cho chương trình có duy nhất một nhân vật",
+      "chỉ có thể lưu trữ duy nhất một loại thông tin cho toàn bộ chương trình"
     ],
     "correctIndex": 0,
     "correctAnswer": "lưu trữ nhiều loại thông tin, trạng thái khác nhau một cách độc lập, không bị lẫn lộn với nhau",
@@ -4862,12 +4862,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lựa chọn đúng phạm vi của biến (cục bộ hay toàn cục) lại quan trọng khi thiết kế một chương trình Scratch có nhiều nhân vật tương tác với nhau?",
     "options": [
-      "Vì nếu một thông tin cần được chia sẻ, cập nhật chung giữa nhiều nhân vật (như điểm số chung của trò chơi) mà lại được khai báo là biến cục bộ, các nhân vật khác sẽ không thể truy cập, cập nhật đúng giá trị đó, gây ra lỗi logic; ngược lại nếu một thông tin chỉ nên riêng của một nhân vật cụ thể lại được khai báo là biến toàn cục, các nhân vật khác có thể vô tình truy cập, thay đổi sai giá trị đó, gây ra xung đột dữ liệu không mong muốn",
-      "Vì phạm vi của biến hoàn toàn không có bất kì ảnh hưởng nào đến hoạt động của chương trình có nhiều nhân vật",
+      "Vì việc lựa chọn phạm vi biến chỉ quan trọng khi chương trình có đúng một nhân vật duy nhất",
       "Vì mọi biến trong Scratch luôn luôn tự động là biến toàn cục, không thể tạo được biến cục bộ",
-      "Vì việc lựa chọn phạm vi biến chỉ quan trọng khi chương trình có đúng một nhân vật duy nhất"
+      "Vì phạm vi của biến hoàn toàn không có bất kì ảnh hưởng nào đến hoạt động của chương trình có nhiều nhân vật",
+      "Vì nếu một thông tin cần được chia sẻ, cập nhật chung giữa nhiều nhân vật (như điểm số chung của trò chơi) mà lại được khai báo là biến cục bộ, các nhân vật khác sẽ không thể truy cập, cập nhật đúng giá trị đó, gây ra lỗi logic; ngược lại nếu một thông tin chỉ nên riêng của một nhân vật cụ thể lại được khai báo là biến toàn cục, các nhân vật khác có thể vô tình truy cập, thay đổi sai giá trị đó, gây ra xung đột dữ liệu không mong muốn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nếu một thông tin cần được chia sẻ, cập nhật chung giữa nhiều nhân vật (như điểm số chung của trò chơi) mà lại được khai báo là biến cục bộ, các nhân vật khác sẽ không thể truy cập, cập nhật đúng giá trị đó, gây ra lỗi logic; ngược lại nếu một thông tin chỉ nên riêng của một nhân vật cụ thể lại được khai báo là biến toàn cục, các nhân vật khác có thể vô tình truy cập, thay đổi sai giá trị đó, gây ra xung đột dữ liệu không mong muốn",
     "hint": "Nếu thông tin cần chia sẻ chung giữa nhiều nhân vật lại khai báo là biến cục bộ, các nhân vật khác sẽ không truy cập được, gây lỗi logic; ngược lại nếu thông tin riêng của một nhân vật lại khai báo toàn cục, có thể gây xung đột dữ liệu.",
     "explanation": "Việc lựa chọn đúng phạm vi của biến quan trọng vì mỗi loại biến phù hợp với một mục đích sử dụng khác nhau trong chương trình có nhiều nhân vật: nếu một thông tin có tính chất cần được chia sẻ, cập nhật chung, đồng bộ giữa nhiều nhân vật khác nhau trong cùng một chương trình (ví dụ điểm số chung của toàn bộ trò chơi, cần được cập nhật bởi nhiều nhân vật khác nhau khi chúng ghi điểm), nhưng lại vô tình được khai báo là biến cục bộ (chỉ riêng của một nhân vật), các nhân vật khác trong chương trình sẽ hoàn toàn không thể truy cập, đọc hay cập nhật đúng giá trị của biến đó, dẫn đến lỗi logic nghiêm trọng khi chương trình chạy; ngược lại, nếu một thông tin chỉ nên mang tính chất riêng tư, độc lập của một nhân vật cụ thể (ví dụ tốc độ di chuyển riêng của từng nhân vật) lại bị khai báo nhầm thành biến toàn cục (dùng chung cho mọi nhân vật), các nhân vật khác nhau trong chương trình có thể vô tình đọc hoặc ghi đè lên giá trị của biến đó một cách không mong muốn, gây ra những xung đột dữ liệu, hành vi sai lệch khó lường trước; do đó, việc phân tích đúng bản chất, mục đích sử dụng của từng loại thông tin để lựa chọn phạm vi biến phù hợp (cục bộ hay toàn cục) là một bước quan trọng, cần thiết khi thiết kế chương trình có nhiều nhân vật tương tác với nhau."
@@ -4925,12 +4925,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Để kiểm tra một biến \"diem_so\" có đạt từ 10 trở lên hay không trong Scratch, có thể sử dụng biểu thức điều kiện",
     "options": [
-      "diem_so >= 10 (hoặc kết hợp diem_so > 9 và diem_so = 10 tương đương)",
-      "diem_so + 10",
+      "hoàn toàn không thể kiểm tra được điều kiện này trong Scratch",
       "diem_so = \"văn bản bất kì\"",
-      "hoàn toàn không thể kiểm tra được điều kiện này trong Scratch"
+      "diem_so >= 10 (hoặc kết hợp diem_so > 9 và diem_so = 10 tương đương)",
+      "diem_so + 10"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "diem_so >= 10 (hoặc kết hợp diem_so > 9 và diem_so = 10 tương đương)",
     "hint": "Có thể sử dụng biểu thức điều kiện diem_so >= 10 để kiểm tra biến này có đạt từ 10 trở lên hay không.",
     "explanation": "Để kiểm tra biến \"diem_so\" có đạt từ 10 trở lên hay không, có thể sử dụng biểu thức so sánh diem_so >= 10 (hoặc kết hợp diem_so > 9), đặt biểu thức này làm điều kiện trong khối \"nếu... thì...\"."
@@ -4947,9 +4947,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Khi kết hợp khối \"nếu... thì...\" với khối lệnh cảm biến \"chạm vào [đối tượng]?\" trong Scratch, có thể tạo ra hiệu ứng",
     "options": [
       "nhân vật thực hiện một hành động cụ thể khi va chạm với một đối tượng khác trên sân khấu",
+      "chỉ dùng để phát nhạc nền, không liên quan đến việc kiểm tra va chạm",
       "hoàn toàn không có bất kì hiệu ứng tương tác nào giữa các đối tượng",
-      "chỉ có thể thay đổi màu nền của toàn bộ sân khấu, không liên quan đến va chạm",
-      "chỉ dùng để phát nhạc nền, không liên quan đến việc kiểm tra va chạm"
+      "chỉ có thể thay đổi màu nền của toàn bộ sân khấu, không liên quan đến va chạm"
     ],
     "correctIndex": 0,
     "correctAnswer": "nhân vật thực hiện một hành động cụ thể khi va chạm với một đối tượng khác trên sân khấu",
@@ -5009,12 +5009,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc thiết kế thành công một trò chơi Scratch đơn giản, có sử dụng biến và cấu trúc điều kiện, lại là một minh chứng thuyết phục cho việc học sinh đã nắm vững, có khả năng vận dụng tổng hợp nhiều khái niệm lập trình cơ bản đã học.",
     "options": [
-      "Để thiết kế thành công một trò chơi như vậy, học sinh cần vận dụng đồng thời, kết hợp nhuần nhuyễn nhiều khái niệm lập trình cơ bản khác nhau (biến để lưu trữ trạng thái, cấu trúc điều kiện để phản ứng với các tình huống, cấu trúc lặp để duy trì việc kiểm tra liên tục, các khối cảm biến để phát hiện tương tác) một cách có logic, phối hợp hài hoà với nhau để tạo ra một sản phẩm hoàn chỉnh, hoạt động đúng như mong đợi, đây là minh chứng cho khả năng tổng hợp, vận dụng kiến thức ở mức độ cao hơn nhiều so với chỉ hiểu riêng lẻ từng khái niệm một cách tách biệt",
-      "Việc thiết kế một trò chơi Scratch đơn giản hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức lập trình nào",
+      "Khả năng vận dụng tổng hợp nhiều khái niệm cùng lúc hoàn toàn không phản ánh bất kì mức độ hiểu biết nào cao hơn so với việc chỉ hiểu từng khái niệm riêng lẻ",
       "Mỗi khái niệm lập trình cơ bản (biến, điều kiện, lặp) hoàn toàn độc lập, không có bất kì mối liên hệ nào với nhau khi thiết kế một trò chơi",
-      "Khả năng vận dụng tổng hợp nhiều khái niệm cùng lúc hoàn toàn không phản ánh bất kì mức độ hiểu biết nào cao hơn so với việc chỉ hiểu từng khái niệm riêng lẻ"
+      "Để thiết kế thành công một trò chơi như vậy, học sinh cần vận dụng đồng thời, kết hợp nhuần nhuyễn nhiều khái niệm lập trình cơ bản khác nhau (biến để lưu trữ trạng thái, cấu trúc điều kiện để phản ứng với các tình huống, cấu trúc lặp để duy trì việc kiểm tra liên tục, các khối cảm biến để phát hiện tương tác) một cách có logic, phối hợp hài hoà với nhau để tạo ra một sản phẩm hoàn chỉnh, hoạt động đúng như mong đợi, đây là minh chứng cho khả năng tổng hợp, vận dụng kiến thức ở mức độ cao hơn nhiều so với chỉ hiểu riêng lẻ từng khái niệm một cách tách biệt",
+      "Việc thiết kế một trò chơi Scratch đơn giản hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức lập trình nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Để thiết kế thành công một trò chơi như vậy, học sinh cần vận dụng đồng thời, kết hợp nhuần nhuyễn nhiều khái niệm lập trình cơ bản khác nhau (biến để lưu trữ trạng thái, cấu trúc điều kiện để phản ứng với các tình huống, cấu trúc lặp để duy trì việc kiểm tra liên tục, các khối cảm biến để phát hiện tương tác) một cách có logic, phối hợp hài hoà với nhau để tạo ra một sản phẩm hoàn chỉnh, hoạt động đúng như mong đợi, đây là minh chứng cho khả năng tổng hợp, vận dụng kiến thức ở mức độ cao hơn nhiều so với chỉ hiểu riêng lẻ từng khái niệm một cách tách biệt",
     "hint": "Để thiết kế thành công một trò chơi, học sinh cần vận dụng đồng thời, kết hợp nhuần nhuyễn nhiều khái niệm lập trình khác nhau (biến, điều kiện, lặp, cảm biến) một cách có logic, phối hợp hài hoà để tạo ra sản phẩm hoàn chỉnh, hoạt động đúng như mong đợi.",
     "explanation": "Việc thiết kế thành công một trò chơi Scratch có sử dụng biến và cấu trúc điều kiện là minh chứng thuyết phục cho khả năng vận dụng tổng hợp kiến thức vì để một trò chơi như vậy hoạt động đúng đắn, hoàn chỉnh, học sinh không thể chỉ dừng lại ở việc hiểu riêng lẻ, tách biệt từng khái niệm lập trình cơ bản (như chỉ hiểu biến là gì, hoặc chỉ hiểu cấu trúc điều kiện hoạt động như thế nào), mà cần phải có khả năng nhận diện được mối liên hệ, sự phối hợp cần thiết giữa các khái niệm đó để giải quyết một bài toán thực tế cụ thể, có tính tổng hợp; cụ thể, học sinh cần biết sử dụng biến để lưu trữ, theo dõi các thông tin trạng thái quan trọng của trò chơi (như điểm số, số mạng), đồng thời biết sử dụng cấu trúc điều kiện để chương trình có thể đưa ra những phản ứng phù hợp dựa trên giá trị hiện tại của các biến đó hoặc dựa trên các sự kiện tương tác được phát hiện qua khối cảm biến (như va chạm), và cần biết đặt các cấu trúc điều kiện này vào đúng vị trí bên trong cấu trúc lặp phù hợp để đảm bảo việc kiểm tra diễn ra liên tục, đúng thời điểm trong suốt quá trình trò chơi; khả năng nhận diện, phối hợp một cách logic, hài hoà giữa nhiều khái niệm lập trình khác nhau để cùng nhau tạo nên một sản phẩm hoàn chỉnh, hoạt động chính xác như thiết kế ban đầu chính là một minh chứng rõ ràng, thuyết phục cho việc học sinh đã đạt được một mức độ hiểu biết, vận dụng kiến thức ở tầm cao hơn nhiều so với chỉ nắm vững từng khái niệm riêng lẻ, tách biệt mà không thấy được mối liên hệ, cách phối hợp giữa chúng."
@@ -5051,12 +5051,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khối lệnh \"hỏi... và chờ\" (ask... and wait) trong Scratch dùng để",
     "options": [
-      "hiển thị một câu hỏi và cho phép người dùng nhập câu trả lời, lưu vào khối lệnh \"câu trả lời\" (answer)",
-      "chỉ dùng để phát ra âm thanh, không liên quan đến việc nhập dữ liệu từ người dùng",
       "hoàn toàn không cho phép người dùng tương tác, nhập bất kì dữ liệu nào",
-      "chỉ dùng để thay đổi màu sắc của nhân vật trên sân khấu"
+      "chỉ dùng để phát ra âm thanh, không liên quan đến việc nhập dữ liệu từ người dùng",
+      "chỉ dùng để thay đổi màu sắc của nhân vật trên sân khấu",
+      "hiển thị một câu hỏi và cho phép người dùng nhập câu trả lời, lưu vào khối lệnh \"câu trả lời\" (answer)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hiển thị một câu hỏi và cho phép người dùng nhập câu trả lời, lưu vào khối lệnh \"câu trả lời\" (answer)",
     "hint": "Khối lệnh này hiển thị một câu hỏi và cho phép người dùng nhập câu trả lời.",
     "explanation": "Khối lệnh \"hỏi... và chờ\" trong Scratch dùng để hiển thị một câu hỏi trên màn hình và tạm dừng chương trình để chờ người dùng nhập câu trả lời, giá trị nhập vào sẽ được lưu vào khối lệnh đặc biệt \"câu trả lời\" (answer) để sử dụng trong các bước tiếp theo."
@@ -5095,8 +5095,8 @@ export const QUESTION_BANK_IT8 = [
     "options": [
       "sử dụng một biến để lưu tổng, một biến đếm, và vòng lặp cộng dồn giá trị đếm vào biến tổng qua mỗi lần lặp",
       "chỉ cần một khối lệnh duy nhất mà không cần sử dụng bất kì biến hay vòng lặp nào",
-      "chỉ có thể thực hiện được bằng cách viết ra 10 khối lệnh cộng hoàn toàn riêng biệt, không dùng vòng lặp",
-      "hoàn toàn không thể thực hiện được phép tính này trong Scratch"
+      "hoàn toàn không thể thực hiện được phép tính này trong Scratch",
+      "chỉ có thể thực hiện được bằng cách viết ra 10 khối lệnh cộng hoàn toàn riêng biệt, không dùng vòng lặp"
     ],
     "correctIndex": 0,
     "correctAnswer": "sử dụng một biến để lưu tổng, một biến đếm, và vòng lặp cộng dồn giá trị đếm vào biến tổng qua mỗi lần lặp",
@@ -5135,12 +5135,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng vòng lặp kết hợp biến đếm để lần lượt vẽ các cạnh của một hình đa giác đều (như hình vuông, hình lục giác) trong Scratch giúp",
     "options": [
-      "tránh phải viết lặp lại nhiều lần cùng một chuỗi lệnh di chuyển, xoay giống hệt nhau cho từng cạnh",
+      "chỉ có thể áp dụng cho hình tròn, không áp dụng được cho hình đa giác",
       "khiến chương trình chỉ có thể vẽ được duy nhất một cạnh của hình",
       "hoàn toàn không liên quan gì đến việc vẽ các hình đa giác đều",
-      "chỉ có thể áp dụng cho hình tròn, không áp dụng được cho hình đa giác"
+      "tránh phải viết lặp lại nhiều lần cùng một chuỗi lệnh di chuyển, xoay giống hệt nhau cho từng cạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tránh phải viết lặp lại nhiều lần cùng một chuỗi lệnh di chuyển, xoay giống hệt nhau cho từng cạnh",
     "hint": "Việc này giúp tránh phải viết lặp lại nhiều lần cùng một chuỗi lệnh di chuyển, xoay giống hệt nhau cho từng cạnh.",
     "explanation": "Việc sử dụng vòng lặp để vẽ các cạnh của một hình đa giác đều giúp tránh phải viết lặp lại nhiều lần một cách thủ công cùng một chuỗi lệnh di chuyển tiến, xoay một góc nhất định giống hệt nhau cho từng cạnh, chỉ cần đặt chuỗi lệnh đó bên trong một vòng lặp với số lần lặp tương ứng số cạnh của hình."
@@ -5157,9 +5157,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Để vẽ một hình lục giác đều (6 cạnh) bằng vòng lặp trong Scratch, mỗi lần lặp cần cho nhân vật xoay một góc",
     "options": [
       "60 độ (vì 360 độ chia cho 6 cạnh bằng 60 độ)",
-      "360 độ (xoay trọn một vòng sau mỗi cạnh)",
+      "180 độ (xoay ngược lại hoàn toàn hướng ban đầu)",
       "6 độ (một góc rất nhỏ, không đủ tạo thành hình lục giác)",
-      "180 độ (xoay ngược lại hoàn toàn hướng ban đầu)"
+      "360 độ (xoay trọn một vòng sau mỗi cạnh)"
     ],
     "correctIndex": 0,
     "correctAnswer": "60 độ (vì 360 độ chia cho 6 cạnh bằng 60 độ)",
@@ -5240,12 +5240,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bài toán \"vẽ một hình tam giác đều\" bằng vòng lặp trong Scratch cần lặp lại việc di chuyển và xoay đúng",
     "options": [
+      "10 lần, mỗi lần xoay một góc 36 độ",
       "3 lần, mỗi lần xoay một góc 120 độ",
       "4 lần, mỗi lần xoay một góc 90 độ",
-      "6 lần, mỗi lần xoay một góc 60 độ",
-      "10 lần, mỗi lần xoay một góc 36 độ"
+      "6 lần, mỗi lần xoay một góc 60 độ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "3 lần, mỗi lần xoay một góc 120 độ",
     "hint": "Cần lặp lại 3 lần, mỗi lần xoay một góc 120 độ (360 chia cho 3 cạnh).",
     "explanation": "Để vẽ một hình tam giác đều (3 cạnh) bằng vòng lặp, cần lặp lại việc di chuyển và xoay đúng 3 lần, mỗi lần xoay một góc bằng 360 độ chia cho 3 cạnh, tức là 120 độ."
@@ -5303,12 +5303,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán tìm kiếm tuần tự (sequential search) hoạt động theo nguyên tắc",
     "options": [
-      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
       "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác",
+      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
       "chỉ hoạt động được với dãy dữ liệu đã được sắp xếp trước đó",
       "kiểm tra ngẫu nhiên các phần tử mà không theo bất kì thứ tự nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
     "hint": "Thuật toán này lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy.",
     "explanation": "Thuật toán tìm kiếm tuần tự (sequential search) hoạt động theo nguyên tắc lần lượt kiểm tra từng phần tử trong dãy dữ liệu, bắt đầu từ phần tử đầu tiên, tiếp tục cho đến khi tìm thấy đúng phần tử cần tìm hoặc đã kiểm tra hết toàn bộ dãy mà không tìm thấy."
@@ -5346,8 +5346,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Nhược điểm chính của thuật toán tìm kiếm tuần tự khi áp dụng cho dãy dữ liệu rất lớn là",
     "options": [
       "có thể tốn nhiều thời gian nếu phần tử cần tìm nằm ở cuối dãy hoặc không tồn tại trong dãy",
-      "luôn luôn tìm ra kết quả ngay lập tức bất kể kích thước của dãy dữ liệu",
       "hoàn toàn không thể áp dụng được cho bất kì dãy dữ liệu nào có kích thước lớn",
+      "luôn luôn tìm ra kết quả ngay lập tức bất kể kích thước của dãy dữ liệu",
       "chỉ có thể áp dụng cho dãy dữ liệu có đúng một phần tử duy nhất"
     ],
     "correctIndex": 0,
@@ -5366,12 +5366,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trường hợp tốt nhất (best case) của thuật toán tìm kiếm tuần tự xảy ra khi",
     "options": [
+      "dãy dữ liệu hoàn toàn không có bất kì phần tử nào",
       "phần tử cần tìm chính là phần tử đầu tiên trong dãy dữ liệu",
       "phần tử cần tìm là phần tử cuối cùng trong dãy dữ liệu",
-      "phần tử cần tìm hoàn toàn không tồn tại trong dãy dữ liệu",
-      "dãy dữ liệu hoàn toàn không có bất kì phần tử nào"
+      "phần tử cần tìm hoàn toàn không tồn tại trong dãy dữ liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "phần tử cần tìm chính là phần tử đầu tiên trong dãy dữ liệu",
     "hint": "Trường hợp tốt nhất xảy ra khi phần tử cần tìm chính là phần tử đầu tiên trong dãy dữ liệu.",
     "explanation": "Trường hợp tốt nhất của thuật toán tìm kiếm tuần tự xảy ra khi phần tử cần tìm chính là phần tử đầu tiên trong dãy dữ liệu, khi đó thuật toán chỉ cần kiểm tra đúng một lần là đã tìm thấy kết quả ngay lập tức."
@@ -5388,9 +5388,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao thuật toán tìm kiếm tuần tự lại là lựa chọn hợp lí khi cần tìm kiếm trong một dãy dữ liệu chưa được sắp xếp, dù có thể chậm hơn các thuật toán tìm kiếm khác trong một số trường hợp?",
     "options": [
       "Vì nhiều thuật toán tìm kiếm khác hiệu quả hơn (như tìm kiếm nhị phân) yêu cầu dãy dữ liệu phải được sắp xếp trước khi áp dụng, trong khi thuật toán tìm kiếm tuần tự không có yêu cầu này, có thể áp dụng trực tiếp cho bất kì dãy dữ liệu nào bất kể đã được sắp xếp hay chưa, phù hợp khi việc sắp xếp trước dữ liệu tốn kém hoặc không cần thiết",
+      "Vì thuật toán tìm kiếm tuần tự hoàn toàn không thể áp dụng được cho bất kì dãy dữ liệu nào",
       "Vì thuật toán tìm kiếm tuần tự luôn luôn nhanh hơn mọi thuật toán tìm kiếm khác trong mọi trường hợp, kể cả với dữ liệu đã được sắp xếp",
-      "Vì mọi thuật toán tìm kiếm khác đều yêu cầu dãy dữ liệu phải hoàn toàn trống rỗng mới có thể áp dụng được",
-      "Vì thuật toán tìm kiếm tuần tự hoàn toàn không thể áp dụng được cho bất kì dãy dữ liệu nào"
+      "Vì mọi thuật toán tìm kiếm khác đều yêu cầu dãy dữ liệu phải hoàn toàn trống rỗng mới có thể áp dụng được"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì nhiều thuật toán tìm kiếm khác hiệu quả hơn (như tìm kiếm nhị phân) yêu cầu dãy dữ liệu phải được sắp xếp trước khi áp dụng, trong khi thuật toán tìm kiếm tuần tự không có yêu cầu này, có thể áp dụng trực tiếp cho bất kì dãy dữ liệu nào bất kể đã được sắp xếp hay chưa, phù hợp khi việc sắp xếp trước dữ liệu tốn kém hoặc không cần thiết",
@@ -5408,12 +5408,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phân tích trường hợp xấu nhất (worst case) của một thuật toán tìm kiếm lại quan trọng hơn chỉ dựa vào trường hợp tốt nhất khi đánh giá hiệu quả thực tế của thuật toán đó?",
     "options": [
-      "Vì trong thực tế sử dụng, không thể đảm bảo phần tử cần tìm luôn luôn nằm ở vị trí thuận lợi nhất (như đầu dãy), việc phân tích trường hợp xấu nhất giúp đưa ra một đánh giá thận trọng, đáng tin cậy về giới hạn thời gian thực hiện tối đa có thể xảy ra của thuật toán, từ đó giúp người sử dụng có sự chuẩn bị, lựa chọn thuật toán phù hợp hơn cho tình huống thực tế của mình",
-      "Vì trường hợp xấu nhất hoàn toàn không bao giờ xảy ra trong thực tế sử dụng thuật toán tìm kiếm",
       "Vì việc chỉ dựa vào trường hợp tốt nhất luôn luôn cho ra một đánh giá chính xác, đầy đủ về hiệu quả thực tế của thuật toán",
-      "Vì hiệu quả của một thuật toán hoàn toàn không phụ thuộc vào vị trí của phần tử cần tìm trong dãy dữ liệu"
+      "Vì trong thực tế sử dụng, không thể đảm bảo phần tử cần tìm luôn luôn nằm ở vị trí thuận lợi nhất (như đầu dãy), việc phân tích trường hợp xấu nhất giúp đưa ra một đánh giá thận trọng, đáng tin cậy về giới hạn thời gian thực hiện tối đa có thể xảy ra của thuật toán, từ đó giúp người sử dụng có sự chuẩn bị, lựa chọn thuật toán phù hợp hơn cho tình huống thực tế của mình",
+      "Vì hiệu quả của một thuật toán hoàn toàn không phụ thuộc vào vị trí của phần tử cần tìm trong dãy dữ liệu",
+      "Vì trường hợp xấu nhất hoàn toàn không bao giờ xảy ra trong thực tế sử dụng thuật toán tìm kiếm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì trong thực tế sử dụng, không thể đảm bảo phần tử cần tìm luôn luôn nằm ở vị trí thuận lợi nhất (như đầu dãy), việc phân tích trường hợp xấu nhất giúp đưa ra một đánh giá thận trọng, đáng tin cậy về giới hạn thời gian thực hiện tối đa có thể xảy ra của thuật toán, từ đó giúp người sử dụng có sự chuẩn bị, lựa chọn thuật toán phù hợp hơn cho tình huống thực tế của mình",
     "hint": "Trong thực tế sử dụng, không thể đảm bảo phần tử cần tìm luôn nằm ở vị trí thuận lợi nhất, phân tích trường hợp xấu nhất giúp đưa ra đánh giá thận trọng, đáng tin cậy về giới hạn thời gian thực hiện tối đa có thể xảy ra.",
     "explanation": "Việc phân tích trường hợp xấu nhất quan trọng hơn chỉ dựa vào trường hợp tốt nhất vì trong thực tế sử dụng một thuật toán, người dùng không thể kiểm soát hay đảm bảo trước được rằng phần tử cần tìm sẽ luôn luôn nằm ở một vị trí thuận lợi nhất (như ngay tại vị trí đầu tiên của dãy dữ liệu); trên thực tế, phần tử cần tìm có thể nằm ở bất kì vị trí nào trong dãy, kể cả vị trí cuối cùng (tốn nhiều thời gian nhất để tìm thấy) hoặc thậm chí hoàn toàn không tồn tại trong dãy (buộc thuật toán phải kiểm tra qua toàn bộ dãy mà không tìm được kết quả); nếu chỉ đánh giá hiệu quả của thuật toán dựa trên trường hợp tốt nhất (vốn có thể hiếm khi xảy ra trong thực tế), người sử dụng có nguy cơ đánh giá quá lạc quan, không thực tế về tốc độ thực thi của thuật toán, dẫn đến những quyết định lựa chọn thuật toán không phù hợp cho những tình huống thực tế phức tạp hơn; việc phân tích trường hợp xấu nhất giúp cung cấp một đánh giá thận trọng, mang tính đảm bảo hơn về giới hạn thời gian thực hiện tối đa có thể xảy ra, đây là thông tin quan trọng, đáng tin cậy hơn để người sử dụng có thể đưa ra quyết định lựa chọn thuật toán phù hợp, đặc biệt trong những ứng dụng đòi hỏi hiệu năng ổn định, đáng tin cậy."
@@ -5450,12 +5450,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi áp dụng thuật toán tìm kiếm tuần tự để tìm một tên học sinh trong danh sách lớp chưa được sắp xếp theo thứ tự nào, thuật toán sẽ",
     "options": [
-      "kiểm tra lần lượt từng tên trong danh sách theo đúng thứ tự xuất hiện cho đến khi tìm thấy tên cần tìm hoặc hết danh sách",
       "chỉ kiểm tra duy nhất tên đầu tiên trong danh sách mà không kiểm tra bất kì tên nào khác",
       "yêu cầu bắt buộc phải sắp xếp lại toàn bộ danh sách theo thứ tự trước khi có thể tìm kiếm",
-      "hoàn toàn không thể áp dụng được cho danh sách tên học sinh dưới bất kì hình thức nào"
+      "hoàn toàn không thể áp dụng được cho danh sách tên học sinh dưới bất kì hình thức nào",
+      "kiểm tra lần lượt từng tên trong danh sách theo đúng thứ tự xuất hiện cho đến khi tìm thấy tên cần tìm hoặc hết danh sách"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "kiểm tra lần lượt từng tên trong danh sách theo đúng thứ tự xuất hiện cho đến khi tìm thấy tên cần tìm hoặc hết danh sách",
     "hint": "Thuật toán sẽ kiểm tra lần lượt từng tên trong danh sách theo đúng thứ tự xuất hiện cho đến khi tìm thấy hoặc hết danh sách.",
     "explanation": "Khi áp dụng thuật toán tìm kiếm tuần tự để tìm tên học sinh trong danh sách chưa sắp xếp, thuật toán sẽ kiểm tra lần lượt từng tên theo đúng thứ tự xuất hiện trong danh sách cho đến khi tìm thấy tên cần tìm hoặc đã kiểm tra hết toàn bộ danh sách mà không tìm thấy."
@@ -5492,12 +5492,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc hiểu được khái niệm về \"độ phức tạp\" của một thuật toán (dù ở mức độ đơn giản như tỉ lệ thuận với kích thước dữ liệu) lại là một bước quan trọng, chuẩn bị nền tảng cho việc học các khái niệm phân tích thuật toán chuyên sâu hơn ở bậc học cao hơn.",
     "options": [
-      "Việc hiểu được mối quan hệ cơ bản giữa kích thước dữ liệu đầu vào và số lượng thao tác (như phép so sánh) cần thực hiện của một thuật toán giúp học sinh làm quen sớm với tư duy định lượng, đánh giá hiệu quả của một giải pháp không chỉ dựa trên việc nó có đúng hay không, mà còn dựa trên việc nó \"tốn kém\" bao nhiêu tài nguyên (thời gian, số phép tính) khi quy mô bài toán tăng lên, đây là nền tảng tư duy quan trọng cho khái niệm độ phức tạp thuật toán (algorithmic complexity) được học chuyên sâu hơn ở bậc đại học",
-      "Việc hiểu về mối quan hệ giữa kích thước dữ liệu và số lượng thao tác cần thực hiện hoàn toàn không có bất kì giá trị chuẩn bị nào cho việc học tập sau này",
       "Khái niệm độ phức tạp thuật toán hoàn toàn không liên quan gì đến mối quan hệ giữa kích thước dữ liệu và số lượng thao tác cần thực hiện",
-      "Học sinh phổ thông hoàn toàn không cần thiết phải làm quen với bất kì khái niệm nào liên quan đến hiệu quả, tốc độ của thuật toán"
+      "Học sinh phổ thông hoàn toàn không cần thiết phải làm quen với bất kì khái niệm nào liên quan đến hiệu quả, tốc độ của thuật toán",
+      "Việc hiểu được mối quan hệ cơ bản giữa kích thước dữ liệu đầu vào và số lượng thao tác (như phép so sánh) cần thực hiện của một thuật toán giúp học sinh làm quen sớm với tư duy định lượng, đánh giá hiệu quả của một giải pháp không chỉ dựa trên việc nó có đúng hay không, mà còn dựa trên việc nó \"tốn kém\" bao nhiêu tài nguyên (thời gian, số phép tính) khi quy mô bài toán tăng lên, đây là nền tảng tư duy quan trọng cho khái niệm độ phức tạp thuật toán (algorithmic complexity) được học chuyên sâu hơn ở bậc đại học",
+      "Việc hiểu về mối quan hệ giữa kích thước dữ liệu và số lượng thao tác cần thực hiện hoàn toàn không có bất kì giá trị chuẩn bị nào cho việc học tập sau này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Việc hiểu được mối quan hệ cơ bản giữa kích thước dữ liệu đầu vào và số lượng thao tác (như phép so sánh) cần thực hiện của một thuật toán giúp học sinh làm quen sớm với tư duy định lượng, đánh giá hiệu quả của một giải pháp không chỉ dựa trên việc nó có đúng hay không, mà còn dựa trên việc nó \"tốn kém\" bao nhiêu tài nguyên (thời gian, số phép tính) khi quy mô bài toán tăng lên, đây là nền tảng tư duy quan trọng cho khái niệm độ phức tạp thuật toán (algorithmic complexity) được học chuyên sâu hơn ở bậc đại học",
     "hint": "Hiểu mối quan hệ cơ bản giữa kích thước dữ liệu và số thao tác cần thực hiện giúp làm quen sớm với tư duy định lượng, đánh giá hiệu quả giải pháp dựa trên mức độ tốn kém tài nguyên khi quy mô bài toán tăng lên, nền tảng cho khái niệm độ phức tạp thuật toán sau này.",
     "explanation": "Việc hiểu được khái niệm cơ bản về mối quan hệ giữa kích thước dữ liệu và số lượng phép so sánh cần thực hiện của thuật toán tìm kiếm tuần tự là một bước chuẩn bị quan trọng vì nó giúp học sinh làm quen sớm, một cách trực quan, dễ tiếp cận với một tư duy quan trọng trong khoa học máy tính: đó là tư duy đánh giá hiệu quả của một thuật toán, giải pháp không chỉ đơn thuần dựa trên việc nó có cho ra kết quả đúng hay không, mà còn cần xem xét đến khía cạnh nó \"tốn kém\" bao nhiêu tài nguyên tính toán (như thời gian thực hiện, số lượng phép tính cần làm) khi quy mô, kích thước của bài toán thực tế tăng lên; tư duy định lượng này, dù ở mức độ đơn giản (chỉ đơn thuần nhận ra mối quan hệ tỉ lệ thuận cơ bản giữa kích thước dữ liệu và số phép so sánh trung bình cần thực hiện), lại chính là nền tảng khởi đầu quan trọng, giúp học sinh có sự chuẩn bị tâm thế, tư duy phù hợp trước khi tiếp cận với những khái niệm phân tích thuật toán phức tạp, chuyên sâu hơn nhiều (như khái niệm độ phức tạp thuật toán, kí hiệu Big O) thường được giảng dạy ở bậc đại học trong ngành khoa học máy tính; nếu không có sự làm quen, chuẩn bị nền tảng từ sớm với tư duy đánh giá hiệu quả thuật toán theo kích thước dữ liệu như vậy, học sinh có thể sẽ gặp nhiều khó khăn hơn khi phải tiếp thu những khái niệm phân tích thuật toán trừu tượng, phức tạp hơn ở những giai đoạn học tập cao hơn sau này."
@@ -5513,12 +5513,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán sắp xếp nổi bọt (bubble sort) hoạt động theo nguyên tắc",
     "options": [
-      "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp",
       "chỉ so sánh duy nhất một cặp phần tử trong toàn bộ dãy dữ liệu",
+      "chỉ hoạt động được với dãy dữ liệu có đúng hai phần tử",
       "sắp xếp ngay lập tức mà không cần bất kì phép so sánh nào giữa các phần tử",
-      "chỉ hoạt động được với dãy dữ liệu có đúng hai phần tử"
+      "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp",
     "hint": "Thuật toán này lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp.",
     "explanation": "Thuật toán sắp xếp nổi bọt (bubble sort) hoạt động theo nguyên tắc lặp lại nhiều lượt việc so sánh từng cặp phần tử liền kề trong dãy, đổi chỗ hai phần tử đó nếu chúng đang sai thứ tự, quá trình này lặp lại cho đến khi toàn bộ dãy dữ liệu được sắp xếp đúng thứ tự."
@@ -5534,12 +5534,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán sắp xếp chọn (selection sort) hoạt động theo nguyên tắc",
     "options": [
-      "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
       "chỉ so sánh duy nhất hai phần tử đầu tiên của dãy dữ liệu",
       "sắp xếp ngẫu nhiên các phần tử mà không theo bất kì quy tắc cụ thể nào",
+      "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
       "hoàn toàn không cần thực hiện bất kì phép so sánh nào giữa các phần tử"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
     "hint": "Thuật toán này lặp lại việc tìm phần tử nhỏ nhất trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí.",
     "explanation": "Thuật toán sắp xếp chọn (selection sort) hoạt động theo nguyên tắc lặp lại việc tìm ra phần tử nhỏ nhất (hoặc lớn nhất, tuỳ yêu cầu) trong phần dãy dữ liệu còn chưa được sắp xếp, sau đó đưa phần tử đó về đúng vị trí của nó trong dãy đã sắp xếp."
@@ -5681,12 +5681,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong thuật toán sắp xếp chọn, sau khi tìm được phần tử nhỏ nhất trong phần dãy chưa sắp xếp, bước tiếp theo là",
     "options": [
-      "đổi chỗ phần tử nhỏ nhất đó với phần tử ở đầu tiên của phần dãy chưa sắp xếp",
-      "xoá bỏ hoàn toàn phần tử nhỏ nhất đó khỏi dãy dữ liệu",
       "giữ nguyên vị trí của phần tử nhỏ nhất đó, không thực hiện bất kì thao tác nào tiếp theo",
-      "lặp lại vô hạn lần việc tìm kiếm phần tử nhỏ nhất mà không bao giờ đổi chỗ"
+      "lặp lại vô hạn lần việc tìm kiếm phần tử nhỏ nhất mà không bao giờ đổi chỗ",
+      "xoá bỏ hoàn toàn phần tử nhỏ nhất đó khỏi dãy dữ liệu",
+      "đổi chỗ phần tử nhỏ nhất đó với phần tử ở đầu tiên của phần dãy chưa sắp xếp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đổi chỗ phần tử nhỏ nhất đó với phần tử ở đầu tiên của phần dãy chưa sắp xếp",
     "hint": "Bước tiếp theo là đổi chỗ phần tử nhỏ nhất đó với phần tử ở đầu tiên của phần dãy chưa sắp xếp.",
     "explanation": "Trong thuật toán sắp xếp chọn, sau khi tìm được phần tử nhỏ nhất trong phần dãy chưa sắp xếp, bước tiếp theo là đổi chỗ phần tử nhỏ nhất đó với phần tử đang đứng ở vị trí đầu tiên của phần dãy chưa sắp xếp, từ đó đưa phần tử nhỏ nhất về đúng vị trí của nó trong dãy đã sắp xếp."
@@ -5702,12 +5702,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc mô phỏng, minh hoạ trực quan từng bước của thuật toán sắp xếp (ví dụ bằng cách vẽ hình hoặc dùng các đối tượng thực tế) lại giúp học sinh hiểu sâu hơn về nguyên lí hoạt động của thuật toán so với chỉ đọc mô tả bằng lời hoặc mã lệnh?",
     "options": [
+      "Vì thuật toán sắp xếp hoàn toàn không thể được mô phỏng trực quan dưới bất kì hình thức nào",
       "Vì việc mô phỏng trực quan cho phép học sinh quan sát trực tiếp, từng bước sự thay đổi vị trí của các phần tử qua mỗi lượt so sánh, đổi chỗ, giúp hình thành trong tâm trí một hình ảnh động, cụ thể về cách thuật toán vận hành theo thời gian, thay vì chỉ tưởng tượng một cách trừu tượng qua lời mô tả hay mã lệnh tĩnh",
-      "Vì việc mô phỏng trực quan hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với đọc mô tả bằng lời hoặc mã lệnh",
       "Vì việc đọc mô tả bằng lời hoặc mã lệnh luôn luôn giúp học sinh hiểu sâu hơn nhiều so với quan sát mô phỏng trực quan",
-      "Vì thuật toán sắp xếp hoàn toàn không thể được mô phỏng trực quan dưới bất kì hình thức nào"
+      "Vì việc mô phỏng trực quan hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với đọc mô tả bằng lời hoặc mã lệnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì việc mô phỏng trực quan cho phép học sinh quan sát trực tiếp, từng bước sự thay đổi vị trí của các phần tử qua mỗi lượt so sánh, đổi chỗ, giúp hình thành trong tâm trí một hình ảnh động, cụ thể về cách thuật toán vận hành theo thời gian, thay vì chỉ tưởng tượng một cách trừu tượng qua lời mô tả hay mã lệnh tĩnh",
     "hint": "Việc mô phỏng trực quan cho phép quan sát trực tiếp, từng bước sự thay đổi vị trí của các phần tử qua mỗi lượt so sánh, đổi chỗ, giúp hình thành hình ảnh động, cụ thể về cách thuật toán vận hành, thay vì chỉ tưởng tượng trừu tượng.",
     "explanation": "Việc mô phỏng, minh hoạ trực quan từng bước của thuật toán sắp xếp giúp học sinh hiểu sâu hơn vì phương pháp này cho phép học sinh quan sát trực tiếp bằng mắt sự thay đổi cụ thể, tuần tự về vị trí của từng phần tử dữ liệu qua mỗi bước so sánh, đổi chỗ mà thuật toán thực hiện, quá trình quan sát trực quan, sinh động này giúp học sinh hình thành được trong tâm trí một hình ảnh động, cụ thể, dễ ghi nhớ về cách thức thuật toán thực sự vận hành theo trình tự thời gian; điều này khác biệt đáng kể so với việc chỉ đọc một mô tả bằng lời văn hoặc xem một đoạn mã lệnh tĩnh, vốn đòi hỏi học sinh phải tự mình tưởng tượng, suy luận trừu tượng trong đầu về cách các bước đó diễn ra thực tế như thế nào, việc suy luận trừu tượng thuần tuý này thường khó khăn hơn, dễ gây hiểu lầm hoặc bỏ sót chi tiết hơn so với việc được quan sát trực tiếp quá trình diễn ra một cách trực quan, sinh động."
@@ -5723,12 +5723,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán là gì?",
     "options": [
-      "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
-      "Một loại ngôn ngữ lập trình cụ thể",
       "Một loại phần cứng máy tính",
-      "Một loại virus máy tính"
+      "Một loại virus máy tính",
+      "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
+      "Một loại ngôn ngữ lập trình cụ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
     "hint": "Thuật toán là một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể.",
     "explanation": "Thuật toán là một dãy các bước hữu hạn, rõ ràng nhằm giải quyết một vấn đề cụ thể, là nền tảng của mọi chương trình máy tính."
@@ -5744,12 +5744,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biến (variable) trong lập trình là gì?",
     "options": [
+      "Một loại âm thanh được phát ra khi chạy chương trình",
       "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
-      "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình",
       "Một loại lệnh chỉ dùng để vẽ hình trên sân khấu Scratch",
-      "Một loại âm thanh được phát ra khi chạy chương trình"
+      "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
     "hint": "Biến là một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình.",
     "explanation": "Biến là vùng nhớ được đặt tên riêng để lưu trữ giá trị có thể thay đổi trong quá trình chạy chương trình."
@@ -5765,12 +5765,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán tìm kiếm tuần tự (sequential search) hoạt động theo nguyên tắc",
     "options": [
-      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
-      "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác",
       "chỉ hoạt động được với dãy dữ liệu đã được sắp xếp trước đó",
+      "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác",
+      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
       "kiểm tra ngẫu nhiên các phần tử mà không theo bất kì thứ tự nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
     "hint": "Thuật toán này lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy.",
     "explanation": "Thuật toán tìm kiếm tuần tự kiểm tra lần lượt từng phần tử từ đầu đến cuối dãy cho đến khi tìm thấy hoặc hết dãy."
@@ -5786,12 +5786,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán sắp xếp nổi bọt (bubble sort) hoạt động theo nguyên tắc",
     "options": [
-      "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp",
-      "chỉ so sánh duy nhất một cặp phần tử trong toàn bộ dãy dữ liệu",
       "sắp xếp ngay lập tức mà không cần bất kì phép so sánh nào giữa các phần tử",
-      "chỉ hoạt động được với dãy dữ liệu có đúng hai phần tử"
+      "chỉ hoạt động được với dãy dữ liệu có đúng hai phần tử",
+      "chỉ so sánh duy nhất một cặp phần tử trong toàn bộ dãy dữ liệu",
+      "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp",
     "hint": "Thuật toán này lặp lại việc so sánh, đổi chỗ hai phần tử liền kề nếu chúng sai thứ tự, cho đến khi toàn bộ dãy được sắp xếp.",
     "explanation": "Sắp xếp nổi bọt lặp lại việc so sánh, đổi chỗ các phần tử liền kề sai thứ tự cho đến khi toàn dãy được sắp xếp."
@@ -5807,12 +5807,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao tính chất \"hữu hạn\" lại là một yêu cầu bắt buộc đối với một thuật toán đúng nghĩa?",
     "options": [
+      "Vì việc một thuật toán kéo dài vô hạn không bao giờ gây ra bất kì vấn đề nào trong thực tế",
       "Nếu một dãy các bước không có tính hữu hạn, nó sẽ không thể cho ra một kết quả cụ thể trong một khoảng thời gian xác định, không thể được coi là đã giải quyết được vấn đề đặt ra",
-      "Vì tính hữu hạn hoàn toàn không phải là một yêu cầu cần thiết đối với thuật toán",
       "Vì mọi dãy các bước, kể cả lặp vô hạn, đều luôn luôn được coi là thuật toán hợp lệ",
-      "Vì việc một thuật toán kéo dài vô hạn không bao giờ gây ra bất kì vấn đề nào trong thực tế"
+      "Vì tính hữu hạn hoàn toàn không phải là một yêu cầu cần thiết đối với thuật toán"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nếu một dãy các bước không có tính hữu hạn, nó sẽ không thể cho ra một kết quả cụ thể trong một khoảng thời gian xác định, không thể được coi là đã giải quyết được vấn đề đặt ra",
     "hint": "Nếu một dãy các bước không có tính hữu hạn, nó sẽ không thể cho ra một kết quả cụ thể trong khoảng thời gian xác định.",
     "explanation": "Một thuật toán không hữu hạn sẽ không bao giờ cho ra kết quả, không thể coi là đã giải quyết được vấn đề đặt ra ban đầu."
@@ -5828,12 +5828,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao cấu trúc rẽ nhánh lại là một thành phần thiết yếu, không thể thiếu trong hầu hết các chương trình máy tính thực tế?",
     "options": [
-      "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
       "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
-      "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
-      "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống"
+      "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
+      "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống",
+      "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
     "hint": "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép có khả năng linh hoạt này.",
     "explanation": "Cấu trúc rẽ nhánh trang bị cho chương trình khả năng quyết định thực hiện hành động khác nhau dựa trên điều kiện, điều mà cấu trúc tuần tự cố định không thể đáp ứng."
@@ -5849,12 +5849,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc rèn luyện tư duy thuật toán từ sớm lại được coi là có giá trị vượt xa phạm vi lập trình máy tính.",
     "options": [
+      "Kĩ năng tư duy logic, có trình tự hoàn toàn không liên quan gì đến việc giải quyết vấn đề trong đời sống hằng ngày",
       "Tư duy thuật toán rèn luyện khả năng phân tích một vấn đề phức tạp thành các bước nhỏ, cụ thể, có trình tự logic rõ ràng, là kĩ năng tư duy nền tảng áp dụng được cho nhiều loại vấn đề trong đời sống, học tập, công việc",
       "Tư duy thuật toán hoàn toàn chỉ có giá trị duy nhất trong phạm vi lập trình máy tính, không có bất kì ứng dụng nào khác",
-      "Việc phân tích một vấn đề phức tạp thành các bước nhỏ hoàn toàn không mang lại bất kì lợi ích nào cho việc giải quyết vấn đề",
-      "Kĩ năng tư duy logic, có trình tự hoàn toàn không liên quan gì đến việc giải quyết vấn đề trong đời sống hằng ngày"
+      "Việc phân tích một vấn đề phức tạp thành các bước nhỏ hoàn toàn không mang lại bất kì lợi ích nào cho việc giải quyết vấn đề"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tư duy thuật toán rèn luyện khả năng phân tích một vấn đề phức tạp thành các bước nhỏ, cụ thể, có trình tự logic rõ ràng, là kĩ năng tư duy nền tảng áp dụng được cho nhiều loại vấn đề trong đời sống, học tập, công việc",
     "hint": "Tư duy thuật toán rèn luyện khả năng phân tích vấn đề phức tạp thành các bước nhỏ, có trình tự logic, là kĩ năng nền tảng áp dụng được cho nhiều loại vấn đề trong đời sống.",
     "explanation": "Khả năng phân tích, cấu trúc hoá vấn đề thành các bước nhỏ có trình tự logic là kĩ năng tư duy nền tảng, hữu ích cho việc lập kế hoạch, giải quyết vấn đề trong nhiều lĩnh vực đời sống, không chỉ riêng lập trình."
@@ -5870,12 +5870,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc học sinh được học về nhiều thuật toán sắp xếp khác nhau lại có giá trị giáo dục quan trọng, thay vì chỉ cần học một thuật toán sắp xếp duy nhất.",
     "options": [
-      "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp",
-      "Việc học nhiều thuật toán sắp xếp khác nhau hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào",
+      "Khả năng so sánh, đánh giá, lựa chọn giải pháp phù hợp hoàn toàn không phải là một kĩ năng tư duy có giá trị thực tiễn",
       "Mọi thuật toán sắp xếp đều hoàn toàn giống hệt nhau về hiệu quả, không có bất kì sự khác biệt nào cần so sánh",
-      "Khả năng so sánh, đánh giá, lựa chọn giải pháp phù hợp hoàn toàn không phải là một kĩ năng tư duy có giá trị thực tiễn"
+      "Việc học nhiều thuật toán sắp xếp khác nhau hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào",
+      "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp",
     "hint": "Học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức có nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá.",
     "explanation": "Việc so sánh nhiều thuật toán khác nhau rèn luyện năng lực phân tích, đánh giá ưu nhược điểm để lựa chọn giải pháp phù hợp với từng hoàn cảnh cụ thể, một kĩ năng có giá trị ứng dụng rộng rãi ngoài phạm vi lập trình."
@@ -5912,12 +5912,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khối lệnh \"gán [biến] thành [giá trị]\" trong Scratch dùng để",
     "options": [
-      "gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ của biến đó",
       "chỉ dùng để hiển thị giá trị hiện tại của biến mà không thay đổi giá trị",
       "chỉ dùng để xoá vĩnh viễn biến đó khỏi chương trình",
-      "chỉ dùng để tạo mới một biến, không thể gán giá trị"
+      "chỉ dùng để tạo mới một biến, không thể gán giá trị",
+      "gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ của biến đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ của biến đó",
     "hint": "Khối lệnh này gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ của biến đó.",
     "explanation": "Khối lệnh \"gán [biến] thành [giá trị]\" dùng để gán một giá trị cụ thể cho biến, thay thế hoàn toàn giá trị cũ mà biến đó đang lưu trữ trước đó."
@@ -5933,12 +5933,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Bước đầu tiên khi bắt tay vào xây dựng một trò chơi Scratch hoàn chỉnh nên là",
     "options": [
+      "bỏ qua hoàn toàn bước lập kế hoạch, viết mã một cách ngẫu nhiên",
       "xác định rõ ý tưởng, luật chơi, mục tiêu của trò chơi trước khi bắt đầu lập trình chi tiết",
-      "bắt đầu ngay việc viết mã lệnh chi tiết mà không cần xác định ý tưởng trước",
       "chỉ cần sao chép nguyên bản một trò chơi có sẵn mà không cần điều chỉnh gì",
-      "bỏ qua hoàn toàn bước lập kế hoạch, viết mã một cách ngẫu nhiên"
+      "bắt đầu ngay việc viết mã lệnh chi tiết mà không cần xác định ý tưởng trước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "xác định rõ ý tưởng, luật chơi, mục tiêu của trò chơi trước khi bắt đầu lập trình chi tiết",
     "hint": "Bước đầu tiên nên là xác định rõ ý tưởng, luật chơi, mục tiêu của trò chơi trước khi bắt đầu lập trình chi tiết.",
     "explanation": "Bước đầu tiên khi xây dựng một trò chơi Scratch hoàn chỉnh nên là xác định rõ ràng ý tưởng, luật chơi cụ thể, và mục tiêu mà người chơi cần đạt được, việc này giúp định hướng rõ ràng cho toàn bộ quá trình lập trình chi tiết sau đó."
@@ -5954,12 +5954,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong một trò chơi Scratch đơn giản, biến \"điểm số\" và biến \"số mạng\" thường cần được",
     "options": [
-      "khởi tạo giá trị ban đầu ngay khi trò chơi bắt đầu (ví dụ điểm số = 0, số mạng = 3)",
       "hoàn toàn không cần khởi tạo bất kì giá trị ban đầu nào",
+      "khởi tạo giá trị ban đầu ngay khi trò chơi bắt đầu (ví dụ điểm số = 0, số mạng = 3)",
       "luôn luôn giữ nguyên giá trị mặc định là số âm ngay từ đầu trò chơi",
       "chỉ được khởi tạo sau khi trò chơi đã kết thúc hoàn toàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "khởi tạo giá trị ban đầu ngay khi trò chơi bắt đầu (ví dụ điểm số = 0, số mạng = 3)",
     "hint": "Hai biến này cần được khởi tạo giá trị ban đầu ngay khi trò chơi bắt đầu.",
     "explanation": "Trong một trò chơi Scratch đơn giản, biến \"điểm số\" và biến \"số mạng\" thường cần được khởi tạo giá trị ban đầu rõ ràng ngay khi trò chơi bắt đầu (ví dụ điểm số bằng 0, số mạng bằng 3), đảm bảo mỗi ván chơi mới đều bắt đầu từ cùng một trạng thái chính xác."
@@ -5975,12 +5975,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi thiết kế một dự án Scratch có nhiều nhân vật tương tác với nhau, việc phân chia rõ vai trò, chức năng của từng nhân vật (script riêng cho từng nhân vật) giúp",
     "options": [
+      "chỉ áp dụng được khi trò chơi có duy nhất một nhân vật",
       "chương trình dễ quản lí, kiểm tra lỗi hơn so với việc dồn toàn bộ logic vào một nhân vật duy nhất",
       "khiến chương trình hoàn toàn không thể chạy được",
-      "chỉ áp dụng được khi trò chơi có duy nhất một nhân vật",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí chương trình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "chương trình dễ quản lí, kiểm tra lỗi hơn so với việc dồn toàn bộ logic vào một nhân vật duy nhất",
     "hint": "Việc này giúp chương trình dễ quản lí, kiểm tra lỗi hơn so với việc dồn toàn bộ logic vào một nhân vật duy nhất.",
     "explanation": "Việc phân chia rõ vai trò, chức năng của từng nhân vật giúp chương trình dễ quản lí, kiểm tra lỗi hơn nhiều so với việc dồn toàn bộ logic vào một nhân vật duy nhất, mỗi nhân vật chỉ cần đảm nhận đúng phần việc, script tương ứng với vai trò của mình trong trò chơi."
@@ -5997,9 +5997,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Việc chạy thử (test) chương trình nhiều lần trong quá trình xây dựng dự án, thay vì chỉ chạy thử một lần duy nhất sau khi hoàn thành toàn bộ, giúp",
     "options": [
       "phát hiện sớm các lỗi logic ngay khi chúng mới phát sinh, dễ sửa chữa hơn nhiều so với để dồn đến cuối",
+      "chỉ nên thực hiện sau khi đã hoàn thành 100% chương trình, không nên chạy thử trước đó",
       "khiến quá trình xây dựng dự án trở nên phức tạp hơn một cách không cần thiết",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc phát triển chương trình",
-      "chỉ nên thực hiện sau khi đã hoàn thành 100% chương trình, không nên chạy thử trước đó"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc phát triển chương trình"
     ],
     "correctIndex": 0,
     "correctAnswer": "phát hiện sớm các lỗi logic ngay khi chúng mới phát sinh, dễ sửa chữa hơn nhiều so với để dồn đến cuối",
@@ -6038,12 +6038,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc đặt tên rõ ràng cho các nhân vật, biến, và script trong một dự án Scratch có nhiều thành phần lại giúp quá trình phát triển, bảo trì dự án trở nên dễ dàng hơn?",
     "options": [
-      "Vì tên gọi rõ ràng, có ý nghĩa giúp người lập trình (bao gồm cả chính bản thân người viết khi quay lại xem sau này) nhanh chóng xác định được vai trò, chức năng của từng thành phần mà không cần phải đọc kĩ, dò lại toàn bộ nội dung script để suy đoán, đặc biệt quan trọng khi dự án có nhiều nhân vật, biến khác nhau cùng tồn tại song song",
       "Vì việc đặt tên các thành phần trong dự án hoàn toàn không có bất kì ảnh hưởng nào đến quá trình phát triển, bảo trì dự án",
-      "Vì tên gọi mơ hồ, không có ý nghĩa cụ thể luôn luôn tốt hơn nhiều so với tên gọi rõ ràng, có ý nghĩa",
-      "Vì dự án Scratch chỉ có duy nhất một nhân vật, một biến, không cần phải phân biệt tên gọi giữa nhiều thành phần"
+      "Vì tên gọi rõ ràng, có ý nghĩa giúp người lập trình (bao gồm cả chính bản thân người viết khi quay lại xem sau này) nhanh chóng xác định được vai trò, chức năng của từng thành phần mà không cần phải đọc kĩ, dò lại toàn bộ nội dung script để suy đoán, đặc biệt quan trọng khi dự án có nhiều nhân vật, biến khác nhau cùng tồn tại song song",
+      "Vì dự án Scratch chỉ có duy nhất một nhân vật, một biến, không cần phải phân biệt tên gọi giữa nhiều thành phần",
+      "Vì tên gọi mơ hồ, không có ý nghĩa cụ thể luôn luôn tốt hơn nhiều so với tên gọi rõ ràng, có ý nghĩa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì tên gọi rõ ràng, có ý nghĩa giúp người lập trình (bao gồm cả chính bản thân người viết khi quay lại xem sau này) nhanh chóng xác định được vai trò, chức năng của từng thành phần mà không cần phải đọc kĩ, dò lại toàn bộ nội dung script để suy đoán, đặc biệt quan trọng khi dự án có nhiều nhân vật, biến khác nhau cùng tồn tại song song",
     "hint": "Tên gọi rõ ràng, có ý nghĩa giúp nhanh chóng xác định vai trò, chức năng của từng thành phần mà không cần đọc kĩ, dò lại toàn bộ nội dung script để suy đoán, đặc biệt quan trọng khi dự án có nhiều thành phần.",
     "explanation": "Việc đặt tên rõ ràng cho các nhân vật, biến, script giúp quá trình phát triển, bảo trì dự án dễ dàng hơn vì khi mỗi thành phần được đặt tên phản ánh trực tiếp vai trò, chức năng thực sự của nó trong dự án (ví dụ nhân vật \"quả_táo\" thay vì \"Sprite2\", biến \"so_mang\" thay vì \"bien1\"), người lập trình có thể ngay lập tức nhận diện được thành phần đó dùng để làm gì chỉ bằng cách nhìn vào tên gọi, mà không cần phải mất công đọc kĩ, dò lại toàn bộ nội dung các khối lệnh bên trong script đó để suy đoán ý nghĩa, mục đích sử dụng; lợi ích này càng trở nên rõ rệt, quan trọng hơn khi dự án Scratch có quy mô lớn hơn, bao gồm nhiều nhân vật, nhiều biến khác nhau cùng tồn tại song song, nếu không có tên gọi rõ ràng để phân biệt, người lập trình rất dễ bị nhầm lẫn giữa các thành phần với nhau, gây khó khăn đáng kể cho việc phát triển tiếp, sửa lỗi, hay bảo trì dự án về sau, kể cả đối với chính người đã viết ra dự án đó khi quay lại xem sau một khoảng thời gian."
@@ -6059,12 +6059,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao trải nghiệm tự xây dựng hoàn chỉnh một dự án Scratch (từ ý tưởng đến sản phẩm hoạt động được) lại mang lại giá trị học tập sâu sắc hơn nhiều so với việc chỉ học riêng lẻ từng khái niệm lập trình (biến, điều kiện, lặp) qua các bài tập ngắn, tách biệt.",
     "options": [
-      "Việc xây dựng một dự án hoàn chỉnh đòi hỏi học sinh phải tự mình đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của quá trình phát triển phần mềm (từ lên ý tưởng, thiết kế logic, viết mã, phát hiện và sửa lỗi, đến hoàn thiện sản phẩm), quá trình này rèn luyện không chỉ kiến thức kĩ thuật về từng khái niệm lập trình riêng lẻ mà còn cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề và khả năng tự đánh giá, cải tiến sản phẩm của chính mình, những năng lực này khó có thể đạt được đầy đủ chỉ qua các bài tập ngắn, tách biệt từng khái niệm",
-      "Việc học riêng lẻ từng khái niệm lập trình qua các bài tập ngắn luôn luôn mang lại giá trị học tập cao hơn nhiều so với việc xây dựng một dự án hoàn chỉnh",
+      "Năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề hoàn toàn không có bất kì giá trị thực tiễn nào đối với học sinh",
       "Việc xây dựng một dự án hoàn chỉnh hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức lập trình nào đã học trước đó",
-      "Năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề hoàn toàn không có bất kì giá trị thực tiễn nào đối với học sinh"
+      "Việc học riêng lẻ từng khái niệm lập trình qua các bài tập ngắn luôn luôn mang lại giá trị học tập cao hơn nhiều so với việc xây dựng một dự án hoàn chỉnh",
+      "Việc xây dựng một dự án hoàn chỉnh đòi hỏi học sinh phải tự mình đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của quá trình phát triển phần mềm (từ lên ý tưởng, thiết kế logic, viết mã, phát hiện và sửa lỗi, đến hoàn thiện sản phẩm), quá trình này rèn luyện không chỉ kiến thức kĩ thuật về từng khái niệm lập trình riêng lẻ mà còn cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề và khả năng tự đánh giá, cải tiến sản phẩm của chính mình, những năng lực này khó có thể đạt được đầy đủ chỉ qua các bài tập ngắn, tách biệt từng khái niệm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc xây dựng một dự án hoàn chỉnh đòi hỏi học sinh phải tự mình đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của quá trình phát triển phần mềm (từ lên ý tưởng, thiết kế logic, viết mã, phát hiện và sửa lỗi, đến hoàn thiện sản phẩm), quá trình này rèn luyện không chỉ kiến thức kĩ thuật về từng khái niệm lập trình riêng lẻ mà còn cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề và khả năng tự đánh giá, cải tiến sản phẩm của chính mình, những năng lực này khó có thể đạt được đầy đủ chỉ qua các bài tập ngắn, tách biệt từng khái niệm",
     "hint": "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện không chỉ kiến thức kĩ thuật mà cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề, khó đạt được đầy đủ chỉ qua bài tập ngắn tách biệt.",
     "explanation": "Trải nghiệm tự xây dựng hoàn chỉnh một dự án Scratch mang lại giá trị học tập sâu sắc hơn nhiều vì quá trình này buộc học sinh phải tự mình trải qua, đối mặt và tìm cách giải quyết toàn bộ chuỗi thách thức thực tế mà một quá trình phát triển phần mềm thực sự đòi hỏi, chứ không chỉ đơn thuần là áp dụng một khái niệm lập trình riêng lẻ, đã được minh hoạ sẵn trong một bài tập ngắn, có sẵn khuôn mẫu; cụ thể, học sinh cần tự mình lên ý tưởng ban đầu cho dự án, tự thiết kế logic tổng thể để hiện thực hoá ý tưởng đó (xác định cần dùng biến gì, cấu trúc điều kiện, vòng lặp nào, phối hợp với nhau ra sao), tự viết mã lệnh cụ thể để triển khai thiết kế đó, và quan trọng không kém là tự mình phát hiện, chẩn đoán nguyên nhân và tìm cách sửa chữa những lỗi logic, lỗi kĩ thuật phát sinh trong quá trình chạy thử (một công việc gần như chắc chắn sẽ xảy ra khi xây dựng bất kì dự án nào có độ phức tạp nhất định); toàn bộ quá trình trải nghiệm thực tế, đầy đủ các giai đoạn này không chỉ giúp củng cố kiến thức kĩ thuật về từng khái niệm lập trình riêng lẻ mà học sinh đã học, mà quan trọng hơn còn rèn luyện được những năng lực tư duy bậc cao hơn, có tính chuyển giao rộng rãi như khả năng tư duy tổng hợp để kết nối nhiều khái niệm rời rạc thành một giải pháp thống nhất, tính kiên trì, bền bỉ để không nản lòng khi gặp phải lỗi, thất bại trong quá trình phát triển, và khả năng tự đánh giá, phản tư, cải tiến dần sản phẩm của chính mình dựa trên kết quả thực tế quan sát được; những năng lực mang tính tổng hợp, thực tiễn sâu sắc như vậy rất khó có thể đạt được một cách đầy đủ, trọn vẹn chỉ thông qua việc thực hành các bài tập ngắn, tách biệt, vốn thường đã được thiết kế sẵn khuôn mẫu, giới hạn phạm vi để chỉ tập trung minh hoạ cho đúng một khái niệm lập trình cụ thể mà không đòi hỏi sự vận dụng, phối hợp tổng hợp như khi xây dựng một dự án hoàn chỉnh."
@@ -6080,12 +6080,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, khối lệnh \"khi lá cờ xanh được nhấn\" (when green flag clicked) thường được dùng để",
     "options": [
-      "khởi động toàn bộ chương trình khi người dùng nhấn nút bắt đầu chạy",
-      "chỉ dùng để dừng chương trình lại ngay lập tức",
       "chỉ có tác dụng khi chương trình đã kết thúc hoàn toàn",
-      "hoàn toàn không liên quan đến việc khởi động chương trình"
+      "chỉ dùng để dừng chương trình lại ngay lập tức",
+      "hoàn toàn không liên quan đến việc khởi động chương trình",
+      "khởi động toàn bộ chương trình khi người dùng nhấn nút bắt đầu chạy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "khởi động toàn bộ chương trình khi người dùng nhấn nút bắt đầu chạy",
     "hint": "Khối lệnh này khởi động toàn bộ chương trình khi người dùng nhấn nút bắt đầu chạy.",
     "explanation": "Trong Scratch, khối lệnh \"khi lá cờ xanh được nhấn\" thường được dùng làm điểm bắt đầu, khởi động toàn bộ chương trình hoặc một script cụ thể khi người dùng nhấn nút lá cờ xanh để bắt đầu chạy chương trình."
@@ -6143,12 +6143,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Gỡ lỗi (debug) chương trình là quá trình",
     "options": [
-      "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi",
+      "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai",
       "chỉ dùng để xoá vĩnh viễn toàn bộ chương trình đã viết",
-      "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai"
+      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi",
+      "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
     "hint": "Gỡ lỗi là quá trình phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi.",
     "explanation": "Gỡ lỗi (debug) chương trình là quá trình phát hiện, phân tích nguyên nhân và sửa chữa các lỗi (bug) khiến chương trình hoạt động không đúng như mong đợi ban đầu của người lập trình."
@@ -6164,12 +6164,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Lỗi cú pháp (syntax error) khác với lỗi logic (logic error) ở điểm",
     "options": [
-      "lỗi cú pháp là lỗi về cách viết, cấu trúc lệnh sai quy tắc, còn lỗi logic là chương trình chạy được nhưng cho kết quả sai với mong đợi",
-      "hai loại lỗi này hoàn toàn giống hệt nhau, không có bất kì sự khác biệt nào",
       "lỗi cú pháp luôn luôn nghiêm trọng hơn nhiều so với lỗi logic trong mọi trường hợp",
-      "lỗi logic luôn luôn khiến chương trình hoàn toàn không thể chạy được"
+      "lỗi logic luôn luôn khiến chương trình hoàn toàn không thể chạy được",
+      "hai loại lỗi này hoàn toàn giống hệt nhau, không có bất kì sự khác biệt nào",
+      "lỗi cú pháp là lỗi về cách viết, cấu trúc lệnh sai quy tắc, còn lỗi logic là chương trình chạy được nhưng cho kết quả sai với mong đợi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lỗi cú pháp là lỗi về cách viết, cấu trúc lệnh sai quy tắc, còn lỗi logic là chương trình chạy được nhưng cho kết quả sai với mong đợi",
     "hint": "Lỗi cú pháp là lỗi về cách viết, cấu trúc lệnh sai quy tắc, còn lỗi logic là chương trình chạy được nhưng cho kết quả sai với mong đợi.",
     "explanation": "Lỗi cú pháp (syntax error) là lỗi liên quan đến cách viết, cấu trúc câu lệnh không tuân theo đúng quy tắc của ngôn ngữ lập trình (thường khiến chương trình không thể chạy được); trong khi lỗi logic (logic error) là chương trình vẫn chạy được bình thường nhưng lại cho ra kết quả sai lệch so với mong đợi do sai sót trong tư duy, thiết kế thuật toán."
@@ -6185,12 +6185,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi một chương trình Scratch cho kết quả sai, một kĩ thuật gỡ lỗi hữu ích là",
     "options": [
-      "chạy từng bước (thực hiện từng khối lệnh một) để quan sát giá trị của biến thay đổi như thế nào tại mỗi bước",
-      "chỉ chạy toàn bộ chương trình một lần rồi bỏ qua, không kiểm tra thêm",
       "xoá toàn bộ chương trình và không cố gắng tìm hiểu nguyên nhân lỗi",
-      "hoàn toàn không cần quan tâm đến giá trị của các biến trong chương trình"
+      "chạy từng bước (thực hiện từng khối lệnh một) để quan sát giá trị của biến thay đổi như thế nào tại mỗi bước",
+      "hoàn toàn không cần quan tâm đến giá trị của các biến trong chương trình",
+      "chỉ chạy toàn bộ chương trình một lần rồi bỏ qua, không kiểm tra thêm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "chạy từng bước (thực hiện từng khối lệnh một) để quan sát giá trị của biến thay đổi như thế nào tại mỗi bước",
     "hint": "Một kĩ thuật hữu ích là chạy từng bước để quan sát giá trị của biến thay đổi như thế nào tại mỗi bước.",
     "explanation": "Khi chương trình cho kết quả sai, một kĩ thuật gỡ lỗi hữu ích là chạy từng bước (thực hiện lần lượt từng khối lệnh một, quan sát kết quả sau mỗi bước) để theo dõi giá trị của các biến thay đổi như thế nào, từ đó xác định chính xác vị trí, nguyên nhân gây ra sai lệch."
@@ -6206,12 +6206,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc hiển thị giá trị hiện tại của một biến trên sân khấu Scratch (bằng cách tích chọn ô hiển thị biến) trong quá trình chạy thử giúp",
     "options": [
-      "người lập trình theo dõi trực tiếp giá trị của biến thay đổi ra sao trong thời gian thực khi chương trình đang chạy",
-      "hoàn toàn không mang lại bất kì thông tin hữu ích nào cho việc gỡ lỗi",
       "chỉ có tác dụng trang trí, không liên quan đến việc kiểm tra lỗi chương trình",
+      "hoàn toàn không mang lại bất kì thông tin hữu ích nào cho việc gỡ lỗi",
+      "người lập trình theo dõi trực tiếp giá trị của biến thay đổi ra sao trong thời gian thực khi chương trình đang chạy",
       "khiến chương trình chạy chậm hơn đáng kể mà không mang lại bất kì lợi ích nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "người lập trình theo dõi trực tiếp giá trị của biến thay đổi ra sao trong thời gian thực khi chương trình đang chạy",
     "hint": "Việc này giúp người lập trình theo dõi trực tiếp giá trị của biến thay đổi ra sao trong thời gian thực khi chương trình đang chạy.",
     "explanation": "Việc hiển thị giá trị hiện tại của một biến trên sân khấu giúp người lập trình theo dõi trực tiếp, trực quan giá trị của biến thay đổi ra sao trong thời gian thực khi chương trình đang chạy, đây là một công cụ gỡ lỗi hữu ích, giúp nhanh chóng phát hiện thời điểm giá trị biến trở nên không chính xác."
@@ -6269,12 +6269,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc rèn luyện kĩ năng gỡ lỗi một cách có hệ thống, kiên nhẫn từ khi còn học sinh phổ thông lại có giá trị vượt xa việc chỉ học cách viết chương trình đúng ngay từ đầu.",
     "options": [
-      "Trong thực tế, việc chương trình phát sinh lỗi trong quá trình phát triển là điều gần như không thể tránh khỏi, kể cả đối với những lập trình viên có kinh nghiệm; khả năng gỡ lỗi một cách có hệ thống, kiên nhẫn, không nản lòng khi đối mặt với lỗi, là một năng lực thực tiễn quan trọng không kém, thậm chí có thể còn quan trọng hơn khả năng viết mã đúng ngay từ đầu, vì đây là kĩ năng sẽ được sử dụng thường xuyên, liên tục trong suốt quá trình học tập, làm việc với lập trình sau này, đồng thời còn rèn luyện được tư duy kiên trì, không bỏ cuộc trước khó khăn - một phẩm chất có giá trị vượt ra ngoài phạm vi lập trình",
+      "Kĩ năng kiên trì, không bỏ cuộc trước khó khăn hoàn toàn không liên quan gì đến việc rèn luyện kĩ năng gỡ lỗi chương trình",
       "Việc rèn luyện kĩ năng gỡ lỗi hoàn toàn không có bất kì giá trị nào so với việc chỉ học cách viết chương trình đúng ngay từ đầu",
-      "Chương trình luôn luôn được viết đúng hoàn toàn ngay từ lần đầu tiên, không bao giờ cần đến kĩ năng gỡ lỗi trong thực tế",
-      "Kĩ năng kiên trì, không bỏ cuộc trước khó khăn hoàn toàn không liên quan gì đến việc rèn luyện kĩ năng gỡ lỗi chương trình"
+      "Trong thực tế, việc chương trình phát sinh lỗi trong quá trình phát triển là điều gần như không thể tránh khỏi, kể cả đối với những lập trình viên có kinh nghiệm; khả năng gỡ lỗi một cách có hệ thống, kiên nhẫn, không nản lòng khi đối mặt với lỗi, là một năng lực thực tiễn quan trọng không kém, thậm chí có thể còn quan trọng hơn khả năng viết mã đúng ngay từ đầu, vì đây là kĩ năng sẽ được sử dụng thường xuyên, liên tục trong suốt quá trình học tập, làm việc với lập trình sau này, đồng thời còn rèn luyện được tư duy kiên trì, không bỏ cuộc trước khó khăn - một phẩm chất có giá trị vượt ra ngoài phạm vi lập trình",
+      "Chương trình luôn luôn được viết đúng hoàn toàn ngay từ lần đầu tiên, không bao giờ cần đến kĩ năng gỡ lỗi trong thực tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Trong thực tế, việc chương trình phát sinh lỗi trong quá trình phát triển là điều gần như không thể tránh khỏi, kể cả đối với những lập trình viên có kinh nghiệm; khả năng gỡ lỗi một cách có hệ thống, kiên nhẫn, không nản lòng khi đối mặt với lỗi, là một năng lực thực tiễn quan trọng không kém, thậm chí có thể còn quan trọng hơn khả năng viết mã đúng ngay từ đầu, vì đây là kĩ năng sẽ được sử dụng thường xuyên, liên tục trong suốt quá trình học tập, làm việc với lập trình sau này, đồng thời còn rèn luyện được tư duy kiên trì, không bỏ cuộc trước khó khăn - một phẩm chất có giá trị vượt ra ngoài phạm vi lập trình",
     "hint": "Việc chương trình phát sinh lỗi là điều gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng, được sử dụng thường xuyên trong suốt quá trình học tập, làm việc sau này.",
     "explanation": "Việc rèn luyện kĩ năng gỡ lỗi có hệ thống, kiên nhẫn từ sớm có giá trị vượt xa việc chỉ học viết chương trình đúng ngay từ đầu vì trong thực tế của việc lập trình, dù ở bất kì trình độ nào, từ người mới bắt đầu học đến những lập trình viên chuyên nghiệp, giàu kinh nghiệm, việc chương trình phát sinh lỗi trong quá trình phát triển gần như là điều không thể tránh khỏi hoàn toàn, đây là một thực tế phổ biến, tất yếu của công việc lập trình chứ không phải một tình huống ngoại lệ, hiếm gặp; chính vì thực tế này, khả năng gỡ lỗi một cách có hệ thống, kiên trì, không dễ dàng nản lòng, bỏ cuộc khi đối mặt với những lỗi khó phát hiện, khó khắc phục trở thành một năng lực thực tiễn có giá trị vô cùng quan trọng, thậm chí có thể coi là quan trọng ngang bằng, thậm chí hơn cả khả năng viết mã đúng ngay từ lần thử đầu tiên, bởi lẽ đây là kĩ năng sẽ được vận dụng, sử dụng một cách thường xuyên, liên tục trong suốt cả quá trình học tập và sự nghiệp làm việc liên quan đến lập trình sau này của một người, không phải chỉ áp dụng một lần duy nhất; hơn nữa, quá trình rèn luyện kĩ năng gỡ lỗi một cách kiên nhẫn, có phương pháp còn đồng thời góp phần bồi dưỡng, phát triển một phẩm chất tư duy quan trọng khác, đó là sự kiên trì, tinh thần không bỏ cuộc trước khó khăn, thử thách, đây là một phẩm chất có giá trị ứng dụng, ý nghĩa vượt ra ngoài phạm vi hẹp của việc lập trình máy tính, có thể áp dụng hữu ích cho việc giải quyết nhiều loại khó khăn, thách thức khác trong học tập cũng như trong cuộc sống nói chung."
@@ -6290,12 +6290,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, việc sử dụng khối lệnh \"nói...\" (say) tạm thời trong quá trình gỡ lỗi để hiển thị giá trị của một biến là một kĩ thuật",
     "options": [
-      "giúp nhanh chóng kiểm tra giá trị hiện tại của biến ngay tại thời điểm cụ thể mà không cần công cụ phức tạp",
       "hoàn toàn không có bất kì tác dụng nào trong quá trình gỡ lỗi",
-      "chỉ có thể sử dụng khi chương trình đã hoàn toàn không còn bất kì lỗi nào",
-      "khiến chương trình chạy chậm đi đáng kể mà không mang lại bất kì lợi ích nào"
+      "khiến chương trình chạy chậm đi đáng kể mà không mang lại bất kì lợi ích nào",
+      "giúp nhanh chóng kiểm tra giá trị hiện tại của biến ngay tại thời điểm cụ thể mà không cần công cụ phức tạp",
+      "chỉ có thể sử dụng khi chương trình đã hoàn toàn không còn bất kì lỗi nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp nhanh chóng kiểm tra giá trị hiện tại của biến ngay tại thời điểm cụ thể mà không cần công cụ phức tạp",
     "hint": "Đây là kĩ thuật giúp nhanh chóng kiểm tra giá trị hiện tại của biến ngay tại thời điểm cụ thể mà không cần công cụ phức tạp.",
     "explanation": "Việc sử dụng khối lệnh \"nói...\" tạm thời trong quá trình gỡ lỗi để hiển thị giá trị của một biến là một kĩ thuật đơn giản nhưng hữu ích, giúp nhanh chóng kiểm tra giá trị hiện tại của biến ngay tại một thời điểm cụ thể trong chương trình mà không cần đến công cụ gỡ lỗi phức tạp."
@@ -6312,9 +6312,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao việc thử nghiệm với các giá trị đầu vào \"biên\" (như 0, số âm, hoặc giá trị rất lớn) khi kiểm tra một chương trình lại giúp phát hiện nhiều lỗi tiềm ẩn mà việc chỉ thử với các giá trị \"bình thường\" có thể bỏ sót?",
     "options": [
       "Vì các lỗi logic thường có xu hướng xuất hiện nhiều hơn tại những điều kiện đặc biệt, ranh giới (như khi giá trị bằng 0, âm, hoặc vượt quá phạm vi dự kiến), trong khi chương trình có thể hoạt động hoàn toàn bình thường với các giá trị đầu vào thông thường, việc chỉ kiểm tra với giá trị bình thường dễ bỏ sót những lỗi chỉ xuất hiện ở các trường hợp biên đặc biệt này",
+      "Vì lỗi chương trình chỉ có thể xuất hiện khi thử nghiệm với giá trị bình thường, không bao giờ xuất hiện ở giá trị biên",
       "Vì các giá trị biên như 0, số âm hoàn toàn không bao giờ được sử dụng làm đầu vào trong thực tế",
-      "Vì việc thử nghiệm với giá trị biên luôn luôn cho ra kết quả giống hệt như khi thử nghiệm với giá trị bình thường",
-      "Vì lỗi chương trình chỉ có thể xuất hiện khi thử nghiệm với giá trị bình thường, không bao giờ xuất hiện ở giá trị biên"
+      "Vì việc thử nghiệm với giá trị biên luôn luôn cho ra kết quả giống hệt như khi thử nghiệm với giá trị bình thường"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì các lỗi logic thường có xu hướng xuất hiện nhiều hơn tại những điều kiện đặc biệt, ranh giới (như khi giá trị bằng 0, âm, hoặc vượt quá phạm vi dự kiến), trong khi chương trình có thể hoạt động hoàn toàn bình thường với các giá trị đầu vào thông thường, việc chỉ kiểm tra với giá trị bình thường dễ bỏ sót những lỗi chỉ xuất hiện ở các trường hợp biên đặc biệt này",
@@ -6332,12 +6332,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng \"đặt mình vào vị trí của máy tính\" để suy luận từng bước chương trình sẽ thực thi như thế nào (thay vì chỉ nhìn vào mã lệnh và đoán) lại là một kĩ năng tư duy quan trọng cần rèn luyện khi học gỡ lỗi.",
     "options": [
+      "Máy tính hoàn toàn không thực thi chương trình theo bất kì trình tự logic, tuần tự nào có thể được suy luận trước",
       "Việc suy luận từng bước theo đúng logic thực thi tuần tự của máy tính (thay vì chỉ đọc lướt mã lệnh và phỏng đoán chủ quan dựa trên trực giác) giúp người lập trình phát hiện chính xác thời điểm và vị trí mà giá trị của biến hoặc trạng thái chương trình bắt đầu lệch khỏi kì vọng, đây là một kĩ năng tư duy có tính hệ thống, logic cao, khác biệt với việc chỉ dựa vào cảm tính, phỏng đoán khi tìm lỗi",
       "Việc suy luận từng bước theo đúng logic thực thi của máy tính hoàn toàn không mang lại bất kì lợi ích nào so với việc chỉ đọc lướt mã lệnh và phỏng đoán",
-      "Máy tính hoàn toàn không thực thi chương trình theo bất kì trình tự logic, tuần tự nào có thể được suy luận trước",
       "Việc chỉ đọc lướt mã lệnh và phỏng đoán chủ quan luôn luôn hiệu quả hơn nhiều so với suy luận từng bước có hệ thống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việc suy luận từng bước theo đúng logic thực thi tuần tự của máy tính (thay vì chỉ đọc lướt mã lệnh và phỏng đoán chủ quan dựa trên trực giác) giúp người lập trình phát hiện chính xác thời điểm và vị trí mà giá trị của biến hoặc trạng thái chương trình bắt đầu lệch khỏi kì vọng, đây là một kĩ năng tư duy có tính hệ thống, logic cao, khác biệt với việc chỉ dựa vào cảm tính, phỏng đoán khi tìm lỗi",
     "hint": "Suy luận từng bước theo đúng logic thực thi tuần tự của máy tính giúp phát hiện chính xác thời điểm, vị trí giá trị biến hoặc trạng thái chương trình bắt đầu lệch khỏi kì vọng, là kĩ năng tư duy có tính hệ thống, logic cao.",
     "explanation": "Khả năng \"đặt mình vào vị trí của máy tính\" để suy luận từng bước là kĩ năng tư duy quan trọng vì máy tính thực thi chương trình theo một trình tự logic, tuần tự, chính xác tuyệt đối theo đúng những gì đã được lập trình, không có bất kì sự linh hoạt, \"hiểu ý\" nào như con người; khi người lập trình rèn luyện được khả năng tự mình suy luận, mô phỏng lại chính xác từng bước thực thi này trong đầu (theo dõi giá trị của từng biến thay đổi ra sao qua mỗi lệnh, mỗi lần lặp, mỗi lần rẽ nhánh), họ có thể xác định được một cách chính xác, có hệ thống thời điểm cụ thể và vị trí cụ thể trong mã lệnh mà tại đó giá trị hoặc trạng thái của chương trình bắt đầu đi chệch hướng so với kì vọng ban đầu; cách tiếp cận mang tính hệ thống, logic chặt chẽ này khác biệt căn bản, đáng tin cậy hơn nhiều so với việc chỉ đọc lướt qua mã lệnh một cách tổng quát rồi đưa ra những phỏng đoán chủ quan, dựa trên trực giác về nguyên nhân có thể gây ra lỗi, vốn dễ bỏ sót hoặc chẩn đoán sai nguyên nhân thực sự nếu không có sự suy luận cẩn thận, từng bước một theo đúng logic thực thi thực tế của chương trình."
@@ -6353,12 +6353,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Định dạng tệp mặc định của một dự án Scratch (khi lưu về máy tính) thường có phần mở rộng là",
     "options": [
-      ".sb3",
       ".docx",
-      ".mp3",
-      ".jpg"
+      ".sb3",
+      ".jpg",
+      ".mp3"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": ".sb3",
     "hint": "Định dạng tệp mặc định của dự án Scratch là .sb3.",
     "explanation": "Định dạng tệp mặc định của một dự án Scratch (khi lưu về máy tính) thường có phần mở rộng là .sb3, đây là định dạng lưu trữ đặc trưng của phần mềm Scratch."
@@ -6374,12 +6374,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc chia sẻ dự án Scratch lên cộng đồng trực tuyến Scratch (Scratch online community) cho phép",
     "options": [
-      "người khác có thể xem, chơi thử và học hỏi từ mã nguồn của dự án đã được chia sẻ",
-      "hoàn toàn không ai khác có thể xem hay tương tác với dự án đã chia sẻ",
       "chỉ có tác giả gốc mới có thể xem lại dự án của chính mình sau khi chia sẻ",
-      "xoá vĩnh viễn dự án khỏi máy tính cá nhân của người chia sẻ"
+      "xoá vĩnh viễn dự án khỏi máy tính cá nhân của người chia sẻ",
+      "hoàn toàn không ai khác có thể xem hay tương tác với dự án đã chia sẻ",
+      "người khác có thể xem, chơi thử và học hỏi từ mã nguồn của dự án đã được chia sẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "người khác có thể xem, chơi thử và học hỏi từ mã nguồn của dự án đã được chia sẻ",
     "hint": "Việc này cho phép người khác có thể xem, chơi thử và học hỏi từ mã nguồn của dự án đã được chia sẻ.",
     "explanation": "Việc chia sẻ dự án Scratch lên cộng đồng trực tuyến Scratch cho phép người khác có thể xem, chơi thử trực tiếp, và thậm chí học hỏi, tham khảo cách xây dựng thông qua việc xem mã nguồn (các khối lệnh) của dự án đã được chia sẻ công khai."
@@ -6395,12 +6395,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc sao lưu (backup) tệp dự án Scratch định kì trong quá trình xây dựng dự án giúp",
     "options": [
-      "tránh mất toàn bộ công sức nếu máy tính gặp sự cố hoặc tệp gốc bị hỏng",
       "khiến dự án tự động chạy nhanh hơn khi thực thi",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho quá trình phát triển dự án",
-      "chỉ cần thực hiện đúng một lần duy nhất trong suốt quá trình xây dựng dự án"
+      "tránh mất toàn bộ công sức nếu máy tính gặp sự cố hoặc tệp gốc bị hỏng",
+      "chỉ cần thực hiện đúng một lần duy nhất trong suốt quá trình xây dựng dự án",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho quá trình phát triển dự án"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tránh mất toàn bộ công sức nếu máy tính gặp sự cố hoặc tệp gốc bị hỏng",
     "hint": "Việc sao lưu giúp tránh mất toàn bộ công sức nếu máy tính gặp sự cố hoặc tệp gốc bị hỏng.",
     "explanation": "Việc sao lưu tệp dự án Scratch định kì trong quá trình xây dựng giúp tránh mất toàn bộ công sức, thời gian đã đầu tư nếu máy tính gặp sự cố bất ngờ (hỏng ổ cứng, mất điện đột ngột) hoặc tệp dự án gốc vô tình bị hỏng, lỗi."
@@ -6416,12 +6416,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi đặt tên cho tệp dự án Scratch, việc sử dụng tên gọi rõ ràng, mô tả đúng nội dung dự án (thay vì tên mặc định không có ý nghĩa) giúp",
     "options": [
-      "dễ dàng tìm kiếm, phân biệt dự án đó với các dự án khác trong tương lai",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí tệp dự án",
+      "chỉ có tác dụng khi dự án được chia sẻ công khai, không có tác dụng khi lưu trữ cá nhân",
       "khiến dự án không thể mở lại được nữa trong tương lai",
-      "chỉ có tác dụng khi dự án được chia sẻ công khai, không có tác dụng khi lưu trữ cá nhân"
+      "dễ dàng tìm kiếm, phân biệt dự án đó với các dự án khác trong tương lai",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí tệp dự án"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "dễ dàng tìm kiếm, phân biệt dự án đó với các dự án khác trong tương lai",
     "hint": "Việc này giúp dễ dàng tìm kiếm, phân biệt dự án đó với các dự án khác trong tương lai.",
     "explanation": "Việc đặt tên tệp dự án rõ ràng, mô tả đúng nội dung giúp dễ dàng tìm kiếm, phân biệt dự án đó với các dự án Scratch khác đã tạo trước đây khi cần tìm lại trong tương lai, tránh nhầm lẫn giữa nhiều tệp có tên mặc định giống nhau."
@@ -6437,12 +6437,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lưu nhiều phiên bản khác nhau của cùng một dự án Scratch trong quá trình phát triển (thay vì chỉ ghi đè liên tục lên một tệp duy nhất) lại có thể mang lại lợi ích trong một số trường hợp?",
     "options": [
-      "Vì việc lưu nhiều phiên bản cho phép người lập trình có thể quay lại một phiên bản trước đó nếu những thay đổi mới nhất vô tình gây ra lỗi nghiêm trọng hoặc làm hỏng những tính năng đã hoạt động tốt trước đó, thay vì mất hoàn toàn khả năng khôi phục lại trạng thái làm việc tốt trước khi thực hiện thay đổi gây lỗi",
       "Vì việc lưu nhiều phiên bản khác nhau hoàn toàn không mang lại bất kì lợi ích nào so với chỉ ghi đè liên tục lên một tệp duy nhất",
       "Vì việc ghi đè liên tục lên một tệp duy nhất luôn luôn an toàn, hiệu quả hơn nhiều so với lưu nhiều phiên bản khác nhau",
+      "Vì việc lưu nhiều phiên bản cho phép người lập trình có thể quay lại một phiên bản trước đó nếu những thay đổi mới nhất vô tình gây ra lỗi nghiêm trọng hoặc làm hỏng những tính năng đã hoạt động tốt trước đó, thay vì mất hoàn toàn khả năng khôi phục lại trạng thái làm việc tốt trước khi thực hiện thay đổi gây lỗi",
       "Vì một dự án Scratch chỉ nên tồn tại đúng một phiên bản duy nhất trong suốt quá trình phát triển, không nên lưu thêm bất kì phiên bản nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc lưu nhiều phiên bản cho phép người lập trình có thể quay lại một phiên bản trước đó nếu những thay đổi mới nhất vô tình gây ra lỗi nghiêm trọng hoặc làm hỏng những tính năng đã hoạt động tốt trước đó, thay vì mất hoàn toàn khả năng khôi phục lại trạng thái làm việc tốt trước khi thực hiện thay đổi gây lỗi",
     "hint": "Việc lưu nhiều phiên bản cho phép quay lại một phiên bản trước đó nếu những thay đổi mới nhất vô tình gây ra lỗi nghiêm trọng hoặc làm hỏng những tính năng đã hoạt động tốt trước đó.",
     "explanation": "Việc lưu nhiều phiên bản khác nhau của cùng một dự án mang lại lợi ích vì trong quá trình phát triển một chương trình, không phải mọi thay đổi mới được thực hiện đều luôn luôn cải thiện tình hình, đôi khi một thay đổi tưởng chừng nhỏ lại có thể vô tình gây ra lỗi nghiêm trọng mới, hoặc thậm chí làm hỏng, phá vỡ những tính năng đã từng hoạt động ổn định, chính xác trước đó; nếu chỉ liên tục ghi đè lên một tệp duy nhất mỗi khi lưu, một khi những thay đổi gây lỗi này đã được lưu lại, người lập trình sẽ hoàn toàn mất đi khả năng quay trở lại trạng thái làm việc tốt, ổn định trước khi thực hiện thay đổi gây ra vấn đề đó; ngược lại, nếu có thói quen lưu lại thành nhiều phiên bản khác nhau tại những mốc quan trọng trong quá trình phát triển (ví dụ sau khi hoàn thành thành công mỗi tính năng lớn), người lập trình luôn có một \"điểm khôi phục\" an toàn để có thể quay trở lại nếu những thay đổi sau này gây ra vấn đề nghiêm trọng, khó khắc phục, đây là một biện pháp phòng ngừa rủi ro hữu ích trong quá trình phát triển dự án."
@@ -6480,9 +6480,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao việc hình thành thói quen tổ chức, quản lí tệp dự án một cách khoa học (đặt tên rõ ràng, lưu nhiều phiên bản, sao lưu định kì) ngay từ những dự án lập trình đơn giản ở bậc phổ thông lại có giá trị chuẩn bị quan trọng cho việc làm việc với các dự án phần mềm phức tạp hơn trong tương lai.",
     "options": [
       "Những thói quen tổ chức, quản lí dự án tốt được hình thành từ những dự án đơn giản có xu hướng trở thành nền tảng, phản xạ tự nhiên được duy trì, mở rộng khi làm việc với những dự án phần mềm có quy mô, độ phức tạp lớn hơn nhiều trong tương lai (nơi việc quản lí phiên bản, sao lưu dữ liệu có ý nghĩa sống còn đối với sự thành công của dự án), việc rèn luyện sớm giúp tránh được tình trạng phải học lại từ đầu những thói quen làm việc chuyên nghiệp khi đã bước vào những dự án có mức độ quan trọng, phức tạp cao hơn nhiều",
+      "Thói quen làm việc được hình thành từ những dự án đơn giản hoàn toàn không thể được duy trì hay áp dụng khi chuyển sang làm việc với các dự án phức tạp hơn",
       "Việc hình thành thói quen tổ chức, quản lí tệp dự án từ những dự án đơn giản hoàn toàn không có bất kì giá trị chuẩn bị nào cho các dự án phức tạp hơn trong tương lai",
-      "Việc quản lí phiên bản, sao lưu dữ liệu hoàn toàn không có bất kì ý nghĩa quan trọng nào đối với các dự án phần mềm phức tạp trong thực tế",
-      "Thói quen làm việc được hình thành từ những dự án đơn giản hoàn toàn không thể được duy trì hay áp dụng khi chuyển sang làm việc với các dự án phức tạp hơn"
+      "Việc quản lí phiên bản, sao lưu dữ liệu hoàn toàn không có bất kì ý nghĩa quan trọng nào đối với các dự án phần mềm phức tạp trong thực tế"
     ],
     "correctIndex": 0,
     "correctAnswer": "Những thói quen tổ chức, quản lí dự án tốt được hình thành từ những dự án đơn giản có xu hướng trở thành nền tảng, phản xạ tự nhiên được duy trì, mở rộng khi làm việc với những dự án phần mềm có quy mô, độ phức tạp lớn hơn nhiều trong tương lai (nơi việc quản lí phiên bản, sao lưu dữ liệu có ý nghĩa sống còn đối với sự thành công của dự án), việc rèn luyện sớm giúp tránh được tình trạng phải học lại từ đầu những thói quen làm việc chuyên nghiệp khi đã bước vào những dự án có mức độ quan trọng, phức tạp cao hơn nhiều",
@@ -6501,9 +6501,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Việc kiểm tra dự án Scratch trên các thiết bị khác nhau (máy tính, máy tính bảng) trước khi chia sẻ rộng rãi giúp",
     "options": [
       "phát hiện sớm các vấn đề về hiển thị hoặc tương tác có thể khác nhau tuỳ theo thiết bị sử dụng",
+      "chỉ cần thực hiện khi dự án đã được chia sẻ công khai, không cần trước đó",
       "hoàn toàn không mang lại bất kì lợi ích nào vì mọi thiết bị đều hiển thị giống hệt nhau",
-      "khiến dự án chỉ có thể chạy được trên đúng một loại thiết bị duy nhất",
-      "chỉ cần thực hiện khi dự án đã được chia sẻ công khai, không cần trước đó"
+      "khiến dự án chỉ có thể chạy được trên đúng một loại thiết bị duy nhất"
     ],
     "correctIndex": 0,
     "correctAnswer": "phát hiện sớm các vấn đề về hiển thị hoặc tương tác có thể khác nhau tuỳ theo thiết bị sử dụng",
@@ -6564,9 +6564,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Khi sử dụng hình ảnh, âm thanh từ Internet để đưa vào dự án Scratch của mình, học sinh cần",
     "options": [
       "kiểm tra xem tài nguyên đó có được phép sử dụng miễn phí hay cần xin phép, ghi công tác giả gốc",
-      "sử dụng thoải mái mọi tài nguyên tìm được mà không cần quan tâm đến bản quyền",
+      "hoàn toàn không cần thiết phải kiểm tra bất kì điều kiện sử dụng nào",
       "chỉ được phép sử dụng những hình ảnh, âm thanh do chính mình tự tạo ra, không được dùng bất kì tài nguyên nào khác",
-      "hoàn toàn không cần thiết phải kiểm tra bất kì điều kiện sử dụng nào"
+      "sử dụng thoải mái mọi tài nguyên tìm được mà không cần quan tâm đến bản quyền"
     ],
     "correctIndex": 0,
     "correctAnswer": "kiểm tra xem tài nguyên đó có được phép sử dụng miễn phí hay cần xin phép, ghi công tác giả gốc",
@@ -6627,9 +6627,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Việc ghi rõ nguồn gốc, tác giả của các tài nguyên (hình ảnh, âm thanh, mã nguồn tham khảo) được sử dụng trong dự án Scratch của mình thể hiện",
     "options": [
       "sự tôn trọng đối với công sức sáng tạo của người khác, phù hợp với chuẩn mực đạo đức khi sử dụng tài nguyên số",
-      "sự thiếu tự tin vào khả năng tự sáng tạo của bản thân",
+      "chỉ cần thiết khi dự án được chấm điểm chính thức, không cần khi chỉ chia sẻ thông thường",
       "hoàn toàn không cần thiết dưới bất kì hoàn cảnh nào",
-      "chỉ cần thiết khi dự án được chấm điểm chính thức, không cần khi chỉ chia sẻ thông thường"
+      "sự thiếu tự tin vào khả năng tự sáng tạo của bản thân"
     ],
     "correctIndex": 0,
     "correctAnswer": "sự tôn trọng đối với công sức sáng tạo của người khác, phù hợp với chuẩn mực đạo đức khi sử dụng tài nguyên số",
@@ -6647,12 +6647,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc kiểm tra kĩ nội dung, tính năng của một dự án Scratch trước khi chia sẻ công khai lên cộng đồng trực tuyến lại là một bước quan trọng, thể hiện trách nhiệm của người tạo ra sản phẩm số?",
     "options": [
-      "Vì một khi dự án đã được chia sẻ công khai, nhiều người khác (bao gồm cả trẻ em) có thể xem, tương tác với nội dung đó, nếu dự án có chứa nội dung không phù hợp hoặc lỗi nghiêm trọng gây trải nghiệm xấu, người tạo ra dự án cần chịu trách nhiệm về những tác động tiêu cực có thể xảy ra đối với người xem, do đó cần kiểm tra kĩ lưỡng trước khi công khai chia sẻ",
-      "Vì việc kiểm tra nội dung trước khi chia sẻ hoàn toàn không có bất kì ý nghĩa hay trách nhiệm nào đối với người tạo ra dự án",
+      "Vì dự án Scratch một khi đã hoàn thành luôn luôn hoàn toàn không có bất kì lỗi hay nội dung không phù hợp nào",
       "Vì một khi đã chia sẻ dự án lên cộng đồng trực tuyến, hoàn toàn không có bất kì ai khác có thể xem được nội dung đó",
-      "Vì dự án Scratch một khi đã hoàn thành luôn luôn hoàn toàn không có bất kì lỗi hay nội dung không phù hợp nào"
+      "Vì một khi dự án đã được chia sẻ công khai, nhiều người khác (bao gồm cả trẻ em) có thể xem, tương tác với nội dung đó, nếu dự án có chứa nội dung không phù hợp hoặc lỗi nghiêm trọng gây trải nghiệm xấu, người tạo ra dự án cần chịu trách nhiệm về những tác động tiêu cực có thể xảy ra đối với người xem, do đó cần kiểm tra kĩ lưỡng trước khi công khai chia sẻ",
+      "Vì việc kiểm tra nội dung trước khi chia sẻ hoàn toàn không có bất kì ý nghĩa hay trách nhiệm nào đối với người tạo ra dự án"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì một khi dự án đã được chia sẻ công khai, nhiều người khác (bao gồm cả trẻ em) có thể xem, tương tác với nội dung đó, nếu dự án có chứa nội dung không phù hợp hoặc lỗi nghiêm trọng gây trải nghiệm xấu, người tạo ra dự án cần chịu trách nhiệm về những tác động tiêu cực có thể xảy ra đối với người xem, do đó cần kiểm tra kĩ lưỡng trước khi công khai chia sẻ",
     "hint": "Một khi dự án đã được chia sẻ công khai, nhiều người khác có thể xem, tương tác với nội dung đó, nếu dự án chứa nội dung không phù hợp hoặc lỗi nghiêm trọng, người tạo ra cần chịu trách nhiệm về tác động tiêu cực có thể xảy ra.",
     "explanation": "Việc kiểm tra kĩ nội dung, tính năng trước khi chia sẻ công khai là bước quan trọng, thể hiện trách nhiệm của người tạo ra sản phẩm số vì một khi dự án đã được đăng tải, công khai chia sẻ lên một cộng đồng trực tuyến, phạm vi tiếp cận của nó có thể mở rộng ra rất nhiều người dùng khác nhau, bao gồm cả những đối tượng người xem đa dạng về độ tuổi, hoàn cảnh mà người tạo ra dự án không thể kiểm soát hay dự đoán trước; nếu dự án đó vô tình chứa đựng những nội dung không phù hợp (như hình ảnh phản cảm, ngôn từ không đúng mực) hoặc tồn tại những lỗi kĩ thuật nghiêm trọng gây ra trải nghiệm tiêu cực, khó chịu cho người sử dụng, người tạo ra dự án, với tư cách là tác giả, cần ý thức được trách nhiệm của mình đối với những tác động, hậu quả tiêu cực có thể xảy ra từ sản phẩm mà mình đã công khai chia sẻ; chính vì ý thức trách nhiệm này, việc dành thời gian kiểm tra kĩ lưỡng, cẩn thận cả về nội dung lẫn tính năng hoạt động của dự án trước khi quyết định chia sẻ công khai là một bước quan trọng, cần thiết, thể hiện thái độ làm việc có trách nhiệm của một người tạo ra sản phẩm số."
@@ -6668,12 +6668,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc học sinh được rèn luyện thói quen kiểm tra, tôn trọng bản quyền tài nguyên ngay từ những dự án Scratch nhỏ ở trường học lại có ý nghĩa chuẩn bị quan trọng cho việc làm việc chuyên nghiệp, có trách nhiệm với sản phẩm số trong tương lai?",
     "options": [
-      "Vì thói quen kiểm tra, tôn trọng bản quyền tài nguyên khi còn nhỏ sẽ dần trở thành một chuẩn mực đạo đức, nguyên tắc làm việc tự nhiên, được duy trì và áp dụng nhất quán khi học sinh trưởng thành, tham gia vào các dự án số có tính chất chuyên nghiệp, quy mô lớn hơn trong tương lai, nơi việc vi phạm bản quyền có thể gây ra hậu quả pháp lí, kinh tế nghiêm trọng hơn nhiều",
       "Vì việc rèn luyện thói quen tôn trọng bản quyền từ những dự án nhỏ ở trường học hoàn toàn không có bất kì ý nghĩa chuẩn bị nào cho tương lai",
       "Vì vấn đề bản quyền tài nguyên số hoàn toàn chỉ có ý nghĩa đối với những dự án nhỏ ở trường học, không liên quan gì đến công việc chuyên nghiệp trong tương lai",
+      "Vì thói quen kiểm tra, tôn trọng bản quyền tài nguyên khi còn nhỏ sẽ dần trở thành một chuẩn mực đạo đức, nguyên tắc làm việc tự nhiên, được duy trì và áp dụng nhất quán khi học sinh trưởng thành, tham gia vào các dự án số có tính chất chuyên nghiệp, quy mô lớn hơn trong tương lai, nơi việc vi phạm bản quyền có thể gây ra hậu quả pháp lí, kinh tế nghiêm trọng hơn nhiều",
       "Vì thói quen được hình thành từ nhỏ hoàn toàn không thể được duy trì khi một người trưởng thành, tham gia vào môi trường làm việc chuyên nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì thói quen kiểm tra, tôn trọng bản quyền tài nguyên khi còn nhỏ sẽ dần trở thành một chuẩn mực đạo đức, nguyên tắc làm việc tự nhiên, được duy trì và áp dụng nhất quán khi học sinh trưởng thành, tham gia vào các dự án số có tính chất chuyên nghiệp, quy mô lớn hơn trong tương lai, nơi việc vi phạm bản quyền có thể gây ra hậu quả pháp lí, kinh tế nghiêm trọng hơn nhiều",
     "hint": "Thói quen kiểm tra, tôn trọng bản quyền khi còn nhỏ sẽ dần trở thành chuẩn mực đạo đức, nguyên tắc làm việc tự nhiên, được duy trì khi trưởng thành, tham gia vào dự án số chuyên nghiệp hơn, nơi vi phạm bản quyền có hậu quả nghiêm trọng hơn.",
     "explanation": "Việc rèn luyện thói quen kiểm tra, tôn trọng bản quyền tài nguyên từ những dự án Scratch nhỏ có ý nghĩa chuẩn bị quan trọng vì những nguyên tắc đạo đức, thói quen làm việc có trách nhiệm được hình thành, thực hành lặp đi lặp lại từ sớm, dù ban đầu chỉ trong bối cảnh những dự án học tập có quy mô nhỏ, ít rủi ro, có xu hướng dần dần trở thành một chuẩn mực đạo đức nội tại, một nguyên tắc làm việc tự nhiên, bền vững, được duy trì nhất quán trong suốt quá trình trưởng thành của một người, thay vì chỉ là một quy tắc tạm thời, dễ bị lãng quên hay bỏ qua khi không còn sự nhắc nhở trực tiếp; điều này có ý nghĩa chuẩn bị đặc biệt quan trọng vì khi học sinh trưởng thành, tiếp tục theo đuổi con đường học tập, làm việc liên quan đến sáng tạo nội dung số, phát triển phần mềm ở mức độ chuyên nghiệp hơn, quy mô lớn hơn, vấn đề tôn trọng bản quyền tài nguyên không còn chỉ là một chuẩn mực đạo đức mang tính khuyến khích, mà thường trở thành một yêu cầu pháp lí bắt buộc, nghiêm ngặt, việc vi phạm có thể dẫn đến những hậu quả nghiêm trọng hơn rất nhiều so với bối cảnh học tập ở trường phổ thông, bao gồm cả hậu quả về mặt pháp lí (bị kiện tụng, xử phạt) lẫn hậu quả về mặt kinh tế, uy tín nghề nghiệp; nếu một người đã hình thành, thực hành thành thục thói quen tôn trọng bản quyền ngay từ sớm, họ sẽ có một nền tảng đạo đức nghề nghiệp vững chắc, giúp tự nhiên tuân thủ đúng đắn các quy định về bản quyền khi bước vào môi trường làm việc chuyên nghiệp trong tương lai, thay vì phải học lại từ đầu, hoặc tệ hơn là vô tình vi phạm do thiếu ý thức, thói quen đã được rèn luyện từ trước."
@@ -6710,12 +6710,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trước khi sử dụng một hình ảnh tìm được trên Internet cho dự án Scratch của mình mà không chắc chắn về bản quyền, học sinh nên",
     "options": [
-      "ưu tiên tìm kiếm trong thư viện tài nguyên có sẵn của Scratch hoặc các nguồn tài nguyên miễn phí, được phép sử dụng công khai",
+      "chỉ nên sử dụng những hình ảnh có chất lượng cao nhất, bất kể nguồn gốc bản quyền",
       "sử dụng bất kì hình ảnh nào tìm thấy mà không cần kiểm tra thêm bất kì điều gì",
       "hoàn toàn không cần lo lắng về vấn đề bản quyền vì đây chỉ là dự án học tập",
-      "chỉ nên sử dụng những hình ảnh có chất lượng cao nhất, bất kể nguồn gốc bản quyền"
+      "ưu tiên tìm kiếm trong thư viện tài nguyên có sẵn của Scratch hoặc các nguồn tài nguyên miễn phí, được phép sử dụng công khai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "ưu tiên tìm kiếm trong thư viện tài nguyên có sẵn của Scratch hoặc các nguồn tài nguyên miễn phí, được phép sử dụng công khai",
     "hint": "Học sinh nên ưu tiên tìm kiếm trong thư viện tài nguyên có sẵn của Scratch hoặc các nguồn tài nguyên miễn phí, được phép sử dụng công khai.",
     "explanation": "Khi không chắc chắn về bản quyền của một hình ảnh, học sinh nên ưu tiên tìm kiếm trong thư viện tài nguyên có sẵn của chính phần mềm Scratch hoặc các nguồn tài nguyên miễn phí, được phép sử dụng công khai một cách rõ ràng, để tránh nguy cơ vi phạm bản quyền."
@@ -6731,12 +6731,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc một dự án Scratch có chứa nội dung mang tính phân biệt đối xử, xúc phạm dựa trên đặc điểm cá nhân (như ngoại hình, dân tộc) của người khác lại là hành vi cần tránh, dù chỉ là một dự án học tập trong phạm vi lớp học?",
     "options": [
-      "Vì nội dung phân biệt đối xử, xúc phạm dù xuất hiện trong bối cảnh nào cũng có thể gây tổn thương tâm lí thực sự cho những người bị nhắm đến hoặc có đặc điểm tương tự, đồng thời việc bình thường hoá những nội dung như vậy ngay từ môi trường học tập có thể góp phần củng cố những định kiến, thái độ tiêu cực không phù hợp với chuẩn mực đạo đức, tôn trọng lẫn nhau trong xã hội",
-      "Vì nội dung phân biệt đối xử, xúc phạm hoàn toàn không gây ra bất kì tổn thương hay ảnh hưởng tiêu cực nào cho bất kì ai",
       "Vì đây chỉ là một dự án học tập trong phạm vi lớp học, do đó hoàn toàn không cần quan tâm đến tính phù hợp, đạo đức của nội dung",
-      "Vì việc bình thường hoá nội dung phân biệt đối xử trong môi trường học tập hoàn toàn không có bất kì ảnh hưởng nào đến thái độ, nhận thức của học sinh"
+      "Vì nội dung phân biệt đối xử, xúc phạm dù xuất hiện trong bối cảnh nào cũng có thể gây tổn thương tâm lí thực sự cho những người bị nhắm đến hoặc có đặc điểm tương tự, đồng thời việc bình thường hoá những nội dung như vậy ngay từ môi trường học tập có thể góp phần củng cố những định kiến, thái độ tiêu cực không phù hợp với chuẩn mực đạo đức, tôn trọng lẫn nhau trong xã hội",
+      "Vì việc bình thường hoá nội dung phân biệt đối xử trong môi trường học tập hoàn toàn không có bất kì ảnh hưởng nào đến thái độ, nhận thức của học sinh",
+      "Vì nội dung phân biệt đối xử, xúc phạm hoàn toàn không gây ra bất kì tổn thương hay ảnh hưởng tiêu cực nào cho bất kì ai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì nội dung phân biệt đối xử, xúc phạm dù xuất hiện trong bối cảnh nào cũng có thể gây tổn thương tâm lí thực sự cho những người bị nhắm đến hoặc có đặc điểm tương tự, đồng thời việc bình thường hoá những nội dung như vậy ngay từ môi trường học tập có thể góp phần củng cố những định kiến, thái độ tiêu cực không phù hợp với chuẩn mực đạo đức, tôn trọng lẫn nhau trong xã hội",
     "hint": "Nội dung phân biệt đối xử, xúc phạm dù xuất hiện trong bối cảnh nào cũng có thể gây tổn thương tâm lí thực sự cho người bị nhắm đến, đồng thời việc bình thường hoá có thể củng cố định kiến, thái độ tiêu cực không phù hợp với chuẩn mực xã hội.",
     "explanation": "Việc một dự án Scratch chứa nội dung phân biệt đối xử, xúc phạm là hành vi cần tránh dù chỉ trong phạm vi bài tập học tập vì nội dung mang tính phân biệt đối xử, xúc phạm dựa trên đặc điểm cá nhân của người khác, bất kể xuất hiện trong bối cảnh nào (kể cả một dự án học tập tưởng chừng không nghiêm trọng), đều có khả năng gây ra tổn thương tâm lí thực sự, sâu sắc cho những người trực tiếp bị nhắm đến hoặc những người khác có đặc điểm tương tự khi vô tình xem, tiếp xúc với nội dung đó; hơn nữa, việc để những nội dung mang tính phân biệt đối xử, xúc phạm xuất hiện, được chấp nhận một cách bình thường ngay từ trong môi trường học tập, giáo dục có thể vô tình góp phần củng cố, bình thường hoá những định kiến, thái độ tiêu cực trong nhận thức của học sinh, đây là điều hoàn toàn không phù hợp với những chuẩn mực đạo đức căn bản về sự tôn trọng, bình đẳng giữa con người với nhau mà giáo dục cần hướng tới xây dựng, bồi dưỡng cho thế hệ trẻ."
@@ -6773,12 +6773,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Cấu trúc rẽ nhánh (if-else) trong thuật toán cho phép",
     "options": [
+      "chỉ có thể thực hiện chính xác một bước duy nhất trong mọi trường hợp",
       "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
       "luôn luôn thực hiện duy nhất một chuỗi các bước cố định, không có bất kì lựa chọn nào khác",
-      "hoàn toàn không kiểm tra bất kì điều kiện nào trước khi thực hiện",
-      "chỉ có thể thực hiện chính xác một bước duy nhất trong mọi trường hợp"
+      "hoàn toàn không kiểm tra bất kì điều kiện nào trước khi thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai",
     "hint": "Cấu trúc rẽ nhánh cho phép thực hiện các bước khác nhau tuỳ thuộc vào việc một điều kiện cụ thể đúng hay sai.",
     "explanation": "Cấu trúc rẽ nhánh cho phép chương trình kiểm tra một điều kiện, sau đó thực hiện các bước khác nhau tuỳ điều kiện đó đúng hay sai."
@@ -6794,12 +6794,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán sắp xếp chọn (selection sort) hoạt động theo nguyên tắc",
     "options": [
-      "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
-      "chỉ so sánh duy nhất hai phần tử đầu tiên của dãy dữ liệu",
+      "hoàn toàn không cần thực hiện bất kì phép so sánh nào giữa các phần tử",
       "sắp xếp ngẫu nhiên các phần tử mà không theo bất kì quy tắc cụ thể nào",
-      "hoàn toàn không cần thực hiện bất kì phép so sánh nào giữa các phần tử"
+      "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
+      "chỉ so sánh duy nhất hai phần tử đầu tiên của dãy dữ liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí",
     "hint": "Thuật toán này lặp lại việc tìm phần tử nhỏ nhất trong phần dãy chưa sắp xếp, sau đó đưa nó về đúng vị trí.",
     "explanation": "Sắp xếp chọn lặp lại việc tìm phần tử nhỏ nhất trong phần dãy chưa sắp xếp, đưa nó về đúng vị trí."
@@ -6816,9 +6816,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Gỡ lỗi (debug) chương trình là quá trình",
     "options": [
       "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi",
       "chỉ dùng để xoá vĩnh viễn toàn bộ chương trình đã viết",
-      "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai"
+      "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai",
+      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi"
     ],
     "correctIndex": 0,
     "correctAnswer": "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
@@ -6836,12 +6836,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi sử dụng hình ảnh, âm thanh từ Internet để đưa vào dự án Scratch, học sinh cần",
     "options": [
-      "kiểm tra xem tài nguyên đó có được phép sử dụng miễn phí hay cần xin phép, ghi công tác giả gốc",
-      "sử dụng thoải mái mọi tài nguyên tìm được mà không cần quan tâm đến bản quyền",
       "chỉ được phép sử dụng những hình ảnh, âm thanh do chính mình tự tạo ra",
+      "sử dụng thoải mái mọi tài nguyên tìm được mà không cần quan tâm đến bản quyền",
+      "kiểm tra xem tài nguyên đó có được phép sử dụng miễn phí hay cần xin phép, ghi công tác giả gốc",
       "hoàn toàn không cần thiết phải kiểm tra bất kì điều kiện sử dụng nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kiểm tra xem tài nguyên đó có được phép sử dụng miễn phí hay cần xin phép, ghi công tác giả gốc",
     "hint": "Học sinh cần kiểm tra xem tài nguyên đó có được phép sử dụng miễn phí hay cần xin phép, ghi công tác giả.",
     "explanation": "Cần kiểm tra điều kiện sử dụng, ghi công tác giả gốc theo đúng quy định, tránh vi phạm bản quyền."
@@ -6858,9 +6858,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao việc chia nhỏ một dự án Scratch phức tạp thành nhiều tính năng nhỏ, xây dựng và kiểm tra từng tính năng một lại là một chiến lược phát triển phần mềm hiệu quả?",
     "options": [
       "Xây dựng, kiểm tra từng tính năng nhỏ riêng biệt giúp dễ phát hiện, khoanh vùng lỗi hơn nhiều so với xây dựng toàn bộ chương trình phức tạp cùng lúc rồi mới kiểm tra",
+      "Vì mọi dự án Scratch, bất kể độ phức tạp, đều nên được xây dựng hoàn toàn cùng lúc mà không cần chia nhỏ thành từng phần",
       "Vì việc xây dựng toàn bộ chương trình phức tạp cùng lúc rồi mới kiểm tra luôn luôn hiệu quả hơn nhiều so với chia nhỏ thành từng tính năng",
-      "Vì việc chia nhỏ dự án thành nhiều tính năng hoàn toàn không mang lại bất kì lợi ích nào cho quá trình phát triển phần mềm",
-      "Vì mọi dự án Scratch, bất kể độ phức tạp, đều nên được xây dựng hoàn toàn cùng lúc mà không cần chia nhỏ thành từng phần"
+      "Vì việc chia nhỏ dự án thành nhiều tính năng hoàn toàn không mang lại bất kì lợi ích nào cho quá trình phát triển phần mềm"
     ],
     "correctIndex": 0,
     "correctAnswer": "Xây dựng, kiểm tra từng tính năng nhỏ riêng biệt giúp dễ phát hiện, khoanh vùng lỗi hơn nhiều so với xây dựng toàn bộ chương trình phức tạp cùng lúc rồi mới kiểm tra",
@@ -6878,12 +6878,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phân biệt rõ ràng giữa lỗi cú pháp và lỗi logic lại quan trọng khi tiến hành gỡ lỗi một chương trình?",
     "options": [
-      "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, chỉ rõ vị trí để sửa, trong khi lỗi logic đòi hỏi tự phân tích, suy luận",
-      "Vì hai loại lỗi này hoàn toàn giống hệt nhau về nguyên nhân và cách khắc phục, không cần phân biệt",
       "Vì lỗi cú pháp luôn luôn dễ phát hiện hơn nhiều so với lỗi logic trong mọi trường hợp mà không cần bất kì công cụ hỗ trợ nào",
-      "Vì việc phân biệt hai loại lỗi này hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình gỡ lỗi"
+      "Vì việc phân biệt hai loại lỗi này hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình gỡ lỗi",
+      "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, chỉ rõ vị trí để sửa, trong khi lỗi logic đòi hỏi tự phân tích, suy luận",
+      "Vì hai loại lỗi này hoàn toàn giống hệt nhau về nguyên nhân và cách khắc phục, không cần phân biệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, chỉ rõ vị trí để sửa, trong khi lỗi logic đòi hỏi tự phân tích, suy luận",
     "hint": "Hai loại lỗi có nguyên nhân và cách khắc phục khác nhau: lỗi cú pháp thường được phần mềm tự động phát hiện, lỗi logic đòi hỏi tự phân tích, suy luận.",
     "explanation": "Lỗi cú pháp được phần mềm chỉ ra vị trí lỗi, trong khi lỗi logic không có thông báo lỗi, đòi hỏi người lập trình tự tìm ra sai sót trong thiết kế thuật toán."
@@ -6900,9 +6900,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao trải nghiệm tự xây dựng hoàn chỉnh một dự án Scratch lại mang lại giá trị học tập sâu sắc hơn nhiều so với việc chỉ học riêng lẻ từng khái niệm lập trình qua các bài tập ngắn.",
     "options": [
       "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện không chỉ kiến thức kĩ thuật mà cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề",
-      "Việc học riêng lẻ từng khái niệm lập trình qua các bài tập ngắn luôn luôn mang lại giá trị học tập cao hơn nhiều so với việc xây dựng một dự án hoàn chỉnh",
+      "Năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề hoàn toàn không có bất kì giá trị thực tiễn nào đối với học sinh",
       "Việc xây dựng một dự án hoàn chỉnh hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức lập trình nào đã học trước đó",
-      "Năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề hoàn toàn không có bất kì giá trị thực tiễn nào đối với học sinh"
+      "Việc học riêng lẻ từng khái niệm lập trình qua các bài tập ngắn luôn luôn mang lại giá trị học tập cao hơn nhiều so với việc xây dựng một dự án hoàn chỉnh"
     ],
     "correctIndex": 0,
     "correctAnswer": "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện không chỉ kiến thức kĩ thuật mà cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề",
@@ -6920,12 +6920,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc giáo dục đạo đức, trách nhiệm khi tạo ra sản phẩm số cho học sinh lại cần được coi trọng ngang bằng với việc dạy kĩ năng kĩ thuật lập trình.",
     "options": [
-      "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
+      "Tác động, hậu quả của một sản phẩm số đối với người khác và xã hội hoàn toàn không liên quan gì đến vấn đề đạo đức, trách nhiệm của người tạo ra nó",
       "Việc giáo dục đạo đức, trách nhiệm khi tạo ra sản phẩm số hoàn toàn không cần thiết, chỉ cần tập trung hoàn toàn vào việc dạy kĩ năng kĩ thuật lập trình",
-      "Khả năng kĩ thuật lập trình luôn luôn tự động đi kèm với ý thức đạo đức, trách nhiệm phù hợp mà không cần bất kì sự giáo dục bổ sung nào",
-      "Tác động, hậu quả của một sản phẩm số đối với người khác và xã hội hoàn toàn không liên quan gì đến vấn đề đạo đức, trách nhiệm của người tạo ra nó"
+      "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
+      "Khả năng kĩ thuật lập trình luôn luôn tự động đi kèm với ý thức đạo đức, trách nhiệm phù hợp mà không cần bất kì sự giáo dục bổ sung nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
     "hint": "Nếu chỉ dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với xã hội.",
     "explanation": "Công cụ lập trình hiện nay giúp việc tạo sản phẩm số dễ tiếp cận hơn với nhiều người, kết hợp giáo dục kĩ thuật với đạo đức giúp đào tạo người vừa có năng lực vừa có trách nhiệm xã hội."
@@ -6941,12 +6941,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, khối lệnh \"khi nhận thông điệp...\" (when I receive) thường được dùng kết hợp với khối \"phát thông điệp...\" (broadcast) để",
     "options": [
-      "cho phép các nhân vật khác nhau giao tiếp, kích hoạt hành động của nhau tại đúng thời điểm cần thiết",
       "chỉ dùng để thay đổi màu nền của sân khấu, không liên quan đến giao tiếp giữa các nhân vật",
+      "cho phép các nhân vật khác nhau giao tiếp, kích hoạt hành động của nhau tại đúng thời điểm cần thiết",
       "hoàn toàn không có bất kì tác dụng nào trong việc phối hợp hoạt động giữa các nhân vật",
       "chỉ có thể sử dụng khi chương trình chỉ có duy nhất một nhân vật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cho phép các nhân vật khác nhau giao tiếp, kích hoạt hành động của nhau tại đúng thời điểm cần thiết",
     "hint": "Cặp khối lệnh này cho phép các nhân vật khác nhau giao tiếp, kích hoạt hành động của nhau tại đúng thời điểm cần thiết.",
     "explanation": "Trong Scratch, khối \"khi nhận thông điệp...\" kết hợp với khối \"phát thông điệp...\" cho phép các nhân vật khác nhau trong cùng một dự án giao tiếp, kích hoạt hành động của nhau một cách phối hợp, đồng bộ tại đúng thời điểm cần thiết."
@@ -6962,12 +6962,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc kiểm tra một dự án Scratch nhiều lần với các tình huống chơi khác nhau trước khi nộp bài giúp",
     "options": [
-      "phát hiện các lỗi có thể chỉ xuất hiện trong một số tình huống cụ thể, chưa được kiểm tra trước đó",
+      "chỉ cần thiết đối với những dự án có nội dung rất đơn giản",
       "hoàn toàn không mang lại bất kì lợi ích nào nếu đã chạy thử một lần",
       "khiến dự án chắc chắn không còn bất kì lỗi nào dù chỉ kiểm tra qua loa",
-      "chỉ cần thiết đối với những dự án có nội dung rất đơn giản"
+      "phát hiện các lỗi có thể chỉ xuất hiện trong một số tình huống cụ thể, chưa được kiểm tra trước đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phát hiện các lỗi có thể chỉ xuất hiện trong một số tình huống cụ thể, chưa được kiểm tra trước đó",
     "hint": "Việc này giúp phát hiện các lỗi có thể chỉ xuất hiện trong một số tình huống cụ thể, chưa được kiểm tra trước đó.",
     "explanation": "Việc kiểm tra một dự án Scratch nhiều lần với các tình huống chơi khác nhau giúp phát hiện các lỗi có thể chỉ xuất hiện trong một số tình huống cụ thể, chưa từng được thử nghiệm trước đó, tăng độ tin cậy của sản phẩm trước khi nộp bài."
@@ -6983,12 +6983,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thông tin số hoá là thông tin được biểu diễn dưới dạng",
     "options": [
-      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
-      "chữ viết tay trên giấy",
       "âm thanh tự nhiên phát ra trực tiếp",
-      "hình vẽ trên bảng phấn"
+      "hình vẽ trên bảng phấn",
+      "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
+      "chữ viết tay trên giấy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "dãy bit (chỉ gồm hai kí hiệu 0 và 1)",
     "hint": "Thông tin số hoá được biểu diễn dưới dạng dãy bit gồm hai kí hiệu 0 và 1.",
     "explanation": "Thông tin số hoá là thông tin được biểu diễn dưới dạng dãy bit, dạng duy nhất mà máy tính có thể xử lí."
@@ -7025,12 +7025,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán là gì?",
     "options": [
-      "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
+      "Một loại virus máy tính",
       "Một loại ngôn ngữ lập trình cụ thể",
-      "Một loại phần cứng máy tính",
-      "Một loại virus máy tính"
+      "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
+      "Một loại phần cứng máy tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể",
     "hint": "Thuật toán là một dãy các bước hữu hạn, rõ ràng để giải quyết một vấn đề, bài toán cụ thể.",
     "explanation": "Thuật toán là dãy các bước hữu hạn, rõ ràng nhằm giải quyết một vấn đề cụ thể."
@@ -7047,9 +7047,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Biến (variable) trong lập trình là gì?",
     "options": [
       "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
-      "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình",
       "Một loại lệnh chỉ dùng để vẽ hình trên sân khấu Scratch",
-      "Một loại âm thanh được phát ra khi chạy chương trình"
+      "Một loại âm thanh được phát ra khi chạy chương trình",
+      "Một giá trị cố định, không bao giờ có thể thay đổi trong suốt quá trình chạy chương trình"
     ],
     "correctIndex": 0,
     "correctAnswer": "Một vùng nhớ được đặt tên để lưu trữ một giá trị có thể thay đổi trong quá trình chạy chương trình",
@@ -7089,8 +7089,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao cấu trúc rẽ nhánh lại là một thành phần thiết yếu, không thể thiếu trong hầu hết các chương trình máy tính thực tế?",
     "options": [
       "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
-      "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
       "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
+      "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
       "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống"
     ],
     "correctIndex": 0,
@@ -7130,12 +7130,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao trải nghiệm tự xây dựng hoàn chỉnh một dự án Scratch lại mang lại giá trị học tập sâu sắc hơn nhiều so với việc chỉ học riêng lẻ từng khái niệm lập trình.",
     "options": [
-      "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện không chỉ kiến thức kĩ thuật mà cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề",
+      "Năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề hoàn toàn không có bất kì giá trị thực tiễn nào đối với học sinh",
       "Việc học riêng lẻ từng khái niệm lập trình qua các bài tập ngắn luôn luôn mang lại giá trị học tập cao hơn nhiều so với việc xây dựng một dự án hoàn chỉnh",
-      "Việc xây dựng một dự án hoàn chỉnh hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức lập trình nào đã học trước đó",
-      "Năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề hoàn toàn không có bất kì giá trị thực tiễn nào đối với học sinh"
+      "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện không chỉ kiến thức kĩ thuật mà cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề",
+      "Việc xây dựng một dự án hoàn chỉnh hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức lập trình nào đã học trước đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện không chỉ kiến thức kĩ thuật mà cả năng lực tư duy tổng hợp, kiên trì giải quyết vấn đề",
     "hint": "Xây dựng dự án hoàn chỉnh đòi hỏi đối mặt, giải quyết toàn bộ chuỗi thách thức thực tế của phát triển phần mềm, rèn luyện kiến thức kĩ thuật và tư duy tổng hợp.",
     "explanation": "Học sinh phải tự lên ý tưởng, thiết kế logic, viết mã, phát hiện và sửa lỗi, quá trình toàn diện này rèn luyện năng lực vượt xa việc chỉ luyện tập từng khái niệm riêng lẻ, tách biệt."
@@ -7152,9 +7152,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao khi ôn tập cho đề thi thử, việc tự làm lại các bài tập thực hành (như viết công thức bảng tính, xây dựng đoạn chương trình Scratch nhỏ) lại hiệu quả hơn so với chỉ đọc lại lí thuyết một cách thụ động?",
     "options": [
       "Vì việc tự tay thực hành lại giúp học sinh kiểm chứng được liệu mình có thực sự hiểu, có thể tự vận dụng được kiến thức đã học hay không, phát hiện ra những chỗ còn hổng kiến thức mà việc chỉ đọc lại lí thuyết một cách thụ động khó có thể bộc lộ ra được",
+      "Vì kiến thức lí thuyết và kĩ năng thực hành hoàn toàn không có bất kì mối liên hệ nào với nhau",
       "Vì việc đọc lại lí thuyết một cách thụ động luôn luôn hiệu quả hơn nhiều so với tự tay thực hành lại các bài tập",
-      "Vì việc tự làm lại các bài tập thực hành hoàn toàn không mang lại bất kì lợi ích ôn tập nào",
-      "Vì kiến thức lí thuyết và kĩ năng thực hành hoàn toàn không có bất kì mối liên hệ nào với nhau"
+      "Vì việc tự làm lại các bài tập thực hành hoàn toàn không mang lại bất kì lợi ích ôn tập nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc tự tay thực hành lại giúp học sinh kiểm chứng được liệu mình có thực sự hiểu, có thể tự vận dụng được kiến thức đã học hay không, phát hiện ra những chỗ còn hổng kiến thức mà việc chỉ đọc lại lí thuyết một cách thụ động khó có thể bộc lộ ra được",
@@ -7172,12 +7172,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong Scratch, việc sử dụng khối \"lặp lại cho đến khi...\" kết hợp điều kiện kiểm tra biến \"số mạng = 0\" là kĩ thuật phổ biến để",
     "options": [
-      "kết thúc trò chơi khi người chơi đã hết toàn bộ số mạng còn lại",
       "chỉ dùng để tăng điểm số của người chơi liên tục không giới hạn",
+      "kết thúc trò chơi khi người chơi đã hết toàn bộ số mạng còn lại",
       "hoàn toàn không liên quan đến việc kết thúc hay tiếp tục trò chơi",
       "chỉ áp dụng được khi trò chơi không có bất kì biến số mạng nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "kết thúc trò chơi khi người chơi đã hết toàn bộ số mạng còn lại",
     "hint": "Kĩ thuật này dùng để kết thúc trò chơi khi người chơi đã hết toàn bộ số mạng còn lại.",
     "explanation": "Việc sử dụng khối \"lặp lại cho đến khi...\" kết hợp điều kiện kiểm tra biến \"số mạng = 0\" là kĩ thuật phổ biến để kết thúc trò chơi một cách tự động, chính xác ngay khi người chơi đã hết toàn bộ số mạng còn lại."
@@ -7194,8 +7194,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Tin giả (fake news) là gì?",
     "options": [
       "Thông tin sai sự thật, được cố ý tạo ra hoặc lan truyền nhằm mục đích lừa dối người đọc",
-      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
       "Tên gọi khác của một loại phần mềm diệt virus",
+      "Thông tin hoàn toàn chính xác, đã được kiểm chứng đầy đủ",
       "Một loại thiết bị phần cứng dùng để kết nối mạng"
     ],
     "correctIndex": 0,
@@ -7214,12 +7214,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Biểu đồ tròn (pie chart) thường phù hợp để",
     "options": [
-      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
-      "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
+      "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào",
       "chỉ dùng để thể hiện xu hướng biến đổi theo thời gian",
-      "hoàn toàn không thể hiện được bất kì tỉ lệ phần trăm nào"
+      "chỉ dùng để so sánh giá trị tuyệt đối giữa nhiều nhóm dữ liệu khác nhau",
+      "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể",
     "hint": "Biểu đồ tròn thường phù hợp để thể hiện tỉ lệ phần trăm đóng góp của từng thành phần.",
     "explanation": "Biểu đồ tròn phù hợp thể hiện tỉ lệ phần trăm đóng góp của từng thành phần trong một tổng thể chung."
@@ -7235,12 +7235,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thuật toán tìm kiếm tuần tự (sequential search) hoạt động theo nguyên tắc",
     "options": [
-      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
-      "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác",
+      "kiểm tra ngẫu nhiên các phần tử mà không theo bất kì thứ tự nào",
       "chỉ hoạt động được với dãy dữ liệu đã được sắp xếp trước đó",
-      "kiểm tra ngẫu nhiên các phần tử mà không theo bất kì thứ tự nào"
+      "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
+      "chỉ kiểm tra duy nhất phần tử đầu tiên trong dãy, không kiểm tra bất kì phần tử nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy",
     "hint": "Thuật toán này lần lượt kiểm tra từng phần tử trong dãy dữ liệu từ đầu đến cuối cho đến khi tìm thấy phần tử cần tìm hoặc hết dãy.",
     "explanation": "Thuật toán tìm kiếm tuần tự kiểm tra lần lượt từng phần tử từ đầu đến cuối dãy cho đến khi tìm thấy hoặc hết dãy."
@@ -7257,8 +7257,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Gỡ lỗi (debug) chương trình là quá trình",
     "options": [
       "phát hiện, phân tích nguyên nhân và sửa chữa các lỗi khiến chương trình hoạt động không đúng như mong đợi",
-      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi",
       "chỉ dùng để xoá vĩnh viễn toàn bộ chương trình đã viết",
+      "chỉ dùng để thêm tính năng mới vào chương trình, không liên quan đến việc sửa lỗi",
       "hoàn toàn không liên quan đến việc chương trình hoạt động đúng hay sai"
     ],
     "correctIndex": 0,
@@ -7277,12 +7277,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trang bị cho học sinh khả năng tư duy phản biện khi tiếp nhận thông tin trên mạng lại quan trọng hơn việc chỉ cấm đoán sử dụng mạng xã hội?",
     "options": [
-      "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
       "Việc cấm đoán hoàn toàn học sinh sử dụng mạng xã hội luôn luôn là giải pháp hiệu quả, bền vững nhất",
+      "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
       "Tư duy phản biện hoàn toàn không có bất kì vai trò nào trong việc bảo vệ học sinh trước các nguy cơ trên mạng",
       "Mạng xã hội và Internet hoàn toàn không phải là một phần quan trọng của đời sống hiện đại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Cấm đoán hoàn toàn không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ mình chủ động, lâu dài, kể cả khi không có sự giám sát trực tiếp",
     "hint": "Cấm đoán không thực tế, không bền vững; trang bị tư duy phản biện giúp học sinh tự bảo vệ chủ động, lâu dài.",
     "explanation": "Mạng xã hội đã là phần không thể tách rời của đời sống hiện đại, cấm đoán không khả thi lâu dài; tư duy phản biện giúp tự bảo vệ bền vững hơn."
@@ -7319,12 +7319,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng lựa chọn, thiết kế biểu đồ phù hợp lại được coi là một kĩ năng giao tiếp dữ liệu quan trọng, không kém phần cần thiết so với khả năng tính toán, xử lí dữ liệu.",
     "options": [
+      "Kĩ năng lựa chọn, thiết kế biểu đồ hoàn toàn không có bất kì vai trò nào trong việc truyền đạt kết quả phân tích dữ liệu",
       "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
       "Việc tính toán, xử lí dữ liệu chính xác luôn luôn quan trọng hơn nhiều so với cách thức trình bày kết quả",
-      "Kĩ năng lựa chọn, thiết kế biểu đồ hoàn toàn không có bất kì vai trò nào trong việc truyền đạt kết quả phân tích dữ liệu",
       "Người xem luôn luôn có thể hiểu chính xác kết quả phân tích dữ liệu bất kể cách thức trình bày như thế nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nếu kết quả phân tích không được trình bày trực quan, phù hợp đối tượng người xem, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục được người tiếp nhận",
     "hint": "Nếu kết quả phân tích không được trình bày trực quan, phù hợp, giá trị công sức phân tích có thể không được truyền đạt hiệu quả, không thuyết phục người tiếp nhận.",
     "explanation": "Biểu đồ đóng vai trò cầu nối giữa kết quả phân tích kĩ thuật và khả năng tiếp nhận của con người, việc lựa chọn sai loại biểu đồ có thể khiến người xem hiểu sai dù dữ liệu chính xác."
@@ -7340,12 +7340,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc học sinh được học về nhiều thuật toán sắp xếp khác nhau lại có giá trị giáo dục quan trọng, thay vì chỉ cần học một thuật toán sắp xếp duy nhất.",
     "options": [
-      "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp",
       "Việc học nhiều thuật toán sắp xếp khác nhau hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào",
       "Mọi thuật toán sắp xếp đều hoàn toàn giống hệt nhau về hiệu quả, không có bất kì sự khác biệt nào cần so sánh",
-      "Khả năng so sánh, đánh giá, lựa chọn giải pháp phù hợp hoàn toàn không phải là một kĩ năng tư duy có giá trị thực tiễn"
+      "Khả năng so sánh, đánh giá, lựa chọn giải pháp phù hợp hoàn toàn không phải là một kĩ năng tư duy có giá trị thực tiễn",
+      "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức được rằng có thể tồn tại nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá, lựa chọn giải pháp phù hợp",
     "hint": "Học nhiều thuật toán khác nhau cùng giải quyết một vấn đề chung giúp nhận thức có nhiều cách tiếp cận khác nhau, mỗi cách có ưu nhược điểm riêng, rèn luyện tư duy so sánh, đánh giá.",
     "explanation": "Việc so sánh nhiều thuật toán khác nhau rèn luyện năng lực phân tích, đánh giá ưu nhược điểm để lựa chọn giải pháp phù hợp với từng hoàn cảnh, một kĩ năng có giá trị ứng dụng rộng rãi."
@@ -7382,12 +7382,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Khi ôn tập, việc lập một danh sách các công thức, khái niệm quan trọng cần ghi nhớ (như cú pháp hàm IF, SUMIF, công thức góc xoay đa giác) giúp",
     "options": [
+      "chỉ nên thực hiện sau khi bài kiểm tra đã kết thúc, không cần trước đó",
       "hệ thống hoá lại kiến thức cốt lõi một cách cô đọng, dễ tra cứu, ôn lại nhanh chóng trước giờ kiểm tra",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc ôn tập",
-      "khiến học sinh quên đi toàn bộ kiến thức đã học trước đó",
-      "chỉ nên thực hiện sau khi bài kiểm tra đã kết thúc, không cần trước đó"
+      "khiến học sinh quên đi toàn bộ kiến thức đã học trước đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hệ thống hoá lại kiến thức cốt lõi một cách cô đọng, dễ tra cứu, ôn lại nhanh chóng trước giờ kiểm tra",
     "hint": "Việc này giúp hệ thống hoá lại kiến thức cốt lõi một cách cô đọng, dễ tra cứu, ôn lại nhanh chóng trước giờ kiểm tra.",
     "explanation": "Việc lập danh sách các công thức, khái niệm quan trọng giúp hệ thống hoá lại kiến thức cốt lõi đã học trong suốt năm học một cách cô đọng, súc tích, thuận tiện để tra cứu, ôn lại nhanh chóng ngay trước giờ kiểm tra chính thức."
@@ -7403,12 +7403,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Thế hệ máy tính điện tử đầu tiên sử dụng linh kiện gì?",
     "options": [
-      "Đèn điện tử chân không",
-      "Bóng bán dẫn (transistor)",
+      "Vi xử lý (microprocessor)",
       "Vi mạch (IC)",
-      "Vi xử lý (microprocessor)"
+      "Bóng bán dẫn (transistor)",
+      "Đèn điện tử chân không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Đèn điện tử chân không",
     "hint": "Thế hệ thứ nhất sử dụng đèn điện tử chân không.",
     "explanation": "Thế hệ máy tính điện tử đầu tiên (1945-1955) sử dụng đèn điện tử chân không làm linh kiện chính."
@@ -7424,12 +7424,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Hàm COUNTIF được sử dụng để",
     "options": [
-      "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể",
-      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
       "chỉ dùng để tìm giá trị nhỏ nhất trong một dãy ô",
-      "chỉ dùng để sắp xếp dữ liệu theo thứ tự tăng dần"
+      "chỉ dùng để tính tổng các giá trị trong một dãy ô",
+      "chỉ dùng để sắp xếp dữ liệu theo thứ tự tăng dần",
+      "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể",
     "hint": "Hàm COUNTIF đếm số lượng ô trong một dãy thoả mãn một điều kiện cụ thể.",
     "explanation": "Hàm COUNTIF đếm số lượng ô trong một dãy dữ liệu thoả mãn một điều kiện cụ thể được chỉ định."
@@ -7445,12 +7445,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Cấu trúc lặp trong thuật toán cho phép",
     "options": [
+      "hoàn toàn không thể thực hiện lại bất kì bước nào",
       "thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định",
       "chỉ thực hiện duy nhất một lần một chuỗi các bước cố định",
-      "hoàn toàn không thể thực hiện lại bất kì bước nào",
       "luôn luôn dừng lại ngay sau bước đầu tiên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định",
     "hint": "Cấu trúc lặp cho phép thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định.",
     "explanation": "Cấu trúc lặp cho phép thực hiện lại một hoặc nhiều bước nhiều lần theo một quy tắc nhất định, tránh viết lặp lại cùng chuỗi lệnh giống nhau nhiều lần."
@@ -7466,12 +7466,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Việc chia sẻ dự án Scratch có chứa hình ảnh, thông tin cá nhân nhạy cảm của người khác (không được sự đồng ý) lên cộng đồng trực tuyến là hành vi",
     "options": [
-      "vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào",
-      "hoàn toàn được phép, không có bất kì vấn đề đạo đức hay pháp lí nào",
       "chỉ vi phạm khi hình ảnh, thông tin đó có chất lượng thấp",
-      "chỉ vi phạm khi người trong ảnh đã đồng ý trước đó"
+      "chỉ vi phạm khi người trong ảnh đã đồng ý trước đó",
+      "vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào",
+      "hoàn toàn được phép, không có bất kì vấn đề đạo đức hay pháp lí nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào",
     "hint": "Đây là hành vi vi phạm quyền riêng tư, không nên thực hiện dưới bất kì hình thức nào.",
     "explanation": "Chia sẻ hình ảnh, thông tin cá nhân của người khác mà không được đồng ý là hành vi vi phạm quyền riêng tư nghiêm trọng."
@@ -7487,12 +7487,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao hàm SUMIF lại hiệu quả hơn nhiều so với cộng thủ công khi cần tính tổng doanh số một mặt hàng cụ thể trong danh sách có hàng trăm dòng dữ liệu hỗn hợp?",
     "options": [
-      "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất",
       "Vì hàm SUMIF chỉ có thể áp dụng cho dãy dữ liệu có tối đa 10 dòng",
       "Vì việc cộng thủ công từng giá trị luôn luôn nhanh hơn, chính xác hơn nhiều so với sử dụng hàm SUMIF",
-      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào"
+      "Vì hàm SUMIF hoàn toàn không có khả năng lọc dữ liệu theo bất kì điều kiện nào",
+      "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất",
     "hint": "Hàm SUMIF tự động quét toàn bộ dãy dữ liệu, chỉ cộng những giá trị thoả mãn điều kiện chỉ định trong một công thức duy nhất, tiết kiệm nhiều thời gian.",
     "explanation": "Hàm SUMIF quét và cộng dồn tự động chỉ trong một công thức, tiết kiệm nhiều thời gian, công sức so với rà soát, cộng thủ công từng dòng dữ liệu."
@@ -7509,8 +7509,8 @@ export const QUESTION_BANK_IT8 = [
     "question": "Vì sao cấu trúc rẽ nhánh lại là một thành phần thiết yếu, không thể thiếu trong hầu hết các chương trình máy tính thực tế?",
     "options": [
       "Hầu hết vấn đề thực tế đòi hỏi chương trình phải phản ứng khác nhau tuỳ theo từng tình huống, điều kiện cụ thể, cấu trúc rẽ nhánh cho phép chương trình có khả năng linh hoạt này",
-      "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
       "Vì cấu trúc rẽ nhánh hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với cấu trúc tuần tự",
+      "Vì cấu trúc tuần tự đơn giản luôn luôn đủ khả năng để giải quyết mọi vấn đề trong thực tế",
       "Vì hầu hết các chương trình máy tính trong thực tế hoàn toàn không cần phải phản ứng khác nhau tuỳ theo tình huống"
     ],
     "correctIndex": 0,
@@ -7530,9 +7530,9 @@ export const QUESTION_BANK_IT8 = [
     "question": "Đánh giá vì sao việc giáo dục đạo đức, trách nhiệm khi tạo ra sản phẩm số cho học sinh lại cần được coi trọng ngang bằng với việc dạy kĩ năng kĩ thuật lập trình.",
     "options": [
       "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
+      "Tác động, hậu quả của một sản phẩm số đối với người khác và xã hội hoàn toàn không liên quan gì đến vấn đề đạo đức, trách nhiệm của người tạo ra nó",
       "Việc giáo dục đạo đức, trách nhiệm khi tạo ra sản phẩm số hoàn toàn không cần thiết, chỉ cần tập trung hoàn toàn vào việc dạy kĩ năng kĩ thuật lập trình",
-      "Khả năng kĩ thuật lập trình luôn luôn tự động đi kèm với ý thức đạo đức, trách nhiệm phù hợp mà không cần bất kì sự giáo dục bổ sung nào",
-      "Tác động, hậu quả của một sản phẩm số đối với người khác và xã hội hoàn toàn không liên quan gì đến vấn đề đạo đức, trách nhiệm của người tạo ra nó"
+      "Khả năng kĩ thuật lập trình luôn luôn tự động đi kèm với ý thức đạo đức, trách nhiệm phù hợp mà không cần bất kì sự giáo dục bổ sung nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Nếu chỉ tập trung dạy kĩ năng kĩ thuật mà bỏ qua đạo đức, trách nhiệm, có nguy cơ tạo ra người có khả năng kĩ thuật nhưng thiếu ý thức về tác động của sản phẩm với người khác và xã hội",
@@ -7550,12 +7550,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc rèn luyện kĩ năng gỡ lỗi một cách có hệ thống, kiên nhẫn từ khi còn học sinh phổ thông lại có giá trị vượt xa việc chỉ học cách viết chương trình đúng ngay từ đầu.",
     "options": [
-      "Việc chương trình phát sinh lỗi là điều gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng, được sử dụng thường xuyên trong suốt quá trình học tập, làm việc sau này",
-      "Việc rèn luyện kĩ năng gỡ lỗi hoàn toàn không có bất kì giá trị nào so với việc chỉ học cách viết chương trình đúng ngay từ đầu",
       "Chương trình luôn luôn được viết đúng hoàn toàn ngay từ lần đầu tiên, không bao giờ cần đến kĩ năng gỡ lỗi trong thực tế",
-      "Kĩ năng kiên trì, không bỏ cuộc trước khó khăn hoàn toàn không liên quan gì đến việc rèn luyện kĩ năng gỡ lỗi chương trình"
+      "Kĩ năng kiên trì, không bỏ cuộc trước khó khăn hoàn toàn không liên quan gì đến việc rèn luyện kĩ năng gỡ lỗi chương trình",
+      "Việc rèn luyện kĩ năng gỡ lỗi hoàn toàn không có bất kì giá trị nào so với việc chỉ học cách viết chương trình đúng ngay từ đầu",
+      "Việc chương trình phát sinh lỗi là điều gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng, được sử dụng thường xuyên trong suốt quá trình học tập, làm việc sau này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc chương trình phát sinh lỗi là điều gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng, được sử dụng thường xuyên trong suốt quá trình học tập, làm việc sau này",
     "hint": "Việc chương trình phát sinh lỗi gần như không thể tránh khỏi kể cả với lập trình viên có kinh nghiệm, khả năng gỡ lỗi có hệ thống, kiên nhẫn là năng lực thực tiễn quan trọng.",
     "explanation": "Kĩ năng gỡ lỗi được vận dụng thường xuyên trong suốt sự nghiệp lập trình, đồng thời rèn luyện tính kiên trì, không bỏ cuộc - một phẩm chất có giá trị vượt ra ngoài phạm vi lập trình."
@@ -7571,12 +7571,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc đọc kĩ đề bài, xác định rõ yêu cầu trước khi bắt tay vào làm bài kiểm tra cuối năm lại là một kĩ năng làm bài quan trọng, không nên bỏ qua dù đã ôn tập kĩ lưỡng về mặt kiến thức?",
     "options": [
-      "Vì dù đã nắm vững kiến thức, nếu hiểu sai hoặc bỏ sót yêu cầu cụ thể của đề bài, học sinh có thể đưa ra câu trả lời không đúng trọng tâm những gì đề bài thực sự hỏi, dẫn đến mất điểm đáng tiếc dù bản thân có đủ kiến thức để trả lời đúng nếu hiểu đúng yêu cầu",
       "Vì việc đọc kĩ đề bài hoàn toàn không có bất kì ảnh hưởng nào đến kết quả bài làm nếu đã nắm vững kiến thức",
+      "Vì kĩ năng đọc hiểu đề bài hoàn toàn không liên quan gì đến kết quả của một bài kiểm tra kiến thức",
       "Vì mọi đề bài kiểm tra đều có nội dung, yêu cầu hoàn toàn giống hệt nhau, không cần đọc kĩ để phân biệt",
-      "Vì kĩ năng đọc hiểu đề bài hoàn toàn không liên quan gì đến kết quả của một bài kiểm tra kiến thức"
+      "Vì dù đã nắm vững kiến thức, nếu hiểu sai hoặc bỏ sót yêu cầu cụ thể của đề bài, học sinh có thể đưa ra câu trả lời không đúng trọng tâm những gì đề bài thực sự hỏi, dẫn đến mất điểm đáng tiếc dù bản thân có đủ kiến thức để trả lời đúng nếu hiểu đúng yêu cầu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì dù đã nắm vững kiến thức, nếu hiểu sai hoặc bỏ sót yêu cầu cụ thể của đề bài, học sinh có thể đưa ra câu trả lời không đúng trọng tâm những gì đề bài thực sự hỏi, dẫn đến mất điểm đáng tiếc dù bản thân có đủ kiến thức để trả lời đúng nếu hiểu đúng yêu cầu",
     "hint": "Dù đã nắm vững kiến thức, nếu hiểu sai hoặc bỏ sót yêu cầu cụ thể của đề bài, học sinh có thể đưa ra câu trả lời không đúng trọng tâm, dẫn đến mất điểm đáng tiếc dù có đủ kiến thức để trả lời đúng.",
     "explanation": "Việc đọc kĩ đề bài đảm bảo câu trả lời đúng trọng tâm yêu cầu thực sự của đề, tránh mất điểm oan uổng do hiểu sai hoặc bỏ sót chi tiết quan trọng dù đã nắm vững kiến thức liên quan."
@@ -7592,12 +7592,12 @@ export const QUESTION_BANK_IT8 = [
     "type": "multiple-choice",
     "question": "Trong đề kiểm tra cuối năm môn Tin học 8, dạng câu hỏi thực hành (như viết công thức bảng tính) khác với câu hỏi lí thuyết ở điểm",
     "options": [
+      "không bao giờ xuất hiện trong bất kì đề kiểm tra môn Tin học nào",
       "yêu cầu học sinh vận dụng kiến thức đã học để tạo ra một sản phẩm, kết quả cụ thể, thay vì chỉ chọn đáp án đúng trong các phương án cho sẵn",
       "hoàn toàn giống hệt câu hỏi lí thuyết, không có bất kì sự khác biệt nào",
-      "chỉ yêu cầu học sinh ghi nhớ definition mà không cần vận dụng bất kì kĩ năng thực hành nào",
-      "không bao giờ xuất hiện trong bất kì đề kiểm tra môn Tin học nào"
+      "chỉ yêu cầu học sinh ghi nhớ definition mà không cần vận dụng bất kì kĩ năng thực hành nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "yêu cầu học sinh vận dụng kiến thức đã học để tạo ra một sản phẩm, kết quả cụ thể, thay vì chỉ chọn đáp án đúng trong các phương án cho sẵn",
     "hint": "Câu hỏi thực hành yêu cầu học sinh vận dụng kiến thức đã học để tạo ra một sản phẩm, kết quả cụ thể, thay vì chỉ chọn đáp án đúng.",
     "explanation": "Dạng câu hỏi thực hành yêu cầu học sinh vận dụng kiến thức đã học để tạo ra một sản phẩm, kết quả cụ thể (như viết đúng công thức bảng tính, thiết kế đúng logic chương trình), khác với câu hỏi lí thuyết chỉ yêu cầu chọn đáp án đúng trong các phương án cho sẵn."

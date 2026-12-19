@@ -290,8 +290,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khổ giấy A4 có kích thước là",
     "options": [
       "210 x 297 mm",
-      "100 x 100 mm",
       "500 x 500 mm",
+      "100 x 100 mm",
       "1000 x 1000 mm"
     ],
     "correctIndex": 0,
@@ -311,8 +311,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Tỉ lệ bản vẽ dùng để",
     "options": [
       "thể hiện tỉ số giữa kích thước đo được trên bản vẽ và kích thước thực tế của vật thể",
-      "chỉ dùng để trang trí cho bản vẽ đẹp mắt hơn",
       "thay thế hoàn toàn cho việc ghi kích thước bằng số trên bản vẽ",
+      "chỉ dùng để trang trí cho bản vẽ đẹp mắt hơn",
       "không có bất kì ý nghĩa kĩ thuật nào trong bản vẽ"
     ],
     "correctIndex": 0,
@@ -332,9 +332,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Nét liền đậm trong bản vẽ kĩ thuật thường dùng để thể hiện",
     "options": [
       "đường bao thấy được của vật thể",
-      "đường bao khuất, không nhìn thấy được của vật thể",
       "đường trục, đường tâm của vật thể",
-      "đường kích thước, đường gióng kích thước"
+      "đường kích thước, đường gióng kích thước",
+      "đường bao khuất, không nhìn thấy được của vật thể"
     ],
     "correctIndex": 0,
     "correctAnswer": "đường bao thấy được của vật thể",
@@ -373,12 +373,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng các loại nét vẽ khác nhau (nét liền đậm, nét liền mảnh, nét đứt) để thể hiện các đối tượng khác nhau trong bản vẽ lại giúp người đọc bản vẽ dễ dàng phân biệt các loại thông tin khác nhau?",
     "options": [
-      "Vì mỗi loại nét vẽ được quy ước để thể hiện một loại thông tin cụ thể (như nét liền đậm cho đường bao thấy được, nét đứt cho đường bao khuất), việc sử dụng nhất quán các quy ước này giúp người đọc bản vẽ, chỉ cần nhìn vào kiểu nét, có thể ngay lập tức nhận biết được loại thông tin mà đường nét đó đang thể hiện mà không cần đọc thêm bất kì chú thích nào khác",
+      "Vì người đọc bản vẽ hoàn toàn không cần phân biệt giữa các loại thông tin khác nhau được thể hiện trên bản vẽ",
       "Vì việc sử dụng các loại nét vẽ khác nhau hoàn toàn không mang lại bất kì lợi ích nào cho việc đọc hiểu bản vẽ",
-      "Vì chỉ nên sử dụng duy nhất một loại nét vẽ cho toàn bộ bản vẽ kĩ thuật, không cần phân biệt các loại nét khác nhau",
-      "Vì người đọc bản vẽ hoàn toàn không cần phân biệt giữa các loại thông tin khác nhau được thể hiện trên bản vẽ"
+      "Vì mỗi loại nét vẽ được quy ước để thể hiện một loại thông tin cụ thể (như nét liền đậm cho đường bao thấy được, nét đứt cho đường bao khuất), việc sử dụng nhất quán các quy ước này giúp người đọc bản vẽ, chỉ cần nhìn vào kiểu nét, có thể ngay lập tức nhận biết được loại thông tin mà đường nét đó đang thể hiện mà không cần đọc thêm bất kì chú thích nào khác",
+      "Vì chỉ nên sử dụng duy nhất một loại nét vẽ cho toàn bộ bản vẽ kĩ thuật, không cần phân biệt các loại nét khác nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì mỗi loại nét vẽ được quy ước để thể hiện một loại thông tin cụ thể (như nét liền đậm cho đường bao thấy được, nét đứt cho đường bao khuất), việc sử dụng nhất quán các quy ước này giúp người đọc bản vẽ, chỉ cần nhìn vào kiểu nét, có thể ngay lập tức nhận biết được loại thông tin mà đường nét đó đang thể hiện mà không cần đọc thêm bất kì chú thích nào khác",
     "hint": "Mỗi loại nét vẽ được quy ước để thể hiện một loại thông tin cụ thể, việc sử dụng nhất quán giúp người đọc chỉ cần nhìn vào kiểu nét là nhận biết ngay loại thông tin đang thể hiện mà không cần đọc thêm chú thích.",
     "explanation": "Việc sử dụng các loại nét vẽ khác nhau giúp người đọc bản vẽ dễ dàng phân biệt các loại thông tin khác nhau vì mỗi loại nét vẽ (nét liền đậm, nét liền mảnh, nét đứt, nét chấm gạch) đã được quy ước một cách thống nhất, quốc tế để thể hiện một loại đối tượng, thông tin cụ thể trên bản vẽ (ví dụ nét liền đậm thể hiện đường bao thấy được của vật thể, nét đứt thể hiện đường bao khuất không nhìn thấy trực tiếp được, nét chấm gạch mảnh thể hiện đường trục, đường tâm); nhờ sự quy ước nhất quán, thống nhất này, khi người đọc bản vẽ nhìn vào một đường nét bất kì trên bản vẽ, họ có thể ngay lập tức nhận biết được ý nghĩa, loại thông tin mà đường nét đó đang truyền tải chỉ dựa vào kiểu dáng, đặc điểm của chính đường nét đó (đậm hay mảnh, liền hay đứt quãng), mà không cần phải đọc thêm bất kì lời chú thích, giải thích bổ sung nào khác đi kèm, giúp việc đọc hiểu bản vẽ trở nên nhanh chóng, trực quan, chính xác hơn nhiều."
@@ -415,12 +415,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nét đứt trong bản vẽ kĩ thuật thường dùng để thể hiện",
     "options": [
-      "đường bao khuất, không nhìn thấy được của vật thể",
       "đường bao thấy được của vật thể",
+      "đường bao khuất, không nhìn thấy được của vật thể",
       "đường trục, đường tâm của vật thể",
       "đường kích thước, đường gióng kích thước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đường bao khuất, không nhìn thấy được của vật thể",
     "hint": "Nét đứt thường dùng để thể hiện đường bao khuất, không nhìn thấy được của vật thể.",
     "explanation": "Nét đứt trong bản vẽ kĩ thuật thường được dùng để thể hiện đường bao khuất, tức là những đường viền, cạnh của vật thể bị che khuất, không thể nhìn thấy trực tiếp từ hướng nhìn hiện tại của người quan sát."
@@ -438,8 +438,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "milimét (mm)",
       "kilômét (km)",
-      "lít (l)",
-      "kilôgam (kg)"
+      "kilôgam (kg)",
+      "lít (l)"
     ],
     "correctIndex": 0,
     "correctAnswer": "milimét (mm)",
@@ -457,12 +457,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc ghi kích thước trên bản vẽ kĩ thuật cần tuân theo những quy tắc thống nhất (như vị trí đặt con số, kiểu mũi tên đường kích thước) thay vì ghi tuỳ ý?",
     "options": [
-      "Vì việc tuân theo quy tắc thống nhất giúp người đọc bản vẽ dễ dàng xác định chính xác con số kích thước đó áp dụng cho phần nào của vật thể, tránh nhầm lẫn, hiểu sai giữa các kích thước khác nhau khi bản vẽ có nhiều đường kích thước phức tạp cùng xuất hiện",
-      "Vì việc ghi kích thước theo quy tắc thống nhất hoàn toàn không mang lại bất kì lợi ích nào cho việc đọc hiểu bản vẽ",
       "Vì mỗi người nên tự do ghi kích thước theo cách riêng của mình mà không cần tuân theo bất kì quy tắc chung nào",
-      "Vì bản vẽ kĩ thuật hoàn toàn không cần phải ghi bất kì kích thước cụ thể nào"
+      "Vì bản vẽ kĩ thuật hoàn toàn không cần phải ghi bất kì kích thước cụ thể nào",
+      "Vì việc ghi kích thước theo quy tắc thống nhất hoàn toàn không mang lại bất kì lợi ích nào cho việc đọc hiểu bản vẽ",
+      "Vì việc tuân theo quy tắc thống nhất giúp người đọc bản vẽ dễ dàng xác định chính xác con số kích thước đó áp dụng cho phần nào của vật thể, tránh nhầm lẫn, hiểu sai giữa các kích thước khác nhau khi bản vẽ có nhiều đường kích thước phức tạp cùng xuất hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc tuân theo quy tắc thống nhất giúp người đọc bản vẽ dễ dàng xác định chính xác con số kích thước đó áp dụng cho phần nào của vật thể, tránh nhầm lẫn, hiểu sai giữa các kích thước khác nhau khi bản vẽ có nhiều đường kích thước phức tạp cùng xuất hiện",
     "hint": "Việc tuân theo quy tắc thống nhất giúp người đọc dễ dàng xác định chính xác con số kích thước áp dụng cho phần nào của vật thể, tránh nhầm lẫn khi bản vẽ có nhiều đường kích thước phức tạp.",
     "explanation": "Việc ghi kích thước theo quy tắc thống nhất quan trọng vì khi bản vẽ có nhiều đường kích thước xuất hiện đồng thời, đặc biệt với những vật thể có cấu tạo phức tạp, việc tuân thủ đúng quy tắc về vị trí đặt con số, hướng của đường gióng, kiểu mũi tên giúp người đọc dễ dàng, chính xác xác định được con số kích thước cụ thể đó đang áp dụng cho phần nào, cạnh nào của vật thể, tránh nhầm lẫn, hiểu sai giữa các kích thước khác nhau, đảm bảo việc chế tạo sản phẩm sau này diễn ra chính xác theo đúng ý đồ thiết kế."
@@ -478,12 +478,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Hình chiếu vuông góc là",
     "options": [
-      "phương pháp biểu diễn hình dạng của vật thể lên mặt phẳng chiếu bằng các tia chiếu vuông góc với mặt phẳng đó",
-      "phương pháp chỉ dùng để vẽ hình tròn, không dùng cho các vật thể có hình dạng khác",
       "phương pháp hoàn toàn không liên quan đến việc biểu diễn hình dạng vật thể",
-      "phương pháp chỉ áp dụng được cho vật thể có kích thước rất nhỏ"
+      "phương pháp chỉ dùng để vẽ hình tròn, không dùng cho các vật thể có hình dạng khác",
+      "phương pháp chỉ áp dụng được cho vật thể có kích thước rất nhỏ",
+      "phương pháp biểu diễn hình dạng của vật thể lên mặt phẳng chiếu bằng các tia chiếu vuông góc với mặt phẳng đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phương pháp biểu diễn hình dạng của vật thể lên mặt phẳng chiếu bằng các tia chiếu vuông góc với mặt phẳng đó",
     "hint": "Hình chiếu vuông góc là phương pháp biểu diễn hình dạng của vật thể lên mặt phẳng chiếu bằng các tia chiếu vuông góc với mặt phẳng đó.",
     "explanation": "Hình chiếu vuông góc là phương pháp biểu diễn hình dạng của vật thể lên mặt phẳng chiếu bằng cách sử dụng các tia chiếu song song, vuông góc với mặt phẳng chiếu đó, đây là phương pháp cơ bản, phổ biến trong bản vẽ kĩ thuật."
@@ -499,12 +499,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
     "options": [
-      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
       "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác",
+      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng",
       "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
-      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng"
+      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
     "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
     "explanation": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là hình chiếu đứng (nhìn từ trước), hình chiếu bằng (nhìn từ trên xuống), và hình chiếu cạnh (nhìn từ bên trái hoặc phải), giúp thể hiện đầy đủ hình dạng ba chiều của vật thể."
@@ -520,12 +520,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Hình chiếu đứng của một vật thể được xây dựng bằng cách chiếu vật thể theo hướng",
     "options": [
-      "từ trước ra sau, lên mặt phẳng chiếu đứng",
-      "từ trên xuống dưới, lên mặt phẳng chiếu bằng",
+      "từ dưới lên trên, lên mặt phẳng nằm ngang",
       "từ trái sang phải, lên mặt phẳng chiếu cạnh",
-      "từ dưới lên trên, lên mặt phẳng nằm ngang"
+      "từ trên xuống dưới, lên mặt phẳng chiếu bằng",
+      "từ trước ra sau, lên mặt phẳng chiếu đứng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "từ trước ra sau, lên mặt phẳng chiếu đứng",
     "hint": "Hình chiếu đứng được xây dựng bằng cách chiếu vật thể theo hướng từ trước ra sau, lên mặt phẳng chiếu đứng.",
     "explanation": "Hình chiếu đứng của một vật thể được xây dựng bằng cách chiếu vật thể theo hướng từ trước ra sau (hướng nhìn chính diện), lên mặt phẳng chiếu đứng, thể hiện hình dạng của vật thể khi nhìn từ phía trước."
@@ -541,12 +541,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Trên bản vẽ kĩ thuật, vị trí sắp xếp các hình chiếu cần tuân theo quy tắc",
     "options": [
+      "chỉ cần vẽ đúng một hình chiếu duy nhất mà không cần sắp xếp vị trí",
       "hình chiếu bằng đặt dưới hình chiếu đứng, hình chiếu cạnh đặt bên phải hình chiếu đứng",
-      "sắp xếp hoàn toàn tuỳ ý, không cần tuân theo bất kì quy tắc nào",
       "hình chiếu đứng luôn luôn đặt ở vị trí thấp nhất trong bản vẽ",
-      "chỉ cần vẽ đúng một hình chiếu duy nhất mà không cần sắp xếp vị trí"
+      "sắp xếp hoàn toàn tuỳ ý, không cần tuân theo bất kì quy tắc nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hình chiếu bằng đặt dưới hình chiếu đứng, hình chiếu cạnh đặt bên phải hình chiếu đứng",
     "hint": "Quy tắc là hình chiếu bằng đặt dưới hình chiếu đứng, hình chiếu cạnh đặt bên phải hình chiếu đứng.",
     "explanation": "Trên bản vẽ kĩ thuật, vị trí sắp xếp các hình chiếu cần tuân theo quy tắc chuẩn: hình chiếu bằng đặt dưới hình chiếu đứng, hình chiếu cạnh đặt bên phải hình chiếu đứng, đảm bảo tính thống nhất khi đọc bản vẽ."
@@ -583,12 +583,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tuân thủ đúng quy tắc sắp xếp vị trí các hình chiếu trên bản vẽ (hình chiếu bằng dưới hình chiếu đứng, hình chiếu cạnh bên phải hình chiếu đứng) lại quan trọng đối với việc đọc hiểu bản vẽ một cách chính xác?",
     "options": [
-      "Vì việc tuân thủ quy tắc sắp xếp thống nhất giúp người đọc bản vẽ, khi đã quen thuộc với quy tắc chung này, có thể ngay lập tức nhận biết được hình chiếu nào đang thể hiện hướng nhìn nào của vật thể chỉ dựa vào vị trí của hình chiếu đó trên bản vẽ, mà không cần phải đọc thêm bất kì chú thích bổ sung nào để xác định, giúp việc đọc hiểu bản vẽ trở nên nhanh chóng, chính xác, tránh nhầm lẫn giữa các hình chiếu với nhau",
-      "Vì việc tuân thủ quy tắc sắp xếp vị trí các hình chiếu hoàn toàn không có bất kì ảnh hưởng nào đến việc đọc hiểu bản vẽ",
       "Vì mỗi người nên tự do sắp xếp vị trí các hình chiếu theo ý muốn riêng của mình mà không cần tuân theo bất kì quy tắc chung nào",
-      "Vì việc xác định hình chiếu nào đang thể hiện hướng nhìn nào của vật thể hoàn toàn không quan trọng khi đọc bản vẽ kĩ thuật"
+      "Vì việc xác định hình chiếu nào đang thể hiện hướng nhìn nào của vật thể hoàn toàn không quan trọng khi đọc bản vẽ kĩ thuật",
+      "Vì việc tuân thủ quy tắc sắp xếp thống nhất giúp người đọc bản vẽ, khi đã quen thuộc với quy tắc chung này, có thể ngay lập tức nhận biết được hình chiếu nào đang thể hiện hướng nhìn nào của vật thể chỉ dựa vào vị trí của hình chiếu đó trên bản vẽ, mà không cần phải đọc thêm bất kì chú thích bổ sung nào để xác định, giúp việc đọc hiểu bản vẽ trở nên nhanh chóng, chính xác, tránh nhầm lẫn giữa các hình chiếu với nhau",
+      "Vì việc tuân thủ quy tắc sắp xếp vị trí các hình chiếu hoàn toàn không có bất kì ảnh hưởng nào đến việc đọc hiểu bản vẽ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc tuân thủ quy tắc sắp xếp thống nhất giúp người đọc bản vẽ, khi đã quen thuộc với quy tắc chung này, có thể ngay lập tức nhận biết được hình chiếu nào đang thể hiện hướng nhìn nào của vật thể chỉ dựa vào vị trí của hình chiếu đó trên bản vẽ, mà không cần phải đọc thêm bất kì chú thích bổ sung nào để xác định, giúp việc đọc hiểu bản vẽ trở nên nhanh chóng, chính xác, tránh nhầm lẫn giữa các hình chiếu với nhau",
     "hint": "Việc tuân thủ quy tắc sắp xếp thống nhất giúp người đọc bản vẽ ngay lập tức nhận biết được hình chiếu nào đang thể hiện hướng nhìn nào chỉ dựa vào vị trí trên bản vẽ, mà không cần đọc thêm chú thích bổ sung.",
     "explanation": "Việc tuân thủ đúng quy tắc sắp xếp vị trí các hình chiếu quan trọng đối với việc đọc hiểu bản vẽ chính xác vì khi quy tắc sắp xếp vị trí này được tuân thủ một cách thống nhất, phổ biến trong toàn bộ cộng đồng những người sử dụng bản vẽ kĩ thuật, người đọc bản vẽ, một khi đã nắm vững quy tắc chung này, có thể ngay lập tức, một cách trực quan, nhận biết được chính xác hình chiếu nào (đứng, bằng, hay cạnh) đang được thể hiện chỉ đơn thuần dựa vào vị trí tương đối của hình chiếu đó trên tổng thể bản vẽ (ví dụ hình vẽ nằm ở vị trí phía dưới hình chiếu chính giữa chắc chắn là hình chiếu bằng), mà không cần phải mất thêm thời gian đọc, tìm kiếm bất kì lời chú thích, kí hiệu bổ sung nào khác để xác định điều này; nhờ vào tính thống nhất, có thể dự đoán trước này, việc đọc hiểu bản vẽ kĩ thuật trở nên nhanh chóng, chính xác, hiệu quả hơn nhiều, đồng thời giúp tránh được những nhầm lẫn đáng tiếc có thể xảy ra nếu mỗi người tự do sắp xếp vị trí các hình chiếu theo ý muốn riêng, thiếu tính nhất quán chung."
@@ -626,8 +626,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Hình chiếu cạnh của một vật thể được xây dựng bằng cách chiếu vật thể theo hướng",
     "options": [
       "từ trái sang phải (hoặc phải sang trái), lên mặt phẳng chiếu cạnh",
-      "từ trước ra sau, lên mặt phẳng chiếu đứng",
       "từ trên xuống dưới, lên mặt phẳng chiếu bằng",
+      "từ trước ra sau, lên mặt phẳng chiếu đứng",
       "từ dưới lên trên, lên mặt phẳng nằm ngang"
     ],
     "correctIndex": 0,
@@ -646,12 +646,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Hình chiếu bằng của một vật thể thể hiện thông tin về",
     "options": [
+      "màu sắc bề mặt của vật thể",
       "chiều dài và chiều rộng của vật thể khi nhìn từ trên xuống",
       "chỉ duy nhất chiều cao của vật thể mà không có bất kì thông tin nào khác",
-      "màu sắc bề mặt của vật thể",
       "khối lượng của vật thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "chiều dài và chiều rộng của vật thể khi nhìn từ trên xuống",
     "hint": "Hình chiếu bằng thể hiện thông tin về chiều dài và chiều rộng của vật thể khi nhìn từ trên xuống.",
     "explanation": "Hình chiếu bằng của một vật thể thể hiện thông tin về chiều dài và chiều rộng của vật thể khi nhìn từ trên xuống, giúp xác định được hình dạng mặt bằng của vật thể."
@@ -709,12 +709,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nội dung của một bản vẽ chi tiết thường bao gồm",
     "options": [
-      "hình biểu diễn, kích thước, yêu cầu kĩ thuật và khung tên",
-      "chỉ duy nhất hình biểu diễn, không có bất kì thông tin nào khác",
       "chỉ có kích thước mà hoàn toàn không có hình biểu diễn",
-      "chỉ có khung tên mà không có bất kì nội dung kĩ thuật nào khác"
+      "hình biểu diễn, kích thước, yêu cầu kĩ thuật và khung tên",
+      "chỉ có khung tên mà không có bất kì nội dung kĩ thuật nào khác",
+      "chỉ duy nhất hình biểu diễn, không có bất kì thông tin nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hình biểu diễn, kích thước, yêu cầu kĩ thuật và khung tên",
     "hint": "Nội dung bao gồm hình biểu diễn, kích thước, yêu cầu kĩ thuật và khung tên.",
     "explanation": "Nội dung của một bản vẽ chi tiết thường bao gồm hình biểu diễn (các hình chiếu, hình cắt), kích thước đầy đủ của chi tiết, yêu cầu kĩ thuật (như độ nhám, dung sai) và khung tên (ghi thông tin về tên chi tiết, vật liệu, tỉ lệ, người vẽ)."
@@ -730,12 +730,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khung tên trên bản vẽ chi tiết thường ghi thông tin về",
     "options": [
-      "tên chi tiết, vật liệu, tỉ lệ bản vẽ, người vẽ, ngày vẽ",
       "chỉ ghi tên của khách hàng đặt hàng sản phẩm",
       "hoàn toàn không cần ghi bất kì thông tin nào",
+      "tên chi tiết, vật liệu, tỉ lệ bản vẽ, người vẽ, ngày vẽ",
       "chỉ ghi giá thành sản xuất chi tiết đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tên chi tiết, vật liệu, tỉ lệ bản vẽ, người vẽ, ngày vẽ",
     "hint": "Khung tên ghi thông tin về tên chi tiết, vật liệu, tỉ lệ bản vẽ, người vẽ, ngày vẽ.",
     "explanation": "Khung tên trên bản vẽ chi tiết thường ghi các thông tin quan trọng như tên gọi của chi tiết, vật liệu chế tạo, tỉ lệ bản vẽ, tên người vẽ, ngày vẽ, giúp quản lí, tra cứu thông tin liên quan đến bản vẽ."
@@ -751,12 +751,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi đọc bản vẽ chi tiết, bước đầu tiên nên thực hiện là",
     "options": [
+      "chỉ đọc phần yêu cầu kĩ thuật mà không cần quan tâm đến các phần khác",
       "đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ",
       "bỏ qua hoàn toàn khung tên, chỉ tập trung vào hình biểu diễn",
-      "chỉ đọc phần yêu cầu kĩ thuật mà không cần quan tâm đến các phần khác",
       "đọc ngẫu nhiên bất kì phần nào của bản vẽ mà không theo trình tự nhất định"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ",
     "hint": "Bước đầu tiên nên đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ.",
     "explanation": "Khi đọc bản vẽ chi tiết, bước đầu tiên nên đọc khung tên để nắm được thông tin tổng quan về tên chi tiết, vật liệu chế tạo, tỉ lệ bản vẽ, tạo tiền đề thuận lợi cho việc đọc hiểu các phần nội dung tiếp theo."
@@ -794,9 +794,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao việc kiểm tra, đối chiếu sản phẩm thực tế được chế tạo với bản vẽ chi tiết gốc lại là bước quan trọng trong quy trình sản xuất, kiểm soát chất lượng?",
     "options": [
       "Vì việc đối chiếu này giúp phát hiện kịp thời những sai lệch, không tuân thủ đúng yêu cầu đã được quy định trong bản vẽ (như kích thước sai, hình dạng không đúng) trước khi sản phẩm được đưa vào sử dụng, lắp ráp tiếp theo, tránh việc những sản phẩm không đạt tiêu chuẩn chất lượng gây ra hậu quả nghiêm trọng hơn khi đã được sử dụng trong thực tế",
+      "Vì việc kiểm soát chất lượng sản phẩm hoàn toàn không liên quan gì đến việc đối chiếu với bản vẽ kĩ thuật gốc",
       "Vì việc kiểm tra, đối chiếu sản phẩm với bản vẽ chi tiết hoàn toàn không mang lại bất kì lợi ích nào cho quy trình sản xuất",
-      "Vì mọi sản phẩm được chế tạo đều luôn luôn hoàn toàn đúng như bản vẽ gốc mà không cần bất kì bước kiểm tra nào",
-      "Vì việc kiểm soát chất lượng sản phẩm hoàn toàn không liên quan gì đến việc đối chiếu với bản vẽ kĩ thuật gốc"
+      "Vì mọi sản phẩm được chế tạo đều luôn luôn hoàn toàn đúng như bản vẽ gốc mà không cần bất kì bước kiểm tra nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc đối chiếu này giúp phát hiện kịp thời những sai lệch, không tuân thủ đúng yêu cầu đã được quy định trong bản vẽ (như kích thước sai, hình dạng không đúng) trước khi sản phẩm được đưa vào sử dụng, lắp ráp tiếp theo, tránh việc những sản phẩm không đạt tiêu chuẩn chất lượng gây ra hậu quả nghiêm trọng hơn khi đã được sử dụng trong thực tế",
@@ -835,12 +835,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vật liệu chế tạo của một chi tiết máy thường được ghi trong",
     "options": [
+      "hoàn toàn không cần được ghi ở bất kì đâu trên bản vẽ",
       "khung tên của bản vẽ chi tiết",
-      "phần hình biểu diễn của bản vẽ",
       "chỉ được ghi trên hoá đơn mua bán, không ghi trên bản vẽ",
-      "hoàn toàn không cần được ghi ở bất kì đâu trên bản vẽ"
+      "phần hình biểu diễn của bản vẽ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "khung tên của bản vẽ chi tiết",
     "hint": "Vật liệu chế tạo thường được ghi trong khung tên của bản vẽ chi tiết.",
     "explanation": "Vật liệu chế tạo của một chi tiết máy thường được ghi trong khung tên của bản vẽ chi tiết, giúp người chế tạo biết chính xác cần sử dụng loại vật liệu nào."
@@ -856,12 +856,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc chi tiết máy cần đạt độ chính xác cao về kích thước thường liên quan đến khái niệm",
     "options": [
+      "trọng lượng của bao bì đóng gói",
       "dung sai kích thước",
       "màu sắc của chi tiết",
-      "giá thành sản xuất chi tiết",
-      "trọng lượng của bao bì đóng gói"
+      "giá thành sản xuất chi tiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "dung sai kích thước",
     "hint": "Việc này liên quan đến khái niệm dung sai kích thước.",
     "explanation": "Việc chi tiết máy cần đạt độ chính xác cao về kích thước thường liên quan đến khái niệm dung sai kích thước, là phạm vi sai lệch cho phép giữa kích thước thực tế và kích thước danh nghĩa được ghi trên bản vẽ."
@@ -899,9 +899,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Bản vẽ lắp là",
     "options": [
       "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
+      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản, chỉ gồm một chi tiết",
       "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
-      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào",
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản, chỉ gồm một chi tiết"
+      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
@@ -919,12 +919,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nội dung của bản vẽ lắp thường bao gồm",
     "options": [
-      "hình biểu diễn tổng thể, bảng kê các chi tiết, kích thước lắp ráp và khung tên",
+      "chỉ ghi giá thành của toàn bộ sản phẩm lắp ráp",
       "chỉ duy nhất hình biểu diễn, không có bất kì bảng kê chi tiết nào",
       "chỉ có bảng kê chi tiết mà hoàn toàn không có hình biểu diễn",
-      "chỉ ghi giá thành của toàn bộ sản phẩm lắp ráp"
+      "hình biểu diễn tổng thể, bảng kê các chi tiết, kích thước lắp ráp và khung tên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hình biểu diễn tổng thể, bảng kê các chi tiết, kích thước lắp ráp và khung tên",
     "hint": "Nội dung bao gồm hình biểu diễn tổng thể, bảng kê các chi tiết, kích thước lắp ráp và khung tên.",
     "explanation": "Nội dung của bản vẽ lắp thường bao gồm hình biểu diễn tổng thể của sản phẩm sau khi lắp ráp, bảng kê danh sách các chi tiết cấu thành, kích thước lắp ráp quan trọng và khung tên ghi thông tin chung."
@@ -940,12 +940,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bảng kê trên bản vẽ lắp có chức năng",
     "options": [
-      "liệt kê tên gọi, số lượng, vật liệu của từng chi tiết cấu thành sản phẩm lắp ráp",
+      "chỉ ghi kích thước tổng thể của sản phẩm mà không liệt kê chi tiết cụ thể nào",
       "chỉ dùng để ghi tên của người thiết kế bản vẽ",
-      "hoàn toàn không có bất kì chức năng thực tế nào",
-      "chỉ ghi kích thước tổng thể của sản phẩm mà không liệt kê chi tiết cụ thể nào"
+      "liệt kê tên gọi, số lượng, vật liệu của từng chi tiết cấu thành sản phẩm lắp ráp",
+      "hoàn toàn không có bất kì chức năng thực tế nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "liệt kê tên gọi, số lượng, vật liệu của từng chi tiết cấu thành sản phẩm lắp ráp",
     "hint": "Bảng kê liệt kê tên gọi, số lượng, vật liệu của từng chi tiết cấu thành sản phẩm lắp ráp.",
     "explanation": "Bảng kê trên bản vẽ lắp có chức năng liệt kê đầy đủ tên gọi, số lượng, vật liệu của từng chi tiết cấu thành nên sản phẩm lắp ráp hoàn chỉnh, giúp người đọc bản vẽ nắm được cấu tạo tổng thể của sản phẩm."
@@ -961,12 +961,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khác biệt cơ bản giữa bản vẽ chi tiết và bản vẽ lắp là",
     "options": [
-      "bản vẽ chi tiết thể hiện một chi tiết đơn lẻ, còn bản vẽ lắp thể hiện nhiều chi tiết được lắp ráp với nhau",
-      "hai loại bản vẽ này hoàn toàn giống hệt nhau về nội dung, không có bất kì sự khác biệt nào",
       "bản vẽ chi tiết chỉ dùng cho sản phẩm lớn, bản vẽ lắp chỉ dùng cho sản phẩm nhỏ",
+      "hai loại bản vẽ này hoàn toàn giống hệt nhau về nội dung, không có bất kì sự khác biệt nào",
+      "bản vẽ chi tiết thể hiện một chi tiết đơn lẻ, còn bản vẽ lắp thể hiện nhiều chi tiết được lắp ráp với nhau",
       "bản vẽ lắp hoàn toàn không cần bất kì hình biểu diễn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bản vẽ chi tiết thể hiện một chi tiết đơn lẻ, còn bản vẽ lắp thể hiện nhiều chi tiết được lắp ráp với nhau",
     "hint": "Bản vẽ chi tiết thể hiện một chi tiết đơn lẻ, còn bản vẽ lắp thể hiện nhiều chi tiết được lắp ráp với nhau.",
     "explanation": "Khác biệt cơ bản giữa hai loại bản vẽ là bản vẽ chi tiết thể hiện đầy đủ thông tin của một chi tiết máy đơn lẻ, cụ thể, trong khi bản vẽ lắp thể hiện hình dạng, vị trí tương quan của nhiều chi tiết khác nhau được lắp ráp với nhau thành một sản phẩm, bộ phận hoàn chỉnh."
@@ -1003,12 +1003,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi đọc bản vẽ lắp, việc đối chiếu số thứ tự của các chi tiết trên hình biểu diễn với bảng kê lại là bước quan trọng để hiểu đúng cấu tạo của sản phẩm?",
     "options": [
-      "Vì trên hình biểu diễn của bản vẽ lắp, mỗi chi tiết thường chỉ được đánh số thứ tự mà không ghi trực tiếp tên gọi đầy đủ do không gian hạn chế, việc đối chiếu số thứ tự này với bảng kê (nơi ghi đầy đủ tên gọi, số lượng, vật liệu tương ứng với từng số thứ tự) giúp người đọc xác định chính xác từng chi tiết cụ thể là gì, từ đó hiểu đúng, đầy đủ về cấu tạo tổng thể của sản phẩm được thể hiện trên bản vẽ lắp",
-      "Vì việc đối chiếu số thứ tự chi tiết với bảng kê hoàn toàn không mang lại bất kì lợi ích nào cho việc đọc hiểu bản vẽ lắp",
       "Vì mọi chi tiết trên bản vẽ lắp đều luôn luôn được ghi đầy đủ tên gọi trực tiếp trên hình biểu diễn mà không cần đánh số thứ tự",
+      "Vì việc đối chiếu số thứ tự chi tiết với bảng kê hoàn toàn không mang lại bất kì lợi ích nào cho việc đọc hiểu bản vẽ lắp",
+      "Vì trên hình biểu diễn của bản vẽ lắp, mỗi chi tiết thường chỉ được đánh số thứ tự mà không ghi trực tiếp tên gọi đầy đủ do không gian hạn chế, việc đối chiếu số thứ tự này với bảng kê (nơi ghi đầy đủ tên gọi, số lượng, vật liệu tương ứng với từng số thứ tự) giúp người đọc xác định chính xác từng chi tiết cụ thể là gì, từ đó hiểu đúng, đầy đủ về cấu tạo tổng thể của sản phẩm được thể hiện trên bản vẽ lắp",
       "Vì bảng kê trên bản vẽ lắp hoàn toàn không có bất kì mối liên hệ nào với các chi tiết được thể hiện trên hình biểu diễn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì trên hình biểu diễn của bản vẽ lắp, mỗi chi tiết thường chỉ được đánh số thứ tự mà không ghi trực tiếp tên gọi đầy đủ do không gian hạn chế, việc đối chiếu số thứ tự này với bảng kê (nơi ghi đầy đủ tên gọi, số lượng, vật liệu tương ứng với từng số thứ tự) giúp người đọc xác định chính xác từng chi tiết cụ thể là gì, từ đó hiểu đúng, đầy đủ về cấu tạo tổng thể của sản phẩm được thể hiện trên bản vẽ lắp",
     "hint": "Trên hình biểu diễn, mỗi chi tiết thường chỉ được đánh số thứ tự mà không ghi tên gọi đầy đủ, đối chiếu số thứ tự với bảng kê giúp xác định chính xác từng chi tiết cụ thể là gì, hiểu đúng cấu tạo tổng thể của sản phẩm.",
     "explanation": "Việc đối chiếu số thứ tự của các chi tiết trên hình biểu diễn với bảng kê là bước quan trọng để hiểu đúng cấu tạo sản phẩm vì trên hình biểu diễn tổng thể của bản vẽ lắp, do không gian trình bày có hạn cũng như để tránh làm bản vẽ trở nên rối rắm, khó quan sát, mỗi chi tiết cấu thành sản phẩm thường chỉ được đánh dấu bằng một con số thứ tự đơn giản (thay vì ghi đầy đủ tên gọi trực tiếp ngay trên hình vẽ), những con số thứ tự này tương ứng, được liên kết với các dòng thông tin chi tiết đầy đủ hơn được liệt kê trong bảng kê đi kèm (nơi ghi rõ tên gọi cụ thể, số lượng, vật liệu của từng chi tiết tương ứng với mỗi số thứ tự); do đó, để có thể hiểu được chính xác một con số cụ thể trên hình biểu diễn đang đại diện cho chi tiết nào, người đọc bản vẽ cần thực hiện bước đối chiếu, tra cứu qua lại giữa số thứ tự xuất hiện trên hình biểu diễn với thông tin tương ứng trong bảng kê; chỉ khi thực hiện đầy đủ bước đối chiếu quan trọng này, người đọc mới có thể xác định được chính xác, đầy đủ tất cả các chi tiết cấu thành nên sản phẩm, từ đó xây dựng được một sự hiểu biết trọn vẹn, chính xác về cấu tạo tổng thể của sản phẩm được thể hiện trên bản vẽ lắp."
@@ -1045,12 +1045,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Số lượng của mỗi loại chi tiết trong sản phẩm lắp ráp được ghi trong",
     "options": [
-      "bảng kê của bản vẽ lắp",
+      "chỉ ghi trên hoá đơn bán hàng của sản phẩm",
       "chỉ ghi trên hình biểu diễn mà không ghi ở bảng kê",
-      "hoàn toàn không cần được ghi ở bất kì đâu trên bản vẽ lắp",
-      "chỉ ghi trên hoá đơn bán hàng của sản phẩm"
+      "bảng kê của bản vẽ lắp",
+      "hoàn toàn không cần được ghi ở bất kì đâu trên bản vẽ lắp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bảng kê của bản vẽ lắp",
     "hint": "Số lượng của mỗi loại chi tiết được ghi trong bảng kê của bản vẽ lắp.",
     "explanation": "Số lượng của mỗi loại chi tiết trong sản phẩm lắp ráp được ghi trong bảng kê của bản vẽ lắp, giúp người chế tạo biết cần chuẩn bị bao nhiêu chi tiết mỗi loại."
@@ -1067,9 +1067,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi lắp ráp một sản phẩm gồm nhiều chi tiết, việc xác định đúng thứ tự lắp ráp có ý nghĩa",
     "options": [
       "đảm bảo các chi tiết được ghép nối đúng cách, sản phẩm hoạt động chính xác",
-      "hoàn toàn không mang lại bất kì ý nghĩa thực tế nào",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến chức năng sản phẩm",
-      "không ảnh hưởng đến khả năng hoạt động của sản phẩm sau khi lắp ráp"
+      "không ảnh hưởng đến khả năng hoạt động của sản phẩm sau khi lắp ráp",
+      "hoàn toàn không mang lại bất kì ý nghĩa thực tế nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "đảm bảo các chi tiết được ghép nối đúng cách, sản phẩm hoạt động chính xác",
@@ -1087,12 +1087,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc nắm rõ thứ tự lắp ráp hợp lí (thông qua tìm hiểu bản vẽ lắp) lại đặc biệt quan trọng đối với những sản phẩm có cấu tạo phức tạp, gồm nhiều lớp chi tiết lồng ghép vào nhau?",
     "options": [
+      "Vì việc tháo dỡ, làm lại từ đầu khi lắp sai thứ tự hoàn toàn không gây ra bất kì lãng phí thời gian, công sức nào",
       "Vì đối với sản phẩm phức tạp, một số chi tiết bên trong chỉ có thể được lắp đặt trước khi các chi tiết bên ngoài được ghép vào, nếu lắp ráp sai thứ tự, có thể dẫn đến tình huống không thể tiếp tục lắp ráp các chi tiết còn lại (do bị chi tiết đã lắp trước đó cản trở không gian), buộc phải tháo dỡ, làm lại từ đầu, gây lãng phí thời gian, công sức đáng kể",
       "Vì thứ tự lắp ráp hoàn toàn không có bất kì ảnh hưởng nào đến khả năng hoàn thành việc lắp ráp sản phẩm phức tạp",
-      "Vì mọi sản phẩm, dù đơn giản hay phức tạp, đều có thể được lắp ráp theo bất kì thứ tự tuỳ ý mà không gặp bất kì vấn đề nào",
-      "Vì việc tháo dỡ, làm lại từ đầu khi lắp sai thứ tự hoàn toàn không gây ra bất kì lãng phí thời gian, công sức nào"
+      "Vì mọi sản phẩm, dù đơn giản hay phức tạp, đều có thể được lắp ráp theo bất kì thứ tự tuỳ ý mà không gặp bất kì vấn đề nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì đối với sản phẩm phức tạp, một số chi tiết bên trong chỉ có thể được lắp đặt trước khi các chi tiết bên ngoài được ghép vào, nếu lắp ráp sai thứ tự, có thể dẫn đến tình huống không thể tiếp tục lắp ráp các chi tiết còn lại (do bị chi tiết đã lắp trước đó cản trở không gian), buộc phải tháo dỡ, làm lại từ đầu, gây lãng phí thời gian, công sức đáng kể",
     "hint": "Đối với sản phẩm phức tạp, một số chi tiết bên trong chỉ có thể lắp trước khi các chi tiết bên ngoài được ghép vào, nếu lắp sai thứ tự có thể dẫn đến không thể tiếp tục lắp các chi tiết còn lại, buộc tháo dỡ, làm lại từ đầu.",
     "explanation": "Việc nắm rõ thứ tự lắp ráp hợp lí đặc biệt quan trọng đối với sản phẩm phức tạp vì trong những sản phẩm có nhiều lớp chi tiết lồng ghép vào nhau, thường tồn tại một sự phụ thuộc chặt chẽ về mặt không gian, trình tự giữa các chi tiết: một số chi tiết nằm ở vị trí bên trong, sâu hơn chỉ có thể được lắp đặt vào đúng vị trí của nó trước khi các chi tiết khác nằm ở lớp bên ngoài được ghép vào, bởi vì một khi các chi tiết bên ngoài đã được lắp vào, không gian, đường tiếp cận cần thiết để lắp đặt chính xác chi tiết bên trong đó có thể đã bị che khuất, cản trở hoàn toàn; nếu người thực hiện việc lắp ráp không nắm rõ, tuân theo đúng trình tự hợp lí này (thường được thể hiện, gợi ý thông qua thứ tự đánh số, cách trình bày trên bản vẽ lắp), có nguy cơ rơi vào tình huống lắp sai thứ tự, dẫn đến việc không thể tiếp tục hoàn thành các bước lắp ráp còn lại do bị chi tiết đã lắp trước đó cản trở không gian cần thiết, buộc phải tháo dỡ toàn bộ hoặc một phần đáng kể những gì đã lắp, sau đó thực hiện lại từ đầu theo đúng trình tự hợp lí, gây lãng phí đáng kể về thời gian, công sức đã bỏ ra."
@@ -1108,12 +1108,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bản vẽ nhà là",
     "options": [
-      "bản vẽ thể hiện hình dạng, kích thước, cấu tạo của một ngôi nhà hoặc công trình xây dựng",
-      "bản vẽ chỉ dùng để thể hiện các chi tiết máy cơ khí",
+      "bản vẽ chỉ dùng cho các công trình có quy mô cực kì nhỏ",
       "bản vẽ hoàn toàn không có bất kì thông tin về kích thước công trình",
-      "bản vẽ chỉ dùng cho các công trình có quy mô cực kì nhỏ"
+      "bản vẽ thể hiện hình dạng, kích thước, cấu tạo của một ngôi nhà hoặc công trình xây dựng",
+      "bản vẽ chỉ dùng để thể hiện các chi tiết máy cơ khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bản vẽ thể hiện hình dạng, kích thước, cấu tạo của một ngôi nhà hoặc công trình xây dựng",
     "hint": "Bản vẽ nhà thể hiện hình dạng, kích thước, cấu tạo của một ngôi nhà hoặc công trình xây dựng.",
     "explanation": "Bản vẽ nhà là bản vẽ thể hiện hình dạng, kích thước, cấu tạo của một ngôi nhà hoặc công trình xây dựng, dùng làm căn cứ để thi công, xây dựng công trình đó trong thực tế."
@@ -1129,12 +1129,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mặt bằng trong bản vẽ nhà thể hiện",
     "options": [
-      "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian",
-      "chỉ hình dáng bên ngoài của ngôi nhà nhìn từ xa",
+      "chỉ hình ảnh phối cảnh ba chiều của toàn bộ công trình",
       "chỉ thông tin về vật liệu xây dựng mà không có bất kì hình vẽ nào",
-      "chỉ hình ảnh phối cảnh ba chiều của toàn bộ công trình"
+      "chỉ hình dáng bên ngoài của ngôi nhà nhìn từ xa",
+      "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian",
     "hint": "Mặt bằng thể hiện hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian.",
     "explanation": "Mặt bằng trong bản vẽ nhà thể hiện hình cắt ngang của ngôi nhà theo một mặt phẳng nằm ngang ở một độ cao nhất định, giúp thể hiện rõ cách bố trí, phân chia các phòng, không gian bên trong ngôi nhà."
@@ -1150,12 +1150,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mặt đứng trong bản vẽ nhà thể hiện",
     "options": [
-      "hình dáng bên ngoài của ngôi nhà khi nhìn từ phía trước hoặc các hướng khác",
       "chỉ thông tin về cách bố trí nội thất bên trong ngôi nhà",
+      "hình dáng bên ngoài của ngôi nhà khi nhìn từ phía trước hoặc các hướng khác",
       "chỉ hình cắt của móng nhà dưới lòng đất",
       "hoàn toàn không có bất kì hình vẽ cụ thể nào về ngôi nhà"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hình dáng bên ngoài của ngôi nhà khi nhìn từ phía trước hoặc các hướng khác",
     "hint": "Mặt đứng thể hiện hình dáng bên ngoài của ngôi nhà khi nhìn từ phía trước hoặc các hướng khác.",
     "explanation": "Mặt đứng trong bản vẽ nhà thể hiện hình dáng bên ngoài của ngôi nhà khi nhìn từ phía trước hoặc từ các hướng khác (bên hông, phía sau), giúp hình dung được vẻ ngoài kiến trúc của công trình."
@@ -1171,12 +1171,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mặt cắt trong bản vẽ nhà thể hiện",
     "options": [
-      "cấu tạo bên trong của ngôi nhà khi cắt theo một mặt phẳng thẳng đứng",
-      "chỉ hình dáng bên ngoài của ngôi nhà mà không thể hiện cấu tạo bên trong",
       "chỉ thông tin về diện tích đất xây dựng",
-      "hoàn toàn không liên quan đến cấu trúc của ngôi nhà"
+      "hoàn toàn không liên quan đến cấu trúc của ngôi nhà",
+      "cấu tạo bên trong của ngôi nhà khi cắt theo một mặt phẳng thẳng đứng",
+      "chỉ hình dáng bên ngoài của ngôi nhà mà không thể hiện cấu tạo bên trong"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "cấu tạo bên trong của ngôi nhà khi cắt theo một mặt phẳng thẳng đứng",
     "hint": "Mặt cắt thể hiện cấu tạo bên trong của ngôi nhà khi cắt theo một mặt phẳng thẳng đứng.",
     "explanation": "Mặt cắt trong bản vẽ nhà thể hiện cấu tạo bên trong của ngôi nhà khi tưởng tượng cắt ngôi nhà theo một mặt phẳng thẳng đứng, giúp thể hiện rõ chiều cao các tầng, cấu tạo mái, móng của công trình."
@@ -1234,12 +1234,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc học đọc bản vẽ nhà đơn giản ở bậc trung học cơ sở, dù học sinh chưa trực tiếp tham gia vào ngành xây dựng, lại có giá trị thực tiễn trong đời sống hằng ngày của mỗi công dân.",
     "options": [
-      "Kiến thức cơ bản về cách đọc bản vẽ nhà giúp mỗi công dân, khi có nhu cầu xây dựng, sửa chữa, hoặc thậm chí chỉ đơn giản là thuê, mua nhà ở, có khả năng hiểu được cơ bản về không gian, cấu trúc của một công trình thông qua bản vẽ, từ đó có thể tham gia một cách chủ động, có hiểu biết hơn vào quá trình trao đổi, giám sát với các bên chuyên môn (kiến trúc sư, nhà thầu), thay vì hoàn toàn thụ động, không có khả năng tự mình đánh giá, hiểu được thông tin cơ bản liên quan đến một trong những tài sản, nhu cầu quan trọng nhất của đời sống là nhà ở",
       "Việc học đọc bản vẽ nhà hoàn toàn chỉ có giá trị đối với những ai sau này trực tiếp làm việc trong ngành xây dựng, kiến trúc, không có bất kì giá trị thực tiễn nào đối với công dân bình thường khác",
-      "Mọi công dân đều hoàn toàn không bao giờ có nhu cầu liên quan đến việc xây dựng, sửa chữa, hoặc thuê, mua nhà ở trong suốt cuộc đời của mình",
-      "Việc hiểu biết cơ bản về bản vẽ nhà hoàn toàn không giúp ích gì cho việc tham gia trao đổi, giám sát với các bên chuyên môn trong lĩnh vực xây dựng"
+      "Việc hiểu biết cơ bản về bản vẽ nhà hoàn toàn không giúp ích gì cho việc tham gia trao đổi, giám sát với các bên chuyên môn trong lĩnh vực xây dựng",
+      "Kiến thức cơ bản về cách đọc bản vẽ nhà giúp mỗi công dân, khi có nhu cầu xây dựng, sửa chữa, hoặc thậm chí chỉ đơn giản là thuê, mua nhà ở, có khả năng hiểu được cơ bản về không gian, cấu trúc của một công trình thông qua bản vẽ, từ đó có thể tham gia một cách chủ động, có hiểu biết hơn vào quá trình trao đổi, giám sát với các bên chuyên môn (kiến trúc sư, nhà thầu), thay vì hoàn toàn thụ động, không có khả năng tự mình đánh giá, hiểu được thông tin cơ bản liên quan đến một trong những tài sản, nhu cầu quan trọng nhất của đời sống là nhà ở",
+      "Mọi công dân đều hoàn toàn không bao giờ có nhu cầu liên quan đến việc xây dựng, sửa chữa, hoặc thuê, mua nhà ở trong suốt cuộc đời của mình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Kiến thức cơ bản về cách đọc bản vẽ nhà giúp mỗi công dân, khi có nhu cầu xây dựng, sửa chữa, hoặc thậm chí chỉ đơn giản là thuê, mua nhà ở, có khả năng hiểu được cơ bản về không gian, cấu trúc của một công trình thông qua bản vẽ, từ đó có thể tham gia một cách chủ động, có hiểu biết hơn vào quá trình trao đổi, giám sát với các bên chuyên môn (kiến trúc sư, nhà thầu), thay vì hoàn toàn thụ động, không có khả năng tự mình đánh giá, hiểu được thông tin cơ bản liên quan đến một trong những tài sản, nhu cầu quan trọng nhất của đời sống là nhà ở",
     "hint": "Kiến thức cơ bản về đọc bản vẽ nhà giúp mỗi công dân, khi có nhu cầu xây dựng, sửa chữa, thuê, mua nhà ở, có khả năng hiểu được cơ bản về không gian, cấu trúc công trình, tham gia chủ động hơn vào trao đổi, giám sát với các bên chuyên môn.",
     "explanation": "Việc học đọc bản vẽ nhà đơn giản ở bậc trung học cơ sở có giá trị thực tiễn trong đời sống hằng ngày của mỗi công dân vì nhu cầu về nhà ở, dù dưới hình thức xây dựng mới, sửa chữa, cải tạo, hay đơn giản chỉ là thuê, mua một chỗ ở phù hợp, là một trong những nhu cầu cơ bản, quan trọng nhất mà hầu như mọi công dân đều sẽ gặp phải vào một thời điểm nào đó trong cuộc đời của mình, bất kể họ có làm việc trực tiếp trong ngành xây dựng, kiến trúc hay không; khi một công dân có được kiến thức cơ bản về cách đọc hiểu bản vẽ nhà (như phân biệt được mặt bằng, mặt đứng, mặt cắt thể hiện những thông tin gì), họ có được một công cụ hữu ích để có thể tự mình hiểu, hình dung được cơ bản về không gian, cấu trúc, cách bố trí của một công trình nhà ở thông qua bản vẽ được cung cấp, thay vì hoàn toàn phải phụ thuộc, tin tưởng một cách thụ động vào lời giải thích của các bên chuyên môn khác mà không có bất kì khả năng tự mình đánh giá, kiểm tra nào; nhờ có kiến thức nền tảng này, khi công dân đó có nhu cầu thực tế liên quan đến nhà ở trong tương lai (như xây nhà mới, sửa chữa nhà cũ, hay xem xét mua, thuê một căn nhà cụ thể), họ có thể tham gia vào quá trình trao đổi thông tin, thậm chí giám sát cơ bản với các bên chuyên môn liên quan (kiến trúc sư thiết kế, nhà thầu thi công) một cách chủ động, có hiểu biết hơn, giúp bảo vệ tốt hơn quyền lợi, mong muốn thực tế của chính bản thân mình trong một quyết định quan trọng, có giá trị lớn của đời sống như vấn đề nhà ở, thay vì hoàn toàn phó mặc, thụ động trước những thông tin kĩ thuật mà bản thân không có khả năng tự mình hiểu, đánh giá."
@@ -1255,12 +1255,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Kí hiệu quy ước dùng để thể hiện cửa đi, cửa sổ trên bản vẽ mặt bằng nhà có tác dụng",
     "options": [
-      "giúp thể hiện gọn gàng, thống nhất vị trí các cửa mà không cần vẽ chi tiết đầy đủ",
       "hoàn toàn không có bất kì tác dụng thực tế nào trên bản vẽ",
-      "chỉ mang tính chất trang trí, không có ý nghĩa kĩ thuật",
-      "khiến bản vẽ trở nên khó đọc hiểu hơn nhiều"
+      "giúp thể hiện gọn gàng, thống nhất vị trí các cửa mà không cần vẽ chi tiết đầy đủ",
+      "khiến bản vẽ trở nên khó đọc hiểu hơn nhiều",
+      "chỉ mang tính chất trang trí, không có ý nghĩa kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giúp thể hiện gọn gàng, thống nhất vị trí các cửa mà không cần vẽ chi tiết đầy đủ",
     "hint": "Kí hiệu quy ước giúp thể hiện gọn gàng, thống nhất vị trí các cửa mà không cần vẽ chi tiết đầy đủ.",
     "explanation": "Kí hiệu quy ước dùng để thể hiện cửa đi, cửa sổ trên bản vẽ mặt bằng nhà có tác dụng giúp thể hiện gọn gàng, thống nhất vị trí các cửa mà không cần vẽ chi tiết đầy đủ, phức tạp của từng loại cửa cụ thể."
@@ -1276,12 +1276,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bản vẽ nhà thường được lập bởi",
     "options": [
-      "kiến trúc sư hoặc kĩ sư xây dựng có chuyên môn",
       "bất kì ai không cần có chuyên môn về xây dựng",
-      "chỉ do chủ nhà tự vẽ mà không cần bất kì kiến thức chuyên môn nào",
-      "chỉ do công nhân xây dựng trực tiếp thi công lập ra"
+      "kiến trúc sư hoặc kĩ sư xây dựng có chuyên môn",
+      "chỉ do công nhân xây dựng trực tiếp thi công lập ra",
+      "chỉ do chủ nhà tự vẽ mà không cần bất kì kiến thức chuyên môn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "kiến trúc sư hoặc kĩ sư xây dựng có chuyên môn",
     "hint": "Bản vẽ nhà thường được lập bởi kiến trúc sư hoặc kĩ sư xây dựng có chuyên môn.",
     "explanation": "Bản vẽ nhà thường được lập bởi kiến trúc sư hoặc kĩ sư xây dựng có chuyên môn, đảm bảo bản vẽ đáp ứng đúng yêu cầu kĩ thuật, an toàn và thẩm mĩ của công trình."
@@ -1318,12 +1318,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vẽ kĩ thuật với sự hỗ trợ của máy tính (CAD) là",
     "options": [
-      "việc sử dụng phần mềm máy tính chuyên dụng để tạo lập, chỉnh sửa bản vẽ kĩ thuật",
       "việc hoàn toàn không sử dụng bất kì công cụ máy tính nào trong quá trình vẽ",
+      "việc sử dụng phần mềm máy tính chuyên dụng để tạo lập, chỉnh sửa bản vẽ kĩ thuật",
       "chỉ áp dụng được cho việc vẽ tranh nghệ thuật, không liên quan đến kĩ thuật",
       "một phương pháp đã hoàn toàn lỗi thời, không còn được sử dụng trong thực tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "việc sử dụng phần mềm máy tính chuyên dụng để tạo lập, chỉnh sửa bản vẽ kĩ thuật",
     "hint": "Vẽ kĩ thuật với sự hỗ trợ của máy tính là việc sử dụng phần mềm máy tính chuyên dụng để tạo lập, chỉnh sửa bản vẽ kĩ thuật.",
     "explanation": "Vẽ kĩ thuật với sự hỗ trợ của máy tính (CAD - Computer Aided Design) là việc sử dụng phần mềm máy tính chuyên dụng để tạo lập, chỉnh sửa bản vẽ kĩ thuật, ngày càng được sử dụng phổ biến, thay thế dần phương pháp vẽ tay truyền thống."
@@ -1339,12 +1339,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Một lợi ích của việc sử dụng phần mềm CAD so với vẽ tay truyền thống là",
     "options": [
-      "giúp việc chỉnh sửa bản vẽ nhanh chóng, chính xác hơn nhiều khi cần thay đổi",
-      "khiến việc chỉnh sửa bản vẽ trở nên khó khăn, mất nhiều thời gian hơn",
+      "chỉ có thể sử dụng để vẽ những hình đơn giản nhất, không thể vẽ hình phức tạp",
       "hoàn toàn không mang lại bất kì lợi ích nào so với vẽ tay truyền thống",
-      "chỉ có thể sử dụng để vẽ những hình đơn giản nhất, không thể vẽ hình phức tạp"
+      "giúp việc chỉnh sửa bản vẽ nhanh chóng, chính xác hơn nhiều khi cần thay đổi",
+      "khiến việc chỉnh sửa bản vẽ trở nên khó khăn, mất nhiều thời gian hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp việc chỉnh sửa bản vẽ nhanh chóng, chính xác hơn nhiều khi cần thay đổi",
     "hint": "Lợi ích là giúp việc chỉnh sửa bản vẽ nhanh chóng, chính xác hơn nhiều khi cần thay đổi.",
     "explanation": "Một lợi ích quan trọng của việc sử dụng phần mềm CAD là giúp việc chỉnh sửa bản vẽ trở nên nhanh chóng, chính xác hơn nhiều khi cần thay đổi, thay vì phải vẽ lại từ đầu như khi sử dụng phương pháp vẽ tay truyền thống."
@@ -1360,12 +1360,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Phần mềm CAD cho phép người dùng",
     "options": [
-      "lưu trữ, sao chép, chia sẻ bản vẽ dễ dàng dưới dạng tệp tin số",
       "chỉ có thể lưu trữ bản vẽ trên giấy, không thể lưu dưới dạng số",
       "hoàn toàn không thể sao chép hay chia sẻ bản vẽ cho người khác",
+      "lưu trữ, sao chép, chia sẻ bản vẽ dễ dàng dưới dạng tệp tin số",
       "chỉ dùng được trên một loại máy tính duy nhất, không thể sử dụng ở nơi khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lưu trữ, sao chép, chia sẻ bản vẽ dễ dàng dưới dạng tệp tin số",
     "hint": "Phần mềm CAD cho phép lưu trữ, sao chép, chia sẻ bản vẽ dễ dàng dưới dạng tệp tin số.",
     "explanation": "Phần mềm CAD cho phép người dùng lưu trữ, sao chép, chia sẻ bản vẽ một cách dễ dàng dưới dạng tệp tin số, thuận tiện cho việc trao đổi, hợp tác giữa nhiều người ở các địa điểm khác nhau."
@@ -1381,12 +1381,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc học sử dụng cơ bản phần mềm CAD ngay từ bậc trung học cơ sở có ý nghĩa",
     "options": [
+      "chỉ có ý nghĩa đối với học sinh có định hướng học ngành kĩ thuật, không liên quan đến học sinh khác",
       "giúp học sinh làm quen sớm với công cụ kĩ thuật hiện đại, chuẩn bị nền tảng cho việc học tập, làm việc sau này",
       "hoàn toàn không mang lại bất kì lợi ích nào cho học sinh",
-      "chỉ có ý nghĩa đối với học sinh có định hướng học ngành kĩ thuật, không liên quan đến học sinh khác",
       "khiến học sinh quên đi hoàn toàn kĩ năng vẽ tay truyền thống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giúp học sinh làm quen sớm với công cụ kĩ thuật hiện đại, chuẩn bị nền tảng cho việc học tập, làm việc sau này",
     "hint": "Việc này giúp học sinh làm quen sớm với công cụ kĩ thuật hiện đại, chuẩn bị nền tảng cho việc học tập, làm việc sau này.",
     "explanation": "Việc học sử dụng cơ bản phần mềm CAD từ bậc trung học cơ sở có ý nghĩa giúp học sinh làm quen sớm với công cụ kĩ thuật hiện đại, chuẩn bị một nền tảng kiến thức, kĩ năng hữu ích cho việc học tập, làm việc trong tương lai."
@@ -1424,9 +1424,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao khả năng lưu trữ, chia sẻ bản vẽ dưới dạng tệp tin số của phần mềm CAD lại đặc biệt có giá trị khi một dự án có nhiều người tham gia cùng làm việc, có thể ở những địa điểm khác nhau?",
     "options": [
       "Vì việc lưu trữ, chia sẻ bản vẽ dưới dạng tệp tin số cho phép nhiều người ở các địa điểm khác nhau có thể dễ dàng truy cập, xem, thậm chí cùng chỉnh sửa bản vẽ đó thông qua các phương tiện trao đổi thông tin điện tử (như email, các nền tảng chia sẻ tệp tin trực tuyến), thay vì phải phụ thuộc vào việc trao đổi bản vẽ giấy vật lí, vốn tốn thời gian vận chuyển, khó chia sẻ đồng thời cho nhiều người ở các địa điểm xa nhau cùng lúc",
-      "Vì khả năng lưu trữ, chia sẻ bản vẽ dưới dạng tệp tin số hoàn toàn không mang lại bất kì lợi ích nào khi có nhiều người tham gia dự án",
       "Vì việc trao đổi bản vẽ giấy vật lí truyền thống luôn luôn thuận tiện, nhanh chóng hơn nhiều so với việc chia sẻ tệp tin số",
-      "Vì các dự án có nhiều người tham gia ở các địa điểm khác nhau hoàn toàn không cần đến bất kì hình thức chia sẻ bản vẽ nào"
+      "Vì các dự án có nhiều người tham gia ở các địa điểm khác nhau hoàn toàn không cần đến bất kì hình thức chia sẻ bản vẽ nào",
+      "Vì khả năng lưu trữ, chia sẻ bản vẽ dưới dạng tệp tin số hoàn toàn không mang lại bất kì lợi ích nào khi có nhiều người tham gia dự án"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc lưu trữ, chia sẻ bản vẽ dưới dạng tệp tin số cho phép nhiều người ở các địa điểm khác nhau có thể dễ dàng truy cập, xem, thậm chí cùng chỉnh sửa bản vẽ đó thông qua các phương tiện trao đổi thông tin điện tử (như email, các nền tảng chia sẻ tệp tin trực tuyến), thay vì phải phụ thuộc vào việc trao đổi bản vẽ giấy vật lí, vốn tốn thời gian vận chuyển, khó chia sẻ đồng thời cho nhiều người ở các địa điểm xa nhau cùng lúc",
@@ -1467,8 +1467,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "xem trước mô hình ba chiều của sản phẩm trước khi tiến hành chế tạo thực tế",
       "hoàn toàn không thể xem được bất kì hình dạng nào của sản phẩm trước khi chế tạo",
-      "chỉ có thể vẽ được các hình hai chiều đơn giản, không thể tạo mô hình ba chiều",
-      "chỉ sử dụng được để in ấn tài liệu văn bản thông thường"
+      "chỉ sử dụng được để in ấn tài liệu văn bản thông thường",
+      "chỉ có thể vẽ được các hình hai chiều đơn giản, không thể tạo mô hình ba chiều"
     ],
     "correctIndex": 0,
     "correctAnswer": "xem trước mô hình ba chiều của sản phẩm trước khi tiến hành chế tạo thực tế",
@@ -1486,12 +1486,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khả năng mô phỏng, xem trước mô hình ba chiều của sản phẩm trên phần mềm CAD trước khi chế tạo thực tế lại giúp tiết kiệm đáng kể chi phí trong quá trình phát triển sản phẩm?",
     "options": [
-      "Vì việc mô phỏng, xem trước trên máy tính cho phép phát hiện sớm những lỗi thiết kế, vấn đề không phù hợp (như các chi tiết không khớp nhau) ngay trong giai đoạn thiết kế trên máy tính, với chi phí sửa chữa gần như không đáng kể, thay vì phải phát hiện những lỗi này sau khi đã tốn kém nguyên vật liệu, thời gian để chế tạo ra sản phẩm mẫu thực tế, khi đó chi phí sửa chữa, làm lại sẽ cao hơn rất nhiều",
-      "Vì việc mô phỏng trên phần mềm CAD hoàn toàn không giúp tiết kiệm bất kì chi phí nào trong quá trình phát triển sản phẩm",
+      "Vì lỗi thiết kế chỉ có thể được phát hiện sau khi đã chế tạo ra sản phẩm mẫu thực tế, không thể phát hiện được trên phần mềm mô phỏng",
       "Vì việc chế tạo trực tiếp sản phẩm mẫu thực tế ngay từ đầu, không cần mô phỏng trước, luôn luôn tiết kiệm chi phí hơn nhiều",
-      "Vì lỗi thiết kế chỉ có thể được phát hiện sau khi đã chế tạo ra sản phẩm mẫu thực tế, không thể phát hiện được trên phần mềm mô phỏng"
+      "Vì việc mô phỏng trên phần mềm CAD hoàn toàn không giúp tiết kiệm bất kì chi phí nào trong quá trình phát triển sản phẩm",
+      "Vì việc mô phỏng, xem trước trên máy tính cho phép phát hiện sớm những lỗi thiết kế, vấn đề không phù hợp (như các chi tiết không khớp nhau) ngay trong giai đoạn thiết kế trên máy tính, với chi phí sửa chữa gần như không đáng kể, thay vì phải phát hiện những lỗi này sau khi đã tốn kém nguyên vật liệu, thời gian để chế tạo ra sản phẩm mẫu thực tế, khi đó chi phí sửa chữa, làm lại sẽ cao hơn rất nhiều"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc mô phỏng, xem trước trên máy tính cho phép phát hiện sớm những lỗi thiết kế, vấn đề không phù hợp (như các chi tiết không khớp nhau) ngay trong giai đoạn thiết kế trên máy tính, với chi phí sửa chữa gần như không đáng kể, thay vì phải phát hiện những lỗi này sau khi đã tốn kém nguyên vật liệu, thời gian để chế tạo ra sản phẩm mẫu thực tế, khi đó chi phí sửa chữa, làm lại sẽ cao hơn rất nhiều",
     "hint": "Việc mô phỏng, xem trước trên máy tính cho phép phát hiện sớm lỗi thiết kế ngay trong giai đoạn thiết kế với chi phí sửa chữa gần như không đáng kể, thay vì phát hiện sau khi đã tốn kém nguyên vật liệu để chế tạo sản phẩm mẫu thực tế.",
     "explanation": "Khả năng mô phỏng, xem trước mô hình ba chiều trên phần mềm CAD giúp tiết kiệm đáng kể chi phí vì việc phát hiện, sửa chữa một lỗi thiết kế càng sớm trong quy trình phát triển sản phẩm thì chi phí để khắc phục lỗi đó càng thấp; khi sử dụng phần mềm CAD để mô phỏng, xem trước mô hình ba chiều của sản phẩm ngay trên máy tính, người thiết kế có cơ hội phát hiện sớm những vấn đề, lỗi thiết kế tiềm ẩn (như các chi tiết được thiết kế không khớp nhau khi lắp ráp, hình dạng không phù hợp với mục đích sử dụng) ngay trong giai đoạn thiết kế trên máy tính, khi việc sửa chữa chỉ đơn giản là điều chỉnh lại mô hình số, gần như không tốn kém bất kì chi phí về nguyên vật liệu thực tế nào; ngược lại, nếu không có bước mô phỏng, kiểm tra trước này, những lỗi thiết kế tương tự có thể chỉ được phát hiện sau khi đã tiến hành chế tạo một sản phẩm mẫu thực tế, khi đó, quá trình chế tạo mẫu đã tiêu tốn đáng kể nguyên vật liệu, thời gian, công sức, và việc phải sửa chữa, làm lại sau khi đã phát hiện lỗi ở giai đoạn này sẽ tốn kém chi phí cao hơn rất nhiều so với việc sửa lỗi ngay trên mô hình số ở giai đoạn thiết kế ban đầu."
@@ -1507,12 +1507,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Một số phần mềm CAD phổ biến được sử dụng trong lĩnh vực cơ khí bao gồm",
     "options": [
+      "hoàn toàn không có bất kì phần mềm CAD nào được sử dụng phổ biến",
       "AutoCAD, SolidWorks",
       "chỉ duy nhất phần mềm soạn thảo văn bản thông thường",
-      "chỉ các phần mềm chỉnh sửa ảnh, không liên quan đến kĩ thuật",
-      "hoàn toàn không có bất kì phần mềm CAD nào được sử dụng phổ biến"
+      "chỉ các phần mềm chỉnh sửa ảnh, không liên quan đến kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "AutoCAD, SolidWorks",
     "hint": "Một số phần mềm CAD phổ biến bao gồm AutoCAD, SolidWorks.",
     "explanation": "Một số phần mềm CAD phổ biến được sử dụng trong lĩnh vực cơ khí bao gồm AutoCAD, SolidWorks, đây là những công cụ hỗ trợ thiết kế kĩ thuật hiện đại, được nhiều kĩ sư sử dụng."
@@ -1528,12 +1528,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ngành cơ khí là ngành",
     "options": [
-      "liên quan đến việc thiết kế, chế tạo, sửa chữa các loại máy móc, thiết bị",
+      "hoàn toàn không liên quan đến bất kì hoạt động sản xuất nào",
       "chỉ liên quan đến việc trồng trọt, chăn nuôi trong nông nghiệp",
-      "chỉ liên quan đến việc giảng dạy các môn học xã hội",
-      "hoàn toàn không liên quan đến bất kì hoạt động sản xuất nào"
+      "liên quan đến việc thiết kế, chế tạo, sửa chữa các loại máy móc, thiết bị",
+      "chỉ liên quan đến việc giảng dạy các môn học xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "liên quan đến việc thiết kế, chế tạo, sửa chữa các loại máy móc, thiết bị",
     "hint": "Ngành cơ khí liên quan đến việc thiết kế, chế tạo, sửa chữa các loại máy móc, thiết bị.",
     "explanation": "Ngành cơ khí là ngành liên quan đến việc thiết kế, chế tạo, sửa chữa các loại máy móc, thiết bị, đóng vai trò quan trọng trong nhiều lĩnh vực sản xuất công nghiệp."
@@ -1549,12 +1549,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Một số ngành nghề phổ biến trong lĩnh vực cơ khí bao gồm",
     "options": [
-      "kĩ sư cơ khí, thợ tiện, thợ hàn, thợ sửa chữa máy móc",
-      "chỉ duy nhất nghề bác sĩ, không có bất kì ngành nghề nào khác",
+      "hoàn toàn không có bất kì ngành nghề cụ thể nào trong lĩnh vực cơ khí",
       "chỉ duy nhất nghề giáo viên, không liên quan đến cơ khí",
-      "hoàn toàn không có bất kì ngành nghề cụ thể nào trong lĩnh vực cơ khí"
+      "kĩ sư cơ khí, thợ tiện, thợ hàn, thợ sửa chữa máy móc",
+      "chỉ duy nhất nghề bác sĩ, không có bất kì ngành nghề nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kĩ sư cơ khí, thợ tiện, thợ hàn, thợ sửa chữa máy móc",
     "hint": "Một số ngành nghề phổ biến bao gồm kĩ sư cơ khí, thợ tiện, thợ hàn, thợ sửa chữa máy móc.",
     "explanation": "Một số ngành nghề phổ biến trong lĩnh vực cơ khí bao gồm kĩ sư cơ khí (thiết kế, giám sát), thợ tiện, thợ hàn, thợ sửa chữa máy móc, mỗi nghề đảm nhận những công việc cụ thể khác nhau trong quy trình sản xuất."
@@ -1570,12 +1570,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Một yêu cầu quan trọng đối với người làm nghề trong lĩnh vực cơ khí là",
     "options": [
-      "khả năng đọc hiểu bản vẽ kĩ thuật, cẩn thận, tỉ mỉ trong công việc",
-      "hoàn toàn không cần bất kì kĩ năng chuyên môn nào",
       "chỉ cần sức khoẻ tốt mà không cần bất kì kiến thức kĩ thuật nào",
-      "chỉ cần có ngoại hình đẹp, không liên quan đến kĩ năng chuyên môn"
+      "chỉ cần có ngoại hình đẹp, không liên quan đến kĩ năng chuyên môn",
+      "hoàn toàn không cần bất kì kĩ năng chuyên môn nào",
+      "khả năng đọc hiểu bản vẽ kĩ thuật, cẩn thận, tỉ mỉ trong công việc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "khả năng đọc hiểu bản vẽ kĩ thuật, cẩn thận, tỉ mỉ trong công việc",
     "hint": "Một yêu cầu quan trọng là khả năng đọc hiểu bản vẽ kĩ thuật, cẩn thận, tỉ mỉ trong công việc.",
     "explanation": "Một yêu cầu quan trọng đối với người làm nghề trong lĩnh vực cơ khí là khả năng đọc hiểu bản vẽ kĩ thuật, sự cẩn thận, tỉ mỉ trong công việc, cũng như kiến thức chuyên môn về vật liệu, quy trình gia công."
@@ -1592,9 +1592,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Việc tìm hiểu về các ngành nghề trong lĩnh vực cơ khí từ khi còn học sinh có ý nghĩa",
     "options": [
       "giúp học sinh có thêm thông tin để định hướng nghề nghiệp phù hợp trong tương lai",
+      "khiến học sinh cảm thấy áp lực không cần thiết về việc lựa chọn nghề nghiệp",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc định hướng nghề nghiệp",
-      "chỉ có ý nghĩa đối với những học sinh đã chắc chắn theo ngành cơ khí",
-      "khiến học sinh cảm thấy áp lực không cần thiết về việc lựa chọn nghề nghiệp"
+      "chỉ có ý nghĩa đối với những học sinh đã chắc chắn theo ngành cơ khí"
     ],
     "correctIndex": 0,
     "correctAnswer": "giúp học sinh có thêm thông tin để định hướng nghề nghiệp phù hợp trong tương lai",
@@ -1655,9 +1655,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Đánh giá vì sao việc giới thiệu sớm cho học sinh về các ngành nghề cụ thể trong một lĩnh vực (như cơ khí) ngay trong chương trình học phổ thông lại có giá trị giáo dục hướng nghiệp quan trọng hơn nhiều so với việc chỉ giới thiệu chung chung về khái niệm \"nghề nghiệp trong tương lai\".",
     "options": [
       "Việc giới thiệu cụ thể về những ngành nghề thực tế trong một lĩnh vực cụ thể, với những thông tin chi tiết về công việc thực tế, yêu cầu kĩ năng, phẩm chất cần thiết, giúp học sinh có được một hình dung rõ ràng, cụ thể, sát với thực tế hơn nhiều về những gì công việc đó thực sự đòi hỏi, từ đó có cơ sở thực chất hơn để tự đánh giá liệu bản thân có phù hợp, có hứng thú thực sự với ngành nghề đó hay không, so với việc chỉ tiếp cận khái niệm chung chung, trừu tượng về việc cần suy nghĩ về nghề nghiệp tương lai mà không có bất kì thông tin cụ thể nào để làm cơ sở tham khảo",
+      "Việc giới thiệu về các ngành nghề cụ thể trong chương trình học phổ thông hoàn toàn không mang lại bất kì giá trị giáo dục hướng nghiệp nào",
       "Việc giới thiệu chung chung về khái niệm nghề nghiệp trong tương lai luôn luôn có giá trị giáo dục hướng nghiệp cao hơn nhiều so với việc giới thiệu cụ thể về từng ngành nghề trong một lĩnh vực cụ thể",
-      "Học sinh hoàn toàn không cần bất kì thông tin cụ thể nào về các ngành nghề để có thể tự đưa ra quyết định định hướng nghề nghiệp phù hợp cho bản thân trong tương lai",
-      "Việc giới thiệu về các ngành nghề cụ thể trong chương trình học phổ thông hoàn toàn không mang lại bất kì giá trị giáo dục hướng nghiệp nào"
+      "Học sinh hoàn toàn không cần bất kì thông tin cụ thể nào về các ngành nghề để có thể tự đưa ra quyết định định hướng nghề nghiệp phù hợp cho bản thân trong tương lai"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc giới thiệu cụ thể về những ngành nghề thực tế trong một lĩnh vực cụ thể, với những thông tin chi tiết về công việc thực tế, yêu cầu kĩ năng, phẩm chất cần thiết, giúp học sinh có được một hình dung rõ ràng, cụ thể, sát với thực tế hơn nhiều về những gì công việc đó thực sự đòi hỏi, từ đó có cơ sở thực chất hơn để tự đánh giá liệu bản thân có phù hợp, có hứng thú thực sự với ngành nghề đó hay không, so với việc chỉ tiếp cận khái niệm chung chung, trừu tượng về việc cần suy nghĩ về nghề nghiệp tương lai mà không có bất kì thông tin cụ thể nào để làm cơ sở tham khảo",
@@ -1675,12 +1675,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nghề kĩ sư cơ khí thường đảm nhận công việc chính là",
     "options": [
-      "thiết kế, tính toán, giám sát quá trình chế tạo máy móc, thiết bị",
       "chỉ trực tiếp vận hành máy móc mà không tham gia thiết kế",
-      "chỉ bán hàng, tiếp thị sản phẩm cơ khí",
-      "hoàn toàn không liên quan đến bất kì hoạt động kĩ thuật nào"
+      "hoàn toàn không liên quan đến bất kì hoạt động kĩ thuật nào",
+      "thiết kế, tính toán, giám sát quá trình chế tạo máy móc, thiết bị",
+      "chỉ bán hàng, tiếp thị sản phẩm cơ khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "thiết kế, tính toán, giám sát quá trình chế tạo máy móc, thiết bị",
     "hint": "Nghề kĩ sư cơ khí thường đảm nhận công việc thiết kế, tính toán, giám sát quá trình chế tạo máy móc, thiết bị.",
     "explanation": "Nghề kĩ sư cơ khí thường đảm nhận công việc chính là thiết kế, tính toán các thông số kĩ thuật, giám sát quá trình chế tạo máy móc, thiết bị, đảm bảo sản phẩm đạt yêu cầu kĩ thuật, chất lượng đề ra."
@@ -1717,12 +1717,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nghề thợ hàn trong lĩnh vực cơ khí đảm nhận công việc chính là",
     "options": [
-      "nối ghép các chi tiết kim loại lại với nhau bằng phương pháp hàn",
       "chỉ thiết kế bản vẽ mà không trực tiếp gia công",
+      "nối ghép các chi tiết kim loại lại với nhau bằng phương pháp hàn",
       "chỉ bán các sản phẩm cơ khí đã hoàn thiện",
       "hoàn toàn không liên quan đến việc gia công kim loại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "nối ghép các chi tiết kim loại lại với nhau bằng phương pháp hàn",
     "hint": "Nghề thợ hàn đảm nhận công việc nối ghép các chi tiết kim loại lại với nhau bằng phương pháp hàn.",
     "explanation": "Nghề thợ hàn trong lĩnh vực cơ khí đảm nhận công việc chính là nối ghép các chi tiết kim loại lại với nhau bằng phương pháp hàn, tạo thành các mối ghép chắc chắn, bền vững cho sản phẩm."
@@ -1738,12 +1738,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi thực hành đọc một bản vẽ chi tiết đơn giản, bước đầu tiên nên thực hiện là",
     "options": [
-      "đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ",
+      "đọc ngẫu nhiên không theo bất kì trình tự logic nào",
       "bỏ qua hoàn toàn khung tên, chỉ tập trung ngay vào các con số kích thước",
       "chỉ đọc phần yêu cầu kĩ thuật mà bỏ qua hoàn toàn các phần khác",
-      "đọc ngẫu nhiên không theo bất kì trình tự logic nào"
+      "đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ",
     "hint": "Bước đầu tiên nên đọc khung tên để nắm thông tin tổng quan về tên chi tiết, vật liệu, tỉ lệ bản vẽ.",
     "explanation": "Khi thực hành đọc một bản vẽ chi tiết đơn giản, bước đầu tiên nên đọc khung tên để nắm được thông tin tổng quan quan trọng như tên chi tiết, vật liệu chế tạo, tỉ lệ bản vẽ, tạo tiền đề cho việc đọc hiểu các phần tiếp theo."
@@ -1759,12 +1759,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Sau khi đọc khung tên, bước tiếp theo khi đọc bản vẽ chi tiết nên là",
     "options": [
-      "phân tích các hình biểu diễn (hình chiếu) để hình dung hình dạng của chi tiết",
-      "bỏ qua hoàn toàn phần hình biểu diễn, chỉ tập trung vào phần kích thước",
       "kết thúc ngay việc đọc bản vẽ mà không cần thực hiện thêm bất kì bước nào khác",
-      "chỉ đọc tên của người vẽ mà không cần quan tâm đến bất kì thông tin kĩ thuật nào"
+      "chỉ đọc tên của người vẽ mà không cần quan tâm đến bất kì thông tin kĩ thuật nào",
+      "phân tích các hình biểu diễn (hình chiếu) để hình dung hình dạng của chi tiết",
+      "bỏ qua hoàn toàn phần hình biểu diễn, chỉ tập trung vào phần kích thước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "phân tích các hình biểu diễn (hình chiếu) để hình dung hình dạng của chi tiết",
     "hint": "Bước tiếp theo là phân tích các hình biểu diễn (hình chiếu) để hình dung hình dạng của chi tiết.",
     "explanation": "Sau khi đọc khung tên, bước tiếp theo khi đọc bản vẽ chi tiết là phân tích các hình biểu diễn (các hình chiếu, hình cắt) để hình dung được hình dạng không gian ba chiều thực sự của chi tiết được thể hiện."
@@ -1780,12 +1780,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi thực hành đọc bản vẽ lắp, việc đối chiếu số thứ tự chi tiết trên hình biểu diễn với bảng kê giúp",
     "options": [
+      "khiến việc đọc bản vẽ trở nên phức tạp hơn một cách không cần thiết",
       "xác định chính xác tên gọi, số lượng, vật liệu của từng chi tiết cụ thể",
       "hoàn toàn không mang lại bất kì thông tin bổ sung nào",
-      "chỉ giúp xác định giá thành của sản phẩm lắp ráp",
-      "khiến việc đọc bản vẽ trở nên phức tạp hơn một cách không cần thiết"
+      "chỉ giúp xác định giá thành của sản phẩm lắp ráp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "xác định chính xác tên gọi, số lượng, vật liệu của từng chi tiết cụ thể",
     "hint": "Việc này giúp xác định chính xác tên gọi, số lượng, vật liệu của từng chi tiết cụ thể.",
     "explanation": "Khi thực hành đọc bản vẽ lắp, việc đối chiếu số thứ tự chi tiết trên hình biểu diễn với bảng kê giúp xác định chính xác tên gọi, số lượng, vật liệu của từng chi tiết cụ thể, hiểu đầy đủ cấu tạo của sản phẩm."
@@ -1801,12 +1801,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc thực hành thường xuyên với nhiều dạng bản vẽ kĩ thuật khác nhau (chi tiết, lắp, nhà) giúp học sinh",
     "options": [
-      "rèn luyện kĩ năng đọc hiểu bản vẽ một cách thành thạo, tự tin hơn",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc học tập",
       "chỉ nên thực hiện một lần duy nhất là đã đủ, không cần luyện tập thêm",
-      "khiến học sinh cảm thấy nhàm chán mà không thu được bất kì kết quả tích cực nào"
+      "khiến học sinh cảm thấy nhàm chán mà không thu được bất kì kết quả tích cực nào",
+      "rèn luyện kĩ năng đọc hiểu bản vẽ một cách thành thạo, tự tin hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "rèn luyện kĩ năng đọc hiểu bản vẽ một cách thành thạo, tự tin hơn",
     "hint": "Việc này giúp rèn luyện kĩ năng đọc hiểu bản vẽ một cách thành thạo, tự tin hơn.",
     "explanation": "Việc thực hành thường xuyên với nhiều dạng bản vẽ kĩ thuật khác nhau giúp học sinh rèn luyện kĩ năng đọc hiểu bản vẽ một cách thành thạo, tự tin hơn, củng cố kiến thức lí thuyết đã học thông qua áp dụng thực tế."
@@ -1824,8 +1824,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Vì việc thực hành với nhiều bản vẽ cụ thể, đa dạng giúp học sinh có cơ hội áp dụng kiến thức lí thuyết đã học vào những tình huống thực tế, cụ thể khác nhau, qua đó kiểm chứng được mức độ hiểu bài thực sự của bản thân, đồng thời rèn luyện được kĩ năng nhận diện, phân tích thông tin trên bản vẽ một cách thành thạo hơn, điều mà chỉ học lí thuyết suông khó có thể đạt được",
       "Vì việc thực hành đọc bản vẽ kĩ thuật hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ học lí thuyết",
-      "Vì việc chỉ học lí thuyết mà không cần thực hành luôn luôn giúp học sinh hiểu bài sâu sắc hơn nhiều so với có thực hành",
-      "Vì kiến thức lí thuyết về hình chiếu, bản vẽ chi tiết, bản vẽ lắp hoàn toàn không cần bất kì sự thực hành nào để có thể hiểu, ghi nhớ được"
+      "Vì kiến thức lí thuyết về hình chiếu, bản vẽ chi tiết, bản vẽ lắp hoàn toàn không cần bất kì sự thực hành nào để có thể hiểu, ghi nhớ được",
+      "Vì việc chỉ học lí thuyết mà không cần thực hành luôn luôn giúp học sinh hiểu bài sâu sắc hơn nhiều so với có thực hành"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc thực hành với nhiều bản vẽ cụ thể, đa dạng giúp học sinh có cơ hội áp dụng kiến thức lí thuyết đã học vào những tình huống thực tế, cụ thể khác nhau, qua đó kiểm chứng được mức độ hiểu bài thực sự của bản thân, đồng thời rèn luyện được kĩ năng nhận diện, phân tích thông tin trên bản vẽ một cách thành thạo hơn, điều mà chỉ học lí thuyết suông khó có thể đạt được",
@@ -1843,12 +1843,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi đọc một bản vẽ kĩ thuật phức tạp, việc chia nhỏ quá trình đọc thành nhiều bước tuần tự (khung tên, hình biểu diễn, kích thước, yêu cầu kĩ thuật) lại hiệu quả hơn so với cố gắng đọc, hiểu toàn bộ bản vẽ cùng một lúc?",
     "options": [
-      "Vì việc chia nhỏ thành các bước tuần tự giúp người đọc tập trung xử lí, tiếp thu từng loại thông tin cụ thể một cách có hệ thống, tránh bị choáng ngợp, rối loạn khi phải xử lí đồng thời quá nhiều loại thông tin khác nhau cùng một lúc, đồng thời đảm bảo không bỏ sót bất kì thông tin quan trọng nào trong quá trình đọc bản vẽ phức tạp",
-      "Vì việc chia nhỏ quá trình đọc thành nhiều bước tuần tự hoàn toàn không mang lại bất kì lợi ích nào so với đọc toàn bộ cùng một lúc",
       "Vì việc cố gắng đọc, hiểu toàn bộ bản vẽ phức tạp cùng một lúc luôn luôn hiệu quả hơn nhiều so với chia nhỏ thành từng bước",
-      "Vì bản vẽ kĩ thuật phức tạp hoàn toàn không chứa đựng nhiều loại thông tin khác nhau cần được xử lí theo trình tự phù hợp"
+      "Vì bản vẽ kĩ thuật phức tạp hoàn toàn không chứa đựng nhiều loại thông tin khác nhau cần được xử lí theo trình tự phù hợp",
+      "Vì việc chia nhỏ quá trình đọc thành nhiều bước tuần tự hoàn toàn không mang lại bất kì lợi ích nào so với đọc toàn bộ cùng một lúc",
+      "Vì việc chia nhỏ thành các bước tuần tự giúp người đọc tập trung xử lí, tiếp thu từng loại thông tin cụ thể một cách có hệ thống, tránh bị choáng ngợp, rối loạn khi phải xử lí đồng thời quá nhiều loại thông tin khác nhau cùng một lúc, đồng thời đảm bảo không bỏ sót bất kì thông tin quan trọng nào trong quá trình đọc bản vẽ phức tạp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc chia nhỏ thành các bước tuần tự giúp người đọc tập trung xử lí, tiếp thu từng loại thông tin cụ thể một cách có hệ thống, tránh bị choáng ngợp, rối loạn khi phải xử lí đồng thời quá nhiều loại thông tin khác nhau cùng một lúc, đồng thời đảm bảo không bỏ sót bất kì thông tin quan trọng nào trong quá trình đọc bản vẽ phức tạp",
     "hint": "Việc chia nhỏ thành các bước tuần tự giúp tập trung xử lí, tiếp thu từng loại thông tin cụ thể có hệ thống, tránh bị choáng ngợp khi phải xử lí đồng thời quá nhiều loại thông tin, đảm bảo không bỏ sót thông tin quan trọng.",
     "explanation": "Việc chia nhỏ quá trình đọc bản vẽ kĩ thuật phức tạp thành nhiều bước tuần tự hiệu quả hơn nhiều so với cố gắng đọc toàn bộ cùng một lúc vì một bản vẽ kĩ thuật phức tạp thường chứa đựng đồng thời nhiều loại thông tin khác nhau, có bản chất khác biệt (thông tin tổng quan ở khung tên, thông tin về hình dạng ở hình biểu diễn, thông tin về kích thước cụ thể, thông tin về yêu cầu kĩ thuật đặc biệt); nếu người đọc cố gắng tiếp thu, xử lí đồng thời tất cả những loại thông tin đa dạng, phức tạp này cùng một lúc mà không có một trình tự, cách tiếp cận có hệ thống, khả năng nhận thức của con người có giới hạn nhất định có nguy cơ bị choáng ngợp, quá tải, dẫn đến việc tiếp thu thông tin trở nên rối loạn, thiếu chính xác, thậm chí có nguy cơ bỏ sót những thông tin quan trọng do không thể tập trung đầy đủ sự chú ý vào từng loại thông tin cụ thể; ngược lại, khi áp dụng cách tiếp cận chia nhỏ quá trình đọc thành nhiều bước tuần tự, có trình tự logic rõ ràng (bắt đầu từ khung tên để có cái nhìn tổng quan, sau đó mới đi sâu phân tích hình biểu diễn, tiếp theo là kích thước, và cuối cùng là yêu cầu kĩ thuật), người đọc có thể tập trung toàn bộ sự chú ý, khả năng xử lí thông tin của mình vào chính xác một loại thông tin cụ thể tại mỗi thời điểm, giúp việc tiếp thu, hiểu chính xác từng phần thông tin trở nên hiệu quả hơn nhiều, đồng thời trình tự có hệ thống này cũng giúp đảm bảo không có bất kì loại thông tin quan trọng nào bị bỏ sót trong toàn bộ quá trình đọc, phân tích bản vẽ."
@@ -1885,12 +1885,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi đọc bản vẽ nhà đơn giản, việc xác định vị trí các phòng trên mặt bằng giúp",
     "options": [
-      "hình dung được cách bố trí không gian tổng thể của ngôi nhà",
+      "chỉ cần thiết đối với những ngôi nhà có diện tích rất lớn",
       "hoàn toàn không mang lại bất kì thông tin hữu ích nào",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến công năng sử dụng",
-      "chỉ cần thiết đối với những ngôi nhà có diện tích rất lớn"
+      "hình dung được cách bố trí không gian tổng thể của ngôi nhà"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hình dung được cách bố trí không gian tổng thể của ngôi nhà",
     "hint": "Việc này giúp hình dung được cách bố trí không gian tổng thể của ngôi nhà.",
     "explanation": "Khi đọc bản vẽ nhà đơn giản, việc xác định vị trí các phòng trên mặt bằng giúp hình dung được cách bố trí không gian tổng thể của ngôi nhà, từ đó đánh giá được sự hợp lí trong công năng sử dụng của thiết kế."
@@ -1948,12 +1948,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khổ giấy A4 có kích thước là",
     "options": [
-      "210 x 297 mm",
       "100 x 100 mm",
       "500 x 500 mm",
-      "1000 x 1000 mm"
+      "1000 x 1000 mm",
+      "210 x 297 mm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "210 x 297 mm",
     "hint": "Khổ giấy A4 có kích thước là 210 x 297 mm.",
     "explanation": "Khổ giấy A4 là một trong những khổ giấy tiêu chuẩn phổ biến nhất trong bản vẽ kĩ thuật, có kích thước 210 x 297 mm."
@@ -1969,12 +1969,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
     "options": [
-      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
       "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác",
       "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
+      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
       "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
     "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
     "explanation": "Ba hình chiếu cơ bản của một vật thể là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh, giúp thể hiện đầy đủ hình dạng ba chiều của vật thể."
@@ -1990,12 +1990,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bản vẽ lắp là",
     "options": [
-      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
-      "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
+      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản, chỉ gồm một chi tiết",
       "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào",
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản, chỉ gồm một chi tiết"
+      "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
+      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
     "hint": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau.",
     "explanation": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan giữa các chi tiết khi được lắp ráp với nhau thành một sản phẩm hoàn chỉnh."
@@ -2012,9 +2012,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Mặt bằng trong bản vẽ nhà thể hiện",
     "options": [
       "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian",
-      "chỉ hình dáng bên ngoài của ngôi nhà nhìn từ xa",
+      "chỉ hình ảnh phối cảnh ba chiều của toàn bộ công trình",
       "chỉ thông tin về vật liệu xây dựng mà không có bất kì hình vẽ nào",
-      "chỉ hình ảnh phối cảnh ba chiều của toàn bộ công trình"
+      "chỉ hình dáng bên ngoài của ngôi nhà nhìn từ xa"
     ],
     "correctIndex": 0,
     "correctAnswer": "hình cắt ngang của ngôi nhà theo mặt phẳng nằm ngang, thể hiện cách bố trí các phòng, không gian",
@@ -2032,12 +2032,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao bản vẽ kĩ thuật cần được trình bày theo những tiêu chuẩn thống nhất thay vì mỗi người tự do vẽ theo cách riêng của mình?",
     "options": [
+      "Vì bản vẽ kĩ thuật chỉ được sử dụng bởi duy nhất một cá nhân, không cần trao đổi với bất kì ai khác",
       "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
       "Vì việc tuân theo tiêu chuẩn thống nhất hoàn toàn không mang lại bất kì lợi ích nào cho việc trao đổi thông tin kĩ thuật",
-      "Vì mỗi người nên tự do vẽ bản vẽ kĩ thuật theo cách riêng của mình mà không cần tuân theo bất kì quy tắc chung nào",
-      "Vì bản vẽ kĩ thuật chỉ được sử dụng bởi duy nhất một cá nhân, không cần trao đổi với bất kì ai khác"
+      "Vì mỗi người nên tự do vẽ bản vẽ kĩ thuật theo cách riêng của mình mà không cần tuân theo bất kì quy tắc chung nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
     "hint": "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu khác nhau, gây sai sót nghiêm trọng.",
     "explanation": "Việc thống nhất tiêu chuẩn đảm bảo mọi người, dù ở bất kì đâu, đều có thể đọc hiểu bản vẽ theo cùng một cách chính xác, tránh sai sót trong quá trình sản xuất, chế tạo."
@@ -2054,8 +2054,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao chỉ dùng một hình chiếu duy nhất thường không đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của một vật thể phức tạp?",
     "options": [
       "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, không thể hiện đầy đủ thông tin về chiều sâu, chi tiết ẩn khuất theo hướng khác, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều",
-      "Vì một hình chiếu duy nhất luôn luôn đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của bất kì vật thể nào",
       "Vì việc sử dụng nhiều hình chiếu khác nhau hoàn toàn không mang lại bất kì thông tin bổ sung nào về hình dạng vật thể",
+      "Vì một hình chiếu duy nhất luôn luôn đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của bất kì vật thể nào",
       "Vì vật thể trong thực tế hoàn toàn không có hình dạng ba chiều, chỉ có hình dạng hai chiều đơn giản"
     ],
     "correctIndex": 0,
@@ -2076,8 +2076,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều thực sự đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
       "Khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều là một khả năng tự nhiên, bẩm sinh mà mọi người đều có sẵn ở mức độ hoàn toàn giống nhau, không cần bất kì sự rèn luyện nào",
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào",
-      "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào"
+      "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào",
+      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều thực sự đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
@@ -2095,12 +2095,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc rèn luyện một quy trình đọc bản vẽ kĩ thuật có hệ thống, tuần tự lại phản ánh một nguyên tắc tư duy giải quyết vấn đề phức tạp có thể áp dụng rộng rãi.",
     "options": [
-      "Nguyên tắc chia nhỏ nhiệm vụ phức tạp thành nhiều bước có trình tự logic để xử lí lần lượt là một nguyên tắc tư duy giải quyết vấn đề có tính phổ quát, có thể áp dụng rộng rãi trong nhiều lĩnh vực, tình huống khác ngoài việc đọc bản vẽ kĩ thuật",
       "Nguyên tắc chia nhỏ nhiệm vụ phức tạp thành nhiều bước nhỏ hoàn toàn chỉ có ý nghĩa duy nhất trong việc đọc bản vẽ kĩ thuật, không có bất kì ứng dụng nào trong các lĩnh vực khác",
       "Việc cố gắng giải quyết toàn bộ một vấn đề phức tạp cùng một lúc, không chia nhỏ thành các bước, luôn luôn là cách tiếp cận hiệu quả nhất trong mọi tình huống",
-      "Năng lực tư duy giải quyết vấn đề được rèn luyện thông qua việc đọc bản vẽ kĩ thuật hoàn toàn không có bất kì khả năng chuyển giao nào sang các lĩnh vực khác"
+      "Năng lực tư duy giải quyết vấn đề được rèn luyện thông qua việc đọc bản vẽ kĩ thuật hoàn toàn không có bất kì khả năng chuyển giao nào sang các lĩnh vực khác",
+      "Nguyên tắc chia nhỏ nhiệm vụ phức tạp thành nhiều bước có trình tự logic để xử lí lần lượt là một nguyên tắc tư duy giải quyết vấn đề có tính phổ quát, có thể áp dụng rộng rãi trong nhiều lĩnh vực, tình huống khác ngoài việc đọc bản vẽ kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nguyên tắc chia nhỏ nhiệm vụ phức tạp thành nhiều bước có trình tự logic để xử lí lần lượt là một nguyên tắc tư duy giải quyết vấn đề có tính phổ quát, có thể áp dụng rộng rãi trong nhiều lĩnh vực, tình huống khác ngoài việc đọc bản vẽ kĩ thuật",
     "hint": "Chia nhỏ nhiệm vụ phức tạp thành các bước có trình tự logic để xử lí lần lượt là nguyên tắc tư duy giải quyết vấn đề có tính phổ quát, áp dụng được rộng rãi trong nhiều lĩnh vực khác.",
     "explanation": "Học sinh không chỉ học cách đọc một loại tài liệu chuyên môn cụ thể, mà còn đang được rèn luyện một năng lực tư duy nền tảng có khả năng chuyển giao sang nhiều bối cảnh giải quyết vấn đề phức tạp khác."
@@ -2137,12 +2137,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khả năng đọc hiểu bản vẽ kĩ thuật lại được coi là một kĩ năng cốt lõi, cần thiết đối với hầu hết các ngành nghề khác nhau trong lĩnh vực cơ khí?",
     "options": [
-      "Bản vẽ kĩ thuật là phương tiện thông tin trung tâm, được sử dụng xuyên suốt trong toàn bộ quy trình sản xuất cơ khí, dù đảm nhận vị trí nào, người lao động đều cần khả năng đọc hiểu chính xác thông tin từ bản vẽ để thực hiện đúng công việc, phối hợp hiệu quả",
-      "Vì khả năng đọc hiểu bản vẽ kĩ thuật hoàn toàn chỉ cần thiết đối với riêng nghề kĩ sư thiết kế, không liên quan đến các nghề khác trong lĩnh vực cơ khí",
       "Vì bản vẽ kĩ thuật hoàn toàn không được sử dụng trong bất kì công đoạn nào của quy trình sản xuất cơ khí thực tế",
-      "Vì mỗi ngành nghề trong lĩnh vực cơ khí đều sử dụng những loại thông tin, phương tiện giao tiếp hoàn toàn khác biệt, không liên quan đến bản vẽ kĩ thuật"
+      "Vì mỗi ngành nghề trong lĩnh vực cơ khí đều sử dụng những loại thông tin, phương tiện giao tiếp hoàn toàn khác biệt, không liên quan đến bản vẽ kĩ thuật",
+      "Vì khả năng đọc hiểu bản vẽ kĩ thuật hoàn toàn chỉ cần thiết đối với riêng nghề kĩ sư thiết kế, không liên quan đến các nghề khác trong lĩnh vực cơ khí",
+      "Bản vẽ kĩ thuật là phương tiện thông tin trung tâm, được sử dụng xuyên suốt trong toàn bộ quy trình sản xuất cơ khí, dù đảm nhận vị trí nào, người lao động đều cần khả năng đọc hiểu chính xác thông tin từ bản vẽ để thực hiện đúng công việc, phối hợp hiệu quả"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Bản vẽ kĩ thuật là phương tiện thông tin trung tâm, được sử dụng xuyên suốt trong toàn bộ quy trình sản xuất cơ khí, dù đảm nhận vị trí nào, người lao động đều cần khả năng đọc hiểu chính xác thông tin từ bản vẽ để thực hiện đúng công việc, phối hợp hiệu quả",
     "hint": "Bản vẽ kĩ thuật là phương tiện thông tin trung tâm, được sử dụng xuyên suốt trong toàn bộ quy trình sản xuất cơ khí, dù đảm nhận vị trí nào, người lao động đều cần khả năng đọc hiểu chính xác thông tin từ bản vẽ.",
     "explanation": "Từ khâu thiết kế, lên kế hoạch gia công đến khâu chế tạo, kiểm tra sản phẩm, tất cả đều cần dựa vào việc đọc hiểu chính xác thông tin từ bản vẽ kĩ thuật để thực hiện đúng công việc, phối hợp hiệu quả với các bộ phận khác."
@@ -2158,12 +2158,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vật liệu cơ khí phổ biến được chia thành hai nhóm chính là",
     "options": [
-      "vật liệu kim loại và vật liệu phi kim loại",
+      "chỉ duy nhất vật liệu phi kim loại, không có nhóm nào khác",
       "chỉ duy nhất vật liệu kim loại, không có nhóm nào khác",
-      "vật liệu lỏng và vật liệu khí",
-      "chỉ duy nhất vật liệu phi kim loại, không có nhóm nào khác"
+      "vật liệu kim loại và vật liệu phi kim loại",
+      "vật liệu lỏng và vật liệu khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "vật liệu kim loại và vật liệu phi kim loại",
     "hint": "Vật liệu cơ khí phổ biến được chia thành hai nhóm chính là vật liệu kim loại và vật liệu phi kim loại.",
     "explanation": "Vật liệu cơ khí phổ biến được chia thành hai nhóm chính là vật liệu kim loại (như sắt, thép, nhôm) và vật liệu phi kim loại (như nhựa, cao su, gỗ), mỗi nhóm có những đặc tính, ứng dụng riêng."
@@ -2180,9 +2180,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Thép là hợp kim của sắt với",
     "options": [
       "cacbon và một số nguyên tố khác",
+      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác",
       "nước và không khí",
-      "chỉ duy nhất oxy, không có bất kì nguyên tố nào khác",
-      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác"
+      "chỉ duy nhất oxy, không có bất kì nguyên tố nào khác"
     ],
     "correctIndex": 0,
     "correctAnswer": "cacbon và một số nguyên tố khác",
@@ -2200,12 +2200,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nhôm là kim loại có đặc điểm nổi bật là",
     "options": [
-      "nhẹ, có khả năng chống ăn mòn tốt",
       "nặng nhất trong số các kim loại phổ biến",
-      "hoàn toàn không có bất kì ứng dụng nào trong chế tạo cơ khí",
-      "dễ bị ăn mòn, gỉ sét hơn nhiều so với thép"
+      "dễ bị ăn mòn, gỉ sét hơn nhiều so với thép",
+      "nhẹ, có khả năng chống ăn mòn tốt",
+      "hoàn toàn không có bất kì ứng dụng nào trong chế tạo cơ khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nhẹ, có khả năng chống ăn mòn tốt",
     "hint": "Nhôm là kim loại nhẹ, có khả năng chống ăn mòn tốt.",
     "explanation": "Nhôm là kim loại có đặc điểm nổi bật là nhẹ, có khả năng chống ăn mòn tốt, được sử dụng rộng rãi trong nhiều ngành công nghiệp như chế tạo máy bay, ô tô, đồ gia dụng."
@@ -2221,12 +2221,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vật liệu phi kim loại như nhựa thường có ưu điểm",
     "options": [
-      "nhẹ, dễ tạo hình, giá thành thấp hơn so với nhiều loại kim loại",
-      "luôn luôn có độ bền cao hơn nhiều so với mọi loại kim loại",
+      "chỉ được sử dụng trong ngành nông nghiệp, không liên quan đến cơ khí",
       "hoàn toàn không có bất kì ứng dụng nào trong lĩnh vực cơ khí",
-      "chỉ được sử dụng trong ngành nông nghiệp, không liên quan đến cơ khí"
+      "nhẹ, dễ tạo hình, giá thành thấp hơn so với nhiều loại kim loại",
+      "luôn luôn có độ bền cao hơn nhiều so với mọi loại kim loại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nhẹ, dễ tạo hình, giá thành thấp hơn so với nhiều loại kim loại",
     "hint": "Vật liệu phi kim loại như nhựa thường nhẹ, dễ tạo hình, giá thành thấp hơn so với nhiều loại kim loại.",
     "explanation": "Vật liệu phi kim loại như nhựa thường có ưu điểm nhẹ, dễ tạo hình theo nhiều kiểu dáng khác nhau, giá thành thường thấp hơn so với nhiều loại kim loại, được sử dụng rộng rãi trong nhiều sản phẩm cơ khí."
@@ -2242,12 +2242,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lựa chọn đúng loại vật liệu phù hợp với yêu cầu, mục đích sử dụng cụ thể của từng chi tiết máy lại có ý nghĩa quan trọng đối với chất lượng, chi phí của sản phẩm cơ khí?",
     "options": [
-      "Vì mỗi loại vật liệu có những đặc tính riêng biệt (độ bền, độ cứng, khả năng chống ăn mòn, trọng lượng, giá thành) phù hợp với những yêu cầu sử dụng khác nhau, việc lựa chọn đúng vật liệu giúp đảm bảo chi tiết đáp ứng được yêu cầu kĩ thuật cần thiết với chi phí hợp lí, trong khi lựa chọn sai vật liệu có thể dẫn đến sản phẩm không đạt yêu cầu (quá yếu, dễ hỏng) hoặc lãng phí chi phí không cần thiết (sử dụng vật liệu quá tốt, đắt tiền cho yêu cầu không cao)",
+      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm",
       "Vì mọi loại vật liệu cơ khí đều hoàn toàn có đặc tính giống hệt nhau, không cần cân nhắc lựa chọn phù hợp",
       "Vì việc lựa chọn vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến chất lượng hay chi phí của sản phẩm cơ khí",
-      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm"
+      "Vì mỗi loại vật liệu có những đặc tính riêng biệt (độ bền, độ cứng, khả năng chống ăn mòn, trọng lượng, giá thành) phù hợp với những yêu cầu sử dụng khác nhau, việc lựa chọn đúng vật liệu giúp đảm bảo chi tiết đáp ứng được yêu cầu kĩ thuật cần thiết với chi phí hợp lí, trong khi lựa chọn sai vật liệu có thể dẫn đến sản phẩm không đạt yêu cầu (quá yếu, dễ hỏng) hoặc lãng phí chi phí không cần thiết (sử dụng vật liệu quá tốt, đắt tiền cho yêu cầu không cao)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mỗi loại vật liệu có những đặc tính riêng biệt (độ bền, độ cứng, khả năng chống ăn mòn, trọng lượng, giá thành) phù hợp với những yêu cầu sử dụng khác nhau, việc lựa chọn đúng vật liệu giúp đảm bảo chi tiết đáp ứng được yêu cầu kĩ thuật cần thiết với chi phí hợp lí, trong khi lựa chọn sai vật liệu có thể dẫn đến sản phẩm không đạt yêu cầu (quá yếu, dễ hỏng) hoặc lãng phí chi phí không cần thiết (sử dụng vật liệu quá tốt, đắt tiền cho yêu cầu không cao)",
     "hint": "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí.",
     "explanation": "Việc lựa chọn đúng loại vật liệu phù hợp có ý nghĩa quan trọng vì mỗi loại vật liệu cơ khí khác nhau đều sở hữu những đặc tính riêng biệt về độ bền, độ cứng, khả năng chống ăn mòn, trọng lượng, cũng như giá thành, những đặc tính này quyết định mức độ phù hợp của vật liệu đó đối với từng yêu cầu, mục đích sử dụng cụ thể của chi tiết máy; nếu người thiết kế lựa chọn đúng loại vật liệu có đặc tính phù hợp với yêu cầu thực tế của chi tiết (ví dụ sử dụng thép có độ bền cao cho những chi tiết chịu lực lớn, sử dụng nhôm nhẹ cho những chi tiết cần giảm trọng lượng), chi tiết được chế tạo sẽ đáp ứng tốt yêu cầu kĩ thuật cần thiết với một mức chi phí hợp lí, tương xứng; ngược lại, nếu lựa chọn sai vật liệu, có hai kịch bản bất lợi có thể xảy ra: hoặc là chọn vật liệu có độ bền, đặc tính không đủ đáp ứng yêu cầu thực tế (dẫn đến chi tiết dễ bị hỏng, không đạt yêu cầu sử dụng), hoặc là lựa chọn vật liệu có chất lượng, giá thành cao hơn nhiều so với mức thực sự cần thiết cho yêu cầu sử dụng thực tế (gây lãng phí chi phí không cần thiết); chính vì vậy, việc cân nhắc, lựa chọn đúng loại vật liệu phù hợp với từng yêu cầu cụ thể là một bước quan trọng, có ảnh hưởng trực tiếp đến cả chất lượng lẫn hiệu quả kinh tế của sản phẩm cơ khí."
@@ -2264,9 +2264,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao nhôm, dù có độ bền thấp hơn thép, vẫn được ưu tiên sử dụng trong một số ứng dụng như chế tạo máy bay, thay vì luôn luôn ưu tiên sử dụng thép có độ bền cao hơn?",
     "options": [
       "Vì trong những ứng dụng như chế tạo máy bay, trọng lượng của vật liệu là một yếu tố cực kì quan trọng, ảnh hưởng trực tiếp đến khả năng bay, mức tiêu hao nhiên liệu của máy bay, nhôm với đặc tính nhẹ hơn đáng kể so với thép, dù có độ bền thấp hơn, vẫn được ưu tiên lựa chọn trong nhiều bộ phận không đòi hỏi độ bền tối đa, nhằm giảm tổng trọng lượng của máy bay, mang lại lợi ích tổng thể lớn hơn so với việc chỉ đơn thuần theo đuổi độ bền cao nhất có thể",
-      "Vì nhôm luôn luôn có độ bền cao hơn nhiều so với thép trong mọi trường hợp sử dụng",
       "Vì trọng lượng của vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến hiệu suất hoạt động của máy bay",
-      "Vì việc lựa chọn vật liệu cho máy bay hoàn toàn không cần cân nhắc đến bất kì yếu tố nào khác ngoài độ bền tối đa"
+      "Vì việc lựa chọn vật liệu cho máy bay hoàn toàn không cần cân nhắc đến bất kì yếu tố nào khác ngoài độ bền tối đa",
+      "Vì nhôm luôn luôn có độ bền cao hơn nhiều so với thép trong mọi trường hợp sử dụng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì trong những ứng dụng như chế tạo máy bay, trọng lượng của vật liệu là một yếu tố cực kì quan trọng, ảnh hưởng trực tiếp đến khả năng bay, mức tiêu hao nhiên liệu của máy bay, nhôm với đặc tính nhẹ hơn đáng kể so với thép, dù có độ bền thấp hơn, vẫn được ưu tiên lựa chọn trong nhiều bộ phận không đòi hỏi độ bền tối đa, nhằm giảm tổng trọng lượng của máy bay, mang lại lợi ích tổng thể lớn hơn so với việc chỉ đơn thuần theo đuổi độ bền cao nhất có thể",
@@ -2307,8 +2307,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "cao hơn so với thép, thường giòn hơn thép",
       "hoàn toàn không chứa bất kì cacbon nào",
-      "thấp hơn nhiều so với nhôm",
-      "bằng đúng với hàm lượng cacbon có trong nhôm"
+      "bằng đúng với hàm lượng cacbon có trong nhôm",
+      "thấp hơn nhiều so với nhôm"
     ],
     "correctIndex": 0,
     "correctAnswer": "cao hơn so với thép, thường giòn hơn thép",
@@ -2326,12 +2326,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đồng là kim loại có đặc điểm nổi bật là",
     "options": [
-      "dẫn điện, dẫn nhiệt tốt",
-      "hoàn toàn không dẫn điện, không dẫn nhiệt",
       "nhẹ hơn nhiều so với nhôm",
-      "chỉ được dùng trong ngành thực phẩm, không liên quan đến cơ khí"
+      "dẫn điện, dẫn nhiệt tốt",
+      "chỉ được dùng trong ngành thực phẩm, không liên quan đến cơ khí",
+      "hoàn toàn không dẫn điện, không dẫn nhiệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "dẫn điện, dẫn nhiệt tốt",
     "hint": "Đồng là kim loại dẫn điện, dẫn nhiệt tốt.",
     "explanation": "Đồng là kim loại có đặc điểm nổi bật là dẫn điện, dẫn nhiệt tốt, được sử dụng phổ biến trong chế tạo dây dẫn điện và các chi tiết cần tản nhiệt."
@@ -2348,9 +2348,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao khi lựa chọn vật liệu chế tạo vỏ máy cần cân nhắc đến khả năng chống ăn mòn của vật liệu bên cạnh độ bền cơ học?",
     "options": [
       "Vì vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài (độ ẩm, hoá chất), nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, mất thẩm mĩ và có thể ảnh hưởng đến độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
-      "Vì khả năng chống ăn mòn hoàn toàn không liên quan đến tuổi thọ của vỏ máy",
       "Vì mọi vật liệu đều có khả năng chống ăn mòn hoàn toàn giống nhau, không cần cân nhắc",
-      "Vì vỏ máy không bao giờ tiếp xúc với môi trường bên ngoài nên không cần quan tâm đến ăn mòn"
+      "Vì vỏ máy không bao giờ tiếp xúc với môi trường bên ngoài nên không cần quan tâm đến ăn mòn",
+      "Vì khả năng chống ăn mòn hoàn toàn không liên quan đến tuổi thọ của vỏ máy"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài (độ ẩm, hoá chất), nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, mất thẩm mĩ và có thể ảnh hưởng đến độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
@@ -2368,12 +2368,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Độ bền của vật liệu thể hiện",
     "options": [
-      "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
+      "giá thành sản xuất ra vật liệu đó",
       "khối lượng riêng của vật liệu đó",
-      "màu sắc bên ngoài của vật liệu",
-      "giá thành sản xuất ra vật liệu đó"
+      "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
+      "màu sắc bên ngoài của vật liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
     "hint": "Độ bền thể hiện khả năng chịu được tác động của ngoại lực mà không bị phá huỷ.",
     "explanation": "Độ bền của vật liệu thể hiện khả năng chịu được tác động của ngoại lực (như kéo, nén, uốn) mà không bị biến dạng quá mức hoặc phá huỷ, là một tính chất cơ học quan trọng."
@@ -2389,12 +2389,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Độ cứng của vật liệu thể hiện",
     "options": [
-      "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào",
-      "khối lượng của vật liệu tính trên một đơn vị thể tích",
       "khả năng dẫn điện của vật liệu đó",
+      "khối lượng của vật liệu tính trên một đơn vị thể tích",
+      "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào",
       "màu sắc của vật liệu khi quan sát bằng mắt thường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào",
     "hint": "Độ cứng thể hiện khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào.",
     "explanation": "Độ cứng của vật liệu thể hiện khả năng chống lại sự biến dạng bề mặt (như trầy xước, lõm) khi có vật khác cứng hơn tác động vào, đây là một tính chất cơ học quan trọng khác của vật liệu."
@@ -2410,12 +2410,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Tính dẻo của vật liệu thể hiện",
     "options": [
+      "khả năng bị ăn mòn nhanh chóng trong môi trường ẩm ướt",
       "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
-      "khả năng chống lại hoàn toàn mọi sự biến dạng dưới bất kì tác động nào",
       "khối lượng riêng của vật liệu đó",
-      "khả năng bị ăn mòn nhanh chóng trong môi trường ẩm ướt"
+      "khả năng chống lại hoàn toàn mọi sự biến dạng dưới bất kì tác động nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
     "hint": "Tính dẻo thể hiện khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực.",
     "explanation": "Tính dẻo của vật liệu thể hiện khả năng biến dạng (như kéo dài, uốn cong) mà không bị nứt gãy khi chịu tác động của ngoại lực, một tính chất quan trọng khi cần gia công vật liệu bằng phương pháp biến dạng."
@@ -2431,12 +2431,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Tính dẫn điện, dẫn nhiệt là",
     "options": [
-      "tính chất vật lí quan trọng của vật liệu, ảnh hưởng đến khả năng ứng dụng trong các lĩnh vực điện, nhiệt",
-      "tính chất hoàn toàn không có bất kì ý nghĩa thực tiễn nào trong chế tạo cơ khí",
+      "chỉ áp dụng cho vật liệu phi kim loại, không áp dụng cho kim loại",
       "chỉ liên quan đến màu sắc bên ngoài của vật liệu",
-      "chỉ áp dụng cho vật liệu phi kim loại, không áp dụng cho kim loại"
+      "tính chất hoàn toàn không có bất kì ý nghĩa thực tiễn nào trong chế tạo cơ khí",
+      "tính chất vật lí quan trọng của vật liệu, ảnh hưởng đến khả năng ứng dụng trong các lĩnh vực điện, nhiệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tính chất vật lí quan trọng của vật liệu, ảnh hưởng đến khả năng ứng dụng trong các lĩnh vực điện, nhiệt",
     "hint": "Tính dẫn điện, dẫn nhiệt là tính chất vật lí quan trọng, ảnh hưởng đến khả năng ứng dụng trong các lĩnh vực điện, nhiệt.",
     "explanation": "Tính dẫn điện, dẫn nhiệt là tính chất vật lí quan trọng của vật liệu, ảnh hưởng đến khả năng ứng dụng của vật liệu đó trong các lĩnh vực liên quan đến điện, nhiệt, ví dụ như dây dẫn điện thường sử dụng đồng nhờ khả năng dẫn điện tốt."
@@ -2452,12 +2452,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao một chi tiết máy cần chịu lực lớn (như trục truyền động) thường được ưu tiên chế tạo từ vật liệu có độ bền cao, trong khi một chi tiết chỉ cần chống trầy xước bề mặt (như lưỡi dao cắt) lại cần ưu tiên độ cứng cao?",
     "options": [
-      "Vì độ bền và độ cứng là hai tính chất khác nhau, phục vụ những mục đích sử dụng khác nhau: độ bền liên quan đến khả năng chịu được lực tác động lớn mà không bị gãy, biến dạng nghiêm trọng (quan trọng đối với chi tiết chịu tải trọng lớn như trục truyền động), trong khi độ cứng liên quan đến khả năng chống lại sự mài mòn, trầy xước bề mặt (quan trọng đối với các bề mặt cần duy trì độ sắc bén, ít bị mòn như lưỡi dao cắt), do đó mỗi loại chi tiết cần được lựa chọn vật liệu ưu tiên tính chất phù hợp với yêu cầu sử dụng cụ thể của nó",
+      "Vì việc lựa chọn vật liệu cho chi tiết máy hoàn toàn không cần cân nhắc đến tính chất cơ học cụ thể của vật liệu đó",
       "Vì độ bền và độ cứng hoàn toàn là cùng một tính chất, không có bất kì sự khác biệt nào giữa hai khái niệm này",
       "Vì mọi chi tiết máy đều cần có độ bền và độ cứng hoàn toàn giống hệt nhau, không cần phân biệt theo mục đích sử dụng",
-      "Vì việc lựa chọn vật liệu cho chi tiết máy hoàn toàn không cần cân nhắc đến tính chất cơ học cụ thể của vật liệu đó"
+      "Vì độ bền và độ cứng là hai tính chất khác nhau, phục vụ những mục đích sử dụng khác nhau: độ bền liên quan đến khả năng chịu được lực tác động lớn mà không bị gãy, biến dạng nghiêm trọng (quan trọng đối với chi tiết chịu tải trọng lớn như trục truyền động), trong khi độ cứng liên quan đến khả năng chống lại sự mài mòn, trầy xước bề mặt (quan trọng đối với các bề mặt cần duy trì độ sắc bén, ít bị mòn như lưỡi dao cắt), do đó mỗi loại chi tiết cần được lựa chọn vật liệu ưu tiên tính chất phù hợp với yêu cầu sử dụng cụ thể của nó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì độ bền và độ cứng là hai tính chất khác nhau, phục vụ những mục đích sử dụng khác nhau: độ bền liên quan đến khả năng chịu được lực tác động lớn mà không bị gãy, biến dạng nghiêm trọng (quan trọng đối với chi tiết chịu tải trọng lớn như trục truyền động), trong khi độ cứng liên quan đến khả năng chống lại sự mài mòn, trầy xước bề mặt (quan trọng đối với các bề mặt cần duy trì độ sắc bén, ít bị mòn như lưỡi dao cắt), do đó mỗi loại chi tiết cần được lựa chọn vật liệu ưu tiên tính chất phù hợp với yêu cầu sử dụng cụ thể của nó",
     "hint": "Độ bền và độ cứng là hai tính chất khác nhau, phục vụ mục đích khác nhau: độ bền liên quan đến khả năng chịu lực lớn mà không gãy, độ cứng liên quan đến khả năng chống mài mòn, trầy xước bề mặt, mỗi loại chi tiết cần vật liệu ưu tiên tính chất phù hợp.",
     "explanation": "Một chi tiết chịu lực lớn như trục truyền động cần ưu tiên độ bền cao vì trong quá trình hoạt động, chi tiết này thường xuyên phải chịu những tác động lực lớn, liên tục (như lực xoắn, lực uốn) từ quá trình truyền động, nếu vật liệu chế tạo không có đủ độ bền cần thiết, chi tiết có nguy cơ bị gãy, biến dạng nghiêm trọng, gây hỏng hóc toàn bộ hệ thống; trong khi đó, một chi tiết như lưỡi dao cắt lại cần ưu tiên độ cứng cao vì yêu cầu sử dụng chính của loại chi tiết này là duy trì được độ sắc bén của lưỡi dao, chống lại sự mài mòn, trầy xước bề mặt trong quá trình sử dụng lâu dài, tính chất này liên quan trực tiếp đến độ cứng của vật liệu chứ không phải độ bền chịu lực tổng thể; chính vì độ bền và độ cứng là hai tính chất cơ học khác nhau, phục vụ những khía cạnh yêu cầu sử dụng khác nhau của vật liệu, việc lựa chọn vật liệu cho từng loại chi tiết máy cụ thể cần dựa trên việc phân tích chính xác yêu cầu chức năng thực tế của chi tiết đó để ưu tiên đúng tính chất cơ học phù hợp, thay vì áp dụng một tiêu chí chung, đơn giản hoá cho mọi loại chi tiết."
@@ -2515,12 +2515,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Độ giòn của vật liệu là tính chất trái ngược với",
     "options": [
-      "tính dẻo, vật liệu giòn dễ bị nứt gãy khi biến dạng",
-      "độ bền chịu lực kéo của vật liệu",
       "khả năng dẫn điện của vật liệu",
+      "độ bền chịu lực kéo của vật liệu",
+      "tính dẻo, vật liệu giòn dễ bị nứt gãy khi biến dạng",
       "khối lượng riêng của vật liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tính dẻo, vật liệu giòn dễ bị nứt gãy khi biến dạng",
     "hint": "Độ giòn là tính chất trái ngược với tính dẻo, vật liệu giòn dễ bị nứt gãy khi biến dạng.",
     "explanation": "Độ giòn của vật liệu là tính chất trái ngược với tính dẻo, vật liệu giòn thường dễ bị nứt gãy đột ngột khi chịu biến dạng thay vì biến dạng dẻo như vật liệu có tính dẻo cao."
@@ -2536,12 +2536,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Tính chất hoá học của vật liệu như khả năng chống ăn mòn có ý nghĩa quan trọng khi vật liệu",
     "options": [
-      "thường xuyên tiếp xúc với môi trường ẩm ướt, hoá chất",
+      "chỉ có ý nghĩa đối với vật liệu phi kim loại, không liên quan đến kim loại",
       "chỉ được sử dụng trong môi trường hoàn toàn khô ráo, không có bất kì tác nhân nào",
       "không bao giờ được sử dụng trong bất kì môi trường thực tế nào",
-      "chỉ có ý nghĩa đối với vật liệu phi kim loại, không liên quan đến kim loại"
+      "thường xuyên tiếp xúc với môi trường ẩm ướt, hoá chất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "thường xuyên tiếp xúc với môi trường ẩm ướt, hoá chất",
     "hint": "Tính chất này có ý nghĩa quan trọng khi vật liệu thường xuyên tiếp xúc với môi trường ẩm ướt, hoá chất.",
     "explanation": "Tính chất hoá học như khả năng chống ăn mòn có ý nghĩa quan trọng khi vật liệu thường xuyên tiếp xúc với môi trường ẩm ướt, hoá chất, ảnh hưởng trực tiếp đến tuổi thọ sử dụng của chi tiết."
@@ -2559,8 +2559,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Vì chức năng chính của lò xo là biến dạng đàn hồi rồi trở về hình dạng ban đầu khi hết tác động lực, vật liệu có độ đàn hồi cao đáp ứng đúng chức năng này, trong khi độ cứng quá cao có thể khiến lò xo khó biến dạng đúng cách khi cần thiết",
       "Vì độ đàn hồi và độ cứng hoàn toàn là một tính chất giống hệt nhau, không có sự khác biệt nào",
-      "Vì lò xo không cần bất kì tính chất cơ học đặc biệt nào để hoạt động đúng chức năng",
-      "Vì độ cứng luôn luôn là tính chất quan trọng nhất cần ưu tiên cho mọi loại chi tiết cơ khí, kể cả lò xo"
+      "Vì độ cứng luôn luôn là tính chất quan trọng nhất cần ưu tiên cho mọi loại chi tiết cơ khí, kể cả lò xo",
+      "Vì lò xo không cần bất kì tính chất cơ học đặc biệt nào để hoạt động đúng chức năng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì chức năng chính của lò xo là biến dạng đàn hồi rồi trở về hình dạng ban đầu khi hết tác động lực, vật liệu có độ đàn hồi cao đáp ứng đúng chức năng này, trong khi độ cứng quá cao có thể khiến lò xo khó biến dạng đúng cách khi cần thiết",
@@ -2578,12 +2578,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cơ cấu truyền chuyển động có chức năng",
     "options": [
-      "truyền chuyển động từ bộ phận này sang bộ phận khác trong máy móc, có thể thay đổi tốc độ",
       "chỉ dùng để dừng hoàn toàn mọi chuyển động trong máy móc",
       "hoàn toàn không có bất kì chức năng thực tế nào trong máy móc",
+      "truyền chuyển động từ bộ phận này sang bộ phận khác trong máy móc, có thể thay đổi tốc độ",
       "chỉ dùng để trang trí bên ngoài của máy móc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "truyền chuyển động từ bộ phận này sang bộ phận khác trong máy móc, có thể thay đổi tốc độ",
     "hint": "Cơ cấu truyền chuyển động truyền chuyển động từ bộ phận này sang bộ phận khác, có thể thay đổi tốc độ.",
     "explanation": "Cơ cấu truyền chuyển động có chức năng truyền chuyển động từ bộ phận này (thường là động cơ) sang bộ phận khác trong máy móc, có thể đồng thời làm thay đổi tốc độ, mô men của chuyển động đó."
@@ -2600,9 +2600,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Cơ cấu biến đổi chuyển động có chức năng",
     "options": [
       "chuyển đổi một dạng chuyển động này thành một dạng chuyển động khác (như quay thành tịnh tiến)",
+      "chỉ áp dụng được cho chuyển động thẳng, không áp dụng cho chuyển động quay",
       "chỉ dùng để truyền nguyên vẹn một dạng chuyển động mà không thay đổi bản chất",
-      "hoàn toàn không liên quan đến việc thay đổi dạng chuyển động",
-      "chỉ áp dụng được cho chuyển động thẳng, không áp dụng cho chuyển động quay"
+      "hoàn toàn không liên quan đến việc thay đổi dạng chuyển động"
     ],
     "correctIndex": 0,
     "correctAnswer": "chuyển đổi một dạng chuyển động này thành một dạng chuyển động khác (như quay thành tịnh tiến)",
@@ -2621,8 +2621,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao máy móc thường cần đến cơ cấu truyền chuyển động thay vì nối trực tiếp động cơ với bộ phận công tác?",
     "options": [
       "Vì tốc độ, mô men của động cơ thường không phù hợp trực tiếp với yêu cầu hoạt động của bộ phận công tác, cần có cơ cấu truyền chuyển động để điều chỉnh cho phù hợp",
-      "Vì cơ cấu truyền chuyển động hoàn toàn không mang lại bất kì lợi ích nào cho hoạt động của máy móc",
       "Vì tốc độ, mô men của động cơ luôn luôn hoàn toàn phù hợp trực tiếp với mọi bộ phận công tác mà không cần điều chỉnh",
+      "Vì cơ cấu truyền chuyển động hoàn toàn không mang lại bất kì lợi ích nào cho hoạt động của máy móc",
       "Vì việc nối trực tiếp động cơ với bộ phận công tác luôn luôn hiệu quả hơn nhiều so với sử dụng cơ cấu truyền chuyển động"
     ],
     "correctIndex": 0,
@@ -2662,12 +2662,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc hiểu rõ nguyên lí hoạt động của cơ cấu truyền, biến đổi chuyển động lại giúp ích cho việc chẩn đoán, sửa chữa các sự cố cơ khí trong thực tế?",
     "options": [
-      "Vì khi hiểu rõ nguyên lí hoạt động, người sửa chữa có thể phân tích logic, xác định được nguyên nhân có thể gây ra sự cố dựa trên việc quan sát các biểu hiện bất thường (như tiếng ồn lạ, chuyển động không đúng), từ đó khoanh vùng chính xác bộ phận cần kiểm tra, sửa chữa, thay vì phải kiểm tra một cách ngẫu nhiên, thiếu định hướng toàn bộ hệ thống máy móc phức tạp",
       "Vì việc hiểu rõ nguyên lí hoạt động của cơ cấu truyền, biến đổi chuyển động hoàn toàn không mang lại bất kì lợi ích nào cho việc sửa chữa sự cố cơ khí",
-      "Vì việc sửa chữa sự cố cơ khí hoàn toàn không cần bất kì kiến thức về nguyên lí hoạt động của máy móc",
-      "Vì việc kiểm tra ngẫu nhiên, không có định hướng cụ thể luôn luôn hiệu quả hơn nhiều so với việc phân tích dựa trên hiểu biết về nguyên lí hoạt động"
+      "Vì khi hiểu rõ nguyên lí hoạt động, người sửa chữa có thể phân tích logic, xác định được nguyên nhân có thể gây ra sự cố dựa trên việc quan sát các biểu hiện bất thường (như tiếng ồn lạ, chuyển động không đúng), từ đó khoanh vùng chính xác bộ phận cần kiểm tra, sửa chữa, thay vì phải kiểm tra một cách ngẫu nhiên, thiếu định hướng toàn bộ hệ thống máy móc phức tạp",
+      "Vì việc kiểm tra ngẫu nhiên, không có định hướng cụ thể luôn luôn hiệu quả hơn nhiều so với việc phân tích dựa trên hiểu biết về nguyên lí hoạt động",
+      "Vì việc sửa chữa sự cố cơ khí hoàn toàn không cần bất kì kiến thức về nguyên lí hoạt động của máy móc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì khi hiểu rõ nguyên lí hoạt động, người sửa chữa có thể phân tích logic, xác định được nguyên nhân có thể gây ra sự cố dựa trên việc quan sát các biểu hiện bất thường (như tiếng ồn lạ, chuyển động không đúng), từ đó khoanh vùng chính xác bộ phận cần kiểm tra, sửa chữa, thay vì phải kiểm tra một cách ngẫu nhiên, thiếu định hướng toàn bộ hệ thống máy móc phức tạp",
     "hint": "Khi hiểu rõ nguyên lí hoạt động, người sửa chữa có thể phân tích logic, xác định nguyên nhân dựa trên biểu hiện bất thường, khoanh vùng chính xác bộ phận cần kiểm tra thay vì kiểm tra ngẫu nhiên, thiếu định hướng.",
     "explanation": "Việc hiểu rõ nguyên lí hoạt động của cơ cấu truyền, biến đổi chuyển động giúp ích đáng kể cho việc chẩn đoán, sửa chữa sự cố cơ khí vì khi nắm vững nguyên lí hoạt động của từng loại cơ cấu, người sửa chữa có được một khung tư duy logic để phân tích mối liên hệ nhân quả giữa các biểu hiện bất thường quan sát được trong thực tế (như tiếng ồn lạ phát ra, chuyển động của máy móc không diễn ra đúng như mong đợi, tốc độ hoạt động không ổn định) với những nguyên nhân kĩ thuật cụ thể có khả năng gây ra biểu hiện đó, dựa trên sự hiểu biết về cách thức các bộ phận trong cơ cấu tương tác, phối hợp với nhau trong điều kiện hoạt động bình thường; nhờ khả năng phân tích logic này, người sửa chữa có thể nhanh chóng khoanh vùng, xác định được chính xác hơn bộ phận cụ thể nào trong toàn bộ hệ thống máy móc phức tạp có khả năng cao là nguyên nhân gây ra sự cố, từ đó tập trung nguồn lực, thời gian kiểm tra, sửa chữa vào đúng bộ phận đó, thay vì phải kiểm tra một cách ngẫu nhiên, thiếu định hướng rõ ràng toàn bộ hệ thống máy móc phức tạp (vốn tốn kém nhiều thời gian, công sức mà chưa chắc đã xác định đúng nguyên nhân thực sự); chính vì lợi ích thiết thực này, kiến thức nền tảng về nguyên lí hoạt động của các cơ cấu cơ khí có giá trị ứng dụng cao trong công việc chẩn đoán, sửa chữa sự cố cơ khí thực tế."
@@ -2704,12 +2704,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc học sinh hiểu được nguyên lí chung về sự chuyển đổi năng lượng, chuyển động trong máy móc (thông qua cơ cấu truyền, biến đổi chuyển động) lại có giá trị nền tảng, giúp các em có thể tiếp cận, hiểu được nguyên lí hoạt động của nhiều loại máy móc đa dạng khác nhau mà các em có thể chưa từng gặp trước đó.",
     "options": [
+      "Việc hiểu nguyên lí chung về sự chuyển đổi năng lượng, chuyển động trong máy móc hoàn toàn không giúp ích gì cho việc tìm hiểu nguyên lí hoạt động của những loại máy móc mới, chưa từng gặp trước đó",
       "Dù có vô số loại máy móc khác nhau trong thực tế với hình dạng, ứng dụng cụ thể rất đa dạng, hầu hết chúng đều tuân theo một nguyên lí chung nền tảng, đó là chuyển động, năng lượng cần được truyền tải, điều chỉnh, biến đổi qua các cơ cấu trung gian từ nguồn động lực ban đầu đến bộ phận công tác cuối cùng; khi học sinh nắm vững nguyên lí chung, có tính nền tảng này thông qua việc học về các cơ cấu truyền, biến đổi chuyển động cơ bản, các em có được một khung tư duy, mô hình nhận thức có thể áp dụng linh hoạt để bước đầu phân tích, tìm hiểu nguyên lí hoạt động cơ bản của nhiều loại máy móc mới, đa dạng khác mà các em có thể gặp trong tương lai, thay vì phải học lại từ đầu một cách hoàn toàn riêng biệt đối với từng loại máy móc cụ thể",
       "Mỗi loại máy móc khác nhau đều hoàn toàn tuân theo những nguyên lí hoạt động riêng biệt, không có bất kì điểm chung nào có thể áp dụng chuyển giao giữa các loại máy móc khác nhau",
-      "Việc hiểu nguyên lí chung về sự chuyển đổi năng lượng, chuyển động trong máy móc hoàn toàn không giúp ích gì cho việc tìm hiểu nguyên lí hoạt động của những loại máy móc mới, chưa từng gặp trước đó",
       "Học sinh cần phải học lại hoàn toàn từ đầu, một cách hoàn toàn riêng biệt, độc lập đối với nguyên lí hoạt động của mỗi loại máy móc cụ thể mà không có bất kì kiến thức nền tảng chung nào có thể áp dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Dù có vô số loại máy móc khác nhau trong thực tế với hình dạng, ứng dụng cụ thể rất đa dạng, hầu hết chúng đều tuân theo một nguyên lí chung nền tảng, đó là chuyển động, năng lượng cần được truyền tải, điều chỉnh, biến đổi qua các cơ cấu trung gian từ nguồn động lực ban đầu đến bộ phận công tác cuối cùng; khi học sinh nắm vững nguyên lí chung, có tính nền tảng này thông qua việc học về các cơ cấu truyền, biến đổi chuyển động cơ bản, các em có được một khung tư duy, mô hình nhận thức có thể áp dụng linh hoạt để bước đầu phân tích, tìm hiểu nguyên lí hoạt động cơ bản của nhiều loại máy móc mới, đa dạng khác mà các em có thể gặp trong tương lai, thay vì phải học lại từ đầu một cách hoàn toàn riêng biệt đối với từng loại máy móc cụ thể",
     "hint": "Dù có vô số loại máy móc đa dạng, hầu hết đều tuân theo nguyên lí chung nền tảng về việc chuyển động, năng lượng cần được truyền tải, điều chỉnh qua các cơ cấu trung gian, học sinh nắm vững nguyên lí này có khung tư duy áp dụng cho nhiều loại máy móc mới.",
     "explanation": "Việc học sinh hiểu được nguyên lí chung về sự chuyển đổi năng lượng, chuyển động trong máy móc có giá trị nền tảng quan trọng vì mặc dù trong thực tế tồn tại vô số loại máy móc khác nhau, với hình dạng bên ngoài, ứng dụng cụ thể vô cùng đa dạng, phong phú (từ máy móc đơn giản trong đời sống hằng ngày đến những cỗ máy công nghiệp phức tạp), phần lớn những máy móc này, xét về bản chất hoạt động cốt lõi, đều tuân theo một nguyên lí chung, mang tính nền tảng: đó là quá trình năng lượng, chuyển động cần được tạo ra từ một nguồn động lực ban đầu (thường là động cơ), sau đó được truyền tải, điều chỉnh các thông số phù hợp (thông qua cơ cấu truyền chuyển động), và trong nhiều trường hợp còn cần được chuyển đổi sang một dạng thức chuyển động khác (thông qua cơ cấu biến đổi chuyển động) trước khi đến được bộ phận công tác cuối cùng, nơi thực hiện chức năng, nhiệm vụ cụ thể mà máy móc đó được thiết kế để thực hiện; khi học sinh được học tập, nắm vững một cách chắc chắn nguyên lí chung, có tính nền tảng, phổ quát này thông qua việc tìm hiểu về các loại cơ cấu truyền, biến đổi chuyển động cơ bản, phổ biến, các em không chỉ đơn thuần ghi nhớ được kiến thức cụ thể về những cơ cấu đã học, mà quan trọng hơn, còn xây dựng được một khung tư duy, một mô hình nhận thức tổng quát có khả năng áp dụng linh hoạt để bước đầu tiếp cận, phân tích, tìm hiểu được nguyên lí hoạt động cơ bản của nhiều loại máy móc khác, đa dạng, thậm chí là những loại máy móc hoàn toàn mới mà các em chưa từng được học, tiếp xúc trước đó trong tương lai, bằng cách đặt câu hỏi, phân tích theo đúng khung tư duy chung đã được hình thành (như tìm hiểu xem nguồn động lực của máy móc đó là gì, chuyển động được truyền tải, điều chỉnh, biến đổi qua những cơ cấu nào trước khi đến bộ phận công tác cuối cùng), thay vì phải bắt đầu học lại hoàn toàn từ con số không, một cách hoàn toàn riêng biệt, tách rời đối với nguyên lí hoạt động của từng loại máy móc cụ thể mà không có bất kì nền tảng tư duy chung nào có thể vận dụng, kế thừa từ những kiến thức đã học trước đó."
@@ -2726,8 +2726,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Tỉ số truyền trong cơ cấu truyền chuyển động thể hiện",
     "options": [
       "mối quan hệ giữa tốc độ của bộ phận chủ động và bộ phận bị động",
-      "màu sắc của các bộ phận trong cơ cấu truyền động",
       "giá thành sản xuất của cơ cấu truyền động đó",
+      "màu sắc của các bộ phận trong cơ cấu truyền động",
       "khối lượng riêng của vật liệu chế tạo cơ cấu"
     ],
     "correctIndex": 0,
@@ -2746,12 +2746,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cơ cấu cam là một dạng cơ cấu",
     "options": [
-      "biến đổi chuyển động, thường chuyển đổi chuyển động quay thành chuyển động tịnh tiến theo quy luật nhất định",
       "chỉ dùng để truyền nguyên vẹn chuyển động mà không biến đổi",
       "hoàn toàn không có bất kì ứng dụng thực tế nào",
-      "chỉ áp dụng cho chuyển động thẳng đều, không áp dụng cho chuyển động quay"
+      "chỉ áp dụng cho chuyển động thẳng đều, không áp dụng cho chuyển động quay",
+      "biến đổi chuyển động, thường chuyển đổi chuyển động quay thành chuyển động tịnh tiến theo quy luật nhất định"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "biến đổi chuyển động, thường chuyển đổi chuyển động quay thành chuyển động tịnh tiến theo quy luật nhất định",
     "hint": "Cơ cấu cam là cơ cấu biến đổi chuyển động, thường chuyển đổi chuyển động quay thành chuyển động tịnh tiến theo quy luật nhất định.",
     "explanation": "Cơ cấu cam là một dạng cơ cấu biến đổi chuyển động, thường chuyển đổi chuyển động quay đều của cam thành chuyển động tịnh tiến theo quy luật nhất định của cần đẩy, ứng dụng trong nhiều loại máy móc."
@@ -2767,12 +2767,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc bảo dưỡng định kì các cơ cấu truyền, biến đổi chuyển động (tra dầu mỡ, kiểm tra độ mòn) lại quan trọng đối với hiệu quả hoạt động lâu dài của máy móc?",
     "options": [
-      "Vì các cơ cấu này hoạt động liên tục với các bộ phận chuyển động tương đối, ma sát và mài mòn tích luỹ theo thời gian nếu không được bảo dưỡng có thể gây giảm hiệu suất, hư hỏng nghiêm trọng cho máy móc",
-      "Vì việc bảo dưỡng định kì hoàn toàn không mang lại bất kì lợi ích nào cho hiệu quả hoạt động của máy móc",
       "Vì các cơ cấu truyền, biến đổi chuyển động không bao giờ bị mài mòn hay hư hỏng trong quá trình sử dụng",
-      "Vì chỉ cần bảo dưỡng một lần duy nhất khi mới lắp đặt là đã đủ cho toàn bộ thời gian sử dụng của máy móc"
+      "Vì việc bảo dưỡng định kì hoàn toàn không mang lại bất kì lợi ích nào cho hiệu quả hoạt động của máy móc",
+      "Vì chỉ cần bảo dưỡng một lần duy nhất khi mới lắp đặt là đã đủ cho toàn bộ thời gian sử dụng của máy móc",
+      "Vì các cơ cấu này hoạt động liên tục với các bộ phận chuyển động tương đối, ma sát và mài mòn tích luỹ theo thời gian nếu không được bảo dưỡng có thể gây giảm hiệu suất, hư hỏng nghiêm trọng cho máy móc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì các cơ cấu này hoạt động liên tục với các bộ phận chuyển động tương đối, ma sát và mài mòn tích luỹ theo thời gian nếu không được bảo dưỡng có thể gây giảm hiệu suất, hư hỏng nghiêm trọng cho máy móc",
     "hint": "Các cơ cấu này hoạt động liên tục với các bộ phận chuyển động tương đối, ma sát và mài mòn tích luỹ theo thời gian nếu không được bảo dưỡng có thể gây giảm hiệu suất, hư hỏng.",
     "explanation": "Bảo dưỡng định kì giúp phát hiện sớm dấu hiệu mài mòn, giảm ma sát thông qua bôi trơn, từ đó kéo dài tuổi thọ và duy trì hiệu suất hoạt động ổn định cho máy móc."
@@ -2788,12 +2788,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bộ truyền động đai gồm các bộ phận chính là",
     "options": [
-      "bánh đai chủ động, bánh đai bị động, dây đai truyền động",
-      "chỉ duy nhất một bánh đai, không cần dây đai truyền động",
+      "hoàn toàn không có bất kì bộ phận cụ thể nào",
       "chỉ dây đai truyền động, không có bất kì bánh đai nào",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào"
+      "chỉ duy nhất một bánh đai, không cần dây đai truyền động",
+      "bánh đai chủ động, bánh đai bị động, dây đai truyền động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bánh đai chủ động, bánh đai bị động, dây đai truyền động",
     "hint": "Bộ truyền động đai gồm bánh đai chủ động, bánh đai bị động, dây đai truyền động.",
     "explanation": "Bộ truyền động đai gồm các bộ phận chính là bánh đai chủ động (nối với nguồn động lực), bánh đai bị động (nối với bộ phận cần truyền động), và dây đai truyền động (kết nối, truyền chuyển động giữa hai bánh đai)."
@@ -2810,9 +2810,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Bộ truyền động xích gồm các bộ phận chính là",
     "options": [
       "đĩa xích chủ động, đĩa xích bị động, dây xích truyền động",
+      "hoàn toàn không có bất kì bộ phận cụ thể nào",
       "chỉ duy nhất một đĩa xích, không cần dây xích truyền động",
-      "chỉ dây xích truyền động, không có bất kì đĩa xích nào",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào"
+      "chỉ dây xích truyền động, không có bất kì đĩa xích nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "đĩa xích chủ động, đĩa xích bị động, dây xích truyền động",
@@ -2831,9 +2831,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Ưu điểm nổi bật của bộ truyền động xích so với bộ truyền động đai là",
     "options": [
       "khả năng truyền động chính xác hơn, ít bị trượt trong quá trình hoạt động",
-      "luôn luôn có giá thành rẻ hơn nhiều so với bộ truyền động đai",
       "hoàn toàn không cần bảo dưỡng, bôi trơn trong suốt quá trình sử dụng",
-      "chỉ có thể sử dụng cho khoảng cách truyền động rất ngắn"
+      "chỉ có thể sử dụng cho khoảng cách truyền động rất ngắn",
+      "luôn luôn có giá thành rẻ hơn nhiều so với bộ truyền động đai"
     ],
     "correctIndex": 0,
     "correctAnswer": "khả năng truyền động chính xác hơn, ít bị trượt trong quá trình hoạt động",
@@ -2851,12 +2851,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ứng dụng phổ biến của bộ truyền động xích có thể thấy ở",
     "options": [
-      "xe đạp (truyền chuyển động từ bàn đạp đến bánh xe sau)",
-      "chỉ trong các thiết bị hoàn toàn tĩnh, không có bất kì chuyển động nào",
       "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
-      "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống"
+      "chỉ trong các thiết bị hoàn toàn tĩnh, không có bất kì chuyển động nào",
+      "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống",
+      "xe đạp (truyền chuyển động từ bàn đạp đến bánh xe sau)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "xe đạp (truyền chuyển động từ bàn đạp đến bánh xe sau)",
     "hint": "Ứng dụng phổ biến có thể thấy ở xe đạp, truyền chuyển động từ bàn đạp đến bánh xe sau.",
     "explanation": "Ứng dụng phổ biến của bộ truyền động xích có thể thấy ở xe đạp, nơi xích truyền chuyển động từ đĩa xích gắn với bàn đạp đến líp xích gắn với bánh xe sau, giúp xe di chuyển khi người đi xe đạp bàn đạp."
@@ -2872,12 +2872,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao bộ truyền động đai, dù có thể xảy ra hiện tượng trượt (ít chính xác hơn xích), vẫn được sử dụng rộng rãi trong nhiều ứng dụng, đặc biệt là những nơi cần truyền động êm, giảm chấn động?",
     "options": [
-      "Vì dây đai được làm từ vật liệu có tính đàn hồi (như cao su, vải), có khả năng hấp thụ một phần chấn động, dao động đột ngột trong quá trình truyền động, giúp quá trình truyền động diễn ra êm ái hơn, giảm tiếng ồn, rung động so với bộ truyền động xích (vốn có các mắt xích cứng, có thể gây va đập, tiếng ồn khi ăn khớp với răng đĩa xích), tính chất này đặc biệt có giá trị trong những ứng dụng cần sự êm ái, giảm chấn động là ưu tiên quan trọng",
       "Vì bộ truyền động đai hoàn toàn không có bất kì ưu điểm nào so với bộ truyền động xích trong mọi trường hợp",
-      "Vì việc truyền động chính xác tuyệt đối luôn luôn là yêu cầu quan trọng nhất trong mọi ứng dụng cơ khí, không có ngoại lệ",
-      "Vì bộ truyền động xích luôn luôn êm ái, giảm chấn động tốt hơn nhiều so với bộ truyền động đai trong mọi trường hợp"
+      "Vì bộ truyền động xích luôn luôn êm ái, giảm chấn động tốt hơn nhiều so với bộ truyền động đai trong mọi trường hợp",
+      "Vì dây đai được làm từ vật liệu có tính đàn hồi (như cao su, vải), có khả năng hấp thụ một phần chấn động, dao động đột ngột trong quá trình truyền động, giúp quá trình truyền động diễn ra êm ái hơn, giảm tiếng ồn, rung động so với bộ truyền động xích (vốn có các mắt xích cứng, có thể gây va đập, tiếng ồn khi ăn khớp với răng đĩa xích), tính chất này đặc biệt có giá trị trong những ứng dụng cần sự êm ái, giảm chấn động là ưu tiên quan trọng",
+      "Vì việc truyền động chính xác tuyệt đối luôn luôn là yêu cầu quan trọng nhất trong mọi ứng dụng cơ khí, không có ngoại lệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì dây đai được làm từ vật liệu có tính đàn hồi (như cao su, vải), có khả năng hấp thụ một phần chấn động, dao động đột ngột trong quá trình truyền động, giúp quá trình truyền động diễn ra êm ái hơn, giảm tiếng ồn, rung động so với bộ truyền động xích (vốn có các mắt xích cứng, có thể gây va đập, tiếng ồn khi ăn khớp với răng đĩa xích), tính chất này đặc biệt có giá trị trong những ứng dụng cần sự êm ái, giảm chấn động là ưu tiên quan trọng",
     "hint": "Dây đai được làm từ vật liệu có tính đàn hồi, có khả năng hấp thụ một phần chấn động, dao động đột ngột trong quá trình truyền động, giúp truyền động êm ái hơn, giảm tiếng ồn, rung động so với xích có mắt xích cứng.",
     "explanation": "Bộ truyền động đai vẫn được sử dụng rộng rãi dù có thể xảy ra hiện tượng trượt vì đặc tính vật liệu của dây đai (thường làm từ cao su, vải, hoặc các vật liệu tổng hợp có tính đàn hồi) mang lại một lợi ích quan trọng khác mà bộ truyền động xích khó có thể đạt được ở mức độ tương tự, đó là khả năng hấp thụ, giảm bớt một phần các chấn động, dao động đột ngột có thể phát sinh trong quá trình truyền động (ví dụ khi tốc độ hoặc tải trọng thay đổi đột ngột); nhờ tính chất đàn hồi này, quá trình truyền động thông qua bộ truyền đai thường diễn ra êm ái hơn, ít gây ra tiếng ồn, rung động khó chịu so với bộ truyền động xích, vốn sử dụng các mắt xích cứng, kim loại, có thể tạo ra tiếng ồn, va đập nhất định mỗi khi các mắt xích ăn khớp với răng của đĩa xích trong quá trình hoạt động; chính vì lợi ích đặc biệt về tính êm ái, khả năng giảm chấn động này, trong nhiều ứng dụng thực tế mà yêu cầu về sự êm ái, giảm thiểu tiếng ồn, rung động được ưu tiên quan trọng hơn so với yêu cầu về độ chính xác tuyệt đối trong truyền động, bộ truyền động đai vẫn là lựa chọn phù hợp, được ưa chuộng sử dụng, dù có thể tồn tại một mức độ trượt nhất định, kém chính xác hơn so với bộ truyền động xích trong một số điều kiện hoạt động cụ thể."
@@ -2936,8 +2936,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Đai truyền động thường được chế tạo từ vật liệu",
     "options": [
       "cao su, vải hoặc các vật liệu tổng hợp có tính đàn hồi",
-      "chỉ duy nhất kim loại cứng, không có tính đàn hồi",
       "gỗ tự nhiên, không qua bất kì xử lí nào",
+      "chỉ duy nhất kim loại cứng, không có tính đàn hồi",
       "thuỷ tinh, hoàn toàn không có tính đàn hồi"
     ],
     "correctIndex": 0,
@@ -2956,12 +2956,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Xích truyền động thường được làm từ",
     "options": [
-      "kim loại, gồm các mắt xích liên kết với nhau",
-      "cao su mềm, không có bất kì mắt xích kim loại nào",
+      "gỗ tự nhiên, không qua bất kì xử lí cơ khí nào",
       "vải dệt, hoàn toàn không có thành phần kim loại",
-      "gỗ tự nhiên, không qua bất kì xử lí cơ khí nào"
+      "kim loại, gồm các mắt xích liên kết với nhau",
+      "cao su mềm, không có bất kì mắt xích kim loại nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kim loại, gồm các mắt xích liên kết với nhau",
     "hint": "Xích truyền động thường được làm từ kim loại, gồm các mắt xích liên kết với nhau.",
     "explanation": "Xích truyền động thường được làm từ kim loại, gồm các mắt xích liên kết với nhau, ăn khớp với răng của đĩa xích để truyền chuyển động chính xác."
@@ -2979,8 +2979,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Vì đai và xích là các bộ phận trung gian linh hoạt, có thể kéo dài để nối hai trục ở khoảng cách xa nhau, trong khi bánh răng cần ăn khớp trực tiếp nên khoảng cách giữa hai trục bị giới hạn bởi kích thước của các bánh răng",
       "Vì bộ truyền động đai, xích hoàn toàn không thể sử dụng cho bất kì khoảng cách nào giữa hai trục",
-      "Vì bộ truyền động bánh răng luôn luôn có thể sử dụng cho khoảng cách xa hơn nhiều so với đai, xích",
-      "Vì khoảng cách giữa hai trục hoàn toàn không có bất kì ảnh hưởng nào đến việc lựa chọn loại cơ cấu truyền động"
+      "Vì khoảng cách giữa hai trục hoàn toàn không có bất kì ảnh hưởng nào đến việc lựa chọn loại cơ cấu truyền động",
+      "Vì bộ truyền động bánh răng luôn luôn có thể sử dụng cho khoảng cách xa hơn nhiều so với đai, xích"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì đai và xích là các bộ phận trung gian linh hoạt, có thể kéo dài để nối hai trục ở khoảng cách xa nhau, trong khi bánh răng cần ăn khớp trực tiếp nên khoảng cách giữa hai trục bị giới hạn bởi kích thước của các bánh răng",
@@ -2998,12 +2998,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bộ truyền động bánh răng gồm các bộ phận chính là",
     "options": [
-      "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau",
+      "hoàn toàn không có bất kì bộ phận cụ thể nào",
       "chỉ duy nhất một bánh răng, không cần bánh răng thứ hai",
-      "dây đai và bánh đai, không liên quan đến bánh răng",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào"
+      "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau",
+      "dây đai và bánh đai, không liên quan đến bánh răng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau",
     "hint": "Bộ truyền động bánh răng gồm bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau.",
     "explanation": "Bộ truyền động bánh răng gồm các bộ phận chính là bánh răng chủ động và bánh răng bị động, hai bánh răng này ăn khớp trực tiếp với nhau thông qua các răng trên bề mặt để truyền chuyển động."
@@ -3019,12 +3019,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ưu điểm nổi bật của bộ truyền động bánh răng là",
     "options": [
+      "chỉ có thể sử dụng cho tốc độ truyền động rất chậm",
       "truyền động chính xác, hiệu suất cao, hầu như không có hiện tượng trượt",
-      "luôn luôn có giá thành rẻ hơn nhiều so với mọi loại cơ cấu truyền động khác",
       "hoàn toàn không cần bảo dưỡng, bôi trơn trong suốt quá trình sử dụng",
-      "chỉ có thể sử dụng cho tốc độ truyền động rất chậm"
+      "luôn luôn có giá thành rẻ hơn nhiều so với mọi loại cơ cấu truyền động khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "truyền động chính xác, hiệu suất cao, hầu như không có hiện tượng trượt",
     "hint": "Ưu điểm nổi bật là truyền động chính xác, hiệu suất cao, hầu như không có hiện tượng trượt.",
     "explanation": "Ưu điểm nổi bật của bộ truyền động bánh răng là truyền động chính xác, hiệu suất cao, hầu như không có hiện tượng trượt nhờ cơ chế ăn khớp trực tiếp giữa các răng, phù hợp cho nhiều ứng dụng đòi hỏi độ chính xác cao."
@@ -3040,12 +3040,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Tỉ số truyền của bộ truyền động bánh răng phụ thuộc vào",
     "options": [
-      "số răng của bánh răng chủ động và bánh răng bị động",
-      "màu sắc của bánh răng",
       "khối lượng riêng của vật liệu chế tạo bánh răng",
-      "giá thành sản xuất của bộ truyền động"
+      "màu sắc của bánh răng",
+      "giá thành sản xuất của bộ truyền động",
+      "số răng của bánh răng chủ động và bánh răng bị động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "số răng của bánh răng chủ động và bánh răng bị động",
     "hint": "Tỉ số truyền phụ thuộc vào số răng của bánh răng chủ động và bánh răng bị động.",
     "explanation": "Tỉ số truyền của bộ truyền động bánh răng phụ thuộc vào tỉ lệ số răng giữa bánh răng chủ động và bánh răng bị động, quyết định mức độ thay đổi tốc độ quay giữa hai trục."
@@ -3063,8 +3063,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "hộp số của xe ô tô, xe máy",
       "chỉ trong các thiết bị hoàn toàn tĩnh, không có bất kì chuyển động nào",
-      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
-      "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống"
+      "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống",
+      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế"
     ],
     "correctIndex": 0,
     "correctAnswer": "hộp số của xe ô tô, xe máy",
@@ -3145,12 +3145,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục",
     "options": [
-      "cắt nhau, thường vuông góc với nhau",
-      "song song với nhau, không bao giờ cắt nhau",
       "trùng nhau hoàn toàn, không có bất kì góc lệch nào",
+      "song song với nhau, không bao giờ cắt nhau",
+      "cắt nhau, thường vuông góc với nhau",
       "chỉ áp dụng cho hai trục song song và cùng phương"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "cắt nhau, thường vuông góc với nhau",
     "hint": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục cắt nhau, thường vuông góc với nhau.",
     "explanation": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục cắt nhau, thường vuông góc với nhau, khác với bánh răng trụ chỉ dùng cho hai trục song song."
@@ -3166,12 +3166,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bánh răng trụ răng thẳng thường được sử dụng để truyền chuyển động giữa hai trục",
     "options": [
+      "hoàn toàn không xác định được vị trí tương đối",
       "song song với nhau",
-      "vuông góc với nhau",
       "chéo nhau trong không gian ba chiều",
-      "hoàn toàn không xác định được vị trí tương đối"
+      "vuông góc với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "song song với nhau",
     "hint": "Bánh răng trụ răng thẳng thường được sử dụng để truyền chuyển động giữa hai trục song song với nhau.",
     "explanation": "Bánh răng trụ răng thẳng thường được sử dụng để truyền chuyển động giữa hai trục song song với nhau, là loại bánh răng phổ biến nhất trong các hộp số cơ khí."
@@ -3188,8 +3188,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao trong hộp số xe đạp nhiều tốc độ, việc sử dụng các đĩa xích hoặc líp xích có số răng khác nhau lại giúp người đi xe điều chỉnh được mức độ nhẹ nhàng khi đạp xe trên các địa hình khác nhau?",
     "options": [
       "Vì thay đổi tỉ số truyền giữa đĩa xích và líp xích làm thay đổi mối quan hệ giữa lực đạp và tốc độ bánh xe, khi cần đạp nhẹ hơn khi leo dốc có thể chọn tỉ số truyền phù hợp để giảm lực cần thiết dù tốc độ bánh xe chậm hơn",
-      "Vì việc thay đổi số răng của đĩa xích, líp xích hoàn toàn không có bất kì ảnh hưởng nào đến lực đạp xe cần thiết",
       "Vì mọi địa hình đều đòi hỏi cùng một mức lực đạp xe giống hệt nhau, không cần điều chỉnh tỉ số truyền",
+      "Vì việc thay đổi số răng của đĩa xích, líp xích hoàn toàn không có bất kì ảnh hưởng nào đến lực đạp xe cần thiết",
       "Vì chỉ cần sử dụng một tỉ số truyền cố định duy nhất là đã đủ để đạp xe hiệu quả trên mọi địa hình"
     ],
     "correctIndex": 0,
@@ -3209,8 +3209,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Cơ cấu tay quay - con trượt gồm các bộ phận chính là",
     "options": [
       "tay quay, thanh truyền, con trượt",
-      "chỉ duy nhất tay quay, không có bất kì bộ phận nào khác",
       "chỉ con trượt, không cần tay quay hay thanh truyền",
+      "chỉ duy nhất tay quay, không có bất kì bộ phận nào khác",
       "hoàn toàn không có bất kì bộ phận cụ thể nào"
     ],
     "correctIndex": 0,
@@ -3229,12 +3229,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cơ cấu tay quay - con trượt có chức năng",
     "options": [
-      "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
-      "chỉ dùng để duy trì nguyên vẹn chuyển động quay mà không biến đổi",
       "hoàn toàn không có bất kì chức năng thực tế nào trong máy móc",
-      "chỉ dùng để dừng hoàn toàn mọi chuyển động trong hệ thống"
+      "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
+      "chỉ dùng để dừng hoàn toàn mọi chuyển động trong hệ thống",
+      "chỉ dùng để duy trì nguyên vẹn chuyển động quay mà không biến đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
     "hint": "Cơ cấu này biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại).",
     "explanation": "Cơ cấu tay quay - con trượt có chức năng biến đổi chuyển động quay tròn liên tục của tay quay thành chuyển động tịnh tiến qua lại của con trượt (hoặc ngược lại, biến chuyển động tịnh tiến thành chuyển động quay)."
@@ -3250,12 +3250,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ứng dụng phổ biến của cơ cấu tay quay - con trượt là",
     "options": [
-      "động cơ đốt trong (chuyển đổi giữa chuyển động của pit-tông và trục khuỷu)",
-      "chỉ trong các thiết bị hoàn toàn tĩnh, không có bất kì chuyển động nào",
       "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
-      "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống"
+      "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống",
+      "động cơ đốt trong (chuyển đổi giữa chuyển động của pit-tông và trục khuỷu)",
+      "chỉ trong các thiết bị hoàn toàn tĩnh, không có bất kì chuyển động nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "động cơ đốt trong (chuyển đổi giữa chuyển động của pit-tông và trục khuỷu)",
     "hint": "Ứng dụng phổ biến là trong động cơ đốt trong, chuyển đổi giữa chuyển động của pit-tông và trục khuỷu.",
     "explanation": "Ứng dụng phổ biến của cơ cấu tay quay - con trượt là trong động cơ đốt trong, nơi chuyển động tịnh tiến của pit-tông (con trượt) được chuyển đổi thành chuyển động quay của trục khuỷu (thông qua tay quay, thanh truyền)."
@@ -3271,12 +3271,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Máy khâu đạp chân sử dụng cơ cấu tay quay - con trượt để",
     "options": [
+      "chỉ dùng để dừng hoạt động của máy khâu khi cần thiết",
       "biến đổi chuyển động đạp chân (tịnh tiến hoặc lắc) thành chuyển động quay của bánh đà",
       "chỉ dùng để trang trí bên ngoài máy khâu",
-      "hoàn toàn không liên quan đến việc vận hành của máy khâu",
-      "chỉ dùng để dừng hoạt động của máy khâu khi cần thiết"
+      "hoàn toàn không liên quan đến việc vận hành của máy khâu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "biến đổi chuyển động đạp chân (tịnh tiến hoặc lắc) thành chuyển động quay của bánh đà",
     "hint": "Cơ cấu này biến đổi chuyển động đạp chân thành chuyển động quay của bánh đà.",
     "explanation": "Máy khâu đạp chân sử dụng cơ cấu tay quay - con trượt (hoặc cơ cấu tương tự) để biến đổi chuyển động đạp chân của người sử dụng thành chuyển động quay của bánh đà, từ đó vận hành kim khâu."
@@ -3335,9 +3335,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Đánh giá vì sao việc học sinh được thực hành lắp ráp, quan sát trực tiếp một mô hình cơ cấu tay quay - con trượt đơn giản lại giúp các em hiểu sâu sắc hơn nhiều về nguyên lí chuyển đổi chuyển động so với chỉ học qua hình vẽ, mô tả lí thuyết.",
     "options": [
       "Việc thực hành lắp ráp, quan sát trực tiếp một mô hình vật lí cho phép học sinh trải nghiệm một cách sinh động, đa giác quan về cách các bộ phận của cơ cấu tương tác, chuyển động với nhau trong không gian ba chiều thực tế, cũng như tự tay cảm nhận được mối quan hệ động học giữa chuyển động quay của tay quay và chuyển động tịnh tiến tương ứng của con trượt, trải nghiệm trực tiếp, cụ thể này giúp hình thành một sự hiểu biết sâu sắc, trực quan hơn nhiều so với việc chỉ quan sát hình vẽ tĩnh hoặc đọc mô tả lí thuyết trừu tượng về nguyên lí hoạt động của cơ cấu",
-      "Việc thực hành lắp ráp, quan sát trực tiếp mô hình cơ cấu hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ học qua hình vẽ, mô tả lí thuyết",
       "Việc chỉ học qua hình vẽ, mô tả lí thuyết luôn luôn giúp học sinh hiểu sâu sắc hơn nhiều so với việc thực hành lắp ráp, quan sát trực tiếp mô hình thực tế",
-      "Nguyên lí chuyển đổi chuyển động của cơ cấu tay quay - con trượt hoàn toàn không thể được minh hoạ, thể hiện thông qua bất kì mô hình thực hành cụ thể nào"
+      "Nguyên lí chuyển đổi chuyển động của cơ cấu tay quay - con trượt hoàn toàn không thể được minh hoạ, thể hiện thông qua bất kì mô hình thực hành cụ thể nào",
+      "Việc thực hành lắp ráp, quan sát trực tiếp mô hình cơ cấu hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ học qua hình vẽ, mô tả lí thuyết"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc thực hành lắp ráp, quan sát trực tiếp một mô hình vật lí cho phép học sinh trải nghiệm một cách sinh động, đa giác quan về cách các bộ phận của cơ cấu tương tác, chuyển động với nhau trong không gian ba chiều thực tế, cũng như tự tay cảm nhận được mối quan hệ động học giữa chuyển động quay của tay quay và chuyển động tịnh tiến tương ứng của con trượt, trải nghiệm trực tiếp, cụ thể này giúp hình thành một sự hiểu biết sâu sắc, trực quan hơn nhiều so với việc chỉ quan sát hình vẽ tĩnh hoặc đọc mô tả lí thuyết trừu tượng về nguyên lí hoạt động của cơ cấu",
@@ -3356,9 +3356,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Cơ cấu culit là một biến thể của cơ cấu tay quay - con trượt, thường được ứng dụng trong",
     "options": [
       "máy bào, máy xọc để tạo chuyển động tịnh tiến với hành trình không đều",
-      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật",
+      "hoàn toàn không có bất kì ứng dụng thực tế nào",
       "chỉ trong động cơ đốt trong, không có ứng dụng nào khác",
-      "hoàn toàn không có bất kì ứng dụng thực tế nào"
+      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật"
     ],
     "correctIndex": 0,
     "correctAnswer": "máy bào, máy xọc để tạo chuyển động tịnh tiến với hành trình không đều",
@@ -3376,12 +3376,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Điểm chết trên và điểm chết dưới trong cơ cấu tay quay - con trượt là",
     "options": [
-      "hai vị trí giới hạn mà con trượt di chuyển đến, tại đó vận tốc của con trượt bằng 0",
-      "hai vị trí bất kì trên đường đi của con trượt, không có ý nghĩa đặc biệt",
       "chỉ áp dụng cho tay quay, không liên quan đến con trượt",
-      "hoàn toàn không tồn tại trong cơ cấu tay quay - con trượt"
+      "hai vị trí bất kì trên đường đi của con trượt, không có ý nghĩa đặc biệt",
+      "hoàn toàn không tồn tại trong cơ cấu tay quay - con trượt",
+      "hai vị trí giới hạn mà con trượt di chuyển đến, tại đó vận tốc của con trượt bằng 0"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hai vị trí giới hạn mà con trượt di chuyển đến, tại đó vận tốc của con trượt bằng 0",
     "hint": "Đây là hai vị trí giới hạn mà con trượt di chuyển đến, tại đó vận tốc của con trượt bằng 0.",
     "explanation": "Điểm chết trên và điểm chết dưới là hai vị trí giới hạn mà con trượt di chuyển đến trong hành trình của nó, tại đó vận tốc tức thời của con trượt bằng 0 trước khi đổi chiều chuyển động."
@@ -3418,12 +3418,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Trong bối cảnh công nghiệp hiện đại, ngành cơ khí ngày càng gắn liền với",
     "options": [
-      "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
-      "việc hoàn toàn loại bỏ mọi ứng dụng công nghệ hiện đại",
       "chỉ duy trì phương pháp sản xuất thủ công truyền thống, không có bất kì sự thay đổi nào",
+      "việc hoàn toàn loại bỏ mọi ứng dụng công nghệ hiện đại",
+      "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
       "hoàn toàn không liên quan đến bất kì công nghệ hiện đại nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
     "hint": "Ngành cơ khí ngày càng gắn liền với việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất.",
     "explanation": "Trong bối cảnh công nghiệp hiện đại, ngành cơ khí ngày càng gắn liền với việc ứng dụng tự động hoá, công nghệ số (như robot công nghiệp, máy CNC) vào quá trình sản xuất, nâng cao năng suất, độ chính xác."
@@ -3439,12 +3439,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Kĩ sư cơ khí trong bối cảnh hiện đại thường cần có thêm kiến thức về",
     "options": [
+      "chỉ cần kiến thức về ẩm thực, không liên quan đến cơ khí",
       "công nghệ tự động hoá, lập trình điều khiển máy móc",
       "chỉ cần kiến thức về hội hoạ, không liên quan đến kĩ thuật",
-      "hoàn toàn không cần bất kì kiến thức bổ sung nào so với trước đây",
-      "chỉ cần kiến thức về ẩm thực, không liên quan đến cơ khí"
+      "hoàn toàn không cần bất kì kiến thức bổ sung nào so với trước đây"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "công nghệ tự động hoá, lập trình điều khiển máy móc",
     "hint": "Kĩ sư cơ khí hiện đại thường cần có thêm kiến thức về công nghệ tự động hoá, lập trình điều khiển máy móc.",
     "explanation": "Kĩ sư cơ khí trong bối cảnh hiện đại thường cần có thêm kiến thức về công nghệ tự động hoá, lập trình điều khiển máy móc, giúp thích ứng với xu hướng ứng dụng công nghệ số ngày càng phổ biến trong ngành."
@@ -3460,12 +3460,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cơ hội nghề nghiệp trong lĩnh vực cơ khí hiện nay",
     "options": [
-      "ngày càng đa dạng, mở rộng sang nhiều lĩnh vực liên quan đến tự động hoá, công nghệ",
-      "hoàn toàn không có bất kì cơ hội phát triển nào trong tương lai",
       "chỉ giới hạn trong phạm vi rất hẹp, không có bất kì sự đa dạng nào",
-      "đang hoàn toàn biến mất, không còn bất kì nhu cầu nhân lực nào"
+      "đang hoàn toàn biến mất, không còn bất kì nhu cầu nhân lực nào",
+      "hoàn toàn không có bất kì cơ hội phát triển nào trong tương lai",
+      "ngày càng đa dạng, mở rộng sang nhiều lĩnh vực liên quan đến tự động hoá, công nghệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "ngày càng đa dạng, mở rộng sang nhiều lĩnh vực liên quan đến tự động hoá, công nghệ",
     "hint": "Cơ hội nghề nghiệp ngày càng đa dạng, mở rộng sang nhiều lĩnh vực liên quan đến tự động hoá, công nghệ.",
     "explanation": "Cơ hội nghề nghiệp trong lĩnh vực cơ khí hiện nay ngày càng đa dạng, mở rộng sang nhiều lĩnh vực liên quan đến tự động hoá, công nghệ, tạo ra nhiều vị trí công việc mới đòi hỏi kết hợp kiến thức cơ khí truyền thống với công nghệ hiện đại."
@@ -3482,9 +3482,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Việc học sinh trang bị thêm kiến thức về công nghệ thông tin, tự động hoá bên cạnh kiến thức cơ khí truyền thống có ý nghĩa",
     "options": [
       "giúp mở rộng cơ hội nghề nghiệp, thích ứng tốt hơn với xu hướng phát triển của ngành",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc phát triển nghề nghiệp",
+      "khiến học sinh mất tập trung, không nên trang bị thêm bất kì kiến thức nào khác",
       "chỉ có ý nghĩa đối với những học sinh không có định hướng theo ngành cơ khí",
-      "khiến học sinh mất tập trung, không nên trang bị thêm bất kì kiến thức nào khác"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc phát triển nghề nghiệp"
     ],
     "correctIndex": 0,
     "correctAnswer": "giúp mở rộng cơ hội nghề nghiệp, thích ứng tốt hơn với xu hướng phát triển của ngành",
@@ -3502,12 +3502,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao sự kết hợp giữa kiến thức cơ khí truyền thống và kiến thức về tự động hoá, công nghệ số lại trở thành một yêu cầu ngày càng quan trọng đối với người làm việc trong ngành cơ khí hiện đại?",
     "options": [
+      "Vì ngành cơ khí hiện đại hoàn toàn không có bất kì sự thay đổi nào so với ngành cơ khí truyền thống trước đây",
       "Vì ngành cơ khí hiện đại ngày càng ứng dụng rộng rãi các công nghệ tự động hoá (như robot công nghiệp, máy CNC điều khiển bằng máy tính) vào quy trình sản xuất, người làm việc trong ngành không chỉ cần hiểu biết về nguyên lí cơ khí truyền thống (vật liệu, cơ cấu máy) mà còn cần có khả năng vận hành, lập trình, bảo trì các hệ thống tự động hoá này để có thể làm việc hiệu quả trong môi trường sản xuất hiện đại, nếu chỉ có kiến thức cơ khí truyền thống mà thiếu hiểu biết về công nghệ tự động hoá sẽ khó thích ứng được với yêu cầu công việc thực tế ngày càng gắn liền với công nghệ số",
       "Vì kiến thức về tự động hoá, công nghệ số hoàn toàn không có bất kì liên quan nào đến ngành cơ khí",
-      "Vì ngành cơ khí hiện đại hoàn toàn không có bất kì sự thay đổi nào so với ngành cơ khí truyền thống trước đây",
       "Vì chỉ cần có kiến thức cơ khí truyền thống là đã đủ để làm việc hiệu quả trong ngành cơ khí hiện đại, không cần bất kì kiến thức bổ sung nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì ngành cơ khí hiện đại ngày càng ứng dụng rộng rãi các công nghệ tự động hoá (như robot công nghiệp, máy CNC điều khiển bằng máy tính) vào quy trình sản xuất, người làm việc trong ngành không chỉ cần hiểu biết về nguyên lí cơ khí truyền thống (vật liệu, cơ cấu máy) mà còn cần có khả năng vận hành, lập trình, bảo trì các hệ thống tự động hoá này để có thể làm việc hiệu quả trong môi trường sản xuất hiện đại, nếu chỉ có kiến thức cơ khí truyền thống mà thiếu hiểu biết về công nghệ tự động hoá sẽ khó thích ứng được với yêu cầu công việc thực tế ngày càng gắn liền với công nghệ số",
     "hint": "Ngành cơ khí hiện đại ngày càng ứng dụng rộng rãi công nghệ tự động hoá vào quy trình sản xuất, người làm việc cần vừa hiểu nguyên lí cơ khí truyền thống vừa có khả năng vận hành, lập trình, bảo trì hệ thống tự động hoá.",
     "explanation": "Sự kết hợp giữa kiến thức cơ khí truyền thống và kiến thức về tự động hoá, công nghệ số trở thành yêu cầu ngày càng quan trọng vì ngành cơ khí hiện đại đang trải qua một quá trình chuyển đổi sâu sắc, khi các công nghệ tự động hoá tiên tiến như robot công nghiệp, máy công cụ điều khiển số bằng máy tính (CNC), hay các hệ thống sản xuất thông minh ngày càng được ứng dụng rộng rãi, phổ biến trong quy trình sản xuất cơ khí thực tế, thay thế dần nhiều công đoạn vốn trước đây được thực hiện hoàn toàn thủ công; trong bối cảnh chuyển đổi này, người làm việc trong ngành cơ khí không thể chỉ dừng lại ở việc nắm vững những kiến thức cơ khí truyền thống (như hiểu biết về đặc tính vật liệu, nguyên lí hoạt động của các cơ cấu cơ khí cơ bản), mà còn cần thiết phải trang bị thêm những kiến thức, kĩ năng mới liên quan đến việc vận hành, giám sát, thậm chí lập trình điều khiển cho các hệ thống máy móc tự động hoá hiện đại, cũng như khả năng bảo trì, khắc phục sự cố cho những hệ thống có tích hợp công nghệ số phức tạp này; nếu một người chỉ có kiến thức cơ khí truyền thống thuần tuý mà thiếu đi sự hiểu biết, khả năng thích ứng với những công nghệ tự động hoá, công nghệ số đang ngày càng phổ biến này, họ sẽ gặp nhiều khó khăn hơn trong việc đáp ứng được yêu cầu công việc thực tế của ngành cơ khí hiện đại, cũng như có nguy cơ bị hạn chế về cơ hội nghề nghiệp so với những người có sự kết hợp kiến thức toàn diện hơn giữa cả hai lĩnh vực."
@@ -3523,12 +3523,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc học sinh được tiếp cận sớm với những xu hướng phát triển hiện đại của ngành cơ khí (như tự động hoá) ngay từ chương trình học phổ thông lại có giá trị định hướng nghề nghiệp thiết thực hơn so với việc chỉ học về những kiến thức cơ khí mang tính truyền thống, cơ bản?",
     "options": [
-      "Vì việc tiếp cận sớm với những xu hướng phát triển hiện đại giúp học sinh có được một cái nhìn thực tế, cập nhật hơn về bức tranh tổng thể, hiện tại của ngành cơ khí, từ đó có cơ sở đầy đủ, chính xác hơn để cân nhắc, định hướng lựa chọn nghề nghiệp phù hợp với xu thế phát triển thực tế của ngành trong tương lai, thay vì chỉ dựa trên một hình dung có thể đã lỗi thời, không phản ánh đầy đủ những thay đổi, yêu cầu mới của ngành nghề trong bối cảnh hiện đại",
-      "Vì việc tiếp cận với những xu hướng phát triển hiện đại của ngành cơ khí hoàn toàn không mang lại bất kì giá trị định hướng nghề nghiệp nào cho học sinh",
       "Vì kiến thức cơ khí truyền thống, cơ bản luôn luôn đầy đủ, không cần bất kì sự cập nhật, bổ sung nào về xu hướng phát triển hiện đại của ngành",
+      "Vì việc tiếp cận với những xu hướng phát triển hiện đại của ngành cơ khí hoàn toàn không mang lại bất kì giá trị định hướng nghề nghiệp nào cho học sinh",
+      "Vì việc tiếp cận sớm với những xu hướng phát triển hiện đại giúp học sinh có được một cái nhìn thực tế, cập nhật hơn về bức tranh tổng thể, hiện tại của ngành cơ khí, từ đó có cơ sở đầy đủ, chính xác hơn để cân nhắc, định hướng lựa chọn nghề nghiệp phù hợp với xu thế phát triển thực tế của ngành trong tương lai, thay vì chỉ dựa trên một hình dung có thể đã lỗi thời, không phản ánh đầy đủ những thay đổi, yêu cầu mới của ngành nghề trong bối cảnh hiện đại",
       "Vì ngành cơ khí hiện đại hoàn toàn không có bất kì sự khác biệt nào so với ngành cơ khí truyền thống mà học sinh cần được biết đến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc tiếp cận sớm với những xu hướng phát triển hiện đại giúp học sinh có được một cái nhìn thực tế, cập nhật hơn về bức tranh tổng thể, hiện tại của ngành cơ khí, từ đó có cơ sở đầy đủ, chính xác hơn để cân nhắc, định hướng lựa chọn nghề nghiệp phù hợp với xu thế phát triển thực tế của ngành trong tương lai, thay vì chỉ dựa trên một hình dung có thể đã lỗi thời, không phản ánh đầy đủ những thay đổi, yêu cầu mới của ngành nghề trong bối cảnh hiện đại",
     "hint": "Việc tiếp cận sớm với xu hướng hiện đại giúp có cái nhìn thực tế, cập nhật về bức tranh tổng thể của ngành, có cơ sở đầy đủ hơn để định hướng lựa chọn nghề nghiệp phù hợp với xu thế phát triển thực tế trong tương lai.",
     "explanation": "Việc học sinh được tiếp cận sớm với những xu hướng phát triển hiện đại của ngành cơ khí có giá trị định hướng nghề nghiệp thiết thực hơn vì kiến thức, thông tin về xu hướng phát triển hiện tại, cập nhật của một ngành nghề đóng vai trò quan trọng, quyết định trong việc giúp học sinh xây dựng được một hình dung chính xác, thực tế về những gì công việc trong ngành đó thực sự đòi hỏi, cũng như những cơ hội, thách thức có thể gặp phải trong tương lai gần; nếu học sinh chỉ được tiếp cận với những kiến thức mang tính truyền thống, cơ bản của ngành cơ khí mà thiếu đi sự cập nhật về những xu hướng phát triển mới, hiện đại đang diễn ra (như xu hướng ứng dụng ngày càng sâu rộng của tự động hoá, công nghệ số), các em có nguy cơ hình thành một hình dung không đầy đủ, thậm chí có phần lỗi thời về bức tranh thực tế của ngành nghề này, dẫn đến việc đưa ra những quyết định định hướng nghề nghiệp dựa trên thông tin chưa thực sự phản ánh đúng, đầy đủ những yêu cầu, cơ hội thực tế mà ngành nghề đó đang và sẽ tiếp tục thay đổi trong tương lai; ngược lại, khi được tiếp cận sớm, đầy đủ hơn với những thông tin về xu hướng phát triển hiện đại của ngành ngay từ giai đoạn học phổ thông, học sinh có được một cơ sở thông tin đầy đủ, cập nhật, thực tế hơn nhiều để cân nhắc một cách kĩ lưỡng, có căn cứ hơn về việc liệu bản thân có thực sự phù hợp, có hứng thú với những yêu cầu công việc mới, đang không ngừng thay đổi của ngành nghề đó hay không, từ đó đưa ra được những quyết định định hướng nghề nghiệp sáng suốt, phù hợp với thực tế phát triển của ngành trong tương lai hơn."
@@ -3544,12 +3544,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao xu hướng chuyển đổi của ngành cơ khí theo hướng tích hợp ngày càng sâu rộng với công nghệ tự động hoá, kĩ thuật số lại phản ánh một quy luật phát triển chung, có tính tất yếu trong quá trình hiện đại hoá của nhiều ngành công nghiệp truyền thống khác.",
     "options": [
-      "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số vào ngành cơ khí phản ánh một quy luật phát triển chung, có tính tất yếu, đó là các ngành công nghiệp truyền thống, dù ban đầu dựa chủ yếu vào kĩ năng, quy trình thủ công của con người, đều có xu hướng dần được tích hợp, nâng cấp bởi những công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất, quy luật phát triển tương tự này có thể quan sát thấy ở nhiều ngành công nghiệp truyền thống khác ngoài cơ khí, việc nhận ra được tính quy luật, tất yếu này giúp học sinh có một góc nhìn dài hạn, sâu sắc hơn về xu hướng phát triển chung của nhiều ngành nghề trong tương lai, không chỉ riêng ngành cơ khí",
-      "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số vào ngành cơ khí hoàn toàn chỉ là một hiện tượng đặc thù, ngẫu nhiên, không phản ánh bất kì quy luật phát triển chung nào có thể quan sát thấy ở các ngành công nghiệp khác",
       "Mọi ngành công nghiệp truyền thống khác ngoài cơ khí đều hoàn toàn không có bất kì xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số nào tương tự",
-      "Việc nhận ra tính quy luật, tất yếu trong xu hướng phát triển của ngành cơ khí hoàn toàn không mang lại bất kì giá trị nhận thức nào cho học sinh về xu hướng phát triển của các ngành nghề khác trong tương lai"
+      "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số vào ngành cơ khí phản ánh một quy luật phát triển chung, có tính tất yếu, đó là các ngành công nghiệp truyền thống, dù ban đầu dựa chủ yếu vào kĩ năng, quy trình thủ công của con người, đều có xu hướng dần được tích hợp, nâng cấp bởi những công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất, quy luật phát triển tương tự này có thể quan sát thấy ở nhiều ngành công nghiệp truyền thống khác ngoài cơ khí, việc nhận ra được tính quy luật, tất yếu này giúp học sinh có một góc nhìn dài hạn, sâu sắc hơn về xu hướng phát triển chung của nhiều ngành nghề trong tương lai, không chỉ riêng ngành cơ khí",
+      "Việc nhận ra tính quy luật, tất yếu trong xu hướng phát triển của ngành cơ khí hoàn toàn không mang lại bất kì giá trị nhận thức nào cho học sinh về xu hướng phát triển của các ngành nghề khác trong tương lai",
+      "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số vào ngành cơ khí hoàn toàn chỉ là một hiện tượng đặc thù, ngẫu nhiên, không phản ánh bất kì quy luật phát triển chung nào có thể quan sát thấy ở các ngành công nghiệp khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số vào ngành cơ khí phản ánh một quy luật phát triển chung, có tính tất yếu, đó là các ngành công nghiệp truyền thống, dù ban đầu dựa chủ yếu vào kĩ năng, quy trình thủ công của con người, đều có xu hướng dần được tích hợp, nâng cấp bởi những công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất, quy luật phát triển tương tự này có thể quan sát thấy ở nhiều ngành công nghiệp truyền thống khác ngoài cơ khí, việc nhận ra được tính quy luật, tất yếu này giúp học sinh có một góc nhìn dài hạn, sâu sắc hơn về xu hướng phát triển chung của nhiều ngành nghề trong tương lai, không chỉ riêng ngành cơ khí",
     "hint": "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số phản ánh một quy luật phát triển chung, tất yếu: các ngành công nghiệp truyền thống đều có xu hướng dần được nâng cấp bởi công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất.",
     "explanation": "Xu hướng chuyển đổi của ngành cơ khí theo hướng tích hợp ngày càng sâu rộng với công nghệ tự động hoá, kĩ thuật số phản ánh một quy luật phát triển chung, có tính tất yếu trong quá trình hiện đại hoá của nhiều ngành công nghiệp truyền thống khác vì động lực cốt lõi thúc đẩy sự chuyển đổi cụ thể này trong ngành cơ khí, đó là mong muốn không ngừng nâng cao năng suất lao động, độ chính xác trong sản xuất, cũng như hiệu quả kinh tế tổng thể thông qua việc ứng dụng những công nghệ hiện đại, tiên tiến hơn, là một động lực mang tính phổ quát, không chỉ giới hạn riêng trong phạm vi ngành cơ khí, mà có thể quan sát thấy sự thúc đẩy tương tự ở rất nhiều ngành công nghiệp truyền thống khác trong quá trình phát triển, hiện đại hoá của chúng; xét trên một phạm vi rộng hơn, có thể nhận thấy một mô hình phát triển chung, có tính lặp lại ở nhiều ngành công nghiệp khác nhau: ban đầu, các ngành công nghiệp này thường vận hành chủ yếu dựa vào kĩ năng, sức lao động, quy trình mang tính thủ công của con người, nhưng theo thời gian, khi khoa học, công nghệ ngày càng phát triển, những ngành công nghiệp này dần dần được tích hợp, nâng cấp bởi các công nghệ hiện đại (như tự động hoá, công nghệ thông tin, trí tuệ nhân tạo) nhằm khắc phục những hạn chế cố hữu của phương pháp sản xuất thủ công truyền thống (như tốc độ chậm, độ chính xác không ổn định, chi phí nhân công cao), qua đó nâng cao đáng kể năng suất, hiệu quả sản xuất tổng thể; mô hình phát triển mang tính quy luật này không chỉ diễn ra riêng trong ngành cơ khí, mà còn có thể được quan sát thấy ở nhiều ngành công nghiệp truyền thống khác đang trải qua quá trình hiện đại hoá tương tự, như ngành dệt may (ứng dụng máy móc tự động trong sản xuất), ngành nông nghiệp (ứng dụng công nghệ, thiết bị tự động trong canh tác), hay ngành xây dựng (ứng dụng máy móc, công nghệ hiện đại trong thi công); việc học sinh nhận ra được tính quy luật, có phần tất yếu của xu hướng chuyển đổi này thông qua việc tìm hiểu cụ thể về trường hợp của ngành cơ khí giúp các em xây dựng được một góc nhìn tổng quan, có tính dài hạn, sâu sắc hơn về xu hướng phát triển chung đang diễn ra ở nhiều ngành công nghiệp, nghề nghiệp khác nhau trong bối cảnh hiện đại hoá, công nghiệp hoá của xã hội, không chỉ giới hạn hiểu biết trong phạm vi hẹp của riêng ngành cơ khí, từ đó có sự chuẩn bị, định hướng phù hợp hơn cho tương lai nghề nghiệp của bản thân trong bối cảnh những thay đổi công nghệ đang diễn ra rộng khắp này."
@@ -3565,12 +3565,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Kĩ thuật viên vận hành máy CNC cần có kĩ năng",
     "options": [
+      "hoàn toàn không cần bất kì kiến thức kĩ thuật nào",
       "đọc hiểu bản vẽ kĩ thuật và lập trình điều khiển máy theo yêu cầu gia công",
       "chỉ cần kĩ năng vẽ tranh nghệ thuật, không liên quan đến kĩ thuật",
-      "hoàn toàn không cần bất kì kiến thức kĩ thuật nào",
       "chỉ cần kĩ năng bán hàng, không liên quan đến vận hành máy móc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đọc hiểu bản vẽ kĩ thuật và lập trình điều khiển máy theo yêu cầu gia công",
     "hint": "Kĩ thuật viên vận hành máy CNC cần có kĩ năng đọc hiểu bản vẽ kĩ thuật và lập trình điều khiển máy theo yêu cầu gia công.",
     "explanation": "Kĩ thuật viên vận hành máy CNC cần có kĩ năng đọc hiểu bản vẽ kĩ thuật và lập trình điều khiển máy theo yêu cầu gia công, kết hợp kiến thức cơ khí truyền thống với kĩ năng công nghệ số hiện đại."
@@ -3587,9 +3587,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Ngành kĩ thuật robot công nghiệp trong lĩnh vực cơ khí hiện đại liên quan đến",
     "options": [
       "thiết kế, lắp đặt và vận hành các hệ thống robot tự động trong sản xuất",
+      "chỉ liên quan đến ngành nông nghiệp truyền thống",
       "chỉ liên quan đến việc sản xuất đồ chơi trẻ em",
-      "hoàn toàn không liên quan đến lĩnh vực cơ khí",
-      "chỉ liên quan đến ngành nông nghiệp truyền thống"
+      "hoàn toàn không liên quan đến lĩnh vực cơ khí"
     ],
     "correctIndex": 0,
     "correctAnswer": "thiết kế, lắp đặt và vận hành các hệ thống robot tự động trong sản xuất",
@@ -3607,12 +3607,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao học sinh có định hướng theo ngành cơ khí nên tìm hiểu thêm về các chứng chỉ, kĩ năng liên quan đến công nghệ số ngay từ giai đoạn học phổ thông?",
     "options": [
+      "Vì ngành cơ khí hiện đại hoàn toàn không có bất kì liên quan nào đến công nghệ số",
       "Vì việc chuẩn bị sớm những kiến thức, kĩ năng bổ sung về công nghệ số giúp học sinh có nền tảng tốt hơn khi theo học chuyên sâu hoặc tham gia thị trường lao động, thích ứng nhanh hơn với yêu cầu công việc thực tế của ngành cơ khí hiện đại",
       "Vì việc tìm hiểu về công nghệ số hoàn toàn không mang lại bất kì lợi ích nào cho học sinh định hướng theo ngành cơ khí",
-      "Vì ngành cơ khí hiện đại hoàn toàn không có bất kì liên quan nào đến công nghệ số",
       "Vì học sinh chỉ nên tập trung học duy nhất kiến thức cơ khí truyền thống, không cần quan tâm đến bất kì lĩnh vực nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì việc chuẩn bị sớm những kiến thức, kĩ năng bổ sung về công nghệ số giúp học sinh có nền tảng tốt hơn khi theo học chuyên sâu hoặc tham gia thị trường lao động, thích ứng nhanh hơn với yêu cầu công việc thực tế của ngành cơ khí hiện đại",
     "hint": "Việc chuẩn bị sớm kiến thức, kĩ năng về công nghệ số giúp học sinh có nền tảng tốt hơn khi theo học chuyên sâu hoặc tham gia thị trường lao động, thích ứng nhanh với yêu cầu công việc thực tế.",
     "explanation": "Sự chuẩn bị sớm này phù hợp với xu hướng phát triển chung của ngành cơ khí hiện đại, nơi kiến thức cơ khí truyền thống ngày càng cần kết hợp với hiểu biết về công nghệ số, tự động hoá."
@@ -3628,12 +3628,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khổ giấy A4 có kích thước là",
     "options": [
-      "210 x 297 mm",
-      "100 x 100 mm",
       "500 x 500 mm",
-      "1000 x 1000 mm"
+      "210 x 297 mm",
+      "1000 x 1000 mm",
+      "100 x 100 mm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "210 x 297 mm",
     "hint": "Khổ giấy A4 có kích thước là 210 x 297 mm.",
     "explanation": "Khổ giấy A4 là khổ giấy tiêu chuẩn phổ biến nhất trong bản vẽ kĩ thuật, có kích thước 210 x 297 mm."
@@ -3649,12 +3649,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bản vẽ lắp là",
     "options": [
+      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản",
       "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
       "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
-      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào",
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản"
+      "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
     "hint": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau.",
     "explanation": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan giữa các chi tiết khi được lắp ráp với nhau thành một sản phẩm hoàn chỉnh."
@@ -3670,12 +3670,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Thép là hợp kim của sắt với",
     "options": [
-      "cacbon và một số nguyên tố khác",
-      "nước và không khí",
       "chỉ duy nhất oxy, không có bất kì nguyên tố nào khác",
-      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác"
+      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác",
+      "cacbon và một số nguyên tố khác",
+      "nước và không khí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "cacbon và một số nguyên tố khác",
     "hint": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác.",
     "explanation": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác, là vật liệu kim loại phổ biến nhất trong chế tạo cơ khí."
@@ -3691,12 +3691,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bộ truyền động bánh răng gồm các bộ phận chính là",
     "options": [
-      "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau",
-      "chỉ duy nhất một bánh răng, không cần bánh răng thứ hai",
       "dây đai và bánh đai, không liên quan đến bánh răng",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào"
+      "chỉ duy nhất một bánh răng, không cần bánh răng thứ hai",
+      "hoàn toàn không có bất kì bộ phận cụ thể nào",
+      "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau",
     "hint": "Bộ truyền động bánh răng gồm bánh răng chủ động và bánh răng bị động ăn khớp trực tiếp với nhau.",
     "explanation": "Bộ truyền động bánh răng gồm bánh răng chủ động và bánh răng bị động, hai bánh răng ăn khớp trực tiếp thông qua các răng để truyền chuyển động."
@@ -3712,12 +3712,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao bản vẽ kĩ thuật cần được trình bày theo những tiêu chuẩn thống nhất thay vì mỗi người tự do vẽ theo cách riêng của mình?",
     "options": [
-      "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
-      "Vì việc tuân theo tiêu chuẩn thống nhất hoàn toàn không mang lại bất kì lợi ích nào cho việc trao đổi thông tin kĩ thuật",
+      "Vì bản vẽ kĩ thuật chỉ được sử dụng bởi duy nhất một cá nhân, không cần trao đổi với bất kì ai khác",
       "Vì mỗi người nên tự do vẽ bản vẽ kĩ thuật theo cách riêng của mình mà không cần tuân theo bất kì quy tắc chung nào",
-      "Vì bản vẽ kĩ thuật chỉ được sử dụng bởi duy nhất một cá nhân, không cần trao đổi với bất kì ai khác"
+      "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
+      "Vì việc tuân theo tiêu chuẩn thống nhất hoàn toàn không mang lại bất kì lợi ích nào cho việc trao đổi thông tin kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu, diễn giải khác nhau, gây sai sót, hiểu lầm nghiêm trọng",
     "hint": "Bản vẽ kĩ thuật thường được sử dụng để trao đổi thông tin giữa nhiều người, nhiều bộ phận khác nhau, nếu không có tiêu chuẩn thống nhất, mỗi người có thể hiểu khác nhau, gây sai sót nghiêm trọng.",
     "explanation": "Việc thống nhất tiêu chuẩn đảm bảo mọi người, dù ở bất kì đâu, đều có thể đọc hiểu bản vẽ theo cùng một cách chính xác, tránh sai sót trong quá trình sản xuất, chế tạo."
@@ -3734,9 +3734,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao việc lựa chọn đúng loại vật liệu phù hợp với yêu cầu, mục đích sử dụng cụ thể của từng chi tiết máy lại có ý nghĩa quan trọng đối với chất lượng, chi phí của sản phẩm cơ khí?",
     "options": [
       "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí",
+      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm",
       "Vì mọi loại vật liệu cơ khí đều hoàn toàn có đặc tính giống hệt nhau, không cần cân nhắc lựa chọn phù hợp",
-      "Vì việc lựa chọn vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến chất lượng hay chi phí của sản phẩm cơ khí",
-      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm"
+      "Vì việc lựa chọn vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến chất lượng hay chi phí của sản phẩm cơ khí"
     ],
     "correctIndex": 0,
     "correctAnswer": "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí",
@@ -3754,12 +3754,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều trên bản vẽ lại là một năng lực tư duy quan trọng, cần được rèn luyện có hệ thống.",
     "options": [
+      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào",
       "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
       "Khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều là một khả năng tự nhiên, bẩm sinh mà mọi người đều có sẵn ở mức độ hoàn toàn giống nhau",
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào",
       "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
     "hint": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù.",
     "explanation": "Đây không phải khả năng bẩm sinh mà mọi người đều sở hữu sẵn ở mức độ thành thạo như nhau, cần được rèn luyện, phát triển thông qua học tập, thực hành thường xuyên."
@@ -3775,12 +3775,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc hiểu biết về đặc tính đa dạng của các loại vật liệu cơ khí khác nhau lại là nền tảng quan trọng cho tư duy thiết kế kĩ thuật hiệu quả.",
     "options": [
-      "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
       "Việc hiểu biết về đặc tính của các loại vật liệu cơ khí hoàn toàn không có bất kì giá trị nào đối với tư duy thiết kế kĩ thuật",
-      "Tư duy thiết kế kĩ thuật hiệu quả chỉ cần dựa vào việc ghi nhớ chính xác tên gọi, phân loại của từng loại vật liệu",
-      "Mọi bài toán thiết kế kĩ thuật đều hoàn toàn không cần cân nhắc, đánh đổi giữa các yếu tố như độ bền, trọng lượng, chi phí của vật liệu"
+      "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
+      "Mọi bài toán thiết kế kĩ thuật đều hoàn toàn không cần cân nhắc, đánh đổi giữa các yếu tố như độ bền, trọng lượng, chi phí của vật liệu",
+      "Tư duy thiết kế kĩ thuật hiệu quả chỉ cần dựa vào việc ghi nhớ chính xác tên gọi, phân loại của từng loại vật liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
     "hint": "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu.",
     "explanation": "Việc chỉ ghi nhớ máy móc tên gọi, phân loại vật liệu mà không hiểu sâu về đặc tính, sự đánh đổi giữa các đặc tính sẽ không giúp ích được nhiều cho việc đưa ra quyết định thiết kế thực tế, hiệu quả."
@@ -3796,12 +3796,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bản vẽ chi tiết thể hiện",
     "options": [
+      "hoàn toàn không có bất kì thông tin về kích thước nào",
       "hình dạng, kích thước và yêu cầu kĩ thuật của một chi tiết máy cụ thể",
       "chỉ thể hiện toàn bộ sản phẩm đã lắp ráp hoàn chỉnh",
-      "hoàn toàn không có bất kì thông tin về kích thước nào",
       "chỉ dùng để trang trí, không có giá trị kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hình dạng, kích thước và yêu cầu kĩ thuật của một chi tiết máy cụ thể",
     "hint": "Bản vẽ chi tiết thể hiện hình dạng, kích thước và yêu cầu kĩ thuật của một chi tiết máy cụ thể.",
     "explanation": "Bản vẽ chi tiết thể hiện đầy đủ hình dạng, kích thước và yêu cầu kĩ thuật của một chi tiết máy cụ thể, phục vụ cho quá trình gia công, chế tạo chi tiết đó."
@@ -3819,8 +3819,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Cấu tạo hình học đơn giản nhưng hiệu quả của cơ cấu (tay quay quay tròn liên tục kết nối với con trượt qua thanh truyền) cho phép chuyển đổi tự nhiên giữa hai dạng chuyển động khác biệt mà không cần cơ cấu phức tạp hơn",
       "Vì cơ cấu tay quay - con trượt hoàn toàn không có bất kì khả năng chuyển đổi chuyển động nào",
-      "Vì chuyển động quay liên tục và chuyển động tịnh tiến qua lại hoàn toàn là cùng một dạng chuyển động",
-      "Vì mọi cơ cấu biến đổi chuyển động đều hoàn toàn giống hệt nhau về nguyên lí hoạt động"
+      "Vì mọi cơ cấu biến đổi chuyển động đều hoàn toàn giống hệt nhau về nguyên lí hoạt động",
+      "Vì chuyển động quay liên tục và chuyển động tịnh tiến qua lại hoàn toàn là cùng một dạng chuyển động"
     ],
     "correctIndex": 0,
     "correctAnswer": "Cấu tạo hình học đơn giản nhưng hiệu quả của cơ cấu (tay quay quay tròn liên tục kết nối với con trượt qua thanh truyền) cho phép chuyển đổi tự nhiên giữa hai dạng chuyển động khác biệt mà không cần cơ cấu phức tạp hơn",
@@ -3838,12 +3838,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
     "options": [
-      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
       "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác",
+      "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
       "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
       "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
     "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
     "explanation": "Ba hình chiếu cơ bản của một vật thể là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh, thể hiện đầy đủ hình dạng ba chiều của vật thể."
@@ -3859,12 +3859,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Độ bền của vật liệu thể hiện",
     "options": [
-      "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
       "khối lượng riêng của vật liệu đó",
-      "màu sắc bên ngoài của vật liệu",
-      "giá thành sản xuất ra vật liệu đó"
+      "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
+      "giá thành sản xuất ra vật liệu đó",
+      "màu sắc bên ngoài của vật liệu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "khả năng chịu được tác động của ngoại lực mà không bị phá huỷ",
     "hint": "Độ bền thể hiện khả năng chịu được tác động của ngoại lực mà không bị phá huỷ.",
     "explanation": "Độ bền của vật liệu thể hiện khả năng chịu được tác động của ngoại lực mà không bị biến dạng quá mức hoặc phá huỷ."
@@ -3880,12 +3880,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cơ cấu tay quay - con trượt gồm các bộ phận chính là",
     "options": [
-      "tay quay, thanh truyền, con trượt",
+      "hoàn toàn không có bất kì bộ phận cụ thể nào",
       "chỉ duy nhất tay quay, không có bất kì bộ phận nào khác",
-      "chỉ con trượt, không cần tay quay hay thanh truyền",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào"
+      "tay quay, thanh truyền, con trượt",
+      "chỉ con trượt, không cần tay quay hay thanh truyền"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tay quay, thanh truyền, con trượt",
     "hint": "Cơ cấu tay quay - con trượt gồm tay quay, thanh truyền, con trượt.",
     "explanation": "Cơ cấu tay quay - con trượt gồm tay quay, thanh truyền, con trượt, biến đổi chuyển động quay thành chuyển động tịnh tiến (hoặc ngược lại)."
@@ -3901,12 +3901,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Trong bối cảnh công nghiệp hiện đại, ngành cơ khí ngày càng gắn liền với",
     "options": [
-      "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
+      "hoàn toàn không liên quan đến bất kì công nghệ hiện đại nào",
       "việc hoàn toàn loại bỏ mọi ứng dụng công nghệ hiện đại",
-      "chỉ duy trì phương pháp sản xuất thủ công truyền thống",
-      "hoàn toàn không liên quan đến bất kì công nghệ hiện đại nào"
+      "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
+      "chỉ duy trì phương pháp sản xuất thủ công truyền thống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất",
     "hint": "Ngành cơ khí ngày càng gắn liền với việc ứng dụng tự động hoá, công nghệ số vào quá trình sản xuất.",
     "explanation": "Ngành cơ khí hiện đại ngày càng ứng dụng rộng rãi tự động hoá, công nghệ số như robot công nghiệp, máy CNC vào quy trình sản xuất."
@@ -3922,12 +3922,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao chỉ dùng một hình chiếu duy nhất thường không đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của một vật thể phức tạp?",
     "options": [
-      "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, không thể hiện đầy đủ thông tin về chiều sâu, chi tiết ẩn khuất theo hướng khác, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều",
+      "Vì vật thể trong thực tế hoàn toàn không có hình dạng ba chiều, chỉ có hình dạng hai chiều đơn giản",
       "Vì một hình chiếu duy nhất luôn luôn đủ để thể hiện đầy đủ, chính xác hình dạng ba chiều của bất kì vật thể nào",
-      "Vì việc sử dụng nhiều hình chiếu khác nhau hoàn toàn không mang lại bất kì thông tin bổ sung nào về hình dạng vật thể",
-      "Vì vật thể trong thực tế hoàn toàn không có hình dạng ba chiều, chỉ có hình dạng hai chiều đơn giản"
+      "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, không thể hiện đầy đủ thông tin về chiều sâu, chi tiết ẩn khuất theo hướng khác, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều",
+      "Vì việc sử dụng nhiều hình chiếu khác nhau hoàn toàn không mang lại bất kì thông tin bổ sung nào về hình dạng vật thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, không thể hiện đầy đủ thông tin về chiều sâu, chi tiết ẩn khuất theo hướng khác, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều",
     "hint": "Mỗi hình chiếu chỉ thể hiện hình dạng khi nhìn từ một hướng cụ thể, cần kết hợp nhiều hình chiếu mới tái hiện đầy đủ hình dạng ba chiều thực sự.",
     "explanation": "Cần kết hợp thông tin từ nhiều hình chiếu khác nhau (đứng, bằng, cạnh) mới có thể tổng hợp, hình dung được đầy đủ hình dạng không gian ba chiều thực sự của vật thể."
@@ -3964,12 +3964,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc so sánh, đối chiếu ưu nhược điểm giữa bộ truyền động đai và bộ truyền động xích lại giúp học sinh phát triển năng lực tư duy phản biện, đánh giá đa chiều.",
     "options": [
-      "Việc so sánh giữa hai giải pháp kĩ thuật có cùng mục đích nhưng khác biệt về ưu nhược điểm buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, việc lựa chọn cần dựa trên phân tích yêu cầu cụ thể, cân nhắc đánh đổi",
       "Việc so sánh giữa các giải pháp kĩ thuật khác nhau hoàn toàn không mang lại bất kì giá trị tư duy nào",
-      "Luôn luôn tồn tại một giải pháp kĩ thuật duy nhất, hoàn hảo tuyệt đối, phù hợp với mọi tình huống ứng dụng",
-      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các cơ cấu cơ khí cụ thể"
+      "Việc so sánh giữa hai giải pháp kĩ thuật có cùng mục đích nhưng khác biệt về ưu nhược điểm buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, việc lựa chọn cần dựa trên phân tích yêu cầu cụ thể, cân nhắc đánh đổi",
+      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các cơ cấu cơ khí cụ thể",
+      "Luôn luôn tồn tại một giải pháp kĩ thuật duy nhất, hoàn hảo tuyệt đối, phù hợp với mọi tình huống ứng dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việc so sánh giữa hai giải pháp kĩ thuật có cùng mục đích nhưng khác biệt về ưu nhược điểm buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, việc lựa chọn cần dựa trên phân tích yêu cầu cụ thể, cân nhắc đánh đổi",
     "hint": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn.",
     "explanation": "Học sinh được dẫn dắt để nhận ra rằng mỗi giải pháp kĩ thuật thường có ưu điểm nổi bật đi kèm hạn chế, đánh đổi nhất định ở khía cạnh khác, cần cân nhắc đa chiều khi lựa chọn."
@@ -3985,12 +3985,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao xu hướng chuyển đổi của ngành cơ khí theo hướng tích hợp ngày càng sâu rộng với công nghệ tự động hoá, kĩ thuật số lại phản ánh một quy luật phát triển chung, có tính tất yếu trong nhiều ngành công nghiệp truyền thống khác.",
     "options": [
-      "Xu hướng tích hợp công nghệ phản ánh quy luật phát triển chung, tất yếu: các ngành công nghiệp truyền thống đều có xu hướng dần được nâng cấp bởi công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất",
+      "Việc nhận ra tính quy luật, tất yếu trong xu hướng phát triển của ngành cơ khí hoàn toàn không mang lại bất kì giá trị nhận thức nào",
       "Xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số vào ngành cơ khí hoàn toàn chỉ là một hiện tượng đặc thù, ngẫu nhiên, không phản ánh bất kì quy luật phát triển chung nào",
       "Mọi ngành công nghiệp truyền thống khác ngoài cơ khí đều hoàn toàn không có bất kì xu hướng tích hợp công nghệ tự động hoá, kĩ thuật số nào tương tự",
-      "Việc nhận ra tính quy luật, tất yếu trong xu hướng phát triển của ngành cơ khí hoàn toàn không mang lại bất kì giá trị nhận thức nào"
+      "Xu hướng tích hợp công nghệ phản ánh quy luật phát triển chung, tất yếu: các ngành công nghiệp truyền thống đều có xu hướng dần được nâng cấp bởi công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Xu hướng tích hợp công nghệ phản ánh quy luật phát triển chung, tất yếu: các ngành công nghiệp truyền thống đều có xu hướng dần được nâng cấp bởi công nghệ hiện đại nhằm nâng cao năng suất, độ chính xác, hiệu quả sản xuất",
     "hint": "Xu hướng tích hợp công nghệ phản ánh quy luật phát triển chung: các ngành công nghiệp truyền thống đều có xu hướng dần được nâng cấp bởi công nghệ hiện đại nhằm nâng cao năng suất, hiệu quả.",
     "explanation": "Mô hình phát triển này có thể quan sát thấy ở nhiều ngành công nghiệp truyền thống khác đang trải qua quá trình hiện đại hoá tương tự như dệt may, nông nghiệp, xây dựng."
@@ -4006,12 +4006,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Hình chiếu bằng của một vật thể là hình chiếu thu được khi nhìn vật thể theo hướng",
     "options": [
-      "từ trên xuống dưới",
+      "từ dưới lên trên",
       "từ trước ra sau",
       "từ trái sang phải",
-      "từ dưới lên trên"
+      "từ trên xuống dưới"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "từ trên xuống dưới",
     "hint": "Hình chiếu bằng là hình chiếu thu được khi nhìn vật thể theo hướng từ trên xuống dưới.",
     "explanation": "Hình chiếu bằng của một vật thể là hình chiếu thu được khi nhìn vật thể theo hướng từ trên xuống dưới, thể hiện hình dạng mặt trên của vật thể."
@@ -4027,12 +4027,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc bôi trơn đầy đủ tại các khớp nối của cơ cấu tay quay - con trượt lại quan trọng đối với tuổi thọ của cơ cấu?",
     "options": [
-      "Các khớp nối thường xuyên chịu chuyển động tương đối, ma sát liên tục, nếu không bôi trơn đầy đủ sẽ gây mài mòn nhanh chóng, sinh nhiệt quá mức, giảm tuổi thọ và hiệu quả hoạt động",
-      "Vì việc bôi trơn tại các khớp nối hoàn toàn không có bất kì ảnh hưởng nào đến tuổi thọ của cơ cấu",
       "Vì các khớp nối trong cơ cấu tay quay - con trượt hoàn toàn không có bất kì chuyển động tương đối nào",
-      "Vì việc bôi trơn chỉ cần thiết cho cơ cấu bánh răng, không liên quan đến tay quay - con trượt"
+      "Các khớp nối thường xuyên chịu chuyển động tương đối, ma sát liên tục, nếu không bôi trơn đầy đủ sẽ gây mài mòn nhanh chóng, sinh nhiệt quá mức, giảm tuổi thọ và hiệu quả hoạt động",
+      "Vì việc bôi trơn chỉ cần thiết cho cơ cấu bánh răng, không liên quan đến tay quay - con trượt",
+      "Vì việc bôi trơn tại các khớp nối hoàn toàn không có bất kì ảnh hưởng nào đến tuổi thọ của cơ cấu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Các khớp nối thường xuyên chịu chuyển động tương đối, ma sát liên tục, nếu không bôi trơn đầy đủ sẽ gây mài mòn nhanh chóng, sinh nhiệt quá mức, giảm tuổi thọ và hiệu quả hoạt động",
     "hint": "Các khớp nối thường xuyên chịu chuyển động tương đối, ma sát liên tục, nếu không bôi trơn đầy đủ sẽ gây mài mòn nhanh chóng, sinh nhiệt quá mức, giảm tuổi thọ.",
     "explanation": "Bôi trơn thường xuyên là biện pháp bảo dưỡng cần thiết giúp cơ cấu tay quay - con trượt hoạt động hiệu quả, bền bỉ trong thời gian dài."
@@ -4048,12 +4048,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mạch điện gồm các thành phần cơ bản là",
     "options": [
-      "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ",
-      "chỉ duy nhất nguồn điện, không cần bất kì thành phần nào khác",
       "chỉ dây dẫn, không cần nguồn điện hay phụ tải",
-      "hoàn toàn không có bất kì thành phần cụ thể nào"
+      "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ",
+      "hoàn toàn không có bất kì thành phần cụ thể nào",
+      "chỉ duy nhất nguồn điện, không cần bất kì thành phần nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ",
     "hint": "Mạch điện gồm nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ.",
     "explanation": "Mạch điện gồm các thành phần cơ bản là nguồn điện (cung cấp năng lượng điện), dây dẫn (kết nối các thành phần), phụ tải (tiêu thụ điện năng), và thiết bị đóng cắt/bảo vệ (điều khiển, bảo vệ mạch điện)."
@@ -4069,12 +4069,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nguồn điện có chức năng",
     "options": [
-      "cung cấp năng lượng điện cho mạch điện hoạt động",
-      "chỉ dùng để ngắt mạch điện khi cần thiết",
       "chỉ dùng để tiêu thụ điện năng, không cung cấp điện",
-      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện"
+      "chỉ dùng để ngắt mạch điện khi cần thiết",
+      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện",
+      "cung cấp năng lượng điện cho mạch điện hoạt động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "cung cấp năng lượng điện cho mạch điện hoạt động",
     "hint": "Nguồn điện cung cấp năng lượng điện cho mạch điện hoạt động.",
     "explanation": "Nguồn điện có chức năng cung cấp năng lượng điện cho mạch điện hoạt động, có thể là pin, ắc quy, hoặc nguồn điện lưới."
@@ -4090,12 +4090,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Phụ tải trong mạch điện là",
     "options": [
-      "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)",
-      "chỉ dùng để cung cấp điện năng cho mạch, không tiêu thụ điện",
       "chỉ là dây dẫn kết nối, không có chức năng tiêu thụ điện",
+      "chỉ dùng để cung cấp điện năng cho mạch, không tiêu thụ điện",
+      "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)",
       "hoàn toàn không có bất kì vai trò nào trong mạch điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)",
     "hint": "Phụ tải là các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể.",
     "explanation": "Phụ tải trong mạch điện là các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể như đèn (chiếu sáng), quạt (tạo gió), động cơ (tạo chuyển động)."
@@ -4112,9 +4112,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Cầu chì trong mạch điện có chức năng",
     "options": [
       "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
-      "chỉ dùng để trang trí bên ngoài mạch điện",
+      "hoàn toàn không có bất kì chức năng bảo vệ nào",
       "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
-      "hoàn toàn không có bất kì chức năng bảo vệ nào"
+      "chỉ dùng để trang trí bên ngoài mạch điện"
     ],
     "correctIndex": 0,
     "correctAnswer": "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
@@ -4132,12 +4132,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao mạch điện cần có đầy đủ cả bốn thành phần cơ bản (nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ) thay vì chỉ cần nguồn điện và phụ tải?",
     "options": [
-      "Vì mỗi thành phần đảm nhận một chức năng riêng biệt, cần thiết: nguồn điện cung cấp năng lượng, dây dẫn kết nối, truyền tải điện năng đến phụ tải, phụ tải tiêu thụ điện năng để thực hiện chức năng mong muốn, và thiết bị đóng cắt/bảo vệ giúp điều khiển việc bật/tắt mạch cũng như bảo vệ mạch khỏi sự cố, thiếu bất kì thành phần nào cũng có thể khiến mạch điện không hoạt động đúng cách hoặc không an toàn",
-      "Vì chỉ cần nguồn điện và phụ tải là đã đủ để mạch điện hoạt động hoàn toàn bình thường, an toàn",
       "Vì dây dẫn và thiết bị đóng cắt/bảo vệ hoàn toàn không có bất kì vai trò cần thiết nào trong mạch điện",
-      "Vì mọi mạch điện đều hoàn toàn giống hệt nhau về thành phần cấu tạo, không cần phân biệt chức năng"
+      "Vì chỉ cần nguồn điện và phụ tải là đã đủ để mạch điện hoạt động hoàn toàn bình thường, an toàn",
+      "Vì mọi mạch điện đều hoàn toàn giống hệt nhau về thành phần cấu tạo, không cần phân biệt chức năng",
+      "Vì mỗi thành phần đảm nhận một chức năng riêng biệt, cần thiết: nguồn điện cung cấp năng lượng, dây dẫn kết nối, truyền tải điện năng đến phụ tải, phụ tải tiêu thụ điện năng để thực hiện chức năng mong muốn, và thiết bị đóng cắt/bảo vệ giúp điều khiển việc bật/tắt mạch cũng như bảo vệ mạch khỏi sự cố, thiếu bất kì thành phần nào cũng có thể khiến mạch điện không hoạt động đúng cách hoặc không an toàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mỗi thành phần đảm nhận một chức năng riêng biệt, cần thiết: nguồn điện cung cấp năng lượng, dây dẫn kết nối, truyền tải điện năng đến phụ tải, phụ tải tiêu thụ điện năng để thực hiện chức năng mong muốn, và thiết bị đóng cắt/bảo vệ giúp điều khiển việc bật/tắt mạch cũng như bảo vệ mạch khỏi sự cố, thiếu bất kì thành phần nào cũng có thể khiến mạch điện không hoạt động đúng cách hoặc không an toàn",
     "hint": "Mỗi thành phần đảm nhận chức năng riêng biệt, cần thiết: nguồn điện cung cấp năng lượng, dây dẫn kết nối truyền tải, phụ tải tiêu thụ điện năng, thiết bị đóng cắt/bảo vệ điều khiển và bảo vệ mạch, thiếu bất kì thành phần nào cũng ảnh hưởng đến hoạt động hoặc an toàn.",
     "explanation": "Mạch điện cần có đầy đủ cả bốn thành phần cơ bản vì mỗi thành phần đảm nhận một vai trò chức năng riêng biệt, không thể thay thế lẫn nhau trong quá trình vận hành của mạch điện: nguồn điện là thành phần khởi nguồn, cung cấp năng lượng điện cần thiết để toàn bộ mạch có thể hoạt động; dây dẫn đóng vai trò là kênh truyền tải, kết nối nguồn điện với các thành phần khác trong mạch, đảm bảo dòng điện có thể lưu thông đến đúng nơi cần thiết; phụ tải là thành phần tiêu thụ điện năng đã được truyền tải đến, chuyển hoá năng lượng điện thành dạng năng lượng khác (như quang năng ở đèn, cơ năng ở động cơ) để thực hiện chức năng cụ thể mà mạch điện được thiết kế để phục vụ; còn thiết bị đóng cắt/bảo vệ đảm nhận vai trò kiểm soát hoạt động của mạch (cho phép người sử dụng chủ động bật/tắt mạch khi cần) đồng thời bảo vệ mạch khỏi những sự cố nguy hiểm có thể xảy ra (như dòng điện quá tải, ngắn mạch); nếu thiếu đi bất kì thành phần nào trong bốn thành phần cơ bản này, mạch điện hoặc sẽ không thể hoạt động đúng chức năng mong muốn (ví dụ thiếu dây dẫn thì điện năng không thể truyền đến phụ tải), hoặc sẽ tiềm ẩn nguy cơ mất an toàn nghiêm trọng (ví dụ thiếu thiết bị bảo vệ thì mạch điện dễ gặp sự cố cháy nổ khi có dòng điện bất thường xảy ra); chính vì vậy, một mạch điện được thiết kế đầy đủ, an toàn, hoạt động đúng chức năng cần có sự hiện diện của tất cả bốn thành phần cơ bản này, phối hợp nhịp nhàng với nhau."
@@ -4195,12 +4195,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Công tắc trong mạch điện có chức năng",
     "options": [
+      "hoàn toàn không có bất kì chức năng thực tế nào",
       "đóng, ngắt mạch điện theo ý muốn của người sử dụng",
-      "chỉ dùng để bảo vệ mạch khỏi dòng điện quá tải",
       "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
-      "hoàn toàn không có bất kì chức năng thực tế nào"
+      "chỉ dùng để bảo vệ mạch khỏi dòng điện quá tải"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đóng, ngắt mạch điện theo ý muốn của người sử dụng",
     "hint": "Công tắc có chức năng đóng, ngắt mạch điện theo ý muốn của người sử dụng.",
     "explanation": "Công tắc trong mạch điện có chức năng đóng, ngắt mạch điện theo ý muốn của người sử dụng, cho phép điều khiển việc bật hoặc tắt phụ tải."
@@ -4237,12 +4237,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi thiết kế mạch điện, người ta cần tính toán tiết diện dây dẫn phù hợp với dòng điện dự kiến sẽ chạy qua?",
     "options": [
-      "Vì nếu tiết diện dây dẫn quá nhỏ so với dòng điện thực tế, dây dẫn sẽ bị nóng quá mức do điện trở lớn, có nguy cơ gây cháy, hư hỏng cách điện, còn nếu tiết diện quá lớn sẽ gây lãng phí vật liệu, chi phí không cần thiết",
       "Vì tiết diện dây dẫn hoàn toàn không có bất kì ảnh hưởng nào đến an toàn hay hiệu quả của mạch điện",
-      "Vì mọi loại dây dẫn đều có tiết diện giống hệt nhau, không cần tính toán riêng cho từng mạch điện",
-      "Vì dây dẫn càng có tiết diện nhỏ càng giúp tiết kiệm chi phí mà không có bất kì rủi ro nào"
+      "Vì dây dẫn càng có tiết diện nhỏ càng giúp tiết kiệm chi phí mà không có bất kì rủi ro nào",
+      "Vì nếu tiết diện dây dẫn quá nhỏ so với dòng điện thực tế, dây dẫn sẽ bị nóng quá mức do điện trở lớn, có nguy cơ gây cháy, hư hỏng cách điện, còn nếu tiết diện quá lớn sẽ gây lãng phí vật liệu, chi phí không cần thiết",
+      "Vì mọi loại dây dẫn đều có tiết diện giống hệt nhau, không cần tính toán riêng cho từng mạch điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nếu tiết diện dây dẫn quá nhỏ so với dòng điện thực tế, dây dẫn sẽ bị nóng quá mức do điện trở lớn, có nguy cơ gây cháy, hư hỏng cách điện, còn nếu tiết diện quá lớn sẽ gây lãng phí vật liệu, chi phí không cần thiết",
     "hint": "Nếu tiết diện quá nhỏ so với dòng điện thực tế, dây dẫn sẽ nóng quá mức do điện trở lớn, có nguy cơ cháy, hư hỏng cách điện, còn nếu quá lớn sẽ gây lãng phí vật liệu, chi phí không cần thiết.",
     "explanation": "Việc tính toán tiết diện dây dẫn phù hợp là một bước thiết kế quan trọng, cân bằng giữa yêu cầu an toàn kĩ thuật và hiệu quả kinh tế của mạch điện."
@@ -4258,12 +4258,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Sơ đồ nguyên lí mạch điện thể hiện",
     "options": [
-      "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
+      "chỉ dùng để trang trí, không có giá trị kĩ thuật thực tế",
       "chỉ thể hiện vị trí lắp đặt thực tế của các thiết bị, không thể hiện mối liên hệ về điện",
       "hoàn toàn không có bất kì thông tin kĩ thuật nào về mạch điện",
-      "chỉ dùng để trang trí, không có giá trị kĩ thuật thực tế"
+      "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
     "hint": "Sơ đồ nguyên lí thể hiện mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế.",
     "explanation": "Sơ đồ nguyên lí mạch điện thể hiện mối liên hệ về điện giữa các phần tử trong mạch (cách chúng được kết nối với nhau) mà không quan tâm đến vị trí lắp đặt thực tế của các thiết bị."
@@ -4279,12 +4279,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Sơ đồ lắp đặt mạch điện thể hiện",
     "options": [
-      "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
+      "chỉ dùng cho những mạch điện có công suất cực lớn, không áp dụng cho mạch đơn giản",
       "chỉ thể hiện mối liên hệ về điện một cách trừu tượng, không quan tâm đến vị trí thực tế",
       "hoàn toàn không có bất kì thông tin về vị trí lắp đặt nào",
-      "chỉ dùng cho những mạch điện có công suất cực lớn, không áp dụng cho mạch đơn giản"
+      "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
     "hint": "Sơ đồ lắp đặt thể hiện vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện.",
     "explanation": "Sơ đồ lắp đặt mạch điện thể hiện vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện, phục vụ cho quá trình thi công, lắp đặt mạch điện trong thực tế."
@@ -4300,12 +4300,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Kí hiệu quy ước trong sơ đồ mạch điện có ý nghĩa",
     "options": [
-      "giúp biểu diễn các phần tử của mạch điện một cách thống nhất, dễ hiểu cho mọi người",
-      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào",
+      "chỉ áp dụng cho mạch điện có công suất rất lớn, không áp dụng cho mạch đơn giản",
       "chỉ có ý nghĩa đối với người thiết kế ra kí hiệu đó, không ai khác hiểu được",
-      "chỉ áp dụng cho mạch điện có công suất rất lớn, không áp dụng cho mạch đơn giản"
+      "giúp biểu diễn các phần tử của mạch điện một cách thống nhất, dễ hiểu cho mọi người",
+      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp biểu diễn các phần tử của mạch điện một cách thống nhất, dễ hiểu cho mọi người",
     "hint": "Kí hiệu quy ước giúp biểu diễn các phần tử của mạch điện một cách thống nhất, dễ hiểu cho mọi người.",
     "explanation": "Kí hiệu quy ước trong sơ đồ mạch điện có ý nghĩa giúp biểu diễn các phần tử của mạch điện (như nguồn điện, công tắc, bóng đèn) một cách thống nhất, dễ hiểu cho mọi người, dù ở bất kì đâu."
@@ -4323,8 +4323,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "đóng, ngắt mạch điện theo ý muốn của người sử dụng",
       "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
-      "chỉ dùng để bảo vệ mạch khỏi dòng điện quá tải",
-      "hoàn toàn không có bất kì chức năng thực tế nào"
+      "hoàn toàn không có bất kì chức năng thực tế nào",
+      "chỉ dùng để bảo vệ mạch khỏi dòng điện quá tải"
     ],
     "correctIndex": 0,
     "correctAnswer": "đóng, ngắt mạch điện theo ý muốn của người sử dụng",
@@ -4342,12 +4342,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng sơ đồ nguyên lí (thay vì chỉ dùng sơ đồ lắp đặt) lại giúp ích cho việc phân tích nguyên lí hoạt động của mạch điện một cách rõ ràng hơn?",
     "options": [
-      "Vì sơ đồ nguyên lí tập trung thể hiện thuần tuý mối liên hệ về điện giữa các phần tử, loại bỏ những thông tin về vị trí lắp đặt thực tế (vốn có thể phức tạp, gây rối), giúp người đọc dễ dàng theo dõi, phân tích được luồng điện di chuyển qua mạch, cách các phần tử tương tác với nhau về mặt điện học",
       "Vì sơ đồ nguyên lí hoàn toàn không có bất kì sự khác biệt nào so với sơ đồ lắp đặt về mặt nội dung thể hiện",
-      "Vì sơ đồ lắp đặt luôn luôn giúp phân tích nguyên lí hoạt động rõ ràng hơn nhiều so với sơ đồ nguyên lí",
-      "Vì việc phân tích nguyên lí hoạt động của mạch điện hoàn toàn không cần bất kì loại sơ đồ nào"
+      "Vì việc phân tích nguyên lí hoạt động của mạch điện hoàn toàn không cần bất kì loại sơ đồ nào",
+      "Vì sơ đồ nguyên lí tập trung thể hiện thuần tuý mối liên hệ về điện giữa các phần tử, loại bỏ những thông tin về vị trí lắp đặt thực tế (vốn có thể phức tạp, gây rối), giúp người đọc dễ dàng theo dõi, phân tích được luồng điện di chuyển qua mạch, cách các phần tử tương tác với nhau về mặt điện học",
+      "Vì sơ đồ lắp đặt luôn luôn giúp phân tích nguyên lí hoạt động rõ ràng hơn nhiều so với sơ đồ nguyên lí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì sơ đồ nguyên lí tập trung thể hiện thuần tuý mối liên hệ về điện giữa các phần tử, loại bỏ những thông tin về vị trí lắp đặt thực tế (vốn có thể phức tạp, gây rối), giúp người đọc dễ dàng theo dõi, phân tích được luồng điện di chuyển qua mạch, cách các phần tử tương tác với nhau về mặt điện học",
     "hint": "Sơ đồ nguyên lí tập trung thể hiện thuần tuý mối liên hệ về điện, loại bỏ thông tin về vị trí lắp đặt thực tế, giúp dễ dàng theo dõi, phân tích luồng điện và cách các phần tử tương tác với nhau.",
     "explanation": "Việc sử dụng sơ đồ nguyên lí giúp phân tích nguyên lí hoạt động của mạch điện rõ ràng hơn vì loại sơ đồ này được thiết kế với mục đích tối giản hoá, tập trung duy nhất vào việc thể hiện mối quan hệ điện học thuần tuý giữa các phần tử trong mạch (phần tử nào kết nối trực tiếp với phần tử nào, theo trình tự nào), mà không bị pha trộn, gây rối bởi những thông tin khác không liên quan trực tiếp đến nguyên lí hoạt động điện học, chẳng hạn như vị trí lắp đặt thực tế cụ thể của từng thiết bị trong không gian (thông tin này thuộc về sơ đồ lắp đặt, phục vụ cho một mục đích khác là hướng dẫn thi công thực tế); nhờ sự tối giản, tập trung này, khi quan sát một sơ đồ nguyên lí, người đọc có thể dễ dàng, nhanh chóng theo dõi được luồng di chuyển của dòng điện xuất phát từ nguồn điện, đi qua các phần tử trung gian như công tắc, dây dẫn, cho đến khi đến được phụ tải, đồng thời hiểu rõ được mối quan hệ tương tác về mặt điện học giữa các phần tử này với nhau (ví dụ chúng được nối tiếp hay song song với nhau); khả năng phân tích, theo dõi luồng điện một cách rõ ràng, mạch lạc như vậy là nền tảng quan trọng giúp người học, người thiết kế mạch điện có thể hiểu đúng, sâu sắc về nguyên lí hoạt động thực sự của mạch điện đó, điều mà nếu chỉ dựa vào sơ đồ lắp đặt (vốn có thể phức tạp hơn do phải thể hiện thêm nhiều thông tin về vị trí không gian thực tế) sẽ khó đạt được mức độ rõ ràng, dễ hiểu tương tự."
@@ -4406,8 +4406,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Bóng đèn trong sơ đồ mạch điện được kí hiệu bằng",
     "options": [
       "một hình tròn có dấu gạch chéo hoặc chữ X bên trong",
-      "một hình vuông đặc, không có bất kì kí hiệu đặc trưng nào",
       "một đường thẳng đơn giản không có hình dạng đặc biệt",
+      "một hình vuông đặc, không có bất kì kí hiệu đặc trưng nào",
       "hoàn toàn không có kí hiệu quy ước riêng biệt nào"
     ],
     "correctIndex": 0,
@@ -4426,12 +4426,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nguồn điện một chiều (pin, ắc quy) trong sơ đồ mạch điện thường được kí hiệu bằng",
     "options": [
+      "hoàn toàn không có kí hiệu quy ước riêng biệt nào",
       "hai đường thẳng song song có độ dài khác nhau, thể hiện cực dương và cực âm",
       "một hình tròn duy nhất, không phân biệt cực dương âm",
-      "hoàn toàn không có kí hiệu quy ước riêng biệt nào",
       "một hình vuông đặc không thể hiện bất kì thông tin về cực tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hai đường thẳng song song có độ dài khác nhau, thể hiện cực dương và cực âm",
     "hint": "Nguồn điện một chiều được kí hiệu bằng hai đường thẳng song song có độ dài khác nhau, thể hiện cực dương và cực âm.",
     "explanation": "Nguồn điện một chiều (pin, ắc quy) trong sơ đồ mạch điện thường được kí hiệu bằng hai đường thẳng song song có độ dài khác nhau, đường dài hơn thể hiện cực dương, đường ngắn hơn thể hiện cực âm."
@@ -4447,12 +4447,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc vẽ đúng vị trí tương đối của các phần tử trong sơ đồ nguyên lí (dù không cần đúng tỉ lệ khoảng cách thực tế) vẫn cần tuân theo một trình tự logic nhất định?",
     "options": [
-      "Vì trình tự logic trong cách sắp xếp các phần tử trên sơ đồ (theo đúng chiều dòng điện di chuyển từ nguồn qua các phần tử trung gian đến phụ tải) giúp người đọc dễ dàng theo dõi, hiểu đúng về cách thức hoạt động của mạch điện, dù sơ đồ không cần thể hiện đúng khoảng cách, kích thước thực tế",
-      "Vì trình tự sắp xếp các phần tử trên sơ đồ hoàn toàn không có bất kì ảnh hưởng nào đến khả năng đọc hiểu sơ đồ",
+      "Vì việc sắp xếp các phần tử theo bất kì trình tự nào cũng đều mang lại hiệu quả đọc hiểu như nhau",
       "Vì sơ đồ nguyên lí luôn luôn cần vẽ đúng chính xác tỉ lệ khoảng cách thực tế giữa các phần tử",
-      "Vì việc sắp xếp các phần tử theo bất kì trình tự nào cũng đều mang lại hiệu quả đọc hiểu như nhau"
+      "Vì trình tự sắp xếp các phần tử trên sơ đồ hoàn toàn không có bất kì ảnh hưởng nào đến khả năng đọc hiểu sơ đồ",
+      "Vì trình tự logic trong cách sắp xếp các phần tử trên sơ đồ (theo đúng chiều dòng điện di chuyển từ nguồn qua các phần tử trung gian đến phụ tải) giúp người đọc dễ dàng theo dõi, hiểu đúng về cách thức hoạt động của mạch điện, dù sơ đồ không cần thể hiện đúng khoảng cách, kích thước thực tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì trình tự logic trong cách sắp xếp các phần tử trên sơ đồ (theo đúng chiều dòng điện di chuyển từ nguồn qua các phần tử trung gian đến phụ tải) giúp người đọc dễ dàng theo dõi, hiểu đúng về cách thức hoạt động của mạch điện, dù sơ đồ không cần thể hiện đúng khoảng cách, kích thước thực tế",
     "hint": "Trình tự logic trong cách sắp xếp các phần tử theo đúng chiều dòng điện di chuyển giúp người đọc dễ dàng theo dõi, hiểu đúng cách thức hoạt động của mạch điện, dù không cần thể hiện đúng khoảng cách thực tế.",
     "explanation": "Việc tuân theo trình tự logic này là một quy ước quan trọng giúp sơ đồ nguyên lí phát huy đúng chức năng của nó, đó là thể hiện rõ ràng mối liên hệ điện học giữa các phần tử."
@@ -4468,12 +4468,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mạch điện điều khiển là mạch điện có",
     "options": [
-      "thêm bộ phận điều khiển giúp tự động đóng, ngắt hoặc điều chỉnh hoạt động của mạch chính",
+      "chỉ áp dụng cho mạch điện có công suất cực lớn, không áp dụng cho mạch đơn giản",
       "hoàn toàn giống hệt mạch điện chiếu sáng thông thường, không có bất kì bộ phận đặc biệt nào",
-      "chỉ dùng để trang trí, không có bất kì chức năng điều khiển thực tế nào",
-      "chỉ áp dụng cho mạch điện có công suất cực lớn, không áp dụng cho mạch đơn giản"
+      "thêm bộ phận điều khiển giúp tự động đóng, ngắt hoặc điều chỉnh hoạt động của mạch chính",
+      "chỉ dùng để trang trí, không có bất kì chức năng điều khiển thực tế nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "thêm bộ phận điều khiển giúp tự động đóng, ngắt hoặc điều chỉnh hoạt động của mạch chính",
     "hint": "Mạch điện điều khiển có thêm bộ phận điều khiển giúp tự động đóng, ngắt hoặc điều chỉnh hoạt động của mạch chính.",
     "explanation": "Mạch điện điều khiển là mạch điện có thêm bộ phận điều khiển (như cảm biến, rơ le) giúp tự động đóng, ngắt hoặc điều chỉnh hoạt động của mạch chính mà không cần con người trực tiếp thao tác liên tục."
@@ -4489,12 +4489,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cảm biến ánh sáng trong mạch điện điều khiển đèn tự động có chức năng",
     "options": [
+      "chỉ dùng để trang trí bên ngoài của mạch điện",
       "phát hiện mức độ ánh sáng môi trường để điều khiển việc bật/tắt đèn tự động",
-      "chỉ dùng để tăng cường độ sáng của đèn khi trời tối",
       "hoàn toàn không có bất kì chức năng cảm biến thực tế nào",
-      "chỉ dùng để trang trí bên ngoài của mạch điện"
+      "chỉ dùng để tăng cường độ sáng của đèn khi trời tối"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "phát hiện mức độ ánh sáng môi trường để điều khiển việc bật/tắt đèn tự động",
     "hint": "Cảm biến ánh sáng phát hiện mức độ ánh sáng môi trường để điều khiển việc bật/tắt đèn tự động.",
     "explanation": "Cảm biến ánh sáng trong mạch điện điều khiển đèn tự động có chức năng phát hiện mức độ ánh sáng môi trường (như khi trời tối) để điều khiển việc bật/tắt đèn tự động mà không cần con người thao tác trực tiếp."
@@ -4510,12 +4510,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Rơ le trong mạch điện điều khiển có chức năng",
     "options": [
+      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường",
       "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
-      "chỉ dùng để tiêu thụ điện năng như một loại phụ tải thông thường",
       "hoàn toàn không có bất kì chức năng đóng ngắt tự động nào",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường"
+      "chỉ dùng để tiêu thụ điện năng như một loại phụ tải thông thường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
     "hint": "Rơ le có chức năng đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển.",
     "explanation": "Rơ le trong mạch điện điều khiển có chức năng đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển nhận được (như từ cảm biến), cho phép điều khiển gián tiếp các mạch có công suất lớn hơn."
@@ -4531,12 +4531,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ứng dụng của mạch điện điều khiển tự động có thể thấy ở",
     "options": [
+      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
       "đèn đường tự động bật khi trời tối, tắt khi trời sáng",
       "chỉ trong các thiết bị hoàn toàn tĩnh, không có bất kì chuyển động nào",
-      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
       "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đèn đường tự động bật khi trời tối, tắt khi trời sáng",
     "hint": "Ứng dụng có thể thấy ở đèn đường tự động bật khi trời tối, tắt khi trời sáng.",
     "explanation": "Ứng dụng của mạch điện điều khiển tự động có thể thấy ở đèn đường tự động bật khi trời tối, tắt khi trời sáng, sử dụng cảm biến ánh sáng để tự động điều khiển mà không cần con người can thiệp."
@@ -4553,9 +4553,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao mạch điện điều khiển tự động (như đèn đường tự động) lại mang lại lợi ích thiết thực so với mạch điện chỉ có công tắc điều khiển thủ công?",
     "options": [
       "Vì mạch điện điều khiển tự động không cần con người phải trực tiếp theo dõi, thao tác bật/tắt liên tục theo thời điểm, giúp tiết kiệm công sức, đảm bảo hoạt động đúng thời điểm cần thiết một cách nhất quán, chính xác hơn so với việc phụ thuộc vào sự chú ý, thao tác thủ công của con người (có thể quên, sai thời điểm)",
-      "Vì mạch điện điều khiển tự động hoàn toàn không mang lại bất kì lợi ích nào so với mạch điện điều khiển thủ công",
+      "Vì con người luôn luôn có khả năng theo dõi, thao tác chính xác hơn nhiều so với bất kì hệ thống tự động nào",
       "Vì mạch điện điều khiển thủ công luôn luôn hiệu quả hơn nhiều so với mạch điện điều khiển tự động trong mọi trường hợp",
-      "Vì con người luôn luôn có khả năng theo dõi, thao tác chính xác hơn nhiều so với bất kì hệ thống tự động nào"
+      "Vì mạch điện điều khiển tự động hoàn toàn không mang lại bất kì lợi ích nào so với mạch điện điều khiển thủ công"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì mạch điện điều khiển tự động không cần con người phải trực tiếp theo dõi, thao tác bật/tắt liên tục theo thời điểm, giúp tiết kiệm công sức, đảm bảo hoạt động đúng thời điểm cần thiết một cách nhất quán, chính xác hơn so với việc phụ thuộc vào sự chú ý, thao tác thủ công của con người (có thể quên, sai thời điểm)",
@@ -4573,12 +4573,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc kết hợp cảm biến với rơ le trong mạch điện điều khiển lại cho phép điều khiển được cả những phụ tải có công suất lớn mà cảm biến (thường hoạt động với tín hiệu, dòng điện nhỏ) không thể trực tiếp điều khiển?",
     "options": [
-      "Vì rơ le đóng vai trò là một công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu từ cảm biến có thể gián tiếp điều khiển được cả những phụ tải công suất lớn thông qua trung gian là rơ le",
-      "Vì cảm biến hoàn toàn có khả năng trực tiếp điều khiển được mọi loại phụ tải có công suất bất kì mà không cần bất kì thiết bị trung gian nào",
       "Vì rơ le hoàn toàn không có bất kì chức năng trung gian nào trong việc điều khiển mạch điện có công suất lớn",
-      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển"
+      "Vì cảm biến hoàn toàn có khả năng trực tiếp điều khiển được mọi loại phụ tải có công suất bất kì mà không cần bất kì thiết bị trung gian nào",
+      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển",
+      "Vì rơ le đóng vai trò là một công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu từ cảm biến có thể gián tiếp điều khiển được cả những phụ tải công suất lớn thông qua trung gian là rơ le"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì rơ le đóng vai trò là một công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu từ cảm biến có thể gián tiếp điều khiển được cả những phụ tải công suất lớn thông qua trung gian là rơ le",
     "hint": "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn.",
     "explanation": "Việc kết hợp cảm biến với rơ le cho phép điều khiển phụ tải công suất lớn vì đây là một giải pháp kĩ thuật thông minh giải quyết được một hạn chế cố hữu của nhiều loại cảm biến, đó là bản thân cảm biến (như cảm biến ánh sáng) thường chỉ có khả năng tạo ra, xử lí những tín hiệu điện có cường độ dòng điện, công suất rất nhỏ (tương ứng với chức năng thu nhận, xử lí thông tin của nó), không đủ để trực tiếp cung cấp năng lượng vận hành cho những phụ tải có công suất tiêu thụ lớn hơn nhiều (như đèn đường công suất cao); rơ le được thiết kế để giải quyết chính xác vấn đề này, bằng cách đóng vai trò như một thiết bị chuyển tiếp trung gian: phần điều khiển của rơ le chỉ cần một tín hiệu, dòng điện nhỏ (mà cảm biến hoàn toàn có thể cung cấp) để kích hoạt một cơ chế đóng ngắt cơ học hoặc điện từ bên trong rơ le, trong khi phần tiếp điểm đóng ngắt của rơ le lại được thiết kế để có khả năng chịu đựng, đóng ngắt được dòng điện, công suất lớn hơn nhiều thuộc về mạch chính (mạch cấp điện cho phụ tải công suất lớn); nhờ cơ chế trung gian, chuyển tiếp này của rơ le, tín hiệu yếu, nhỏ từ cảm biến có thể gián tiếp điều khiển việc đóng ngắt của cả những phụ tải có công suất tiêu thụ điện lớn hơn nhiều so với khả năng trực tiếp của bản thân cảm biến, đây chính là lí do sự kết hợp giữa cảm biến và rơ le trở thành một giải pháp phổ biến, hiệu quả trong nhiều mạch điện điều khiển tự động thực tế."
@@ -4615,12 +4615,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mạch điện điều khiển tự động thường được ứng dụng trong thiết bị",
     "options": [
+      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
       "quạt điện tự động điều chỉnh tốc độ theo nhiệt độ môi trường",
       "chỉ trong các thiết bị hoàn toàn không có bất kì chức năng tự động nào",
-      "chỉ trong các đồ vật trang trí, không có ứng dụng kĩ thuật thực tế",
       "hoàn toàn không có bất kì ứng dụng thực tế nào trong đời sống"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "quạt điện tự động điều chỉnh tốc độ theo nhiệt độ môi trường",
     "hint": "Mạch điện điều khiển tự động thường được ứng dụng trong quạt điện tự động điều chỉnh tốc độ theo nhiệt độ môi trường.",
     "explanation": "Mạch điện điều khiển tự động thường được ứng dụng trong thiết bị như quạt điện tự động điều chỉnh tốc độ theo nhiệt độ môi trường, sử dụng cảm biến nhiệt độ để điều khiển."
@@ -4636,12 +4636,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Tín hiệu điều khiển trong mạch điện điều khiển có thể xuất phát từ",
     "options": [
+      "chỉ từ nguồn điện chính của mạch, không có nguồn tín hiệu riêng biệt",
       "các loại cảm biến (ánh sáng, nhiệt độ, chuyển động)",
-      "chỉ duy nhất từ con người thao tác trực tiếp, không có nguồn tín hiệu nào khác",
       "hoàn toàn không có bất kì nguồn tín hiệu cụ thể nào",
-      "chỉ từ nguồn điện chính của mạch, không có nguồn tín hiệu riêng biệt"
+      "chỉ duy nhất từ con người thao tác trực tiếp, không có nguồn tín hiệu nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "các loại cảm biến (ánh sáng, nhiệt độ, chuyển động)",
     "hint": "Tín hiệu điều khiển có thể xuất phát từ các loại cảm biến như ánh sáng, nhiệt độ, chuyển động.",
     "explanation": "Tín hiệu điều khiển trong mạch điện điều khiển có thể xuất phát từ các loại cảm biến khác nhau như cảm biến ánh sáng, cảm biến nhiệt độ, cảm biến chuyển động, tuỳ theo mục đích điều khiển cụ thể."
@@ -4657,12 +4657,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc sử dụng mạch điện điều khiển tự động trong các thiết bị gia dụng hiện đại lại góp phần nâng cao sự tiện lợi trong sinh hoạt hằng ngày?",
     "options": [
-      "Vì mạch điều khiển tự động giúp thiết bị tự động phản ứng, điều chỉnh hoạt động phù hợp với điều kiện môi trường thực tế mà không cần con người phải liên tục theo dõi, thao tác thủ công, giúp tiết kiệm thời gian, công sức trong sinh hoạt hằng ngày",
-      "Vì mạch điện điều khiển tự động hoàn toàn không mang lại bất kì lợi ích tiện lợi nào trong sinh hoạt hằng ngày",
+      "Vì các thiết bị gia dụng hiện đại hoàn toàn không cần bất kì mạch điện điều khiển tự động nào",
       "Vì việc thao tác thủ công luôn luôn tiện lợi hơn nhiều so với việc sử dụng mạch điện điều khiển tự động",
-      "Vì các thiết bị gia dụng hiện đại hoàn toàn không cần bất kì mạch điện điều khiển tự động nào"
+      "Vì mạch điện điều khiển tự động hoàn toàn không mang lại bất kì lợi ích tiện lợi nào trong sinh hoạt hằng ngày",
+      "Vì mạch điều khiển tự động giúp thiết bị tự động phản ứng, điều chỉnh hoạt động phù hợp với điều kiện môi trường thực tế mà không cần con người phải liên tục theo dõi, thao tác thủ công, giúp tiết kiệm thời gian, công sức trong sinh hoạt hằng ngày"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mạch điều khiển tự động giúp thiết bị tự động phản ứng, điều chỉnh hoạt động phù hợp với điều kiện môi trường thực tế mà không cần con người phải liên tục theo dõi, thao tác thủ công, giúp tiết kiệm thời gian, công sức trong sinh hoạt hằng ngày",
     "hint": "Mạch điều khiển tự động giúp thiết bị tự động phản ứng, điều chỉnh hoạt động phù hợp với điều kiện môi trường thực tế mà không cần con người liên tục theo dõi, thao tác thủ công, tiết kiệm thời gian, công sức.",
     "explanation": "Sự tiện lợi này là một trong những động lực chính thúc đẩy việc ứng dụng ngày càng rộng rãi các mạch điện điều khiển tự động trong các thiết bị gia dụng hiện đại."
@@ -4678,12 +4678,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nguy cơ mất an toàn điện có thể xảy ra khi",
     "options": [
-      "chạm trực tiếp vào dây dẫn điện trần, thiết bị điện bị rò điện",
-      "sử dụng thiết bị điện hoàn toàn đúng theo hướng dẫn của nhà sản xuất",
       "hoàn toàn không có bất kì nguy cơ nào khi sử dụng điện trong sinh hoạt",
+      "sử dụng thiết bị điện hoàn toàn đúng theo hướng dẫn của nhà sản xuất",
+      "chạm trực tiếp vào dây dẫn điện trần, thiết bị điện bị rò điện",
       "chỉ xảy ra khi thiết bị điện hoàn toàn mới, chưa qua sử dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "chạm trực tiếp vào dây dẫn điện trần, thiết bị điện bị rò điện",
     "hint": "Nguy cơ mất an toàn điện có thể xảy ra khi chạm trực tiếp vào dây dẫn điện trần, thiết bị điện bị rò điện.",
     "explanation": "Nguy cơ mất an toàn điện có thể xảy ra khi chạm trực tiếp vào dây dẫn điện trần (không có lớp cách điện), hoặc khi thiết bị điện bị rò điện ra vỏ ngoài do hỏng hóc, hao mòn cách điện."
@@ -4699,12 +4699,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Dòng điện rò là hiện tượng",
     "options": [
+      "hoàn toàn không có bất kì nguy cơ nào đối với người sử dụng",
       "dòng điện chạy qua đường không mong muốn, thường do hỏng cách điện, gây nguy hiểm cho người tiếp xúc",
       "dòng điện chạy đúng theo đường dây dẫn đã được thiết kế sẵn",
-      "hoàn toàn không có bất kì nguy cơ nào đối với người sử dụng",
       "chỉ xảy ra khi thiết bị điện đã được ngắt hoàn toàn khỏi nguồn điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "dòng điện chạy qua đường không mong muốn, thường do hỏng cách điện, gây nguy hiểm cho người tiếp xúc",
     "hint": "Dòng điện rò là dòng điện chạy qua đường không mong muốn, thường do hỏng cách điện, gây nguy hiểm cho người tiếp xúc.",
     "explanation": "Dòng điện rò là hiện tượng dòng điện chạy qua đường không mong muốn (như ra vỏ kim loại của thiết bị) do lớp cách điện bị hỏng, gây nguy hiểm cho người chạm vào thiết bị đó."
@@ -4720,12 +4720,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Sử dụng dây dẫn điện không đúng tiêu chuẩn (quá nhỏ so với dòng điện sử dụng) có thể gây ra nguy cơ",
     "options": [
-      "dây dẫn bị nóng quá mức, có thể gây cháy, hư hỏng cách điện",
       "hoàn toàn không có bất kì nguy cơ nào đối với an toàn của mạch điện",
+      "giúp mạch điện hoạt động ổn định hơn nhiều so với khi dùng dây dẫn đúng tiêu chuẩn",
       "chỉ ảnh hưởng đến thẩm mĩ bên ngoài của dây dẫn, không có nguy cơ về an toàn",
-      "giúp mạch điện hoạt động ổn định hơn nhiều so với khi dùng dây dẫn đúng tiêu chuẩn"
+      "dây dẫn bị nóng quá mức, có thể gây cháy, hư hỏng cách điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "dây dẫn bị nóng quá mức, có thể gây cháy, hư hỏng cách điện",
     "hint": "Việc này có thể gây ra nguy cơ dây dẫn bị nóng quá mức, có thể gây cháy, hư hỏng cách điện.",
     "explanation": "Sử dụng dây dẫn điện không đúng tiêu chuẩn (quá nhỏ so với dòng điện sử dụng) có thể gây ra nguy cơ dây dẫn bị nóng quá mức do điện trở lớn, có thể dẫn đến cháy, hư hỏng lớp cách điện, gây mất an toàn nghiêm trọng."
@@ -4741,12 +4741,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng thiết bị điện trong môi trường ẩm ướt (như phòng tắm) mà không có biện pháp bảo vệ phù hợp tiềm ẩn nguy cơ",
     "options": [
-      "điện giật do nước dẫn điện tốt, làm tăng nguy cơ dòng điện truyền qua cơ thể người",
+      "giúp thiết bị điện hoạt động hiệu quả hơn nhiều so với môi trường khô ráo",
       "hoàn toàn không có bất kì nguy cơ nào, môi trường ẩm ướt không ảnh hưởng đến an toàn điện",
       "chỉ ảnh hưởng đến tuổi thọ của thiết bị điện, không liên quan đến an toàn của người sử dụng",
-      "giúp thiết bị điện hoạt động hiệu quả hơn nhiều so với môi trường khô ráo"
+      "điện giật do nước dẫn điện tốt, làm tăng nguy cơ dòng điện truyền qua cơ thể người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "điện giật do nước dẫn điện tốt, làm tăng nguy cơ dòng điện truyền qua cơ thể người",
     "hint": "Việc này tiềm ẩn nguy cơ điện giật do nước dẫn điện tốt, làm tăng nguy cơ dòng điện truyền qua cơ thể người.",
     "explanation": "Việc sử dụng thiết bị điện trong môi trường ẩm ướt mà không có biện pháp bảo vệ phù hợp tiềm ẩn nguy cơ điện giật cao hơn do nước có khả năng dẫn điện tốt, làm tăng nguy cơ dòng điện truyền qua cơ thể người khi tiếp xúc."
@@ -4762,12 +4762,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc hiểu rõ các nguy cơ mất an toàn điện cụ thể (như dòng điện rò, dây dẫn quá tải) lại là bước đầu tiên, cần thiết trước khi có thể đề ra được các biện pháp phòng ngừa hiệu quả?",
     "options": [
-      "Vì mỗi nguy cơ mất an toàn điện có nguyên nhân, cơ chế gây hại riêng biệt, việc hiểu rõ từng nguy cơ cụ thể giúp xác định được biện pháp phòng ngừa tương ứng, phù hợp, nếu không hiểu rõ nguy cơ thì khó có thể đề ra được biện pháp phòng ngừa đúng đắn, hiệu quả nhắm vào đúng nguyên nhân gây hại",
-      "Vì việc hiểu rõ các nguy cơ mất an toàn điện hoàn toàn không có bất kì liên quan nào đến việc đề ra biện pháp phòng ngừa",
+      "Vì mọi nguy cơ mất an toàn điện đều hoàn toàn giống hệt nhau, không cần phân biệt để đề ra biện pháp phòng ngừa riêng",
       "Vì có thể đề ra biện pháp phòng ngừa an toàn điện hiệu quả mà hoàn toàn không cần hiểu biết gì về các nguy cơ cụ thể",
-      "Vì mọi nguy cơ mất an toàn điện đều hoàn toàn giống hệt nhau, không cần phân biệt để đề ra biện pháp phòng ngừa riêng"
+      "Vì việc hiểu rõ các nguy cơ mất an toàn điện hoàn toàn không có bất kì liên quan nào đến việc đề ra biện pháp phòng ngừa",
+      "Vì mỗi nguy cơ mất an toàn điện có nguyên nhân, cơ chế gây hại riêng biệt, việc hiểu rõ từng nguy cơ cụ thể giúp xác định được biện pháp phòng ngừa tương ứng, phù hợp, nếu không hiểu rõ nguy cơ thì khó có thể đề ra được biện pháp phòng ngừa đúng đắn, hiệu quả nhắm vào đúng nguyên nhân gây hại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mỗi nguy cơ mất an toàn điện có nguyên nhân, cơ chế gây hại riêng biệt, việc hiểu rõ từng nguy cơ cụ thể giúp xác định được biện pháp phòng ngừa tương ứng, phù hợp, nếu không hiểu rõ nguy cơ thì khó có thể đề ra được biện pháp phòng ngừa đúng đắn, hiệu quả nhắm vào đúng nguyên nhân gây hại",
     "hint": "Mỗi nguy cơ mất an toàn điện có nguyên nhân, cơ chế gây hại riêng biệt, việc hiểu rõ từng nguy cơ cụ thể giúp xác định được biện pháp phòng ngừa tương ứng, phù hợp, nhắm đúng vào nguyên nhân gây hại.",
     "explanation": "Việc hiểu rõ các nguy cơ mất an toàn điện là bước đầu tiên cần thiết vì mỗi loại nguy cơ mất an toàn điện khác nhau (như dòng điện rò do hỏng cách điện, dây dẫn quá tải do sử dụng dây không đúng tiêu chuẩn, hay nguy cơ tăng cao trong môi trường ẩm ướt) đều có nguyên nhân gốc rễ, cơ chế gây hại cụ thể, riêng biệt khác nhau; chỉ khi hiểu rõ được nguyên nhân, cơ chế gây hại cụ thể của từng loại nguy cơ, người học mới có đủ cơ sở để suy luận, xác định được biện pháp phòng ngừa tương ứng, thực sự nhắm trúng vào nguyên nhân gốc rễ đó (ví dụ hiểu rõ nguy cơ dòng điện rò do hỏng cách điện sẽ dẫn đến biện pháp phòng ngừa là kiểm tra, thay thế cách điện định kì, sử dụng thiết bị chống rò điện); nếu chỉ biết một cách chung chung rằng \"điện có thể nguy hiểm\" mà không hiểu sâu về từng cơ chế gây hại cụ thể, người học khó có thể tự suy luận, xác định được những biện pháp phòng ngừa cụ thể, phù hợp, hiệu quả cho từng tình huống nguy cơ khác nhau trong thực tế."
@@ -4826,9 +4826,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Việc sử dụng ổ cắm điện, phích cắm điện bị hỏng, nứt vỡ tiềm ẩn nguy cơ",
     "options": [
       "điện giật, chập điện do lớp cách điện, tiếp xúc điện không còn đảm bảo an toàn",
-      "hoàn toàn không có bất kì nguy cơ nào, có thể tiếp tục sử dụng bình thường",
       "chỉ ảnh hưởng đến thẩm mĩ bên ngoài, không liên quan đến an toàn sử dụng điện",
-      "giúp thiết bị điện hoạt động ổn định hơn so với ổ cắm, phích cắm còn nguyên vẹn"
+      "giúp thiết bị điện hoạt động ổn định hơn so với ổ cắm, phích cắm còn nguyên vẹn",
+      "hoàn toàn không có bất kì nguy cơ nào, có thể tiếp tục sử dụng bình thường"
     ],
     "correctIndex": 0,
     "correctAnswer": "điện giật, chập điện do lớp cách điện, tiếp xúc điện không còn đảm bảo an toàn",
@@ -4848,8 +4848,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "quá tải dòng điện, dây dẫn bị nóng quá mức, có thể gây cháy nổ",
       "hoàn toàn không có bất kì nguy cơ nào đối với hệ thống điện",
-      "giúp tiết kiệm điện năng hiệu quả hơn nhiều so với sử dụng nhiều ổ cắm riêng biệt",
-      "chỉ ảnh hưởng đến thẩm mĩ, không liên quan đến an toàn của hệ thống điện"
+      "chỉ ảnh hưởng đến thẩm mĩ, không liên quan đến an toàn của hệ thống điện",
+      "giúp tiết kiệm điện năng hiệu quả hơn nhiều so với sử dụng nhiều ổ cắm riêng biệt"
     ],
     "correctIndex": 0,
     "correctAnswer": "quá tải dòng điện, dây dẫn bị nóng quá mức, có thể gây cháy nổ",
@@ -4867,12 +4867,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trẻ em nghịch, chọc các vật kim loại vào ổ cắm điện lại là một trong những nguy cơ mất an toàn điện đặc biệt cần được người lớn giám sát, phòng ngừa?",
     "options": [
-      "Vì trẻ em thường chưa nhận thức đầy đủ về nguy cơ nguy hiểm của dòng điện, hành động chọc vật kim loại vào ổ cắm có thể tạo ra đường dẫn điện trực tiếp qua cơ thể, gây điện giật nghiêm trọng, do đó cần có các biện pháp phòng ngừa chủ động như nắp che ổ cắm an toàn, giám sát chặt chẽ trẻ nhỏ",
-      "Vì trẻ em hoàn toàn có đầy đủ nhận thức về nguy cơ điện giật giống như người lớn, không cần bất kì biện pháp giám sát đặc biệt nào",
       "Vì việc trẻ em chọc vật kim loại vào ổ cắm điện hoàn toàn không có bất kì nguy cơ nào đối với an toàn",
+      "Vì trẻ em hoàn toàn có đầy đủ nhận thức về nguy cơ điện giật giống như người lớn, không cần bất kì biện pháp giám sát đặc biệt nào",
+      "Vì trẻ em thường chưa nhận thức đầy đủ về nguy cơ nguy hiểm của dòng điện, hành động chọc vật kim loại vào ổ cắm có thể tạo ra đường dẫn điện trực tiếp qua cơ thể, gây điện giật nghiêm trọng, do đó cần có các biện pháp phòng ngừa chủ động như nắp che ổ cắm an toàn, giám sát chặt chẽ trẻ nhỏ",
       "Vì ổ cắm điện luôn luôn hoàn toàn an toàn tuyệt đối trong mọi tình huống, không cần bất kì biện pháp phòng ngừa nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì trẻ em thường chưa nhận thức đầy đủ về nguy cơ nguy hiểm của dòng điện, hành động chọc vật kim loại vào ổ cắm có thể tạo ra đường dẫn điện trực tiếp qua cơ thể, gây điện giật nghiêm trọng, do đó cần có các biện pháp phòng ngừa chủ động như nắp che ổ cắm an toàn, giám sát chặt chẽ trẻ nhỏ",
     "hint": "Trẻ em thường chưa nhận thức đầy đủ về nguy cơ nguy hiểm của dòng điện, hành động chọc vật kim loại vào ổ cắm có thể tạo đường dẫn điện trực tiếp qua cơ thể, gây điện giật nghiêm trọng, cần biện pháp phòng ngừa chủ động.",
     "explanation": "Đây là lí do các gia đình có trẻ nhỏ thường được khuyến cáo lắp đặt nắp che ổ cắm an toàn và luôn giám sát chặt chẽ trẻ em khi ở gần khu vực có hệ thống điện."
@@ -4888,12 +4888,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Một trong những biện pháp phòng ngừa tai nạn điện quan trọng là",
     "options": [
-      "kiểm tra, bảo dưỡng định kì hệ thống điện, thiết bị điện trong gia đình",
       "sử dụng thiết bị điện đã bị hỏng cách điện mà không sửa chữa",
+      "hoàn toàn không cần thực hiện bất kì biện pháp phòng ngừa nào",
       "chạm trực tiếp vào dây dẫn điện trần để kiểm tra xem có điện hay không",
-      "hoàn toàn không cần thực hiện bất kì biện pháp phòng ngừa nào"
+      "kiểm tra, bảo dưỡng định kì hệ thống điện, thiết bị điện trong gia đình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "kiểm tra, bảo dưỡng định kì hệ thống điện, thiết bị điện trong gia đình",
     "hint": "Một biện pháp quan trọng là kiểm tra, bảo dưỡng định kì hệ thống điện, thiết bị điện trong gia đình.",
     "explanation": "Một trong những biện pháp phòng ngừa tai nạn điện quan trọng là kiểm tra, bảo dưỡng định kì hệ thống điện, thiết bị điện trong gia đình, giúp phát hiện sớm các nguy cơ hư hỏng, xuống cấp."
@@ -4910,9 +4910,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi phát hiện người bị điện giật, việc đầu tiên cần làm là",
     "options": [
       "nhanh chóng ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn điện bằng vật cách điện",
-      "chạm trực tiếp vào nạn nhân để kéo ra ngay lập tức mà không cần ngắt điện trước",
+      "hoàn toàn không cần thực hiện bất kì biện pháp cấp cứu nào",
       "chờ đợi một thời gian dài trước khi thực hiện bất kì hành động nào",
-      "hoàn toàn không cần thực hiện bất kì biện pháp cấp cứu nào"
+      "chạm trực tiếp vào nạn nhân để kéo ra ngay lập tức mà không cần ngắt điện trước"
     ],
     "correctIndex": 0,
     "correctAnswer": "nhanh chóng ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn điện bằng vật cách điện",
@@ -4930,12 +4930,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Thiết bị chống rò điện (ELCB/RCD) có chức năng",
     "options": [
-      "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
+      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện gia đình",
       "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
       "hoàn toàn không có bất kì chức năng bảo vệ an toàn nào",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện gia đình"
+      "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
     "hint": "Thiết bị này tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật.",
     "explanation": "Thiết bị chống rò điện (ELCB/RCD) có chức năng tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài (dấu hiệu của sự cố cách điện), bảo vệ người sử dụng khỏi nguy cơ điện giật."
@@ -4951,12 +4951,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng găng tay cách điện, ủng cách điện khi làm việc với hệ thống điện có ý nghĩa",
     "options": [
-      "giảm nguy cơ dòng điện truyền qua cơ thể người trong trường hợp tiếp xúc với nguồn điện",
-      "hoàn toàn không có bất kì tác dụng bảo vệ nào đối với người sử dụng",
+      "chỉ cần thiết khi làm việc với mạch điện đã hoàn toàn ngắt điện",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không có tác dụng bảo vệ an toàn",
-      "chỉ cần thiết khi làm việc với mạch điện đã hoàn toàn ngắt điện"
+      "giảm nguy cơ dòng điện truyền qua cơ thể người trong trường hợp tiếp xúc với nguồn điện",
+      "hoàn toàn không có bất kì tác dụng bảo vệ nào đối với người sử dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giảm nguy cơ dòng điện truyền qua cơ thể người trong trường hợp tiếp xúc với nguồn điện",
     "hint": "Việc này giúp giảm nguy cơ dòng điện truyền qua cơ thể người trong trường hợp tiếp xúc với nguồn điện.",
     "explanation": "Việc sử dụng găng tay cách điện, ủng cách điện khi làm việc với hệ thống điện có ý nghĩa giảm nguy cơ dòng điện truyền qua cơ thể người trong trường hợp vô tình tiếp xúc với nguồn điện có dòng điện chạy qua."
@@ -4972,12 +4972,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tuyệt đối không chạm trực tiếp vào nạn nhân bị điện giật khi chưa ngắt nguồn điện lại là một nguyên tắc cấp cứu quan trọng cần ghi nhớ?",
     "options": [
-      "Vì nếu nguồn điện vẫn còn kết nối, cơ thể của người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành một đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến tình huống có thêm nạn nhân thay vì cứu được người bị nạn ban đầu",
       "Vì việc chạm trực tiếp vào nạn nhân khi chưa ngắt điện hoàn toàn không có bất kì nguy cơ nào đối với người cấp cứu",
-      "Vì nguồn điện luôn luôn tự động ngắt ngay khi có người bị điện giật, không cần thực hiện bất kì thao tác ngắt điện nào",
-      "Vì việc ngắt nguồn điện trước khi cấp cứu hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn của người cấp cứu"
+      "Vì việc ngắt nguồn điện trước khi cấp cứu hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn của người cấp cứu",
+      "Vì nếu nguồn điện vẫn còn kết nối, cơ thể của người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành một đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến tình huống có thêm nạn nhân thay vì cứu được người bị nạn ban đầu",
+      "Vì nguồn điện luôn luôn tự động ngắt ngay khi có người bị điện giật, không cần thực hiện bất kì thao tác ngắt điện nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nếu nguồn điện vẫn còn kết nối, cơ thể của người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành một đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến tình huống có thêm nạn nhân thay vì cứu được người bị nạn ban đầu",
     "hint": "Nếu nguồn điện vẫn còn kết nối, cơ thể người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến có thêm nạn nhân.",
     "explanation": "Nguyên tắc này bảo vệ chính người thực hiện cấp cứu khỏi nguy cơ trở thành nạn nhân thứ hai, đảm bảo quá trình cấp cứu có thể diễn ra an toàn, hiệu quả cho cả người cấp cứu lẫn nạn nhân ban đầu."
@@ -4993,12 +4993,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lắp đặt thiết bị chống rò điện (ELCB/RCD) trong hệ thống điện gia đình được coi là một biện pháp phòng ngừa hiệu quả, bổ sung thêm cho các biện pháp phòng ngừa khác (như kiểm tra định kì)?",
     "options": [
-      "Vì thiết bị chống rò điện có khả năng phát hiện, phản ứng tự động, tức thời ngay khi xảy ra sự cố rò điện thực tế (ngay cả khi nguyên nhân rò điện chưa được phát hiện qua kiểm tra định kì trước đó), cung cấp thêm một lớp bảo vệ chủ động, nhanh chóng, bổ sung cho các biện pháp phòng ngừa mang tính định kì, giúp giảm thiểu tối đa nguy cơ xảy ra tai nạn điện giật nghiêm trọng",
       "Vì thiết bị chống rò điện hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với việc chỉ kiểm tra định kì hệ thống điện",
       "Vì việc kiểm tra định kì luôn luôn đủ để phát hiện, ngăn chặn mọi nguy cơ rò điện có thể xảy ra, không cần thêm bất kì thiết bị bảo vệ nào khác",
-      "Vì thiết bị chống rò điện chỉ có tác dụng đối với những sự cố đã được biết trước, không có khả năng phát hiện sự cố mới phát sinh"
+      "Vì thiết bị chống rò điện chỉ có tác dụng đối với những sự cố đã được biết trước, không có khả năng phát hiện sự cố mới phát sinh",
+      "Vì thiết bị chống rò điện có khả năng phát hiện, phản ứng tự động, tức thời ngay khi xảy ra sự cố rò điện thực tế (ngay cả khi nguyên nhân rò điện chưa được phát hiện qua kiểm tra định kì trước đó), cung cấp thêm một lớp bảo vệ chủ động, nhanh chóng, bổ sung cho các biện pháp phòng ngừa mang tính định kì, giúp giảm thiểu tối đa nguy cơ xảy ra tai nạn điện giật nghiêm trọng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thiết bị chống rò điện có khả năng phát hiện, phản ứng tự động, tức thời ngay khi xảy ra sự cố rò điện thực tế (ngay cả khi nguyên nhân rò điện chưa được phát hiện qua kiểm tra định kì trước đó), cung cấp thêm một lớp bảo vệ chủ động, nhanh chóng, bổ sung cho các biện pháp phòng ngừa mang tính định kì, giúp giảm thiểu tối đa nguy cơ xảy ra tai nạn điện giật nghiêm trọng",
     "hint": "Thiết bị chống rò điện có khả năng phát hiện, phản ứng tự động, tức thời ngay khi xảy ra sự cố rò điện thực tế, cung cấp thêm một lớp bảo vệ chủ động, nhanh chóng, bổ sung cho các biện pháp phòng ngừa mang tính định kì.",
     "explanation": "Sự kết hợp giữa biện pháp phòng ngừa mang tính định kì (kiểm tra, bảo dưỡng) và biện pháp bảo vệ tức thời (thiết bị chống rò điện) tạo ra một hệ thống bảo vệ nhiều lớp, toàn diện hơn, giảm thiểu tối đa nguy cơ tai nạn điện."
@@ -5035,12 +5035,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc ngắt cầu dao tổng của hệ thống điện trước khi sửa chữa điện trong nhà có ý nghĩa",
     "options": [
-      "đảm bảo toàn bộ hệ thống điện không còn điện áp, an toàn cho người thực hiện sửa chữa",
+      "làm tăng nguy cơ mất an toàn so với việc sửa chữa khi vẫn còn điện",
       "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn khi sửa chữa",
       "chỉ cần thiết khi sửa chữa những thiết bị có công suất cực lớn",
-      "làm tăng nguy cơ mất an toàn so với việc sửa chữa khi vẫn còn điện"
+      "đảm bảo toàn bộ hệ thống điện không còn điện áp, an toàn cho người thực hiện sửa chữa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đảm bảo toàn bộ hệ thống điện không còn điện áp, an toàn cho người thực hiện sửa chữa",
     "hint": "Việc này đảm bảo toàn bộ hệ thống điện không còn điện áp, an toàn cho người thực hiện sửa chữa.",
     "explanation": "Việc ngắt cầu dao tổng của hệ thống điện trước khi sửa chữa điện trong nhà có ý nghĩa đảm bảo toàn bộ hệ thống điện không còn điện áp nguy hiểm, an toàn cho người thực hiện công việc sửa chữa."
@@ -5056,12 +5056,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Biển báo, kí hiệu cảnh báo nguy hiểm điện (như hình tia chớp) tại các khu vực có nguy cơ điện cao có ý nghĩa",
     "options": [
-      "cảnh báo, nhắc nhở mọi người về nguy cơ tiềm ẩn, cần thận trọng khi đến gần khu vực đó",
-      "hoàn toàn không có bất kì ý nghĩa cảnh báo thực tiễn nào",
       "chỉ có ý nghĩa trang trí, không liên quan đến việc cảnh báo an toàn",
-      "chỉ cần thiết ở những khu vực hoàn toàn không có bất kì nguy cơ điện nào"
+      "cảnh báo, nhắc nhở mọi người về nguy cơ tiềm ẩn, cần thận trọng khi đến gần khu vực đó",
+      "chỉ cần thiết ở những khu vực hoàn toàn không có bất kì nguy cơ điện nào",
+      "hoàn toàn không có bất kì ý nghĩa cảnh báo thực tiễn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cảnh báo, nhắc nhở mọi người về nguy cơ tiềm ẩn, cần thận trọng khi đến gần khu vực đó",
     "hint": "Biển báo này có ý nghĩa cảnh báo, nhắc nhở mọi người về nguy cơ tiềm ẩn, cần thận trọng khi đến gần khu vực đó.",
     "explanation": "Biển báo, kí hiệu cảnh báo nguy hiểm điện tại các khu vực có nguy cơ điện cao có ý nghĩa cảnh báo, nhắc nhở mọi người về nguy cơ tiềm ẩn, cần thận trọng, tuân thủ các biện pháp an toàn khi đến gần khu vực đó."
@@ -5077,12 +5077,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trang bị kiến thức sơ cứu cơ bản về tai nạn điện cho toàn thể học sinh, không chỉ riêng những em định hướng theo ngành kĩ thuật điện, lại có ý nghĩa thiết thực?",
     "options": [
-      "Vì tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày (tại nhà, nơi công cộng), không chỉ giới hạn trong môi trường làm việc chuyên ngành điện, việc mọi người đều có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời, đúng cách khi gặp phải tình huống khẩn cấp như vậy, có thể cứu sống được người bị nạn",
+      "Vì chỉ cần một số ít chuyên gia y tế có kiến thức sơ cứu tai nạn điện là đã đủ, không cần phổ biến rộng rãi cho học sinh",
       "Vì tai nạn điện chỉ có thể xảy ra đối với những người làm việc trực tiếp trong ngành kĩ thuật điện, không liên quan đến người khác",
-      "Vì việc trang bị kiến thức sơ cứu tai nạn điện cho học sinh không định hướng theo ngành điện hoàn toàn không mang lại bất kì lợi ích thiết thực nào",
-      "Vì chỉ cần một số ít chuyên gia y tế có kiến thức sơ cứu tai nạn điện là đã đủ, không cần phổ biến rộng rãi cho học sinh"
+      "Vì tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày (tại nhà, nơi công cộng), không chỉ giới hạn trong môi trường làm việc chuyên ngành điện, việc mọi người đều có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời, đúng cách khi gặp phải tình huống khẩn cấp như vậy, có thể cứu sống được người bị nạn",
+      "Vì việc trang bị kiến thức sơ cứu tai nạn điện cho học sinh không định hướng theo ngành điện hoàn toàn không mang lại bất kì lợi ích thiết thực nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày (tại nhà, nơi công cộng), không chỉ giới hạn trong môi trường làm việc chuyên ngành điện, việc mọi người đều có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời, đúng cách khi gặp phải tình huống khẩn cấp như vậy, có thể cứu sống được người bị nạn",
     "hint": "Tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày, không chỉ giới hạn trong môi trường làm việc chuyên ngành điện, việc mọi người đều có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời.",
     "explanation": "Kiến thức sơ cứu cơ bản về an toàn điện là kiến thức phổ quát, cần thiết cho mọi công dân, không chỉ riêng những người theo đuổi ngành nghề kĩ thuật điện chuyên sâu."
@@ -5099,8 +5099,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Thợ điện dân dụng đảm nhận công việc chính là",
     "options": [
       "lắp đặt, sửa chữa hệ thống điện trong nhà ở, công trình dân dụng",
-      "chỉ thiết kế bản vẽ mạch điện mà không trực tiếp thi công",
       "chỉ nghiên cứu lí thuyết về điện, không có hoạt động thực hành",
+      "chỉ thiết kế bản vẽ mạch điện mà không trực tiếp thi công",
       "hoàn toàn không liên quan đến việc lắp đặt hệ thống điện"
     ],
     "correctIndex": 0,
@@ -5119,12 +5119,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Kĩ sư điện thường đảm nhận công việc",
     "options": [
-      "thiết kế, giám sát thi công các hệ thống điện có quy mô lớn, phức tạp",
       "chỉ thực hiện các công việc sửa chữa nhỏ lẻ trong gia đình",
       "hoàn toàn không cần bất kì kiến thức chuyên môn nào về điện",
-      "chỉ liên quan đến việc bán các thiết bị điện, không có hoạt động kĩ thuật"
+      "chỉ liên quan đến việc bán các thiết bị điện, không có hoạt động kĩ thuật",
+      "thiết kế, giám sát thi công các hệ thống điện có quy mô lớn, phức tạp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "thiết kế, giám sát thi công các hệ thống điện có quy mô lớn, phức tạp",
     "hint": "Kĩ sư điện thường đảm nhận công việc thiết kế, giám sát thi công các hệ thống điện có quy mô lớn, phức tạp.",
     "explanation": "Kĩ sư điện thường đảm nhận công việc thiết kế, giám sát thi công các hệ thống điện có quy mô lớn, phức tạp như hệ thống điện trong nhà máy, toà nhà cao tầng, đòi hỏi kiến thức chuyên môn sâu rộng."
@@ -5140,12 +5140,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Yêu cầu quan trọng đối với người làm việc trong lĩnh vực kĩ thuật điện là",
     "options": [
+      "chỉ cần biết cách sử dụng các thiết bị điện gia dụng thông thường",
       "nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc",
       "hoàn toàn không cần quan tâm đến bất kì quy định an toàn nào khi làm việc",
-      "chỉ cần có sức khoẻ tốt, không cần bất kì kiến thức chuyên môn nào về điện",
-      "chỉ cần biết cách sử dụng các thiết bị điện gia dụng thông thường"
+      "chỉ cần có sức khoẻ tốt, không cần bất kì kiến thức chuyên môn nào về điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc",
     "hint": "Yêu cầu quan trọng là nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc.",
     "explanation": "Yêu cầu quan trọng đối với người làm việc trong lĩnh vực kĩ thuật điện là nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc, vì đây là lĩnh vực tiềm ẩn nhiều nguy cơ mất an toàn nếu không cẩn thận."
@@ -5161,12 +5161,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ngành kĩ thuật điện tử ngày càng gắn liền với",
     "options": [
-      "việc ứng dụng công nghệ số, tự động hoá vào các hệ thống điện, điện tử",
-      "việc hoàn toàn loại bỏ mọi ứng dụng công nghệ hiện đại",
       "chỉ duy trì phương pháp sản xuất, sửa chữa thủ công truyền thống",
-      "hoàn toàn không liên quan đến bất kì công nghệ hiện đại nào"
+      "hoàn toàn không liên quan đến bất kì công nghệ hiện đại nào",
+      "việc ứng dụng công nghệ số, tự động hoá vào các hệ thống điện, điện tử",
+      "việc hoàn toàn loại bỏ mọi ứng dụng công nghệ hiện đại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "việc ứng dụng công nghệ số, tự động hoá vào các hệ thống điện, điện tử",
     "hint": "Ngành này ngày càng gắn liền với việc ứng dụng công nghệ số, tự động hoá vào các hệ thống điện, điện tử.",
     "explanation": "Ngành kĩ thuật điện tử ngày càng gắn liền với việc ứng dụng công nghệ số, tự động hoá vào các hệ thống điện, điện tử, mở ra nhiều cơ hội nghề nghiệp mới trong bối cảnh công nghiệp hiện đại."
@@ -5184,8 +5184,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Vì công việc trong lĩnh vực kĩ thuật điện thường xuyên phải tiếp xúc trực tiếp hoặc gián tiếp với nguồn điện, tiềm ẩn nguy cơ mất an toàn nghiêm trọng như điện giật nếu không tuân thủ đúng quy trình an toàn, mức độ nguy hiểm tiềm ẩn cao này khiến yêu cầu về an toàn lao động trở nên đặc biệt quan trọng, được ưu tiên hàng đầu trong lĩnh vực này",
       "Vì lĩnh vực kĩ thuật điện hoàn toàn không có bất kì nguy cơ mất an toàn nào, yêu cầu về an toàn lao động không cần thiết",
-      "Vì mọi ngành nghề kĩ thuật đều hoàn toàn có mức độ yêu cầu về an toàn lao động giống hệt nhau, không có sự khác biệt nào",
-      "Vì yêu cầu về an toàn lao động chỉ quan trọng đối với những ngành nghề không liên quan đến kĩ thuật, không áp dụng cho lĩnh vực điện"
+      "Vì yêu cầu về an toàn lao động chỉ quan trọng đối với những ngành nghề không liên quan đến kĩ thuật, không áp dụng cho lĩnh vực điện",
+      "Vì mọi ngành nghề kĩ thuật đều hoàn toàn có mức độ yêu cầu về an toàn lao động giống hệt nhau, không có sự khác biệt nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì công việc trong lĩnh vực kĩ thuật điện thường xuyên phải tiếp xúc trực tiếp hoặc gián tiếp với nguồn điện, tiềm ẩn nguy cơ mất an toàn nghiêm trọng như điện giật nếu không tuân thủ đúng quy trình an toàn, mức độ nguy hiểm tiềm ẩn cao này khiến yêu cầu về an toàn lao động trở nên đặc biệt quan trọng, được ưu tiên hàng đầu trong lĩnh vực này",
@@ -5203,12 +5203,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao xu hướng tích hợp công nghệ số, tự động hoá vào ngành kĩ thuật điện lại tạo ra nhu cầu về những kĩ năng mới bên cạnh kĩ năng điện truyền thống?",
     "options": [
-      "Vì các hệ thống điện hiện đại ngày càng tích hợp nhiều thành phần điều khiển tự động, cảm biến, kết nối mạng, người làm việc trong ngành cần có thêm hiểu biết về lập trình, công nghệ thông tin để có thể vận hành, bảo trì, khắc phục sự cố cho những hệ thống tích hợp phức tạp này, không chỉ đơn thuần dựa vào kiến thức điện truyền thống",
-      "Vì việc tích hợp công nghệ số, tự động hoá vào ngành kĩ thuật điện hoàn toàn không tạo ra bất kì nhu cầu về kĩ năng mới nào",
+      "Vì các hệ thống điện hiện đại hoàn toàn không có bất kì sự tích hợp nào với công nghệ số, tự động hoá",
       "Vì kĩ năng điện truyền thống luôn luôn đủ để đáp ứng mọi yêu cầu công việc trong ngành kĩ thuật điện hiện đại, không cần bất kì kĩ năng bổ sung nào",
-      "Vì các hệ thống điện hiện đại hoàn toàn không có bất kì sự tích hợp nào với công nghệ số, tự động hoá"
+      "Vì các hệ thống điện hiện đại ngày càng tích hợp nhiều thành phần điều khiển tự động, cảm biến, kết nối mạng, người làm việc trong ngành cần có thêm hiểu biết về lập trình, công nghệ thông tin để có thể vận hành, bảo trì, khắc phục sự cố cho những hệ thống tích hợp phức tạp này, không chỉ đơn thuần dựa vào kiến thức điện truyền thống",
+      "Vì việc tích hợp công nghệ số, tự động hoá vào ngành kĩ thuật điện hoàn toàn không tạo ra bất kì nhu cầu về kĩ năng mới nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì các hệ thống điện hiện đại ngày càng tích hợp nhiều thành phần điều khiển tự động, cảm biến, kết nối mạng, người làm việc trong ngành cần có thêm hiểu biết về lập trình, công nghệ thông tin để có thể vận hành, bảo trì, khắc phục sự cố cho những hệ thống tích hợp phức tạp này, không chỉ đơn thuần dựa vào kiến thức điện truyền thống",
     "hint": "Các hệ thống điện hiện đại ngày càng tích hợp nhiều thành phần điều khiển tự động, cảm biến, kết nối mạng, người làm việc cần thêm hiểu biết về lập trình, công nghệ thông tin để vận hành, bảo trì hệ thống tích hợp phức tạp.",
     "explanation": "Nhu cầu về kĩ năng mới này phản ánh xu hướng chuyển đổi chung của ngành kĩ thuật điện, tương tự như xu hướng đã thấy ở ngành cơ khí, đòi hỏi sự kết hợp giữa kiến thức chuyên môn truyền thống và công nghệ hiện đại."
@@ -5245,12 +5245,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ngành lắp đặt hệ thống điện năng lượng mặt trời là một hướng phát triển nghề nghiệp mới trong lĩnh vực kĩ thuật điện, liên quan đến",
     "options": [
-      "thiết kế, lắp đặt các hệ thống pin năng lượng mặt trời để sản xuất điện",
-      "chỉ liên quan đến việc sản xuất đồ chơi trẻ em, không liên quan đến điện",
       "hoàn toàn không liên quan đến lĩnh vực kĩ thuật điện",
-      "chỉ liên quan đến ngành nông nghiệp truyền thống, không có yếu tố điện"
+      "chỉ liên quan đến ngành nông nghiệp truyền thống, không có yếu tố điện",
+      "thiết kế, lắp đặt các hệ thống pin năng lượng mặt trời để sản xuất điện",
+      "chỉ liên quan đến việc sản xuất đồ chơi trẻ em, không liên quan đến điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "thiết kế, lắp đặt các hệ thống pin năng lượng mặt trời để sản xuất điện",
     "hint": "Ngành này liên quan đến thiết kế, lắp đặt các hệ thống pin năng lượng mặt trời để sản xuất điện.",
     "explanation": "Ngành lắp đặt hệ thống điện năng lượng mặt trời là hướng phát triển nghề nghiệp mới, liên quan đến thiết kế, lắp đặt các hệ thống pin năng lượng mặt trời để sản xuất điện, đáp ứng xu hướng năng lượng tái tạo."
@@ -5266,12 +5266,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Kĩ thuật viên bảo trì hệ thống điện công nghiệp đảm nhận công việc chính là",
     "options": [
-      "kiểm tra, bảo dưỡng, khắc phục sự cố cho hệ thống điện trong nhà máy, xí nghiệp",
       "chỉ thiết kế bản vẽ mà không trực tiếp kiểm tra, bảo dưỡng thực tế",
+      "chỉ bán các thiết bị điện, không có hoạt động kĩ thuật thực tế",
       "hoàn toàn không liên quan đến việc kiểm tra, bảo dưỡng hệ thống điện",
-      "chỉ bán các thiết bị điện, không có hoạt động kĩ thuật thực tế"
+      "kiểm tra, bảo dưỡng, khắc phục sự cố cho hệ thống điện trong nhà máy, xí nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "kiểm tra, bảo dưỡng, khắc phục sự cố cho hệ thống điện trong nhà máy, xí nghiệp",
     "hint": "Kĩ thuật viên này đảm nhận công việc kiểm tra, bảo dưỡng, khắc phục sự cố cho hệ thống điện trong nhà máy, xí nghiệp.",
     "explanation": "Kĩ thuật viên bảo trì hệ thống điện công nghiệp đảm nhận công việc chính là kiểm tra, bảo dưỡng, khắc phục sự cố cho hệ thống điện trong nhà máy, xí nghiệp, đảm bảo hệ thống hoạt động liên tục, an toàn."
@@ -5287,12 +5287,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao sự phát triển của các nguồn năng lượng tái tạo (như điện mặt trời) lại mở ra những cơ hội nghề nghiệp mới trong lĩnh vực kĩ thuật điện?",
     "options": [
-      "Vì việc lắp đặt, vận hành, bảo trì các hệ thống năng lượng tái tạo đòi hỏi những kiến thức, kĩ năng chuyên biệt kết hợp giữa kĩ thuật điện truyền thống và công nghệ mới liên quan đến năng lượng tái tạo, tạo ra nhu cầu về nhân lực có chuyên môn trong lĩnh vực mới này",
       "Vì sự phát triển của năng lượng tái tạo hoàn toàn không tạo ra bất kì cơ hội nghề nghiệp mới nào trong lĩnh vực kĩ thuật điện",
+      "Vì nhu cầu nhân lực trong lĩnh vực kĩ thuật điện truyền thống đã hoàn toàn đáp ứng đủ cho cả lĩnh vực năng lượng tái tạo mới",
       "Vì các hệ thống năng lượng tái tạo hoàn toàn không cần bất kì kiến thức, kĩ năng kĩ thuật điện nào để vận hành, bảo trì",
-      "Vì nhu cầu nhân lực trong lĩnh vực kĩ thuật điện truyền thống đã hoàn toàn đáp ứng đủ cho cả lĩnh vực năng lượng tái tạo mới"
+      "Vì việc lắp đặt, vận hành, bảo trì các hệ thống năng lượng tái tạo đòi hỏi những kiến thức, kĩ năng chuyên biệt kết hợp giữa kĩ thuật điện truyền thống và công nghệ mới liên quan đến năng lượng tái tạo, tạo ra nhu cầu về nhân lực có chuyên môn trong lĩnh vực mới này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc lắp đặt, vận hành, bảo trì các hệ thống năng lượng tái tạo đòi hỏi những kiến thức, kĩ năng chuyên biệt kết hợp giữa kĩ thuật điện truyền thống và công nghệ mới liên quan đến năng lượng tái tạo, tạo ra nhu cầu về nhân lực có chuyên môn trong lĩnh vực mới này",
     "hint": "Việc lắp đặt, vận hành, bảo trì các hệ thống năng lượng tái tạo đòi hỏi kiến thức, kĩ năng chuyên biệt kết hợp giữa kĩ thuật điện truyền thống và công nghệ mới, tạo ra nhu cầu về nhân lực có chuyên môn trong lĩnh vực mới.",
     "explanation": "Xu hướng phát triển năng lượng tái tạo minh hoạ thêm cho việc ngành kĩ thuật điện tiếp tục mở rộng, tạo ra nhiều cơ hội nghề nghiệp đa dạng hơn trong bối cảnh phát triển bền vững."
@@ -5308,12 +5308,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bước đầu tiên cần thực hiện trước khi tiến hành lắp đặt mạch điện là",
     "options": [
-      "ngắt nguồn điện, chuẩn bị đầy đủ dụng cụ, thiết bị cần thiết",
-      "kết nối trực tiếp với nguồn điện mà không cần chuẩn bị trước",
       "hoàn toàn không cần thực hiện bất kì bước chuẩn bị nào",
+      "kết nối trực tiếp với nguồn điện mà không cần chuẩn bị trước",
+      "ngắt nguồn điện, chuẩn bị đầy đủ dụng cụ, thiết bị cần thiết",
       "chỉ cần chuẩn bị dụng cụ mà không cần quan tâm đến việc ngắt nguồn điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ngắt nguồn điện, chuẩn bị đầy đủ dụng cụ, thiết bị cần thiết",
     "hint": "Bước đầu tiên là ngắt nguồn điện, chuẩn bị đầy đủ dụng cụ, thiết bị cần thiết.",
     "explanation": "Bước đầu tiên cần thực hiện trước khi tiến hành lắp đặt mạch điện là ngắt nguồn điện (đảm bảo an toàn), chuẩn bị đầy đủ dụng cụ, thiết bị cần thiết theo đúng sơ đồ mạch điện đã thiết kế."
@@ -5329,12 +5329,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi lắp đặt mạch điện chiếu sáng đơn giản, công tắc thường được lắp",
     "options": [
-      "nối tiếp với bóng đèn trên dây pha (dây nóng)",
+      "chỉ được lắp trên dây trung tính, không liên quan đến dây pha",
       "song song với bóng đèn, không liên quan đến dây pha",
-      "hoàn toàn không cần kết nối với bất kì thành phần nào khác trong mạch",
-      "chỉ được lắp trên dây trung tính, không liên quan đến dây pha"
+      "nối tiếp với bóng đèn trên dây pha (dây nóng)",
+      "hoàn toàn không cần kết nối với bất kì thành phần nào khác trong mạch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nối tiếp với bóng đèn trên dây pha (dây nóng)",
     "hint": "Công tắc thường được lắp nối tiếp với bóng đèn trên dây pha (dây nóng).",
     "explanation": "Khi lắp đặt mạch điện chiếu sáng đơn giản, công tắc thường được lắp nối tiếp với bóng đèn trên dây pha (dây nóng), đảm bảo khi ngắt công tắc thì bóng đèn hoàn toàn không còn điện, an toàn hơn khi cần thay bóng đèn."
@@ -5351,8 +5351,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Sau khi lắp đặt xong mạch điện, trước khi cấp điện để kiểm tra, cần thực hiện",
     "options": [
       "kiểm tra lại toàn bộ các mối nối, đảm bảo không có chỗ hở, chạm chập",
-      "cấp điện ngay lập tức mà không cần kiểm tra lại bất kì điều gì",
       "hoàn toàn bỏ qua bước kiểm tra, tiến hành sử dụng mạch điện ngay",
+      "cấp điện ngay lập tức mà không cần kiểm tra lại bất kì điều gì",
       "chỉ cần kiểm tra vẻ bề ngoài của mạch điện, không cần kiểm tra các mối nối"
     ],
     "correctIndex": 0,
@@ -5371,12 +5371,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng đúng dụng cụ bảo hộ (như găng tay cách điện) khi thực hành lắp đặt mạch điện có ý nghĩa",
     "options": [
+      "chỉ cần thiết khi thực hành với mạch điện có công suất cực lớn",
       "giảm thiểu nguy cơ mất an toàn cho người thực hành trong quá trình thao tác",
       "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn thực hành",
-      "chỉ cần thiết khi thực hành với mạch điện có công suất cực lớn",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến an toàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giảm thiểu nguy cơ mất an toàn cho người thực hành trong quá trình thao tác",
     "hint": "Việc này giúp giảm thiểu nguy cơ mất an toàn cho người thực hành trong quá trình thao tác.",
     "explanation": "Việc sử dụng đúng dụng cụ bảo hộ khi thực hành lắp đặt mạch điện có ý nghĩa giảm thiểu nguy cơ mất an toàn cho người thực hành trong quá trình thao tác với các thành phần điện."
@@ -5413,12 +5413,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc thực hành lắp đặt mạch điện dưới sự giám sát của giáo viên, tuân thủ nghiêm ngặt quy trình an toàn lại đặc biệt quan trọng đối với học sinh mới bắt đầu học về điện?",
     "options": [
-      "Vì học sinh mới bắt đầu học về điện thường chưa có đầy đủ kinh nghiệm, kĩ năng thực hành để tự nhận biết, xử lí đúng cách các tình huống có thể phát sinh trong quá trình thực hành, sự giám sát của giáo viên cùng việc tuân thủ nghiêm ngặt quy trình an toàn giúp giảm thiểu tối đa nguy cơ xảy ra sự cố mất an toàn trong quá trình học sinh làm quen, thực hành với các thao tác liên quan đến điện",
+      "Vì việc tuân thủ quy trình an toàn chỉ cần thiết đối với những học sinh đã có nhiều kinh nghiệm thực hành, không cần thiết đối với học sinh mới bắt đầu",
       "Vì việc giám sát của giáo viên hoàn toàn không mang lại bất kì lợi ích nào cho sự an toàn của học sinh khi thực hành",
-      "Vì học sinh mới bắt đầu học về điện luôn luôn có đầy đủ kinh nghiệm, kĩ năng cần thiết để tự thực hành một cách an toàn mà không cần bất kì sự giám sát nào",
-      "Vì việc tuân thủ quy trình an toàn chỉ cần thiết đối với những học sinh đã có nhiều kinh nghiệm thực hành, không cần thiết đối với học sinh mới bắt đầu"
+      "Vì học sinh mới bắt đầu học về điện thường chưa có đầy đủ kinh nghiệm, kĩ năng thực hành để tự nhận biết, xử lí đúng cách các tình huống có thể phát sinh trong quá trình thực hành, sự giám sát của giáo viên cùng việc tuân thủ nghiêm ngặt quy trình an toàn giúp giảm thiểu tối đa nguy cơ xảy ra sự cố mất an toàn trong quá trình học sinh làm quen, thực hành với các thao tác liên quan đến điện",
+      "Vì học sinh mới bắt đầu học về điện luôn luôn có đầy đủ kinh nghiệm, kĩ năng cần thiết để tự thực hành một cách an toàn mà không cần bất kì sự giám sát nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì học sinh mới bắt đầu học về điện thường chưa có đầy đủ kinh nghiệm, kĩ năng thực hành để tự nhận biết, xử lí đúng cách các tình huống có thể phát sinh trong quá trình thực hành, sự giám sát của giáo viên cùng việc tuân thủ nghiêm ngặt quy trình an toàn giúp giảm thiểu tối đa nguy cơ xảy ra sự cố mất an toàn trong quá trình học sinh làm quen, thực hành với các thao tác liên quan đến điện",
     "hint": "Học sinh mới bắt đầu học về điện thường chưa có đầy đủ kinh nghiệm, kĩ năng để tự nhận biết, xử lí đúng cách các tình huống phát sinh, sự giám sát của giáo viên cùng quy trình an toàn giúp giảm thiểu tối đa nguy cơ sự cố.",
     "explanation": "Sự giám sát, hướng dẫn của giáo viên có vai trò quan trọng trong việc đảm bảo học sinh thực hành đúng quy trình, an toàn ngay từ những bước đầu tiên làm quen với các thao tác liên quan đến điện."
@@ -5456,9 +5456,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi thực hành lắp đặt mạch điện, việc bố trí gọn gàng, ngăn nắp các dây dẫn có ý nghĩa",
     "options": [
       "giúp dễ dàng kiểm tra, phát hiện lỗi và đảm bảo an toàn, thẩm mĩ cho mạch điện",
+      "làm tăng độ phức tạp không cần thiết cho quá trình lắp đặt",
       "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với chất lượng mạch điện",
-      "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến việc kiểm tra hay an toàn",
-      "làm tăng độ phức tạp không cần thiết cho quá trình lắp đặt"
+      "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến việc kiểm tra hay an toàn"
     ],
     "correctIndex": 0,
     "correctAnswer": "giúp dễ dàng kiểm tra, phát hiện lỗi và đảm bảo an toàn, thẩm mĩ cho mạch điện",
@@ -5476,12 +5476,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc siết chặt các mối nối dây dẫn trong mạch điện có ý nghĩa",
     "options": [
-      "đảm bảo tiếp xúc điện tốt, tránh hiện tượng phát nhiệt do tiếp xúc kém",
       "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn của mạch điện",
+      "làm giảm hiệu quả truyền dẫn điện của mạch điện so với khi để lỏng",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến chất lượng tiếp xúc điện",
-      "làm giảm hiệu quả truyền dẫn điện của mạch điện so với khi để lỏng"
+      "đảm bảo tiếp xúc điện tốt, tránh hiện tượng phát nhiệt do tiếp xúc kém"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đảm bảo tiếp xúc điện tốt, tránh hiện tượng phát nhiệt do tiếp xúc kém",
     "hint": "Việc này đảm bảo tiếp xúc điện tốt, tránh hiện tượng phát nhiệt do tiếp xúc kém.",
     "explanation": "Việc siết chặt các mối nối dây dẫn trong mạch điện có ý nghĩa đảm bảo tiếp xúc điện tốt, tránh hiện tượng phát nhiệt quá mức do tiếp xúc kém tại mối nối, có thể dẫn đến nguy cơ cháy."
@@ -5497,12 +5497,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc thực hành theo nhóm nhỏ dưới sự hướng dẫn của giáo viên khi lắp đặt mạch điện lại có thể mang lại hiệu quả học tập tốt hơn so với thực hành một mình mà không có bất kì hướng dẫn nào?",
     "options": [
-      "Vì làm việc nhóm dưới sự hướng dẫn cho phép học sinh trao đổi, học hỏi lẫn nhau, đồng thời được giáo viên kịp thời sửa lỗi, hướng dẫn đúng kĩ thuật ngay khi phát sinh vấn đề, giúp quá trình học tập hiệu quả, an toàn hơn so với việc tự thực hành một mình có thể mắc lỗi mà không được phát hiện, sửa chữa kịp thời",
       "Vì việc thực hành theo nhóm dưới sự hướng dẫn hoàn toàn không mang lại bất kì lợi ích học tập nào so với thực hành một mình",
+      "Vì làm việc nhóm dưới sự hướng dẫn cho phép học sinh trao đổi, học hỏi lẫn nhau, đồng thời được giáo viên kịp thời sửa lỗi, hướng dẫn đúng kĩ thuật ngay khi phát sinh vấn đề, giúp quá trình học tập hiệu quả, an toàn hơn so với việc tự thực hành một mình có thể mắc lỗi mà không được phát hiện, sửa chữa kịp thời",
       "Vì thực hành một mình mà không có bất kì hướng dẫn nào luôn luôn hiệu quả hơn nhiều so với thực hành theo nhóm có hướng dẫn",
       "Vì sự hướng dẫn của giáo viên hoàn toàn không cần thiết đối với bất kì hoạt động thực hành kĩ thuật nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì làm việc nhóm dưới sự hướng dẫn cho phép học sinh trao đổi, học hỏi lẫn nhau, đồng thời được giáo viên kịp thời sửa lỗi, hướng dẫn đúng kĩ thuật ngay khi phát sinh vấn đề, giúp quá trình học tập hiệu quả, an toàn hơn so với việc tự thực hành một mình có thể mắc lỗi mà không được phát hiện, sửa chữa kịp thời",
     "hint": "Làm việc nhóm dưới sự hướng dẫn cho phép học sinh trao đổi, học hỏi lẫn nhau, đồng thời được giáo viên kịp thời sửa lỗi, hướng dẫn đúng kĩ thuật ngay khi phát sinh vấn đề, hiệu quả, an toàn hơn thực hành một mình.",
     "explanation": "Mô hình học tập kết hợp thực hành nhóm và hướng dẫn trực tiếp từ giáo viên giúp tối ưu hoá cả hiệu quả tiếp thu kiến thức lẫn mức độ an toàn trong quá trình học sinh làm quen với kĩ năng thực hành điện."
@@ -5518,12 +5518,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng đèn LED thay cho đèn sợi đốt truyền thống giúp",
     "options": [
-      "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
-      "hoàn toàn không mang lại bất kì lợi ích nào về tiết kiệm điện năng",
+      "chỉ có tác dụng về mặt thẩm mĩ, không liên quan đến tiêu thụ điện năng",
       "tiêu thụ điện năng nhiều hơn nhiều so với đèn sợi đốt truyền thống",
-      "chỉ có tác dụng về mặt thẩm mĩ, không liên quan đến tiêu thụ điện năng"
+      "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
+      "hoàn toàn không mang lại bất kì lợi ích nào về tiết kiệm điện năng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
     "hint": "Việc này giúp tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn.",
     "explanation": "Việc sử dụng đèn LED thay cho đèn sợi đốt truyền thống giúp tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn nhiều, ít lãng phí năng lượng dưới dạng nhiệt."
@@ -5539,12 +5539,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc tắt các thiết bị điện khi không sử dụng có ý nghĩa",
     "options": [
-      "giúp tiết kiệm điện năng, giảm chi phí tiền điện, kéo dài tuổi thọ thiết bị",
       "hoàn toàn không mang lại bất kì lợi ích nào về tiết kiệm điện năng",
-      "làm tăng nguy cơ hỏng hóc thiết bị so với việc để thiết bị hoạt động liên tục",
-      "chỉ có ý nghĩa khi thiết bị đó đã bị hỏng hoàn toàn"
+      "chỉ có ý nghĩa khi thiết bị đó đã bị hỏng hoàn toàn",
+      "giúp tiết kiệm điện năng, giảm chi phí tiền điện, kéo dài tuổi thọ thiết bị",
+      "làm tăng nguy cơ hỏng hóc thiết bị so với việc để thiết bị hoạt động liên tục"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp tiết kiệm điện năng, giảm chi phí tiền điện, kéo dài tuổi thọ thiết bị",
     "hint": "Việc này giúp tiết kiệm điện năng, giảm chi phí tiền điện, kéo dài tuổi thọ thiết bị.",
     "explanation": "Việc tắt các thiết bị điện khi không sử dụng có ý nghĩa giúp tiết kiệm điện năng, giảm chi phí tiền điện phải trả, đồng thời cũng góp phần kéo dài tuổi thọ của thiết bị do giảm thời gian hoạt động không cần thiết."
@@ -5560,12 +5560,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Thiết bị điện có nhãn tiết kiệm năng lượng (như nhãn năng lượng sao) cho biết",
     "options": [
-      "mức độ hiệu quả sử dụng năng lượng của thiết bị đó so với các thiết bị cùng loại",
+      "hoàn toàn không có bất kì thông tin liên quan đến năng lượng nào",
       "giá thành của thiết bị điện đó trên thị trường",
       "màu sắc, kiểu dáng bên ngoài của thiết bị điện",
-      "hoàn toàn không có bất kì thông tin liên quan đến năng lượng nào"
+      "mức độ hiệu quả sử dụng năng lượng của thiết bị đó so với các thiết bị cùng loại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "mức độ hiệu quả sử dụng năng lượng của thiết bị đó so với các thiết bị cùng loại",
     "hint": "Nhãn này cho biết mức độ hiệu quả sử dụng năng lượng của thiết bị đó so với các thiết bị cùng loại.",
     "explanation": "Thiết bị điện có nhãn tiết kiệm năng lượng cho biết mức độ hiệu quả sử dụng năng lượng của thiết bị đó so với các thiết bị cùng loại, giúp người tiêu dùng lựa chọn được sản phẩm tiết kiệm điện hơn."
@@ -5581,12 +5581,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc tiết kiệm điện năng ở quy mô toàn xã hội có ý nghĩa quan trọng đối với",
     "options": [
+      "chỉ mang lại lợi ích cho các công ty sản xuất, cung cấp điện, không liên quan đến người dân",
       "giảm áp lực lên hệ thống sản xuất, cung cấp điện, góp phần bảo vệ môi trường",
       "hoàn toàn không có bất kì ý nghĩa nào ngoài phạm vi mỗi cá nhân, hộ gia đình",
-      "chỉ mang lại lợi ích cho các công ty sản xuất, cung cấp điện, không liên quan đến người dân",
       "làm tăng đáng kể chi phí sản xuất điện năng của quốc gia"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giảm áp lực lên hệ thống sản xuất, cung cấp điện, góp phần bảo vệ môi trường",
     "hint": "Việc này có ý nghĩa quan trọng đối với giảm áp lực lên hệ thống sản xuất, cung cấp điện, góp phần bảo vệ môi trường.",
     "explanation": "Việc tiết kiệm điện năng ở quy mô toàn xã hội có ý nghĩa quan trọng đối với việc giảm áp lực lên hệ thống sản xuất, cung cấp điện, đồng thời góp phần bảo vệ môi trường do giảm lượng nhiên liệu hoá thạch cần đốt để sản xuất điện."
@@ -5602,12 +5602,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc đầu tư ban đầu cho thiết bị điện có hiệu suất cao hơn (như đèn LED) dù có giá thành cao hơn vẫn thường được coi là lựa chọn kinh tế hơn về lâu dài?",
     "options": [
-      "Vì mặc dù chi phí mua ban đầu cao hơn, thiết bị có hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng lâu dài, giúp tiết kiệm được một khoản chi phí tiền điện tích luỹ theo thời gian, khoản tiết kiệm này thường vượt xa phần chênh lệch giá mua ban đầu, khiến tổng chi phí sở hữu về lâu dài trở nên thấp hơn",
+      "Vì thiết bị điện có hiệu suất cao hơn luôn luôn tiêu thụ nhiều điện năng hơn so với thiết bị thông thường trong quá trình sử dụng",
       "Vì thiết bị điện có hiệu suất cao hơn hoàn toàn không mang lại bất kì lợi ích kinh tế nào so với thiết bị thông thường",
       "Vì giá thành mua ban đầu luôn luôn là yếu tố quan trọng duy nhất cần cân nhắc khi lựa chọn thiết bị điện, không cần quan tâm đến chi phí vận hành lâu dài",
-      "Vì thiết bị điện có hiệu suất cao hơn luôn luôn tiêu thụ nhiều điện năng hơn so với thiết bị thông thường trong quá trình sử dụng"
+      "Vì mặc dù chi phí mua ban đầu cao hơn, thiết bị có hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng lâu dài, giúp tiết kiệm được một khoản chi phí tiền điện tích luỹ theo thời gian, khoản tiết kiệm này thường vượt xa phần chênh lệch giá mua ban đầu, khiến tổng chi phí sở hữu về lâu dài trở nên thấp hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mặc dù chi phí mua ban đầu cao hơn, thiết bị có hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng lâu dài, giúp tiết kiệm được một khoản chi phí tiền điện tích luỹ theo thời gian, khoản tiết kiệm này thường vượt xa phần chênh lệch giá mua ban đầu, khiến tổng chi phí sở hữu về lâu dài trở nên thấp hơn",
     "hint": "Mặc dù chi phí mua ban đầu cao hơn, thiết bị hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng, khoản tiết kiệm tích luỹ theo thời gian thường vượt xa phần chênh lệch giá mua ban đầu.",
     "explanation": "Việc phân tích tổng chi phí sở hữu (bao gồm cả chi phí mua ban đầu lẫn chi phí vận hành lâu dài) thay vì chỉ nhìn vào giá mua ban đầu giúp đưa ra quyết định kinh tế hợp lí hơn khi lựa chọn thiết bị điện."
@@ -5665,12 +5665,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng điều hoà nhiệt độ ở mức nhiệt độ phù hợp (không quá thấp vào mùa hè) góp phần",
     "options": [
-      "tiết kiệm điện năng, giảm chi phí tiền điện phải trả",
       "hoàn toàn không mang lại bất kì lợi ích tiết kiệm điện năng nào",
-      "làm tăng đáng kể lượng điện năng tiêu thụ so với việc để nhiệt độ rất thấp",
-      "chỉ ảnh hưởng đến sức khoẻ, không liên quan đến việc tiêu thụ điện năng"
+      "chỉ ảnh hưởng đến sức khoẻ, không liên quan đến việc tiêu thụ điện năng",
+      "tiết kiệm điện năng, giảm chi phí tiền điện phải trả",
+      "làm tăng đáng kể lượng điện năng tiêu thụ so với việc để nhiệt độ rất thấp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tiết kiệm điện năng, giảm chi phí tiền điện phải trả",
     "hint": "Việc này góp phần tiết kiệm điện năng, giảm chi phí tiền điện phải trả.",
     "explanation": "Việc sử dụng điều hoà nhiệt độ ở mức nhiệt độ phù hợp góp phần tiết kiệm điện năng đáng kể, giảm chi phí tiền điện phải trả, vì điều hoà tiêu thụ nhiều điện hơn khi phải làm việc để đạt mức nhiệt độ chênh lệch lớn so với môi trường."
@@ -5686,12 +5686,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc rút phích cắm các thiết bị điện tử khi không sử dụng trong thời gian dài (thay vì chỉ tắt bằng nút nguồn) giúp",
     "options": [
-      "tránh tiêu thụ điện năng ở chế độ chờ (standby) của thiết bị",
-      "hoàn toàn không mang lại bất kì lợi ích tiết kiệm điện năng nào",
       "làm tăng đáng kể lượng điện năng tiêu thụ so với việc để nguyên phích cắm",
-      "chỉ có ý nghĩa về mặt an toàn, không liên quan đến tiết kiệm điện năng"
+      "hoàn toàn không mang lại bất kì lợi ích tiết kiệm điện năng nào",
+      "chỉ có ý nghĩa về mặt an toàn, không liên quan đến tiết kiệm điện năng",
+      "tránh tiêu thụ điện năng ở chế độ chờ (standby) của thiết bị"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tránh tiêu thụ điện năng ở chế độ chờ (standby) của thiết bị",
     "hint": "Việc này giúp tránh tiêu thụ điện năng ở chế độ chờ (standby) của thiết bị.",
     "explanation": "Việc rút phích cắm các thiết bị điện tử khi không sử dụng trong thời gian dài giúp tránh tiêu thụ điện năng ở chế độ chờ (standby), vốn vẫn tiêu tốn một lượng điện nhỏ ngay cả khi thiết bị đã được tắt bằng nút nguồn thông thường."
@@ -5708,9 +5708,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao việc nâng cao nhận thức của cộng đồng về tiết kiệm điện năng lại được coi là một biện pháp quan trọng, bổ sung cho các giải pháp công nghệ (như thiết bị tiết kiệm điện)?",
     "options": [
       "Vì dù công nghệ tiết kiệm điện có hiệu quả đến đâu, hành vi sử dụng điện thực tế của con người (như thói quen bật/tắt thiết bị, cài đặt nhiệt độ phù hợp) vẫn đóng vai trò quyết định đến lượng điện năng tiêu thụ thực tế, nâng cao nhận thức giúp thay đổi hành vi sử dụng điện theo hướng tiết kiệm hơn, bổ sung hiệu quả cho các giải pháp công nghệ",
-      "Vì việc nâng cao nhận thức cộng đồng về tiết kiệm điện năng hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào giải pháp công nghệ",
+      "Vì hành vi sử dụng điện của con người hoàn toàn không có bất kì ảnh hưởng nào đến lượng điện năng tiêu thụ thực tế",
       "Vì chỉ cần có công nghệ tiết kiệm điện hiện đại là đã đủ, không cần quan tâm đến nhận thức, hành vi sử dụng điện của con người",
-      "Vì hành vi sử dụng điện của con người hoàn toàn không có bất kì ảnh hưởng nào đến lượng điện năng tiêu thụ thực tế"
+      "Vì việc nâng cao nhận thức cộng đồng về tiết kiệm điện năng hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào giải pháp công nghệ"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì dù công nghệ tiết kiệm điện có hiệu quả đến đâu, hành vi sử dụng điện thực tế của con người (như thói quen bật/tắt thiết bị, cài đặt nhiệt độ phù hợp) vẫn đóng vai trò quyết định đến lượng điện năng tiêu thụ thực tế, nâng cao nhận thức giúp thay đổi hành vi sử dụng điện theo hướng tiết kiệm hơn, bổ sung hiệu quả cho các giải pháp công nghệ",
@@ -5728,12 +5728,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Mạch điện gồm các thành phần cơ bản là",
     "options": [
-      "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ",
       "chỉ duy nhất nguồn điện, không cần bất kì thành phần nào khác",
       "chỉ dây dẫn, không cần nguồn điện hay phụ tải",
-      "hoàn toàn không có bất kì thành phần cụ thể nào"
+      "hoàn toàn không có bất kì thành phần cụ thể nào",
+      "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ",
     "hint": "Mạch điện gồm nguồn điện, dây dẫn, phụ tải, thiết bị đóng cắt/bảo vệ.",
     "explanation": "Mạch điện gồm các thành phần cơ bản là nguồn điện, dây dẫn, phụ tải, và thiết bị đóng cắt/bảo vệ, mỗi thành phần đảm nhận một chức năng riêng biệt."
@@ -5749,12 +5749,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Sơ đồ nguyên lí mạch điện thể hiện",
     "options": [
-      "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
       "chỉ thể hiện vị trí lắp đặt thực tế của các thiết bị, không thể hiện mối liên hệ về điện",
-      "hoàn toàn không có bất kì thông tin kĩ thuật nào về mạch điện",
-      "chỉ dùng để trang trí, không có giá trị kĩ thuật thực tế"
+      "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
+      "chỉ dùng để trang trí, không có giá trị kĩ thuật thực tế",
+      "hoàn toàn không có bất kì thông tin kĩ thuật nào về mạch điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế",
     "hint": "Sơ đồ nguyên lí thể hiện mối liên hệ về điện giữa các phần tử trong mạch mà không quan tâm đến vị trí lắp đặt thực tế.",
     "explanation": "Sơ đồ nguyên lí tập trung thể hiện mối liên hệ về điện thuần tuý, giúp phân tích nguyên lí hoạt động của mạch điện rõ ràng, dễ hiểu hơn."
@@ -5770,12 +5770,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Rơ le trong mạch điện điều khiển có chức năng",
     "options": [
-      "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
       "chỉ dùng để tiêu thụ điện năng như một loại phụ tải thông thường",
       "hoàn toàn không có bất kì chức năng đóng ngắt tự động nào",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường"
+      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường",
+      "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
     "hint": "Rơ le có chức năng đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển.",
     "explanation": "Rơ le đóng vai trò công tắc trung gian, cho phép tín hiệu nhỏ từ cảm biến gián tiếp điều khiển được cả những phụ tải có công suất lớn hơn nhiều."
@@ -5814,8 +5814,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
       "Vì cảm biến hoàn toàn có khả năng trực tiếp điều khiển được mọi loại phụ tải có công suất bất kì mà không cần bất kì thiết bị trung gian nào",
-      "Vì rơ le hoàn toàn không có bất kì chức năng trung gian nào trong việc điều khiển mạch điện có công suất lớn",
-      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển"
+      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển",
+      "Vì rơ le hoàn toàn không có bất kì chức năng trung gian nào trong việc điều khiển mạch điện có công suất lớn"
     ],
     "correctIndex": 0,
     "correctAnswer": "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
@@ -5833,12 +5833,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lắp công tắc nối tiếp trên dây pha (thay vì dây trung tính) lại là một nguyên tắc an toàn quan trọng khi lắp đặt mạch điện chiếu sáng?",
     "options": [
-      "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm",
       "Vì việc lắp công tắc trên dây pha hay dây trung tính hoàn toàn không có bất kì sự khác biệt nào về mức độ an toàn",
-      "Vì công tắc luôn luôn nên được lắp trên dây trung tính, không nên lắp trên dây pha trong bất kì trường hợp nào",
-      "Vì dây trung tính luôn luôn có điện áp cao hơn nhiều so với dây pha trong mọi mạch điện chiếu sáng"
+      "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm",
+      "Vì dây trung tính luôn luôn có điện áp cao hơn nhiều so với dây pha trong mọi mạch điện chiếu sáng",
+      "Vì công tắc luôn luôn nên được lắp trên dây trung tính, không nên lắp trên dây pha trong bất kì trường hợp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm",
     "hint": "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm.",
     "explanation": "Nguyên tắc này được thiết kế nhằm đảm bảo an toàn tối đa cho người sử dụng khi cần thao tác với bóng đèn sau khi đã ngắt công tắc."
@@ -5854,12 +5854,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc hiểu rõ chức năng cụ thể của từng thành phần trong mạch điện lại là nền tảng quan trọng cho việc chẩn đoán, khắc phục sự cố điện một cách an toàn, hiệu quả.",
     "options": [
-      "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
-      "Việc hiểu chức năng của các thành phần trong mạch điện hoàn toàn không có bất kì giá trị nào đối với việc chẩn đoán, khắc phục sự cố điện",
       "Việc chẩn đoán, khắc phục sự cố điện chỉ cần dựa vào việc ghi nhớ chính xác tên gọi của các thành phần, không cần hiểu chức năng cụ thể",
-      "Mọi sự cố điện đều hoàn toàn có thể được khắc phục mà không cần bất kì kiến thức nào về chức năng của các thành phần trong mạch"
+      "Mọi sự cố điện đều hoàn toàn có thể được khắc phục mà không cần bất kì kiến thức nào về chức năng của các thành phần trong mạch",
+      "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
+      "Việc hiểu chức năng của các thành phần trong mạch điện hoàn toàn không có bất kì giá trị nào đối với việc chẩn đoán, khắc phục sự cố điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
     "hint": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn.",
     "explanation": "Người có kiến thức vững về chức năng từng thành phần có thể suy luận giả thuyết hợp lí về nguyên nhân sự cố, kiểm tra có định hướng, an toàn thay vì kiểm tra ngẫu nhiên toàn bộ mạch điện."
@@ -5875,12 +5875,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc rèn luyện tư duy nhận diện nguy cơ tiềm ẩn trong bối cảnh học tập về an toàn điện lại có giá trị chuyển giao sang nhiều lĩnh vực an toàn khác trong cuộc sống.",
     "options": [
-      "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác",
       "Tư duy nhận diện nguy cơ tiềm ẩn hoàn toàn chỉ có giá trị duy nhất trong lĩnh vực an toàn điện, không có bất kì khả năng chuyển giao nào sang các lĩnh vực an toàn khác",
+      "Năng lực nhận diện nguy cơ tiềm ẩn hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, giáo dục nào",
       "Việc chỉ phản ứng sau khi sự cố xảy ra luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc chủ động nhận diện nguy cơ tiềm ẩn trước",
-      "Năng lực nhận diện nguy cơ tiềm ẩn hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, giáo dục nào"
+      "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác",
     "hint": "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, có thể chuyển giao sang nhiều lĩnh vực khác.",
     "explanation": "Các thành tố như quan sát tỉ mỉ, phân tích nhân quả, chủ động đề xuất biện pháp phòng ngừa có thể được vận dụng sang nhận diện nguy cơ cháy nổ, tai nạn giao thông và nhiều lĩnh vực an toàn khác trong cuộc sống."
@@ -5896,12 +5896,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nguồn điện trong mạch điện có chức năng",
     "options": [
-      "cung cấp năng lượng điện cho mạch điện hoạt động",
+      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện",
       "chỉ dùng để ngắt mạch điện khi cần thiết",
-      "chỉ dùng để tiêu thụ điện năng, không cung cấp điện",
-      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện"
+      "cung cấp năng lượng điện cho mạch điện hoạt động",
+      "chỉ dùng để tiêu thụ điện năng, không cung cấp điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "cung cấp năng lượng điện cho mạch điện hoạt động",
     "hint": "Nguồn điện cung cấp năng lượng điện cho mạch điện hoạt động.",
     "explanation": "Nguồn điện trong mạch điện có chức năng cung cấp năng lượng điện cho mạch điện hoạt động, có thể là pin, ắc quy, hoặc nguồn điện lưới."
@@ -5939,9 +5939,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi thực hành đọc một bản vẽ chi tiết, bước đầu tiên nên thực hiện là",
     "options": [
       "đọc khung tên để biết tên gọi, vật liệu, tỉ lệ của chi tiết",
-      "đo đạc kích thước trước khi biết chi tiết đó là gì",
+      "bỏ qua khung tên, chỉ tập trung vào các hình chiếu",
       "tô màu cho bản vẽ trước khi đọc bất kì thông tin nào",
-      "bỏ qua khung tên, chỉ tập trung vào các hình chiếu"
+      "đo đạc kích thước trước khi biết chi tiết đó là gì"
     ],
     "correctIndex": 0,
     "correctAnswer": "đọc khung tên để biết tên gọi, vật liệu, tỉ lệ của chi tiết",
@@ -5959,12 +5959,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi vẽ hình chiếu của một vật thể đơn giản, việc xác định đúng hướng chiếu (đứng, bằng, cạnh) có ý nghĩa",
     "options": [
-      "đảm bảo hình chiếu thể hiện đúng hình dạng vật thể khi nhìn từ hướng tương ứng",
-      "hoàn toàn không có bất kì ý nghĩa nào đối với kết quả bản vẽ",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không ảnh hưởng đến độ chính xác",
-      "chỉ cần thiết khi vẽ vật thể có hình dạng phức tạp, không cần với vật thể đơn giản"
+      "chỉ cần thiết khi vẽ vật thể có hình dạng phức tạp, không cần với vật thể đơn giản",
+      "đảm bảo hình chiếu thể hiện đúng hình dạng vật thể khi nhìn từ hướng tương ứng",
+      "hoàn toàn không có bất kì ý nghĩa nào đối với kết quả bản vẽ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "đảm bảo hình chiếu thể hiện đúng hình dạng vật thể khi nhìn từ hướng tương ứng",
     "hint": "Việc này đảm bảo hình chiếu thể hiện đúng hình dạng vật thể khi nhìn từ hướng tương ứng.",
     "explanation": "Khi vẽ hình chiếu của một vật thể, việc xác định đúng hướng chiếu có ý nghĩa đảm bảo hình chiếu thể hiện đúng hình dạng vật thể khi nhìn từ hướng tương ứng, tránh sai sót trong việc thể hiện hình dạng."
@@ -5981,8 +5981,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi thực hành đọc bản vẽ lắp, việc xác định số lượng, tên gọi từng chi tiết trong bảng kê có ý nghĩa",
     "options": [
       "giúp hiểu rõ sản phẩm được cấu tạo từ những chi tiết nào, số lượng bao nhiêu",
-      "hoàn toàn không mang lại bất kì thông tin hữu ích nào cho việc đọc bản vẽ",
       "chỉ có ý nghĩa khi sản phẩm đã được lắp ráp hoàn chỉnh",
+      "hoàn toàn không mang lại bất kì thông tin hữu ích nào cho việc đọc bản vẽ",
       "không liên quan đến việc hiểu cấu tạo của sản phẩm lắp ráp"
     ],
     "correctIndex": 0,
@@ -6001,12 +6001,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc thực hành vẽ, đọc bản vẽ kĩ thuật thường xuyên giúp học sinh",
     "options": [
-      "rèn luyện, củng cố khả năng tưởng tượng không gian, đọc hiểu thông tin kĩ thuật",
       "hoàn toàn không mang lại bất kì lợi ích rèn luyện kĩ năng nào",
+      "làm giảm khả năng tư duy logic của học sinh",
       "chỉ có ý nghĩa đối với những học sinh có năng khiếu hội hoạ đặc biệt",
-      "làm giảm khả năng tư duy logic của học sinh"
+      "rèn luyện, củng cố khả năng tưởng tượng không gian, đọc hiểu thông tin kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "rèn luyện, củng cố khả năng tưởng tượng không gian, đọc hiểu thông tin kĩ thuật",
     "hint": "Việc này giúp rèn luyện, củng cố khả năng tưởng tượng không gian, đọc hiểu thông tin kĩ thuật.",
     "explanation": "Việc thực hành vẽ, đọc bản vẽ kĩ thuật thường xuyên giúp học sinh rèn luyện, củng cố khả năng tưởng tượng không gian, đọc hiểu thông tin kĩ thuật, đây là những kĩ năng nền tảng quan trọng trong nhiều lĩnh vực kĩ thuật."
@@ -6085,12 +6085,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi đọc bản vẽ chi tiết, phần ghi kích thước trên bản vẽ có ý nghĩa",
     "options": [
-      "cho biết kích thước thực tế của chi tiết, phục vụ cho quá trình gia công chính xác",
+      "chỉ áp dụng cho những chi tiết có hình dạng cực kì đơn giản",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến quá trình gia công",
       "hoàn toàn không cần thiết, có thể bỏ qua khi đọc bản vẽ",
-      "chỉ áp dụng cho những chi tiết có hình dạng cực kì đơn giản"
+      "cho biết kích thước thực tế của chi tiết, phục vụ cho quá trình gia công chính xác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "cho biết kích thước thực tế của chi tiết, phục vụ cho quá trình gia công chính xác",
     "hint": "Phần ghi kích thước cho biết kích thước thực tế của chi tiết, phục vụ cho quá trình gia công chính xác.",
     "explanation": "Khi đọc bản vẽ chi tiết, phần ghi kích thước trên bản vẽ có ý nghĩa cho biết kích thước thực tế của chi tiết, phục vụ trực tiếp cho quá trình gia công chính xác chi tiết đó."
@@ -6107,8 +6107,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi thực hành vẽ bản vẽ lắp đơn giản, việc thể hiện đúng vị trí tương quan giữa các chi tiết có ý nghĩa",
     "options": [
       "giúp người đọc hiểu đúng cách các chi tiết được lắp ráp với nhau trong sản phẩm hoàn chỉnh",
-      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình lắp ráp",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến việc lắp ráp thực tế",
+      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình lắp ráp",
       "chỉ cần thiết khi sản phẩm có cấu tạo cực kì đơn giản, không quan trọng với sản phẩm phức tạp"
     ],
     "correctIndex": 0,
@@ -6127,12 +6127,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc luyện tập đọc nhiều loại bản vẽ khác nhau (chi tiết, lắp, nhà) lại giúp học sinh hình thành khả năng thích ứng linh hoạt khi gặp bản vẽ mới chưa từng thấy trước đó?",
     "options": [
-      "Vì mỗi loại bản vẽ tuy có mục đích, cách thể hiện thông tin riêng nhưng đều tuân theo cùng một hệ thống quy tắc, quy ước nền tảng chung, việc luyện tập với nhiều loại bản vẽ khác nhau giúp học sinh nhận ra được những quy tắc chung đó, từ đó có thể vận dụng linh hoạt để đọc hiểu cả những bản vẽ mới, chưa từng gặp trước đó nhưng vẫn tuân theo cùng hệ thống quy tắc nền tảng",
-      "Vì việc luyện tập đọc nhiều loại bản vẽ khác nhau hoàn toàn không mang lại bất kì lợi ích nào cho khả năng thích ứng với bản vẽ mới",
       "Vì mỗi loại bản vẽ hoàn toàn độc lập, không có bất kì quy tắc, quy ước chung nào có thể áp dụng giữa các loại bản vẽ khác nhau",
-      "Vì chỉ cần luyện tập với một loại bản vẽ duy nhất là đã đủ để có thể đọc hiểu mọi loại bản vẽ khác trong tương lai"
+      "Vì chỉ cần luyện tập với một loại bản vẽ duy nhất là đã đủ để có thể đọc hiểu mọi loại bản vẽ khác trong tương lai",
+      "Vì việc luyện tập đọc nhiều loại bản vẽ khác nhau hoàn toàn không mang lại bất kì lợi ích nào cho khả năng thích ứng với bản vẽ mới",
+      "Vì mỗi loại bản vẽ tuy có mục đích, cách thể hiện thông tin riêng nhưng đều tuân theo cùng một hệ thống quy tắc, quy ước nền tảng chung, việc luyện tập với nhiều loại bản vẽ khác nhau giúp học sinh nhận ra được những quy tắc chung đó, từ đó có thể vận dụng linh hoạt để đọc hiểu cả những bản vẽ mới, chưa từng gặp trước đó nhưng vẫn tuân theo cùng hệ thống quy tắc nền tảng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì mỗi loại bản vẽ tuy có mục đích, cách thể hiện thông tin riêng nhưng đều tuân theo cùng một hệ thống quy tắc, quy ước nền tảng chung, việc luyện tập với nhiều loại bản vẽ khác nhau giúp học sinh nhận ra được những quy tắc chung đó, từ đó có thể vận dụng linh hoạt để đọc hiểu cả những bản vẽ mới, chưa từng gặp trước đó nhưng vẫn tuân theo cùng hệ thống quy tắc nền tảng",
     "hint": "Mỗi loại bản vẽ tuy có mục đích riêng nhưng đều tuân theo cùng hệ thống quy tắc, quy ước nền tảng chung, việc luyện tập với nhiều loại bản vẽ giúp nhận ra quy tắc chung đó, vận dụng linh hoạt cho bản vẽ mới.",
     "explanation": "Khả năng nhận diện, vận dụng quy tắc chung giữa các loại bản vẽ khác nhau là một năng lực tư duy quan trọng, giúp học sinh không bị phụ thuộc vào việc chỉ ghi nhớ từng trường hợp cụ thể đã học."
@@ -6148,12 +6148,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi tính toán tỉ số truyền của bộ truyền động bánh răng, cần biết thông tin",
     "options": [
-      "số răng của bánh răng chủ động và bánh răng bị động",
-      "màu sắc của bánh răng chủ động và bánh răng bị động",
       "giá thành sản xuất của từng bánh răng trong bộ truyền động",
-      "khối lượng riêng của vật liệu chế tạo bánh răng"
+      "số răng của bánh răng chủ động và bánh răng bị động",
+      "khối lượng riêng của vật liệu chế tạo bánh răng",
+      "màu sắc của bánh răng chủ động và bánh răng bị động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "số răng của bánh răng chủ động và bánh răng bị động",
     "hint": "Cần biết số răng của bánh răng chủ động và bánh răng bị động.",
     "explanation": "Khi tính toán tỉ số truyền của bộ truyền động bánh răng, cần biết thông tin về số răng của bánh răng chủ động và bánh răng bị động, từ đó tính được tỉ số truyền theo công thức tương ứng."
@@ -6169,12 +6169,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nếu bánh răng chủ động có số răng ít hơn bánh răng bị động, thì tốc độ quay của bánh răng bị động sẽ",
     "options": [
-      "chậm hơn so với tốc độ quay của bánh răng chủ động",
       "nhanh hơn nhiều so với tốc độ quay của bánh răng chủ động",
-      "hoàn toàn bằng đúng với tốc độ quay của bánh răng chủ động trong mọi trường hợp",
-      "không có bất kì mối liên hệ nào với tốc độ quay của bánh răng chủ động"
+      "chậm hơn so với tốc độ quay của bánh răng chủ động",
+      "không có bất kì mối liên hệ nào với tốc độ quay của bánh răng chủ động",
+      "hoàn toàn bằng đúng với tốc độ quay của bánh răng chủ động trong mọi trường hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "chậm hơn so với tốc độ quay của bánh răng chủ động",
     "hint": "Tốc độ quay của bánh răng bị động sẽ chậm hơn so với tốc độ quay của bánh răng chủ động.",
     "explanation": "Nếu bánh răng chủ động có số răng ít hơn bánh răng bị động, tốc độ quay của bánh răng bị động sẽ chậm hơn so với tốc độ quay của bánh răng chủ động, theo nguyên lí tỉ lệ nghịch giữa số răng và tốc độ quay."
@@ -6191,8 +6191,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Việc thực hành tính toán cụ thể các thông số của cơ cấu truyền động (như tỉ số truyền, tốc độ) giúp học sinh",
     "options": [
       "củng cố hiểu biết lí thuyết thông qua việc áp dụng vào các bài toán cụ thể, thực tế",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc học tập",
       "chỉ có ý nghĩa đối với những học sinh có năng khiếu đặc biệt về toán học",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc học tập",
       "làm giảm khả năng hiểu biết lí thuyết về cơ cấu truyền động"
     ],
     "correctIndex": 0,
@@ -6212,9 +6212,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Khi tính toán tỉ số truyền của bộ truyền động đai, cần biết thông tin về",
     "options": [
       "đường kính của bánh đai chủ động và bánh đai bị động",
-      "màu sắc của dây đai truyền động",
       "chiều dài tổng thể của dây đai truyền động",
-      "giá thành sản xuất của bộ truyền động đai"
+      "giá thành sản xuất của bộ truyền động đai",
+      "màu sắc của dây đai truyền động"
     ],
     "correctIndex": 0,
     "correctAnswer": "đường kính của bánh đai chủ động và bánh đai bị động",
@@ -6233,9 +6233,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao việc thực hành giải các bài toán tính toán cụ thể về tỉ số truyền lại giúp học sinh hiểu sâu sắc hơn về mối quan hệ giữa số răng (hoặc đường kính) và tốc độ quay so với chỉ học thuộc lòng công thức, quy tắc lí thuyết?",
     "options": [
       "Vì việc áp dụng công thức vào các bài toán cụ thể, với các con số cụ thể, buộc học sinh phải thực sự vận dụng, suy luận về mối quan hệ giữa các đại lượng, thay vì chỉ ghi nhớ công thức một cách máy móc mà không hiểu được ý nghĩa, bản chất mối quan hệ giữa chúng, quá trình tính toán cụ thể còn giúp phát hiện, sửa chữa ngay những hiểu nhầm nếu có",
+      "Vì công thức lí thuyết và bài toán thực hành cụ thể hoàn toàn không có bất kì mối liên hệ nào với nhau",
       "Vì việc thực hành giải bài toán tính toán cụ thể hoàn toàn không mang lại bất kì lợi ích nào so với chỉ học thuộc lòng công thức",
-      "Vì chỉ cần học thuộc lòng công thức là đã đủ để hiểu sâu sắc về mối quan hệ giữa các đại lượng, không cần thực hành tính toán",
-      "Vì công thức lí thuyết và bài toán thực hành cụ thể hoàn toàn không có bất kì mối liên hệ nào với nhau"
+      "Vì chỉ cần học thuộc lòng công thức là đã đủ để hiểu sâu sắc về mối quan hệ giữa các đại lượng, không cần thực hành tính toán"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc áp dụng công thức vào các bài toán cụ thể, với các con số cụ thể, buộc học sinh phải thực sự vận dụng, suy luận về mối quan hệ giữa các đại lượng, thay vì chỉ ghi nhớ công thức một cách máy móc mà không hiểu được ý nghĩa, bản chất mối quan hệ giữa chúng, quá trình tính toán cụ thể còn giúp phát hiện, sửa chữa ngay những hiểu nhầm nếu có",
@@ -6295,12 +6295,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi tính toán số vòng quay của bánh răng bị động dựa trên số vòng quay của bánh răng chủ động và tỉ số truyền, công thức cơ bản cần áp dụng là",
     "options": [
-      "số vòng quay bánh răng bị động bằng số vòng quay bánh răng chủ động chia cho tỉ số truyền",
+      "số vòng quay bánh răng bị động chỉ phụ thuộc vào màu sắc của bánh răng",
       "số vòng quay bánh răng bị động luôn luôn bằng đúng với số vòng quay bánh răng chủ động",
-      "số vòng quay bánh răng bị động hoàn toàn không liên quan đến tỉ số truyền",
-      "số vòng quay bánh răng bị động chỉ phụ thuộc vào màu sắc của bánh răng"
+      "số vòng quay bánh răng bị động bằng số vòng quay bánh răng chủ động chia cho tỉ số truyền",
+      "số vòng quay bánh răng bị động hoàn toàn không liên quan đến tỉ số truyền"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "số vòng quay bánh răng bị động bằng số vòng quay bánh răng chủ động chia cho tỉ số truyền",
     "hint": "Công thức cơ bản là số vòng quay bánh răng bị động bằng số vòng quay bánh răng chủ động chia cho tỉ số truyền.",
     "explanation": "Khi tính toán số vòng quay của bánh răng bị động, công thức cơ bản cần áp dụng là số vòng quay bánh răng bị động bằng số vòng quay bánh răng chủ động chia cho tỉ số truyền tương ứng."
@@ -6337,12 +6337,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi giải bài toán thực tế về cơ cấu truyền động, việc xác định rõ đại lượng nào đã biết, đại lượng nào cần tìm trước khi áp dụng công thức lại là một bước quan trọng?",
     "options": [
-      "Vì việc xác định rõ ràng các đại lượng đã biết, cần tìm giúp học sinh lựa chọn đúng công thức phù hợp để áp dụng, tránh nhầm lẫn trong quá trình tính toán, đây là một bước tư duy có hệ thống cần thiết trước khi thực hiện bất kì phép tính cụ thể nào",
-      "Vì việc xác định các đại lượng đã biết, cần tìm hoàn toàn không có bất kì ảnh hưởng nào đến quá trình giải bài toán",
       "Vì có thể áp dụng bất kì công thức nào một cách ngẫu nhiên mà không cần xác định trước đại lượng đã biết, cần tìm",
-      "Vì mọi bài toán về cơ cấu truyền động đều hoàn toàn giống hệt nhau về cách giải, không cần phân tích riêng từng bài toán"
+      "Vì mọi bài toán về cơ cấu truyền động đều hoàn toàn giống hệt nhau về cách giải, không cần phân tích riêng từng bài toán",
+      "Vì việc xác định các đại lượng đã biết, cần tìm hoàn toàn không có bất kì ảnh hưởng nào đến quá trình giải bài toán",
+      "Vì việc xác định rõ ràng các đại lượng đã biết, cần tìm giúp học sinh lựa chọn đúng công thức phù hợp để áp dụng, tránh nhầm lẫn trong quá trình tính toán, đây là một bước tư duy có hệ thống cần thiết trước khi thực hiện bất kì phép tính cụ thể nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc xác định rõ ràng các đại lượng đã biết, cần tìm giúp học sinh lựa chọn đúng công thức phù hợp để áp dụng, tránh nhầm lẫn trong quá trình tính toán, đây là một bước tư duy có hệ thống cần thiết trước khi thực hiện bất kì phép tính cụ thể nào",
     "hint": "Việc xác định rõ đại lượng đã biết, cần tìm giúp lựa chọn đúng công thức phù hợp để áp dụng, tránh nhầm lẫn trong quá trình tính toán, đây là bước tư duy có hệ thống cần thiết.",
     "explanation": "Bước phân tích này rèn luyện cho học sinh một thói quen tư duy khoa học, có hệ thống khi giải quyết bất kì bài toán kĩ thuật nào, không chỉ riêng bài toán về cơ cấu truyền động."
@@ -6358,12 +6358,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Khi thiết kế một mạch điện đơn giản theo yêu cầu cho trước, bước đầu tiên nên thực hiện là",
     "options": [
-      "xác định rõ chức năng, yêu cầu cụ thể mà mạch điện cần đáp ứng",
+      "bỏ qua bước xác định yêu cầu, chỉ cần vẽ sơ đồ theo cảm tính",
       "tiến hành lắp đặt ngay mà không cần xác định trước bất kì yêu cầu nào",
       "chỉ tập trung vào việc lựa chọn vật liệu mà không quan tâm đến chức năng",
-      "bỏ qua bước xác định yêu cầu, chỉ cần vẽ sơ đồ theo cảm tính"
+      "xác định rõ chức năng, yêu cầu cụ thể mà mạch điện cần đáp ứng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "xác định rõ chức năng, yêu cầu cụ thể mà mạch điện cần đáp ứng",
     "hint": "Bước đầu tiên nên xác định rõ chức năng, yêu cầu cụ thể mà mạch điện cần đáp ứng.",
     "explanation": "Khi thiết kế một mạch điện đơn giản theo yêu cầu cho trước, bước đầu tiên nên thực hiện là xác định rõ chức năng, yêu cầu cụ thể mà mạch điện cần đáp ứng, từ đó làm cơ sở cho các bước thiết kế tiếp theo."
@@ -6400,12 +6400,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc thử nghiệm mạch điện đã lắp đặt trước khi đưa vào sử dụng chính thức có ý nghĩa",
     "options": [
-      "kiểm tra xem mạch điện có hoạt động đúng chức năng, an toàn như mong muốn hay không",
-      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với chất lượng mạch điện",
       "chỉ có ý nghĩa về mặt thẩm mĩ, không liên quan đến chức năng hoạt động",
+      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với chất lượng mạch điện",
+      "kiểm tra xem mạch điện có hoạt động đúng chức năng, an toàn như mong muốn hay không",
       "làm tăng nguy cơ hỏng hóc mạch điện so với việc sử dụng ngay mà không thử nghiệm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "kiểm tra xem mạch điện có hoạt động đúng chức năng, an toàn như mong muốn hay không",
     "hint": "Việc này có ý nghĩa kiểm tra xem mạch điện có hoạt động đúng chức năng, an toàn như mong muốn hay không.",
     "explanation": "Việc thử nghiệm mạch điện đã lắp đặt trước khi đưa vào sử dụng chính thức có ý nghĩa kiểm tra xem mạch điện có hoạt động đúng chức năng, an toàn như mong muốn hay không, giúp phát hiện, khắc phục lỗi kịp thời."
@@ -6442,12 +6442,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc vẽ sơ đồ nguyên lí trước khi tiến hành lắp đặt thực tế lại giúp giảm thiểu sai sót, tiết kiệm thời gian trong quá trình thiết kế mạch điện?",
     "options": [
-      "Vì sơ đồ nguyên lí cho phép người thiết kế kiểm tra trước tính hợp lí, đúng đắn của thiết kế về mặt logic điện học (các phần tử được kết nối đúng cách hay chưa) trước khi tốn công sức, vật liệu để lắp đặt thực tế, giúp phát hiện, sửa chữa lỗi thiết kế sớm với chi phí thấp hơn nhiều so với phát hiện lỗi sau khi đã lắp đặt xong",
+      "Vì sơ đồ nguyên lí chỉ có ý nghĩa sau khi đã hoàn thành việc lắp đặt thực tế, không có giá trị trong giai đoạn thiết kế trước",
       "Vì việc vẽ sơ đồ nguyên lí trước khi lắp đặt hoàn toàn không mang lại bất kì lợi ích nào trong việc giảm sai sót",
-      "Vì việc lắp đặt trực tiếp mà không cần vẽ sơ đồ nguyên lí trước luôn luôn hiệu quả hơn nhiều so với việc thiết kế sơ đồ trước",
-      "Vì sơ đồ nguyên lí chỉ có ý nghĩa sau khi đã hoàn thành việc lắp đặt thực tế, không có giá trị trong giai đoạn thiết kế trước"
+      "Vì sơ đồ nguyên lí cho phép người thiết kế kiểm tra trước tính hợp lí, đúng đắn của thiết kế về mặt logic điện học (các phần tử được kết nối đúng cách hay chưa) trước khi tốn công sức, vật liệu để lắp đặt thực tế, giúp phát hiện, sửa chữa lỗi thiết kế sớm với chi phí thấp hơn nhiều so với phát hiện lỗi sau khi đã lắp đặt xong",
+      "Vì việc lắp đặt trực tiếp mà không cần vẽ sơ đồ nguyên lí trước luôn luôn hiệu quả hơn nhiều so với việc thiết kế sơ đồ trước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì sơ đồ nguyên lí cho phép người thiết kế kiểm tra trước tính hợp lí, đúng đắn của thiết kế về mặt logic điện học (các phần tử được kết nối đúng cách hay chưa) trước khi tốn công sức, vật liệu để lắp đặt thực tế, giúp phát hiện, sửa chữa lỗi thiết kế sớm với chi phí thấp hơn nhiều so với phát hiện lỗi sau khi đã lắp đặt xong",
     "hint": "Sơ đồ nguyên lí cho phép kiểm tra trước tính hợp lí, đúng đắn của thiết kế về mặt logic điện học trước khi tốn công sức, vật liệu lắp đặt thực tế, giúp phát hiện, sửa chữa lỗi thiết kế sớm với chi phí thấp hơn.",
     "explanation": "Nguyên tắc \"thiết kế trước, thi công sau\" này là một quy trình làm việc khoa học, hiệu quả, được áp dụng rộng rãi trong nhiều lĩnh vực kĩ thuật, không chỉ riêng trong thiết kế mạch điện."
@@ -6463,12 +6463,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc thử nghiệm mạch điện ở quy mô nhỏ, đơn giản trước (như mạch đèn cơ bản) lại là bước chuẩn bị hợp lí trước khi học sinh tiến tới thiết kế các mạch điện phức tạp hơn (như mạch điện điều khiển)?",
     "options": [
-      "Vì việc làm chủ được các nguyên lí, kĩ năng cơ bản thông qua thực hành với mạch điện đơn giản tạo nền tảng vững chắc, cần thiết trước khi có thể tiếp cận, xử lí được độ phức tạp cao hơn của mạch điện điều khiển (vốn có thêm nhiều thành phần, mối quan hệ logic phức tạp hơn), giúp quá trình học tập diễn ra từng bước, hiệu quả hơn so với việc nhảy thẳng vào mạch điện phức tạp ngay từ đầu",
-      "Vì việc thực hành với mạch điện đơn giản trước hoàn toàn không mang lại bất kì lợi ích chuẩn bị nào cho việc học mạch điện phức tạp hơn sau này",
       "Vì học sinh nên bắt đầu ngay với mạch điện phức tạp nhất có thể, không cần thực hành với mạch điện đơn giản trước",
+      "Vì việc thực hành với mạch điện đơn giản trước hoàn toàn không mang lại bất kì lợi ích chuẩn bị nào cho việc học mạch điện phức tạp hơn sau này",
+      "Vì việc làm chủ được các nguyên lí, kĩ năng cơ bản thông qua thực hành với mạch điện đơn giản tạo nền tảng vững chắc, cần thiết trước khi có thể tiếp cận, xử lí được độ phức tạp cao hơn của mạch điện điều khiển (vốn có thêm nhiều thành phần, mối quan hệ logic phức tạp hơn), giúp quá trình học tập diễn ra từng bước, hiệu quả hơn so với việc nhảy thẳng vào mạch điện phức tạp ngay từ đầu",
       "Vì mạch điện đơn giản và mạch điện phức tạp hoàn toàn không có bất kì mối liên hệ nào về mặt kiến thức, kĩ năng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc làm chủ được các nguyên lí, kĩ năng cơ bản thông qua thực hành với mạch điện đơn giản tạo nền tảng vững chắc, cần thiết trước khi có thể tiếp cận, xử lí được độ phức tạp cao hơn của mạch điện điều khiển (vốn có thêm nhiều thành phần, mối quan hệ logic phức tạp hơn), giúp quá trình học tập diễn ra từng bước, hiệu quả hơn so với việc nhảy thẳng vào mạch điện phức tạp ngay từ đầu",
     "hint": "Việc làm chủ nguyên lí, kĩ năng cơ bản qua thực hành với mạch điện đơn giản tạo nền tảng vững chắc trước khi tiếp cận độ phức tạp cao hơn của mạch điện điều khiển, giúp quá trình học tập diễn ra từng bước, hiệu quả hơn.",
     "explanation": "Nguyên tắc học tập từ đơn giản đến phức tạp này phản ánh một phương pháp sư phạm hiệu quả, phổ biến trong nhiều lĩnh vực học tập kĩ thuật, không chỉ riêng trong lĩnh vực mạch điện."
@@ -6526,12 +6526,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc ghi chép lại kết quả thử nghiệm mạch điện (hoạt động đúng hay có lỗi) có ý nghĩa",
     "options": [
-      "giúp có cơ sở để đánh giá, cải tiến thiết kế nếu cần thiết trong các lần thực hành sau",
-      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình học tập",
       "chỉ có ý nghĩa về mặt hình thức, không liên quan đến việc cải tiến thiết kế",
-      "làm mất thời gian không cần thiết mà không mang lại bất kì lợi ích nào"
+      "làm mất thời gian không cần thiết mà không mang lại bất kì lợi ích nào",
+      "hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với quá trình học tập",
+      "giúp có cơ sở để đánh giá, cải tiến thiết kế nếu cần thiết trong các lần thực hành sau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp có cơ sở để đánh giá, cải tiến thiết kế nếu cần thiết trong các lần thực hành sau",
     "hint": "Việc này giúp có cơ sở để đánh giá, cải tiến thiết kế nếu cần thiết trong các lần thực hành sau.",
     "explanation": "Việc ghi chép lại kết quả thử nghiệm mạch điện có ý nghĩa giúp có cơ sở dữ liệu cụ thể để đánh giá, cải tiến thiết kế nếu cần thiết trong các lần thực hành sau này."
@@ -6547,12 +6547,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc học sinh tự tay thiết kế một mạch điện theo yêu cầu cho trước (thay vì chỉ sao chép lại mạch điện mẫu có sẵn) lại mang lại giá trị học tập sâu sắc hơn?",
     "options": [
-      "Vì quá trình tự thiết kế đòi hỏi học sinh phải thực sự vận dụng, tổng hợp kiến thức đã học để đưa ra quyết định về việc lựa chọn thành phần, cách kết nối phù hợp với yêu cầu cụ thể, quá trình tư duy chủ động này giúp củng cố kiến thức sâu sắc hơn nhiều so với việc chỉ sao chép lại một mạch điện mẫu có sẵn mà không cần tư duy, ra quyết định",
+      "Vì quá trình tự thiết kế mạch điện hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức nào từ phía học sinh",
       "Vì việc tự thiết kế mạch điện hoàn toàn không mang lại bất kì giá trị học tập bổ sung nào so với việc sao chép mạch điện mẫu có sẵn",
-      "Vì việc sao chép lại mạch điện mẫu có sẵn luôn luôn mang lại hiệu quả học tập cao hơn nhiều so với việc tự thiết kế",
-      "Vì quá trình tự thiết kế mạch điện hoàn toàn không đòi hỏi bất kì sự vận dụng kiến thức nào từ phía học sinh"
+      "Vì quá trình tự thiết kế đòi hỏi học sinh phải thực sự vận dụng, tổng hợp kiến thức đã học để đưa ra quyết định về việc lựa chọn thành phần, cách kết nối phù hợp với yêu cầu cụ thể, quá trình tư duy chủ động này giúp củng cố kiến thức sâu sắc hơn nhiều so với việc chỉ sao chép lại một mạch điện mẫu có sẵn mà không cần tư duy, ra quyết định",
+      "Vì việc sao chép lại mạch điện mẫu có sẵn luôn luôn mang lại hiệu quả học tập cao hơn nhiều so với việc tự thiết kế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì quá trình tự thiết kế đòi hỏi học sinh phải thực sự vận dụng, tổng hợp kiến thức đã học để đưa ra quyết định về việc lựa chọn thành phần, cách kết nối phù hợp với yêu cầu cụ thể, quá trình tư duy chủ động này giúp củng cố kiến thức sâu sắc hơn nhiều so với việc chỉ sao chép lại một mạch điện mẫu có sẵn mà không cần tư duy, ra quyết định",
     "hint": "Quá trình tự thiết kế đòi hỏi vận dụng, tổng hợp kiến thức để đưa ra quyết định về thành phần, cách kết nối phù hợp với yêu cầu cụ thể, quá trình tư duy chủ động này giúp củng cố kiến thức sâu sắc hơn nhiều so với sao chép.",
     "explanation": "Sự khác biệt giữa tư duy chủ động (tự thiết kế) và sao chép thụ động là lí do các hoạt động thực hành thiết kế mang lại giá trị giáo dục cao hơn so với chỉ lặp lại theo mẫu có sẵn."
@@ -6570,8 +6570,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "sở thích, năng lực bản thân cùng với nhu cầu thực tế của thị trường lao động",
       "chỉ dựa vào ý kiến của người khác mà hoàn toàn không cân nhắc sở thích, năng lực bản thân",
-      "chỉ dựa vào mức thu nhập dự kiến mà hoàn toàn không quan tâm đến sở thích, năng lực",
-      "hoàn toàn không cần cân nhắc bất kì yếu tố cụ thể nào khi định hướng nghề nghiệp"
+      "hoàn toàn không cần cân nhắc bất kì yếu tố cụ thể nào khi định hướng nghề nghiệp",
+      "chỉ dựa vào mức thu nhập dự kiến mà hoàn toàn không quan tâm đến sở thích, năng lực"
     ],
     "correctIndex": 0,
     "correctAnswer": "sở thích, năng lực bản thân cùng với nhu cầu thực tế của thị trường lao động",
@@ -6591,8 +6591,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "giúp học sinh có cơ sở thực tế để đánh giá mức độ phù hợp của bản thân với ngành nghề đó",
       "hoàn toàn không mang lại bất kì lợi ích nào cho quá trình định hướng nghề nghiệp",
-      "chỉ có ý nghĩa sau khi học sinh đã chính thức theo học ngành nghề đó",
-      "làm tăng sự hoang mang, khó khăn trong quá trình lựa chọn nghề nghiệp"
+      "làm tăng sự hoang mang, khó khăn trong quá trình lựa chọn nghề nghiệp",
+      "chỉ có ý nghĩa sau khi học sinh đã chính thức theo học ngành nghề đó"
     ],
     "correctIndex": 0,
     "correctAnswer": "giúp học sinh có cơ sở thực tế để đánh giá mức độ phù hợp của bản thân với ngành nghề đó",
@@ -6610,12 +6610,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Trải nghiệm thực hành trong các môn học kĩ thuật, công nghệ tại trường phổ thông có ý nghĩa",
     "options": [
-      "giúp học sinh có cơ hội trải nghiệm sớm, đánh giá được phần nào sự phù hợp với các ngành nghề kĩ thuật",
-      "hoàn toàn không có bất kì ý nghĩa nào đối với việc định hướng nghề nghiệp trong tương lai",
       "chỉ có ý nghĩa đối với điểm số học tập, không liên quan đến định hướng nghề nghiệp",
+      "hoàn toàn không có bất kì ý nghĩa nào đối với việc định hướng nghề nghiệp trong tương lai",
+      "giúp học sinh có cơ hội trải nghiệm sớm, đánh giá được phần nào sự phù hợp với các ngành nghề kĩ thuật",
       "chỉ dành cho những học sinh đã chắc chắn theo đuổi ngành kĩ thuật, công nghệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp học sinh có cơ hội trải nghiệm sớm, đánh giá được phần nào sự phù hợp với các ngành nghề kĩ thuật",
     "hint": "Việc này giúp học sinh có cơ hội trải nghiệm sớm, đánh giá được phần nào sự phù hợp với các ngành nghề kĩ thuật.",
     "explanation": "Trải nghiệm thực hành trong các môn học kĩ thuật, công nghệ tại trường phổ thông có ý nghĩa giúp học sinh có cơ hội trải nghiệm sớm, đánh giá được phần nào sự phù hợp của bản thân với các ngành nghề kĩ thuật trong tương lai."
@@ -6653,8 +6653,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao việc chỉ dựa vào một tiêu chí duy nhất (như chỉ dựa vào mức thu nhập dự kiến) khi định hướng nghề nghiệp lại có thể dẫn đến những quyết định thiếu bền vững về lâu dài?",
     "options": [
       "Vì sự phù hợp, hài lòng lâu dài với một nghề nghiệp phụ thuộc vào nhiều yếu tố khác nhau (sở thích cá nhân, năng lực phù hợp, điều kiện làm việc, cơ hội phát triển), nếu chỉ dựa vào một tiêu chí duy nhất mà bỏ qua các yếu tố quan trọng khác, người lựa chọn có nguy cơ gặp phải sự không hài lòng, khó khăn trong quá trình làm việc lâu dài dù ban đầu tiêu chí đó có vẻ hấp dẫn",
-      "Vì việc chỉ dựa vào một tiêu chí duy nhất khi định hướng nghề nghiệp hoàn toàn không có bất kì nguy cơ nào dẫn đến quyết định thiếu bền vững",
       "Vì mức thu nhập dự kiến luôn luôn là tiêu chí quan trọng nhất, duy nhất cần cân nhắc khi định hướng nghề nghiệp, không cần xem xét thêm bất kì yếu tố nào khác",
+      "Vì việc chỉ dựa vào một tiêu chí duy nhất khi định hướng nghề nghiệp hoàn toàn không có bất kì nguy cơ nào dẫn đến quyết định thiếu bền vững",
       "Vì sự hài lòng, phù hợp lâu dài với nghề nghiệp hoàn toàn không phụ thuộc vào bất kì yếu tố nào ngoài mức thu nhập"
     ],
     "correctIndex": 0,
@@ -6673,12 +6673,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trải nghiệm thực hành sớm trong các môn học kĩ thuật tại trường phổ thông lại có giá trị hơn so với việc chỉ tìm hiểu thông tin về ngành nghề qua tài liệu, lời kể của người khác?",
     "options": [
-      "Vì trải nghiệm thực hành trực tiếp cho phép học sinh tự mình cảm nhận được mức độ hứng thú, khả năng thực sự của bản thân khi đối mặt với những công việc, thử thách cụ thể tương tự như trong ngành nghề đó, đây là một dạng thông tin trải nghiệm cá nhân, trực tiếp, có độ tin cậy cao hơn so với thông tin gián tiếp qua tài liệu hay lời kể của người khác (vốn có thể không hoàn toàn phản ánh đúng trải nghiệm, cảm nhận của chính bản thân học sinh đó)",
       "Vì việc trải nghiệm thực hành sớm hoàn toàn không mang lại bất kì giá trị bổ sung nào so với chỉ tìm hiểu thông tin qua tài liệu, lời kể của người khác",
       "Vì thông tin qua tài liệu, lời kể của người khác luôn luôn chính xác, đáng tin cậy hơn nhiều so với trải nghiệm thực hành trực tiếp của bản thân",
-      "Vì cảm nhận, trải nghiệm cá nhân của học sinh hoàn toàn không có bất kì giá trị tham khảo nào khi định hướng nghề nghiệp"
+      "Vì cảm nhận, trải nghiệm cá nhân của học sinh hoàn toàn không có bất kì giá trị tham khảo nào khi định hướng nghề nghiệp",
+      "Vì trải nghiệm thực hành trực tiếp cho phép học sinh tự mình cảm nhận được mức độ hứng thú, khả năng thực sự của bản thân khi đối mặt với những công việc, thử thách cụ thể tương tự như trong ngành nghề đó, đây là một dạng thông tin trải nghiệm cá nhân, trực tiếp, có độ tin cậy cao hơn so với thông tin gián tiếp qua tài liệu hay lời kể của người khác (vốn có thể không hoàn toàn phản ánh đúng trải nghiệm, cảm nhận của chính bản thân học sinh đó)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì trải nghiệm thực hành trực tiếp cho phép học sinh tự mình cảm nhận được mức độ hứng thú, khả năng thực sự của bản thân khi đối mặt với những công việc, thử thách cụ thể tương tự như trong ngành nghề đó, đây là một dạng thông tin trải nghiệm cá nhân, trực tiếp, có độ tin cậy cao hơn so với thông tin gián tiếp qua tài liệu hay lời kể của người khác (vốn có thể không hoàn toàn phản ánh đúng trải nghiệm, cảm nhận của chính bản thân học sinh đó)",
     "hint": "Trải nghiệm thực hành trực tiếp cho phép tự cảm nhận mức độ hứng thú, khả năng thực sự của bản thân khi đối mặt với công việc, thử thách cụ thể, đây là thông tin trải nghiệm cá nhân, trực tiếp, có độ tin cậy cao hơn thông tin gián tiếp.",
     "explanation": "Sự khác biệt giữa thông tin trải nghiệm trực tiếp và thông tin gián tiếp qua tài liệu, lời kể là lí do các hoạt động thực hành trong môn học kĩ thuật có giá trị định hướng nghề nghiệp thiết thực, đáng tin cậy hơn."
@@ -6715,12 +6715,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc tham quan thực tế các cơ sở sản xuất, doanh nghiệp trong lĩnh vực kĩ thuật, công nghệ có ý nghĩa",
     "options": [
-      "giúp học sinh có cái nhìn trực quan, thực tế hơn về môi trường làm việc của các ngành nghề này",
-      "hoàn toàn không có bất kì ý nghĩa nào đối với việc định hướng nghề nghiệp",
+      "chỉ dành cho những học sinh đã chắc chắn theo đuổi ngành kĩ thuật, công nghệ",
       "chỉ có ý nghĩa giải trí, không liên quan đến việc học tập hay định hướng nghề nghiệp",
-      "chỉ dành cho những học sinh đã chắc chắn theo đuổi ngành kĩ thuật, công nghệ"
+      "hoàn toàn không có bất kì ý nghĩa nào đối với việc định hướng nghề nghiệp",
+      "giúp học sinh có cái nhìn trực quan, thực tế hơn về môi trường làm việc của các ngành nghề này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp học sinh có cái nhìn trực quan, thực tế hơn về môi trường làm việc của các ngành nghề này",
     "hint": "Việc này giúp học sinh có cái nhìn trực quan, thực tế hơn về môi trường làm việc của các ngành nghề này.",
     "explanation": "Việc tham quan thực tế các cơ sở sản xuất, doanh nghiệp có ý nghĩa giúp học sinh có cái nhìn trực quan, thực tế hơn về môi trường làm việc, hỗ trợ quá trình định hướng nghề nghiệp."
@@ -6736,12 +6736,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc trao đổi, tham khảo ý kiến từ những người đang làm việc thực tế trong ngành nghề mình quan tâm có ý nghĩa",
     "options": [
+      "làm tăng sự hoang mang không cần thiết trong quá trình định hướng nghề nghiệp",
       "giúp có được thông tin thực tế, cập nhật về yêu cầu, đặc điểm công việc của ngành nghề đó",
-      "hoàn toàn không mang lại bất kì lợi ích thông tin nào cho việc định hướng nghề nghiệp",
       "chỉ có ý nghĩa khi người được hỏi có địa vị xã hội cao",
-      "làm tăng sự hoang mang không cần thiết trong quá trình định hướng nghề nghiệp"
+      "hoàn toàn không mang lại bất kì lợi ích thông tin nào cho việc định hướng nghề nghiệp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giúp có được thông tin thực tế, cập nhật về yêu cầu, đặc điểm công việc của ngành nghề đó",
     "hint": "Việc này giúp có được thông tin thực tế, cập nhật về yêu cầu, đặc điểm công việc của ngành nghề đó.",
     "explanation": "Việc trao đổi, tham khảo ý kiến từ những người đang làm việc thực tế có ý nghĩa giúp có được thông tin thực tế, cập nhật, đáng tin cậy về yêu cầu, đặc điểm công việc của ngành nghề quan tâm."
@@ -6757,12 +6757,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc chỉ dựa vào ấn tượng ban đầu, hời hợt về một ngành nghề (mà không tìm hiểu sâu) có thể dẫn đến những quyết định định hướng nghề nghiệp không phù hợp?",
     "options": [
+      "Vì việc tìm hiểu sâu về một ngành nghề trước khi định hướng hoàn toàn không mang lại bất kì lợi ích bổ sung nào",
       "Vì ấn tượng ban đầu thường chỉ phản ánh một phần bề nổi, chưa đầy đủ về ngành nghề đó, có thể bỏ sót nhiều yêu cầu, thách thức thực tế quan trọng của công việc, dẫn đến quyết định định hướng dựa trên thông tin không đầy đủ, có nguy cơ không phù hợp khi thực sự trải nghiệm công việc đó sau này",
       "Vì ấn tượng ban đầu luôn luôn phản ánh chính xác, đầy đủ mọi khía cạnh của một ngành nghề, không cần tìm hiểu sâu thêm",
-      "Vì việc chỉ dựa vào ấn tượng ban đầu hoàn toàn không có bất kì nguy cơ nào dẫn đến quyết định không phù hợp",
-      "Vì việc tìm hiểu sâu về một ngành nghề trước khi định hướng hoàn toàn không mang lại bất kì lợi ích bổ sung nào"
+      "Vì việc chỉ dựa vào ấn tượng ban đầu hoàn toàn không có bất kì nguy cơ nào dẫn đến quyết định không phù hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì ấn tượng ban đầu thường chỉ phản ánh một phần bề nổi, chưa đầy đủ về ngành nghề đó, có thể bỏ sót nhiều yêu cầu, thách thức thực tế quan trọng của công việc, dẫn đến quyết định định hướng dựa trên thông tin không đầy đủ, có nguy cơ không phù hợp khi thực sự trải nghiệm công việc đó sau này",
     "hint": "Ấn tượng ban đầu thường chỉ phản ánh một phần bề nổi, chưa đầy đủ, có thể bỏ sót nhiều yêu cầu, thách thức thực tế quan trọng, dẫn đến quyết định dựa trên thông tin không đầy đủ, có nguy cơ không phù hợp.",
     "explanation": "Việc tìm hiểu sâu, toàn diện hơn về một ngành nghề trước khi đưa ra quyết định định hướng giúp giảm thiểu nguy cơ đưa ra lựa chọn thiếu phù hợp dựa trên thông tin hời hợt, chưa đầy đủ."
@@ -6778,12 +6778,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Phụ tải trong mạch điện là",
     "options": [
-      "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)",
-      "chỉ dùng để cung cấp điện năng cho mạch, không tiêu thụ điện",
       "chỉ là dây dẫn kết nối, không có chức năng tiêu thụ điện",
-      "hoàn toàn không có bất kì vai trò nào trong mạch điện"
+      "chỉ dùng để cung cấp điện năng cho mạch, không tiêu thụ điện",
+      "hoàn toàn không có bất kì vai trò nào trong mạch điện",
+      "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể (như đèn, quạt, động cơ)",
     "hint": "Phụ tải là các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể.",
     "explanation": "Phụ tải trong mạch điện là các thiết bị tiêu thụ điện năng để thực hiện chức năng cụ thể như đèn, quạt, động cơ."
@@ -6799,12 +6799,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Thiết bị chống rò điện (ELCB/RCD) có chức năng",
     "options": [
-      "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
       "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
-      "hoàn toàn không có bất kì chức năng bảo vệ an toàn nào",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện gia đình"
+      "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
+      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện gia đình",
+      "hoàn toàn không có bất kì chức năng bảo vệ an toàn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật",
     "hint": "Thiết bị này tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi điện giật.",
     "explanation": "Thiết bị chống rò điện có chức năng tự động ngắt mạch điện khi phát hiện dòng điện rò ra ngoài, bảo vệ người sử dụng khỏi nguy cơ điện giật."
@@ -6820,12 +6820,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng đèn LED thay cho đèn sợi đốt truyền thống giúp",
     "options": [
-      "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
       "hoàn toàn không mang lại bất kì lợi ích nào về tiết kiệm điện năng",
       "tiêu thụ điện năng nhiều hơn nhiều so với đèn sợi đốt truyền thống",
+      "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
       "chỉ có tác dụng về mặt thẩm mĩ, không liên quan đến tiêu thụ điện năng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn",
     "hint": "Việc này giúp tiết kiệm điện năng đáng kể do đèn LED có hiệu suất chuyển đổi điện năng thành ánh sáng cao hơn.",
     "explanation": "Việc sử dụng đèn LED thay cho đèn sợi đốt truyền thống giúp tiết kiệm điện năng đáng kể do hiệu suất chuyển đổi cao hơn, ít lãng phí năng lượng dưới dạng nhiệt."
@@ -6843,8 +6843,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc",
       "hoàn toàn không cần quan tâm đến bất kì quy định an toàn nào khi làm việc",
-      "chỉ cần có sức khoẻ tốt, không cần bất kì kiến thức chuyên môn nào về điện",
-      "chỉ cần biết cách sử dụng các thiết bị điện gia dụng thông thường"
+      "chỉ cần biết cách sử dụng các thiết bị điện gia dụng thông thường",
+      "chỉ cần có sức khoẻ tốt, không cần bất kì kiến thức chuyên môn nào về điện"
     ],
     "correctIndex": 0,
     "correctAnswer": "nắm vững kiến thức về an toàn điện, tuân thủ nghiêm ngặt các quy định an toàn khi làm việc",
@@ -6862,12 +6862,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tuyệt đối không chạm trực tiếp vào nạn nhân bị điện giật khi chưa ngắt nguồn điện lại là một nguyên tắc cấp cứu quan trọng?",
     "options": [
-      "Nếu nguồn điện vẫn còn kết nối, cơ thể người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến có thêm nạn nhân",
       "Vì việc chạm trực tiếp vào nạn nhân khi chưa ngắt điện hoàn toàn không có bất kì nguy cơ nào đối với người cấp cứu",
       "Vì nguồn điện luôn luôn tự động ngắt ngay khi có người bị điện giật, không cần thực hiện bất kì thao tác ngắt điện nào",
-      "Vì việc ngắt nguồn điện trước khi cấp cứu hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn của người cấp cứu"
+      "Vì việc ngắt nguồn điện trước khi cấp cứu hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với an toàn của người cấp cứu",
+      "Nếu nguồn điện vẫn còn kết nối, cơ thể người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến có thêm nạn nhân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nếu nguồn điện vẫn còn kết nối, cơ thể người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật, dẫn đến có thêm nạn nhân",
     "hint": "Nếu nguồn điện vẫn còn kết nối, cơ thể người cấp cứu khi chạm trực tiếp vào nạn nhân có thể trở thành đường dẫn điện khác, khiến chính người cấp cứu cũng bị điện giật.",
     "explanation": "Nguyên tắc này bảo vệ chính người thực hiện cấp cứu khỏi nguy cơ trở thành nạn nhân thứ hai, đảm bảo quá trình cấp cứu diễn ra an toàn cho cả hai bên."
@@ -6883,12 +6883,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc đầu tư ban đầu cho thiết bị điện có hiệu suất cao hơn dù có giá thành cao hơn vẫn thường được coi là lựa chọn kinh tế hơn về lâu dài?",
     "options": [
-      "Mặc dù chi phí mua ban đầu cao hơn, thiết bị hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng, khoản tiết kiệm tích luỹ theo thời gian thường vượt xa phần chênh lệch giá mua ban đầu",
-      "Vì thiết bị điện có hiệu suất cao hơn hoàn toàn không mang lại bất kì lợi ích kinh tế nào so với thiết bị thông thường",
       "Vì giá thành mua ban đầu luôn luôn là yếu tố quan trọng duy nhất cần cân nhắc, không cần quan tâm đến chi phí vận hành lâu dài",
-      "Vì thiết bị điện có hiệu suất cao hơn luôn luôn tiêu thụ nhiều điện năng hơn so với thiết bị thông thường"
+      "Vì thiết bị điện có hiệu suất cao hơn luôn luôn tiêu thụ nhiều điện năng hơn so với thiết bị thông thường",
+      "Vì thiết bị điện có hiệu suất cao hơn hoàn toàn không mang lại bất kì lợi ích kinh tế nào so với thiết bị thông thường",
+      "Mặc dù chi phí mua ban đầu cao hơn, thiết bị hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng, khoản tiết kiệm tích luỹ theo thời gian thường vượt xa phần chênh lệch giá mua ban đầu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mặc dù chi phí mua ban đầu cao hơn, thiết bị hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng, khoản tiết kiệm tích luỹ theo thời gian thường vượt xa phần chênh lệch giá mua ban đầu",
     "hint": "Mặc dù chi phí mua ban đầu cao hơn, thiết bị hiệu suất cao tiêu thụ ít điện năng hơn đáng kể trong suốt quá trình sử dụng, khoản tiết kiệm tích luỹ theo thời gian thường vượt xa phần chênh lệch giá mua ban đầu.",
     "explanation": "Việc phân tích tổng chi phí sở hữu thay vì chỉ nhìn vào giá mua ban đầu giúp đưa ra quyết định kinh tế hợp lí hơn khi lựa chọn thiết bị điện."
@@ -6904,12 +6904,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc rèn luyện tư duy nhận diện nguy cơ tiềm ẩn trong bối cảnh học tập về an toàn điện lại có giá trị chuyển giao sang nhiều lĩnh vực an toàn khác trong cuộc sống.",
     "options": [
-      "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác",
+      "Năng lực nhận diện nguy cơ tiềm ẩn hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, giáo dục nào",
       "Tư duy nhận diện nguy cơ tiềm ẩn hoàn toàn chỉ có giá trị duy nhất trong lĩnh vực an toàn điện, không có bất kì khả năng chuyển giao nào sang các lĩnh vực an toàn khác",
       "Việc chỉ phản ứng sau khi sự cố xảy ra luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc chủ động nhận diện nguy cơ tiềm ẩn trước",
-      "Năng lực nhận diện nguy cơ tiềm ẩn hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, giáo dục nào"
+      "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, năng lực này có thể chuyển giao sang nhiều lĩnh vực an toàn khác",
     "hint": "Tư duy nhận diện nguy cơ tiềm ẩn là năng lực tư duy mang tính phòng ngừa, chủ động, đòi hỏi khả năng quan sát, phân tích để phát hiện yếu tố gây hại trước khi xảy ra sự cố, có thể chuyển giao sang nhiều lĩnh vực khác.",
     "explanation": "Các thành tố như quan sát tỉ mỉ, phân tích nhân quả, chủ động đề xuất biện pháp phòng ngừa có thể được vận dụng sang nhiều lĩnh vực an toàn khác trong cuộc sống."
@@ -6925,12 +6925,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao quá trình định hướng nghề nghiệp hiệu quả cần được xem là một quá trình liên tục, lặp đi lặp lại, thay vì một quyết định một lần duy nhất, cố định ngay từ giai đoạn học phổ thông.",
     "options": [
-      "Hiểu biết về bản thân cũng như về ngành nghề, thị trường lao động đều có thể thay đổi, được bổ sung theo thời gian qua thêm trải nghiệm, thông tin mới, việc xem định hướng nghề nghiệp là quá trình liên tục giúp có sự linh hoạt, thích ứng tốt hơn",
+      "Việc xem định hướng nghề nghiệp là một quá trình liên tục, có thể điều chỉnh hoàn toàn không mang lại bất kì lợi ích nào so với quyết định cố định một lần",
       "Quá trình định hướng nghề nghiệp luôn luôn cần được quyết định một lần duy nhất, cố định ngay từ giai đoạn học phổ thông",
-      "Hiểu biết của học sinh về bản thân cũng như về các ngành nghề hoàn toàn không có bất kì khả năng thay đổi, được bổ sung nào theo thời gian",
-      "Việc xem định hướng nghề nghiệp là một quá trình liên tục, có thể điều chỉnh hoàn toàn không mang lại bất kì lợi ích nào so với quyết định cố định một lần"
+      "Hiểu biết về bản thân cũng như về ngành nghề, thị trường lao động đều có thể thay đổi, được bổ sung theo thời gian qua thêm trải nghiệm, thông tin mới, việc xem định hướng nghề nghiệp là quá trình liên tục giúp có sự linh hoạt, thích ứng tốt hơn",
+      "Hiểu biết của học sinh về bản thân cũng như về các ngành nghề hoàn toàn không có bất kì khả năng thay đổi, được bổ sung nào theo thời gian"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Hiểu biết về bản thân cũng như về ngành nghề, thị trường lao động đều có thể thay đổi, được bổ sung theo thời gian qua thêm trải nghiệm, thông tin mới, việc xem định hướng nghề nghiệp là quá trình liên tục giúp có sự linh hoạt, thích ứng tốt hơn",
     "hint": "Hiểu biết về bản thân cũng như về ngành nghề, thị trường lao động đều có thể thay đổi, được bổ sung theo thời gian, việc xem định hướng nghề nghiệp là quá trình liên tục giúp có sự linh hoạt, thích ứng tốt hơn.",
     "explanation": "Cách tiếp cận này giúp học sinh liên tục tinh chỉnh, hoàn thiện định hướng nghề nghiệp phù hợp hơn với sự hiểu biết ngày càng sâu sắc về bản thân và thế giới nghề nghiệp không ngừng thay đổi."
@@ -6946,12 +6946,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nguồn điện có chức năng",
     "options": [
-      "cung cấp năng lượng điện cho mạch điện hoạt động",
-      "chỉ dùng để ngắt mạch điện khi cần thiết",
       "chỉ dùng để tiêu thụ điện năng, không cung cấp điện",
-      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện"
+      "cung cấp năng lượng điện cho mạch điện hoạt động",
+      "hoàn toàn không có bất kì chức năng thực tế nào trong mạch điện",
+      "chỉ dùng để ngắt mạch điện khi cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cung cấp năng lượng điện cho mạch điện hoạt động",
     "hint": "Nguồn điện cung cấp năng lượng điện cho mạch điện hoạt động.",
     "explanation": "Nguồn điện có chức năng cung cấp năng lượng điện cho mạch điện hoạt động, có thể là pin, ắc quy, hoặc nguồn điện lưới."
@@ -6967,12 +6967,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trang bị kiến thức sơ cứu cơ bản về tai nạn điện cho toàn thể học sinh lại có ý nghĩa thiết thực?",
     "options": [
+      "Vì chỉ cần một số ít chuyên gia y tế có kiến thức sơ cứu tai nạn điện là đã đủ, không cần phổ biến rộng rãi cho học sinh",
       "Tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày, không chỉ giới hạn trong môi trường làm việc chuyên ngành điện, việc mọi người đều có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời khi gặp tình huống khẩn cấp",
       "Vì tai nạn điện chỉ có thể xảy ra đối với những người làm việc trực tiếp trong ngành kĩ thuật điện, không liên quan đến người khác",
-      "Vì việc trang bị kiến thức sơ cứu tai nạn điện cho học sinh không định hướng theo ngành điện hoàn toàn không mang lại bất kì lợi ích thiết thực nào",
-      "Vì chỉ cần một số ít chuyên gia y tế có kiến thức sơ cứu tai nạn điện là đã đủ, không cần phổ biến rộng rãi cho học sinh"
+      "Vì việc trang bị kiến thức sơ cứu tai nạn điện cho học sinh không định hướng theo ngành điện hoàn toàn không mang lại bất kì lợi ích thiết thực nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày, không chỉ giới hạn trong môi trường làm việc chuyên ngành điện, việc mọi người đều có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời khi gặp tình huống khẩn cấp",
     "hint": "Tai nạn điện có thể xảy ra bất ngờ đối với bất kì ai trong cuộc sống hằng ngày, không chỉ giới hạn trong môi trường chuyên ngành điện, việc mọi người có kiến thức sơ cứu cơ bản giúp tăng khả năng ứng phó kịp thời.",
     "explanation": "Kiến thức sơ cứu cơ bản về an toàn điện là kiến thức phổ quát, cần thiết cho mọi công dân, không chỉ riêng những người theo đuổi ngành nghề kĩ thuật điện chuyên sâu."
@@ -6988,12 +6988,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Ba hình chiếu cơ bản của một vật thể trong bản vẽ kĩ thuật là",
     "options": [
+      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng",
       "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
-      "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác",
       "hình chiếu phối cảnh, hình chiếu trục đo, hình chiếu vuông góc",
-      "chỉ hai hình chiếu là hình chiếu đứng và hình chiếu bằng"
+      "chỉ duy nhất một hình chiếu duy nhất, không cần thêm hình chiếu nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh",
     "hint": "Ba hình chiếu cơ bản là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh.",
     "explanation": "Ba hình chiếu cơ bản của một vật thể là hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh, thể hiện đầy đủ hình dạng ba chiều của vật thể."
@@ -7009,12 +7009,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Nhôm là kim loại có đặc điểm nổi bật là",
     "options": [
+      "dễ bị ăn mòn, gỉ sét hơn nhiều so với thép",
       "nhẹ, có khả năng chống ăn mòn tốt",
-      "nặng nhất trong số các kim loại phổ biến",
       "hoàn toàn không có bất kì ứng dụng nào trong chế tạo cơ khí",
-      "dễ bị ăn mòn, gỉ sét hơn nhiều so với thép"
+      "nặng nhất trong số các kim loại phổ biến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "nhẹ, có khả năng chống ăn mòn tốt",
     "hint": "Nhôm là kim loại nhẹ, có khả năng chống ăn mòn tốt.",
     "explanation": "Nhôm là kim loại có đặc điểm nổi bật là nhẹ, có khả năng chống ăn mòn tốt, được sử dụng rộng rãi trong nhiều ngành công nghiệp."
@@ -7031,9 +7031,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Cơ cấu tay quay - con trượt có chức năng",
     "options": [
       "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
-      "chỉ dùng để duy trì nguyên vẹn chuyển động quay mà không biến đổi",
+      "chỉ dùng để dừng hoàn toàn mọi chuyển động trong hệ thống",
       "hoàn toàn không có bất kì chức năng thực tế nào trong máy móc",
-      "chỉ dùng để dừng hoàn toàn mọi chuyển động trong hệ thống"
+      "chỉ dùng để duy trì nguyên vẹn chuyển động quay mà không biến đổi"
     ],
     "correctIndex": 0,
     "correctAnswer": "biến đổi chuyển động quay của tay quay thành chuyển động tịnh tiến của con trượt (hoặc ngược lại)",
@@ -7051,12 +7051,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Rơ le trong mạch điện điều khiển có chức năng",
     "options": [
-      "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
       "chỉ dùng để tiêu thụ điện năng như một loại phụ tải thông thường",
-      "hoàn toàn không có bất kì chức năng đóng ngắt tự động nào",
-      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường"
+      "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
+      "chỉ áp dụng cho mạch điện có công suất cực nhỏ, không áp dụng cho mạch điện thông thường",
+      "hoàn toàn không có bất kì chức năng đóng ngắt tự động nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển",
     "hint": "Rơ le có chức năng đóng ngắt mạch điện một cách tự động dựa trên tín hiệu điều khiển.",
     "explanation": "Rơ le đóng vai trò công tắc trung gian, cho phép tín hiệu nhỏ từ cảm biến gián tiếp điều khiển được cả những phụ tải có công suất lớn hơn nhiều."
@@ -7093,12 +7093,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lắp công tắc nối tiếp trên dây pha (thay vì dây trung tính) lại là một nguyên tắc an toàn quan trọng khi lắp đặt mạch điện chiếu sáng?",
     "options": [
-      "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm",
       "Vì việc lắp công tắc trên dây pha hay dây trung tính hoàn toàn không có bất kì sự khác biệt nào về mức độ an toàn",
       "Vì công tắc luôn luôn nên được lắp trên dây trung tính, không nên lắp trên dây pha trong bất kì trường hợp nào",
-      "Vì dây trung tính luôn luôn có điện áp cao hơn nhiều so với dây pha trong mọi mạch điện chiếu sáng"
+      "Vì dây trung tính luôn luôn có điện áp cao hơn nhiều so với dây pha trong mọi mạch điện chiếu sáng",
+      "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau (gồm bóng đèn) hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm",
     "hint": "Nếu công tắc lắp trên dây pha, khi ngắt công tắc, đoạn mạch phía sau hoàn toàn không còn điện áp nguy hiểm, an toàn khi thay bóng đèn, còn nếu lắp trên dây trung tính, bóng đèn vẫn có thể còn điện áp nguy hiểm.",
     "explanation": "Nguyên tắc này được thiết kế nhằm đảm bảo an toàn tối đa cho người sử dụng khi cần thao tác với bóng đèn sau khi đã ngắt công tắc."
@@ -7114,12 +7114,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc hiểu biết về đặc tính đa dạng của các loại vật liệu cơ khí khác nhau lại là nền tảng quan trọng cho tư duy thiết kế kĩ thuật hiệu quả.",
     "options": [
-      "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
-      "Việc hiểu biết về đặc tính của các loại vật liệu cơ khí hoàn toàn không có bất kì giá trị nào đối với tư duy thiết kế kĩ thuật",
       "Tư duy thiết kế kĩ thuật hiệu quả chỉ cần dựa vào việc ghi nhớ chính xác tên gọi, phân loại của từng loại vật liệu",
-      "Mọi bài toán thiết kế kĩ thuật đều hoàn toàn không cần cân nhắc, đánh đổi giữa các yếu tố như độ bền, trọng lượng, chi phí của vật liệu"
+      "Mọi bài toán thiết kế kĩ thuật đều hoàn toàn không cần cân nhắc, đánh đổi giữa các yếu tố như độ bền, trọng lượng, chi phí của vật liệu",
+      "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
+      "Việc hiểu biết về đặc tính của các loại vật liệu cơ khí hoàn toàn không có bất kì giá trị nào đối với tư duy thiết kế kĩ thuật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể của bài toán thiết kế, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu, cân bằng nhiều yếu tố",
     "hint": "Tư duy thiết kế kĩ thuật hiệu quả đòi hỏi khả năng phân tích yêu cầu cụ thể, đối chiếu với đặc tính cụ thể của các vật liệu khác nhau để lựa chọn giải pháp tối ưu.",
     "explanation": "Việc chỉ ghi nhớ máy móc tên gọi, phân loại vật liệu mà không hiểu sâu về đặc tính, sự đánh đổi giữa các đặc tính sẽ không giúp ích được nhiều cho việc đưa ra quyết định thiết kế thực tế, hiệu quả."
@@ -7135,12 +7135,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc hiểu rõ chức năng cụ thể của từng thành phần trong mạch điện lại là nền tảng quan trọng cho việc chẩn đoán, khắc phục sự cố điện một cách an toàn, hiệu quả.",
     "options": [
+      "Mọi sự cố điện đều hoàn toàn có thể được khắc phục mà không cần bất kì kiến thức nào về chức năng của các thành phần trong mạch",
       "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
       "Việc hiểu chức năng của các thành phần trong mạch điện hoàn toàn không có bất kì giá trị nào đối với việc chẩn đoán, khắc phục sự cố điện",
-      "Việc chẩn đoán, khắc phục sự cố điện chỉ cần dựa vào việc ghi nhớ chính xác tên gọi của các thành phần, không cần hiểu chức năng cụ thể",
-      "Mọi sự cố điện đều hoàn toàn có thể được khắc phục mà không cần bất kì kiến thức nào về chức năng của các thành phần trong mạch"
+      "Việc chẩn đoán, khắc phục sự cố điện chỉ cần dựa vào việc ghi nhớ chính xác tên gọi của các thành phần, không cần hiểu chức năng cụ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
     "hint": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn.",
     "explanation": "Người có kiến thức vững về chức năng từng thành phần có thể suy luận giả thuyết hợp lí về nguyên nhân sự cố, kiểm tra có định hướng, an toàn thay vì kiểm tra ngẫu nhiên toàn bộ mạch điện."
@@ -7156,12 +7156,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Gang là hợp kim của sắt với hàm lượng cacbon",
     "options": [
+      "bằng đúng với hàm lượng cacbon có trong nhôm",
       "cao hơn so với thép, thường giòn hơn thép",
       "hoàn toàn không chứa bất kì cacbon nào",
-      "thấp hơn nhiều so với nhôm",
-      "bằng đúng với hàm lượng cacbon có trong nhôm"
+      "thấp hơn nhiều so với nhôm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cao hơn so với thép, thường giòn hơn thép",
     "hint": "Gang là hợp kim của sắt với hàm lượng cacbon cao hơn so với thép, thường giòn hơn thép.",
     "explanation": "Gang là hợp kim của sắt với hàm lượng cacbon cao hơn so với thép, do đó thường giòn hơn thép nhưng có giá thành sản xuất thấp hơn."
@@ -7177,12 +7177,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc lựa chọn đúng loại vật liệu phù hợp với yêu cầu sử dụng cụ thể lại có ý nghĩa quan trọng đối với chất lượng, chi phí của sản phẩm cơ khí?",
     "options": [
+      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm",
       "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí",
-      "Vì mọi loại vật liệu cơ khí đều hoàn toàn có đặc tính giống hệt nhau, không cần cân nhắc lựa chọn phù hợp",
       "Vì việc lựa chọn vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến chất lượng hay chi phí của sản phẩm cơ khí",
-      "Vì chỉ cần luôn luôn sử dụng loại vật liệu đắt tiền nhất là đã đủ đảm bảo chất lượng cho mọi sản phẩm"
+      "Vì mọi loại vật liệu cơ khí đều hoàn toàn có đặc tính giống hệt nhau, không cần cân nhắc lựa chọn phù hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí, tránh sản phẩm không đạt yêu cầu hoặc lãng phí chi phí",
     "hint": "Mỗi loại vật liệu có đặc tính riêng biệt phù hợp với yêu cầu sử dụng khác nhau, lựa chọn đúng vật liệu đảm bảo chi tiết đáp ứng yêu cầu kĩ thuật với chi phí hợp lí.",
     "explanation": "Lựa chọn sai vật liệu có thể dẫn đến sản phẩm không đạt yêu cầu hoặc lãng phí chi phí không cần thiết khi sử dụng vật liệu quá tốt so với yêu cầu thực tế."
@@ -7198,12 +7198,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Bản vẽ lắp là",
     "options": [
-      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
+      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản",
       "bản vẽ chỉ thể hiện duy nhất một chi tiết máy đơn lẻ",
       "bản vẽ hoàn toàn không có bất kì thông tin về vị trí lắp ráp nào",
-      "bản vẽ chỉ dùng cho các sản phẩm có cấu tạo cực kì đơn giản"
+      "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bản vẽ thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau",
     "hint": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan của một nhóm chi tiết được lắp ráp với nhau.",
     "explanation": "Bản vẽ lắp thể hiện hình dạng, vị trí tương quan giữa các chi tiết khi được lắp ráp với nhau thành một sản phẩm hoàn chỉnh."
@@ -7219,12 +7219,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Tính dẻo của vật liệu thể hiện",
     "options": [
-      "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
+      "khả năng bị ăn mòn nhanh chóng trong môi trường ẩm ướt",
       "khả năng chống lại hoàn toàn mọi sự biến dạng dưới bất kì tác động nào",
-      "khối lượng riêng của vật liệu đó",
-      "khả năng bị ăn mòn nhanh chóng trong môi trường ẩm ướt"
+      "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
+      "khối lượng riêng của vật liệu đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực",
     "hint": "Tính dẻo thể hiện khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực.",
     "explanation": "Tính dẻo của vật liệu thể hiện khả năng biến dạng mà không bị nứt gãy khi chịu tác động của ngoại lực, quan trọng khi cần gia công bằng phương pháp biến dạng."
@@ -7241,9 +7241,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Bộ truyền động xích gồm các bộ phận chính là",
     "options": [
       "đĩa xích chủ động, đĩa xích bị động, dây xích truyền động",
+      "hoàn toàn không có bất kì bộ phận cụ thể nào",
       "chỉ duy nhất một đĩa xích, không cần dây xích truyền động",
-      "chỉ dây xích truyền động, không có bất kì đĩa xích nào",
-      "hoàn toàn không có bất kì bộ phận cụ thể nào"
+      "chỉ dây xích truyền động, không có bất kì đĩa xích nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "đĩa xích chủ động, đĩa xích bị động, dây xích truyền động",
@@ -7261,12 +7261,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Cầu chì trong mạch điện có chức năng",
     "options": [
-      "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
-      "chỉ dùng để trang trí bên ngoài mạch điện",
       "chỉ dùng để tăng cường độ sáng của đèn trong mạch",
+      "chỉ dùng để trang trí bên ngoài mạch điện",
+      "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
       "hoàn toàn không có bất kì chức năng bảo vệ nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép",
     "hint": "Cầu chì bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự ngắt mạch khi dòng điện vượt quá mức cho phép.",
     "explanation": "Cầu chì bảo vệ mạch điện khỏi dòng điện quá tải bằng cách tự động ngắt mạch, tránh gây cháy nổ, hư hỏng thiết bị."
@@ -7283,8 +7283,8 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Vì sao nhôm, dù có độ bền thấp hơn thép, vẫn được ưu tiên sử dụng trong một số ứng dụng như chế tạo máy bay?",
     "options": [
       "Trong ứng dụng như chế tạo máy bay, trọng lượng vật liệu là yếu tố cực kì quan trọng, ảnh hưởng đến khả năng bay, mức tiêu hao nhiên liệu, nhôm nhẹ hơn đáng kể so với thép được ưu tiên trong nhiều bộ phận không đòi hỏi độ bền tối đa",
-      "Vì nhôm luôn luôn có độ bền cao hơn nhiều so với thép trong mọi trường hợp sử dụng",
       "Vì trọng lượng của vật liệu hoàn toàn không có bất kì ảnh hưởng nào đến hiệu suất hoạt động của máy bay",
+      "Vì nhôm luôn luôn có độ bền cao hơn nhiều so với thép trong mọi trường hợp sử dụng",
       "Vì việc lựa chọn vật liệu cho máy bay hoàn toàn không cần cân nhắc đến bất kì yếu tố nào khác ngoài độ bền tối đa"
     ],
     "correctIndex": 0,
@@ -7303,12 +7303,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc kết hợp cảm biến với rơ le trong mạch điện điều khiển lại cho phép điều khiển được cả những phụ tải có công suất lớn?",
     "options": [
-      "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
       "Vì cảm biến hoàn toàn có khả năng trực tiếp điều khiển được mọi loại phụ tải có công suất bất kì mà không cần bất kì thiết bị trung gian nào",
-      "Vì rơ le hoàn toàn không có bất kì chức năng trung gian nào trong việc điều khiển mạch điện có công suất lớn",
-      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển"
+      "Vì mọi phụ tải trong mạch điện đều hoàn toàn có công suất nhỏ, không cần bất kì thiết bị trung gian nào để điều khiển",
+      "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
+      "Vì rơ le hoàn toàn không có bất kì chức năng trung gian nào trong việc điều khiển mạch điện có công suất lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt được mạch điện có công suất, dòng điện lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn",
     "hint": "Rơ le đóng vai trò công tắc trung gian, được điều khiển bởi tín hiệu nhỏ từ cảm biến nhưng có khả năng đóng ngắt mạch điện công suất lớn hơn nhiều, nhờ đó tín hiệu yếu có thể gián tiếp điều khiển phụ tải công suất lớn.",
     "explanation": "Giải pháp kĩ thuật này khắc phục hạn chế cố hữu của cảm biến bằng cách sử dụng rơ le làm cầu nối chuyển tiếp, khuếch đại đến mạch có công suất lớn hơn."
@@ -7324,12 +7324,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc so sánh, đối chiếu ưu nhược điểm giữa bộ truyền động đai và bộ truyền động xích lại giúp học sinh phát triển năng lực tư duy phản biện, đánh giá đa chiều.",
     "options": [
-      "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn",
       "Việc so sánh giữa các giải pháp kĩ thuật khác nhau hoàn toàn không mang lại bất kì giá trị tư duy nào",
+      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các cơ cấu cơ khí cụ thể",
       "Luôn luôn tồn tại một giải pháp kĩ thuật duy nhất, hoàn hảo tuyệt đối, phù hợp với mọi tình huống ứng dụng",
-      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các cơ cấu cơ khí cụ thể"
+      "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn",
     "hint": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn.",
     "explanation": "Học sinh được dẫn dắt để nhận ra rằng mỗi giải pháp kĩ thuật thường có ưu điểm nổi bật đi kèm hạn chế, đánh đổi nhất định ở khía cạnh khác, cần cân nhắc đa chiều khi lựa chọn."
@@ -7347,8 +7347,8 @@ export const QUESTION_BANK_TECH8 = [
     "options": [
       "Việc rèn luyện tuân thủ nghiêm ngặt quy trình trong lĩnh vực có tính rủi ro cao giúp hình thành phẩm chất làm việc có kỉ luật, cẩn trọng, tôn trọng quy trình đã được thiết kế có chủ đích, phẩm chất này có giá trị chuyển giao sang nhiều lĩnh vực khác",
       "Việc rèn luyện thói quen tuân thủ quy trình trong thực hành lắp đặt mạch điện hoàn toàn không mang lại bất kì giá trị giáo dục nào ngoài phạm vi kĩ năng điện cụ thể",
-      "Việc tuỳ tiện bỏ qua bước hoặc thay đổi trình tự thực hành luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc tuân thủ nghiêm ngặt quy trình đã được thiết kế",
-      "Phẩm chất kỉ luật, cẩn trọng, tôn trọng quy trình hoàn toàn không thể được rèn luyện thông qua bối cảnh thực hành kĩ thuật cụ thể như lắp đặt mạch điện"
+      "Phẩm chất kỉ luật, cẩn trọng, tôn trọng quy trình hoàn toàn không thể được rèn luyện thông qua bối cảnh thực hành kĩ thuật cụ thể như lắp đặt mạch điện",
+      "Việc tuỳ tiện bỏ qua bước hoặc thay đổi trình tự thực hành luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc tuân thủ nghiêm ngặt quy trình đã được thiết kế"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc rèn luyện tuân thủ nghiêm ngặt quy trình trong lĩnh vực có tính rủi ro cao giúp hình thành phẩm chất làm việc có kỉ luật, cẩn trọng, tôn trọng quy trình đã được thiết kế có chủ đích, phẩm chất này có giá trị chuyển giao sang nhiều lĩnh vực khác",
@@ -7366,12 +7366,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đồng là kim loại có đặc điểm nổi bật là",
     "options": [
-      "dẫn điện, dẫn nhiệt tốt",
-      "hoàn toàn không dẫn điện, không dẫn nhiệt",
       "nhẹ hơn nhiều so với nhôm",
-      "chỉ được dùng trong ngành thực phẩm, không liên quan đến cơ khí"
+      "chỉ được dùng trong ngành thực phẩm, không liên quan đến cơ khí",
+      "hoàn toàn không dẫn điện, không dẫn nhiệt",
+      "dẫn điện, dẫn nhiệt tốt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "dẫn điện, dẫn nhiệt tốt",
     "hint": "Đồng là kim loại dẫn điện, dẫn nhiệt tốt.",
     "explanation": "Đồng là kim loại có đặc điểm nổi bật là dẫn điện, dẫn nhiệt tốt, được sử dụng phổ biến trong chế tạo dây dẫn điện."
@@ -7387,12 +7387,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc hiểu rõ chức năng cụ thể của từng thành phần trong mạch điện lại là nền tảng quan trọng cho việc chẩn đoán, khắc phục sự cố điện?",
     "options": [
-      "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
       "Việc hiểu chức năng của các thành phần trong mạch điện hoàn toàn không có bất kì giá trị nào đối với việc chẩn đoán, khắc phục sự cố điện",
       "Việc chẩn đoán, khắc phục sự cố điện chỉ cần dựa vào việc ghi nhớ chính xác tên gọi của các thành phần, không cần hiểu chức năng cụ thể",
+      "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
       "Mọi sự cố điện đều hoàn toàn có thể được khắc phục mà không cần bất kì kiến thức nào về chức năng của các thành phần trong mạch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn thay vì kiểm tra ngẫu nhiên nguy hiểm",
     "hint": "Việc chẩn đoán sự cố điện đòi hỏi khả năng phân tích logic dựa trên hiểu biết về chức năng của từng thành phần để suy luận nguyên nhân, từ đó khoanh vùng kiểm tra chính xác, an toàn.",
     "explanation": "Người có kiến thức vững về chức năng từng thành phần có thể suy luận giả thuyết hợp lí về nguyên nhân sự cố, kiểm tra có định hướng thay vì kiểm tra ngẫu nhiên toàn bộ mạch điện."
@@ -7429,12 +7429,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Độ cứng của vật liệu thể hiện",
     "options": [
-      "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào",
-      "khối lượng của vật liệu tính trên một đơn vị thể tích",
       "khả năng dẫn điện của vật liệu đó",
-      "màu sắc của vật liệu khi quan sát bằng mắt thường"
+      "khối lượng của vật liệu tính trên một đơn vị thể tích",
+      "màu sắc của vật liệu khi quan sát bằng mắt thường",
+      "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào",
     "hint": "Độ cứng thể hiện khả năng chống lại sự biến dạng bề mặt khi có vật khác tác động vào.",
     "explanation": "Độ cứng của vật liệu thể hiện khả năng chống lại sự biến dạng bề mặt khi có vật khác cứng hơn tác động vào."
@@ -7451,9 +7451,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Bánh răng côn được sử dụng để truyền chuyển động giữa hai trục",
     "options": [
       "cắt nhau, thường vuông góc với nhau",
-      "song song với nhau, không bao giờ cắt nhau",
+      "chỉ áp dụng cho hai trục song song và cùng phương",
       "trùng nhau hoàn toàn, không có bất kì góc lệch nào",
-      "chỉ áp dụng cho hai trục song song và cùng phương"
+      "song song với nhau, không bao giờ cắt nhau"
     ],
     "correctIndex": 0,
     "correctAnswer": "cắt nhau, thường vuông góc với nhau",
@@ -7471,12 +7471,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Sơ đồ lắp đặt mạch điện thể hiện",
     "options": [
-      "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
       "chỉ thể hiện mối liên hệ về điện một cách trừu tượng, không quan tâm đến vị trí thực tế",
+      "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
       "hoàn toàn không có bất kì thông tin về vị trí lắp đặt nào",
       "chỉ dùng cho những mạch điện có công suất cực lớn, không áp dụng cho mạch đơn giản"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện",
     "hint": "Sơ đồ lắp đặt thể hiện vị trí lắp đặt, cách nối dây thực tế của các phần tử trong mạch điện.",
     "explanation": "Sơ đồ lắp đặt phục vụ cho quá trình thi công, lắp đặt mạch điện trong thực tế, khác với sơ đồ nguyên lí."
@@ -7492,12 +7492,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi lựa chọn vật liệu chế tạo vỏ máy cần cân nhắc đến khả năng chống ăn mòn của vật liệu bên cạnh độ bền cơ học?",
     "options": [
-      "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
       "Vì khả năng chống ăn mòn hoàn toàn không liên quan đến tuổi thọ của vỏ máy",
-      "Vì mọi vật liệu đều có khả năng chống ăn mòn hoàn toàn giống nhau, không cần cân nhắc",
-      "Vì vỏ máy không bao giờ tiếp xúc với môi trường bên ngoài nên không cần quan tâm đến ăn mòn"
+      "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
+      "Vì vỏ máy không bao giờ tiếp xúc với môi trường bên ngoài nên không cần quan tâm đến ăn mòn",
+      "Vì mọi vật liệu đều có khả năng chống ăn mòn hoàn toàn giống nhau, không cần cân nhắc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian dù ban đầu có độ bền cơ học tốt",
     "hint": "Vỏ máy thường xuyên tiếp xúc với môi trường bên ngoài, nếu vật liệu dễ bị ăn mòn sẽ giảm tuổi thọ, ảnh hưởng độ bền kết cấu theo thời gian.",
     "explanation": "Việc cân nhắc khả năng chống ăn mòn cùng với độ bền cơ học giúp đảm bảo vỏ máy duy trì được chất lượng, an toàn trong suốt thời gian sử dụng lâu dài."
@@ -7513,12 +7513,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc kiểm tra định kì tình trạng cách điện của dây dẫn, thiết bị điện trong gia đình lại là một biện pháp phòng ngừa quan trọng?",
     "options": [
-      "Lớp cách điện có xu hướng hao mòn, xuống cấp dần theo thời gian sử dụng do nhiều yếu tố tác động, việc kiểm tra định kì giúp phát hiện sớm dấu hiệu hư hỏng trước khi gây ra sự cố nghiêm trọng, từ đó khắc phục kịp thời",
-      "Vì việc kiểm tra định kì tình trạng cách điện hoàn toàn không mang lại bất kì lợi ích nào cho việc phòng ngừa sự cố điện",
       "Vì lớp cách điện của dây dẫn, thiết bị điện luôn luôn duy trì được chất lượng hoàn hảo trong suốt thời gian sử dụng, không cần kiểm tra định kì",
-      "Vì việc chờ đến khi xảy ra sự cố mới xử lí luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc kiểm tra định kì, phòng ngừa"
+      "Lớp cách điện có xu hướng hao mòn, xuống cấp dần theo thời gian sử dụng do nhiều yếu tố tác động, việc kiểm tra định kì giúp phát hiện sớm dấu hiệu hư hỏng trước khi gây ra sự cố nghiêm trọng, từ đó khắc phục kịp thời",
+      "Vì việc chờ đến khi xảy ra sự cố mới xử lí luôn luôn là cách tiếp cận hiệu quả hơn nhiều so với việc kiểm tra định kì, phòng ngừa",
+      "Vì việc kiểm tra định kì tình trạng cách điện hoàn toàn không mang lại bất kì lợi ích nào cho việc phòng ngừa sự cố điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Lớp cách điện có xu hướng hao mòn, xuống cấp dần theo thời gian sử dụng do nhiều yếu tố tác động, việc kiểm tra định kì giúp phát hiện sớm dấu hiệu hư hỏng trước khi gây ra sự cố nghiêm trọng, từ đó khắc phục kịp thời",
     "hint": "Lớp cách điện có xu hướng hao mòn, xuống cấp dần theo thời gian sử dụng, việc kiểm tra định kì giúp phát hiện sớm dấu hiệu hư hỏng trước khi gây ra sự cố nghiêm trọng, từ đó khắc phục kịp thời.",
     "explanation": "Cách tiếp cận chủ động, phòng ngừa trước luôn có giá trị, hiệu quả hơn nhiều so với cách tiếp cận bị động, chỉ xử lí sau khi sự cố đã xảy ra."
@@ -7534,12 +7534,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều trên bản vẽ lại là một năng lực tư duy quan trọng, cần được rèn luyện có hệ thống.",
     "options": [
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
       "Khả năng tưởng tượng không gian ba chiều từ các hình chiếu hai chiều là một khả năng tự nhiên, bẩm sinh mà mọi người đều có sẵn ở mức độ hoàn toàn giống nhau",
-      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào",
-      "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào"
+      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
+      "Kĩ năng tư duy không gian hoàn toàn không thể được rèn luyện, phát triển thông qua bất kì hình thức học tập, thực hành nào",
+      "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều hoàn toàn không đòi hỏi bất kì quá trình tư duy phức tạp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi một quá trình tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù, cần được rèn luyện có hệ thống",
     "hint": "Việc chuyển đổi từ hình ảnh hai chiều sang hình dung không gian ba chiều đòi hỏi tư duy trừu tượng phức tạp, kết hợp thông tin từ nhiều hình chiếu khác nhau, đây là kĩ năng tư duy không gian đặc thù.",
     "explanation": "Đây không phải khả năng bẩm sinh mà mọi người đều sở hữu sẵn ở mức độ thành thạo như nhau, cần được rèn luyện, phát triển thông qua học tập, thực hành thường xuyên."
@@ -7556,9 +7556,9 @@ export const QUESTION_BANK_TECH8 = [
     "question": "Đánh giá vì sao trải nghiệm thực hành trọn vẹn quy trình thiết kế một mạch điện lại có giá trị giáo dục vượt trội so với việc chỉ học riêng lẻ từng bước một cách tách biệt.",
     "options": [
       "Việc trải nghiệm trọn vẹn quy trình giúp hiểu mối liên hệ, sự phụ thuộc lẫn nhau giữa các bước khác nhau, nhận ra hậu quả thực tế của quyết định ở một bước đối với các bước tiếp theo, một dạng hiểu biết hệ thống mà học riêng lẻ khó mang lại",
-      "Việc trải nghiệm trọn vẹn toàn bộ quy trình thiết kế hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào so với học riêng lẻ từng bước",
+      "Các bước khác nhau trong quy trình thiết kế mạch điện hoàn toàn độc lập, không có bất kì mối liên hệ, sự phụ thuộc lẫn nhau nào",
       "Việc học riêng lẻ từng bước một cách tách biệt luôn luôn hiệu quả hơn nhiều so với việc trải nghiệm trọn vẹn toàn bộ quy trình thiết kế",
-      "Các bước khác nhau trong quy trình thiết kế mạch điện hoàn toàn độc lập, không có bất kì mối liên hệ, sự phụ thuộc lẫn nhau nào"
+      "Việc trải nghiệm trọn vẹn toàn bộ quy trình thiết kế hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào so với học riêng lẻ từng bước"
     ],
     "correctIndex": 0,
     "correctAnswer": "Việc trải nghiệm trọn vẹn quy trình giúp hiểu mối liên hệ, sự phụ thuộc lẫn nhau giữa các bước khác nhau, nhận ra hậu quả thực tế của quyết định ở một bước đối với các bước tiếp theo, một dạng hiểu biết hệ thống mà học riêng lẻ khó mang lại",
@@ -7576,12 +7576,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Thép là hợp kim của sắt với",
     "options": [
-      "cacbon và một số nguyên tố khác",
-      "nước và không khí",
       "chỉ duy nhất oxy, không có bất kì nguyên tố nào khác",
-      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác"
+      "nước và không khí",
+      "chỉ duy nhất nitơ, không có bất kì nguyên tố nào khác",
+      "cacbon và một số nguyên tố khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "cacbon và một số nguyên tố khác",
     "hint": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác.",
     "explanation": "Thép là hợp kim của sắt với cacbon và một số nguyên tố khác, là vật liệu kim loại phổ biến nhất trong chế tạo cơ khí."
@@ -7597,12 +7597,12 @@ export const QUESTION_BANK_TECH8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc so sánh, đối chiếu ưu nhược điểm giữa các giải pháp kĩ thuật khác nhau lại giúp học sinh phát triển năng lực tư duy phản biện, đánh giá đa chiều?",
     "options": [
-      "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn, cân nhắc đánh đổi",
+      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các giải pháp kĩ thuật cụ thể",
       "Việc so sánh giữa các giải pháp kĩ thuật khác nhau hoàn toàn không mang lại bất kì giá trị tư duy nào",
-      "Luôn luôn tồn tại một giải pháp kĩ thuật duy nhất, hoàn hảo tuyệt đối, phù hợp với mọi tình huống ứng dụng",
-      "Năng lực tư duy phản biện, đánh giá đa chiều hoàn toàn không thể được rèn luyện thông qua việc học tập về các giải pháp kĩ thuật cụ thể"
+      "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn, cân nhắc đánh đổi",
+      "Luôn luôn tồn tại một giải pháp kĩ thuật duy nhất, hoàn hảo tuyệt đối, phù hợp với mọi tình huống ứng dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn, cân nhắc đánh đổi",
     "hint": "Việc so sánh giữa hai giải pháp kĩ thuật có ưu nhược điểm khác biệt buộc học sinh suy nghĩ về việc không có giải pháp hoàn hảo tuyệt đối, cần phân tích yêu cầu cụ thể để lựa chọn.",
     "explanation": "Học sinh được dẫn dắt để nhận ra rằng mỗi giải pháp kĩ thuật thường có ưu điểm nổi bật đi kèm hạn chế, đánh đổi nhất định ở khía cạnh khác, cần cân nhắc đa chiều khi lựa chọn."

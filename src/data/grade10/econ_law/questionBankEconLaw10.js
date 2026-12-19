@@ -1,8 +1,9 @@
-// Dữ liệu môn GDKT & PL 10
+// Dữ liệu môn Giáo dục Kinh tế và Pháp luật Lớp 10 - 350 câu / 35 tuần (GDPT 2018)
 export const STAGES_ECONLAW10 = [
   {
     "id": 1,
-    "title": "Chặng 1: Khởi động",
+    "title": "Chặng 1: Nền Kinh Tế, Các Chủ Thể & Thị Trường",
+    "subtitle": "Tuần 1 - Tuần 9",
     "weeks": [
       1,
       2,
@@ -13,11 +14,17 @@ export const STAGES_ECONLAW10 = [
       7,
       8,
       9
-    ]
+    ],
+    "semester": 1,
+    "icon": "BookOpen",
+    "color": "from-sky-500 to-blue-600",
+    "badge": "Nhà Kinh Tế Trẻ 10",
+    "description": "Các hoạt động và chủ thể của nền kinh tế, khái niệm và chức năng thị trường, cơ chế thị trường, giá cả thị trường và ôn tập giữa học kì 1."
   },
   {
     "id": 2,
-    "title": "Chặng 2: Khám phá",
+    "title": "Chặng 2: Ngân Sách, Thuế, Kinh Doanh, Tín Dụng & Tài Chính",
+    "subtitle": "Tuần 10 - Tuần 18",
     "weeks": [
       10,
       11,
@@ -28,11 +35,17 @@ export const STAGES_ECONLAW10 = [
       16,
       17,
       18
-    ]
+    ],
+    "semester": 1,
+    "icon": "Sparkles",
+    "color": "from-emerald-500 to-teal-600",
+    "badge": "Chuyên Gia Tài Chính Học Đường",
+    "description": "Ngân sách nhà nước, thuế, các mô hình sản xuất kinh doanh, tín dụng và dịch vụ tín dụng, lập kế hoạch tài chính cá nhân và kiểm tra học kì 1."
   },
   {
     "id": 3,
-    "title": "Chặng 3: Bứt phá",
+    "title": "Chặng 3: Hệ Thống Chính Trị & Hiến Pháp 2013",
+    "subtitle": "Tuần 19 - Tuần 27",
     "weeks": [
       19,
       20,
@@ -43,11 +56,17 @@ export const STAGES_ECONLAW10 = [
       25,
       26,
       27
-    ]
+    ],
+    "semester": 2,
+    "icon": "Target",
+    "color": "from-violet-500 to-purple-600",
+    "badge": "Công Dân Hiểu Hiến Pháp",
+    "description": "Hệ thống chính trị nước CHXHCN Việt Nam, bộ máy nhà nước, nội dung cơ bản của Hiến pháp năm 2013 về chế độ và quyền con người, ôn tập giữa học kì 2."
   },
   {
     "id": 4,
-    "title": "Chặng 4: Chinh phục",
+    "title": "Chặng 4: Hệ Thống Pháp Luật & Tổng Ôn Tập 10",
+    "subtitle": "Tuần 28 - Tuần 35",
     "weeks": [
       28,
       29,
@@ -57,5769 +76,7628 @@ export const STAGES_ECONLAW10 = [
       33,
       34,
       35
-    ]
+    ],
+    "semester": 2,
+    "icon": "GraduationCap",
+    "color": "from-amber-500 to-orange-600",
+    "badge": "Học Sinh Giỏi KTPL 10",
+    "description": "Đặc trưng, vai trò của pháp luật, hệ thống văn bản quy phạm pháp luật, thực hiện pháp luật, trách nhiệm pháp lí, phòng chống tham nhũng và tổng ôn tập cuối năm."
+  }
+];
+
+export const TOPIC_CATEGORIES_ECONLAW10 = [
+  {
+    "id": "theory",
+    "name": "Nhận Biết & Lí Thuyết",
+    "color": "bg-sky-100 text-sky-800 border-sky-300"
+  },
+  {
+    "id": "application",
+    "name": "Thông Hiểu & Vận Dụng",
+    "color": "bg-emerald-100 text-emerald-800 border-emerald-300"
+  },
+  {
+    "id": "advanced",
+    "name": "Vận Dụng Nâng Cao",
+    "color": "bg-purple-100 text-purple-800 border-purple-300"
+  },
+  {
+    "id": "exam",
+    "name": "Ôn Tập & Đề Thi",
+    "color": "bg-amber-100 text-amber-800 border-amber-300"
   }
 ];
 
 export const WEEKS_METADATA_ECONLAW10 = {
   "1": {
-    "title": "Tuần 1",
-    "desc": "Nắm vững kiến thức tuần 1 chuẩn GDPT 2026."
+    "title": "Các hoạt động của nền kinh tế",
+    "stageId": 1,
+    "category": "theory",
+    "desc": "Nhận biết và phân tích vai trò, mối quan hệ giữa sản xuất, phân phối - trao đổi và tiêu dùng."
   },
   "2": {
-    "title": "Tuần 2",
-    "desc": "Nắm vững kiến thức tuần 2 chuẩn GDPT 2026."
+    "title": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "stageId": 1,
+    "category": "theory",
+    "desc": "Vai trò, động cơ và trách nhiệm của chủ thể sản xuất, chủ thể tiêu dùng trong đời sống kinh tế."
   },
   "3": {
-    "title": "Tuần 3",
-    "desc": "Nắm vững kiến thức tuần 3 chuẩn GDPT 2026."
+    "title": "Chủ thể trung gian và chủ thể Nhà nước",
+    "stageId": 1,
+    "category": "theory",
+    "desc": "Chức năng cầu nối của chủ thể trung gian và vai trò quản lí, điều tiết vĩ mô của chủ thể Nhà nước."
   },
   "4": {
-    "title": "Tuần 4",
-    "desc": "Nắm vững kiến thức tuần 4 chuẩn GDPT 2026."
+    "title": "Khái niệm, chức năng và phân loại thị trường",
+    "stageId": 1,
+    "category": "theory",
+    "desc": "Hiểu khái niệm thị trường, 3 chức năng cơ bản (thừa nhận, thông tin, điều tiết) và các tiêu chí phân loại."
   },
   "5": {
-    "title": "Tuần 5",
-    "desc": "Nắm vững kiến thức tuần 5 chuẩn GDPT 2026."
+    "title": "Thực tiễn các loại thị trường",
+    "stageId": 1,
+    "category": "application",
+    "desc": "Vận dụng kiến thức vào thị trường hàng hóa, dịch vụ, lao động, chứng khoán và thương mại điện tử."
   },
   "6": {
-    "title": "Tuần 6",
-    "desc": "Nắm vững kiến thức tuần 6 chuẩn GDPT 2026."
+    "title": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "stageId": 1,
+    "category": "theory",
+    "desc": "Nguyên lí tự điều chỉnh, ưu thế đổi mới - phân bổ nguồn lực và các khuyết tật cần Nhà nước khắc phục."
   },
   "7": {
-    "title": "Tuần 7",
-    "desc": "Nắm vững kiến thức tuần 7 chuẩn GDPT 2026."
+    "title": "Giá cả thị trường và chức năng của giá cả",
+    "stageId": 1,
+    "category": "application",
+    "desc": "Quan hệ giữa giá cả và giá trị, cung - cầu cùng ba chức năng cơ bản của giá cả thị trường."
   },
   "8": {
-    "title": "Tuần 8",
-    "desc": "Nắm vững kiến thức tuần 8 chuẩn GDPT 2026."
+    "title": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "stageId": 1,
+    "category": "application",
+    "desc": "Ứng xử kinh doanh minh bạch, tiêu dùng thông minh và tôn trọng quy luật thị trường."
   },
   "9": {
-    "title": "Tuần 9",
-    "desc": "Nắm vững kiến thức tuần 9 chuẩn GDPT 2026."
+    "title": "Ôn tập và kiểm tra giữa học kì 1",
+    "stageId": 1,
+    "category": "exam",
+    "desc": "Tổng hợp kiến thức nền kinh tế, các chủ thể kinh tế, thị trường và cơ chế thị trường."
   },
   "10": {
-    "title": "Tuần 10",
-    "desc": "Nắm vững kiến thức tuần 10 chuẩn GDPT 2026."
+    "title": "Ngân sách nhà nước",
+    "stageId": 2,
+    "category": "theory",
+    "desc": "Khái niệm, đặc điểm, vai trò, nguồn thu, nhiệm vụ chi và quyền, nghĩa vụ công dân đối với NSNN."
   },
   "11": {
-    "title": "Tuần 11",
-    "desc": "Nắm vững kiến thức tuần 11 chuẩn GDPT 2026."
+    "title": "Thuế và vai trò của thuế trong nền kinh tế",
+    "stageId": 2,
+    "category": "theory",
+    "desc": "Tính bắt buộc, không hoàn trả trực tiếp và vai trò nguồn thu, điều tiết, công bằng xã hội của thuế."
   },
   "12": {
-    "title": "Tuần 12",
-    "desc": "Nắm vững kiến thức tuần 12 chuẩn GDPT 2026."
+    "title": "Các loại thuế phổ biến ở Việt Nam",
+    "stageId": 2,
+    "category": "application",
+    "desc": "Phân biệt thuế trực thu (TNCN, TNDN) và thuế gián thu (GTGT, TTĐB, BVMT, xuất nhập khẩu)."
   },
   "13": {
-    "title": "Tuần 13",
-    "desc": "Nắm vững kiến thức tuần 13 chuẩn GDPT 2026."
+    "title": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "stageId": 2,
+    "category": "theory",
+    "desc": "Vai trò sản xuất kinh doanh, đặc điểm, ưu - nhược điểm của hộ kinh doanh và hợp tác xã."
   },
   "14": {
-    "title": "Tuần 14",
-    "desc": "Nắm vững kiến thức tuần 14 chuẩn GDPT 2026."
+    "title": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "stageId": 2,
+    "category": "application",
+    "desc": "So sánh DNTN, công ty hợp danh, TNHH, cổ phần cùng đạo đức kinh doanh và trách nhiệm xã hội."
   },
   "15": {
-    "title": "Tuần 15",
-    "desc": "Nắm vững kiến thức tuần 15 chuẩn GDPT 2026."
+    "title": "Tín dụng và vai trò của tín dụng",
+    "stageId": 2,
+    "category": "theory",
+    "desc": "Khái niệm, ba đặc điểm cơ bản, vai trò thúc đẩy vốn và cảnh giác trước tín dụng đen."
   },
   "16": {
-    "title": "Tuần 16",
-    "desc": "Nắm vững kiến thức tuần 16 chuẩn GDPT 2026."
+    "title": "Các dịch vụ tín dụng phổ biến",
+    "stageId": 2,
+    "category": "application",
+    "desc": "Tín dụng ngân hàng (thế chấp, tín chấp), thương mại, tiêu dùng và tín dụng chính sách nhà nước."
   },
   "17": {
-    "title": "Tuần 17",
-    "desc": "Nắm vững kiến thức tuần 17 chuẩn GDPT 2026."
+    "title": "Lập kế hoạch tài chính cá nhân",
+    "stageId": 2,
+    "category": "application",
+    "desc": "Phân loại mục tiêu ngắn/trung/dài hạn, 4 bước lập kế hoạch và quy tắc chi tiêu 50/30/20."
   },
   "18": {
-    "title": "Tuần 18",
-    "desc": "Nắm vững kiến thức tuần 18 chuẩn GDPT 2026."
+    "title": "Ôn tập và kiểm tra cuối học kì 1",
+    "stageId": 2,
+    "category": "exam",
+    "desc": "Hệ thống hóa và vận dụng tổng hợp toàn bộ Phần Kinh tế 10."
   },
   "19": {
-    "title": "Tuần 19",
-    "desc": "Nắm vững kiến thức tuần 19 chuẩn GDPT 2026."
+    "title": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "stageId": 3,
+    "category": "theory",
+    "desc": "Ba bộ phận cấu thành, cơ chế Đảng lãnh đạo - Nhà nước quản lí - Nhân dân làm chủ."
   },
   "20": {
-    "title": "Tuần 20",
-    "desc": "Nắm vững kiến thức tuần 20 chuẩn GDPT 2026."
+    "title": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "stageId": 3,
+    "category": "theory",
+    "desc": "Vai trò lãnh đạo của Đảng, vị trí và chức năng giám sát - phản biện của MTTQ và 5 đoàn thể."
   },
   "21": {
-    "title": "Tuần 21",
-    "desc": "Nắm vững kiến thức tuần 21 chuẩn GDPT 2026."
+    "title": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "stageId": 3,
+    "category": "theory",
+    "desc": "Nguyên tắc thống nhất, phân công, phối hợp, kiểm soát quyền lực và pháp chế XHCN."
   },
   "22": {
-    "title": "Tuần 22",
-    "desc": "Nắm vững kiến thức tuần 22 chuẩn GDPT 2026."
+    "title": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "stageId": 3,
+    "category": "theory",
+    "desc": "Vị trí, nhiệm kì, thẩm quyền lập pháp, nguyên thủ và hành pháp theo Hiến pháp 2013."
   },
   "23": {
-    "title": "Tuần 23",
-    "desc": "Nắm vững kiến thức tuần 23 chuẩn GDPT 2026."
+    "title": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "stageId": 3,
+    "category": "application",
+    "desc": "Quyền tư pháp, công tố, kiểm sát và tổ chức HĐND, UBND các cấp ở địa phương."
   },
   "24": {
-    "title": "Tuần 24",
-    "desc": "Nắm vững kiến thức tuần 24 chuẩn GDPT 2026."
+    "title": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "stageId": 3,
+    "category": "theory",
+    "desc": "Đạo luật gốc có hiệu lực pháp lí tối cao, cấu trúc 11 chương 120 điều và quy trình sửa đổi đặc biệt."
   },
   "25": {
-    "title": "Tuần 25",
-    "desc": "Nắm vững kiến thức tuần 25 chuẩn GDPT 2026."
+    "title": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "stageId": 3,
+    "category": "application",
+    "desc": "Lãnh thổ, kinh tế thị trường định hướng XHCN, đất đai, giáo dục, môi trường và đối ngoại."
   },
   "26": {
-    "title": "Tuần 26",
-    "desc": "Nắm vững kiến thức tuần 26 chuẩn GDPT 2026."
+    "title": "Hiến pháp 2013 về quyền con người và công dân",
+    "stageId": 3,
+    "category": "application",
+    "desc": "Chương II Hiến pháp 2013: các quyền dân sự, chính trị, học tập, bầu cử, ứng cử và nghĩa vụ."
   },
   "27": {
-    "title": "Tuần 27",
-    "desc": "Nắm vững kiến thức tuần 27 chuẩn GDPT 2026."
+    "title": "Ôn tập và kiểm tra giữa học kì 2",
+    "stageId": 3,
+    "category": "exam",
+    "desc": "Tổng hợp kiến thức Hệ thống chính trị Việt Nam và Hiến pháp năm 2013."
   },
   "28": {
-    "title": "Tuần 28",
-    "desc": "Nắm vững kiến thức tuần 28 chuẩn GDPT 2026."
+    "title": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "stageId": 4,
+    "category": "theory",
+    "desc": "Ba đặc trưng của pháp luật, mối quan hệ với đạo đức và cấu trúc giả định - quy định - chế tài."
   },
   "29": {
-    "title": "Tuần 29",
-    "desc": "Nắm vững kiến thức tuần 29 chuẩn GDPT 2026."
+    "title": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "stageId": 4,
+    "category": "theory",
+    "desc": "Thứ bậc hiệu lực văn bản QPPL, phân biệt văn bản QPPL với văn bản áp dụng pháp luật."
   },
   "30": {
-    "title": "Tuần 30",
-    "desc": "Nắm vững kiến thức tuần 30 chuẩn GDPT 2026."
+    "title": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "stageId": 4,
+    "category": "application",
+    "desc": "Phân biệt sử dụng, thi hành, tuân thủ và áp dụng pháp luật qua tình huống đời sống."
   },
   "31": {
-    "title": "Tuần 31",
-    "desc": "Nắm vững kiến thức tuần 31 chuẩn GDPT 2026."
+    "title": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "stageId": 4,
+    "category": "application",
+    "desc": "Nhận diện chuỗi hành vi thực hiện pháp luật và rèn ý thức thượng tôn pháp luật."
   },
   "32": {
-    "title": "Tuần 32",
-    "desc": "Nắm vững kiến thức tuần 32 chuẩn GDPT 2026."
+    "title": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "stageId": 4,
+    "category": "advanced",
+    "desc": "Ba dấu hiệu vi phạm và phân biệt trách nhiệm hình sự, hành chính, dân sự, kỉ luật."
   },
   "33": {
-    "title": "Tuần 33",
-    "desc": "Nắm vững kiến thức tuần 33 chuẩn GDPT 2026."
+    "title": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "stageId": 4,
+    "category": "advanced",
+    "desc": "Nhận diện tham nhũng, giải pháp minh bạch, dân chủ cơ sở và quyền tố cáo của công dân."
   },
   "34": {
-    "title": "Tuần 34",
-    "desc": "Nắm vững kiến thức tuần 34 chuẩn GDPT 2026."
+    "title": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "stageId": 4,
+    "category": "advanced",
+    "desc": "Phân tích tình huống tích hợp liên kết kiến thức kinh tế và pháp luật lớp 10."
   },
   "35": {
-    "title": "Tuần 35",
-    "desc": "Nắm vững kiến thức tuần 35 chuẩn GDPT 2026."
+    "title": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "stageId": 4,
+    "category": "exam",
+    "desc": "Đề kiểm tra tổng hợp chuẩn GDPT 2018 bao quát 35 tuần học."
   }
 };
-
-export const TOPIC_CATEGORIES_ECONLAW10 = [
-  { id: "all", label: "Tất cả chủ đề", icon: "📚" },
-  { id: "knowledge", label: "Kiến thức trọng tâm", icon: "🎯" }
-];
 
 export const QUESTION_BANK_ECONLAW10 = [
   {
     "id": "EconLaw10_W1_Q1",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 1",
+    "question": "Nền kinh tế là một chỉnh thể bao gồm các hoạt động cơ bản nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Khai thác, chế biến và xuất khẩu hàng hóa",
+      "Tiết kiệm, cho vay và thu hồi nợ ngân hàng",
+      "Tuyên truyền, ban hành và xét xử pháp luật",
+      "Sản xuất, phân phối - trao đổi và tiêu dùng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Sản xuất, phân phối - trao đổi và tiêu dùng",
+    "hint": "Ba khâu cơ bản nối tiếp nhau tạo thành chu trình kinh tế.",
+    "explanation": "Các hoạt động cơ bản của nền kinh tế gồm sản xuất, phân phối - trao đổi và tiêu dùng. Chúng có mối quan hệ gắn bó chặt chẽ, tác động qua lại lẫn nhau."
   },
   {
     "id": "EconLaw10_W1_Q2",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 2",
+    "question": "Trong các hoạt động kinh tế, hoạt động nào đóng vai trò là cơ sở, nền tảng quyết định các hoạt động còn lại?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động sản xuất",
+      "Hoạt động tiêu dùng",
+      "Hoạt động trao đổi",
+      "Hoạt động phân phối"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hoạt động sản xuất",
+    "hint": "Muốn có sản phẩm để phân phối và sử dụng thì trước hết phải làm gì?",
+    "explanation": "Sản xuất tạo ra sản phẩm vật chất và dịch vụ cho xã hội. Không có sản xuất thì không có sản phẩm để phân phối, trao đổi hay tiêu dùng."
   },
   {
     "id": "EconLaw10_W1_Q3",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 3",
+    "question": "Quá trình con người sử dụng các yếu tố sản xuất để tạo ra sản phẩm đáp ứng nhu cầu đời sống gọi là hoạt động gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động tiêu dùng",
+      "Hoạt động trao đổi",
+      "Hoạt động phân phối",
+      "Hoạt động sản xuất"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Hoạt động sản xuất",
+    "hint": "Đây là hoạt động trực tiếp tạo ra của cải vật chất và dịch vụ.",
+    "explanation": "Hoạt động sản xuất là quá trình con người tác động vào tự nhiên, kết hợp sức lao động, tư liệu lao động và đối tượng lao động để tạo ra sản phẩm."
   },
   {
     "id": "EconLaw10_W1_Q4",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 4",
+    "question": "Việc chia phần thu nhập từ kết quả sản xuất cho những người tham gia sản xuất và phân chia sản phẩm đến các vùng miền được gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động sản xuất",
+      "Hoạt động đầu tư tài chính",
+      "Hoạt động tiêu dùng",
+      "Hoạt động phân phối"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 1",
-    "category": "knowledge"
+    "correctAnswer": "Hoạt động phân phối",
+    "hint": "Đây là khâu trung gian chia nguồn lực và thu nhập sau sản xuất.",
+    "explanation": "Phân phối là việc phân chia các yếu tố sản xuất cho các ngành, đơn vị và phân chia kết quả sản xuất cho các chủ thể tham gia."
   },
   {
     "id": "EconLaw10_W1_Q5",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 5",
+    "question": "Hoạt động đưa sản phẩm sau khi sản xuất đến với người tiêu dùng thông qua mua bán trên thị trường gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động tiêu dùng",
+      "Hoạt động sản xuất",
+      "Hoạt động tích trữ",
+      "Hoạt động trao đổi"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Hoạt động trao đổi",
+    "hint": "Khâu này gắn liền với mua - bán hàng hóa giữa người sản xuất và người mua.",
+    "explanation": "Trao đổi là hoạt động đưa sản phẩm đến tay người tiêu dùng thông qua việc mua bán trên thị trường, giúp nối liền sản xuất với tiêu dùng."
   },
   {
     "id": "EconLaw10_W1_Q6",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 6",
+    "question": "Hoạt động tiêu dùng trong nền kinh tế được hiểu đúng nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Việc trả lương hàng tháng cho công nhân làm việc tại nhà máy",
+      "Quá trình chuyển giao quyền sở hữu nguyên liệu từ kho này sang kho khác",
+      "Sử dụng sản phẩm, dịch vụ để thỏa mãn nhu cầu của cá nhân, hộ gia đình và xã hội",
+      "Chỉ việc mua sắm hàng hóa xa xỉ để cất giữ trong kho lâu dài"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Sử dụng sản phẩm, dịch vụ để thỏa mãn nhu cầu của cá nhân, hộ gia đình và xã hội",
+    "hint": "Tiêu dùng gắn liền với mục đích thỏa mãn nhu cầu của con người.",
+    "explanation": "Tiêu dùng là hoạt động sử dụng hàng hóa, dịch vụ nhằm thỏa mãn nhu cầu sinh hoạt (tiêu dùng cá nhân) hoặc nhu cầu sản xuất (tiêu dùng sản xuất)."
   },
   {
     "id": "EconLaw10_W1_Q7",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 7",
+    "question": "Vì sao hoạt động tiêu dùng được coi là mục đích và động lực thúc đẩy sản xuất phát triển?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì tiêu dùng tạo ra nhu cầu khiến người sản xuất phải liên tục tạo ra sản phẩm phù hợp",
+      "Vì tiêu dùng làm giảm sự đa dạng của các loại hàng hóa trên thị trường",
+      "Vì tiêu dùng luôn thay thế hoàn toàn vai trò của phân phối trong xã hội",
+      "Vì tiêu dùng trực tiếp sinh ra máy móc và nguyên liệu cho nhà xưởng"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Vì tiêu dùng tạo ra nhu cầu khiến người sản xuất phải liên tục tạo ra sản phẩm phù hợp",
+    "hint": "Sản phẩm làm ra nếu không ai dùng thì quá trình sản xuất sẽ ra sao?",
+    "explanation": "Tiêu dùng xác nhận sản phẩm có giá trị sử dụng, tạo ra đơn đặt hàng và nhu cầu mới, từ đó định hướng và thúc đẩy sản xuất mở rộng, đổi mới."
   },
   {
     "id": "EconLaw10_W1_Q8",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 8",
+    "question": "Một hợp tác xã trồng cà phê thu hoạch hạt, bán cho công ty rang xay rồi công ty phân phối cà phê đóng gói tới siêu thị. Khâu công ty đưa hàng vào siêu thị thể hiện hoạt động nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động phân phối - trao đổi",
+      "Hoạt động quản lí hành chính",
+      "Hoạt động khai thác tài nguyên",
+      "Hoạt động tiêu dùng cuối cùng"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hoạt động phân phối - trao đổi",
+    "hint": "Đây là cầu nối giúp hàng hóa rời nhà máy tới nơi người dân mua được.",
+    "explanation": "Việc đưa cà phê đóng gói tới các siêu thị để bán cho khách hàng là hoạt động phân phối - trao đổi hàng hóa trên thị trường."
   },
   {
     "id": "EconLaw10_W1_Q9",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 9",
+    "question": "Mẹ em mua sách giáo khoa và đồng phục mới chuẩn bị cho năm học lớp 10. Hành vi sử dụng sách giáo khoa để học tập thuộc hoạt động nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động sản xuất",
+      "Hoạt động tiêu dùng",
+      "Hoạt động phân phối",
+      "Hoạt động trao đổi"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Hoạt động tiêu dùng",
+    "hint": "Việc dùng sản phẩm để phục vụ học tập thỏa mãn nhu cầu của em.",
+    "explanation": "Sử dụng sách giáo khoa và đồng phục để phục vụ nhu cầu học tập hằng ngày là hoạt động tiêu dùng cá nhân."
   },
   {
     "id": "EconLaw10_W1_Q10",
     "week": 1,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Các hoạt động của nền kinh tế",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 1 - Câu hỏi 10",
+    "question": "Nhận định nào sau đây phản ánh đúng mối quan hệ biện chứng giữa sản xuất, phân phối - trao đổi và tiêu dùng?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Các hoạt động tác động qua lại; sản xuất quyết định nhưng phân phối - trao đổi và tiêu dùng cũng thúc đẩy hoặc kìm hãm sản xuất",
+      "Chỉ cần tập trung sản xuất thật nhiều, không cần quan tâm đến phân phối hay tiêu dùng",
+      "Bốn hoạt động diễn ra hoàn toàn độc lập và không phụ thuộc vào nhau trong thực tiễn",
+      "Hoạt động trao đổi quyết định toàn bộ số lượng tài nguyên thiên nhiên của quốc gia"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 1",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Các hoạt động tác động qua lại; sản xuất quyết định nhưng phân phối - trao đổi và tiêu dùng cũng thúc đẩy hoặc kìm hãm sản xuất",
+    "hint": "Cần nhìn cả chiều quyết định của sản xuất lẫn sự tác động ngược trở lại.",
+    "explanation": "Sản xuất quyết định đối tượng và quy mô phân phối, trao đổi, tiêu dùng. Ngược lại, phân phối - trao đổi hợp lí và tiêu dùng tăng trưởng sẽ thúc đẩy sản xuất phát triển."
   },
   {
     "id": "EconLaw10_W2_Q1",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 1",
+    "question": "Chủ thể sản xuất là những cá nhân, tổ chức thực hiện hoạt động nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thu thập tiền tiết kiệm để cho bạn bè vay không tính lãi",
+      "Chỉ mua hàng hóa để phục vụ nhu cầu sinh hoạt trong gia đình",
+      "Đứng ra điều tiết và ban hành pháp luật thuế cho cả nước",
+      "Sử dụng các yếu tố sản xuất để tạo ra hàng hóa, dịch vụ cung cấp cho thị trường"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Sử dụng các yếu tố sản xuất để tạo ra hàng hóa, dịch vụ cung cấp cho thị trường",
+    "hint": "Chủ thể sản xuất là người làm ra sản phẩm, dịch vụ bán ra thị trường.",
+    "explanation": "Chủ thể sản xuất gồm doanh nghiệp, hộ kinh doanh, hợp tác xã, cá nhân sử dụng nguồn lực để tạo ra sản phẩm, dịch vụ nhằm thu lợi nhuận và đáp ứng nhu cầu xã hội."
   },
   {
     "id": "EconLaw10_W2_Q2",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 2",
+    "question": "Động cơ trực tiếp thúc đẩy các chủ thể sản xuất hoạt động trong nền kinh tế thị trường là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thu lợi nhuận hợp pháp và phát triển sản xuất",
+      "Phát miễn phí toàn bộ hàng hóa cho xã hội",
+      "Thu thuế trực tiếp từ mọi người dân trong khu vực",
+      "Thay thế hoàn toàn chức năng quản lí của Nhà nước"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thu lợi nhuận hợp pháp và phát triển sản xuất",
+    "hint": "Người kinh doanh cần thu về lớn hơn chi phí bỏ ra để duy trì hoạt động.",
+    "explanation": "Mục tiêu trực tiếp của chủ thể sản xuất là tìm kiếm lợi nhuận. Để đạt lợi nhuận bền vững, họ phải đáp ứng tốt nhu cầu và tuân thủ pháp luật."
   },
   {
     "id": "EconLaw10_W2_Q3",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 3",
+    "question": "Ngoài mục tiêu lợi nhuận, trách nhiệm quan trọng của chủ thể sản xuất đối với xã hội và môi trường là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cung cấp sản phẩm an toàn, bảo vệ môi trường và tuân thủ pháp luật",
+      "Ngừng trả lương cho người lao động khi hàng hóa bán chậm",
+      "Xả trực tiếp nước thải chưa qua xử lí để tiết kiệm chi phí vận hành",
+      "Giảm chất lượng nguyên liệu càng nhiều càng tốt để hạ giá thành"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Cung cấp sản phẩm an toàn, bảo vệ môi trường và tuân thủ pháp luật",
+    "hint": "Sản xuất bền vững phải gắn lợi ích doanh nghiệp với lợi ích cộng đồng.",
+    "explanation": "Chủ thể sản xuất có trách nhiệm cung cấp hàng hóa bảo đảm chất lượng, an toàn cho người tiêu dùng, không gây ô nhiễm môi trường và bảo đảm quyền lợi người lao động."
   },
   {
     "id": "EconLaw10_W2_Q4",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 4",
+    "question": "Chủ thể tiêu dùng gồm những ai trong nền kinh tế?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ các nhà máy sản xuất hàng hóa công nghiệp nặng",
+      "Mọi cá nhân, hộ gia đình và tổ chức mua, sử dụng hàng hóa, dịch vụ để thỏa mãn nhu cầu",
+      "Chỉ các ngân hàng thương mại và quỹ tín dụng nhân dân",
+      "Chỉ riêng những người có thu nhập cao sống tại các thành phố lớn"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Mọi cá nhân, hộ gia đình và tổ chức mua, sử dụng hàng hóa, dịch vụ để thỏa mãn nhu cầu",
+    "hint": "Ai trong xã hội cũng có nhu cầu ăn, mặc, ở, học tập, đi lại...",
+    "explanation": "Chủ thể tiêu dùng là tất cả những người mua hàng hóa, dịch vụ để thỏa mãn nhu cầu sinh hoạt cá nhân, hộ gia đình hoặc nhu cầu tiêu dùng sản xuất."
   },
   {
     "id": "EconLaw10_W2_Q5",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 5",
+    "question": "Vì sao nói chủ thể tiêu dùng có vai trò định hướng cho hoạt động sản xuất?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì thị hiếu và sức mua của người tiêu dùng quyết định loại hàng hóa, dịch vụ nào được sản xuất nhiều hơn",
+      "Vì người tiêu dùng trực tiếp ký quyết định cấp giấy phép thành lập doanh nghiệp",
+      "Vì người tiêu dùng luôn là chủ sở hữu toàn bộ máy móc trong nhà máy",
+      "Vì người tiêu dùng tự quy định mức thuế suất nhập khẩu cho từng mặt hàng"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 2",
-    "category": "knowledge"
+    "correctAnswer": "Vì thị hiếu và sức mua của người tiêu dùng quyết định loại hàng hóa, dịch vụ nào được sản xuất nhiều hơn",
+    "hint": "Doanh nghiệp phải quan tâm khách hàng thích gì và sẵn sàng chi trả mức nào.",
+    "explanation": "Khi người tiêu dùng ưa chuộng sản phẩm xanh, an toàn, doanh nghiệp sẽ điều chỉnh sản xuất theo hướng đó để bán được hàng và tăng doanh thu."
   },
   {
     "id": "EconLaw10_W2_Q6",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 6",
+    "question": "Một công ty may mặc chuyển sang sử dụng vải sợi tre thân thiện môi trường vì nhận thấy nhiều khách hàng trẻ ưu tiên sản phẩm bền vững. Tình huống này minh họa điều gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vai trò định hướng sản xuất của chủ thể tiêu dùng",
+      "Hoạt động cưỡng chế hành chính của cơ quan công an",
+      "Chức năng trung gian tài chính của sàn chứng khoán",
+      "Vai trò ban hành chính sách tiền tệ của Ngân hàng Nhà nước"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Vai trò định hướng sản xuất của chủ thể tiêu dùng",
+    "hint": "Sự thay đổi của công ty xuất phát từ lựa chọn của khách hàng.",
+    "explanation": "Nhu cầu tiêu dùng xanh của khách hàng trẻ đã định hướng công ty may mặc thay đổi nguyên liệu và quy trình sản xuất theo hướng bền vững."
   },
   {
     "id": "EconLaw10_W2_Q7",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 7",
+    "question": "Hành vi nào sau đây thể hiện trách nhiệm của người tiêu dùng thông minh?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Mua thật nhiều thực phẩm rồi bỏ phí khi không dùng kịp",
+      "Luôn chọn hàng không rõ nguồn gốc chỉ vì giá rẻ bất thường",
+      "Dùng túi nilon một lần số lượng lớn cho mọi món đồ nhỏ",
+      "Kiểm tra nguồn gốc, hạn sử dụng và ưu tiên sản phẩm thân thiện môi trường"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Kiểm tra nguồn gốc, hạn sử dụng và ưu tiên sản phẩm thân thiện môi trường",
+    "hint": "Tiêu dùng có trách nhiệm hướng đến sức khỏe bản thân và lợi ích chung.",
+    "explanation": "Người tiêu dùng có trách nhiệm biết cân nhắc nhu cầu, kiểm tra chất lượng, nguồn gốc hàng hóa và lựa chọn sản phẩm an toàn, thân thiện môi trường."
   },
   {
     "id": "EconLaw10_W2_Q8",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 8",
+    "question": "Xét trong nền kinh tế, một chủ cửa hàng bánh mì vừa mua bột mì để làm bánh bán, vừa mua rau củ nấu cơm cho gia đình. Người đó đóng vai trò gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ là chủ thể Nhà nước quản lí an toàn thực phẩm",
+      "Vừa là chủ thể sản xuất, vừa là chủ thể tiêu dùng",
+      "Chỉ là chủ thể trung gian tài chính trên thị trường",
+      "Không thuộc bất kì chủ thể kinh tế nào"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Vừa là chủ thể sản xuất, vừa là chủ thể tiêu dùng",
+    "hint": "Một cá nhân có thể đảm nhận nhiều vai trò kinh tế khác nhau tùy hành vi.",
+    "explanation": "Khi làm bánh mì bán, người đó là chủ thể sản xuất. Khi mua bột mì (tiêu dùng sản xuất) và mua rau củ ăn hằng ngày (tiêu dùng sinh hoạt), người đó là chủ thể tiêu dùng."
   },
   {
     "id": "EconLaw10_W2_Q9",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 9",
+    "question": "Việc một xưởng sản xuất đồ nhựa cố tình tái chế nhựa bẩn không đạt chuẩn để làm hộp đựng thức ăn đã vi phạm trách nhiệm nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Trách nhiệm cung ứng dịch vụ bưu chính viễn thông",
+      "Trách nhiệm phát hành tiền giấy cho nền kinh tế",
+      "Trách nhiệm bảo đảm an toàn, sức khỏe người tiêu dùng và đạo đức kinh doanh",
+      "Trách nhiệm làm trung gian môi giới bất động sản"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 2",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Trách nhiệm bảo đảm an toàn, sức khỏe người tiêu dùng và đạo đức kinh doanh",
+    "hint": "Hộp đựng thức ăn trực tiếp ảnh hưởng đến sức khỏe cộng đồng.",
+    "explanation": "Dùng nguyên liệu bẩn làm hộp đựng thức ăn gây hại cho người tiêu dùng, vi phạm pháp luật về an toàn thực phẩm và đạo đức kinh doanh của chủ thể sản xuất."
   },
   {
     "id": "EconLaw10_W2_Q10",
     "week": 2,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể sản xuất và chủ thể tiêu dùng",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 2 - Câu hỏi 10",
+    "question": "Khi người tiêu dùng đồng loạt tẩy chay sản phẩm của doanh nghiệp gây ô nhiễm môi trường, tác động tích cực lâu dài nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Khiến giá nguyên liệu thiên nhiên tự động giảm về mức bằng không",
+      "Thúc đẩy doanh nghiệp cải tiến công nghệ sạch và nâng cao trách nhiệm xã hội",
+      "Làm biến mất hoàn toàn nhu cầu tiêu dùng của cả xã hội",
+      "Loại bỏ sự cần thiết của các luật bảo vệ môi trường hiện hành"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 2",
-    "category": "knowledge"
+    "correctAnswer": "Thúc đẩy doanh nghiệp cải tiến công nghệ sạch và nâng cao trách nhiệm xã hội",
+    "hint": "Sức ép từ khách hàng buộc doanh nghiệp phải thay đổi hành vi sản xuất.",
+    "explanation": "Quyền lựa chọn của người tiêu dùng tạo áp lực thị trường mạnh mẽ, buộc doanh nghiệp muốn tồn tại phải chuyển đổi sang sản xuất sạch và có trách nhiệm với cộng đồng."
   },
   {
     "id": "EconLaw10_W3_Q1",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 1",
+    "question": "Chủ thể trung gian trong nền kinh tế gồm những tổ chức, cá nhân nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thương nhân, nhà môi giới, siêu thị, đại lí bán hàng, ngân hàng thương mại",
+      "Học sinh đi học tại các trường trung học phổ thông",
+      "Chỉ riêng Quốc hội và Chính phủ của mỗi quốc gia",
+      "Người tự trồng rau và tự ăn hết trong gia đình mình"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 3",
-    "category": "knowledge"
+    "correctAnswer": "Thương nhân, nhà môi giới, siêu thị, đại lí bán hàng, ngân hàng thương mại",
+    "hint": "Họ đóng vai trò cầu nối giữa người sản xuất và người tiêu dùng, hoặc giữa người có vốn và người cần vốn.",
+    "explanation": "Chủ thể trung gian là các cá nhân, tổ chức đảm nhiệm vai trò cầu nối giữa chủ thể sản xuất và chủ thể tiêu dùng trong nền kinh tế như thương nhân, siêu thị, đại lí, môi giới, ngân hàng."
   },
   {
     "id": "EconLaw10_W3_Q2",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 2",
+    "question": "Vai trò chính của chủ thể trung gian thương mại (như đại lí, siêu thị) là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đình chỉ hoạt động sản xuất của các doanh nghiệp tư nhân",
+      "Trực tiếp thay thế người dân ăn hết sản phẩm còn tồn kho",
+      "Tự ý đặt ra mức thuế giá trị gia tăng cho mọi hàng hóa",
+      "Kết nối người sản xuất với người tiêu dùng, giúp hàng hóa lưu thông thuận lợi hơn"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 3",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Kết nối người sản xuất với người tiêu dùng, giúp hàng hóa lưu thông thuận lợi hơn",
+    "hint": "Nhờ siêu thị gần nhà, em không phải tới tận nhà máy để mua từng hộp sữa.",
+    "explanation": "Chủ thể trung gian giúp rút ngắn thời gian, giảm chi phí tìm kiếm và đưa hàng hóa từ nơi sản xuất đến tay người tiêu dùng nhanh chóng, thuận tiện."
   },
   {
     "id": "EconLaw10_W3_Q3",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 3",
+    "question": "Trong lĩnh vực tài chính, ngân hàng thương mại đóng vai trò chủ thể trung gian khi thực hiện hoạt động nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cấp bằng tốt nghiệp trung học phổ thông cho học sinh",
+      "Tự xây dựng các quy định hình sự về tội phạm kinh tế",
+      "Huy động tiền gửi của người nhàn rỗi để cho vay đối với người cần vốn sản xuất, kinh doanh",
+      "Sản xuất hàng loạt thiết bị gia dụng bán tại cửa hàng"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 3",
-    "category": "knowledge"
+    "correctAnswer": "Huy động tiền gửi của người nhàn rỗi để cho vay đối với người cần vốn sản xuất, kinh doanh",
+    "hint": "Ngân hàng nối liền bên thừa vốn tạm thời với bên thiếu vốn đầu tư.",
+    "explanation": "Ngân hàng thương mại là trung gian tài chính điển hình: nhận tiền gửi trả lãi và cho vay vốn hưởng lãi suất chênh lệch, giúp dòng vốn luân chuyển hiệu quả."
   },
   {
     "id": "EconLaw10_W3_Q4",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 4",
+    "question": "Vai trò đặc trưng của chủ thể Nhà nước trong nền kinh tế thị trường là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Độc quyền sản xuất và bán toàn bộ hàng tiêu dùng hằng ngày",
+      "Chỉ hoạt động nhằm mục tiêu thu lợi nhuận tối đa như doanh nghiệp tư nhân",
+      "Quản lí, điều tiết nền kinh tế, xây dựng pháp luật và khắc phục khuyết tật thị trường",
+      "Không can thiệp bất cứ điều gì kể cả khi xảy ra gian lận, ô nhiễm"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 3",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Quản lí, điều tiết nền kinh tế, xây dựng pháp luật và khắc phục khuyết tật thị trường",
+    "hint": "Nhà nước tạo ra hành lang pháp lí và giữ vai trò 'nhạc trưởng' vĩ mô.",
+    "explanation": "Chủ thể Nhà nước có vai trò quản lí vĩ mô, tạo môi trường pháp lí ổn định, điều tiết thị trường và cung cấp hàng hóa công cộng, bảo đảm công bằng xã hội."
   },
   {
     "id": "EconLaw10_W3_Q5",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 5",
+    "question": "Chủ thể nào chịu trách nhiệm đầu tư xây dựng các công trình công cộng thiết yếu như đường cao tốc, đê điều, trường học công lập?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Người tiêu dùng đơn lẻ",
+      "Hộ kinh doanh cá thể",
+      "Môi giới bất động sản",
+      "Chủ thể Nhà nước"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 3",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chủ thể Nhà nước",
+    "hint": "Những công trình lớn phục vụ toàn xã hội, lợi nhuận trực tiếp thấp hoặc không có.",
+    "explanation": "Nhà nước sử dụng nguồn lực ngân sách để xây dựng kết cấu hạ tầng và cung ứng hàng hóa công cộng phục vụ lợi ích chung mà tư nhân khó hoặc không muốn làm."
   },
   {
     "id": "EconLaw10_W3_Q6",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 6",
+    "question": "Khi dịch bệnh hoặc thiên tai khiến giá khẩu trang, lương thực tăng đột biến, Nhà nước thường bình ổn giá bằng biện pháp nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đóng cửa tất cả các siêu thị và chợ truyền thống trên toàn quốc",
+      "Yêu cầu toàn bộ người dân ngừng mua lương thực trong nhiều tháng",
+      "Ngừng thu thập thông tin về giá cả hàng hóa thiết yếu",
+      "Xuất kho dự trữ quốc gia, kiểm tra xử phạt hành vi găm hàng và hỗ trợ cung ứng"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 3",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Xuất kho dự trữ quốc gia, kiểm tra xử phạt hành vi găm hàng và hỗ trợ cung ứng",
+    "hint": "Biện pháp vĩ mô nhằm ổn định cung cầu và bảo vệ người tiêu dùng.",
+    "explanation": "Nhà nước điều tiết thị trường bằng cách tăng nguồn cung từ dự trữ quốc gia, kiểm soát chống đầu cơ tăng giá bất hợp lí để ổn định đời sống nhân dân."
   },
   {
     "id": "EconLaw10_W3_Q7",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 7",
+    "question": "Một sàn thương mại điện tử giúp nông dân ở Sơn La bán mận trực tiếp tới người mua ở Thành phố Hồ Chí Minh. Sàn thương mại điện tử là chủ thể nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chủ thể tiêu dùng cuối cùng",
+      "Chủ thể Nhà nước",
+      "Chủ thể trung gian",
+      "Chủ thể sản xuất nông nghiệp"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 3",
-    "category": "knowledge"
+    "correctAnswer": "Chủ thể trung gian",
+    "hint": "Sàn đóng vai trò kết nối người bán (nông dân) với người mua ở xa.",
+    "explanation": "Sàn thương mại điện tử là chủ thể trung gian hiện đại, tạo nền tảng kết nối trực tiếp người sản xuất với người tiêu dùng, mở rộng phạm vi giao dịch."
   },
   {
     "id": "EconLaw10_W3_Q8",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 8",
+    "question": "Hạn chế có thể phát sinh nếu có quá nhiều tầng nấc trung gian không cần thiết trong chuỗi phân phối là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Loại bỏ hoàn toàn nhu cầu vận chuyển hàng hóa giữa các tỉnh",
+      "Giúp giá hàng hóa luôn giảm xuống bằng mức chi phí nguyên liệu",
+      "Làm tăng chi phí lưu thông và đẩy giá hàng hóa đến tay người tiêu dùng lên cao",
+      "Khiến người sản xuất luôn bán được giá cao nhất mà không mất phí"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 3",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Làm tăng chi phí lưu thông và đẩy giá hàng hóa đến tay người tiêu dùng lên cao",
+    "hint": "Mỗi khâu trung gian thường cộng thêm chi phí và lợi nhuận riêng.",
+    "explanation": "Nhiều khâu trung gian dư thừa làm đội chi phí vận chuyển, bảo quản và hoa hồng, khiến giá bán lẻ cao hơn trong khi người sản xuất không được hưởng lợi tương xứng."
   },
   {
     "id": "EconLaw10_W3_Q9",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 9",
+    "question": "Tại sao doanh nghiệp nhà nước không phải là hình thức duy nhất để Nhà nước tham gia vào nền kinh tế?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì Nhà nước còn điều tiết gián tiếp qua pháp luật, chính sách thuế, chi tiêu ngân sách và công cụ tiền tệ",
+      "Vì mọi hoạt động kinh tế đều chỉ do một ngân hàng tư nhân duy nhất quản lí",
+      "Vì Nhà nước bị cấm ban hành bất kì quy định nào về kinh doanh",
+      "Vì thuế và ngân sách nhà nước không liên quan đến nền kinh tế thị trường"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 3",
-    "category": "knowledge"
+    "correctAnswer": "Vì Nhà nước còn điều tiết gián tiếp qua pháp luật, chính sách thuế, chi tiêu ngân sách và công cụ tiền tệ",
+    "hint": "Nhà nước vừa quản lí bằng thể chế, chính sách vừa có thể trực tiếp đầu tư khi cần.",
+    "explanation": "Vai trò kinh tế chủ yếu của Nhà nước là kiến tạo khung pháp lí, điều tiết vĩ mô bằng thuế, ngân sách, lãi suất, kiểm tra giám sát thị trường và bảo đảm an sinh xã hội."
   },
   {
     "id": "EconLaw10_W3_Q10",
     "week": 3,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Chủ thể trung gian và chủ thể Nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 3 - Câu hỏi 10",
+    "question": "Hành vi nào sau đây thể hiện đúng trách nhiệm của chủ thể trung gian trong nền kinh tế?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cấu kết găm hàng nhằm tạo khan hiếm giả tạo trên thị trường",
+      "Cung cấp thông tin sản phẩm trung thực, giữ chữ tín với cả người sản xuất và người mua",
+      "Thổi phồng công dụng hàng hóa và che giấu phí hoa hồng để trục lợi",
+      "Trộn hàng giả cùng hàng thật để tăng lợi nhuận bán lẻ"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 3",
-    "category": "knowledge"
+    "correctAnswer": "Cung cấp thông tin sản phẩm trung thực, giữ chữ tín với cả người sản xuất và người mua",
+    "hint": "Chủ thể trung gian uy tín tạo niềm tin và sự minh bạch cho giao dịch.",
+    "explanation": "Chủ thể trung gian có trách nhiệm truyền tải thông tin chính xác, tôn trọng thỏa thuận và tuân thủ pháp luật để bảo vệ quyền lợi hợp pháp của các bên liên quan."
   },
   {
     "id": "EconLaw10_W4_Q1",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 1",
+    "question": "Trong kinh tế học, thị trường được hiểu đầy đủ nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Một kho chứa hàng hóa lớn của doanh nghiệp nhưng không có giao dịch mua bán",
+      "Danh sách các mặt hàng do người dân tự ghi chép để dùng trong gia đình",
+      "Chỉ một khu nhà có mái che nơi bày bán rau củ, thịt cá vào buổi sáng",
+      "Lĩnh vực trao đổi, mua bán mà ở đó các chủ thể kinh tế tác động qua lại để xác định giá cả và số lượng hàng hóa, dịch vụ"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 4",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Lĩnh vực trao đổi, mua bán mà ở đó các chủ thể kinh tế tác động qua lại để xác định giá cả và số lượng hàng hóa, dịch vụ",
+    "hint": "Thị trường không chỉ là địa điểm vật lí mà là không gian quan hệ mua bán.",
+    "explanation": "Thị trường là tổng hòa các quan hệ kinh tế gắn với trao đổi, mua bán hàng hóa, dịch vụ, nơi người mua và người bán tương tác để xác định giá cả và sản lượng."
   },
   {
     "id": "EconLaw10_W4_Q2",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 2",
+    "question": "Ba chức năng cơ bản của thị trường gồm những chức năng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cấp vốn ngân sách, in tiền giấy và quản lí xuất nhập cảnh",
+      "Thừa nhận, thông tin và điều tiết - kích thích sản xuất, tiêu dùng",
+      "Sản xuất hàng loạt, cho vay lãi suất thấp và bảo hiểm y tế",
+      "Thu thuế, xét xử tranh chấp và giữ gìn an ninh trật tự"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 4",
-    "category": "knowledge"
+    "correctAnswer": "Thừa nhận, thông tin và điều tiết - kích thích sản xuất, tiêu dùng",
+    "hint": "Thị trường cho biết hàng có bán được không, truyền tải tín hiệu gì và hướng nguồn lực ra sao.",
+    "explanation": "Ba chức năng cơ bản của thị trường là: chức năng thừa nhận giá trị và giá trị sử dụng, chức năng thông tin, và chức năng điều tiết, kích thích hoặc hạn chế sản xuất, tiêu dùng."
   },
   {
     "id": "EconLaw10_W4_Q3",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 3",
+    "question": "Khi một chiếc áo được khách hàng đồng ý mua và trả tiền, điều đó thể hiện chức năng nào của thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chức năng điều tiết",
+      "Chức năng thông tin",
+      "Chức năng thừa nhận",
+      "Chức năng quản lí nhà nước"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 4",
-    "category": "knowledge"
+    "correctAnswer": "Chức năng thừa nhận",
+    "hint": "Sản phẩm đã được xã hội chấp nhận về công dụng và giá trị.",
+    "explanation": "Chức năng thừa nhận của thị trường thể hiện qua việc hàng hóa bán được, tức là giá trị sử dụng và công sức lao động bỏ ra được xã hội công nhận."
   },
   {
     "id": "EconLaw10_W4_Q4",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 4",
+    "question": "Việc giá xoài tăng cao và lượng người mua tăng giúp nông dân nhận biết thị trường đang khan hiếm xoài. Đây là biểu hiện chức năng nào của thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chức năng cưỡng chế",
+      "Chức năng thừa nhận",
+      "Chức năng thông tin",
+      "Chức năng bảo hiểm"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 4",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Chức năng thông tin",
+    "hint": "Giá cả và lượng bán là những tín hiệu gửi tới người sản xuất và người mua.",
+    "explanation": "Thị trường cung cấp thông tin về giá cả, chất lượng, số lượng, cơ cấu cung cầu và xu hướng tiêu dùng cho các chủ thể kinh tế ra quyết định."
   },
   {
     "id": "EconLaw10_W4_Q5",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 5",
+    "question": "Thấy máy lọc không khí bán rất chạy vào mùa hanh khô, nhiều doanh nghiệp quyết định mở rộng dây chuyền sản xuất. Điều này phản ánh chức năng nào của thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chức năng thừa nhận độc quyền",
+      "Chức năng phúc lợi xã hội",
+      "Chức năng điều tiết, kích thích sản xuất",
+      "Chức năng thu ngân sách nhà nước"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 4",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Chức năng điều tiết, kích thích sản xuất",
+    "hint": "Tín hiệu thị trường làm dịch chuyển vốn và lao động sang ngành hấp dẫn hơn.",
+    "explanation": "Chức năng điều tiết, kích thích của thị trường thúc đẩy nguồn lực xã hội di chuyển vào những ngành hàng có nhu cầu cao và lợi nhuận hấp dẫn."
   },
   {
     "id": "EconLaw10_W4_Q6",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 6",
+    "question": "Căn cứ vào đối tượng giao dịch, mua bán, thị trường được phân chia thành những loại nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường cạnh tranh hoàn hảo và thị trường độc quyền",
+      "Thị trường hàng hóa tiêu dùng, thị trường tư liệu sản xuất, thị trường dịch vụ, thị trường tài chính, thị trường lao động",
+      "Thị trường bán buôn và thị trường bán lẻ",
+      "Thị trường trong nước, thị trường khu vực và thị trường quốc tế"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 4",
-    "category": "knowledge"
+    "correctAnswer": "Thị trường hàng hóa tiêu dùng, thị trường tư liệu sản xuất, thị trường dịch vụ, thị trường tài chính, thị trường lao động",
+    "hint": "Hãy nhìn vào 'thứ gì' đang được mua bán trên thị trường.",
+    "explanation": "Theo đối tượng giao dịch, có thị trường hàng hóa (tư liệu sản xuất, tư liệu tiêu dùng), thị trường dịch vụ, thị trường lao động, thị trường tài chính, thị trường bất động sản..."
   },
   {
     "id": "EconLaw10_W4_Q7",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 7",
+    "question": "Căn cứ vào phạm vi không gian địa lí, thị trường được phân chia thành loại nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường lao động và thị trường vốn",
+      "Thị trường trong nước và thị trường quốc tế",
+      "Thị trường vật tư và thị trường nông sản",
+      "Thị trường sơ cấp và thị trường thứ cấp"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 4",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thị trường trong nước và thị trường quốc tế",
+    "hint": "Tiêu chí ở đây là giao dịch diễn ra trong biên giới một nước hay vượt ra ngoài biên giới.",
+    "explanation": "Theo phạm vi không gian, thị trường gồm thị trường trong nước (nội địa, địa phương) và thị trường quốc tế (thế giới)."
   },
   {
     "id": "EconLaw10_W4_Q8",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 8",
+    "question": "Căn cứ vào tính chất và cơ chế vận hành, thị trường thường được phân thành các loại nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường cạnh tranh hoàn hảo và thị trường cạnh tranh không hoàn hảo (độc quyền, độc quyền nhóm)",
+      "Thị trường mùa vụ và thị trường cố định",
+      "Thị trường gạo và thị trường xăng dầu",
+      "Thị trường nông thôn và thị trường thành thị"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 4",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thị trường cạnh tranh hoàn hảo và thị trường cạnh tranh không hoàn hảo (độc quyền, độc quyền nhóm)",
+    "hint": "Tiêu chí này xem xét mức độ cạnh tranh giữa các người bán trên thị trường.",
+    "explanation": "Xét theo tính chất, cơ chế vận hành, ta có thị trường cạnh tranh hoàn hảo và thị trường cạnh tranh không hoàn hảo (gồm độc quyền, cạnh tranh độc quyền, độc quyền nhóm)."
   },
   {
     "id": "EconLaw10_W4_Q9",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 9",
+    "question": "Đặc trưng cơ bản của thị trường cạnh tranh hoàn hảo là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Có rất nhiều người mua, người bán và sản phẩm gần như đồng nhất, không ai tự ý quyết định giá",
+      "Người mới bị cấm hoàn toàn việc gia nhập hoặc rút khỏi thị trường",
+      "Nhà nước trực tiếp ấn định giá cố định cho từng hộ gia đình mua sắm",
+      "Chỉ có duy nhất một doanh nghiệp kiểm soát toàn bộ nguồn cung cả nước"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 4",
-    "category": "knowledge"
+    "correctAnswer": "Có rất nhiều người mua, người bán và sản phẩm gần như đồng nhất, không ai tự ý quyết định giá",
+    "hint": "Không một người bán đơn lẻ nào đủ sức điều khiển giá chung.",
+    "explanation": "Trong thị trường cạnh tranh hoàn hảo, có nhiều người mua và người bán nhỏ lẻ, hàng hóa đồng nhất, thông tin minh bạch và việc gia nhập, rút lui thị trường dễ dàng."
   },
   {
     "id": "EconLaw10_W4_Q10",
     "week": 4,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Khái niệm, chức năng và phân loại thị trường",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 4 - Câu hỏi 10",
+    "question": "Doanh nghiệp tồn kho nhiều áo len kiểu cũ không bán được nên buộc phải giảm giá sâu và chuyển sang thiết kế mẫu mới. Hai chức năng thị trường thể hiện rõ nhất ở đây là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chức năng lập pháp và chức năng hành pháp",
+      "Chức năng phát hành tiền và chức năng thu thuế",
+      "Chức năng phúc lợi và chức năng bảo hiểm xã hội",
+      "Chức năng thông tin và chức năng điều tiết sản xuất"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 4",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chức năng thông tin và chức năng điều tiết sản xuất",
+    "hint": "Hàng tồn kho báo hiệu mẫu cũ hết hấp dẫn, buộc doanh nghiệp đổi mẫu.",
+    "explanation": "Lượng tồn kho lớn cung cấp thông tin rằng mẫu cũ không còn phù hợp thị hiếu (chức năng thông tin), qua đó điều tiết doanh nghiệp cắt giảm mẫu cũ và chuyển sang mẫu mới (chức năng điều tiết)."
   },
   {
     "id": "EconLaw10_W5_Q1",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 1",
+    "question": "Nơi diễn ra việc mua bán quyền sử dụng sức lao động giữa người lao động và người sử dụng lao động gọi là thị trường nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường bất động sản",
+      "Thị trường lao động",
+      "Thị trường chứng khoán",
+      "Thị trường nông sản"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thị trường lao động",
+    "hint": "Gắn liền với tuyển dụng việc làm, tiền lương và hợp đồng lao động.",
+    "explanation": "Thị trường lao động (hay thị trường sức lao động) là nơi cung và cầu lao động gặp nhau để xác định việc làm, mức tiền lương và điều kiện làm việc."
   },
   {
     "id": "EconLaw10_W5_Q2",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 2",
+    "question": "Thị trường giao dịch cổ phiếu, trái phiếu và các giấy tờ có giá dài hạn thuộc bộ phận nào của thị trường tài chính?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường lao động phổ thông",
+      "Thị trường hàng hóa tiêu dùng",
+      "Thị trường vật liệu xây dựng",
+      "Thị trường chứng khoán"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Thị trường chứng khoán",
+    "hint": "Gắn với sàn giao dịch HOSE, HNX ở Việt Nam.",
+    "explanation": "Thị trường chứng khoán là nơi phát hành và giao dịch các loại chứng khoán như cổ phiếu, trái phiếu, chứng chỉ quỹ nhằm huy động vốn trung và dài hạn."
   },
   {
     "id": "EconLaw10_W5_Q3",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 3",
+    "question": "Hoạt động đặt vé máy bay, mua gói cước viễn thông, cắt tóc hay khám chữa bệnh thuộc loại thị trường nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường dịch vụ",
+      "Thị trường tư liệu sản xuất",
+      "Thị trường ngoại hối",
+      "Thị trường bất động sản"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thị trường dịch vụ",
+    "hint": "Sản phẩm giao dịch ở đây là vô hình, tiêu dùng đồng thời khi cung ứng.",
+    "explanation": "Thị trường dịch vụ trao đổi các sản phẩm phi vật chất như vận tải, du lịch, viễn thông, giáo dục, y tế, chăm sóc sắc đẹp."
   },
   {
     "id": "EconLaw10_W5_Q4",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 4",
+    "question": "Phát triển các chợ đầu mối nông sản sạch và sàn giao dịch thương mại điện tử mang lại lợi ích nổi bật nào cho nông dân?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đảm bảo mọi loại nông sản dù kém chất lượng vẫn bán được giá cao nhất",
+      "Loại bỏ yêu cầu kiểm định vệ sinh an toàn thực phẩm đối với rau quả",
+      "Làm biến mất hoàn toàn rủi ro về thời tiết và sâu bệnh mùa vụ",
+      "Mở rộng đầu ra, tiếp cận thông tin giá cả minh bạch và giảm bớt trung gian không cần thiết"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 5",
-    "category": "knowledge"
+    "correctAnswer": "Mở rộng đầu ra, tiếp cận thông tin giá cả minh bạch và giảm bớt trung gian không cần thiết",
+    "hint": "Kênh bán hàng rộng mở giúp nông sản kết nối trực tiếp hơn với người mua.",
+    "explanation": "Nhờ chợ đầu mối minh bạch và sàn thương mại điện tử, nông dân tiếp cận thị trường rộng lớn hơn, chủ động theo dõi giá cả và cải thiện thu nhập."
   },
   {
     "id": "EconLaw10_W5_Q5",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 5",
+    "question": "Một bạn sinh viên mới ra trường tham dự ngày hội việc làm để nộp hồ sơ ứng tuyển vị trí lập trình viên. Sự kiện này gắn với loại thị trường nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường bất động sản",
+      "Thị trường lao động",
+      "Thị trường tiền tệ",
+      "Thị trường tư liệu tiêu dùng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thị trường lao động",
+    "hint": "Nơi nhà tuyển dụng gặp trực tiếp người tìm việc.",
+    "explanation": "Ngày hội việc làm là một hình thức hoạt động thực tiễn của thị trường lao động, giúp kết nối nhu cầu tuyển dụng của doanh nghiệp với người tìm việc."
   },
   {
     "id": "EconLaw10_W5_Q6",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 6",
+    "question": "Sự phát triển của thị trường thương mại điện tử đặt ra yêu cầu nào đối với học sinh và người tiêu dùng khi mua sắm trực tuyến?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chia sẻ công khai mã OTP và mật khẩu ngân hàng để nhận ưu đãi nhanh",
+      "Chuyển tiền trước cho mọi tài khoản mạng xã hội không rõ danh tính",
+      "Bỏ qua việc xem chính sách đổi trả và chi phí vận chuyển",
+      "Cẩn trọng kiểm tra uy tín người bán, đánh giá sản phẩm, bảo mật thông tin thanh toán"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Cẩn trọng kiểm tra uy tín người bán, đánh giá sản phẩm, bảo mật thông tin thanh toán",
+    "hint": "Mua online tiện lợi nhưng dễ gặp rủi ro hàng giả hoặc lừa đảo.",
+    "explanation": "Khi giao dịch trên thị trường trực tuyến, người tiêu dùng cần chọn gian hàng uy tín, đọc kĩ mô tả, giữ bí mật mã OTP và kiểm tra hàng hóa khi nhận."
   },
   {
     "id": "EconLaw10_W5_Q7",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 7",
+    "question": "Công ty A mua 50 tấn thép cuộn từ nhà máy luyện kim để làm khung nhà xưởng. Giao dịch này thuộc thị trường nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường chứng khoán",
+      "Thị trường tư liệu sản xuất",
+      "Thị trường dịch vụ giải trí",
+      "Thị trường hàng hóa tiêu dùng"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thị trường tư liệu sản xuất",
+    "hint": "Thép được mua không để ăn mặc mà làm đầu vào cho xây dựng, sản xuất.",
+    "explanation": "Thép dùng xây nhà xưởng là tư liệu sản xuất, do đó giao dịch này diễn ra trên thị trường tư liệu sản xuất."
   },
   {
     "id": "EconLaw10_W5_Q8",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 8",
+    "question": "Trên thị trường bất động sản, hiện tượng 'sốt đất ảo' do đầu cơ thổi giá gây ra hậu quả kinh tế - xã hội chủ yếu nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giúp toàn bộ người lao động thu nhập thấp dễ dàng mua được nhà ở ngay lập tức",
+      "Giúp lãi suất cho vay ngân hàng giảm sâu và không bao giờ phát sinh rủi ro",
+      "Làm tăng nhanh năng suất sản xuất nông nghiệp trên đất bị bỏ hoang",
+      "Gây méo mó phân bổ nguồn lực, khó tiếp cận nhà ở cho người có nhu cầu thật và tiềm ẩn rủi ro nợ xấu"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 5",
-    "category": "knowledge"
+    "correctAnswer": "Gây méo mó phân bổ nguồn lực, khó tiếp cận nhà ở cho người có nhu cầu thật và tiềm ẩn rủi ro nợ xấu",
+    "hint": "Tiền bị hút vào đất bỏ không thay vì vào sản xuất kinh doanh tạo ra giá trị.",
+    "explanation": "Đầu cơ thổi giá bất động sản tạo bong bóng tài sản, làm dòng vốn rời xa sản xuất thực, tăng chi phí nhà ở và đe dọa ổn định hệ thống tài chính khi bong bóng vỡ."
   },
   {
     "id": "EconLaw10_W5_Q9",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 9",
+    "question": "Chợ truyền thống và siêu thị hiện đại khác nhau ở điểm nổi bật nào trong thực tiễn?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Siêu thị không chịu sự kiểm tra của cơ quan quản lí thị trường",
+      "Siêu thị thường niêm yết giá rõ ràng, quy chuẩn bảo quản cao; chợ truyền thống linh hoạt trả giá và gần gũi với thói quen mua sắm nhanh",
+      "Siêu thị chỉ phục vụ người nước ngoài và không nhận tiền Việt Nam",
+      "Chợ truyền thống không bao giờ bán thực phẩm tươi sống cho người dân"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 5",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Siêu thị thường niêm yết giá rõ ràng, quy chuẩn bảo quản cao; chợ truyền thống linh hoạt trả giá và gần gũi với thói quen mua sắm nhanh",
+    "hint": "Hãy so sánh cách niêm yết giá, quy chuẩn hàng hóa và hình thức phục vụ.",
+    "explanation": "Siêu thị nổi bật ở việc niêm yết giá, nguồn gốc chuẩn hóa và tiện nghi thanh toán; trong khi chợ truyền thống linh hoạt quy mô nhỏ, tiện lợi cho giao dịch hằng ngày."
   },
   {
     "id": "EconLaw10_W5_Q10",
     "week": 5,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Thực tiễn các loại thị trường",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 5 - Câu hỏi 10",
+    "question": "Trước xu hướng chuyển đổi số mạnh mẽ, người lao động muốn đứng vững trên thị trường lao động hiện đại cần ưu tiên yếu tố nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ phụ thuộc vào một kĩ năng đơn giản học được từ thời phổ thông",
+      "Liên tục học tập nâng cao kĩ năng nghề nghiệp, kĩ năng số và khả năng thích ứng",
+      "Không cần tìm hiểu nhu cầu tuyển dụng thực tế của doanh nghiệp",
+      "Từ chối sử dụng máy tính và phần mềm để giữ thói quen làm việc cũ"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 5",
-    "category": "knowledge"
+    "correctAnswer": "Liên tục học tập nâng cao kĩ năng nghề nghiệp, kĩ năng số và khả năng thích ứng",
+    "hint": "Công nghệ mới thay đổi nhanh khiến yêu cầu năng lực lao động liên tục cập nhật.",
+    "explanation": "Trong thị trường lao động gắn với kinh tế số, người lao động cần chủ động rèn luyện kĩ năng chuyên môn, ngoại ngữ, kĩ năng số và tư duy học tập suốt đời."
   },
   {
     "id": "EconLaw10_W6_Q1",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 1",
+    "question": "Cơ chế thị trường là hệ thống các quan hệ kinh tế mang tính tự điều chỉnh tuân theo yêu cầu của điều gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quyết định hành chính cứng nhắc hằng ngày cho từng cửa hàng nhỏ",
+      "Ý muốn chủ quan duy nhất của một doanh nghiệp dẫn đầu",
+      "Các quy luật kinh tế khách quan như quy luật giá trị, cung - cầu, cạnh tranh",
+      "Số lượng dân cư của một khu phố cụ thể trong từng tuần"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 6",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Các quy luật kinh tế khách quan như quy luật giá trị, cung - cầu, cạnh tranh",
+    "hint": "Nền kinh tế thị trường vận hành theo những quy luật khách quan nào?",
+    "explanation": "Cơ chế thị trường là hệ thống các quan hệ kinh tế mang đặc tính tự điều chỉnh các cân đối của nền kinh tế theo yêu cầu của các quy luật kinh tế khách quan."
   },
   {
     "id": "EconLaw10_W6_Q2",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 2",
+    "question": "Ưu điểm nổi bật của cơ chế thị trường đối với tiến bộ công nghệ là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Kích thích các chủ thể đổi mới sáng tạo, cải tiến kĩ thuật để giảm chi phí và tăng cạnh tranh",
+      "Giữ nguyên máy móc cũ hàng chục năm mà không cần nâng cấp",
+      "Tự động loại bỏ hoàn toàn tình trạng ô nhiễm môi trường công nghiệp",
+      "Bảo đảm mọi doanh nghiệp dù làm ăn kém đều có lợi nhuận như nhau"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 6",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Kích thích các chủ thể đổi mới sáng tạo, cải tiến kĩ thuật để giảm chi phí và tăng cạnh tranh",
+    "hint": "Cạnh tranh tạo động lực phải làm tốt hơn, nhanh hơn và rẻ hơn.",
+    "explanation": "Dưới sức ép cạnh tranh và động lực lợi nhuận, các chủ thể kinh tế liên tục cải tiến công nghệ, nâng cao năng suất và chất lượng sản phẩm."
   },
   {
     "id": "EconLaw10_W6_Q3",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 3",
+    "question": "Nhờ cơ chế thị trường, nguồn lực xã hội (vốn, lao động, nguyên liệu) có xu hướng được phân bổ như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tập trung toàn bộ vào các doanh nghiệp sản xuất hàng hóa đã lỗi thời",
+      "Tự động dịch chuyển vào những ngành hàng, lĩnh vực có hiệu quả và nhu cầu xã hội cao",
+      "Chỉ dựa vào bốc thăm ngẫu nhiên giữa các tỉnh thành trong cả nước",
+      "Chia đều tuyệt đối cho tất cả các ngành bất kể có ai mua hay không"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 6",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tự động dịch chuyển vào những ngành hàng, lĩnh vực có hiệu quả và nhu cầu xã hội cao",
+    "hint": "Vốn thường chảy về nơi sinh lời tốt và đáp ứng đúng nhu cầu.",
+    "explanation": "Tín hiệu giá cả và lợi nhuận trong cơ chế thị trường giúp phân bổ linh hoạt các nguồn lực khan hiếm tới những nơi sử dụng hiệu quả nhất."
   },
   {
     "id": "EconLaw10_W6_Q4",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 4",
+    "question": "Đâu là một trong những nhược điểm (khuyết tật) cơ bản của cơ chế thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Làm người tiêu dùng mất toàn bộ quyền lựa chọn hàng hóa",
+      "Khiến hàng hóa trên thị trường luôn nghèo nàn, thiếu đa dạng mẫu mã",
+      "Không bao giờ khuyến khích người dân làm giàu và sáng tạo",
+      "Gây ô nhiễm môi trường, cạn kiệt tài nguyên và phân hóa giàu nghèo sâu sắc"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 6",
-    "category": "knowledge"
+    "correctAnswer": "Gây ô nhiễm môi trường, cạn kiệt tài nguyên và phân hóa giàu nghèo sâu sắc",
+    "hint": "Chạy theo lợi nhuận thuần túy dễ bỏ qua chi phí xã hội và công bằng.",
+    "explanation": "Cơ chế thị trường dễ dẫn đến chạy theo lợi nhuận bất chấp đạo đức, hủy hoại môi trường, độc quyền, khủng hoảng chu kì và gia tăng bất bình đẳng thu nhập."
   },
   {
     "id": "EconLaw10_W6_Q5",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 5",
+    "question": "Hiện tượng một số doanh nghiệp xả thải trộm ra sông để giảm chi phí xử lí phản ánh nhược điểm nào của cơ chế thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tự điều tiết quá mức khiến sản phẩm trở nên quá đắt so với nhu cầu",
+      "Sự phân công lao động quốc tế quá sâu trong lĩnh vực nông nghiệp",
+      "Thiếu tính linh hoạt trong việc thay đổi mẫu mã hàng hóa hằng quý",
+      "Chạy theo lợi nhuận tối đa mà gây ô nhiễm môi trường và tổn hại lợi ích cộng đồng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 6",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chạy theo lợi nhuận tối đa mà gây ô nhiễm môi trường và tổn hại lợi ích cộng đồng",
+    "hint": "Doanh nghiệp tư lợi đẩy chi phí môi trường sang cho xã hội gánh chịu.",
+    "explanation": "Khi chỉ đặt lợi nhuận trước mắt lên hàng đầu, một số chủ thể có thể gây ra ngoại tác tiêu cực như ô nhiễm môi trường, làm mất đi tính bền vững của xã hội."
   },
   {
     "id": "EconLaw10_W6_Q6",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 6",
+    "question": "Trong nền kinh tế thị trường, tại sao vẫn có những hàng hóa công cộng như quốc phòng, đèn chiếu sáng công cộng mà tư nhân ít muốn đầu tư?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì người dân không có nhu cầu sử dụng ánh sáng hay an ninh quốc phòng",
+      "Vì khó thu phí trực tiếp từng người sử dụng và không tạo lợi nhuận hấp dẫn cho tư nhân",
+      "Vì chi phí xây dựng đèn đường luôn cao hơn lợi ích của cả nền kinh tế",
+      "Vì pháp luật nghiêm cấm tuyệt đối việc thắp sáng đường phố vào ban đêm"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 6",
-    "category": "knowledge"
+    "correctAnswer": "Vì khó thu phí trực tiếp từng người sử dụng và không tạo lợi nhuận hấp dẫn cho tư nhân",
+    "hint": "Ai cũng hưởng lợi mà khó loại trừ người không trả tiền.",
+    "explanation": "Hàng hóa công cộng thường có tính không loại trừ và lợi nhuận trực tiếp thấp nên khu vực tư nhân không mặn mà đầu tư, đòi hỏi Nhà nước phải cung ứng."
   },
   {
     "id": "EconLaw10_W6_Q7",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 7",
+    "question": "Vì sao ở Việt Nam, nền kinh tế thị trường cần có sự quản lí của Nhà nước định hướng xã hội chủ nghĩa?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để giữ nguyên giá bán mọi mặt hàng cố định suốt nhiều thập kỉ",
+      "Để hạn chế tối đa việc giao lưu thương mại với các nước trên thế giới",
+      "Để phát huy ưu điểm năng động của thị trường và khắc phục các khuyết tật như bất bình đẳng, ô nhiễm, độc quyền",
+      "Để thay thế hoàn toàn quyền tự do kinh doanh của người dân và doanh nghiệp"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 6",
-    "category": "knowledge"
+    "correctAnswer": "Để phát huy ưu điểm năng động của thị trường và khắc phục các khuyết tật như bất bình đẳng, ô nhiễm, độc quyền",
+    "hint": "Thị trường năng động nhưng không hoàn hảo nên cần sự điều tiết hợp lí.",
+    "explanation": "Sự quản lí của Nhà nước giúp điều tiết vĩ mô, giữ ổn định kinh tế, bảo vệ môi trường, hạn chế phân hóa giàu nghèo và bảo đảm an sinh xã hội."
   },
   {
     "id": "EconLaw10_W6_Q8",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 8",
+    "question": "Tình huống một số doanh nghiệp bắt tay nhau giữ giá bán cao hơn nhiều so với giá trị thực để chèn ép đối thủ nhỏ cho thấy khuyết tật nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cạnh tranh không lành mạnh và xu hướng độc quyền hóa",
+      "Sự dư thừa quá mức hàng hóa công cộng ở địa phương",
+      "Tự do hóa hoàn toàn thông tin thị trường cho người tiêu dùng",
+      "Chính sách bảo hộ người thu nhập thấp của Nhà nước"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 6",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Cạnh tranh không lành mạnh và xu hướng độc quyền hóa",
+    "hint": "Thỏa thuận giữ giá làm hại người mua và bóp nghẹt cạnh tranh.",
+    "explanation": "Sự cấu kết, lũng đoạn giá là biểu hiện của độc quyền nhóm và cạnh tranh không lành mạnh, làm méo mó tín hiệu giá và gây thiệt hại cho người tiêu dùng."
   },
   {
     "id": "EconLaw10_W6_Q9",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 9",
+    "question": "Khi người tiêu dùng được tiếp cận rất nhiều mẫu điện thoại từ giá rẻ đến cao cấp với tính năng cải tiến mỗi năm, đây là kết quả của ưu điểm nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thúc đẩy sản xuất đa dạng, nâng cao chất lượng và đáp ứng phong phú nhu cầu xã hội",
+      "Gia tăng khoảng cách giàu nghèo và khủng hoảng kinh tế chu kì",
+      "Thu hẹp khả năng tiếp cận khoa học công nghệ của người dân",
+      "Tạo ra sự trì trệ trong nghiên cứu và phát triển sản phẩm"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 6",
-    "category": "knowledge"
+    "correctAnswer": "Thúc đẩy sản xuất đa dạng, nâng cao chất lượng và đáp ứng phong phú nhu cầu xã hội",
+    "hint": "Cạnh tranh mạnh giúp người mua có nhiều lựa chọn tốt hơn.",
+    "explanation": "Cơ chế thị trường tạo động lực để các hãng liên tục nghiên cứu, đổi mới mẫu mã và phân khúc giá, đáp ứng đa dạng thị hiếu của người tiêu dùng."
   },
   {
     "id": "EconLaw10_W6_Q10",
     "week": 6,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Cơ chế thị trường: Ưu điểm và nhược điểm",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 6 - Câu hỏi 10",
+    "question": "Biện pháp nào của Nhà nước phù hợp nhất để hạn chế tình trạng phân hóa giàu nghèo phát sinh từ cơ chế thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ngừng chi ngân sách cho chương trình giảm nghèo và học bổng vùng sâu",
+      "Tịch thu tài sản hợp pháp của mọi doanh nghiệp có lợi nhuận cao",
+      "Cấm toàn bộ người dân làm giàu và đầu tư mở rộng sản xuất kinh doanh",
+      "Áp dụng thuế thu nhập lũy tiến hợp lí kết hợp chính sách an sinh xã hội, hỗ trợ giáo dục và y tế cho người khó khăn"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 6",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Áp dụng thuế thu nhập lũy tiến hợp lí kết hợp chính sách an sinh xã hội, hỗ trợ giáo dục và y tế cho người khó khăn",
+    "hint": "Vừa khuyến khích làm giàu hợp pháp vừa hỗ trợ người yếu thế.",
+    "explanation": "Nhà nước điều tiết phân phối lại thu nhập thông qua thuế lũy tiến và hệ thống an sinh xã hội, giúp thu hẹp khoảng cách giàu nghèo mà vẫn giữ động lực phát triển."
   },
   {
     "id": "EconLaw10_W7_Q1",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 1",
+    "question": "Giá cả thị trường là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Mức giá ghi trong sách giáo khoa và giữ nguyên vĩnh viễn ở mọi nơi",
+      "Giá bán thực tế của hàng hóa, dịch vụ hình thành do sự thỏa thuận giữa người mua và người bán tại thời điểm, địa điểm nhất định",
+      "Chi phí riêng để quảng cáo sản phẩm trên các kênh truyền hình",
+      "Số tiền thuế cố định mà doanh nghiệp phải nộp hàng năm cho địa phương"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Giá bán thực tế của hàng hóa, dịch vụ hình thành do sự thỏa thuận giữa người mua và người bán tại thời điểm, địa điểm nhất định",
+    "hint": "Giá cả trên thị trường luôn vận động dựa trên giao dịch thực tế.",
+    "explanation": "Giá cả thị trường là giá bán thực tế được xác lập thông qua sự thỏa thuận giữa người mua và người bán trên thị trường, phản ánh giá trị hàng hóa và quan hệ cung - cầu."
   },
   {
     "id": "EconLaw10_W7_Q2",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 2",
+    "question": "Ba chức năng cơ bản của giá cả thị trường là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cung cấp thông tin, phân bổ nguồn lực và là công cụ để Nhà nước kích thích, điều tiết nền kinh tế",
+      "In tiền giấy mới, cấp phép xây dựng và tổ chức bầu cử",
+      "Ban hành pháp luật, thu hồi nợ xấu và bảo vệ chủ quyền biên giới",
+      "Thay thế hoàn toàn tiền lương, lợi nhuận và thuế thu nhập cá nhân"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Cung cấp thông tin, phân bổ nguồn lực và là công cụ để Nhà nước kích thích, điều tiết nền kinh tế",
+    "hint": "Giá cả gửi tín hiệu, dẫn dòng vốn và được Nhà nước dùng để điều tiết.",
+    "explanation": "Giá cả thị trường có ba chức năng: cung cấp thông tin cho các chủ thể kinh tế; phân bổ nguồn lực sản xuất; là công cụ để Nhà nước kích thích, điều tiết nền kinh tế."
   },
   {
     "id": "EconLaw10_W7_Q3",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 3",
+    "question": "Vào dịp Tết Nguyên đán, giá hoa đào và hoa mai thường cao hơn ngày thường vì lí do chủ yếu nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nhu cầu tiêu dùng tăng mạnh trong thời gian ngắn trong khi nguồn cung có giới hạn",
+      "Chính quyền địa phương cấm người dân mua bán hoa vào mùa xuân",
+      "Hoa đào ngày Tết không cần tốn công chăm sóc và vận chuyển",
+      "Người trồng hoa bị buộc phải bán rẻ hơn chi phí giống và phân bón"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Nhu cầu tiêu dùng tăng mạnh trong thời gian ngắn trong khi nguồn cung có giới hạn",
+    "hint": "Xét tác động của quan hệ cung - cầu vào thời điểm đặc biệt.",
+    "explanation": "Cầu tăng đột biến dịp Tết trong khi cung hoa chất lượng cao bị giới hạn theo mùa vụ đã đẩy giá cả thị trường của hoa đào, hoa mai tăng lên."
   },
   {
     "id": "EconLaw10_W7_Q4",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 4",
+    "question": "Khi giá cà phê thế giới tăng mạnh và duy trì ổn định trong nhiều tháng, nhiều nông dân có xu hướng mở rộng diện tích chăm sóc cà phê. Hiện tượng này thể hiện chức năng nào của giá cả?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chức năng phân bổ nguồn lực",
+      "Chức năng thanh toán nợ công",
+      "Chức năng bảo đảm an ninh",
+      "Chức năng kiểm sát tư pháp"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Chức năng phân bổ nguồn lực",
+    "hint": "Giá cao hút thêm vốn, đất đai và lao động đổ vào trồng cà phê.",
+    "explanation": "Tín hiệu giá cà phê tăng hấp dẫn lợi nhuận, khiến nguồn lực (vốn, lao động, đất canh tác) được phân bổ thêm vào ngành sản xuất cà phê."
   },
   {
     "id": "EconLaw10_W7_Q5",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 5",
+    "question": "Mối quan hệ cơ bản giữa giá cả thị trường và giá trị hàng hóa là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giá cả thị trường hoàn toàn tách rời, không liên quan gì đến chi phí sản xuất",
+      "Giá cả thị trường xoay quanh giá trị hàng hóa và chịu tác động của cung - cầu, cạnh tranh, giá trị tiền tệ",
+      "Giá trị hàng hóa chỉ do cảm xúc nhất thời của người bán quyết định",
+      "Giá cả thị trường luôn luôn bằng đúng gấp đôi giá trị hàng hóa ở mọi thời điểm"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Giá cả thị trường xoay quanh giá trị hàng hóa và chịu tác động của cung - cầu, cạnh tranh, giá trị tiền tệ",
+    "hint": "Giá trị là cơ sở bên trong, còn giá cả biến động quanh giá trị ấy.",
+    "explanation": "Giá trị là cơ sở nội tại của giá cả. Trên thị trường, giá cả lên xuống xoay quanh trục giá trị dưới ảnh hưởng của cung - cầu, cạnh tranh và sức mua của đồng tiền."
   },
   {
     "id": "EconLaw10_W7_Q6",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 6",
+    "question": "Khi cung của một loại trái cây lớn hơn cầu (được mùa, dư thừa hàng), giá cả thị trường thường diễn biến như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Luôn tăng vọt gấp nhiều lần ngày thường",
+      "Giữ nguyên tuyệt đối bất chấp lượng tồn kho",
+      "Tự động được Nhà nước mua hết bằng ngoại tệ",
+      "Có xu hướng giảm xuống thấp hơn giá trị"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Có xu hướng giảm xuống thấp hơn giá trị",
+    "hint": "Hàng nhiều mà người mua ít thì người bán phải cạnh tranh bằng giá.",
+    "explanation": "Khi cung vượt cầu, người bán cạnh tranh để tiêu thụ hàng tồn nên giá cả thị trường có xu hướng giảm xuống dưới giá trị."
   },
   {
     "id": "EconLaw10_W7_Q7",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 7",
+    "question": "Vì sao người mua khi thấy giá một mặt hàng tăng cao thường có xu hướng tìm sản phẩm thay thế có giá rẻ hơn?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì giá cả tăng làm giảm hoàn toàn hiệu quả của hệ thống ngân hàng",
+      "Vì giá cả phát tín hiệu thông tin giúp người tiêu dùng cân nhắc chi phí và điều chỉnh lượng mua hợp lí",
+      "Vì sản phẩm thay thế luôn luôn không cần tốn nguyên liệu sản xuất",
+      "Vì người mua bị bắt buộc phải từ bỏ toàn bộ nhu cầu sinh hoạt cơ bản"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Vì giá cả phát tín hiệu thông tin giúp người tiêu dùng cân nhắc chi phí và điều chỉnh lượng mua hợp lí",
+    "hint": "Người tiêu dùng tối ưu hóa lợi ích trong giới hạn ngân sách của mình.",
+    "explanation": "Thông qua thông tin giá cả, người tiêu dùng điều chỉnh hành vi tiêu dùng: tiết giảm mặt hàng đắt đỏ hoặc chuyển sang sản phẩm thay thế phù hợp túi tiền."
   },
   {
     "id": "EconLaw10_W7_Q8",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 8",
+    "question": "Nhà nước sử dụng giá cả làm công cụ điều tiết vĩ mô qua ví dụ nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cấm mọi cửa hàng quần áo thực hiện chương trình giảm giá cuối mùa",
+      "Quy định bắt buộc mọi quán trà sữa phải bán cùng một giá trên toàn quốc",
+      "Điều hành giá xăng dầu qua Quỹ bình ổn giá và quy định khung giá điện, nước sạch sinh hoạt",
+      "Cho phép doanh nghiệp tự do niêm yết giá giả để đánh lừa người mua"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Điều hành giá xăng dầu qua Quỹ bình ổn giá và quy định khung giá điện, nước sạch sinh hoạt",
+    "hint": "Nhà nước can thiệp giá với một số mặt hàng chiến lược, thiết yếu.",
+    "explanation": "Đối với mặt hàng thiết yếu như điện, nước, xăng dầu, dịch vụ y tế công, Nhà nước áp dụng khung giá hoặc quỹ bình ổn để bảo vệ đời sống người dân và ổn định kinh tế."
   },
   {
     "id": "EconLaw10_W7_Q9",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 9",
+    "question": "Ngoài yếu tố cung - cầu, nhân tố nào sau đây cũng làm giá cả thị trường của một mặt hàng thay đổi?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Màu sắc đồng phục của nhân viên bảo vệ siêu thị",
+      "Vị trí ngồi của học sinh trong lớp học kinh tế",
+      "Sức mua của đồng tiền, mức độ cạnh tranh và chi phí sản xuất",
+      "Tên gọi tiếng nước ngoài của người thiết kế bao bì"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Sức mua của đồng tiền, mức độ cạnh tranh và chi phí sản xuất",
+    "hint": "Nghĩ về lạm phát, đối thủ cạnh tranh và giá nguyên liệu đầu vào.",
+    "explanation": "Giá cả thị trường chịu ảnh hưởng đồng thời của giá trị hàng hóa (chi phí lao động, nguyên liệu), quan hệ cung - cầu, mức độ cạnh tranh và giá trị của đồng tiền (lạm phát)."
   },
   {
     "id": "EconLaw10_W7_Q10",
     "week": 7,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Giá cả thị trường và chức năng của giá cả",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 7 - Câu hỏi 10",
+    "question": "Tại sao doanh nghiệp thường gặp rủi ro thua lỗ nếu chỉ mở rộng sản xuất ồ ạt theo mức giá cao nhất thời của nông sản?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì khi nhiều người cùng tăng cung đồng loạt vào vụ sau, cung vượt cầu khiến giá rớt mạnh",
+      "Vì mở rộng sản xuất luôn làm giảm chi phí vận chuyển xuống bằng không",
+      "Vì nông sản càng nhiều thì người tiêu dùng càng bắt buộc phải trả giá gấp đôi",
+      "Vì giá cả thị trường một khi đã tăng thì không bao giờ có thể giảm xuống"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 7",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Vì khi nhiều người cùng tăng cung đồng loạt vào vụ sau, cung vượt cầu khiến giá rớt mạnh",
+    "hint": "Cần nghĩ đến độ trễ sản xuất và hiệu ứng đám đông trên thị trường.",
+    "explanation": "Nếu ồ ạt mở rộng theo tín hiệu giá cao ngắn hạn, tới kỳ thu hoạch sản lượng tăng mạnh vượt nhu cầu khiến giá giảm sâu, dẫn tới tình trạng 'được mùa mất giá'."
   },
   {
     "id": "EconLaw10_W8_Q1",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 1",
+    "question": "Khi đối mặt với thực tế 'được mùa mất giá' đối với nông sản tươi, giải pháp bền vững nhất của người sản xuất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đổ bỏ toàn bộ nông sản ra đường nhằm tạo sức ép xã hội",
+      "Chờ đợi thời tiết xấu làm mất mùa để giá tự tăng lên",
+      "Đẩy mạnh chế biến sâu, bảo quản sau thu hoạch và liên kết tiêu thụ theo hợp đồng",
+      "Tiếp tục tăng gấp đôi diện tích trồng trọt giống hệt năm trước mà không khảo sát nhu cầu"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Đẩy mạnh chế biến sâu, bảo quản sau thu hoạch và liên kết tiêu thụ theo hợp đồng",
+    "hint": "Làm sao để kéo dài thời gian bảo quản, tăng giá trị và ổn định đầu ra?",
+    "explanation": "Liên kết chuỗi giá trị, bao tiêu theo hợp đồng, bảo quản lạnh và chế biến sâu giúp giảm áp lực bán tháo lúc chính vụ và nâng cao giá trị nông sản."
   },
   {
     "id": "EconLaw10_W8_Q2",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 2",
+    "question": "Trong kinh doanh, việc tuân thủ nghĩa vụ niêm yết giá rõ ràng và bán đúng giá niêm yết mang lại lợi ích gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Làm mất quyền tự do thỏa thuận trong giao dịch của người bán",
+      "Khiến khách hàng luôn nghi ngờ chất lượng hàng hóa bên trong",
+      "Tạo sự minh bạch, củng cố niềm tin của khách hàng và tránh bị xử phạt theo pháp luật",
+      "Cho phép doanh nghiệp tùy ý thu thêm phụ phí bí mật khi thanh toán"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tạo sự minh bạch, củng cố niềm tin của khách hàng và tránh bị xử phạt theo pháp luật",
+    "hint": "Minh bạch giá vừa là quy định pháp luật vừa là uy tín thương hiệu.",
+    "explanation": "Niêm yết giá và bán đúng giá giúp bảo vệ quyền lợi người tiêu dùng, hạn chế 'chặt chém' và xây dựng uy tín lâu dài cho cơ sở kinh doanh."
   },
   {
     "id": "EconLaw10_W8_Q3",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 3",
+    "question": "Một hộ kinh doanh nước ép nhận thấy học sinh rất thích vị cam sả vào mùa hè. Cách vận dụng cơ chế thị trường hợp lí nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ngừng bán cam sả để ép khách mua loại nước không ai thích",
+      "Tăng nguồn cung nguyên liệu cam sả tươi sạch, đa dạng dung tích và giữ giá hợp lí",
+      "Bán kèm sản phẩm không rõ hạn sử dụng nhằm dọn kho nhanh",
+      "Giảm mạnh chất lượng cam tươi nhưng tăng giá bán lên gấp ba lần"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tăng nguồn cung nguyên liệu cam sả tươi sạch, đa dạng dung tích và giữ giá hợp lí",
+    "hint": "Nắm bắt tín hiệu nhu cầu để điều chỉnh sản phẩm và giá phù hợp.",
+    "explanation": "Vận dụng đúng tín hiệu thị trường là đáp ứng kịp thời nhu cầu khách hàng bằng sản phẩm chất lượng, đa dạng lựa chọn và mức giá cạnh tranh."
   },
   {
     "id": "EconLaw10_W8_Q4",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 4",
+    "question": "Học sinh lớp 10 nên vận dụng hiểu biết về giá cả thị trường vào chi tiêu hằng ngày như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tin tưởng tuyệt đối vào mọi quảng cáo giảm giá sốc mà không kiểm chứng",
+      "So sánh giá cả đi kèm chất lượng trước khi mua và tránh chạy theo trào lưu gây lãng phí",
+      "Luôn mua món đồ đắt nhất để chứng tỏ đẳng cấp với bạn bè",
+      "Chi tiêu hết toàn bộ tiền tiêu vặt ngay đầu tháng cho những món không cần thiết"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "So sánh giá cả đi kèm chất lượng trước khi mua và tránh chạy theo trào lưu gây lãng phí",
+    "hint": "Người tiêu dùng thông thái cân đối giữa giá trị nhận được và chi phí bỏ ra.",
+    "explanation": "Biết so sánh giá, đánh giá chất lượng thực tế và ưu tiên nhu cầu thiết yếu giúp học sinh chi tiêu tiết kiệm, hiệu quả."
   },
   {
     "id": "EconLaw10_W8_Q5",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 5",
+    "question": "Khi một doanh nghiệp cải tiến quy trình làm giảm chi phí sản xuất mỗi sản phẩm từ 50.000 đồng xuống còn 40.000 đồng trong khi giá thị trường vẫn là 60.000 đồng, doanh nghiệp sẽ được lợi gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bị xử phạt hành chính do vi phạm quy luật cung - cầu",
+      "Tăng lợi nhuận trên mỗi sản phẩm và có khả năng cạnh tranh linh hoạt về giá",
+      "Bắt buộc phải ngừng sản xuất vì chi phí thấp hơn giá thị trường",
+      "Không còn quyền bán hàng cho người tiêu dùng trong nước"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tăng lợi nhuận trên mỗi sản phẩm và có khả năng cạnh tranh linh hoạt về giá",
+    "hint": "Chi phí cá biệt thấp hơn giá thị trường sẽ tạo lợi thế lớn.",
+    "explanation": "Khi chi phí sản xuất cá biệt giảm xuống thấp hơn giá thị trường, biên lợi nhuận tăng thêm và doanh nghiệp có dư địa giảm giá để thu hút thêm khách hàng."
   },
   {
     "id": "EconLaw10_W8_Q6",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 6",
+    "question": "Hành vi 'nâng giá lên gấp đôi rồi gắn mác giảm giá 50%' trong các dịp khuyến mãi có vi phạm nguyên tắc tôn trọng cơ chế thị trường không?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Không, vì điều đó giúp minh bạch hóa hoàn toàn giá trị hàng hóa",
+      "Có, vì đây là hành vi lừa dối người tiêu dùng và cạnh tranh không lành mạnh",
+      "Có, nhưng chỉ vi phạm nếu doanh nghiệp bán mặt hàng sách giáo khoa",
+      "Không, vì người bán có quyền ghi bất kì mức giá gốc giả nào trên nhãn"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 8",
-    "category": "knowledge"
+    "correctAnswer": "Có, vì đây là hành vi lừa dối người tiêu dùng và cạnh tranh không lành mạnh",
+    "hint": "Thông tin giá giả làm sai lệch sự lựa chọn của người tiêu dùng.",
+    "explanation": "Tạo giá ảo để khuyến mãi giả là hành vi gian lận thương mại, gây nhiễu loạn thông tin giá cả và xâm hại quyền lợi hợp pháp của người tiêu dùng."
   },
   {
     "id": "EconLaw10_W8_Q7",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 7",
+    "question": "Một tỉnh ven biển phát hiện giá thuê khách sạn tăng phi mã trong mùa du lịch và một số cơ sở tự ý nâng giá gấp 3 lần giá niêm yết. Biện pháp xử lí đúng đắn của chính quyền là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đóng cửa hoàn toàn bãi biển để không còn khách du lịch tới tham quan",
+      "Thả nổi mọi hành vi chèo kéo, ép giá vì cho rằng đó là quy luật tự nhiên",
+      "Khuyến khích các khách sạn khác cùng nâng giá cao hơn để tăng thu thuế",
+      "Tăng cường kiểm tra, xử phạt cơ sở vi phạm niêm yết giá và công bố đường dây nóng tiếp nhận phản ánh"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tăng cường kiểm tra, xử phạt cơ sở vi phạm niêm yết giá và công bố đường dây nóng tiếp nhận phản ánh",
+    "hint": "Bảo vệ hình ảnh du lịch và quyền lợi du khách đòi hỏi quản lí giá minh bạch.",
+    "explanation": "Cơ quan nhà nước phải kiểm tra việc kê khai, niêm yết giá và xử lí nghiêm hành vi ép giá để duy trì môi trường kinh doanh du lịch lành mạnh, bền vững."
   },
   {
     "id": "EconLaw10_W8_Q8",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 8",
+    "question": "Khi giá nguyên liệu đầu vào (như xăng dầu, hạt nhựa) tăng liên tục, một doanh nghiệp sản xuất hàng gia dụng nên chọn cách ứng phó tích cực nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tối ưu hóa quản lí, tiết kiệm năng lượng, tìm nhà cung cấp thay thế và cải tiến mẫu mã",
+      "Giảm bớt trọng lượng thực so với nhãn mác ghi trên bao bì",
+      "Cắt giảm toàn bộ quy trình kiểm tra an toàn sản phẩm để hạ chi phí",
+      "Ngừng trả bảo hiểm xã hội bắt buộc cho công nhân nhà máy"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Tối ưu hóa quản lí, tiết kiệm năng lượng, tìm nhà cung cấp thay thế và cải tiến mẫu mã",
+    "hint": "Tăng hiệu suất quản trị thay vì cắt giảm chất lượng hoặc vi phạm pháp luật.",
+    "explanation": "Ứng phó lành mạnh trước biến động chi phí là nâng cao hiệu quả sử dụng nguyên liệu, đa dạng nguồn cung và đàm phán minh bạch với khách hàng."
   },
   {
     "id": "EconLaw10_W8_Q9",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 9",
+    "question": "Mục tiêu quan trọng nhất của việc học cách tôn trọng quy luật thị trường đối với công dân trẻ là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chủ động thích ứng, đưa ra quyết định tiêu dùng và khởi nghiệp hợp pháp, hiệu quả",
+      "Học cách lợi dụng khe hở để đầu cơ, găm hàng tích trữ kiếm lời bất chính",
+      "Từ chối tham gia mọi giao dịch mua bán trên thị trường hiện đại",
+      "Tin rằng chỉ cần dựa vào may mắn mà không cần hiểu biết kinh tế"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 8",
-    "category": "knowledge"
+    "correctAnswer": "Chủ động thích ứng, đưa ra quyết định tiêu dùng và khởi nghiệp hợp pháp, hiệu quả",
+    "hint": "Hiểu quy luật giúp hành động đúng đắn và có trách nhiệm hơn.",
+    "explanation": "Tôn trọng cơ chế thị trường kết hợp ý thức pháp luật giúp công dân tiêu dùng thông minh, lựa chọn nghề nghiệp phù hợp và kinh doanh bền vững."
   },
   {
     "id": "EconLaw10_W8_Q10",
     "week": 8,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Vận dụng cơ chế thị trường và quy luật giá cả",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 8 - Câu hỏi 10",
+    "question": "Vì sao nhiều thương hiệu Việt sẵn sàng đầu tư chi phí để đạt chứng nhận OCOP hoặc VietGAP khi bán nông sản ra thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để khẳng định chất lượng, tạo niềm tin với người tiêu dùng và nâng cao giá bán chính đáng",
+      "Để được miễn hoàn toàn trách nhiệm khi sản phẩm gây ngộ độc",
+      "Để loại bỏ nhu cầu vận chuyển và bảo quản hàng tươi sống",
+      "Để ép buộc siêu thị phải mua toàn bộ hàng hóa với giá cao bất hợp lí"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 8",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Để khẳng định chất lượng, tạo niềm tin với người tiêu dùng và nâng cao giá bán chính đáng",
+    "hint": "Uy tín chất lượng giúp sản phẩm thoát khỏi cuộc đua giảm giá rẻ.",
+    "explanation": "Chứng nhận chất lượng minh bạch tạo lợi thế cạnh tranh bằng giá trị và an toàn, giúp doanh nghiệp nâng tầm thương hiệu và được thị trường trả giá xứng đáng."
   },
   {
     "id": "EconLaw10_W9_Q1",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 1",
+    "question": "Trong chu trình kinh tế, thứ tự logic giữa các khâu từ tạo ra sản phẩm đến khi đáp ứng nhu cầu là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tiêu dùng -> Phân phối -> Sản xuất",
+      "Phân phối -> Tiêu dùng -> Sản xuất",
+      "Trao đổi -> Tiêu dùng -> Phân phối",
+      "Sản xuất -> Phân phối - trao đổi -> Tiêu dùng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Sản xuất -> Phân phối - trao đổi -> Tiêu dùng",
+    "hint": "Bắt đầu từ tạo ra hàng hóa và kết thúc ở khâu sử dụng.",
+    "explanation": "Sản xuất tạo ra sản phẩm, sau đó phân phối - trao đổi đưa sản phẩm tới người mua, cuối cùng tiêu dùng sử dụng sản phẩm để thỏa mãn nhu cầu."
   },
   {
     "id": "EconLaw10_W9_Q2",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 2",
+    "question": "Các chủ thể chính tham gia vào nền kinh tế bao gồm những nhóm nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ gồm người sản xuất và người tiêu dùng, không cần trung gian hay Nhà nước",
+      "Chỉ gồm người mua hàng trực tuyến và đơn vị vận chuyển bưu chính",
+      "Chủ thể sản xuất, chủ thể tiêu dùng, chủ thể trung gian và chủ thể Nhà nước",
+      "Chỉ gồm doanh nghiệp nhà nước và các ngân hàng trung ương"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Chủ thể sản xuất, chủ thể tiêu dùng, chủ thể trung gian và chủ thể Nhà nước",
+    "hint": "Đầy đủ bốn nhóm chủ thể trong chương trình GDKT & PL 10.",
+    "explanation": "Nền kinh tế vận hành nhờ sự tương tác của bốn chủ thể chính: sản xuất, tiêu dùng, trung gian và Nhà nước."
   },
   {
     "id": "EconLaw10_W9_Q3",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 3",
+    "question": "Một bạn học sinh nhận thấy giá rau xanh tăng mạnh sau cơn bão lớn. Nguyên nhân trực tiếp phù hợp nhất với kiến thức thị trường là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Người tiêu dùng không còn nhu cầu ăn rau xanh trong mùa mưa bão",
+      "Chủ thể trung gian ngừng sử dụng hoàn toàn chức năng thông tin",
+      "Giá trị tiền Việt Nam tự động tăng vọt sau mỗi cơn bão",
+      "Nguồn cung rau giảm mạnh trong khi nhu cầu tiêu dùng hằng ngày vẫn ổn định"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Nguồn cung rau giảm mạnh trong khi nhu cầu tiêu dùng hằng ngày vẫn ổn định",
+    "hint": "Thiên tai phá hủy hoa màu ảnh hưởng trước hết đến vế nào của cung - cầu?",
+    "explanation": "Mưa bão làm hư hại diện tích rau, khiến cung giảm mạnh trong khi cầu ít thay đổi, tạo áp lực đẩy giá rau tăng lên."
   },
   {
     "id": "EconLaw10_W9_Q4",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 4",
+    "question": "Hành động nào sau đây thể hiện đúng chức năng điều tiết của Nhà nước trong nền kinh tế thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ban hành Luật Bảo vệ môi trường và phạt nặng doanh nghiệp xả thải trái phép",
+      "Không quan tâm tới tình trạng độc quyền nâng giá các mặt hàng thiết yếu",
+      "Quảng cáo độc quyền cho một thương hiệu nước ngọt tư nhân duy nhất",
+      "Cấm người dân tự do mở cửa hàng tạp hóa đúng quy định pháp luật"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Ban hành Luật Bảo vệ môi trường và phạt nặng doanh nghiệp xả thải trái phép",
+    "hint": "Nhà nước sửa chữa các khuyết tật của thị trường bằng pháp luật.",
+    "explanation": "Xử lí ô nhiễm môi trường thông qua luật pháp và chế tài thể hiện rõ vai trò quản lí, khắc phục khuyết tật thị trường của chủ thể Nhà nước."
   },
   {
     "id": "EconLaw10_W9_Q5",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 5",
+    "question": "Nhận định nào sau đây là ĐÚNG khi nói về mối quan hệ giữa cơ chế thị trường và sự phát triển bền vững?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ cần thả nổi hoàn toàn theo cơ chế thị trường thì xã hội tự động công bằng tuyệt đối",
+      "Sự phát triển bền vững chỉ liên quan đến môi trường, không liên quan đến kinh tế",
+      "Cơ chế thị trường luôn ngăn cản sự phát triển của khoa học và công nghệ mới",
+      "Cơ chế thị trường tạo động lực tăng trưởng nhưng cần kết hợp quản lí nhà nước và đạo đức kinh doanh để phát triển bền vững"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Cơ chế thị trường tạo động lực tăng trưởng nhưng cần kết hợp quản lí nhà nước và đạo đức kinh doanh để phát triển bền vững",
+    "hint": "Phát triển bền vững đòi hỏi cân bằng kinh tế, xã hội và môi trường.",
+    "explanation": "Thị trường giúp phân bổ nguồn lực hiệu quả và sáng tạo, còn Nhà nước và đạo đức doanh nghiệp giúp giữ công bằng xã hội và bảo vệ môi trường."
   },
   {
     "id": "EconLaw10_W9_Q6",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 6",
+    "question": "Siêu thị ký hợp đồng tiêu thụ dài hạn với các hợp tác xã rau an toàn và cung cấp mã QR truy xuất nguồn gốc cho khách mua. Siêu thị đang thực hiện tốt vai trò nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vai trò cưỡng chế nộp thuế thu nhập doanh nghiệp",
+      "Vai trò xét xử tranh chấp thương mại của tòa án",
+      "Vai trò cầu nối của chủ thể trung gian giúp thông tin thị trường minh bạch",
+      "Vai trò ban hành chính sách tiền tệ quốc gia"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Vai trò cầu nối của chủ thể trung gian giúp thông tin thị trường minh bạch",
+    "hint": "Siêu thị nối hợp tác xã với người tiêu dùng và làm rõ thông tin chất lượng.",
+    "explanation": "Siêu thị là chủ thể trung gian có trách nhiệm: tạo đầu ra ổn định cho nông dân và cung cấp thông tin trung thực về nguồn gốc sản phẩm cho khách hàng."
   },
   {
     "id": "EconLaw10_W9_Q7",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 7",
+    "question": "Nhờ theo dõi thị trường thấy nhu cầu đồ dùng học tập thân thiện môi trường tăng cao, xưởng văn phòng phẩm đã đầu tư dây chuyền sản xuất bút vỏ giấy tái chế và bán rất chạy. Trường hợp này thể hiện đồng thời những nội dung nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Khuyết tật độc quyền của thị trường và hành vi trốn thuế của doanh nghiệp",
+      "Sự suy giảm hiệu quả của hoạt động trao đổi hàng hóa trong nước",
+      "Chức năng phát hành tín dụng nhà nước và hoạt động tiêu dùng công cộng",
+      "Chức năng thông tin, chức năng điều tiết của thị trường và vai trò năng động của chủ thể sản xuất"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chức năng thông tin, chức năng điều tiết của thị trường và vai trò năng động của chủ thể sản xuất",
+    "hint": "Xưởng nhận tín hiệu nhu cầu, dịch chuyển nguồn lực và đổi mới sản phẩm.",
+    "explanation": "Doanh nghiệp nắm bắt thông tin thị trường (chức năng thông tin), chuyển hướng đầu tư (chức năng điều tiết) và đáp ứng tốt nhu cầu xanh (trách nhiệm chủ thể sản xuất)."
   },
   {
     "id": "EconLaw10_W9_Q8",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 8",
+    "question": "Loại thị trường nào sau đây được phân loại theo tiêu chí 'đối tượng giao dịch, mua bán'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường nông thôn và thị trường miền núi",
+      "Thị trường cạnh tranh hoàn hảo và thị trường độc quyền",
+      "Thị trường trong nước và thị trường quốc tế",
+      "Thị trường tài chính và thị trường lao động"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 9",
-    "category": "knowledge"
+    "correctAnswer": "Thị trường tài chính và thị trường lao động",
+    "hint": "Đối tượng được giao dịch là vốn tài chính và sức lao động.",
+    "explanation": "Thị trường tài chính, thị trường lao động, thị trường hàng hóa, thị trường dịch vụ được phân loại dựa trên đối tượng mua bán."
   },
   {
     "id": "EconLaw10_W9_Q9",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 9",
+    "question": "Khi một doanh nghiệp sản xuất hàng giả khiến hàng thật mất uy tín và người mua bị thiệt hại sức khỏe, điều đó cho thấy điều gì về thị trường?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thị trường tự do không cần bất kì luật lệ hay cơ quan kiểm tra nào",
+      "Người tiêu dùng không nên quan tâm đến nguồn gốc hay nhãn hiệu hàng hóa",
+      "Nếu thiếu quản lí và ý thức pháp luật, thị trường dễ bị lợi dụng bởi hành vi cạnh tranh không lành mạnh",
+      "Hàng giả giúp tăng thêm chức năng thừa nhận của thị trường một cách lành mạnh"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 9",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Nếu thiếu quản lí và ý thức pháp luật, thị trường dễ bị lợi dụng bởi hành vi cạnh tranh không lành mạnh",
+    "hint": "Hành vi trục lợi bất chính là mặt trái cần pháp luật kiểm soát.",
+    "explanation": "Sản xuất hàng giả là biểu hiện tiêu cực do chạy theo lợi nhuận phi pháp, đòi hỏi Nhà nước phải kiểm soát nghiêm và người tiêu dùng cần cảnh giác."
   },
   {
     "id": "EconLaw10_W9_Q10",
     "week": 9,
+    "semester": 1,
+    "stage": 1,
+    "topic": "Ôn tập và kiểm tra giữa học kì 1",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 9 - Câu hỏi 10",
+    "question": "Tổng kết giữa học kì 1: Vì sao nói người tiêu dùng vừa là 'đích đến' của sản xuất, vừa là 'động lực' để cơ chế thị trường vận hành hiệu quả?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì tiêu dùng không bao giờ bị ảnh hưởng bởi giá cả hay thu nhập thực tế",
+      "Vì tiêu dùng xác nhận giá trị sản phẩm qua mua bán, gửi tín hiệu nhu cầu và tạo áp lực buộc doanh nghiệp nâng cao chất lượng",
+      "Vì người tiêu dùng trực tiếp quyết định mọi đạo luật về thuế và ngân sách",
+      "Vì người tiêu dùng luôn sở hữu toàn bộ hệ thống phân phối và vận tải"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 9",
-    "category": "knowledge"
+    "correctAnswer": "Vì tiêu dùng xác nhận giá trị sản phẩm qua mua bán, gửi tín hiệu nhu cầu và tạo áp lực buộc doanh nghiệp nâng cao chất lượng",
+    "hint": "Sản phẩm chỉ thực sự hoàn thành sứ mệnh khi đến tay và phục vụ tốt người tiêu dùng.",
+    "explanation": "Hành vi mua và sử dụng của người tiêu dùng quyết định sản phẩm có được thừa nhận hay không, định hướng cơ cấu sản xuất và thúc đẩy cạnh tranh lành mạnh."
   },
   {
     "id": "EconLaw10_W10_Q1",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 1",
+    "question": "Ngân sách nhà nước (NSNN) được hiểu đúng nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Toàn bộ các khoản thu, chi của Nhà nước được dự toán và thực hiện trong một khoảng thời gian nhất định do cơ quan nhà nước có thẩm quyền quyết định",
+      "Quỹ tiền mặt riêng của các tập đoàn kinh tế tư nhân lớn nhất cả nước",
+      "Khoản quỹ đóng góp tự nguyện chỉ dùng để tổ chức lễ hội tại từng khu phố",
+      "Toàn bộ số tiền gửi tiết kiệm của người dân tại các ngân hàng thương mại"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 10",
-    "category": "knowledge"
+    "correctAnswer": "Toàn bộ các khoản thu, chi của Nhà nước được dự toán và thực hiện trong một khoảng thời gian nhất định do cơ quan nhà nước có thẩm quyền quyết định",
+    "hint": "Đây là quỹ tiền tệ tập trung lớn nhất của Nhà nước, được lập dự toán theo năm.",
+    "explanation": "Theo Luật Ngân sách nhà nước, NSNN là toàn bộ các khoản thu, chi của Nhà nước được dự toán và thực hiện trong một khoảng thời gian nhất định do cơ quan có thẩm quyền quyết định để bảo đảm thực hiện chức năng, nhiệm vụ của Nhà nước."
   },
   {
     "id": "EconLaw10_W10_Q2",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 2",
+    "question": "Ở Việt Nam, cơ quan nhà nước nào có thẩm quyền quyết định dự toán ngân sách nhà nước và phê chuẩn quyết toán ngân sách nhà nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chính phủ",
+      "Quốc hội",
+      "Tòa án nhân dân tối cao",
+      "Ngân hàng thương mại"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 10",
-    "category": "knowledge"
+    "correctAnswer": "Quốc hội",
+    "hint": "Cơ quan quyền lực nhà nước cao nhất của nước ta.",
+    "explanation": "Theo Hiến pháp 2013 và Luật NSNN, Quốc hội là cơ quan có thẩm quyền quyết định dự toán NSNN, phân bổ ngân sách trung ương và phê chuẩn quyết toán NSNN."
   },
   {
     "id": "EconLaw10_W10_Q3",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 3",
+    "question": "Năm ngân sách ở Việt Nam bắt đầu và kết thúc vào ngày nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Từ ngày 05 tháng 09 năm nay đến 31 tháng 05 năm sau",
+      "Từ ngày 01 tháng 10 năm nay đến 30 tháng 09 năm sau",
+      "Từ ngày 01 tháng 07 năm nay đến 30 tháng 06 năm sau",
+      "Từ ngày 01 tháng 01 đến hết ngày 31 tháng 12 năm dương lịch"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Từ ngày 01 tháng 01 đến hết ngày 31 tháng 12 năm dương lịch",
+    "hint": "Trùng với trọn một năm dương lịch.",
+    "explanation": "Theo quy định của Luật Ngân sách nhà nước Việt Nam, năm ngân sách bắt đầu từ ngày 01/01 và kết thúc vào ngày 31/12 năm dương lịch."
   },
   {
     "id": "EconLaw10_W10_Q4",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 4",
+    "question": "Đặc điểm nào sau đây phản ánh đúng tính chất cơ bản của ngân sách nhà nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động theo nguyên tắc hoàn trả đầy đủ cả gốc và lãi cho từng người nộp thuế",
+      "Nhằm mục tiêu thu lợi nhuận tối đa để chia cổ tức cho các cá nhân giàu có",
+      "Gắn liền với quyền lực nhà nước, được thực hiện theo nguyên tắc không hoàn trả trực tiếp và vì lợi ích chung",
+      "Chỉ do các doanh nghiệp có vốn nước ngoài tự do quyết định thu và chi"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Gắn liền với quyền lực nhà nước, được thực hiện theo nguyên tắc không hoàn trả trực tiếp và vì lợi ích chung",
+    "hint": "Người dân nộp thuế vào ngân sách không nhận lại khoản tiền tương ứng trực tiếp.",
+    "explanation": "NSNN mang tính pháp lí cao, gắn với quyền lực nhà nước, thực hiện nguyên tắc không hoàn trả trực tiếp và phục vụ mục tiêu phát triển kinh tế - xã hội chung."
   },
   {
     "id": "EconLaw10_W10_Q5",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 5",
+    "question": "Nguồn thu lớn nhất, chủ yếu nhất của ngân sách nhà nước Việt Nam là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tiền phạt vi phạm giao thông đường bộ",
+      "Tiền quyên góp từ các câu lạc bộ học sinh",
+      "Các khoản thu từ thuế, phí và lệ phí",
+      "Tiền bán vé xem thể thao tại các sân vận động"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Các khoản thu từ thuế, phí và lệ phí",
+    "hint": "Nghĩa vụ tài chính thường xuyên, bắt buộc của tổ chức và cá nhân.",
+    "explanation": "Trong cơ cấu thu NSNN, thuế luôn là nguồn thu quan trọng và chiếm tỷ trọng lớn nhất, bên cạnh phí, lệ phí, viện trợ và các khoản thu khác."
   },
   {
     "id": "EconLaw10_W10_Q6",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 6",
+    "question": "Khoản chi nào sau đây thuộc chi thường xuyên của ngân sách nhà nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chi trả lương cho giáo viên công lập, bác sĩ bệnh viện công và hoạt động bộ máy nhà nước",
+      "Chi xây dựng mới tuyến đường sắt tốc độ cao Bắc - Nam",
+      "Chi mua cổ phần của doanh nghiệp tư nhân để lướt sóng chứng khoán",
+      "Chi xây dựng mới nhà máy thủy điện quy mô quốc gia"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Chi trả lương cho giáo viên công lập, bác sĩ bệnh viện công và hoạt động bộ máy nhà nước",
+    "hint": "Chi thường xuyên duy trì hoạt động liên tục hằng năm của các cơ quan, dịch vụ công.",
+    "explanation": "Chi thường xuyên dùng để duy trì hoạt động thường niên của bộ máy nhà nước, quốc phòng, an ninh, giáo dục, y tế công lập... Còn xây dựng đường cao tốc, cầu lớn thuộc chi đầu tư phát triển."
   },
   {
     "id": "EconLaw10_W10_Q7",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 7",
+    "question": "Khoản chi xây dựng cầu, đường cao tốc, hệ thống thủy lợi, trường học công lập mới thuộc loại chi nào của ngân sách nhà nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chi thường xuyên",
+      "Chi viện trợ cá nhân",
+      "Chi trả nợ lãi vay",
+      "Chi đầu tư phát triển"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chi đầu tư phát triển",
+    "hint": "Tạo ra kết cấu hạ tầng và tài sản công phục vụ tăng trưởng lâu dài.",
+    "explanation": "Chi đầu tư phát triển nhằm xây dựng cơ sở hạ tầng kinh tế - xã hội, nâng cao năng lực sản xuất và phát triển bền vững đất nước."
   },
   {
     "id": "EconLaw10_W10_Q8",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 8",
+    "question": "Vì sao pháp luật quy định phải công khai, minh bạch ngân sách nhà nước cho người dân biết?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để Nhân dân giám sát việc thu - chi tiền công, phòng chống lãng phí và tham nhũng",
+      "Để khuyến khích các doanh nghiệp giảm bớt nghĩa vụ nộp thuế đúng hạn",
+      "Để thay thế hoàn toàn vai trò kiểm toán của các cơ quan chuyên môn",
+      "Để mọi người dân tự do rút tiền ngân sách về chi tiêu riêng khi cần"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Để Nhân dân giám sát việc thu - chi tiền công, phòng chống lãng phí và tham nhũng",
+    "hint": "Tiền ngân sách có nguồn gốc chủ yếu từ sự đóng góp của nhân dân.",
+    "explanation": "Công khai ngân sách là nguyên tắc bảo đảm tính minh bạch, tạo điều kiện để Nhân dân giám sát, nâng cao hiệu quả sử dụng tài sản công."
   },
   {
     "id": "EconLaw10_W10_Q9",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 9",
+    "question": "Quyền và nghĩa vụ cơ bản của công dân đối với ngân sách nhà nước là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Miễn thực hiện nghĩa vụ nộp phí nếu không trực tiếp làm việc cho cơ quan nhà nước",
+      "Có quyền tự ý giữ lại toàn bộ tiền thuế để xây dựng công trình riêng trong nhà",
+      "Chỉ có quyền sử dụng đường sá công cộng mà không có nghĩa vụ tài chính nào",
+      "Nộp thuế, phí đầy đủ theo quy định và có quyền giám sát, tố cáo hành vi thất thoát, lãng phí ngân sách"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 10",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Nộp thuế, phí đầy đủ theo quy định và có quyền giám sát, tố cáo hành vi thất thoát, lãng phí ngân sách",
+    "hint": "Quyền lợi hưởng dịch vụ công đi đôi với nghĩa vụ đóng góp và trách nhiệm giám sát.",
+    "explanation": "Công dân có nghĩa vụ nộp thuế, phí đúng luật; đồng thời được quyền tiếp cận thông tin công khai và phản ánh, tố cáo hành vi tham nhũng, lãng phí ngân sách."
   },
   {
     "id": "EconLaw10_W10_Q10",
     "week": 10,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ngân sách nhà nước",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 10 - Câu hỏi 10",
+    "question": "Khi nền kinh tế rơi vào suy thoái và tỷ lệ thất nghiệp tăng cao, Nhà nước thường sử dụng ngân sách theo hướng nào để kích cầu?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cắt giảm toàn bộ chi tiêu cho giáo dục, y tế và dừng mọi dự án công trình công cộng",
+      "Tăng chi đầu tư công xây dựng hạ tầng và hỗ trợ an sinh xã hội nhằm tạo thêm việc làm, thu nhập",
+      "Tăng đột ngột tất cả các loại thuế tiêu dùng đối với người dân thu nhập thấp",
+      "Đóng băng toàn bộ ngân sách dự trữ trong kho và không sử dụng cho xã hội"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 10",
-    "category": "knowledge"
+    "correctAnswer": "Tăng chi đầu tư công xây dựng hạ tầng và hỗ trợ an sinh xã hội nhằm tạo thêm việc làm, thu nhập",
+    "hint": "Chính sách tài khóa mở rộng giúp bơm sức mua và tạo việc làm cho nền kinh tế.",
+    "explanation": "Trong giai đoạn suy thoái, tăng chi đầu tư công và hỗ trợ xã hội từ NSNN giúp kích thích tổng cầu, tạo việc làm và hỗ trợ nền kinh tế phục hồi."
   },
   {
     "id": "EconLaw10_W11_Q1",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 1",
+    "question": "Thuế là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Khoản tiền thưởng do doanh nghiệp tự nguyện gửi tặng cơ quan thuế vào dịp cuối năm",
+      "Khoản nộp ngân sách nhà nước bắt buộc của tổ chức, hộ gia đình, hộ kinh doanh, cá nhân theo quy định của các luật thuế",
+      "Khoản đóng góp quỹ lớp do ban cán sự học sinh thống nhất thu hằng tháng",
+      "Khoản tiền đặt cọc có hoàn trả kèm lãi suất khi người dân đăng ký mua nhà"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Khoản nộp ngân sách nhà nước bắt buộc của tổ chức, hộ gia đình, hộ kinh doanh, cá nhân theo quy định của các luật thuế",
+    "hint": "Đây là nghĩa vụ mang tính pháp lí bắt buộc do Quốc hội ban hành luật.",
+    "explanation": "Thuế là khoản nộp bắt buộc vào ngân sách nhà nước theo quy định của các luật thuế do Nhà nước ban hành, không mang tính chất đối giá và không hoàn trả trực tiếp."
   },
   {
     "id": "EconLaw10_W11_Q2",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 2",
+    "question": "Vì sao nói thuế có tính 'bắt buộc' và 'không hoàn trả trực tiếp'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì nộp thuế xong sẽ được Kho bạc hoàn lại đúng 100% số tiền sau 12 tháng",
+      "Vì chỉ có người nước ngoài mới phải thực hiện nghĩa vụ nộp thuế ở Việt Nam",
+      "Vì người nộp thuế có thể tự chọn đóng hoặc không đóng tùy theo ý thích",
+      "Vì nộp thuế là nghĩa vụ pháp lí và người nộp không nhận lại khoản tiền tương đương ngay cho riêng mình"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Vì nộp thuế là nghĩa vụ pháp lí và người nộp không nhận lại khoản tiền tương đương ngay cho riêng mình",
+    "hint": "Mọi người cùng đóng thuế để đổi lấy lợi ích chung như đường sá, trường học, an ninh.",
+    "explanation": "Thuế bắt buộc dựa trên quyền lực nhà nước. Tiền thuế được hòa chung vào NSNN để chi cho lợi ích công cộng chứ không hoàn trả trực tiếp cho từng người nộp."
   },
   {
     "id": "EconLaw10_W11_Q3",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 3",
+    "question": "Vai trò cơ bản đầu tiên và quan trọng nhất của thuế đối với Nhà nước là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tăng chi phí để làm ngừng hoạt động xuất khẩu của toàn bộ các ngành hàng",
+      "Giúp các cá nhân có thu nhập cao không phải chia sẻ trách nhiệm cộng đồng",
+      "Thay thế hoàn toàn vai trò sản xuất của mọi doanh nghiệp trong xã hội",
+      "Là nguồn thu chủ yếu, ổn định của ngân sách nhà nước để chi cho các hoạt động công"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Là nguồn thu chủ yếu, ổn định của ngân sách nhà nước để chi cho các hoạt động công",
+    "hint": "Không có nguồn thu này, Nhà nước khó bảo đảm chi tiêu cho quốc phòng, giáo dục, y tế.",
+    "explanation": "Thuế là nguồn thu chủ yếu của NSNN, bảo đảm nguồn lực tài chính cho Nhà nước thực hiện các chức năng quản lí và cung cấp dịch vụ công cộng."
   },
   {
     "id": "EconLaw10_W11_Q4",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 4",
+    "question": "Nhà nước đánh thuế tiêu thụ đặc biệt cao đối với thuốc lá, rượu bia nhằm mục đích chủ yếu nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Làm cho người sản xuất thuốc lá được miễn toàn bộ chi phí xử lí môi trường",
+      "Khuyến khích học sinh sử dụng thật nhiều sản phẩm có cồn mỗi ngày",
+      "Điều tiết hành vi tiêu dùng, hạn chế sản phẩm có hại cho sức khỏe và xã hội",
+      "Loại bỏ hoàn toàn nguồn thu của ngân sách nhà nước trung ương"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Điều tiết hành vi tiêu dùng, hạn chế sản phẩm có hại cho sức khỏe và xã hội",
+    "hint": "Thuế không chỉ để thu tiền mà còn định hướng hành vi tiêu dùng.",
+    "explanation": "Đánh thuế cao với mặt hàng không khuyến khích tiêu dùng giúp tăng giá bán, qua đó hạn chế sử dụng và bảo vệ sức khỏe cộng đồng."
   },
   {
     "id": "EconLaw10_W11_Q5",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 5",
+    "question": "Việc Nhà nước miễn, giảm thuế cho doanh nghiệp đầu tư vào năng lượng sạch, công nghệ cao hoặc vùng đặc biệt khó khăn thể hiện vai trò nào của thuế?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hình thức cho vay tín dụng thương mại có thế chấp tài sản",
+      "Hoạt động từ thiện cá nhân của người đứng đầu cơ quan thuế",
+      "Biện pháp xử phạt hành chính đối với các doanh nghiệp vi phạm pháp luật",
+      "Công cụ điều tiết, khuyến khích đầu tư và định hướng phát triển kinh tế"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Công cụ điều tiết, khuyến khích đầu tư và định hướng phát triển kinh tế",
+    "hint": "Ưu đãi thuế giúp dẫn dắt dòng vốn vào lĩnh vực Nhà nước muốn phát triển.",
+    "explanation": "Thông qua chính sách miễn, giảm thuế có mục tiêu, Nhà nước điều tiết cơ cấu ngành nghề, khuyến khích chuyển đổi xanh và thu hẹp khoảng cách vùng miền."
   },
   {
     "id": "EconLaw10_W11_Q6",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 6",
+    "question": "Vai trò 'góp phần thực hiện công bằng xã hội' của thuế thể hiện rõ nhất qua chính sách nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Miễn toàn bộ thuế cho các tập đoàn có lợi nhuận lớn nhất đất nước",
+      "Thuế thu nhập cá nhân áp dụng biểu thuế lũy tiến từng phần đối với người có thu nhập cao hơn",
+      "Đánh cùng một số tiền thuế tuyệt đối như nhau với người giàu và người nghèo",
+      "Chỉ thu thuế đối với công nhân lao động tay chân trong khu công nghiệp"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 11",
-    "category": "knowledge"
+    "correctAnswer": "Thuế thu nhập cá nhân áp dụng biểu thuế lũy tiến từng phần đối với người có thu nhập cao hơn",
+    "hint": "Người có khả năng kinh tế cao đóng góp nhiều hơn để hỗ trợ người yếu thế.",
+    "explanation": "Thuế thu nhập cá nhân theo biểu thuế lũy tiến giúp phân phối lại thu nhập hợp lí: thu nhập càng cao thì thuế suất phần vượt càng cao, góp phần giảm bất bình đẳng."
   },
   {
     "id": "EconLaw10_W11_Q7",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 7",
+    "question": "Theo Hiến pháp năm 2013, việc thực hiện nghĩa vụ nộp thuế được quy định như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công dân chỉ nộp thuế nếu thấy thích các dự án công cộng địa phương",
+      "Chỉ những người giữ chức vụ nhà nước mới có nghĩa vụ nộp thuế",
+      "Mọi người có nghĩa vụ nộp thuế theo luật định",
+      "Học sinh dưới 25 tuổi không bao giờ phải nộp thuế kể cả khi có thu nhập lớn chịu thuế"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 11",
-    "category": "knowledge"
+    "correctAnswer": "Mọi người có nghĩa vụ nộp thuế theo luật định",
+    "hint": "Điều 47 Hiến pháp năm 2013 nêu rất ngắn gọn và rõ ràng.",
+    "explanation": "Điều 47 Hiến pháp 2013 quy định: 'Mọi người có nghĩa vụ nộp thuế theo luật định.' Không phân biệt quốc tịch, miễn phát sinh nghĩa vụ theo luật thuế."
   },
   {
     "id": "EconLaw10_W11_Q8",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 8",
+    "question": "Hành vi 'không xuất hóa đơn bán hàng nhằm giấu doanh thu để nộp ít thuế hơn' là hành vi gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vận dụng hợp lí chính sách ưu đãi thuế giá trị gia tăng",
+      "Trốn thuế, vi phạm pháp luật và gây thất thu ngân sách nhà nước",
+      "Thực hiện đúng quyền tự do kinh doanh theo Hiến pháp",
+      "Tiết kiệm chi phí thông minh được pháp luật khuyến khích"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Trốn thuế, vi phạm pháp luật và gây thất thu ngân sách nhà nước",
+    "hint": "Cố tình che giấu doanh thu thực tế nhằm giảm nghĩa vụ nộp thuế.",
+    "explanation": "Giấu doanh thu, không xuất hóa đơn để né thuế là hành vi trốn thuế, gây thiệt hại cho ngân sách và tạo cạnh tranh bất bình đẳng với doanh nghiệp làm ăn chân chính."
   },
   {
     "id": "EconLaw10_W11_Q9",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 9",
+    "question": "Với tư cách là học sinh lớp 10, em có thể góp phần thúc đẩy ý thức nộp thuế đúng luật bằng hành động thiết thực nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tuyên truyền ý nghĩa của thuế với gia đình và tập thói quen lấy hóa đơn hợp lệ khi mua sắm lớn",
+      "Cho rằng thuế chỉ là việc của người lớn nên không cần tìm hiểu",
+      "Tự ý mở cửa hàng online trốn đăng ký kinh doanh và không bao giờ khai báo",
+      "Khuyên người thân tìm cách mua hóa đơn khống để giảm số thuế phải đóng"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 11",
-    "category": "knowledge"
+    "correctAnswer": "Tuyên truyền ý nghĩa của thuế với gia đình và tập thói quen lấy hóa đơn hợp lệ khi mua sắm lớn",
+    "hint": "Lấy hóa đơn điện tử giúp minh bạch doanh thu và bảo vệ quyền lợi người mua.",
+    "explanation": "Tìm hiểu pháp luật thuế, tuyên truyền cho người thân và yêu cầu hóa đơn hợp lệ khi mua hàng giúp chống thất thu thuế và bảo vệ chính quyền lợi của người tiêu dùng."
   },
   {
     "id": "EconLaw10_W11_Q10",
     "week": 11,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Thuế và vai trò của thuế trong nền kinh tế",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 11 - Câu hỏi 10",
+    "question": "Điểm khác biệt căn bản giữa 'thuế' và 'phí' là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế chỉ nộp bằng ngoại tệ còn phí luôn nộp bằng vàng miếng",
+      "Thuế do tư nhân tự đặt ra còn phí do Quốc hội thông qua hằng tháng",
+      "Thuế không mang tính hoàn trả trực tiếp, còn phí thường gắn với việc người nộp được hưởng một dịch vụ công cụ thể từ Nhà nước",
+      "Phí luôn cao hơn thuế gấp mười lần trong mọi giao dịch"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 11",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thuế không mang tính hoàn trả trực tiếp, còn phí thường gắn với việc người nộp được hưởng một dịch vụ công cụ thể từ Nhà nước",
+    "hint": "Ví dụ: phí cầu đường, lệ phí cấp hộ chiếu gắn trực tiếp với dịch vụ em sử dụng.",
+    "explanation": "Thuế là khoản nộp bắt buộc không hoàn trả trực tiếp. Phí (như học phí công, phí đường bộ) là khoản trả nhằm bù đắp chi phí khi tổ chức, cá nhân hưởng dịch vụ công cụ thể."
   },
   {
     "id": "EconLaw10_W12_Q1",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 1",
+    "question": "Căn cứ vào phương thức đánh thuế (mối quan hệ giữa người nộp thuế và người chịu thuế), thuế được phân thành hai loại lớn nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế trực thu và thuế gián thu",
+      "Thuế trong nước và thuế địa phương",
+      "Thuế ngắn hạn và thuế dài hạn",
+      "Thuế cá nhân và thuế gia đình"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 12",
-    "category": "knowledge"
+    "correctAnswer": "Thuế trực thu và thuế gián thu",
+    "hint": "Phân biệt theo việc người nộp có đồng thời là người gánh chịu tiền thuế hay không.",
+    "explanation": "Theo phương thức đánh thuế, có thuế trực thu (người nộp đồng thời là người chịu thuế) và thuế gián thu (người bán nộp thay nhưng người mua chịu thuế qua giá hàng hóa)."
   },
   {
     "id": "EconLaw10_W12_Q2",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 2",
+    "question": "Thuế thu nhập cá nhân (TNCN) và thuế thu nhập doanh nghiệp (TNDN) thuộc loại thuế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế xuất khẩu",
+      "Thuế gián thu",
+      "Thuế trực thu",
+      "Thuế tiêu thụ đặc biệt"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thuế trực thu",
+    "hint": "Thuế đánh trực tiếp vào thu nhập của chính người có thu nhập.",
+    "explanation": "Thuế TNCN và thuế TNDN là thuế trực thu vì cá nhân hoặc doanh nghiệp tạo ra thu nhập vừa là người nộp thuế vừa trực tiếp chịu khoản thuế đó."
   },
   {
     "id": "EconLaw10_W12_Q3",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 3",
+    "question": "Thuế giá trị gia tăng (GTGT/VAT) mà người tiêu dùng thấy trên hóa đơn siêu thị là loại thuế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế gián thu",
+      "Thuế tài sản",
+      "Thuế trực thu",
+      "Thuế thu nhập cá nhân"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thuế gián thu",
+    "hint": "Siêu thị thu và nộp thay, nhưng người mua cuối cùng mới là người trả tiền thuế này.",
+    "explanation": "Thuế GTGT là thuế gián thu điển hình: tính trên giá trị tăng thêm của hàng hóa, dịch vụ qua các khâu và do người tiêu dùng cuối cùng chịu thông qua giá bán."
   },
   {
     "id": "EconLaw10_W12_Q4",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 4",
+    "question": "Loại thuế nào đánh vào các hàng hóa, dịch vụ không khuyến khích tiêu dùng hoặc xa xỉ như thuốc lá, rượu, bia, ô tô dung tích xi lanh lớn?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế tiêu thụ đặc biệt",
+      "Thuế thu nhập cá nhân",
+      "Thuế sử dụng đất nông nghiệp",
+      "Thuế tài nguyên"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thuế tiêu thụ đặc biệt",
+    "hint": "Nhằm hướng dẫn sản xuất, tiêu dùng tiết kiệm và bảo vệ sức khỏe.",
+    "explanation": "Thuế tiêu thụ đặc biệt là thuế gián thu đánh ở mức thuế suất cao đối với một số hàng hóa, dịch vụ đặc biệt nhằm điều tiết tiêu dùng và tăng thu ngân sách."
   },
   {
     "id": "EconLaw10_W12_Q5",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 5",
+    "question": "Loại thuế nào đánh vào các sản phẩm khi sử dụng gây tác động xấu đến môi trường như xăng dầu, túi nilon khó phân hủy?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế thu nhập doanh nghiệp",
+      "Thuế xuất khẩu nông sản",
+      "Thuế sử dụng đất phi nông nghiệp",
+      "Thuế bảo vệ môi trường"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Thuế bảo vệ môi trường",
+    "hint": "Tên gọi gắn trực tiếp với mục tiêu hạn chế ô nhiễm.",
+    "explanation": "Thuế bảo vệ môi trường là thuế gián thu đánh vào sản phẩm, hàng hóa gây ô nhiễm khi sử dụng (xăng, dầu, than đá, túi ni lông...) nhằm nâng cao ý thức bảo vệ môi trường."
   },
   {
     "id": "EconLaw10_W12_Q6",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 6",
+    "question": "Anh Minh đi mua một chiếc máy tính xách tay tại cửa hàng điện máy, trên hóa đơn ghi rõ tiền hàng 15 triệu đồng và thuế GTGT 10% là 1,5 triệu đồng. Ai là người nộp thuế và ai là người chịu thuế?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cửa hàng vừa là người nộp thuế vừa tự trả 100% phần thuế GTGT",
+      "Nhà sản xuất nước ngoài chịu toàn bộ khoản thuế GTGT tại Việt Nam",
+      "Anh Minh tự mang 1,5 triệu lên Kho bạc nộp; cửa hàng chịu thuế",
+      "Cửa hàng là người nộp thuế vào ngân sách; anh Minh là người chịu thuế"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Cửa hàng là người nộp thuế vào ngân sách; anh Minh là người chịu thuế",
+    "hint": "Cơ chế của thuế gián thu: người bán thu hộ, người mua cuối trả tiền.",
+    "explanation": "Với thuế GTGT (thuế gián thu), cửa hàng thu tiền thuế từ khách và kê khai nộp cho Nhà nước, còn người tiêu dùng (anh Minh) là người thực tế chịu gánh nặng thuế."
   },
   {
     "id": "EconLaw10_W12_Q7",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 7",
+    "question": "Loại thuế nào được áp dụng đối với hàng hóa được phép di chuyển qua cửa khẩu, biên giới Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế bảo vệ môi trường nội địa",
+      "Thuế xuất khẩu, thuế nhập khẩu",
+      "Thuế môn bài hộ gia đình",
+      "Thuế thu nhập cá nhân"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thuế xuất khẩu, thuế nhập khẩu",
+    "hint": "Liên quan trực tiếp đến hoạt động ngoại thương qua biên giới.",
+    "explanation": "Thuế xuất khẩu, nhập khẩu là thuế gián thu áp dụng đối với hàng hóa qua biên giới Việt Nam, góp phần quản lí thương mại quốc tế và bảo vệ sản xuất trong nước hợp lí."
   },
   {
     "id": "EconLaw10_W12_Q8",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 8",
+    "question": "Nhóm các loại thuế nào sau đây ĐỀU là thuế gián thu?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế thu nhập doanh nghiệp, thuế sử dụng đất phi nông nghiệp, thuế tài nguyên",
+      "Thuế thu nhập cá nhân, thuế tiêu thụ đặc biệt, thuế tài sản",
+      "Thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp, thuế GTGT",
+      "Thuế GTGT, thuế tiêu thụ đặc biệt, thuế bảo vệ môi trường"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 12",
-    "category": "knowledge"
+    "correctAnswer": "Thuế GTGT, thuế tiêu thụ đặc biệt, thuế bảo vệ môi trường",
+    "hint": "Cả ba đều cộng vào giá bán hàng hóa, dịch vụ để người tiêu dùng cuối gánh chịu.",
+    "explanation": "Thuế GTGT, thuế tiêu thụ đặc biệt, thuế bảo vệ môi trường và thuế xuất - nhập khẩu đều thuộc nhóm thuế gián thu vì tách rời giữa người nộp và người chịu thuế."
   },
   {
     "id": "EconLaw10_W12_Q9",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 9",
+    "question": "Vì sao thuế thu nhập cá nhân thường có mức 'giảm trừ gia cảnh' cho bản thân người nộp và người phụ thuộc?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để thay thế hoàn toàn vai trò của bảo hiểm y tế bắt buộc",
+      "Để bảo đảm mức thu nhập tối thiểu phục vụ sinh hoạt cơ bản và thực hiện công bằng xã hội",
+      "Để mọi người lao động đều phải đóng cùng một mức thuế như nhau",
+      "Để khuyến khích người dân không đi làm nhằm tránh bị đánh thuế"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 12",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Để bảo đảm mức thu nhập tối thiểu phục vụ sinh hoạt cơ bản và thực hiện công bằng xã hội",
+    "hint": "Thuế chỉ đánh trên phần thu nhập còn lại sau khi trừ chi phí nuôi sống thiết yếu.",
+    "explanation": "Giảm trừ gia cảnh đảm bảo tính nhân văn và công bằng: người có thu nhập chưa vượt mức thiết yếu hoặc phải nuôi nhiều người phụ thuộc được miễn hoặc giảm số thuế phải nộp."
   },
   {
     "id": "EconLaw10_W12_Q10",
     "week": 12,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các loại thuế phổ biến ở Việt Nam",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 12 - Câu hỏi 10",
+    "question": "Hạn chế lớn nhất của thuế gián thu (như thuế GTGT) so với thuế trực thu (như thuế TNCN) xét về mặt công bằng xã hội là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế gián thu làm giảm ngay lập tức nguồn thu của ngân sách trung ương",
+      "Người thu nhập thấp và người thu nhập cao đều phải trả cùng một tỷ lệ thuế trên cùng món hàng thiết yếu",
+      "Thuế gián thu chỉ thu được ở các tỉnh miền núi xa xôi",
+      "Thuế gián thu rất dễ trốn hơn do không bao giờ gắn với hóa đơn bán hàng"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 12",
-    "category": "knowledge"
+    "correctAnswer": "Người thu nhập thấp và người thu nhập cao đều phải trả cùng một tỷ lệ thuế trên cùng món hàng thiết yếu",
+    "hint": "Cùng mua một chai dầu ăn, người nghèo trả đúng số tiền VAT giống người giàu.",
+    "explanation": "Thuế gián thu mang tính lũy thoái tương đối: cùng mua một sản phẩm, tiền thuế chiếm tỷ lệ lớn hơn trong thu nhập của người nghèo. Vì vậy Nhà nước thường áp thuế GTGT thấp hơn hoặc miễn thuế cho nhiều mặt hàng thiết yếu."
   },
   {
     "id": "EconLaw10_W13_Q1",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 1",
+    "question": "Hoạt động sản xuất kinh doanh là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Việc tham gia sinh hoạt câu lạc bộ thiện nguyện không có doanh thu",
+      "Hoạt động mua hàng hóa chỉ để biếu tặng người thân trong gia đình",
+      "Quá trình tạo ra sản phẩm, dịch vụ nhằm đáp ứng nhu cầu thị trường và thu lợi nhuận hợp pháp",
+      "Hoạt động ban hành và giám sát thực thi các văn bản luật pháp"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 13",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Quá trình tạo ra sản phẩm, dịch vụ nhằm đáp ứng nhu cầu thị trường và thu lợi nhuận hợp pháp",
+    "hint": "Khác với tự cung tự cấp, sản xuất kinh doanh hướng tới thị trường và lợi nhuận.",
+    "explanation": "Sản xuất kinh doanh là hoạt động liên tục thực hiện một, một số hoặc tất cả các công đoạn từ sản xuất, chế biến đến tiêu thụ sản phẩm, dịch vụ nhằm mục đích sinh lời hợp pháp."
   },
   {
     "id": "EconLaw10_W13_Q2",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 2",
+    "question": "Vai trò của sản xuất kinh doanh đối với đời sống kinh tế - xã hội là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thay thế hoàn toàn chức năng bảo đảm quốc phòng, an ninh của Nhà nước",
+      "Tạo ra của cải vật chất và dịch vụ, giải quyết việc làm, tăng thu nhập và đóng góp cho ngân sách nhà nước",
+      "Chỉ phục vụ lợi ích cá nhân mà không tạo thêm việc làm cho xã hội",
+      "Làm giảm sự lưu thông hàng hóa và thu hẹp số lượng ngành nghề"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 13",
-    "category": "knowledge"
+    "correctAnswer": "Tạo ra của cải vật chất và dịch vụ, giải quyết việc làm, tăng thu nhập và đóng góp cho ngân sách nhà nước",
+    "hint": "Nhìn từ góc độ sản phẩm, việc làm, thuế và tăng trưởng.",
+    "explanation": "Sản xuất kinh doanh là động lực của tăng trưởng kinh tế: tạo sản phẩm đáp ứng nhu cầu, tạo việc làm và thu nhập cho người lao động, nộp thuế vào NSNN."
   },
   {
     "id": "EconLaw10_W13_Q3",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 3",
+    "question": "Mô hình kinh tế nào do một cá nhân hoặc các thành viên hộ gia đình đăng ký thành lập và chịu trách nhiệm bằng toàn bộ tài sản của mình đối với hoạt động kinh doanh?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tổng công ty nhà nước",
+      "Công ty trách nhiệm hữu hạn hai thành viên trở lên",
+      "Công ty cổ phần",
+      "Hộ kinh doanh"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 13",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Hộ kinh doanh",
+    "hint": "Mô hình nhỏ lẻ phổ biến như tiệm tạp hóa, quán ăn gia đình.",
+    "explanation": "Hộ kinh doanh do một cá nhân hoặc các thành viên hộ gia đình đăng ký thành lập, quy mô nhỏ, thủ tục gọn nhẹ và chịu trách nhiệm vô hạn bằng toàn bộ tài sản."
   },
   {
     "id": "EconLaw10_W13_Q4",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 4",
+    "question": "Ưu điểm nổi bật của mô hình hộ kinh doanh là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chủ hộ chỉ chịu trách nhiệm hữu hạn trong phần vốn rất nhỏ đã kê khai",
+      "Không bao giờ phải nộp bất kì loại thuế hay phí nào cho Nhà nước",
+      "Có tư cách pháp nhân độc lập và được quyền phát hành cổ phiếu trên sàn chứng khoán",
+      "Thủ tục thành lập đơn giản, vốn ít, bộ máy gọn nhẹ và dễ linh hoạt chuyển đổi theo nhu cầu thị trường"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 13",
-    "category": "knowledge"
+    "correctAnswer": "Thủ tục thành lập đơn giản, vốn ít, bộ máy gọn nhẹ và dễ linh hoạt chuyển đổi theo nhu cầu thị trường",
+    "hint": "Rất phù hợp với cá nhân, gia đình khởi nghiệp quy mô nhỏ.",
+    "explanation": "Hộ kinh doanh dễ thành lập, dễ quản lí, chi phí vận hành thấp, phù hợp với cửa hàng ăn uống, sửa chữa, tạp hóa, nông sản quy mô gia đình."
   },
   {
     "id": "EconLaw10_W13_Q5",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 5",
+    "question": "Hạn chế cơ bản của mô hình hộ kinh doanh khi muốn mở rộng lớn là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bắt buộc phải có ít nhất 50 cổ đông góp vốn mới được hoạt động",
+      "Không được phép bán hàng cho khách hàng sinh sống ngoài địa phương",
+      "Không được thuê bất kì lao động nào phụ giúp bán hàng",
+      "Không có tư cách pháp nhân, khó huy động vốn lớn và chủ hộ phải chịu trách nhiệm vô hạn bằng toàn bộ tài sản"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 13",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Không có tư cách pháp nhân, khó huy động vốn lớn và chủ hộ phải chịu trách nhiệm vô hạn bằng toàn bộ tài sản",
+    "hint": "Chịu trách nhiệm vô hạn và khó vay vốn quy mô lớn.",
+    "explanation": "Do quy mô nhỏ, không có tư cách pháp nhân, không được phát hành chứng khoán và chịu trách nhiệm vô hạn, hộ kinh doanh gặp hạn chế khi mở rộng quy mô lớn."
   },
   {
     "id": "EconLaw10_W13_Q6",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 6",
+    "question": "Hợp tác xã (HTX) là tổ chức kinh tế có đặc điểm cơ bản nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cơ quan hành chính nhà nước thực hiện chức năng cấp phép xây dựng",
+      "Tổ chức chỉ dùng để phát hành cổ phiếu trên thị trường chứng khoán quốc tế",
+      "Tổ chức kinh tế tập thể, đồng sở hữu, do các thành viên tự nguyện thành lập để tương trợ lẫn nhau",
+      "Doanh nghiệp độc quyền thuộc sở hữu của một cá nhân giàu có duy nhất"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 13",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tổ chức kinh tế tập thể, đồng sở hữu, do các thành viên tự nguyện thành lập để tương trợ lẫn nhau",
+    "hint": "Dựa trên tinh thần 'tự nguyện, bình đẳng, cùng có lợi' của các thành viên.",
+    "explanation": "Hợp tác xã là tổ chức kinh tế tập thể, đồng sở hữu, hoạt động theo nguyên tắc tự nguyện, dân chủ, bình đẳng nhằm đáp ứng nhu cầu chung của các thành viên."
   },
   {
     "id": "EconLaw10_W13_Q7",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 7",
+    "question": "Trong cuộc họp đại hội thành viên hợp tác xã, nguyên tắc biểu quyết nào phản ánh tính dân chủ đặc trưng của HTX?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Số phiếu biểu quyết tỉ lệ thuận với tuổi đời của từng thành viên",
+      "Chỉ ban giám đốc mới được bỏ phiếu, thành viên góp vốn không có quyền ý kiến",
+      "Mỗi thành viên có một phiếu biểu quyết có giá trị ngang nhau, không phụ thuộc số vốn góp",
+      "Người góp vốn nhiều nhất luôn có toàn quyền quyết định tất cả mọi vấn đề"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 13",
-    "category": "knowledge"
+    "correctAnswer": "Mỗi thành viên có một phiếu biểu quyết có giá trị ngang nhau, không phụ thuộc số vốn góp",
+    "hint": "Đây là điểm khác biệt cốt lõi giữa HTX và công ty cổ phần.",
+    "explanation": "Trong HTX, quyền quản trị theo nguyên tắc 'một thành viên - một phiếu' không phụ thuộc tỷ lệ góp vốn, nhằm bảo đảm tính dân chủ và bình đẳng giữa các thành viên."
   },
   {
     "id": "EconLaw10_W13_Q8",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 8",
+    "question": "15 hộ nông dân trồng chè tại địa phương liên kết lập Hợp tác xã Chè sạch để dùng chung kho lạnh, bao bì và ký hợp đồng với siêu thị. Lợi ích lớn nhất mang lại là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Biến toàn bộ 15 hộ nông dân thành cơ quan hành chính cấp huyện",
+      "Loại bỏ hoàn toàn yêu cầu đảm bảo vệ sinh an toàn thực phẩm",
+      "Tăng sức mạnh tập thể, giảm chi phí đầu vào và ổn định đầu ra nông sản",
+      "Giúp giá chè bán ra luôn không phụ thuộc vào chất lượng sản phẩm"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 13",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tăng sức mạnh tập thể, giảm chi phí đầu vào và ổn định đầu ra nông sản",
+    "hint": "Liên kết sản xuất giúp nông dân thoát cảnh nhỏ lẻ, manh mún.",
+    "explanation": "Tham gia HTX giúp các hộ nhỏ lẻ liên kết sức mạnh, tiết kiệm chi phí giống, máy móc, bảo quản và nâng cao vị thế đàm phán khi tiêu thụ sản phẩm."
   },
   {
     "id": "EconLaw10_W13_Q9",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 9",
+    "question": "Quyền tự do kinh doanh của công dân Việt Nam được Hiến pháp năm 2013 quy định như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm",
+      "Chỉ công dân trên 30 tuổi mới được phép tham gia hoạt động sản xuất kinh doanh",
+      "Mọi người có quyền kinh doanh bất kể ngành nghề nào kể cả ma túy, vũ khí",
+      "Công dân chỉ được kinh doanh trong danh sách hẹp do ủy ban xã chỉ định riêng"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 13",
-    "category": "knowledge"
+    "correctAnswer": "Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm",
+    "hint": "Điều 33 Hiến pháp năm 2013 ghi nhận quyền tự do kinh doanh.",
+    "explanation": "Điều 33 Hiến pháp 2013 khẳng định: 'Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm.'"
   },
   {
     "id": "EconLaw10_W13_Q10",
     "week": 13,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Sản xuất kinh doanh: Hộ kinh doanh và Hợp tác xã",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 13 - Câu hỏi 10",
+    "question": "Điểm khác biệt quan trọng nhất giữa hộ kinh doanh và hợp tác xã là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hộ kinh doanh do cá nhân/gia đình sở hữu và chịu trách nhiệm vô hạn; HTX có tư cách pháp nhân, đồng sở hữu tập thể và biểu quyết bình đẳng",
+      "Hộ kinh doanh luôn phải có vốn điều lệ lớn hơn nhiều lần so với mọi hợp tác xã",
+      "HTX chỉ hoạt động trong lĩnh vực ngân hàng, không được làm nông nghiệp hay dịch vụ",
+      "Hộ kinh doanh có tư cách pháp nhân còn HTX hoàn toàn không có tư cách pháp nhân"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 13",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hộ kinh doanh do cá nhân/gia đình sở hữu và chịu trách nhiệm vô hạn; HTX có tư cách pháp nhân, đồng sở hữu tập thể và biểu quyết bình đẳng",
+    "hint": "So sánh tư cách pháp nhân, hình thức sở hữu và cách chịu trách nhiệm.",
+    "explanation": "HTX là tổ chức kinh tế tập thể có tư cách pháp nhân, hoạt động dân chủ bình đẳng. Hộ kinh doanh do cá nhân/gia đình đứng tên, không có tư cách pháp nhân và chịu trách nhiệm vô hạn."
   },
   {
     "id": "EconLaw10_W14_Q1",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 1",
+    "question": "Theo Luật Doanh nghiệp Việt Nam, loại hình doanh nghiệp nào do một cá nhân làm chủ và tự chịu trách nhiệm bằng toàn bộ tài sản của mình về mọi hoạt động?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công ty trách nhiệm hữu hạn một thành viên",
+      "Công ty cổ phần",
+      "Doanh nghiệp tư nhân",
+      "Công ty trách nhiệm hữu hạn hai thành viên trở lên"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Doanh nghiệp tư nhân",
+    "hint": "Do 1 cá nhân làm chủ, không có tư cách pháp nhân, trách nhiệm vô hạn.",
+    "explanation": "Doanh nghiệp tư nhân do một cá nhân làm chủ, không có tư cách pháp nhân, không được phát hành chứng khoán và chủ doanh nghiệp chịu trách nhiệm vô hạn bằng toàn bộ tài sản."
   },
   {
     "id": "EconLaw10_W14_Q2",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 2",
+    "question": "Loại hình doanh nghiệp nào có vốn điều lệ được chia thành nhiều phần bằng nhau gọi là cổ phần và được quyền phát hành cổ phiếu để huy động vốn?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Doanh nghiệp tư nhân",
+      "Công ty hợp danh",
+      "Hộ kinh doanh cá thể",
+      "Công ty cổ phần"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Công ty cổ phần",
+    "hint": "Phải có tối thiểu 3 cổ đông và không hạn chế số lượng tối đa.",
+    "explanation": "Công ty cổ phần có tối thiểu 3 cổ đông, vốn chia thành cổ phần, cổ đông chịu trách nhiệm hữu hạn trong phạm vi vốn góp và có quyền phát hành cổ phần để huy động vốn rộng rãi."
   },
   {
     "id": "EconLaw10_W14_Q3",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 3",
+    "question": "Công ty trách nhiệm hữu hạn (TNHH) hai thành viên trở lên có số lượng thành viên quy định trong khoảng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Từ 03 thành viên và không hạn chế tối đa",
+      "Từ 01 đến 10 thành viên",
+      "Từ 02 đến 50 thành viên",
+      "Tối thiểu 100 thành viên trở lên"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 14",
-    "category": "knowledge"
+    "correctAnswer": "Từ 02 đến 50 thành viên",
+    "hint": "Giới hạn tối đa là 50 thành viên để giữ tính gắn kết.",
+    "explanation": "Theo Luật Doanh nghiệp 2020, công ty TNHH hai thành viên trở lên có từ 02 đến 50 thành viên là tổ chức hoặc cá nhân; thành viên chịu trách nhiệm hữu hạn."
   },
   {
     "id": "EconLaw10_W14_Q4",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 4",
+    "question": "Đặc trưng riêng có của công ty hợp danh là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Được phép niêm yết cổ phiếu phổ thông trên sàn giao dịch chứng khoán",
+      "Không có tư cách pháp nhân độc lập kể từ ngày được cấp giấy phép",
+      "Chỉ do duy nhất một tổ chức nhà nước nắm giữ toàn bộ cổ phần biểu quyết",
+      "Phải có ít nhất 02 thành viên hợp danh là cá nhân cùng kinh doanh dưới tên chung và chịu trách nhiệm vô hạn"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 14",
-    "category": "knowledge"
+    "correctAnswer": "Phải có ít nhất 02 thành viên hợp danh là cá nhân cùng kinh doanh dưới tên chung và chịu trách nhiệm vô hạn",
+    "hint": "Mô hình dựa nhiều vào uy tín cá nhân như hãng luật, công ty kiểm toán.",
+    "explanation": "Công ty hợp danh có ít nhất 2 thành viên hợp danh chịu trách nhiệm vô hạn (có thể thêm thành viên góp vốn chịu trách nhiệm hữu hạn), có tư cách pháp nhân và không phát hành chứng khoán."
   },
   {
     "id": "EconLaw10_W14_Q5",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 5",
+    "question": "Cụm từ 'chịu trách nhiệm hữu hạn' trong công ty TNHH và công ty cổ phần có nghĩa là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công ty không cần phải bồi thường khi vi phạm hợp đồng với khách hàng",
+      "Nhà nước sẽ trả thay toàn bộ số nợ phát sinh cho công ty tư nhân",
+      "Chủ sở hữu/cổ đông chỉ chịu trách nhiệm về nợ và nghĩa vụ tài sản trong phạm vi số vốn đã góp (hoặc cam kết góp)",
+      "Doanh nghiệp được phép từ chối trả mọi khoản nợ nếu kinh doanh thua lỗ"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Chủ sở hữu/cổ đông chỉ chịu trách nhiệm về nợ và nghĩa vụ tài sản trong phạm vi số vốn đã góp (hoặc cam kết góp)",
+    "hint": "Tách bạch rõ tài sản riêng của chủ sở hữu với tài sản của công ty.",
+    "explanation": "Trách nhiệm hữu hạn nghĩa là thành viên/cổ đông chỉ chịu rủi ro tối đa bằng phần vốn góp vào doanh nghiệp, không phải dùng toàn bộ tài sản cá nhân khác để trả nợ thay công ty."
   },
   {
     "id": "EconLaw10_W14_Q6",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 6",
+    "question": "So với công ty TNHH, ưu thế lớn nhất của công ty cổ phần về mặt tài chính là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thủ tục quản trị luôn đơn giản hơn doanh nghiệp tư nhân gấp nhiều lần",
+      "Khả năng huy động vốn lớn, linh hoạt thông qua việc phát hành cổ phiếu và trái phiếu",
+      "Không bao giờ phải công bố báo cáo tài chính khi niêm yết đại chúng",
+      "Chủ tịch công ty không phải chịu bất kì sự kiểm tra nào từ cổ đông"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 14",
-    "category": "knowledge"
+    "correctAnswer": "Khả năng huy động vốn lớn, linh hoạt thông qua việc phát hành cổ phiếu và trái phiếu",
+    "hint": "Vì sao các tập đoàn rất lớn thường chọn mô hình công ty cổ phần?",
+    "explanation": "Công ty cổ phần có thể thu hút vốn từ đông đảo nhà đầu tư trong và ngoài nước thông qua phát hành cổ phiếu, giúp dễ dàng mở rộng quy mô lớn."
   },
   {
     "id": "EconLaw10_W14_Q7",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 7",
+    "question": "Trong các doanh nghiệp sau, doanh nghiệp nào KHÔNG có tư cách pháp nhân?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công ty hợp danh",
+      "Doanh nghiệp tư nhân",
+      "Công ty cổ phần",
+      "Công ty TNHH một thành viên"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Doanh nghiệp tư nhân",
+    "hint": "Vì tài sản chủ doanh nghiệp không tách bạch với tài sản doanh nghiệp.",
+    "explanation": "Theo Luật Doanh nghiệp 2020, doanh nghiệp tư nhân không có tư cách pháp nhân; trong khi công ty TNHH, công ty cổ phần và công ty hợp danh đều có tư cách pháp nhân."
   },
   {
     "id": "EconLaw10_W14_Q8",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 8",
+    "question": "Trách nhiệm xã hội của doanh nghiệp thể hiện đúng nhất qua việc nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tăng ca ép buộc công nhân mà không trả thêm lương ngoài giờ",
+      "Nộp thuế đúng hạn, bảo đảm quyền lợi người lao động, bảo vệ môi trường và sản phẩm an toàn",
+      "Bán sản phẩm kém chất lượng nhằm hạ giá thành thật thấp",
+      "Chỉ quyên góp từ thiện để quay video quảng cáo còn bên trong xả thải ra sông"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nộp thuế đúng hạn, bảo đảm quyền lợi người lao động, bảo vệ môi trường và sản phẩm an toàn",
+    "hint": "Trách nhiệm xã hội bắt đầu từ việc làm đúng luật và đạo đức ngay trong hoạt động cốt lõi.",
+    "explanation": "Trách nhiệm xã hội của doanh nghiệp bao gồm tuân thủ pháp luật, trung thực với khách hàng, đối xử công bằng với người lao động, bảo vệ môi trường và đóng góp cộng đồng."
   },
   {
     "id": "EconLaw10_W14_Q9",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 9",
+    "question": "Ba người bạn muốn cùng góp vốn mở công ty công nghệ, mong muốn hạn chế rủi ro đối với tài sản riêng và chưa cần gọi vốn công chúng rộng rãi. Mô hình phù hợp nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Doanh nghiệp tư nhân",
+      "Hộ kinh doanh một cá nhân",
+      "Công ty TNHH hai thành viên trở lên",
+      "Doanh nghiệp nhà nước độc lập"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Công ty TNHH hai thành viên trở lên",
+    "hint": "Có từ 2–50 thành viên, tách bạch tài sản riêng, quản trị chặt chẽ.",
+    "explanation": "Với 3 người góp vốn muốn hưởng chế độ trách nhiệm hữu hạn và cơ cấu quản trị chặt chẽ, công ty TNHH hai thành viên trở lên là lựa chọn phù hợp nhất."
   },
   {
     "id": "EconLaw10_W14_Q10",
     "week": 14,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Mô hình doanh nghiệp và trách nhiệm xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 14 - Câu hỏi 10",
+    "question": "Đạo đức kinh doanh có ý nghĩa gì đối với sự phát triển bền vững của một doanh nghiệp?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ áp dụng cho các cơ quan nhà nước, không áp dụng cho doanh nghiệp tư nhân",
+      "Làm doanh nghiệp mất hết khả năng cạnh tranh trong ngắn hạn và dài hạn",
+      "Xây dựng chữ tín với khách hàng, đối tác và tạo nền tảng phát triển lâu dài",
+      "Khiến khách hàng quay lưng vì không thích hàng hóa có chất lượng trung thực"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 14",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Xây dựng chữ tín với khách hàng, đối tác và tạo nền tảng phát triển lâu dài",
+    "hint": "Chữ tín chính là tài sản vô hình quý giá nhất trên thương trường.",
+    "explanation": "Kinh doanh có đạo đức giúp doanh nghiệp giữ chân khách hàng, thu hút nhân tài, giảm thiểu rủi ro pháp lí và tạo dựng thương hiệu bền vững."
   },
   {
     "id": "EconLaw10_W15_Q1",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 1",
+    "question": "Tín dụng là quan hệ kinh tế giữa người cho vay và người đi vay dựa trên nguyên tắc cốt lõi nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chia đều toàn bộ tài sản của ngân hàng cho người dân địa phương",
+      "Hoàn trả cả gốc lẫn lãi sau một thời gian nhất định",
+      "Cho tặng hoàn toàn không yêu cầu hoàn trả vốn gốc",
+      "Chuyển giao vĩnh viễn quyền sở hữu tài sản mà không cần thỏa thuận"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 15",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Hoàn trả cả gốc lẫn lãi sau một thời gian nhất định",
+    "hint": "Người vay được dùng vốn trước nhưng phải trả lại khi đến hạn.",
+    "explanation": "Tín dụng là quan hệ vay mượn giữa người cho vay và người đi vay, trong đó người cho vay chuyển giao quyền sử dụng một lượng tiền/tài sản trong thời hạn nhất định và người đi vay cam kết hoàn trả gốc kèm lãi."
   },
   {
     "id": "EconLaw10_W15_Q2",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 2",
+    "question": "Ba đặc điểm cơ bản của tín dụng là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoàn toàn bắt buộc như thuế, không qua thỏa thuận và do tòa án thu hộ",
+      "Không cần tin tưởng, có tính vĩnh viễn và không bao giờ thu lãi",
+      "Chỉ dành cho doanh nghiệp lớn, không có thời hạn và miễn hoàn trả",
+      "Dựa trên sự tin tưởng, có tính tạm thời và có tính hoàn trả cả gốc lẫn lãi"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 15",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Dựa trên sự tin tưởng, có tính tạm thời và có tính hoàn trả cả gốc lẫn lãi",
+    "hint": "Chữ 'tín' nghĩa là lòng tin, còn 'dụng' là sử dụng vốn tạm thời.",
+    "explanation": "Đặc điểm cơ bản của tín dụng gồm: (1) dựa trên sự tin tưởng; (2) tính tạm thời (chỉ chuyển quyền sử dụng, không chuyển quyền sở hữu); (3) tính hoàn trả cả gốc và lãi."
   },
   {
     "id": "EconLaw10_W15_Q3",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 3",
+    "question": "Vì sao nói trong quan hệ tín dụng, 'chỉ chuyển giao quyền sử dụng vốn chứ không chuyển giao quyền sở hữu'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì người vay được dùng tiền trong thời hạn cam kết nhưng hết hạn phải trả lại cho chủ sở hữu hợp pháp",
+      "Vì ngân hàng có quyền thu hồi toàn bộ nhà đất của khách dù khách trả nợ đúng hạn",
+      "Vì người vay không được phép dùng số tiền đã vay để mua máy móc sản xuất",
+      "Vì tiền vay ngân hàng luôn phải giữ nguyên trong két sắt không được lưu thông"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 15",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Vì người vay được dùng tiền trong thời hạn cam kết nhưng hết hạn phải trả lại cho chủ sở hữu hợp pháp",
+    "hint": "Mượn để dùng một thời gian rồi phải trả lại.",
+    "explanation": "Khác với mua bán đứt đoạn, tín dụng chỉ trao quyền sử dụng tạm thời giá trị vốn. Quyền sở hữu vẫn thuộc người cho vay, do đó đến hạn người vay phải hoàn trả."
   },
   {
     "id": "EconLaw10_W15_Q4",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 4",
+    "question": "Vai trò nổi bật của tín dụng đối với nền kinh tế là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Làm đóng băng toàn bộ tiền tiết kiệm trong gia đình khiến kinh tế ngừng lại",
+      "Chỉ làm tăng gánh nặng nợ nần mà không giúp doanh nghiệp mở rộng sản xuất",
+      "Triệt tiêu hoàn toàn vai trò của tiền tệ trong hoạt động mua bán",
+      "Thúc đẩy tập trung vốn, phân bổ vốn nhàn rỗi vào nơi sản xuất kinh doanh hiệu quả và nâng cao đời sống nhân dân"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 15",
-    "category": "knowledge"
+    "correctAnswer": "Thúc đẩy tập trung vốn, phân bổ vốn nhàn rỗi vào nơi sản xuất kinh doanh hiệu quả và nâng cao đời sống nhân dân",
+    "hint": "Biến tiền ngủ yên thành vốn đầu tư cho nhà máy, cửa hàng, học tập.",
+    "explanation": "Tín dụng tập hợp các khoản vốn tạm thời nhàn rỗi, cung ứng cho doanh nghiệp và cá nhân có nhu cầu đầu tư, tiêu dùng hợp lí, thúc đẩy tăng trưởng kinh tế và tạo việc làm."
   },
   {
     "id": "EconLaw10_W15_Q5",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 5",
+    "question": "So với người đi vay, sự chênh lệch giữa người gửi tiền tiết kiệm và người vay vốn trong ngân hàng có ý nghĩa gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ngân hàng chỉ hoạt động từ thiện và không tính chi phí vận hành nào",
+      "Người gửi tiền luôn mất hết vốn gốc khi gửi tại ngân hàng được cấp phép",
+      "Người vay vốn không bao giờ phải trả tiền gốc nếu kinh doanh thành công",
+      "Người gửi tiền nhận lãi suất tiết kiệm an toàn; người vay có vốn mở rộng kinh doanh hoặc phục vụ nhu cầu chính đáng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 15",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Người gửi tiền nhận lãi suất tiết kiệm an toàn; người vay có vốn mở rộng kinh doanh hoặc phục vụ nhu cầu chính đáng",
+    "hint": "Cả ba bên (người gửi, ngân hàng, người vay) đều đạt được lợi ích hợp pháp.",
+    "explanation": "Hoạt động tín dụng ngân hàng giúp người gửi có thu nhập lãi an toàn, người vay tiếp cận vốn kịp thời và ngân hàng duy trì hoạt động từ chênh lệch lãi suất hợp lí."
   },
   {
     "id": "EconLaw10_W15_Q6",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 6",
+    "question": "Hành vi 'tín dụng đen' (cho vay nặng lãi ngoài pháp luật) gây ra tác hại nghiêm trọng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giúp người vay tiết kiệm chi phí hơn nhiều so với vay tại ngân hàng chính thống",
+      "Góp phần tăng nguồn thu thuế ổn định cho ngân sách nhà nước",
+      "Lãi suất cắt cổ, đe dọa an ninh trật tự, đẩy người vay vào vòng xoáy nợ nần và mất khả năng chi trả",
+      "Được pháp luật bảo vệ và khuyến khích mở rộng ở các khu dân cư"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 15",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Lãi suất cắt cổ, đe dọa an ninh trật tự, đẩy người vay vào vòng xoáy nợ nần và mất khả năng chi trả",
+    "hint": "Khác xa tín dụng chính thống ở lãi suất phi pháp và cách đòi nợ trái luật.",
+    "explanation": "Tín dụng đen lợi dụng khó khăn của người dân để áp lãi suất cực cao và dùng biện pháp đòi nợ trái pháp luật, gây bất ổn xã hội và hủy hoại kinh tế gia đình người vay."
   },
   {
     "id": "EconLaw10_W15_Q7",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 7",
+    "question": "Một gia đình nông dân vay vốn từ Ngân hàng Chính sách xã hội với lãi suất ưu đãi để mua giống bò sữa phát triển kinh tế hộ. Việc làm này minh họa vai trò nào của tín dụng?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thúc đẩy tiêu dùng xa xỉ lãng phí ở khu vực nông thôn",
+      "Gây méo mó thị trường chứng khoán trong nước",
+      "Hỗ trợ tạo sinh kế, nâng cao đời sống và giảm nghèo bền vững",
+      "Thực hiện nghĩa vụ nộp thuế thu nhập cá nhân bắt buộc"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 15",
-    "category": "knowledge"
+    "correctAnswer": "Hỗ trợ tạo sinh kế, nâng cao đời sống và giảm nghèo bền vững",
+    "hint": "Tín dụng ưu đãi của Nhà nước hướng tới các đối tượng khó khăn.",
+    "explanation": "Tín dụng chính sách giúp hộ nghèo, cận nghèo và học sinh sinh viên khó khăn có nguồn vốn vươn lên ổn định cuộc sống và phát triển kinh tế bền vững."
   },
   {
     "id": "EconLaw10_W15_Q8",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 8",
+    "question": "Nghĩa vụ quan trọng nhất của người đi vay nhằm giữ vững chữ tín trong quan hệ tín dụng là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Dùng toàn bộ vốn vay sản xuất để đánh bạc hoặc đầu cơ trái phép",
+      "Chuyển sang nơi ở khác mà không thông báo cho ngân hàng khi sắp đến hạn trả nợ",
+      "Cố tình trễ hạn nhiều lần vì nghĩ ngân hàng sẽ tự xóa nợ",
+      "Sử dụng vốn vay đúng mục đích và thanh toán đầy đủ gốc, lãi đúng thời hạn cam kết"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 15",
-    "category": "knowledge"
+    "correctAnswer": "Sử dụng vốn vay đúng mục đích và thanh toán đầy đủ gốc, lãi đúng thời hạn cam kết",
+    "hint": "Lịch sử tín dụng tốt giúp em dễ dàng vay vốn khi cần trong tương lai.",
+    "explanation": "Người vay có trách nhiệm sử dụng vốn đúng mục đích, trả nợ gốc và lãi đúng hạn để bảo đảm uy tín tín dụng cá nhân và an toàn cho hệ thống tài chính."
   },
   {
     "id": "EconLaw10_W15_Q9",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 9",
+    "question": "Điểm tín dụng (lịch sử trả nợ) tốt trên hệ thống thông tin tín dụng (CIC) mang lại lợi ích gì cho khách hàng?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Dễ dàng được duyệt vay hơn với thủ tục nhanh chóng và mức lãi suất cạnh tranh",
+      "Không cần cung cấp căn cước công dân khi làm giao dịch tài chính",
+      "Được tự ý rút tiền từ tài khoản của người khác tại cùng ngân hàng",
+      "Được miễn hoàn toàn nghĩa vụ trả nợ gốc trong lần vay tiếp theo"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 15",
-    "category": "knowledge"
+    "correctAnswer": "Dễ dàng được duyệt vay hơn với thủ tục nhanh chóng và mức lãi suất cạnh tranh",
+    "hint": "Uy tín tài chính tích lũy qua việc trả nợ đúng hạn.",
+    "explanation": "Người có lịch sử tín dụng tốt chứng minh khả năng và thiện chí trả nợ cao, giúp các tổ chức tín dụng tin tưởng cấp hạn mức và ưu đãi lãi suất phù hợp hơn."
   },
   {
     "id": "EconLaw10_W15_Q10",
     "week": 15,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Tín dụng và vai trò của tín dụng",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 15 - Câu hỏi 10",
+    "question": "Một bạn trẻ quyết định vay tiền qua ứng dụng trực tuyến không rõ pháp nhân vì quảng cáo 'không cần thẩm định, giải ngân sau 5 phút'. Rủi ro lớn nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Không thể mua được hàng hóa tại bất kì siêu thị nào trong thành phố",
+      "Lãi suất và phí ẩn cực cao, nguy cơ lộ lọt dữ liệu cá nhân và bị quấy rối khi đòi nợ",
+      "Bị bắt buộc phải gửi tiết kiệm thêm tiền vào ngân hàng trung ương",
+      "Bị hủy ngay lập tức bằng tốt nghiệp trung học phổ thông"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 15",
-    "category": "knowledge"
+    "correctAnswer": "Lãi suất và phí ẩn cực cao, nguy cơ lộ lọt dữ liệu cá nhân và bị quấy rối khi đòi nợ",
+    "hint": "Cẩn trọng với các app tín dụng đen đội lốt công nghệ.",
+    "explanation": "Các ứng dụng cho vay không được cấp phép thường cài phí ẩn, lãi suất vượt trần pháp luật, đánh cắp danh bạ/ảnh cá nhân và đe dọa tinh thần người vay cùng người thân."
   },
   {
     "id": "EconLaw10_W16_Q1",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 1",
+    "question": "Bốn hình thức dịch vụ tín dụng phổ biến trong chương trình GDKT & PL 10 bao gồm những loại nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tín dụng ngắn hạn, tín dụng miễn phí, tín dụng vĩnh viễn và tín dụng ngầm",
+      "Tín dụng tiền mặt, tín dụng vàng miếng, tín dụng đất đai và tín dụng lao động",
+      "Tín dụng ngân hàng, tín dụng nhà nước, tín dụng thương mại và tín dụng tiêu dùng",
+      "Tín dụng thuế vụ, tín dụng giao thông, tín dụng y tế và tín dụng giáo dục"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tín dụng ngân hàng, tín dụng nhà nước, tín dụng thương mại và tín dụng tiêu dùng",
+    "hint": "Nhớ bốn chủ thể/mục đích chính cung cấp tín dụng hợp pháp.",
+    "explanation": "Các dịch vụ tín dụng phổ biến gồm: tín dụng ngân hàng, tín dụng nhà nước, tín dụng thương mại và tín dụng tiêu dùng."
   },
   {
     "id": "EconLaw10_W16_Q2",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 2",
+    "question": "Hình thức cho vay mà người vay phải dùng tài sản có giá trị (như quyền sử dụng đất, nhà ở, sổ tiết kiệm) để bảo đảm nghĩa vụ trả nợ gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cho vay thế chấp",
+      "Mua bán trả chậm không giấy tờ",
+      "Cho vay hỗ trợ khẩn cấp không hoàn trả",
+      "Cho vay tín chấp"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Cho vay thế chấp",
+    "hint": "Có tài sản bảo đảm để giảm rủi ro cho bên cho vay.",
+    "explanation": "Cho vay thế chấp yêu cầu người vay có tài sản bảo đảm hợp pháp, thường cho phép vay số tiền lớn, thời hạn dài và lãi suất thấp hơn vay tín chấp."
   },
   {
     "id": "EconLaw10_W16_Q3",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 3",
+    "question": "Hình thức cho vay dựa hoàn toàn vào uy tín cá nhân, thu nhập và khả năng trả nợ mà không cần tài sản bảo đảm gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cho vay tín chấp",
+      "Cho vay thế chấp",
+      "Cầm cố phương tiện giao thông",
+      "Tín dụng nhà nước bằng trái phiếu"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Cho vay tín chấp",
+    "hint": "Chủ yếu căn cứ bảng lương và lịch sử tín dụng.",
+    "explanation": "Cho vay tín chấp không đòi hỏi tài sản bảo đảm mà xét duyệt dựa trên uy tín, thu nhập ổn định và lịch sử trả nợ, nên hạn mức thường nhỏ hơn và lãi suất cao hơn thế chấp."
   },
   {
     "id": "EconLaw10_W16_Q4",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 4",
+    "question": "Doanh nghiệp cung ứng vật liệu xây dựng cho phép công ty xây dựng mua chịu xi măng và thanh toán toàn bộ sau 60 ngày. Đây là hình thức tín dụng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tín dụng nhà nước",
+      "Tín dụng thương mại",
+      "Tín dụng ngân hàng thế chấp",
+      "Tín dụng tiêu dùng cá nhân"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tín dụng thương mại",
+    "hint": "Diễn ra trực tiếp giữa các doanh nghiệp qua việc mua bán chịu hàng hóa.",
+    "explanation": "Tín dụng thương mại là quan hệ tín dụng giữa các doanh nghiệp được thực hiện dưới hình thức mua bán chịu hàng hóa, giúp hỗ trợ luân chuyển vốn và thúc đẩy tiêu thụ."
   },
   {
     "id": "EconLaw10_W16_Q5",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 5",
+    "question": "Chính phủ phát hành trái phiếu Chính phủ để huy động vốn xây dựng hạ tầng giao thông quốc gia thuộc hình thức tín dụng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tín dụng thương mại",
+      "Tín dụng nhà nước",
+      "Tín dụng tiêu dùng",
+      "Tín dụng đen"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tín dụng nhà nước",
+    "hint": "Nhà nước đóng vai trò người đi vay (hoặc cho vay ưu đãi).",
+    "explanation": "Tín dụng nhà nước gồm hoạt động Nhà nước đi vay (phát hành trái phiếu, tín phiếu kho bạc) và Nhà nước cho vay ưu đãi qua các quỹ/ngân hàng chính sách."
   },
   {
     "id": "EconLaw10_W16_Q6",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 6",
+    "question": "Chị Lan sử dụng thẻ tín dụng ngân hàng mua một chiếc tủ lạnh và trả góp dần trong 6 tháng. Đây là biểu hiện của hình thức tín dụng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế giá trị gia tăng trả chậm",
+      "Tín dụng thương mại giữa doanh nghiệp",
+      "Tín dụng tiêu dùng",
+      "Tín dụng nhà nước đầu tư công"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tín dụng tiêu dùng",
+    "hint": "Mục đích là đáp ứng nhu cầu sinh hoạt của cá nhân/hộ gia đình.",
+    "explanation": "Tín dụng tiêu dùng là hình thức cấp tín dụng cho cá nhân, hộ gia đình (qua thẻ tín dụng, vay trả góp, công ty tài chính) nhằm mua sắm hàng hóa, dịch vụ sinh hoạt."
   },
   {
     "id": "EconLaw10_W16_Q7",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 7",
+    "question": "Nếu sử dụng thẻ tín dụng để chi tiêu nhưng KHÔNG thanh toán đầy đủ dư nợ khi đến hạn miễn lãi, điều gì thường xảy ra?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chủ thẻ được miễn toàn bộ số tiền gốc đã mua sắm trước đó",
+      "Lãi suất thẻ tín dụng tự động giảm xuống mức 0% vĩnh viễn",
+      "Ngân hàng tự động tặng thêm tiền thưởng vào thẻ để khuyến khích tiêu xài",
+      "Chủ thẻ phải chịu lãi suất cao trên dư nợ và có thể phát sinh phí phạt trả chậm, ảnh hưởng điểm tín dụng"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chủ thẻ phải chịu lãi suất cao trên dư nợ và có thể phát sinh phí phạt trả chậm, ảnh hưởng điểm tín dụng",
+    "hint": "Tiện lợi 'chi tiêu trước, trả tiền sau' đòi hỏi kỉ luật thanh toán đúng hạn.",
+    "explanation": "Thẻ tín dụng chỉ miễn lãi trong thời hạn nhất định (thường 45–55 ngày). Trả chậm hoặc không trả đủ sẽ phát sinh lãi suất rất cao và ảnh hưởng xấu tới lịch sử tín dụng."
   },
   {
     "id": "EconLaw10_W16_Q8",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 8",
+    "question": "Ưu điểm nổi bật của việc mua trả góp hàng hóa tiêu dùng (ví dụ laptop học tập) qua công ty tài chính uy tín là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giúp người mua tiếp cận ngay sản phẩm cần thiết khi chưa đủ toàn bộ tiền mặt một lúc",
+      "Làm giảm vĩnh viễn giá gốc sản phẩm xuống bằng một nửa giá niêm yết",
+      "Miễn hoàn toàn nghĩa vụ thanh toán nếu không còn thích sử dụng sản phẩm",
+      "Cho phép người mua không cần đọc hợp đồng hay quan tâm mức lãi suất"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Giúp người mua tiếp cận ngay sản phẩm cần thiết khi chưa đủ toàn bộ tiền mặt một lúc",
+    "hint": "Chia nhỏ khoản thanh toán theo từng tháng cho dễ cân đối thu chi.",
+    "explanation": "Mua trả góp giúp giảm áp lực tài chính ban đầu đối với các món đồ thiết yếu giá trị lớn, nhưng người mua phải tính toán kĩ khả năng trả hàng tháng và lãi/phí thực tế."
   },
   {
     "id": "EconLaw10_W16_Q9",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 9",
+    "question": "Một sinh viên thuộc hộ gia đình có hoàn cảnh khó khăn được vay vốn học tập lãi suất thấp từ Ngân hàng Chính sách xã hội để đóng học phí đại học. Đây là dịch vụ tín dụng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tín dụng thế chấp bất động sản thương mại",
+      "Tín dụng nhà nước (tín dụng chính sách ưu đãi)",
+      "Tín dụng tiêu dùng qua thẻ tín dụng quốc tế",
+      "Tín dụng thương mại mua chịu sách vở"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tín dụng nhà nước (tín dụng chính sách ưu đãi)",
+    "hint": "Nhằm mục tiêu an sinh và hỗ trợ giáo dục cho đối tượng yếu thế.",
+    "explanation": "Chương trình cho vay học sinh, sinh viên qua Ngân hàng Chính sách xã hội là một trong những hình thức tín dụng nhà nước nhân văn, giúp tiếp sức cho người học."
   },
   {
     "id": "EconLaw10_W16_Q10",
     "week": 16,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Các dịch vụ tín dụng phổ biến",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 16 - Câu hỏi 10",
+    "question": "Khi ký hợp đồng vay trả góp điện thoại với quảng cáo 'lãi suất 0%', người tiêu dùng cẩn trọng cần kiểm tra kĩ điều khoản nào nhất?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Các loại phí dịch vụ, phí bảo hiểm khoản vay, phí phạt trả chậm và tổng số tiền thực tế phải trả so với mua thẳng",
+      "Màu sắc của chiếc bút mà nhân viên tư vấn dùng để kí hợp đồng",
+      "Số lượng chi nhánh cửa hàng đó có mặt tại các quốc gia châu Âu",
+      "Tên đầy đủ của người sáng lập ra hãng sản xuất điện thoại"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 16",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Các loại phí dịch vụ, phí bảo hiểm khoản vay, phí phạt trả chậm và tổng số tiền thực tế phải trả so với mua thẳng",
+    "hint": "Đôi khi 'lãi 0%' vẫn đi kèm phí hồ sơ hoặc chênh lệch giá trả góp.",
+    "explanation": "Trước khi kí hợp đồng trả góp, cần đọc kĩ tổng chi phí thực tế (phí chuyển đổi, phí bảo hiểm, phí quản lí, điều khoản phạt trễ hạn) để tránh vượt khả năng chi trả."
   },
   {
     "id": "EconLaw10_W17_Q1",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 1",
+    "question": "Kế hoạch tài chính cá nhân là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giấy xác nhận số tiền thuế thu nhập mà công ty nộp cho Nhà nước",
+      "Hợp đồng mua bán chịu nguyên liệu giữa hai doanh nghiệp sản xuất",
+      "Bản kế hoạch thu chi, tiết kiệm và đầu tư nhằm quản lí tiền bạc hiệu quả để đạt mục tiêu tài chính của bản thân",
+      "Bản danh sách tất cả các món đồ xa xỉ muốn mua ngay trong tuần này"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Bản kế hoạch thu chi, tiết kiệm và đầu tư nhằm quản lí tiền bạc hiệu quả để đạt mục tiêu tài chính của bản thân",
+    "hint": "Giúp em chủ động cân đối thu - chi và hiện thực hóa mục tiêu cá nhân.",
+    "explanation": "Lập kế hoạch tài chính cá nhân là việc xác định các mục tiêu tài chính và sắp xếp cách kiếm tiền, chi tiêu, tiết kiệm, đầu tư hợp lí để đạt được mục tiêu đó."
   },
   {
     "id": "EconLaw10_W17_Q2",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 2",
+    "question": "Đối với học sinh phổ thông, các loại kế hoạch tài chính cá nhân thường được chia theo thời hạn nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ một loại duy nhất là kế hoạch theo từng giờ trong ngày",
+      "Ngắn hạn không cần mục tiêu, dài hạn không cần tiết kiệm",
+      "Ngắn hạn (5 năm), trung hạn (20 năm) và dài hạn (50 năm)",
+      "Ngắn hạn (dưới 3 tháng), trung hạn (từ 3 đến 6 tháng) và dài hạn (trên 6 tháng)"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Ngắn hạn (dưới 3 tháng), trung hạn (từ 3 đến 6 tháng) và dài hạn (trên 6 tháng)",
+    "hint": "Gắn với chu kì học tập và khả năng tích lũy của học sinh.",
+    "explanation": "Trong SGK GDKT & PL 10, mục tiêu tài chính của học sinh thường chia làm 3 loại: ngắn hạn (dưới 3 tháng), trung hạn (3 đến 6 tháng) và dài hạn (trên 6 tháng)."
   },
   {
     "id": "EconLaw10_W17_Q3",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 3",
+    "question": "Mục tiêu nào sau đây phù hợp với kế hoạch tài chính cá nhân ngắn hạn của một học sinh lớp 10?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tích lũy 5 tỉ đồng trong 1 tháng để mua một căn nhà mặt phố",
+      "Góp vốn thành lập tập đoàn viễn thông toàn cầu trong năm nay",
+      "Chuẩn bị quỹ hưu trí sau 40 năm làm việc trong tương lai",
+      "Tiết kiệm 300.000 đồng trong 2 tháng để mua bộ sách tham khảo và dụng cụ học tập mới"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tiết kiệm 300.000 đồng trong 2 tháng để mua bộ sách tham khảo và dụng cụ học tập mới",
+    "hint": "Vừa có thời gian dưới 3 tháng, vừa thực tế với khả năng của học sinh.",
+    "explanation": "Mục tiêu tiết kiệm 300.000 đồng trong 2 tháng là cụ thể, đo lường được, vừa sức và đúng khung thời gian ngắn hạn (dưới 3 tháng)."
   },
   {
     "id": "EconLaw10_W17_Q4",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 4",
+    "question": "Quy trình chuẩn để lập và thực hiện kế hoạch tài chính cá nhân gồm mấy bước cơ bản?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "4 bước: Vay bạn bè, chi vượt thu nhập, hoãn trả nợ và đổi mục tiêu liên tục",
+      "3 bước: Bỏ qua ghi chép chi tiêu, giấu tiền mặt và không đặt mục tiêu",
+      "4 bước: Xác định mục tiêu và thời hạn; Theo dõi, kiểm soát thu chi; Thiết lập quy tắc thu chi; Tuân thủ kế hoạch",
+      "2 bước: Vay tiền ngay lập tức và mua hết những gì mình thích"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "4 bước: Xác định mục tiêu và thời hạn; Theo dõi, kiểm soát thu chi; Thiết lập quy tắc thu chi; Tuân thủ kế hoạch",
+    "hint": "Bắt đầu từ mục tiêu, ghi chép thu chi, đặt quy tắc và giữ kỉ luật.",
+    "explanation": "4 bước lập kế hoạch tài chính cá nhân: (1) Xác định mục tiêu và thời hạn; (2) Theo dõi và kiểm soát thu chi cá nhân; (3) Thiết lập quy tắc thu chi cá nhân; (4) Tuân thủ kế hoạch tài chính cá nhân."
   },
   {
     "id": "EconLaw10_W17_Q5",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 5",
+    "question": "Trong quy tắc quản lí chi tiêu phổ biến 50/30/20, tỷ lệ phân bổ thu nhập lần lượt dành cho những nhóm nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "50% mua trả góp, 30% nộp phạt trễ hạn, 20% dùng cho học tập",
+      "50% nhu cầu thiết yếu, 30% mong muốn cá nhân, 20% tiết kiệm/dự phòng/đầu tư",
+      "50% tiết kiệm, 30% nộp thuế thu nhập, 20% chi cho mọi nhu cầu sống",
+      "50% giải trí xa xỉ, 30% cho bạn bè vay, 20% ăn uống hằng ngày"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "50% nhu cầu thiết yếu, 30% mong muốn cá nhân, 20% tiết kiệm/dự phòng/đầu tư",
+    "hint": "Ưu tiên lớn nhất cho nhu cầu thiết yếu, giữ lại phần cố định để tiết kiệm.",
+    "explanation": "Quy tắc 50/30/20 giúp cân đối ngân sách: 50% chi nhu cầu thiết yếu (ăn ở, đi lại, học tập), 30% chi mong muốn linh hoạt (giải trí, sở thích), 20% dành cho tiết kiệm và mục tiêu tài chính."
   },
   {
     "id": "EconLaw10_W17_Q6",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 6",
+    "question": "Phân biệt giữa 'nhu cầu thiết yếu' và 'mong muốn cá nhân' giúp ích gì cho việc lập kế hoạch tài chính?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Khiến em luôn phải mua những món đồ đắt tiền theo xu hướng mạng xã hội",
+      "Giúp em ngừng hoàn toàn việc ăn uống và học tập hằng ngày",
+      "Loại bỏ hoàn toàn nhu cầu ghi chép sổ thu chi hàng tháng",
+      "Giúp ưu tiên chi cho những thứ thật sự cần thiết trước, hạn chế mua sắm bốc đồng"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Giúp ưu tiên chi cho những thứ thật sự cần thiết trước, hạn chế mua sắm bốc đồng",
+    "hint": "Ví dụ: sách giáo khoa là thiết yếu, chiếc ốp điện thoại phiên bản giới hạn là mong muốn.",
+    "explanation": "Hiểu rõ thiết yếu và mong muốn giúp phân bổ tiền hợp lí, tránh rơi vào cảnh thiếu hụt cho việc cần thiết vì lỡ chi quá tay cho sở thích nhất thời."
   },
   {
     "id": "EconLaw10_W17_Q7",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 7",
+    "question": "Nếu một học sinh có tổng thu (tiền ăn sáng còn dư, tiền thưởng, việc phụ giúp hợp lí) là 1.000.000 đồng/tháng và đặt mục tiêu tiết kiệm 20% mỗi tháng, sau 5 tháng (không tính lãi) em tích lũy được bao nhiêu?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "500.000 đồng",
+      "1.000.000 đồng",
+      "200.000 đồng",
+      "1.200.000 đồng"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 17",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "1.000.000 đồng",
+    "hint": "20% của 1.000.000 là 200.000 đồng/tháng; nhân với 5 tháng.",
+    "explanation": "Mỗi tháng tiết kiệm 20% × 1.000.000 = 200.000 đồng. Sau 5 tháng sẽ có 200.000 × 5 = 1.000.000 đồng."
   },
   {
     "id": "EconLaw10_W17_Q8",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 8",
+    "question": "Vì sao việc lập một 'quỹ dự phòng nhỏ' là thói quen tài chính khôn ngoan?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để dùng hết vào những đợt giảm giá siêu tốc cuối tuần",
+      "Để thay thế hoàn toàn nghĩa vụ học tập của học sinh",
+      "Để chứng minh rằng mình không cần phải học cách quản lí thu chi",
+      "Để chủ động ứng phó khi xảy ra sự cố bất ngờ như hỏng xe, ốm đau nhẹ hoặc mua dụng cụ học tập đột xuất"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 17",
-    "category": "knowledge"
+    "correctAnswer": "Để chủ động ứng phó khi xảy ra sự cố bất ngờ như hỏng xe, ốm đau nhẹ hoặc mua dụng cụ học tập đột xuất",
+    "hint": "Cuộc sống luôn có những khoản phát sinh không lường trước.",
+    "explanation": "Quỹ dự phòng giúp em chủ động tài chính khi gặp tình huống bất ngờ mà không phải vay mượn gấp hoặc ảnh hưởng tới kế hoạch chi tiêu thiết yếu."
   },
   {
     "id": "EconLaw10_W17_Q9",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 9",
+    "question": "Thói quen nào sau đây hỗ trợ tốt nhất cho bước 'theo dõi và kiểm soát thu chi'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ghi chép lại đầy đủ các khoản thu và chi hằng ngày vào sổ tay hoặc ứng dụng quản lí chi tiêu",
+      "Vứt bỏ toàn bộ hóa đơn mua sắm và không kiểm tra số dư ví tiền",
+      "Chi tiêu tùy hứng hết tiền rồi mới hỏi xin thêm từ bố mẹ",
+      "Chỉ ước lượng trong đầu vào cuối năm xem mình đã tiêu những gì"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 17",
-    "category": "knowledge"
+    "correctAnswer": "Ghi chép lại đầy đủ các khoản thu và chi hằng ngày vào sổ tay hoặc ứng dụng quản lí chi tiêu",
+    "hint": "Số liệu rõ ràng giúp nhận ra khoản nào đang bị rò rỉ.",
+    "explanation": "Ghi chép thu chi đều đặn giúp em nhìn rõ dòng tiền của mình, phát hiện các khoản chi lãng phí và điều chỉnh kịp thời."
   },
   {
     "id": "EconLaw10_W17_Q10",
     "week": 17,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Lập kế hoạch tài chính cá nhân",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 17 - Câu hỏi 10",
+    "question": "Khi kế hoạch tài chính bị chệch hướng do một tháng em lỡ chi quá tay cho liên hoan cùng bạn bè, cách xử lí tích cực và có kỉ luật nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vay nóng bạn bè thêm tiền để tiếp tục mua sắm bù đắp cảm xúc",
+      "Đánh giá lại nguyên nhân, cắt giảm một số khoản chi mong muốn trong tháng tới để bù lại phần thâm hụt",
+      "Cắt giảm hoàn toàn các bữa ăn dinh dưỡng hằng ngày để dồn tiền thật nhanh",
+      "Bỏ luôn toàn bộ kế hoạch tài chính vì nghĩ mình không thể tiết kiệm được nữa"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 17",
-    "category": "knowledge"
+    "correctAnswer": "Đánh giá lại nguyên nhân, cắt giảm một số khoản chi mong muốn trong tháng tới để bù lại phần thâm hụt",
+    "hint": "Linh hoạt điều chỉnh nhưng giữ vững mục tiêu, không cực đoan.",
+    "explanation": "Khi phát sinh lệch kế hoạch, cần bình tĩnh rà soát nguyên nhân, giảm hợp lí các khoản không thiết yếu ở tháng sau (không nhịn ăn gây hại sức khỏe) để quay lại đúng lộ trình."
   },
   {
     "id": "EconLaw10_W18_Q1",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 1",
+    "question": "Nhận định nào sau đây thể hiện mối liên hệ chặt chẽ giữa Thuế và Ngân sách nhà nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế hoàn toàn tách rời, không nộp vào ngân sách nhà nước",
+      "Thuế là nguồn thu chủ yếu nhất hình thành nên quỹ ngân sách nhà nước",
+      "Ngân sách nhà nước chỉ dùng để cho các hộ gia đình vay tiền tiêu dùng",
+      "Ngân sách nhà nước là nguồn duy nhất tạo ra thuế thu nhập cá nhân"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thuế là nguồn thu chủ yếu nhất hình thành nên quỹ ngân sách nhà nước",
+    "hint": "Phần lớn tiền trong NSNN đến từ đâu?",
+    "explanation": "Thuế là khoản thu bắt buộc, ổn định và chiếm tỷ trọng lớn nhất trong tổng thu ngân sách nhà nước, giúp Nhà nước có nguồn lực chi cho xã hội."
   },
   {
     "id": "EconLaw10_W18_Q2",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 2",
+    "question": "Cặp thuế nào sau đây phân loại ĐÚNG theo thứ tự: 1 thuế trực thu - 1 thuế gián thu?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế thu nhập cá nhân - Thuế giá trị gia tăng",
+      "Thuế thu nhập doanh nghiệp - Thuế thu nhập cá nhân",
+      "Thuế bảo vệ môi trường - Thuế xuất khẩu",
+      "Thuế giá trị gia tăng - Thuế tiêu thụ đặc biệt"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thuế thu nhập cá nhân - Thuế giá trị gia tăng",
+    "hint": "Đầu tiên đánh trực tiếp vào thu nhập, thứ hai cộng trong giá bán hàng hóa.",
+    "explanation": "Thuế thu nhập cá nhân là thuế trực thu (người nộp đồng thời là người chịu thuế); thuế giá trị gia tăng là thuế gián thu (người bán nộp thay, người mua chịu thuế)."
   },
   {
     "id": "EconLaw10_W18_Q3",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 3",
+    "question": "So sánh mô hình Doanh nghiệp tư nhân và Công ty cổ phần, nhận định nào sau đây là ĐÚNG?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công ty cổ phần không có tư cách pháp nhân còn doanh nghiệp tư nhân có tư cách pháp nhân",
+      "Cả hai mô hình đều giới hạn tối đa đúng 50 thành viên góp vốn",
+      "Doanh nghiệp tư nhân do 1 cá nhân làm chủ và chịu trách nhiệm vô hạn; công ty cổ phần có tối thiểu 3 cổ đông và chịu trách nhiệm hữu hạn",
+      "Doanh nghiệp tư nhân được phát hành cổ phiếu rộng rãi còn công ty cổ phần thì không"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 18",
-    "category": "knowledge"
+    "correctAnswer": "Doanh nghiệp tư nhân do 1 cá nhân làm chủ và chịu trách nhiệm vô hạn; công ty cổ phần có tối thiểu 3 cổ đông và chịu trách nhiệm hữu hạn",
+    "hint": "Xét về số lượng chủ sở hữu, trách nhiệm tài sản và quyền phát hành cổ phiếu.",
+    "explanation": "Doanh nghiệp tư nhân: 1 cá nhân, trách nhiệm vô hạn, không có tư cách pháp nhân. Công ty cổ phần: từ 3 cổ đông trở lên, trách nhiệm hữu hạn, có tư cách pháp nhân và được phát hành cổ phiếu."
   },
   {
     "id": "EconLaw10_W18_Q4",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 4",
+    "question": "Công ty A mua trả chậm lô nguyên liệu trị giá 2 tỷ đồng từ Công ty B (sau 90 ngày thanh toán). Đồng thời công ty A vay thêm 1 tỷ đồng từ ngân hàng để trả lương công nhân. Công ty A đang sử dụng hai dịch vụ tín dụng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tín dụng đen và tín dụng nhà nước",
+      "Tín dụng tiêu dùng và tín dụng thương mại",
+      "Tín dụng thương mại và tín dụng ngân hàng",
+      "Tín dụng nhà nước và tín dụng tiêu dùng"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tín dụng thương mại và tín dụng ngân hàng",
+    "hint": "Mua chịu hàng giữa hai doanh nghiệp và vay vốn qua ngân hàng thương mại.",
+    "explanation": "Mua trả chậm nguyên liệu giữa hai doanh nghiệp là tín dụng thương mại; vay tiền trực tiếp từ ngân hàng là tín dụng ngân hàng."
   },
   {
     "id": "EconLaw10_W18_Q5",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 5",
+    "question": "Điểm giống nhau giữa thuế và tín dụng nhà nước là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đều là công cụ tài chính giúp Nhà nước huy động nguồn lực phục vụ phát triển kinh tế - xã hội",
+      "Đều chỉ nhằm phục vụ nhu cầu chi tiêu sinh hoạt của hộ gia đình",
+      "Đều mang tính bắt buộc và không bao giờ hoàn trả cho người đóng tiền",
+      "Đều do các công ty tài chính tư nhân tự ý quyết định mức lãi suất"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 18",
-    "category": "knowledge"
+    "correctAnswer": "Đều là công cụ tài chính giúp Nhà nước huy động nguồn lực phục vụ phát triển kinh tế - xã hội",
+    "hint": "Một cái không hoàn trả trực tiếp, một cái có hoàn trả cả gốc lẫn lãi.",
+    "explanation": "Cả thuế và tín dụng nhà nước (như trái phiếu Chính phủ) đều giúp Nhà nước huy động vốn đầu tư hạ tầng và điều tiết vĩ mô. Tuy nhiên thuế bắt buộc không hoàn trả trực tiếp, còn trái phiếu có hoàn trả gốc và lãi."
   },
   {
     "id": "EconLaw10_W18_Q6",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 6",
+    "question": "Vì sao một doanh nghiệp làm ăn hiệu quả không chỉ quan tâm đến lợi nhuận trước mắt mà còn chú trọng đạo đức kinh doanh và trách nhiệm xã hội?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để giữ vững uy tín thương hiệu, tuân thủ pháp luật và phát triển bền vững lâu dài",
+      "Để được miễn toàn bộ các loại thuế thu nhập doanh nghiệp hàng năm",
+      "Để tránh hoàn toàn sự cạnh tranh từ các doanh nghiệp cùng ngành",
+      "Vì pháp luật cấm doanh nghiệp thu lợi nhuận từ sản xuất kinh doanh"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Để giữ vững uy tín thương hiệu, tuân thủ pháp luật và phát triển bền vững lâu dài",
+    "hint": "Lợi nhuận bền vững luôn đi cùng niềm tin khách hàng và cộng đồng.",
+    "explanation": "Uy tín, chất lượng, bảo vệ môi trường và chăm lo người lao động giúp doanh nghiệp phát triển ổn định, tránh khủng hoảng truyền thông và rủi ro pháp lí."
   },
   {
     "id": "EconLaw10_W18_Q7",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 7",
+    "question": "Học sinh lớp 10 có thể sử dụng quy tắc 50/30/20 kết hợp với kiến thức về tín dụng để tránh rủi ro tài chính nào trong tương lai?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tránh chi tiêu vượt thu nhập, có quỹ dự phòng và không rơi vào nợ xấu hoặc tín dụng đen",
+      "Đảm bảo mọi cổ phiếu đầu tư đều sinh lời 100% mỗi tháng",
+      "Không bao giờ phải nộp thuế GTGT khi mua hàng tại siêu thị",
+      "Tránh phải đóng học phí khi theo học các trường đại học công lập"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Tránh chi tiêu vượt thu nhập, có quỹ dự phòng và không rơi vào nợ xấu hoặc tín dụng đen",
+    "hint": "Kỉ luật chi tiêu cá nhân giúp sống chủ động và an toàn trước nợ nần.",
+    "explanation": "Lập kế hoạch thu chi hợp lí và dành quỹ tiết kiệm dự phòng giúp cá nhân kiểm soát tốt ham muốn tiêu dùng, hạn chế vay nóng hoặc lạm dụng thẻ tín dụng dẫn tới nợ xấu."
   },
   {
     "id": "EconLaw10_W18_Q8",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 8",
+    "question": "Khi chọn mua hàng tại cửa hàng bán lẻ có uy tín và nhận hóa đơn GTGT hợp lệ, người tiêu dùng đồng thời góp phần bảo vệ lợi ích nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bảo vệ quyền lợi đổi trả chính đáng của bản thân và chống thất thu thuế cho Nhà nước",
+      "Tăng chi phí lưu thông trung gian không cần thiết cho nền kinh tế",
+      "Giúp cửa hàng tránh hoàn toàn trách nhiệm về nguồn gốc hàng hóa",
+      "Trực tiếp thay đổi mức thuế suất thu nhập cá nhân trên cả nước"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Bảo vệ quyền lợi đổi trả chính đáng của bản thân và chống thất thu thuế cho Nhà nước",
+    "hint": "Hóa đơn vừa là bằng chứng mua hàng vừa giúp ghi nhận đúng doanh thu tính thuế.",
+    "explanation": "Hóa đơn hợp pháp bảo đảm quyền bảo hành/khiếu nại cho người mua và ngăn chặn tình trạng giấu doanh thu trốn thuế của người bán."
   },
   {
     "id": "EconLaw10_W18_Q9",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 9",
+    "question": "Một hộ kinh doanh bánh truyền thống muốn gọi thêm vốn từ 4 nhà đầu tư khác để mở chuỗi 10 cửa hàng, đồng thời bảo vệ tài sản nhà ở riêng của gia đình khỏi rủi ro phá sản. Hướng chuyển đổi phù hợp nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ngừng đăng ký kinh doanh để không phải nộp thuế thu nhập doanh nghiệp",
+      "Giữ nguyên hộ kinh doanh và vay thêm tiền qua tín dụng đen để mở rộng nhanh",
+      "Thành lập doanh nghiệp tư nhân do một người đứng tên để huy động vốn 5 người",
+      "Chuyển đổi lên mô hình công ty TNHH hai thành viên trở lên hoặc công ty cổ phần"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chuyển đổi lên mô hình công ty TNHH hai thành viên trở lên hoặc công ty cổ phần",
+    "hint": "Cần mô hình có tư cách pháp nhân, nhiều thành viên/cổ đông và trách nhiệm hữu hạn.",
+    "explanation": "Chuyển sang công ty TNHH hai thành viên trở lên hoặc công ty cổ phần (5 thành viên/cổ đông đều hợp lệ) giúp tách bạch tài sản cá nhân (trách nhiệm hữu hạn) và nâng cao khả năng huy động vốn, ký kết hợp đồng lớn."
   },
   {
     "id": "EconLaw10_W18_Q10",
     "week": 18,
+    "semester": 1,
+    "stage": 2,
+    "topic": "Ôn tập và kiểm tra cuối học kì 1",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 18 - Câu hỏi 10",
+    "question": "Tổng kết học kì 1 (Phần Kinh tế 10): Mối liên kết đúng nhất giữa các nội dung Kinh tế đã học là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế và ngân sách nhà nước chỉ tồn tại khi không có thị trường và cơ chế giá cả",
+      "Kế hoạch tài chính cá nhân chỉ có tác dụng khi cá nhân đã ngừng hoàn toàn mọi hoạt động tiêu dùng",
+      "Tín dụng ngân hàng thay thế hoàn toàn vai trò của chủ thể sản xuất và tiêu dùng",
+      "Chủ thể kinh tế tương tác trên thị trường qua cơ chế giá cả; Nhà nước điều tiết bằng ngân sách và thuế; doanh nghiệp, tín dụng và kế hoạch tài chính cá nhân thúc đẩy phát triển bền vững"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 18",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chủ thể kinh tế tương tác trên thị trường qua cơ chế giá cả; Nhà nước điều tiết bằng ngân sách và thuế; doanh nghiệp, tín dụng và kế hoạch tài chính cá nhân thúc đẩy phát triển bền vững",
+    "hint": "Nhìn bức tranh toàn cảnh từ vi mô (cá nhân, doanh nghiệp) đến vĩ mô (thị trường, Nhà nước).",
+    "explanation": "Phần Kinh tế 10 kết nối logic từ các hoạt động, chủ thể và cơ chế thị trường sang công cụ điều tiết vĩ mô (NSNN, thuế), mô hình sản xuất kinh doanh, tín dụng và kĩ năng quản trị tài chính cá nhân."
   },
   {
     "id": "EconLaw10_W19_Q1",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 1",
+    "question": "Hệ thống chính trị nước Cộng hòa xã hội chủ nghĩa Việt Nam bao gồm ba bộ phận hợp thành cơ bản nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Các câu lạc bộ doanh nhân, hiệp hội ngành hàng và công ty nước ngoài",
+      "Tòa án nhân dân, Viện kiểm sát nhân dân và các ngân hàng thương mại",
+      "Quốc hội, Chính phủ và các tập đoàn kinh tế tư nhân trong nước",
+      "Đảng Cộng sản Việt Nam, Nhà nước CHXHCN Việt Nam, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Đảng Cộng sản Việt Nam, Nhà nước CHXHCN Việt Nam, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội",
+    "hint": "Ba trụ cột chính dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+    "explanation": "Hệ thống chính trị Việt Nam gồm 3 bộ phận: Đảng Cộng sản Việt Nam (lãnh đạo), Nhà nước CHXHCN Việt Nam (trụ cột/trung tâm), Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội."
   },
   {
     "id": "EconLaw10_W19_Q2",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 2",
+    "question": "Trong hệ thống chính trị nước CHXHCN Việt Nam, bộ phận nào giữ vai trò là trung tâm, trụ cột thực thi quyền lực nhân dân?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam",
+      "Tổng Liên đoàn Lao động Việt Nam",
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+    "hint": "Bộ phận nắm công cụ pháp luật, bộ máy hành chính và bảo đảm thực thi quyền lực công.",
+    "explanation": "Nhà nước CHXHCN Việt Nam là trụ cột, trung tâm của hệ thống chính trị, tổ chức và quản lí xã hội bằng Hiến pháp và pháp luật."
   },
   {
     "id": "EconLaw10_W19_Q3",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 3",
+    "question": "Cơ chế vận hành chung của hệ thống chính trị Việt Nam được khái quát qua công thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tòa án lãnh đạo, Nhân dân quản lí, Nhà nước tư vấn",
+      "Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ",
+      "Mặt trận quản lí, Quốc hội lãnh đạo, Chính phủ làm chủ",
+      "Nhà nước lãnh đạo, doanh nghiệp quản lí, Đảng tư vấn"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ",
+    "hint": "Ba cụm từ quen thuộc nêu rõ vai trò của từng chủ thể.",
+    "explanation": "Hệ thống chính trị Việt Nam vận hành theo cơ chế: Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ, tạo nên sức mạnh đại đoàn kết toàn dân tộc."
   },
   {
     "id": "EconLaw10_W19_Q4",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 4",
+    "question": "Đặc điểm 'tính nhất nguyên chính trị' của hệ thống chính trị Việt Nam thể hiện ở nội dung nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ có một cơ quan nhà nước duy nhất làm tất cả các việc lập pháp và xét xử",
+      "Chỉ có một đảng duy nhất là Đảng Cộng sản Việt Nam giữ vai trò lãnh đạo Nhà nước và xã hội",
+      "Chỉ có một tổ chức đoàn thể duy nhất đại diện cho toàn bộ người dân",
+      "Chỉ có một loại hình kinh tế nhà nước được phép hoạt động"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Chỉ có một đảng duy nhất là Đảng Cộng sản Việt Nam giữ vai trò lãnh đạo Nhà nước và xã hội",
+    "hint": "Gắn với Điều 4 Hiến pháp năm 2013.",
+    "explanation": "Tính nhất nguyên chính trị nghĩa là hệ thống chính trị Việt Nam đặt dưới sự lãnh đạo duy nhất của Đảng Cộng sản Việt Nam, không đa nguyên, đa đảng đối lập."
   },
   {
     "id": "EconLaw10_W19_Q5",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 5",
+    "question": "Vì sao nói hệ thống chính trị nước CHXHCN Việt Nam có 'tính nhân dân sâu sắc'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì chỉ có người dân nông thôn mới được tham gia vào các cơ quan nhà nước",
+      "Vì mọi quyết định pháp luật đều không cần qua Quốc hội xem xét",
+      "Vì tất cả quyền lực nhà nước thuộc về Nhân dân; mọi tổ chức trong hệ thống đều phục vụ lợi ích của Nhân dân",
+      "Vì các cơ quan nhà nước chỉ hoạt động theo quy định của từng gia đình"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Vì tất cả quyền lực nhà nước thuộc về Nhân dân; mọi tổ chức trong hệ thống đều phục vụ lợi ích của Nhân dân",
+    "hint": "Xuất phát từ bản chất Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân.",
+    "explanation": "Tất cả quyền lực nhà nước thuộc về Nhân dân; các tổ chức trong hệ thống chính trị gắn bó mật thiết, lắng nghe và bảo vệ quyền, lợi ích hợp pháp của Nhân dân."
   },
   {
     "id": "EconLaw10_W19_Q6",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 6",
+    "question": "Nguyên tắc 'tập trung dân chủ' trong tổ chức và hoạt động của hệ thống chính trị Việt Nam được hiểu đúng nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Kết hợp dân chủ thảo luận rộng rãi với quyết định theo đa số và chấp hành thống nhất từ cấp dưới đến cấp trên",
+      "Cấp dưới có quyền từ chối thi hành mọi nghị quyết hợp pháp của cấp trên",
+      "Mọi quyết định đều do một cá nhân tự ấn định mà không cần lấy ý kiến tập thể",
+      "Chỉ thảo luận lấy ý kiến chứ không bao giờ ban hành quyết định thống nhất"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Kết hợp dân chủ thảo luận rộng rãi với quyết định theo đa số và chấp hành thống nhất từ cấp dưới đến cấp trên",
+    "hint": "Vừa phát huy trí tuệ tập thể (dân chủ), vừa bảo đảm kỉ luật thống nhất (tập trung).",
+    "explanation": "Tập trung dân chủ bảo đảm việc bàn bạc công khai, dân chủ nhưng khi đã quyết định theo đa số thì thiểu số phục tùng đa số, cấp dưới phục tùng cấp trên."
   },
   {
     "id": "EconLaw10_W19_Q7",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 7",
+    "question": "Mục tiêu chung nhất mà toàn bộ hệ thống chính trị Việt Nam hướng tới là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giữ nguyên cơ cấu kinh tế tự cung tự cấp lâu dài",
+      "Tách biệt hoàn toàn Việt Nam khỏi quan hệ ngoại giao quốc tế",
+      "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+      "Tăng trưởng riêng của một nhóm doanh nghiệp lớn"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 19",
-    "category": "knowledge"
+    "correctAnswer": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+    "hint": "Khẩu hiệu mục tiêu xây dựng đất nước ghi trong Hiến pháp và cương lĩnh.",
+    "explanation": "Toàn bộ hệ thống chính trị thống nhất hoạt động vì mục tiêu xây dựng nước Việt Nam dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
   },
   {
     "id": "EconLaw10_W19_Q8",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 8",
+    "question": "Tổ chức nào sau đây KHÔNG nằm trong ba bộ phận cơ bản của hệ thống chính trị Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công ty cổ phần tư nhân sản xuất đồ uống",
+      "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "Đảng Cộng sản Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Công ty cổ phần tư nhân sản xuất đồ uống",
+    "hint": "Doanh nghiệp tư nhân là chủ thể kinh tế, không phải tổ chức trong hệ thống chính trị.",
+    "explanation": "Công ty cổ phần là tổ chức kinh doanh trên thị trường, không thuộc cơ cấu hệ thống chính trị nước CHXHCN Việt Nam."
   },
   {
     "id": "EconLaw10_W19_Q9",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 9",
+    "question": "Tính thống nhất của hệ thống chính trị Việt Nam được bảo đảm bởi cơ sở nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Việc chỉ cho phép tồn tại duy nhất một cấp chính quyền ở trung ương",
+      "Sự cạnh tranh tranh giành quyền lực đối lập giữa các tổ chức chính trị",
+      "Thống nhất về nền tảng tư tưởng, mục tiêu chính trị, tổ chức và đặt dưới sự lãnh đạo của Đảng",
+      "Mỗi cơ quan tự chọn một mục tiêu và hệ tư tưởng riêng biệt hoàn toàn"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thống nhất về nền tảng tư tưởng, mục tiêu chính trị, tổ chức và đặt dưới sự lãnh đạo của Đảng",
+    "hint": "Các bộ phận phối hợp nhịp nhàng vì chung lợi ích dân tộc.",
+    "explanation": "Các thành viên trong hệ thống chính trị Việt Nam thống nhất về nền tảng tư tưởng (chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh), mục tiêu độc lập dân tộc và chủ nghĩa xã hội."
   },
   {
     "id": "EconLaw10_W19_Q10",
     "week": 19,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Cấu trúc, đặc điểm hệ thống chính trị Việt Nam",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 19 - Câu hỏi 10",
+    "question": "Với tư cách là học sinh lớp 10, em có thể thể hiện trách nhiệm đối với hệ thống chính trị đất nước bằng việc làm phù hợp nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Học tập tốt, chấp hành Hiến pháp và pháp luật, tích cực tham gia hoạt động Đoàn Thanh niên và phản ánh trung thực vấn đề của cộng đồng",
+      "Tự ý kêu gọi bạn bè bỏ qua nội quy nhà trường và an toàn giao thông",
+      "Chia sẻ các thông tin bịa đặt, sai sự thật về cơ quan nhà nước trên mạng xã hội",
+      "Thờ ơ với mọi quy định pháp luật vì cho rằng chưa đủ 18 tuổi"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 19",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Học tập tốt, chấp hành Hiến pháp và pháp luật, tích cực tham gia hoạt động Đoàn Thanh niên và phản ánh trung thực vấn đề của cộng đồng",
+    "hint": "Trách nhiệm công dân trẻ bắt đầu từ chấp hành luật, rèn luyện và tham gia đoàn thể.",
+    "explanation": "Học sinh lớp 10 góp phần xây dựng hệ thống chính trị vững mạnh thông qua học tập, tuân thủ pháp luật, tham gia tích cực phong trào Đoàn và giữ thái độ trách nhiệm trên không gian mạng."
   },
   {
     "id": "EconLaw10_W20_Q1",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 1",
+    "question": "Theo Điều 4 Hiến pháp năm 2013, Đảng Cộng sản Việt Nam là lực lượng giữ vai trò gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tổ chức trung gian tài chính huy động vốn cho doanh nghiệp",
+      "Lực lượng lãnh đạo Nhà nước và xã hội",
+      "Cơ quan hành chính nhà nước cao nhất thực hiện quyền hành pháp",
+      "Cơ quan xét xử tối cao của nước CHXHCN Việt Nam"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Lực lượng lãnh đạo Nhà nước và xã hội",
+    "hint": "Vị thế hiến định của Đảng trong Hiến pháp năm 2013.",
+    "explanation": "Điều 4 Hiến pháp 2013 khẳng định: Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp công nhân, đồng thời là đội tiên phong của Nhân dân lao động và của dân tộc Việt Nam, là lực lượng lãnh đạo Nhà nước và xã hội."
   },
   {
     "id": "EconLaw10_W20_Q2",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 2",
+    "question": "Cũng theo Điều 4 Hiến pháp năm 2013, các tổ chức của Đảng và đảng viên Đảng Cộng sản Việt Nam có nghĩa vụ gì trước pháp luật?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hoạt động trong khuôn khổ Hiến pháp và pháp luật",
+      "Được miễn toàn bộ trách nhiệm pháp lí khi có sai phạm công vụ",
+      "Tự đặt ra hình phạt hình sự riêng thay cho tòa án nhân dân",
+      "Đứng ngoài và không chịu sự điều chỉnh của Hiến pháp, pháp luật"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hoạt động trong khuôn khổ Hiến pháp và pháp luật",
+    "hint": "Tinh thần thượng tôn Hiến pháp và pháp luật áp dụng cho mọi tổ chức, cá nhân.",
+    "explanation": "Khoản 3 Điều 4 Hiến pháp 2013 quy định rõ: Các tổ chức của Đảng và đảng viên Đảng Cộng sản Việt Nam hoạt động trong khuôn khổ Hiến pháp và pháp luật."
   },
   {
     "id": "EconLaw10_W20_Q3",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 3",
+    "question": "Đảng Cộng sản Việt Nam thực hiện sự lãnh đạo đối với Nhà nước và xã hội chủ yếu thông qua những phương thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Làm thay toàn bộ công việc hành chính, xét xử hằng ngày của các cơ quan nhà nước",
+      "Ký hợp đồng lao động trực tiếp cho toàn bộ công nhân trong nước",
+      "Cương lĩnh, đường lối, chủ trương, công tác tổ chức cán bộ, kiểm tra giám sát và sự nêu gương của đảng viên",
+      "Thu thuế trực tiếp từ hộ gia đình và doanh nghiệp thay cho cơ quan thuế"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 20",
-    "category": "knowledge"
+    "correctAnswer": "Cương lĩnh, đường lối, chủ trương, công tác tổ chức cán bộ, kiểm tra giám sát và sự nêu gương của đảng viên",
+    "hint": "Đảng định hướng chiến lược lớn, không làm thay công việc quản lí cụ thể của Nhà nước.",
+    "explanation": "Đảng lãnh đạo bằng cương lĩnh, đường lối, chủ trương lớn; giới thiệu cán bộ đủ phẩm chất năng lực; kiểm tra, giám sát và phát huy vai trò tiền phong, gương mẫu của đảng viên."
   },
   {
     "id": "EconLaw10_W20_Q4",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 4",
+    "question": "Theo Điều 9 Hiến pháp năm 2013, Mặt trận Tổ quốc Việt Nam là tổ chức gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cơ quan quản lí trực tiếp ngân hàng thương mại cổ phần",
+      "Cơ quan lập pháp duy nhất có quyền sửa đổi Hiến pháp",
+      "Tổ chức liên minh chính trị, liên hiệp tự nguyện của tổ chức chính trị, các tổ chức chính trị - xã hội, tổ chức xã hội và các cá nhân tiêu biểu",
+      "Cơ quan thực hành quyền công tố và kiểm sát hoạt động tư pháp"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tổ chức liên minh chính trị, liên hiệp tự nguyện của tổ chức chính trị, các tổ chức chính trị - xã hội, tổ chức xã hội và các cá nhân tiêu biểu",
+    "hint": "Cơ sở chính trị của chính quyền nhân dân, đại diện khối đại đoàn kết toàn dân tộc.",
+    "explanation": "Mặt trận Tổ quốc Việt Nam là cơ sở chính trị của chính quyền nhân dân; đại diện, bảo vệ quyền và lợi ích hợp pháp, chính đáng của Nhân dân; tập hợp, phát huy sức mạnh đại đoàn kết toàn dân tộc."
   },
   {
     "id": "EconLaw10_W20_Q5",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 5",
+    "question": "Nhóm nào sau đây gồm ĐẦY ĐỦ 5 tổ chức chính trị - xã hội là thành viên trực thuộc Mặt trận Tổ quốc Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hội Chữ thập đỏ, Hiệp hội Ngân hàng, Liên đoàn Bóng đá, Hội Nhiếp ảnh, Hội Nhạc sĩ",
+      "Công đoàn, Ngân hàng Nhà nước, Kho bạc Nhà nước, Tổng cục Thuế, Hải quan",
+      "Tổng Liên đoàn Lao động VN, Hội Nông dân VN, Đoàn TNCS Hồ Chí Minh, Hội Liên hiệp Phụ nữ VN, Hội Cựu chiến binh VN",
+      "Quốc hội, Chính phủ, Tòa án nhân dân, Viện kiểm sát nhân dân, Kiểm toán nhà nước"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tổng Liên đoàn Lao động VN, Hội Nông dân VN, Đoàn TNCS Hồ Chí Minh, Hội Liên hiệp Phụ nữ VN, Hội Cựu chiến binh VN",
+    "hint": "Năm đoàn thể lớn đại diện cho công nhân, nông dân, thanh niên, phụ nữ, cựu chiến binh.",
+    "explanation": "Theo Hiến pháp 2013 (Điều 9), 5 tổ chức chính trị - xã hội thành viên của MTTQ Việt Nam gồm: Công đoàn (Tổng Liên đoàn Lao động), Hội Nông dân, Đoàn TNCS Hồ Chí Minh, Hội Liên hiệp Phụ nữ và Hội Cựu chiến binh."
   },
   {
     "id": "EconLaw10_W20_Q6",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 6",
+    "question": "Một trong những chức năng quan trọng của Mặt trận Tổ quốc Việt Nam trong xây dựng Nhà nước pháp quyền là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ban hành lệnh tổng động viên quân sự trên toàn quốc",
+      "Xét xử sơ thẩm và phúc thẩm các vụ án hình sự nghiêm trọng",
+      "Giám sát và phản biện xã hội đối với hoạt động của các cơ quan nhà nước và dự thảo chính sách",
+      "Phê chuẩn quyết toán ngân sách nhà nước hằng năm"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Giám sát và phản biện xã hội đối với hoạt động của các cơ quan nhà nước và dự thảo chính sách",
+    "hint": "Giúp chính sách sát thực tiễn và đại diện tiếng nói phản hồi của nhân dân.",
+    "explanation": "MTTQ Việt Nam thực hiện dân chủ, tăng cường đồng thuận xã hội, thực hiện giám sát và phản biện xã hội đối với chủ trương, chính sách pháp luật liên quan trực tiếp đến Nhân dân."
   },
   {
     "id": "EconLaw10_W20_Q7",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 7",
+    "question": "Tổ chức chính trị - xã hội nào trực tiếp đại diện, chăm lo và bảo vệ quyền lợi hợp pháp của thanh niên và học sinh THPT?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hội Cựu chiến binh Việt Nam",
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+      "Hội Nông dân Việt Nam",
+      "Tổng Liên đoàn Lao động Việt Nam"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+    "hint": "Tổ chức quen thuộc gắn liền với hoạt động tuổi trẻ trong trường THPT.",
+    "explanation": "Đoàn TNCS Hồ Chí Minh là tổ chức chính trị - xã hội của thanh niên Việt Nam, nơi rèn luyện, phát huy sức trẻ và bảo vệ quyền lợi chính đáng của thanh niên."
   },
   {
     "id": "EconLaw10_W20_Q8",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 8",
+    "question": "Khi một công ty nợ lương và vi phạm hợp đồng lao động với hàng trăm công nhân, tổ chức chính trị - xã hội nào có vai trò trực tiếp đứng ra bảo vệ quyền lợi hợp pháp của người lao động?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Công đoàn (thuộc hệ thống Tổng Liên đoàn Lao động Việt Nam)",
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+      "Hội Cựu chiến binh Việt Nam",
+      "Hội Liên hiệp Phụ nữ Việt Nam"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Công đoàn (thuộc hệ thống Tổng Liên đoàn Lao động Việt Nam)",
+    "hint": "Tổ chức đại diện trực tiếp của giai cấp công nhân và người lao động.",
+    "explanation": "Công đoàn là tổ chức chính trị - xã hội đại diện, chăm lo và bảo vệ quyền, lợi ích hợp pháp, chính đáng của công nhân, viên chức và người lao động."
   },
   {
     "id": "EconLaw10_W20_Q9",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 9",
+    "question": "Việc Mặt trận Tổ quốc tổ chức hội nghị hiệp thương giới thiệu người ứng cử đại biểu Quốc hội và HĐND nhằm mục đích gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Loại bỏ quyền đi bầu cử của các công dân đủ 18 tuổi",
+      "Thay thế hoàn toàn ngày bỏ phiếu kín của cử tri toàn quốc",
+      "Lựa chọn những người đủ tiêu chuẩn, uy tín đại diện xứng đáng cho ý chí và nguyện vọng của Nhân dân",
+      "Bảo đảm mọi doanh nghiệp tư nhân đều được tự động vào Quốc hội"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Lựa chọn những người đủ tiêu chuẩn, uy tín đại diện xứng đáng cho ý chí và nguyện vọng của Nhân dân",
+    "hint": "Hiệp thương là khâu quan trọng để bảo đảm chất lượng người ứng cử.",
+    "explanation": "Qua các vòng hiệp thương dân chủ, MTTQ Việt Nam phối hợp giới thiệu danh sách ứng cử viên tiêu biểu, lắng nghe nhận xét của cử tri nơi cư trú và nơi công tác."
   },
   {
     "id": "EconLaw10_W20_Q10",
     "week": 20,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Đảng Cộng sản Việt Nam và Mặt trận Tổ quốc",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 20 - Câu hỏi 10",
+    "question": "Câu nói 'Đảng gắn bó mật thiết với Nhân dân, phục vụ Nhân dân, chịu sự giám sát của Nhân dân' nhấn mạnh ý nghĩa gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Sự giám sát của Nhân dân làm suy yếu vai trò của hệ thống chính trị",
+      "Nhân dân không có quyền đóng góp ý kiến xây dựng đường lối, chính sách",
+      "Sức mạnh và tính chính đáng của Đảng bắt nguồn từ niềm tin của Nhân dân và mục tiêu vì hạnh phúc của Nhân dân",
+      "Đảng tách biệt hoàn toàn khỏi đời sống và tâm tư của quần chúng lao động"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 20",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Sức mạnh và tính chính đáng của Đảng bắt nguồn từ niềm tin của Nhân dân và mục tiêu vì hạnh phúc của Nhân dân",
+    "hint": "Quyền lực chính trị luôn gắn với trách nhiệm giải trình trước Nhân dân.",
+    "explanation": "Mối quan hệ máu thịt giữa Đảng và Nhân dân bảo đảm mọi chủ trương, đường lối xuất phát từ lợi ích chính đáng của Nhân dân và không ngừng tự chỉnh đốn qua giám sát xã hội."
   },
   {
     "id": "EconLaw10_W21_Q1",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 1",
+    "question": "Bộ máy nhà nước CHXHCN Việt Nam là hệ thống các cơ quan nhà nước được tổ chức thống nhất từ trung ương đến địa phương để làm gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thay thế toàn bộ vai trò của gia đình trong việc nuôi dạy trẻ em",
+      "Thực hiện các chức năng, nhiệm vụ của Nhà nước và quản lí xã hội bằng pháp luật",
+      "Quản lí hoạt động nội bộ của các hiệp hội thể thao nghiệp dư",
+      "Kinh doanh thương mại nhằm thu lợi nhuận độc quyền trên thị trường"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thực hiện các chức năng, nhiệm vụ của Nhà nước và quản lí xã hội bằng pháp luật",
+    "hint": "Gắn với việc thực thi quyền lập pháp, hành pháp và tư pháp.",
+    "explanation": "Bộ máy nhà nước gồm tổng thể các cơ quan nhà nước từ trung ương xuống địa phương, phối hợp thực hiện các chức năng đối nội, đối ngoại phục vụ Nhân dân."
   },
   {
     "id": "EconLaw10_W21_Q2",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 2",
+    "question": "Theo Điều 2 Hiến pháp năm 2013, quyền lực nhà nước ở Việt Nam được tổ chức như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giao quyền lập pháp cho doanh nghiệp tư nhân và quyền tư pháp cho tổ chức xã hội",
+      "Tập trung toàn bộ cả ba quyền lập pháp, hành pháp, tư pháp vào một cá nhân duy nhất",
+      "Thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp",
+      "Phân chia tách rời tuyệt đối thành ba nhà nước độc lập không liên quan nhau"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp",
+    "hint": "Nhớ cụm từ: 'thống nhất - phân công - phối hợp - kiểm soát'.",
+    "explanation": "Điều 2 Hiến pháp 2013 quy định: Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp."
   },
   {
     "id": "EconLaw10_W21_Q3",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 3",
+    "question": "Trong bộ máy nhà nước Việt Nam, ba nhánh quyền lực lập pháp, hành pháp, tư pháp lần lượt tương ứng chủ yếu với những cơ quan nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quốc hội (lập pháp) - Chính phủ (hành pháp) - Tòa án nhân dân (tư pháp)",
+      "Chủ tịch nước (lập pháp) - Quốc hội (hành pháp) - Viện kiểm sát (tư pháp)",
+      "Chính phủ (lập pháp) - Tòa án (hành pháp) - Quốc hội (tư pháp)",
+      "Tòa án (lập pháp) - Quốc hội (hành pháp) - Chính phủ (tư pháp)"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Quốc hội (lập pháp) - Chính phủ (hành pháp) - Tòa án nhân dân (tư pháp)",
+    "hint": "Làm luật (Quốc hội), tổ chức thi hành luật (Chính phủ), xét xử (Tòa án).",
+    "explanation": "Theo Hiến pháp 2013: Quốc hội thực hiện quyền lập hiến, lập pháp; Chính phủ thực hiện quyền hành pháp; Tòa án nhân dân thực hiện quyền tư pháp."
   },
   {
     "id": "EconLaw10_W21_Q4",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 4",
+    "question": "Nguyên tắc 'pháp chế xã hội chủ nghĩa' trong tổ chức và hoạt động của bộ máy nhà nước đòi hỏi điều gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Pháp luật chỉ áp dụng cho người dân thường, không áp dụng cho công chức",
+      "Nhà nước được tổ chức và hoạt động theo Hiến pháp và pháp luật, quản lí xã hội bằng Hiến pháp và pháp luật",
+      "Cán bộ nhà nước cấp cao không phải tuân theo các quy định của luật giao thông",
+      "Cơ quan nhà nước được tùy tiện giải quyết công việc theo cảm tính nếu thấy nhanh hơn"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nhà nước được tổ chức và hoạt động theo Hiến pháp và pháp luật, quản lí xã hội bằng Hiến pháp và pháp luật",
+    "hint": "Được ghi nhận tại Điều 8 Hiến pháp năm 2013.",
+    "explanation": "Nguyên tắc pháp chế XHCN yêu cầu mọi cơ quan, cán bộ, công chức nhà nước phải tôn trọng và tuân thủ nghiêm Hiến pháp, pháp luật, không được lạm quyền."
   },
   {
     "id": "EconLaw10_W21_Q5",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 5",
+    "question": "Vì sao bộ máy nhà nước ta cần có cơ chế 'kiểm soát quyền lực' giữa các cơ quan lập pháp, hành pháp và tư pháp?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để loại bỏ hoàn toàn nguyên tắc quyền lực nhà nước là thống nhất",
+      "Để các cơ quan cản trở lẫn nhau khiến công việc chung không bao giờ giải quyết xong",
+      "Để ngăn ngừa sự lạm quyền, tham nhũng, sai phạm và bảo vệ quyền con người, quyền công dân",
+      "Để giảm bớt sự giám sát của Nhân dân đối với cán bộ công chức"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Để ngăn ngừa sự lạm quyền, tham nhũng, sai phạm và bảo vệ quyền con người, quyền công dân",
+    "hint": "Quyền lực không được kiểm soát dễ dẫn tới lạm dụng và xa rời dân.",
+    "explanation": "Kiểm soát quyền lực giúp giữ các cơ quan trong phạm vi thẩm quyền hiến định, hạn chế độc đoán, tham nhũng và nâng cao hiệu lực phục vụ Nhân dân."
   },
   {
     "id": "EconLaw10_W21_Q6",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 6",
+    "question": "Chính phủ báo cáo công tác và chịu sự giám sát tối cao, chất vấn của Quốc hội là biểu hiện của cơ chế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Độc quyền kiểm soát toàn diện của doanh nghiệp nhà nước",
+      "Tự quản của cộng đồng dân cư tại tổ dân phố",
+      "Hoạt động tư pháp độc lập của hội đồng xét xử sơ thẩm",
+      "Phối hợp và kiểm soát giữa cơ quan lập pháp và cơ quan hành pháp"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Phối hợp và kiểm soát giữa cơ quan lập pháp và cơ quan hành pháp",
+    "hint": "Quốc hội giám sát tối cao hoạt động của Chính phủ.",
+    "explanation": "Việc Quốc hội chất vấn Thủ tướng và các Bộ trưởng thể hiện rõ cơ chế phân công, phối hợp và kiểm soát quyền lực giữa nhánh lập pháp và hành pháp."
   },
   {
     "id": "EconLaw10_W21_Q7",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 7",
+    "question": "Khái niệm 'Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam' nhấn mạnh điều cốt lõi nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nhà nước từ bỏ toàn bộ chức năng bảo đảm an sinh và công bằng xã hội",
+      "Nhà nước đặt quyền lợi của một nhóm lợi ích nhỏ lên trên Hiến pháp",
+      "Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân; thượng tôn Hiến pháp và pháp luật",
+      "Nhà nước chỉ dùng mệnh lệnh hành chính miệng thay cho các văn bản luật"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 21",
-    "category": "knowledge"
+    "correctAnswer": "Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân; thượng tôn Hiến pháp và pháp luật",
+    "hint": "Pháp quyền = đề cao vị trí tối thượng của luật pháp vì Nhân dân.",
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam đặt Hiến pháp và pháp luật ở vị trí tối thượng, tôn trọng và bảo vệ quyền con người, quyền công dân và phục vụ Nhân dân."
   },
   {
     "id": "EconLaw10_W21_Q8",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 8",
+    "question": "Cơ quan nào sau đây KHÔNG phải là cơ quan nhà nước ở trung ương?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ủy ban nhân dân cấp xã",
+      "Tòa án nhân dân tối cao",
+      "Quốc hội",
+      "Chính phủ"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Ủy ban nhân dân cấp xã",
+    "hint": "Phân biệt giữa cơ quan trung ương và cơ quan chính quyền địa phương.",
+    "explanation": "Ủy ban nhân dân cấp xã thuộc hệ thống chính quyền địa phương, không phải cơ quan nhà nước ở trung ương."
   },
   {
     "id": "EconLaw10_W21_Q9",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 9",
+    "question": "Nguyên tắc 'bảo đảm sự lãnh đạo của Đảng Cộng sản Việt Nam đối với Nhà nước' có ý nghĩa gì đối với bộ máy nhà nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thay thế hoàn toàn chức năng ban hành đạo luật của Quốc hội",
+      "Giữ vững bản chất cách mạng, định hướng phát triển đúng đắn và tăng cường sự thống nhất của hệ thống",
+      "Loại bỏ sự tham gia đóng góp ý kiến của Mặt trận Tổ quốc Việt Nam",
+      "Cho phép cán bộ nhà nước tự ý vi phạm các quy định của luật hành chính"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Giữ vững bản chất cách mạng, định hướng phát triển đúng đắn và tăng cường sự thống nhất của hệ thống",
+    "hint": "Đảng định hướng đường lối để Nhà nước thể chế hóa thành pháp luật và tổ chức thực hiện.",
+    "explanation": "Sự lãnh đạo của Đảng giúp bộ máy nhà nước hoạt động đúng mục tiêu phục vụ Nhân dân, kiên định độc lập dân tộc và chủ nghĩa xã hội."
   },
   {
     "id": "EconLaw10_W21_Q10",
     "week": 21,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Bộ máy nhà nước và nguyên tắc tổ chức",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 21 - Câu hỏi 10",
+    "question": "Khi một công dân nhận thấy quyết định thu hồi đất của cơ quan hành chính có dấu hiệu sai luật, công dân có thể khiếu nại hoặc khởi kiện ra tòa án hành chính. Tình huống này minh họa cho nguyên tắc nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nguyên tắc phân lập tách rời không phối hợp của các cơ quan",
+      "Tính chất bất khả xâm phạm tuyệt đối của mọi quyết định hành chính",
+      "Quyền từ chối tuân thủ mọi nghĩa vụ thuế của công dân",
+      "Pháp chế xã hội chủ nghĩa và cơ chế kiểm soát quyền lực nhà nước bảo vệ quyền công dân"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 21",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Pháp chế xã hội chủ nghĩa và cơ chế kiểm soát quyền lực nhà nước bảo vệ quyền công dân",
+    "hint": "Tòa án kiểm soát tính hợp pháp trong quyết định của cơ quan hành chính.",
+    "explanation": "Cơ chế khởi kiện hành chính thể hiện Nhà nước pháp quyền: cơ quan công quyền cũng phải tuân thủ pháp luật và chịu sự kiểm soát tư pháp để bảo vệ quyền hợp pháp của công dân."
   },
   {
     "id": "EconLaw10_W22_Q1",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 1",
+    "question": "Theo Điều 69 Hiến pháp năm 2013, vị trí pháp lí của Quốc hội nước CHXHCN Việt Nam là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cơ quan hành chính nhà nước cao nhất thực hiện quyền hành pháp",
+      "Cơ quan xét xử tối cao của hệ thống tòa án nhân dân",
+      "Người đứng đầu Nhà nước đại diện về đối nội và đối ngoại",
+      "Cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước CHXHCN Việt Nam"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước CHXHCN Việt Nam",
+    "hint": "Do cử tri cả nước trực tiếp bầu ra theo nguyên tắc phổ thông, bình đẳng, trực tiếp, bỏ phiếu kín.",
+    "explanation": "Điều 69 Hiến pháp 2013 xác định Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất; thực hiện quyền lập hiến, lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao."
   },
   {
     "id": "EconLaw10_W22_Q2",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 2",
+    "question": "Nhiệm kì của mỗi khóa Quốc hội nước CHXHCN Việt Nam là bao nhiêu năm?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "4 năm",
+      "6 năm",
+      "5 năm",
+      "3 năm"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "5 năm",
+    "hint": "Cùng thời hạn nhiệm kì với Chủ tịch nước và Chính phủ.",
+    "explanation": "Theo Điều 71 Hiến pháp 2013, nhiệm kì của mỗi khóa Quốc hội là năm năm. Trong trường hợp đặc biệt có thể rút ngắn hoặc kéo dài không quá 12 tháng nếu ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành."
   },
   {
     "id": "EconLaw10_W22_Q3",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 3",
+    "question": "Cơ quan nào có quyền duy nhất làm Hiến pháp, sửa đổi Hiến pháp và làm luật, sửa đổi luật ở nước ta?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Viện kiểm sát nhân dân tối cao",
+      "Chính phủ",
+      "Chủ tịch nước",
+      "Quốc hội"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Quốc hội",
+    "hint": "Chức năng lập hiến và lập pháp tối cao.",
+    "explanation": "Theo Hiến pháp 2013, Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp của nước CHXHCN Việt Nam."
   },
   {
     "id": "EconLaw10_W22_Q4",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 4",
+    "question": "Theo Điều 86 Hiến pháp năm 2013, Chủ tịch nước giữ vai trò gì trong bộ máy nhà nước ta?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chủ tọa điều hành toàn bộ phiên họp lập pháp của Quốc hội",
+      "Người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại",
+      "Người đứng đầu cơ quan kiểm sát việc tuân theo pháp luật trong xét xử",
+      "Người đứng đầu cơ quan hành chính nhà nước cao nhất điều hành nền kinh tế"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại",
+    "hint": "Là nguyên thủ quốc gia, do Quốc hội bầu trong số đại biểu Quốc hội.",
+    "explanation": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại; thống lĩnh lực lượng vũ trang nhân dân và giữ chức Chủ tịch Hội đồng quốc phòng và an ninh."
   },
   {
     "id": "EconLaw10_W22_Q5",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 5",
+    "question": "Chủ tịch nước do cơ quan nào bầu ra và phải là thành viên của cơ quan nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Do Tòa án nhân dân tối cao đề cử và bầu kín",
+      "Do Quốc hội bầu trong số đại biểu Quốc hội",
+      "Do Chính phủ bổ nhiệm từ danh sách các Bộ trưởng",
+      "Do các doanh nghiệp nhà nước bỏ phiếu chọn trực tiếp"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Do Quốc hội bầu trong số đại biểu Quốc hội",
+    "hint": "Điều 87 Hiến pháp năm 2013 quy định rất rõ.",
+    "explanation": "Theo Điều 87 Hiến pháp 2013, Chủ tịch nước do Quốc hội bầu trong số đại biểu Quốc hội; chịu trách nhiệm và báo cáo công tác trước Quốc hội."
   },
   {
     "id": "EconLaw10_W22_Q6",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 6",
+    "question": "Chức năng nào sau đây thuộc thẩm quyền của Chủ tịch nước theo Hiến pháp năm 2013?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Trực tiếp ban hành Bộ luật Hình sự và Bộ luật Dân sự mới",
+      "Công bố Hiến pháp, luật, pháp lệnh; quyết định đặc xá; tặng thưởng huân chương, huy chương",
+      "Xét xử phúc thẩm các vụ án kinh tế tại địa phương",
+      "Phê chuẩn quyết toán ngân sách hàng năm của các tỉnh"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 22",
-    "category": "knowledge"
+    "correctAnswer": "Công bố Hiến pháp, luật, pháp lệnh; quyết định đặc xá; tặng thưởng huân chương, huy chương",
+    "hint": "Quốc hội thông qua luật, sau đó Chủ tịch nước thực hiện thủ tục công bố.",
+    "explanation": "Theo Điều 88 Hiến pháp 2013, Chủ tịch nước có thẩm quyền công bố Hiến pháp, luật, pháp lệnh; quyết định đặc xá; tặng thưởng huân chương, huy chương; thống lĩnh lực lượng vũ trang nhân dân..."
   },
   {
     "id": "EconLaw10_W22_Q7",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 7",
+    "question": "Theo Điều 94 Hiến pháp năm 2013, Chính phủ nước CHXHCN Việt Nam là cơ quan gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tổ chức chính trị - xã hội đại diện quyền lợi giai cấp công nhân",
+      "Cơ quan đại biểu cao nhất của Nhân dân ở cấp trung ương",
+      "Cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội",
+      "Cơ quan xét xử các vụ án dân sự, hình sự và hành chính"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 22",
-    "category": "knowledge"
+    "correctAnswer": "Cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội",
+    "hint": "Tổ chức thi hành Hiến pháp, luật và quản lí các mặt đời sống đất nước.",
+    "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội và chịu trách nhiệm trước Quốc hội."
   },
   {
     "id": "EconLaw10_W22_Q8",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 8",
+    "question": "Cơ cấu tổ chức của Chính phủ gồm những thành phần nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tổng Giám đốc các ngân hàng thương mại cổ phần và các hiệp hội doanh nghiệp",
+      "Chủ tịch Quốc hội, các Phó Chủ tịch Quốc hội và các thẩm phán tối cao",
+      "Thủ tướng Chính phủ, các Phó Thủ tướng Chính phủ, các Bộ trưởng và Thủ trưởng cơ quan ngang bộ",
+      "Chủ tịch nước, Viện trưởng Viện kiểm sát và Hội đồng nhân dân các tỉnh"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thủ tướng Chính phủ, các Phó Thủ tướng Chính phủ, các Bộ trưởng và Thủ trưởng cơ quan ngang bộ",
+    "hint": "Gắn với hệ thống các Bộ như Bộ Giáo dục và Đào tạo, Bộ Tài chính, Bộ Công an...",
+    "explanation": "Theo Điều 95 Hiến pháp 2013, Chính phủ gồm Thủ tướng Chính phủ, các Phó Thủ tướng Chính phủ, các Bộ trưởng và Thủ trưởng cơ quan ngang bộ."
   },
   {
     "id": "EconLaw10_W22_Q9",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 9",
+    "question": "Văn bản quy phạm pháp luật đặc trưng do Chính phủ ban hành để quy định chi tiết, hướng dẫn thi hành luật của Quốc hội là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thông tư liên tịch",
+      "Nghị định",
+      "Lệnh tổng động viên",
+      "Hiến pháp"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nghị định",
+    "hint": "Mỗi khi có Luật mới, Chính phủ thường ban hành văn bản này để triển khai.",
+    "explanation": "Chính phủ ban hành Nghị định để quy định chi tiết thi hành luật, nghị quyết của Quốc hội và thực hiện nhiệm vụ quản lí nhà nước về kinh tế, xã hội."
   },
   {
     "id": "EconLaw10_W22_Q10",
     "week": 22,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Quốc hội, Chủ tịch nước và Chính phủ",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 22 - Câu hỏi 10",
+    "question": "Hãy ghép ĐÚNG thẩm quyền ban hành giữa Quốc hội, Chủ tịch nước và Chính phủ trong trường hợp thông qua và thực thi Luật Giáo dục:",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quốc hội thông qua luật -> Chủ tịch nước công bố luật -> Chính phủ ban hành nghị định hướng dẫn thi hành",
+      "Chủ tịch nước thông qua luật -> Chính phủ sửa đổi Hiến pháp -> Quốc hội xét xử vi phạm",
+      "Quốc hội ban hành thông tư -> Chủ tịch nước xét xử -> Chính phủ làm Hiến pháp",
+      "Chính phủ thông qua luật -> Quốc hội công bố luật -> Chủ tịch nước ban hành nghị định"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 22",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Quốc hội thông qua luật -> Chủ tịch nước công bố luật -> Chính phủ ban hành nghị định hướng dẫn thi hành",
+    "hint": "Từ khâu lập pháp đến công bố và tổ chức thực thi.",
+    "explanation": "Quy trình chuẩn theo Hiến pháp 2013: Quốc hội biểu quyết thông qua luật -> Chủ tịch nước ra lệnh công bố luật -> Chính phủ ban hành nghị định hướng dẫn, tổ chức thực hiện."
   },
   {
     "id": "EconLaw10_W23_Q1",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 1",
+    "question": "Theo Điều 102 Hiến pháp năm 2013, cơ quan nào là cơ quan xét xử của nước CHXHCN Việt Nam, thực hiện quyền tư pháp?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chính phủ",
+      "Quốc hội",
+      "Viện kiểm sát nhân dân",
+      "Tòa án nhân dân"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tòa án nhân dân",
+    "hint": "Cơ quan duy nhất nhân danh Nhà nước tuyên bản án.",
+    "explanation": "Điều 102 Hiến pháp 2013 quy định: Tòa án nhân dân là cơ quan xét xử của nước CHXHCN Việt Nam, thực hiện quyền tư pháp, có nhiệm vụ bảo vệ công lí, quyền con người, quyền công dân và lợi ích của Nhà nước."
   },
   {
     "id": "EconLaw10_W23_Q2",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 2",
+    "question": "Theo Điều 107 Hiến pháp năm 2013, chức năng của Viện kiểm sát nhân dân là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ban hành nghị định quản lí hành chính toàn quốc",
+      "Xét xử sơ thẩm, phúc thẩm các vụ án hình sự",
+      "Lập dự toán ngân sách nhà nước hằng năm",
+      "Thực hành quyền công tố và kiểm sát hoạt động tư pháp"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Thực hành quyền công tố và kiểm sát hoạt động tư pháp",
+    "hint": "Hai chức năng cốt lõi: đại diện Nhà nước buộc tội và giám sát tính hợp pháp trong tư pháp.",
+    "explanation": "Điều 107 Hiến pháp 2013 quy định Viện kiểm sát nhân dân thực hành quyền công tố (truy tố người phạm tội) và kiểm sát hoạt động tư pháp (điều tra, xét xử, thi hành án)."
   },
   {
     "id": "EconLaw10_W23_Q3",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 3",
+    "question": "Nguyên tắc quan trọng bảo đảm tính công bằng khi xét xử tại Tòa án nhân dân là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Mọi phiên tòa đều phải xử kín tuyệt đối không cho bất kì ai tham gia",
+      "Thẩm phán, Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật",
+      "Thẩm phán phải xét xử theo mệnh lệnh riêng của người có nhiều tiền hơn",
+      "Bị cáo không có quyền nhờ luật sư bào chữa cho mình"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thẩm phán, Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật",
+    "hint": "Cấm mọi cơ quan, cá nhân can thiệp vào việc xét xử của Thẩm phán và Hội thẩm.",
+    "explanation": "Hiến pháp 2013 quy định: Thẩm phán, Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật; nghiêm cấm cơ quan, tổ chức, cá nhân can thiệp vào việc xét xử."
   },
   {
     "id": "EconLaw10_W23_Q4",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 4",
+    "question": "Chế độ xét xử sơ thẩm và phúc thẩm được Hiến pháp năm 2013 bảo đảm nhằm mục đích gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giúp người phạm tội luôn được miễn hình phạt ở lần xét xử thứ hai",
+      "Thay thế hoàn toàn chức năng điều tra của cơ quan công an",
+      "Kéo dài thời gian xét xử thật lâu để tốn kém chi phí xã hội",
+      "Bảo đảm kiểm tra lại tính đúng đắn, khách quan của bản án và bảo vệ quyền lợi hợp pháp của đương sự, bị cáo"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 23",
-    "category": "knowledge"
+    "correctAnswer": "Bảo đảm kiểm tra lại tính đúng đắn, khách quan của bản án và bảo vệ quyền lợi hợp pháp của đương sự, bị cáo",
+    "hint": "Cho phép kháng cáo hoặc kháng nghị nếu bản án sơ thẩm còn sai sót.",
+    "explanation": "Chế độ xét xử sơ thẩm, phúc thẩm (hai cấp xét xử) giúp kịp thời sửa chữa sai sót nếu có, nâng cao chất lượng công lí và bảo vệ quyền con người."
   },
   {
     "id": "EconLaw10_W23_Q5",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 5",
+    "question": "Cấp chính quyền địa phương ở Việt Nam theo Hiến pháp năm 2013 gồm hai cơ quan nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đoàn Thanh niên và Hội Phụ nữ địa phương",
+      "Hội đồng nhân dân (HĐND) và Ủy ban nhân dân (UBND)",
+      "Tòa án nhân dân và Mặt trận Tổ quốc địa phương",
+      "Quốc hội địa phương và Chủ tịch nước địa phương"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Hội đồng nhân dân (HĐND) và Ủy ban nhân dân (UBND)",
+    "hint": "Một cơ quan đại biểu quyền lực nhân dân, một cơ quan hành chính chấp hành.",
+    "explanation": "Cấp chính quyền địa phương gồm có Hội đồng nhân dân và Ủy ban nhân dân được tổ chức phù hợp với đặc điểm nông thôn, đô thị, hải đảo, đơn vị hành chính - kinh tế đặc biệt do luật định."
   },
   {
     "id": "EconLaw10_W23_Q6",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 6",
+    "question": "Vai trò của Hội đồng nhân dân (HĐND) ở địa phương là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân địa phương",
+      "Cơ quan ban hành luật hình sự riêng áp dụng cho tỉnh mình",
+      "Doanh nghiệp công ích thu gom rác thải và cấp nước sạch",
+      "Cơ quan xét xử các tranh chấp dân sự trong phạm vi địa phương"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân địa phương",
+    "hint": "Do Nhân dân địa phương trực tiếp bầu ra và chịu trách nhiệm trước Nhân dân địa phương.",
+    "explanation": "HĐND quyết định các vấn đề của địa phương do luật định và giám sát việc tuân theo Hiến pháp, pháp luật và nghị quyết của HĐND ở địa phương."
   },
   {
     "id": "EconLaw10_W23_Q7",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 7",
+    "question": "Mối quan hệ giữa Ủy ban nhân dân (UBND) và Hội đồng nhân dân (HĐND) cùng cấp là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "UBND hoàn toàn độc lập, không chịu trách nhiệm báo cáo trước HĐND cùng cấp",
+      "HĐND và UBND đều là cơ quan thuộc hệ thống Tòa án nhân dân tối cao",
+      "UBND do HĐND cùng cấp bầu ra, là cơ quan chấp hành của HĐND và là cơ quan hành chính nhà nước ở địa phương",
+      "HĐND do UBND bổ nhiệm để tư vấn về các hoạt động lễ hội địa phương"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 23",
-    "category": "knowledge"
+    "correctAnswer": "UBND do HĐND cùng cấp bầu ra, là cơ quan chấp hành của HĐND và là cơ quan hành chính nhà nước ở địa phương",
+    "hint": "Giống mô hình giữa Chính phủ và Quốc hội ở trung ương.",
+    "explanation": "UBND do HĐND cùng cấp bầu ra, chịu trách nhiệm chấp hành Hiến pháp, luật, văn bản của cơ quan cấp trên và nghị quyết của HĐND cùng cấp."
   },
   {
     "id": "EconLaw10_W23_Q8",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 8",
+    "question": "Trong một vụ án trộm cắp tài sản, cơ quan nào đọc cáo trạng truy tố bị cáo tại phiên tòa và cơ quan nào tuyên bản án phạt tù?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quốc hội đọc cáo trạng truy tố; Chính phủ tuyên bản án",
+      "Viện kiểm sát nhân dân đọc cáo trạng truy tố; Tòa án nhân dân tuyên bản án",
+      "Ủy ban nhân dân truy tố; Viện kiểm sát nhân dân tuyên bản án",
+      "Tòa án nhân dân đọc cáo trạng truy tố; Ủy ban nhân dân tuyên bản án"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Viện kiểm sát nhân dân đọc cáo trạng truy tố; Tòa án nhân dân tuyên bản án",
+    "hint": "Phân biệt quyền công tố và quyền xét xử.",
+    "explanation": "Tại phiên tòa hình sự, đại diện Viện kiểm sát thực hành quyền công tố (đọc cáo trạng, luận tội), còn Hội đồng xét xử của Tòa án nhân dân nghị án và tuyên bản án."
   },
   {
     "id": "EconLaw10_W23_Q9",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 9",
+    "question": "Người dân cần làm thủ tục đăng ký khai sinh cho em bé mới sinh hoặc chứng thực giấy tờ cá nhân thì đến cơ quan nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Viện kiểm sát nhân dân tỉnh",
+      "Quốc hội nước CHXHCN Việt Nam",
+      "Tòa án nhân dân tối cao",
+      "Ủy ban nhân dân cấp xã (phường, thị trấn)"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Ủy ban nhân dân cấp xã (phường, thị trấn)",
+    "hint": "Cơ quan hành chính nhà nước gần dân nhất ở cơ sở.",
+    "explanation": "UBND cấp xã trực tiếp thực hiện nhiều thủ tục hành chính thiết yếu của công dân như đăng ký hộ tịch (khai sinh, khai tử, kết hôn) và chứng thực."
   },
   {
     "id": "EconLaw10_W23_Q10",
     "week": 23,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Tòa án, Viện kiểm sát và Chính quyền địa phương",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 23 - Câu hỏi 10",
+    "question": "Nguyên tắc 'người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật' bảo vệ giá trị gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Xóa bỏ trách nhiệm chứng minh tội phạm của các cơ quan tiến hành tố tụng",
+      "Khuyến khích người dân tự ý xét xử và trừng phạt người bị nghi ngờ trên mạng xã hội",
+      "Nguyên tắc suy đoán vô tội, bảo vệ vững chắc quyền con người và tránh oan sai trong tố tụng",
+      "Cho phép cơ quan điều tra ép cung để nhanh chóng kết thúc vụ án"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 23",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Nguyên tắc suy đoán vô tội, bảo vệ vững chắc quyền con người và tránh oan sai trong tố tụng",
+    "hint": "Quy định tại khoản 1 Điều 31 Hiến pháp năm 2013.",
+    "explanation": "Nguyên tắc suy đoán vô tội trong Hiến pháp 2013 giúp bảo vệ danh dự, nhân phẩm và tự do của công dân, buộc cơ quan tố tụng phải chứng minh minh bạch, khách quan theo đúng luật."
   },
   {
     "id": "EconLaw10_W24_Q1",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 1",
+    "question": "Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bản quy chế nội bộ chỉ áp dụng riêng cho công chức tại Hà Nội",
+      "Nghị quyết của một doanh nghiệp nhà nước về chiến lược kinh doanh",
+      "Luật cơ bản của nước CHXHCN Việt Nam, có hiệu lực pháp lí cao nhất",
+      "Một thông tư hướng dẫn chuyên ngành do Bộ Giáo dục và Đào tạo ban hành"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 24",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Luật cơ bản của nước CHXHCN Việt Nam, có hiệu lực pháp lí cao nhất",
+    "hint": "Là 'đạo luật gốc' nền tảng của toàn bộ hệ thống pháp luật Việt Nam.",
+    "explanation": "Điều 119 Hiến pháp 2013 khẳng định: Hiến pháp là luật cơ bản của nước CHXHCN Việt Nam, có hiệu lực pháp lí cao nhất. Mọi văn bản pháp luật khác phải phù hợp với Hiến pháp."
   },
   {
     "id": "EconLaw10_W24_Q2",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 2",
+    "question": "Hiến pháp năm 2013 được Quốc hội khóa XIII thông qua vào ngày nào và bắt đầu có hiệu lực từ khi nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thông qua ngày 28/11/2013, có hiệu lực từ ngày 01/01/2014",
+      "Thông qua ngày 19/05/2013, có hiệu lực từ ngày 01/06/2013",
+      "Thông qua ngày 02/09/2013, có hiệu lực từ ngày 02/09/2014",
+      "Thông qua ngày 30/04/2013, có hiệu lực từ ngày 01/05/2014"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 24",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thông qua ngày 28/11/2013, có hiệu lực từ ngày 01/01/2014",
+    "hint": "Có hiệu lực đúng vào ngày đầu năm dương lịch 2014.",
+    "explanation": "Hiến pháp nước CHXHCN Việt Nam năm 2013 được Quốc hội khóa XIII thông qua ngày 28/11/2013 tại kì họp thứ 6 và chính thức có hiệu lực từ ngày 01/01/2014."
   },
   {
     "id": "EconLaw10_W24_Q3",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 3",
+    "question": "Hiến pháp nước CHXHCN Việt Nam năm 2013 có cấu trúc gồm bao nhiêu chương và bao nhiêu điều?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "12 chương, 147 điều",
+      "9 chương, 95 điều",
+      "11 chương, 120 điều",
+      "10 chương, 100 điều"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 24",
-    "category": "knowledge"
+    "correctAnswer": "11 chương, 120 điều",
+    "hint": "So với Hiến pháp 1992 (12 chương, 147 điều) đã tinh gọn hơn 1 chương và 27 điều.",
+    "explanation": "Hiến pháp năm 2013 gồm Lời nói đầu, 11 chương và 120 điều, kế thừa và phát triển các bản Hiến pháp trước đây (1946, 1959, 1980, 1992)."
   },
   {
     "id": "EconLaw10_W24_Q4",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 4",
+    "question": "Tính từ năm 1945 đến nay, Hiến pháp năm 2013 là bản Hiến pháp thứ mấy của nước ta?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bản Hiến pháp thứ 5 (sau các năm 1946, 1959, 1980, 1992)",
+      "Bản Hiến pháp thứ 3 (sau các năm 1946, 1980)",
+      "Bản Hiến pháp thứ 4 (sau các năm 1946, 1959, 1992)",
+      "Bản Hiến pháp thứ 2 (chỉ sau năm 1946)"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 24",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Bản Hiến pháp thứ 5 (sau các năm 1946, 1959, 1980, 1992)",
+    "hint": "Đếm lần lượt: 1946, 1959, 1980, 1992, 2013.",
+    "explanation": "Lịch sử lập hiến Việt Nam trải qua 5 bản Hiến pháp: 1946, 1959, 1980, 1992 (sửa đổi bổ sung 2001) và Hiến pháp 2013."
   },
   {
     "id": "EconLaw10_W24_Q5",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 5",
+    "question": "Câu 'Mọi văn bản pháp luật khác phải phù hợp với Hiến pháp' nói lên đặc điểm nào của Hiến pháp?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hiến pháp có hiệu lực pháp lí tối cao",
+      "Hiến pháp có thể bị sửa đổi bởi một quyết định của UBND tỉnh",
+      "Hiến pháp chỉ mang tính chất khuyên răn đạo đức không bắt buộc",
+      "Hiến pháp chỉ điều chỉnh duy nhất hoạt động buôn bán trên chợ"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 24",
-    "category": "knowledge"
+    "correctAnswer": "Hiến pháp có hiệu lực pháp lí tối cao",
+    "hint": "Không một đạo luật, nghị định, thông tư nào được phép trái Hiến pháp.",
+    "explanation": "Hiệu lực pháp lí cao nhất nghĩa là Hiến pháp làm nền tảng cho mọi luật, nghị định, thông tư. Mọi hành vi vi phạm Hiến pháp đều bị xử lí."
   },
   {
     "id": "EconLaw10_W24_Q6",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 6",
+    "question": "So với luật thông thường, quy trình làm hoặc sửa đổi Hiến pháp năm 2013 có điểm đặc biệt nghiêm ngặt nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ cần đa số quá bán (trên 1/2) số đại biểu có mặt thông qua",
+      "Phải được ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Có thể sửa đổi bất cứ khi nào bằng một thông tư của Bộ trưởng",
+      "Chỉ cần Thủ tướng Chính phủ kí ban hành là có hiệu lực ngay"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 24",
-    "category": "knowledge"
+    "correctAnswer": "Phải được ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành",
+    "hint": "Tỉ lệ biểu quyết cao hơn để bảo đảm tính ổn định lâu dài của đạo luật gốc.",
+    "explanation": "Theo Điều 120 Hiến pháp 2013, Hiến pháp được thông qua khi có ít nhất hai phần ba (2/3) tổng số đại biểu Quốc hội biểu quyết tán thành; việc trưng cầu ý dân do Quốc hội quyết định."
   },
   {
     "id": "EconLaw10_W24_Q7",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 7",
+    "question": "Vì sao Hiến pháp được gọi là 'đạo luật cơ bản' của một quốc gia?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì Hiến pháp hướng dẫn chi tiết cách tính phạt nguội mọi lỗi giao thông nhỏ",
+      "Vì Hiến pháp thay thế hoàn toàn nhu cầu ban hành Bộ luật Lao động và Luật Giáo dục",
+      "Vì Hiến pháp quy định những vấn đề nền tảng, quan trọng nhất về chế độ chính trị, kinh tế, quyền con người và tổ chức bộ máy nhà nước",
+      "Vì Hiến pháp chỉ viết bằng ngôn ngữ rất ngắn gọn cho học sinh tiểu học"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 24",
-    "category": "knowledge"
+    "correctAnswer": "Vì Hiến pháp quy định những vấn đề nền tảng, quan trọng nhất về chế độ chính trị, kinh tế, quyền con người và tổ chức bộ máy nhà nước",
+    "hint": "Hiến pháp đặt khung nền tảng cho mọi lĩnh vực đời sống nhà nước và xã hội.",
+    "explanation": "Hiến pháp mang tính khái quát và nền tảng cao, điều chỉnh những quan hệ xã hội cơ bản nhất làm cơ sở xây dựng toàn bộ hệ thống pháp luật."
   },
   {
     "id": "EconLaw10_W24_Q8",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 8",
+    "question": "Đặc trưng nào về việc lấy ý kiến trước khi thông qua Hiến pháp năm 2013 thể hiện sâu sắc tính nhân dân?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thu phí bắt buộc đối với mọi người dân muốn đọc bản dự thảo",
+      "Tổ chức lấy ý kiến rộng rãi của các tầng lớp Nhân dân trong nước và người Việt Nam ở nước ngoài",
+      "Giữ bí mật tuyệt đối toàn bộ dự thảo cho tới sau khi có hiệu lực",
+      "Chỉ hỏi ý kiến duy nhất một cơ quan xét xử tối cao"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 24",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tổ chức lấy ý kiến rộng rãi của các tầng lớp Nhân dân trong nước và người Việt Nam ở nước ngoài",
+    "hint": "Hiến pháp là bản khế ước xã hội thể hiện ý chí chung của toàn dân.",
+    "explanation": "Quốc hội đã tổ chức đợt lấy ý kiến rộng rãi toàn dân đối với dự thảo sửa đổi Hiến pháp năm 1992, thu hút hàng chục triệu lượt đóng góp của nhân dân."
   },
   {
     "id": "EconLaw10_W24_Q9",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 9",
+    "question": "Hành vi 'một cơ quan địa phương ban hành quy định cấm công dân đăng ký thường trú trái với quyền tự do cư trú trong Hiến pháp' sẽ bị xử lí ra sao?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Người dân bắt buộc phải âm thầm chấp nhận không được khiếu nại",
+      "Hiến pháp phải tự động sửa đổi theo quy định của địa phương đó",
+      "Quy định đó trái Hiến pháp nên phải bị đình chỉ, hủy bỏ và xem xét trách nhiệm cơ quan ban hành",
+      "Quy định địa phương được ưu tiên áp dụng cao hơn cả Hiến pháp năm 2013"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 24",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Quy định đó trái Hiến pháp nên phải bị đình chỉ, hủy bỏ và xem xét trách nhiệm cơ quan ban hành",
+    "hint": "Văn bản cấp dưới trái Hiến pháp không có giá trị pháp lí hợp lệ.",
+    "explanation": "Theo Điều 119 Hiến pháp 2013, mọi hành vi vi phạm Hiến pháp đều bị xử lí. Văn bản địa phương trái Hiến pháp phải bị hủy bỏ để bảo đảm tính tối cao của Hiến pháp."
   },
   {
     "id": "EconLaw10_W24_Q10",
     "week": 24,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Khái niệm, đặc điểm, vị trí của Hiến pháp 2013",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 24 - Câu hỏi 10",
+    "question": "Trong các đặc điểm sau, tập hợp nào nêu ĐÚNG và ĐẦY ĐỦ nhất về đặc điểm của Hiến pháp năm 2013?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Có hiệu lực ngang bằng Nghị định của Chính phủ và không điều chỉnh quyền con người",
+      "Chỉ áp dụng tạm thời 1 năm, điều chỉnh chi tiết từng ngành nghề và dễ sửa đổi",
+      "Là luật cơ bản, có hiệu lực pháp lí cao nhất, tính ổn định lâu dài và quy trình lập/sửa đổi đặc biệt chặt chẽ",
+      "Do Tòa án ban hành nhằm xử lí các vụ án dân sự đơn giản"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 24",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Là luật cơ bản, có hiệu lực pháp lí cao nhất, tính ổn định lâu dài và quy trình lập/sửa đổi đặc biệt chặt chẽ",
+    "hint": "Cơ bản - Tối cao - Ổn định - Quy trình sửa đổi đặc biệt.",
+    "explanation": "Hiến pháp nổi bật ở 4 đặc điểm cốt lõi: là đạo luật cơ bản, hiệu lực pháp lí cao nhất, tính ổn định tương đối lâu dài và trình tự ban hành, sửa đổi chặt chẽ hơn luật thường."
   },
   {
     "id": "EconLaw10_W25_Q1",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 1",
+    "question": "Theo Điều 1 Hiến pháp năm 2013, lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam gồm những bộ phận nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ riêng phần đất liền nằm giữa hai đường biên giới",
+      "Đất liền, hải đảo, vùng biển và vùng trời",
+      "Đất liền và vùng biển, không bao gồm vùng trời",
+      "Đất liền và hải đảo, không bao gồm vùng đặc quyền kinh tế"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Đất liền, hải đảo, vùng biển và vùng trời",
+    "hint": "Toàn vẹn lãnh thổ bao gồm cả mặt đất, đảo, biển và bầu trời.",
+    "explanation": "Điều 1 Hiến pháp 2013 khẳng định: Nước CHXHCN Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ, bao gồm đất liền, hải đảo, vùng biển và vùng trời."
   },
   {
     "id": "EconLaw10_W25_Q2",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 2",
+    "question": "Nền kinh tế Việt Nam theo Điều 51 Hiến pháp năm 2013 được xác định là mô hình nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu, nhiều thành phần kinh tế",
+      "Nền kinh tế bao cấp tập trung tuyệt đối không có khu vực tư nhân",
+      "Nền kinh tế tự cung tự cấp hoàn toàn đóng cửa với thế giới",
+      "Nền kinh tế chỉ duy nhất tồn tại doanh nghiệp có vốn đầu tư nước ngoài"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu, nhiều thành phần kinh tế",
+    "hint": "Trong đó kinh tế nhà nước giữ vai trò chủ đạo.",
+    "explanation": "Điều 51 Hiến pháp 2013 ghi nhận nền kinh tế Việt Nam là nền kinh tế thị trường định hướng XHCN, nhiều hình thức sở hữu và nhiều thành phần kinh tế; kinh tế nhà nước giữ vai trò chủ đạo."
   },
   {
     "id": "EconLaw10_W25_Q3",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 3",
+    "question": "Theo Điều 53 Hiến pháp năm 2013, đất đai, tài nguyên nước, tài nguyên khoáng sản và nguồn lợi ở vùng biển, vùng trời thuộc sở hữu của ai?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Sở hữu của tổ chức thương mại thế giới ở khu vực châu Á",
+      "Sở hữu chung của các công ty khai thác khoáng sản tư nhân",
+      "Sở hữu riêng hoàn toàn của bất kì cá nhân nào phát hiện trước",
+      "Sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lí"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lí",
+    "hint": "Tài sản công đặc biệt thuộc về toàn dân.",
+    "explanation": "Điều 53 Hiến pháp 2013 quy định: Đất đai, tài nguyên nước, khoáng sản, nguồn lợi vùng biển, vùng trời... là tài sản công thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lí."
   },
   {
     "id": "EconLaw10_W25_Q4",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 4",
+    "question": "Theo Điều 54 Hiến pháp năm 2013, việc Nhà nước thu hồi đất do tổ chức, cá nhân đang sử dụng chỉ được thực hiện trong trường hợp nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Khi doanh nghiệp tư nhân muốn lấy đất miễn phí mà không cần đền bù cho dân",
+      "Bất cứ lúc nào một cán bộ địa phương có nhu cầu xây nhà ở riêng",
+      "Thật cần thiết do luật định vì mục đích quốc phòng, an ninh; phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng và phải công khai, minh bạch, bồi thường theo luật",
+      "Không bao giờ được phép thu hồi đất kể cả để làm đường cao tốc quốc gia"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thật cần thiết do luật định vì mục đích quốc phòng, an ninh; phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng và phải công khai, minh bạch, bồi thường theo luật",
+    "hint": "Phải vì lợi ích công cộng, đúng luật, công khai và bồi thường thỏa đáng.",
+    "explanation": "Điều 54 Hiến pháp 2013 bảo đảm chặt chẽ quyền của người sử dụng đất: việc thu hồi chỉ vì mục đích quốc phòng, an ninh hoặc lợi ích quốc gia, công cộng và phải bồi thường theo luật định."
   },
   {
     "id": "EconLaw10_W25_Q5",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 5",
+    "question": "Theo Điều 61 Hiến pháp năm 2013, lĩnh vực nào được xác định là 'quốc sách hàng đầu'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Phát triển giáo dục",
+      "Phát triển du lịch nghỉ dưỡng",
+      "Phát triển bất động sản thương mại",
+      "Phát triển công nghiệp xa xỉ"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 25",
-    "category": "knowledge"
+    "correctAnswer": "Phát triển giáo dục",
+    "hint": "Đầu tư cho con người, nâng cao dân trí, phát triển nguồn nhân lực, bồi dưỡng nhân tài.",
+    "explanation": "Hiến pháp 2013 (Điều 61 và Điều 62) xác định phát triển giáo dục và phát triển khoa học, công nghệ đều là quốc sách hàng đầu nhằm phát triển đất nước bền vững."
   },
   {
     "id": "EconLaw10_W25_Q6",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 6",
+    "question": "Nội dung nào sau đây phản ánh đúng đường lối đối ngoại được ghi nhận tại Điều 12 Hiến pháp năm 2013?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Phụ thuộc hoàn toàn chính sách kinh tế vào một quốc gia duy nhất",
+      "Đóng cửa biên giới, ngừng tham gia toàn bộ các điều ước quốc tế",
+      "Chủ trương liên minh quân sự để đối đầu trực tiếp với các nước láng giềng",
+      "Độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ",
+    "hint": "Việt Nam là bạn, là đối tác tin cậy và thành viên có trách nhiệm của cộng đồng quốc tế.",
+    "explanation": "Điều 12 Hiến pháp 2013 khẳng định Việt Nam thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; tuân thủ Hiến chương Liên hợp quốc."
   },
   {
     "id": "EconLaw10_W25_Q7",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 7",
+    "question": "Theo Điều 63 Hiến pháp năm 2013, trách nhiệm bảo vệ môi trường được quy định như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bồi thường thiệt hại môi trường chỉ là hành động tự nguyện không bắt buộc",
+      "Doanh nghiệp được phép xả thải thoải mái nếu nộp thuế đầy đủ hằng tháng",
+      "Tổ chức, cá nhân gây ô nhiễm môi trường, làm suy kiệt tài nguyên và suy giảm đa dạng sinh học phải bị xử lí nghiêm và có trách nhiệm khắc phục, bồi thường thiệt hại",
+      "Chỉ có lực lượng kiểm lâm mới có trách nhiệm giữ gìn môi trường xanh sạch"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 25",
-    "category": "knowledge"
+    "correctAnswer": "Tổ chức, cá nhân gây ô nhiễm môi trường, làm suy kiệt tài nguyên và suy giảm đa dạng sinh học phải bị xử lí nghiêm và có trách nhiệm khắc phục, bồi thường thiệt hại",
+    "hint": "Nguyên tắc 'người gây ô nhiễm phải trả giá và khắc phục'.",
+    "explanation": "Điều 63 Hiến pháp 2013 quy định Nhà nước có chính sách bảo vệ môi trường; mọi hành vi gây ô nhiễm phải bị xử lí nghiêm, khắc phục và bồi thường thiệt hại."
   },
   {
     "id": "EconLaw10_W25_Q8",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 8",
+    "question": "Theo Hiến pháp năm 2013, nền quốc phòng toàn dân và an ninh nhân dân ở Việt Nam có mục tiêu cốt lõi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ do riêng lực lượng quân đội gánh vác mà công dân không có trách nhiệm nào",
+      "Bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa, bảo vệ Nhân dân, bảo vệ chế độ và giữ vững hòa bình",
+      "Thay thế vai trò của doanh nghiệp trong sản xuất hàng tiêu dùng hằng ngày",
+      "Mở rộng lãnh thổ bằng cách can thiệp vào công việc nội bộ của nước khác"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa, bảo vệ Nhân dân, bảo vệ chế độ và giữ vững hòa bình",
+    "hint": "Bảo vệ Tổ quốc là sự nghiệp của toàn dân.",
+    "explanation": "Chương IV Hiến pháp 2013 khẳng định bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và quyền cao quý của công dân; xây dựng lực lượng vũ trang cách mạng, chính quy, tinh nhuệ, từng bước hiện đại."
   },
   {
     "id": "EconLaw10_W25_Q9",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 9",
+    "question": "Theo Điều 13 Hiến pháp năm 2013, Quốc ca nước Cộng hòa xã hội chủ nghĩa Việt Nam là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nhạc và lời của bài Giải phóng miền Nam",
+      "Nhạc và lời của bài Tiến quân ca",
+      "Nhạc và lời của bài Lên đàng",
+      "Nhạc và lời của bài Như có Bác trong ngày đại thắng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nhạc và lời của bài Tiến quân ca",
+    "hint": "Tác phẩm bất hủ do nhạc sĩ Văn Cao sáng tác.",
+    "explanation": "Điều 13 Hiến pháp 2013 quy định Quốc ca nước CHXHCN Việt Nam là nhạc và lời của bài Tiến quân ca."
   },
   {
     "id": "EconLaw10_W25_Q10",
     "week": 25,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về chế độ chính trị, kinh tế, xã hội",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 25 - Câu hỏi 10",
+    "question": "Việc Hiến pháp 2013 quy định 'Các thành phần kinh tế đều là bộ phận cấu thành quan trọng của nền kinh tế quốc dân, bình đẳng, hợp tác và cạnh tranh theo pháp luật' có ý nghĩa thực tiễn gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Xóa bỏ hoàn toàn vai trò chủ đạo của kinh tế nhà nước trong các lĩnh vực then chốt",
+      "Ngăn cấm người dân Việt Nam tự mình thành lập công ty tư nhân",
+      "Bảo đảm mọi doanh nghiệp đều không phải tuân thủ nghĩa vụ thuế bình đẳng",
+      "Tạo môi trường pháp lí minh bạch để kinh tế tư nhân, hợp tác xã, FDI và kinh tế nhà nước cùng phát huy năng lực đóng góp cho đất nước"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 25",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tạo môi trường pháp lí minh bạch để kinh tế tư nhân, hợp tác xã, FDI và kinh tế nhà nước cùng phát huy năng lực đóng góp cho đất nước",
+    "hint": "Động lực giải phóng sức sản xuất của toàn xã hội.",
+    "explanation": "Khẳng định sự bình đẳng trước pháp luật của các thành phần kinh tế khuyến khích đổi mới sáng tạo, thu hút đầu tư và tăng trưởng bền vững cho nền kinh tế Việt Nam."
   },
   {
     "id": "EconLaw10_W26_Q1",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 1",
+    "question": "Điểm tiến bộ nổi bật về vị trí Chương 'Quyền con người, quyền và nghĩa vụ cơ bản của công dân' trong Hiến pháp năm 2013 là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Được rút gọn chỉ còn quy định về quyền bầu cử của cán bộ cấp cao",
+      "Được chuyển xuống cuối cùng ở Chương XI như một phần phụ lục tham khảo",
+      "Được tách ra thành một cuốn cẩm nang không có hiệu lực pháp lí",
+      "Được đưa lên vị trí trang trọng ở Chương II (ngay sau Chương I về Chế độ chính trị)"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Được đưa lên vị trí trang trọng ở Chương II (ngay sau Chương I về Chế độ chính trị)",
+    "hint": "So với Hiến pháp 1992 ở Chương V, Hiến pháp 2013 đã đưa lên rất sớm.",
+    "explanation": "Hiến pháp 2013 đặt Chương II về Quyền con người, quyền và nghĩa vụ cơ bản của công dân ngay sau Chương I, khẳng định giá trị trung tâm của con người."
   },
   {
     "id": "EconLaw10_W26_Q2",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 2",
+    "question": "Theo khoản 2 Điều 14 Hiến pháp năm 2013, quyền con người, quyền công dân chỉ có thể bị hạn chế trong trường hợp nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Theo quy định của luật trong trường hợp cần thiết vì lí do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng",
+      "Bằng bất kì thông tư hành chính nào nếu thấy tiện cho việc quản lí",
+      "Theo ý muốn riêng của chủ tịch xã hoặc hiệu trưởng nhà trường bằng lời nói",
+      "Khi có hơn 10 người dùng mạng xã hội yêu cầu hạn chế quyền của người khác"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Theo quy định của luật trong trường hợp cần thiết vì lí do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng",
+    "hint": "Chỉ 'luật' (do Quốc hội ban hành) mới được hạn chế quyền, không phải nghị định hay thông tư.",
+    "explanation": "Khoản 2 Điều 14 Hiến pháp 2013 bảo vệ cực kì chặt chẽ quyền con người: chỉ được hạn chế theo quy định của luật trong những trường hợp thật cần thiết vì lợi ích chung."
   },
   {
     "id": "EconLaw10_W26_Q3",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 3",
+    "question": "Theo Điều 27 Hiến pháp năm 2013, công dân Việt Nam đủ bao nhiêu tuổi thì có quyền bầu cử và đủ bao nhiêu tuổi thì có quyền ứng cử vào Quốc hội, HĐND?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đủ 18 tuổi trở lên có quyền bầu cử; đủ 21 tuổi trở lên có quyền ứng cử",
+      "Đủ 18 tuổi có cả quyền bầu cử lẫn quyền ứng cử vào Quốc hội",
+      "Đủ 16 tuổi có quyền bầu cử; đủ 18 tuổi có quyền ứng cử",
+      "Đủ 20 tuổi có quyền bầu cử; đủ 25 tuổi có quyền ứng cử"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Đủ 18 tuổi trở lên có quyền bầu cử; đủ 21 tuổi trở lên có quyền ứng cử",
+    "hint": "Hai mốc tuổi hiến định rất quan trọng đối với mọi công dân trẻ.",
+    "explanation": "Điều 27 Hiến pháp 2013 quy định: Công dân đủ mười tám tuổi trở lên có quyền bầu cử và đủ hai mươi mốt tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân."
   },
   {
     "id": "EconLaw10_W26_Q4",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 4",
+    "question": "Nhóm quyền nào sau đây thể hiện quyền bất khả xâm phạm cá nhân được ghi nhận trong Hiến pháp năm 2013?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quyền tự do đăng tải thông tin cá nhân bí mật của bạn học lên mạng xã hội",
+      "Quyền bất khả xâm phạm về thân thể, chỗ ở và quyền bí mật thư tín, điện thoại, điện tín",
+      "Quyền tự ý vào nhà người khác khi không được chủ nhà đồng ý",
+      "Quyền tự ý mở thư riêng của hàng xóm vì lí do tò mò"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Quyền bất khả xâm phạm về thân thể, chỗ ở và quyền bí mật thư tín, điện thoại, điện tín",
+    "hint": "Điều 20, 21 và 22 Hiến pháp năm 2013.",
+    "explanation": "Hiến pháp 2013 bảo hộ nghiêm ngặt quyền bất khả xâm phạm về thân thể, đời sống riêng tư, bí mật cá nhân, thư tín, điện thoại và chỗ ở của mọi người."
   },
   {
     "id": "EconLaw10_W26_Q5",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 5",
+    "question": "Quyền nào sau đây cho phép công dân phát hiện và thông báo cho cơ quan nhà nước có thẩm quyền biết về hành vi vi phạm pháp luật gây thiệt hại lợi ích chung?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quyền sở hữu trí tuệ",
+      "Quyền ứng cử",
+      "Quyền tự do kinh doanh",
+      "Quyền tố cáo"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Quyền tố cáo",
+    "hint": "Phân biệt với khiếu nại (khi bản thân mình bị xâm hại trực tiếp).",
+    "explanation": "Theo Điều 30 Hiến pháp 2013, mọi người có quyền khiếu nại (bảo vệ quyền của mình) và tố cáo (báo hành vi trái pháp luật của cơ quan, tổ chức, cá nhân gây hại lợi ích chung)."
   },
   {
     "id": "EconLaw10_W26_Q6",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 6",
+    "question": "Theo Điều 15 Hiến pháp năm 2013, mối quan hệ giữa quyền công dân và nghĩa vụ công dân được khẳng định như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quyền công dân không tách rời nghĩa vụ công dân",
+      "Công dân chỉ có quyền hưởng thụ mà không có nghĩa vụ nào",
+      "Thực hiện nghĩa vụ là việc tự nguyện không bắt buộc",
+      "Chỉ người trên 40 tuổi mới phải thực hiện nghĩa vụ công dân"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Quyền công dân không tách rời nghĩa vụ công dân",
+    "hint": "Đi đôi song hành, quyền của người này gắn với nghĩa vụ tôn trọng quyền của người khác.",
+    "explanation": "Điều 15 Hiến pháp 2013 quy định: Quyền công dân không tách rời nghĩa vụ công dân; mọi người có nghĩa vụ tôn trọng quyền của người khác và không được lợi dụng quyền để xâm phạm lợi ích quốc gia, xã hội."
   },
   {
     "id": "EconLaw10_W26_Q7",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 7",
+    "question": "Hành động nào sau đây vi phạm quyền bất khả xâm phạm về bí mật thư tín, điện thoại của công dân?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nhắn tin hỏi thăm bạn bè khi biết bạn bị ốm nghỉ học",
+      "Tự ý đọc lén tin nhắn riêng tư trên điện thoại của bạn rồi chụp màn hình phát tán vào nhóm lớp",
+      "Cài mật khẩu bảo vệ tài khoản cá nhân để tránh kẻ gian xâm nhập",
+      "Gửi thư điện tử xin phép cô giáo nộp bài tập trễ một ngày"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tự ý đọc lén tin nhắn riêng tư trên điện thoại của bạn rồi chụp màn hình phát tán vào nhóm lớp",
+    "hint": "Tin nhắn, thư điện tử là thông tin riêng tư được pháp luật bảo hộ.",
+    "explanation": "Theo Điều 21 Hiến pháp 2013, mọi người có quyền bí mật thư tín, điện thoại, điện tín; việc tự ý đọc trộm và phát tán tin nhắn riêng tư là hành vi vi phạm pháp luật."
   },
   {
     "id": "EconLaw10_W26_Q8",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 8",
+    "question": "Theo Điều 39 Hiến pháp năm 2013, học tập được quy định như thế nào đối với công dân Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ trẻ em nam mới có nghĩa vụ hoàn thành chương trình phổ thông",
+      "Công dân có quyền và nghĩa vụ học tập",
+      "Học tập chỉ là quyền tùy chọn, không mang tính nghĩa vụ",
+      "Chỉ công dân sống ở thành phố lớn mới có quyền học tập"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Công dân có quyền và nghĩa vụ học tập",
+    "hint": "Vừa là quyền lợi phát triển bản thân vừa là nghĩa vụ đối với gia đình, xã hội.",
+    "explanation": "Điều 39 Hiến pháp 2013 quy định: Công dân có quyền và nghĩa vụ học tập."
   },
   {
     "id": "EconLaw10_W26_Q9",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 9",
+    "question": "Công dân thực hiện nghĩa vụ nào sau đây theo Điều 45 và Điều 46 Hiến pháp năm 2013?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Từ chối nộp thuế thu nhập cá nhân khi đã có thu nhập vượt mức chịu thuế",
+      "Bảo vệ Tổ quốc, thực hiện nghĩa vụ quân sự và tuân theo Hiến pháp, pháp luật",
+      "Phá hoại di tích lịch sử văn hóa tại địa phương cư trú",
+      "Không chấp hành quy định an toàn giao thông ở khu vực vắng người"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Bảo vệ Tổ quốc, thực hiện nghĩa vụ quân sự và tuân theo Hiến pháp, pháp luật",
+    "hint": "Nghĩa vụ bảo vệ Tổ quốc và tuân thủ pháp luật là nghĩa vụ cơ bản thiêng liêng.",
+    "explanation": "Điều 45 quy định bảo vệ Tổ quốc, nghĩa vụ quân sự; Điều 46 quy định công dân có nghĩa vụ tuân theo Hiến pháp và pháp luật, tham gia bảo vệ an ninh quốc gia, trật tự an toàn xã hội."
   },
   {
     "id": "EconLaw10_W26_Q10",
     "week": 26,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Hiến pháp 2013 về quyền con người và công dân",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 26 - Câu hỏi 10",
+    "question": "Bạn A cho rằng 'tôi có quyền tự do ngôn luận theo Hiến pháp nên tôi có quyền đăng tin đồn thất thiệt bôi nhọ người khác trên mạng xã hội'. Nhận định này sai ở điểm nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì quyền tự do ngôn luận chỉ áp dụng cho nhà báo nước ngoài",
+      "Vì Hiến pháp 2013 không hề ghi nhận quyền tự do ngôn luận của công dân",
+      "Vì mạng xã hội không chịu sự điều chỉnh của bất kì đạo luật nào ở Việt Nam",
+      "Vì Hiến pháp nghiêm cấm lợi dụng quyền con người, quyền công dân để xâm phạm lợi ích quốc gia, quyền và lợi ích hợp pháp của người khác"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 26",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Vì Hiến pháp nghiêm cấm lợi dụng quyền con người, quyền công dân để xâm phạm lợi ích quốc gia, quyền và lợi ích hợp pháp của người khác",
+    "hint": "Khoản 4 Điều 15 Hiến pháp 2013 giới hạn rõ việc không được lạm dụng quyền.",
+    "explanation": "Tự do ngôn luận phải đi kèm trách nhiệm pháp lí. Hiến pháp 2013 nghiêm cấm lợi dụng quyền tự do để vu khống, bịa đặt, xâm hại danh dự nhân phẩm của tổ chức, cá nhân khác."
   },
   {
     "id": "EconLaw10_W27_Q1",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 1",
+    "question": "Khẳng định nào sau đây nêu đúng vai trò của từng bộ phận trong hệ thống chính trị Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đảng trực tiếp xét xử án hình sự, Chính phủ làm Hiến pháp và Quốc hội thu thuế hộ gia đình",
+      "Nhà nước lãnh đạo Đảng, Mặt trận quản lí tòa án và doanh nghiệp điều hành Quốc hội",
+      "Đảng lãnh đạo, Nhà nước quản lí, Mặt trận Tổ quốc và các tổ chức chính trị - xã hội tập hợp, giám sát và bảo vệ quyền lợi Nhân dân",
+      "Các tổ chức chính trị - xã hội đứng ngoài hoàn toàn không thuộc hệ thống chính trị"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 27",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Đảng lãnh đạo, Nhà nước quản lí, Mặt trận Tổ quốc và các tổ chức chính trị - xã hội tập hợp, giám sát và bảo vệ quyền lợi Nhân dân",
+    "hint": "Ghi nhớ vị trí hiến định của 3 trụ cột hệ thống chính trị.",
+    "explanation": "Hệ thống chính trị Việt Nam vận hành thống nhất: Đảng Cộng sản Việt Nam lãnh đạo, Nhà nước CHXHCN Việt Nam quản lí xã hội bằng pháp luật, MTTQ và các đoàn thể phát huy đại đoàn kết, giám sát và phản biện."
   },
   {
     "id": "EconLaw10_W27_Q2",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 2",
+    "question": "Tổ chức nào sau đây thuộc nhánh quyền lực TƯ PHÁP (hoặc gắn trực tiếp với hoạt động tư pháp)?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chính phủ và Ủy ban nhân dân các cấp",
+      "Đoàn TNCS Hồ Chí Minh và Hội Nông dân",
+      "Quốc hội và Hội đồng nhân dân các cấp",
+      "Tòa án nhân dân và Viện kiểm sát nhân dân"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 27",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tòa án nhân dân và Viện kiểm sát nhân dân",
+    "hint": "Xét xử và thực hành quyền công tố, kiểm sát hoạt động tư pháp.",
+    "explanation": "Tòa án nhân dân thực hiện quyền tư pháp (xét xử); Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp."
   },
   {
     "id": "EconLaw10_W27_Q3",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 3",
+    "question": "Khi muốn đề xuất sửa đổi một luật hiện hành để phù hợp với thực tiễn phát triển đất nước, cơ quan có quyền quyết định sửa đổi thông qua là ai?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ủy ban nhân dân cấp tỉnh",
+      "Chủ tịch nước",
+      "Quốc hội",
+      "Tòa án nhân dân tối cao"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 27",
-    "category": "knowledge"
+    "correctAnswer": "Quốc hội",
+    "hint": "Quyền lập pháp thuộc về cơ quan đại biểu cao nhất của Nhân dân.",
+    "explanation": "Quốc hội là cơ quan duy nhất có quyền làm luật và sửa đổi luật ở nước CHXHCN Việt Nam."
   },
   {
     "id": "EconLaw10_W27_Q4",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 4",
+    "question": "Vì sao nói 'Hiến pháp 2013 là công cụ pháp lí quan trọng nhất bảo vệ quyền con người ở Việt Nam'?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì Hiến pháp cho phép mọi cá nhân tự ý bỏ qua nghĩa vụ tuân thủ pháp luật",
+      "Vì Hiến pháp miễn trừ trách nhiệm hình sự cho tất cả mọi người",
+      "Vì chỉ có Hiến pháp tồn tại mà không cần các đạo luật chuyên ngành nào khác",
+      "Vì Hiến pháp có hiệu lực pháp lí cao nhất, dành hẳn Chương II ghi nhận quyền con người và chỉ cho phép luật hạn chế quyền trong trường hợp thật cần thiết"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 27",
-    "category": "knowledge"
+    "correctAnswer": "Vì Hiến pháp có hiệu lực pháp lí cao nhất, dành hẳn Chương II ghi nhận quyền con người và chỉ cho phép luật hạn chế quyền trong trường hợp thật cần thiết",
+    "hint": "Nhìn vị trí Chương II và nguyên tắc khoản 2 Điều 14.",
+    "explanation": "Hiến pháp 2013 thể chế hóa toàn diện quyền con người, quyền công dân ở vị trí cao nhất (Chương II) và ràng buộc mọi cơ quan nhà nước phải tôn trọng, bảo đảm, bảo vệ các quyền đó."
   },
   {
     "id": "EconLaw10_W27_Q5",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 5",
+    "question": "Điểm giống nhau giữa Quốc hội và Hội đồng nhân dân các cấp là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đều có thẩm quyền sửa đổi Hiến pháp nước CHXHCN Việt Nam",
+      "Đều giữ vai trò người đứng đầu Nhà nước về đối ngoại quốc tế",
+      "Đều trực tiếp xét xử sơ thẩm và phúc thẩm các vụ án hình sự",
+      "Đều do cử tri trực tiếp bầu ra theo nguyên tắc bầu cử dân chủ và đại diện cho ý chí, nguyện vọng của Nhân dân"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 27",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Đều do cử tri trực tiếp bầu ra theo nguyên tắc bầu cử dân chủ và đại diện cho ý chí, nguyện vọng của Nhân dân",
+    "hint": "Quốc hội là cơ quan dân cử trung ương, HĐND là cơ quan dân cử địa phương.",
+    "explanation": "Cả Quốc hội và HĐND đều là cơ quan đại biểu của Nhân dân, đại diện cho quyền làm chủ và quyết định các vấn đề quan trọng tương ứng ở cấp trung ương hoặc địa phương."
   },
   {
     "id": "EconLaw10_W27_Q6",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 6",
+    "question": "Anh Tuấn 19 tuổi vừa đi làm tại một nhà máy và là công dân Việt Nam. Theo Hiến pháp 2013, anh Tuấn có quyền nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Có cả quyền bầu cử lẫn quyền ứng cử đại biểu Quốc hội khóa mới",
+      "Có quyền bầu cử đại biểu Quốc hội và HĐND, nhưng chưa đủ tuổi ứng cử đại biểu Quốc hội",
+      "Chưa có quyền bầu cử vì chưa đủ 21 tuổi",
+      "Chỉ có nghĩa vụ nộp thuế, chưa có quyền tự do ngôn luận hay học tập"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 27",
-    "category": "knowledge"
+    "correctAnswer": "Có quyền bầu cử đại biểu Quốc hội và HĐND, nhưng chưa đủ tuổi ứng cử đại biểu Quốc hội",
+    "hint": "So sánh 19 tuổi với hai mốc 18 (bầu cử) và 21 (ứng cử).",
+    "explanation": "Anh Tuấn đủ 18 tuổi nên có quyền bầu cử; nhưng chưa đủ 21 tuổi nên chưa đủ điều kiện ứng cử vào Quốc hội và HĐND theo Điều 27 Hiến pháp 2013."
   },
   {
     "id": "EconLaw10_W27_Q7",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 7",
+    "question": "Trong bộ máy nhà nước ta, Thủ tướng Chính phủ do cơ quan nào bầu ra?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Do Chủ tịch UBND các tỉnh bầu kín tại hội nghị địa phương",
+      "Do Tòa án nhân dân tối cao và Viện kiểm sát nhân dân tối cao bổ nhiệm",
+      "Do Mặt trận Tổ quốc Việt Nam tự chỉ định nhiệm kì 10 năm",
+      "Do Quốc hội bầu trong số đại biểu Quốc hội theo đề nghị của Chủ tịch nước"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 27",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Do Quốc hội bầu trong số đại biểu Quốc hội theo đề nghị của Chủ tịch nước",
+    "hint": "Điều 98 Hiến pháp năm 2013 quy định trình tự bầu Thủ tướng Chính phủ.",
+    "explanation": "Thủ tướng Chính phủ là người đứng đầu Chính phủ, do Quốc hội bầu trong số đại biểu Quốc hội theo đề nghị của Chủ tịch nước và chịu trách nhiệm trước Quốc hội."
   },
   {
     "id": "EconLaw10_W27_Q8",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 8",
+    "question": "Chính sách nào dưới đây thể hiện đúng tinh thần Hiến pháp 2013 về văn hóa, xã hội?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cho phép doanh nghiệp khai thác cạn kiệt tài nguyên miễn sao tăng GDP nhanh nhất",
+      "Nhà nước ưu tiên phát triển giáo dục vùng cao, chăm lo bảo vệ sức khỏe nhân dân và bảo vệ môi trường",
+      "Nhà nước ngừng đầu tư trường học công lập và giao toàn bộ y tế cho thị trường tự do tuyệt đối",
+      "Không công nhận vai trò của khoa học và công nghệ trong phát triển đất nước"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 27",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nhà nước ưu tiên phát triển giáo dục vùng cao, chăm lo bảo vệ sức khỏe nhân dân và bảo vệ môi trường",
+    "hint": "Hiến pháp 2013 bảo đảm công bằng tiếp cận giáo dục, y tế và phát triển bền vững.",
+    "explanation": "Chương III Hiến pháp 2013 nhấn mạnh phát triển giáo dục, khoa học công nghệ là quốc sách hàng đầu, bảo đảm an sinh xã hội và bảo vệ môi trường."
   },
   {
     "id": "EconLaw10_W27_Q9",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 9",
+    "question": "Khi một đạo luật mới được Quốc hội thông qua nhưng có chi tiết hướng dẫn thi hành bị người dân phản ánh là chưa hợp lí trong một dự thảo Nghị định của Chính phủ, Mặt trận Tổ quốc Việt Nam có thể làm gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tự ý ban hành một bản Hiến pháp mới thay thế Hiến pháp năm 2013",
+      "Ra quyết định bãi nhiệm ngay lập tức toàn bộ thẩm phán trên cả nước",
+      "Thực hiện chức năng phản biện xã hội, tổng hợp kiến nghị của Nhân dân gửi Chính phủ xem xét chỉnh sửa trước khi ban hành",
+      "Tuyên bố hủy bỏ đạo luật đã được Quốc hội chính thức thông qua"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 27",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thực hiện chức năng phản biện xã hội, tổng hợp kiến nghị của Nhân dân gửi Chính phủ xem xét chỉnh sửa trước khi ban hành",
+    "hint": "Vai trò giám sát và phản biện xã hội của MTTQ Việt Nam.",
+    "explanation": "MTTQ Việt Nam thực hiện giám sát và phản biện xã hội đối với các dự thảo chính sách, nghị định để kịp thời góp ý giúp văn bản pháp luật sát thực tiễn và bảo vệ lợi ích nhân dân."
   },
   {
     "id": "EconLaw10_W27_Q10",
     "week": 27,
+    "semester": 2,
+    "stage": 3,
+    "topic": "Ôn tập và kiểm tra giữa học kì 2",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 27 - Câu hỏi 10",
+    "question": "Tổng kết giữa học kì 2: Mối liên hệ giữa Hệ thống chính trị Việt Nam và Hiến pháp năm 2013 là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hệ thống chính trị hoạt động hoàn toàn bên ngoài sự điều chỉnh của Hiến pháp năm 2013",
+      "Hiến pháp 2013 ghi nhận và thể chế hóa vị trí, vai trò, nguyên tắc tổ chức của toàn bộ hệ thống chính trị, bảo đảm quyền làm chủ của Nhân dân",
+      "Hiến pháp 2013 chỉ quy định về thuế và tiền tệ, không đề cập đến Nhà nước hay Đảng",
+      "Mỗi tổ chức trong hệ thống chính trị có quyền ban hành một bản Hiến pháp riêng"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 27",
-    "category": "knowledge"
+    "correctAnswer": "Hiến pháp 2013 ghi nhận và thể chế hóa vị trí, vai trò, nguyên tắc tổ chức của toàn bộ hệ thống chính trị, bảo đảm quyền làm chủ của Nhân dân",
+    "hint": "Hiến pháp là nền tảng pháp lí tối cao định hình tổ chức quyền lực quốc gia.",
+    "explanation": "Hiến pháp 2013 là cơ sở pháp lí tối cao xác lập vai trò lãnh đạo của Đảng, chức năng quản lí của Nhà nước, vai trò đại đoàn kết - giám sát của MTTQ và quyền con người, quyền công dân."
   },
   {
     "id": "EconLaw10_W28_Q1",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 1",
+    "question": "Pháp luật là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hệ thống các quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện bằng quyền lực nhà nước",
+      "Bản ghi chép phong tục tập quán chỉ có hiệu lực ở một bản làng duy nhất",
+      "Những lời khuyên truyền miệng trong gia đình về cách cư xử lễ phép",
+      "Quy ước riêng của một nhóm bạn thân đặt ra trong giờ ra chơi"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 28",
-    "category": "knowledge"
+    "correctAnswer": "Hệ thống các quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện bằng quyền lực nhà nước",
+    "hint": "Nhấn mạnh tính hệ thống, chủ thể ban hành là Nhà nước và tính cưỡng chế bảo đảm thực hiện.",
+    "explanation": "Pháp luật là hệ thống các quy tắc xử sự chung có tính bắt buộc do Nhà nước ban hành (hoặc thừa nhận) và bảo đảm thực hiện bằng sức mạnh cưỡng chế của Nhà nước."
   },
   {
     "id": "EconLaw10_W28_Q2",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 2",
+    "question": "Ba đặc trưng cơ bản của pháp luật là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tính quy phạm phổ biến; tính quyền lực, bắt buộc chung; tính xác định chặt chẽ về mặt hình thức",
+      "Tính bí mật; tính nội bộ gia đình; tính không cần văn bản hóa",
+      "Tính tự nguyện; tính ngẫu nhiên; tính thay đổi tùy theo từng cá nhân",
+      "Tính thương mại; tính hoàn trả trực tiếp; tính miễn trừ cho người có chức vụ"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Tính quy phạm phổ biến; tính quyền lực, bắt buộc chung; tính xác định chặt chẽ về mặt hình thức",
+    "hint": "Ba đặc trưng giúp phân biệt pháp luật với đạo đức hay hương ước.",
+    "explanation": "Ba đặc trưng cơ bản của pháp luật gồm: (1) tính quy phạm phổ biến; (2) tính quyền lực, bắt buộc chung; (3) tính xác định chặt chẽ về mặt hình thức."
   },
   {
     "id": "EconLaw10_W28_Q3",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 3",
+    "question": "Đặc trưng 'tính quy phạm phổ biến' của pháp luật thể hiện ở điểm nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Pháp luật chỉ dành cho cơ quan nhà nước trung ương, không áp dụng cho người dân",
+      "Pháp luật là khuôn mẫu chung, áp dụng nhiều lần, ở nhiều nơi đối với tất cả mọi cá nhân, tổ chức trong hoàn cảnh pháp luật quy định",
+      "Mỗi cá nhân có một bộ quy định pháp luật hoàn toàn riêng biệt theo sở thích",
+      "Pháp luật chỉ áp dụng duy nhất một lần rồi hết hiệu lực ngay lập tức"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Pháp luật là khuôn mẫu chung, áp dụng nhiều lần, ở nhiều nơi đối với tất cả mọi cá nhân, tổ chức trong hoàn cảnh pháp luật quy định",
+    "hint": "Ranh giới phân biệt điều gì được làm, phải làm và không được làm chung cho mọi người.",
+    "explanation": "Tính quy phạm phổ biến nghĩa là pháp luật đặt ra chuẩn mực xử sự chung, áp dụng lặp đi lặp lại cho mọi đối tượng rơi vào cùng tình huống pháp lí."
   },
   {
     "id": "EconLaw10_W28_Q4",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 4",
+    "question": "Đặc trưng nào giúp phân biệt rõ nhất giữa quy phạm pháp luật và quy phạm đạo đức?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đạo đức luôn được in thành văn bản luật do Quốc hội biểu quyết thông qua",
+      "Đạo đức không bao giờ điều chỉnh mối quan hệ giữa con người với con người",
+      "Pháp luật chỉ dựa vào dư luận xã hội và sự tự giác của lương tâm cá nhân",
+      "Pháp luật mang tính quyền lực, bắt buộc chung và được bảo đảm thực hiện bằng biện pháp cưỡng chế của Nhà nước"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 28",
-    "category": "knowledge"
+    "correctAnswer": "Pháp luật mang tính quyền lực, bắt buộc chung và được bảo đảm thực hiện bằng biện pháp cưỡng chế của Nhà nước",
+    "hint": "Vi phạm đạo đức bị phê phán lương tâm/dư luận; vi phạm pháp luật bị Nhà nước xử lí.",
+    "explanation": "Trong khi đạo đức được duy trì bằng tự giác và dư luận xã hội, pháp luật mang tính quyền lực nhà nước, bắt buộc chung và có chế tài cưỡng chế khi vi phạm."
   },
   {
     "id": "EconLaw10_W28_Q5",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 5",
+    "question": "Tính 'xác định chặt chẽ về mặt hình thức' của pháp luật có nghĩa là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Văn bản pháp luật càng mơ hồ thì càng dễ áp dụng linh hoạt cho mọi vụ việc",
+      "Mỗi người được phép hiểu một điều luật theo ý thích cá nhân khác nhau",
+      "Pháp luật có thể truyền miệng không cần viết thành văn bản chính thức",
+      "Nội dung pháp luật được thể hiện rõ ràng, chính xác, một nghĩa trong các văn bản quy phạm pháp luật do đúng cơ quan có thẩm quyền ban hành"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Nội dung pháp luật được thể hiện rõ ràng, chính xác, một nghĩa trong các văn bản quy phạm pháp luật do đúng cơ quan có thẩm quyền ban hành",
+    "hint": "Văn bản rõ ràng, chuẩn xác để mọi người hiểu đúng và tránh lạm quyền.",
+    "explanation": "Pháp luật phải được diễn đạt rõ ràng, chặt chẽ, đúng thể thức văn bản do cơ quan có thẩm quyền ban hành theo trình tự luật định để đảm bảo công bằng khi áp dụng."
   },
   {
     "id": "EconLaw10_W28_Q6",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 6",
+    "question": "Vai trò cơ bản của pháp luật đối với Nhà nước và công dân là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Là công cụ để hạn chế mọi quyền tự do và sáng tạo của người dân",
+      "Thay thế hoàn toàn vai trò của khoa học, công nghệ và giáo dục",
+      "Là phương tiện để Nhà nước quản lí xã hội và là công cụ để công dân thực hiện, bảo vệ quyền, lợi ích hợp pháp của mình",
+      "Chỉ dùng để thu tiền phạt nhằm tăng lợi nhuận cho các ngân hàng thương mại"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Là phương tiện để Nhà nước quản lí xã hội và là công cụ để công dân thực hiện, bảo vệ quyền, lợi ích hợp pháp của mình",
+    "hint": "Nhìn hai mặt: vai trò với Nhà nước (quản lí) và với công dân (bảo vệ quyền lợi).",
+    "explanation": "Pháp luật giữ trật tự, tạo môi trường ổn định để Nhà nước quản lí xã hội hiệu quả; đồng thời bảo vệ quyền con người, quyền và lợi ích hợp pháp của công dân."
   },
   {
     "id": "EconLaw10_W28_Q7",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 7",
+    "question": "Đơn vị nhỏ nhất cấu thành hệ thống pháp luật là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quy phạm pháp luật",
+      "Bộ luật",
+      "Ngành luật",
+      "Chế định pháp luật"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Quy phạm pháp luật",
+    "hint": "Cấu trúc theo thứ tự tăng dần: ... -> Chế định pháp luật -> Ngành luật.",
+    "explanation": "Quy phạm pháp luật là đơn vị cơ sở nhỏ nhất của hệ thống pháp luật; nhiều quy phạm hợp thành chế định pháp luật, nhiều chế định hợp thành ngành luật."
   },
   {
     "id": "EconLaw10_W28_Q8",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 8",
+    "question": "Cấu trúc logic của một quy phạm pháp luật điển hình gồm ba bộ phận nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Giả định, quy định và chế tài",
+      "Nguyên nhân, diễn biến và hậu quả",
+      "Mở đầu, thân bài và kết luận",
+      "Giả thiết, chứng minh và đáp số"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Giả định, quy định và chế tài",
+    "hint": "Hoàn cảnh áp dụng -> Cách xử sự -> Hậu quả pháp lí nếu vi phạm.",
+    "explanation": "Một quy phạm pháp luật thường gồm: Giả định (ai, trong hoàn cảnh nào), Quy định (được làm/phải làm/cấm làm gì) và Chế tài (biện pháp xử lí nếu không tuân theo)."
   },
   {
     "id": "EconLaw10_W28_Q9",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 9",
+    "question": "Trong câu: 'Người điều khiển xe mô tô không đội mũ bảo hiểm thì bị phạt tiền từ 400.000 đến 600.000 đồng', phần 'bị phạt tiền từ 400.000 đến 600.000 đồng' là bộ phận nào của quy phạm pháp luật?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quy định",
+      "Chú thích",
+      "Giả định",
+      "Chế tài"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 28",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Chế tài",
+    "hint": "Nêu biện pháp trừng phạt pháp lí khi có hành vi vi phạm.",
+    "explanation": "Bộ phận nêu hậu quả bất lợi (bị phạt tiền) áp dụng cho người vi phạm chính là bộ phận chế tài của quy phạm pháp luật."
   },
   {
     "id": "EconLaw10_W28_Q10",
     "week": 28,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đặc trưng, vai trò của pháp luật và quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 28 - Câu hỏi 10",
+    "question": "Vì sao pháp luật và đạo đức thường có mối quan hệ tương hỗ chặt chẽ trong đời sống xã hội?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì mọi hành vi không lịch sự đều bị phạt tù giam theo Bộ luật Hình sự",
+      "Vì nhiều chuẩn mực đạo đức tiến bộ được Nhà nước thể chế hóa thành pháp luật, còn pháp luật giúp củng cố và bảo vệ các giá trị đạo đức xã hội",
+      "Vì khi đã có pháp luật thì con người không cần giữ gìn đạo đức nữa",
+      "Vì pháp luật và đạo đức luôn mâu thuẫn đối lập nhau hoàn toàn trong mọi vấn đề"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 28",
-    "category": "knowledge"
+    "correctAnswer": "Vì nhiều chuẩn mực đạo đức tiến bộ được Nhà nước thể chế hóa thành pháp luật, còn pháp luật giúp củng cố và bảo vệ các giá trị đạo đức xã hội",
+    "hint": "Ví dụ: hiếu thảo với cha mẹ vừa là đạo đức vừa được ghi trong Luật Hôn nhân và gia đình.",
+    "explanation": "Pháp luật tiếp thu nhiều giá trị đạo đức cốt lõi của dân tộc (như tôn trọng nhân phẩm, hiếu thảo, trung thực) và bảo vệ chúng bằng hiệu lực pháp lí vững chắc."
   },
   {
     "id": "EconLaw10_W29_Q1",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 1",
+    "question": "Cấu trúc của hệ thống pháp luật Việt Nam gồm ba bộ phận từ nhỏ đến lớn là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quy phạm pháp luật -> Chế định pháp luật -> Ngành luật",
+      "Ngành luật -> Quy phạm pháp luật -> Chế định pháp luật",
+      "Quyết định cá biệt -> Chế tài -> Nghị quyết hội nghị",
+      "Văn bản hướng dẫn -> Hiến pháp -> Điều lệ đoàn thể"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 29",
-    "category": "knowledge"
+    "correctAnswer": "Quy phạm pháp luật -> Chế định pháp luật -> Ngành luật",
+    "hint": "Tế bào nhỏ nhất đến nhóm cùng tính chất rồi đến lĩnh vực lớn.",
+    "explanation": "Cấu trúc bên trong của hệ thống pháp luật gồm quy phạm pháp luật hợp thành chế định pháp luật, các chế định cùng lĩnh vực hợp thành ngành luật."
   },
   {
     "id": "EconLaw10_W29_Q2",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 2",
+    "question": "Trong hệ thống văn bản quy phạm pháp luật Việt Nam, văn bản nào có hiệu lực pháp lí cao nhất?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nghị định của Chính phủ",
+      "Thông tư của Bộ trưởng",
+      "Bộ luật và Luật của Quốc hội",
+      "Hiến pháp"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Hiến pháp",
+    "hint": "Là đạo luật gốc đứng ở đỉnh kim tự tháp hiệu lực pháp lí.",
+    "explanation": "Hiến pháp có hiệu lực pháp lí cao nhất. Tất cả luật, pháp lệnh, nghị định, thông tư và văn bản khác đều phải phù hợp với Hiến pháp."
   },
   {
     "id": "EconLaw10_W29_Q3",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 3",
+    "question": "Thứ tự hiệu lực pháp lí GIẢM DẦN nào sau đây là ĐÚNG?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hiến pháp -> Luật của Quốc hội -> Nghị định của Chính phủ -> Thông tư của Bộ trưởng",
+      "Luật của Quốc hội -> Hiến pháp -> Thông tư của Bộ trưởng -> Nghị định của Chính phủ",
+      "Nghị định của Chính phủ -> Luật của Quốc hội -> Hiến pháp -> Thông tư của Bộ trưởng",
+      "Thông tư của Bộ trưởng -> Nghị định của Chính phủ -> Luật của Quốc hội -> Hiến pháp"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hiến pháp -> Luật của Quốc hội -> Nghị định của Chính phủ -> Thông tư của Bộ trưởng",
+    "hint": "Quốc hội (Hiến pháp, Luật) -> Chính phủ (Nghị định) -> Bộ trưởng (Thông tư).",
+    "explanation": "Thứ bậc hiệu lực pháp lí giảm dần theo thẩm quyền cơ quan ban hành: Hiến pháp -> Luật/Bộ luật/Nghị quyết Quốc hội -> Pháp lệnh UBTVQH -> Nghị định Chính phủ -> Thông tư Bộ trưởng..."
   },
   {
     "id": "EconLaw10_W29_Q4",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 4",
+    "question": "Điểm khác biệt chính giữa 'văn bản quy phạm pháp luật' và 'văn bản áp dụng pháp luật' là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Văn bản quy phạm pháp luật chứa quy tắc xử sự chung áp dụng nhiều lần; văn bản áp dụng pháp luật giải quyết vụ việc cụ thể đối với cá nhân, tổ chức xác định",
+      "Văn bản áp dụng pháp luật luôn có hiệu lực cao hơn cả Hiến pháp và Luật",
+      "Văn bản quy phạm pháp luật chỉ có hiệu lực duy nhất đối với một cá nhân cụ thể",
+      "Hai loại văn bản này hoàn toàn giống hệt nhau về đối tượng và số lần áp dụng"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Văn bản quy phạm pháp luật chứa quy tắc xử sự chung áp dụng nhiều lần; văn bản áp dụng pháp luật giải quyết vụ việc cụ thể đối với cá nhân, tổ chức xác định",
+    "hint": "So sánh 'Luật Giao thông' với 'Biên bản quyết định xử phạt anh A'.",
+    "explanation": "Văn bản quy phạm pháp luật (Luật, Nghị định...) áp dụng chung, nhiều lần cho mọi đối tượng; còn văn bản áp dụng pháp luật (bản án, quyết định xử phạt, quyết định tuyển dụng...) áp dụng một lần cho đối tượng cụ thể."
   },
   {
     "id": "EconLaw10_W29_Q5",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 5",
+    "question": "Văn bản nào sau đây là văn bản ÁP DỤNG pháp luật (không phải văn bản quy phạm pháp luật)?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quyết định xử phạt vi phạm hành chính đối với ông B về hành vi vượt đèn đỏ",
+      "Nghị định của Chính phủ về xử phạt hành chính trong lĩnh vực giao thông",
+      "Luật An ninh mạng do Quốc hội ban hành",
+      "Thông tư của Bộ Giáo dục và Đào tạo quy định quy chế thi tốt nghiệp THPT"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 29",
-    "category": "knowledge"
+    "correctAnswer": "Quyết định xử phạt vi phạm hành chính đối với ông B về hành vi vượt đèn đỏ",
+    "hint": "Chỉ áp dụng cho riêng một người cụ thể (ông B) trong một sự việc cụ thể.",
+    "explanation": "Quyết định xử phạt ông B chỉ giải quyết một vụ việc cụ thể, làm phát sinh nghĩa vụ nộp phạt của riêng ông B nên là văn bản áp dụng pháp luật."
   },
   {
     "id": "EconLaw10_W29_Q6",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 6",
+    "question": "Một tập hợp các quy phạm pháp luật điều chỉnh một nhóm quan hệ xã hội cùng tính chất (ví dụ: các quy định về hợp đồng mua bán trong Dân sự) gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bản án sơ thẩm",
+      "Ngành luật",
+      "Chế định pháp luật",
+      "Quy chế nhà trường"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Chế định pháp luật",
+    "hint": "Bậc ở giữa quy phạm pháp luật và ngành luật.",
+    "explanation": "Chế định pháp luật là tập hợp các quy phạm pháp luật có cùng tính chất, điều chỉnh một nhóm quan hệ xã hội tương ứng (ví dụ: chế định thừa kế, chế định hợp đồng)."
   },
   {
     "id": "EconLaw10_W29_Q7",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 7",
+    "question": "Cơ quan nào ban hành 'Thông tư' trong hệ thống văn bản quy phạm pháp luật Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ủy ban nhân dân cấp xã",
+      "Bộ trưởng, Thủ trưởng cơ quan ngang bộ",
+      "Chính phủ (tập thể)",
+      "Chủ tịch nước"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ",
+    "hint": "Ví dụ: Thông tư của Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Tài chính.",
+    "explanation": "Thông tư là văn bản quy phạm pháp luật do Bộ trưởng, Thủ trưởng cơ quan ngang bộ (hoặc Chánh án TANDTC, Viện trưởng VKSNDTC...) ban hành để hướng dẫn thực hiện trong ngành, lĩnh vực."
   },
   {
     "id": "EconLaw10_W29_Q8",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 8",
+    "question": "Khi một Nghị định của Chính phủ và một Luật của Quốc hội có quy định khác nhau về cùng một vấn đề, cơ quan áp dụng pháp luật phải tuân theo văn bản nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tùy cảm tính của cán bộ đang giải quyết hồ sơ",
+      "Nghị định của Chính phủ (vì ban hành sau luôn thắng)",
+      "Luật của Quốc hội (vì có hiệu lực pháp lí cao hơn)",
+      "Hủy bỏ cả hai văn bản và không giải quyết vụ việc"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Luật của Quốc hội (vì có hiệu lực pháp lí cao hơn)",
+    "hint": "Nguyên tắc áp dụng văn bản có hiệu lực pháp lí cao hơn.",
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, trường hợp các văn bản có quy định khác nhau về cùng một vấn đề thì áp dụng văn bản có hiệu lực pháp lí cao hơn."
   },
   {
     "id": "EconLaw10_W29_Q9",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 9",
+    "question": "Các quy phạm pháp luật về tội phạm và hình phạt thuộc ngành luật nào trong hệ thống pháp luật Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ngành Luật Hôn nhân và gia đình",
+      "Ngành Luật Thương mại",
+      "Ngành Luật Đất đai",
+      "Ngành Luật Hình sự"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 29",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Ngành Luật Hình sự",
+    "hint": "Ngành luật xác định hành vi nào là tội phạm và mức hình phạt tương ứng.",
+    "explanation": "Luật Hình sự là ngành luật điều chỉnh các quan hệ xã hội phát sinh giữa Nhà nước và người phạm tội, quy định về tội phạm và hình phạt."
   },
   {
     "id": "EconLaw10_W29_Q10",
     "week": 29,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Hệ thống pháp luật và văn bản quy phạm pháp luật",
+    "category": "theory",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 29 - Câu hỏi 10",
+    "question": "Vì sao pháp luật Việt Nam quy định phải đăng Công báo và phổ biến rộng rãi văn bản quy phạm pháp luật trước khi có hiệu lực thi hành?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Để kéo dài thời gian vô ích khi đất nước đã cần áp dụng luật ngay",
+      "Để mọi tổ chức, cá nhân tiếp cận, hiểu rõ và có thời gian chuẩn bị thực hiện đúng pháp luật một cách công bằng",
+      "Để chỉ một nhóm luật sư chuyên nghiệp mới biết nội dung điều luật mới",
+      "Để doanh nghiệp có thời gian tìm cách né tránh nghĩa vụ nộp thuế"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 29",
-    "category": "knowledge"
+    "correctAnswer": "Để mọi tổ chức, cá nhân tiếp cận, hiểu rõ và có thời gian chuẩn bị thực hiện đúng pháp luật một cách công bằng",
+    "hint": "Nguyên tắc công khai, minh bạch trong nhà nước pháp quyền.",
+    "explanation": "Đăng Công báo và công khai văn bản giúp bảo đảm quyền tiếp cận thông tin pháp lí, tính minh bạch và khả năng thi hành nghiêm chỉnh của mọi người dân, doanh nghiệp."
   },
   {
     "id": "EconLaw10_W30_Q1",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 1",
+    "question": "Thực hiện pháp luật là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hành vi lách luật để tìm kiếm lợi nhuận cao hơn cho doanh nghiệp",
+      "Quá trình hoạt động có mục đích làm cho những quy định của pháp luật đi vào cuộc sống, trở thành những hành vi hợp pháp của các cá nhân, tổ chức",
+      "Việc chỉ chép lại các điều luật vào vở ghi mà không áp dụng trong đời sống",
+      "Quá trình các đại biểu Quốc hội thảo luận dự thảo luật trên nghị trường"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 30",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Quá trình hoạt động có mục đích làm cho những quy định của pháp luật đi vào cuộc sống, trở thành những hành vi hợp pháp của các cá nhân, tổ chức",
+    "hint": "Biến quy định trên giấy thành hành động hợp pháp thực tế.",
+    "explanation": "Thực hiện pháp luật là quá trình đưa các quy định pháp luật vào thực tiễn đời sống thông qua hành vi hợp pháp của các cá nhân, tổ chức và cơ quan nhà nước."
   },
   {
     "id": "EconLaw10_W30_Q2",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 2",
+    "question": "Bốn hình thức thực hiện pháp luật gồm những hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Sử dụng pháp luật, thi hành pháp luật, tuân thủ pháp luật và áp dụng pháp luật",
+      "Lập pháp, hành pháp, tư pháp và giám sát tối cao",
+      "Khởi kiện, bào chữa, kháng cáo và thi hành án dân sự",
+      "Phổ biến, tuyên truyền, kiểm tra và khen thưởng pháp luật"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 30",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Sử dụng pháp luật, thi hành pháp luật, tuân thủ pháp luật và áp dụng pháp luật",
+    "hint": "Gắn với 4 từ khóa: làm điều được phép, làm điều phải làm, không làm điều cấm, cơ quan có thẩm quyền ra quyết định.",
+    "explanation": "Có 4 hình thức thực hiện pháp luật: sử dụng pháp luật (làm điều được phép), thi hành pháp luật (làm điều phải làm), tuân thủ pháp luật (không làm điều cấm) và áp dụng pháp luật (do cơ quan/công chức có thẩm quyền thực hiện)."
   },
   {
     "id": "EconLaw10_W30_Q3",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 3",
+    "question": "Hình thức thực hiện pháp luật trong đó cá nhân, tổ chức chủ động làm những gì pháp luật CHO PHÉP làm gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thi hành pháp luật",
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật",
+      "Sử dụng pháp luật"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 30",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Sử dụng pháp luật",
+    "hint": "Liên quan đến việc thực hiện các QUYỀN hợp pháp (có thể làm hoặc không làm).",
+    "explanation": "Sử dụng pháp luật là việc các cá nhân, tổ chức làm những gì mà pháp luật cho phép làm (ví dụ: thực hiện quyền tự do kinh doanh, quyền khiếu nại, quyền bầu cử)."
   },
   {
     "id": "EconLaw10_W30_Q4",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 4",
+    "question": "Hình thức thực hiện pháp luật trong đó cá nhân, tổ chức thực hiện đầy đủ những gì pháp luật quy định PHẢI làm gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tuân thủ pháp luật",
+      "Thi hành pháp luật",
+      "Sử dụng pháp luật",
+      "Áp dụng pháp luật"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 30",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thi hành pháp luật",
+    "hint": "Liên quan đến thực hiện NGHĨA VỤ bằng hành động tích cực.",
+    "explanation": "Thi hành pháp luật là việc cá nhân, tổ chức chủ động thực hiện nghĩa vụ mà pháp luật bắt buộc phải làm (ví dụ: đội mũ bảo hiểm, nộp thuế, tham gia nghĩa vụ quân sự)."
   },
   {
     "id": "EconLaw10_W30_Q5",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 5",
+    "question": "Hình thức thực hiện pháp luật trong đó cá nhân, tổ chức KHÔNG làm những điều mà pháp luật CẤM gọi là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật",
+      "Thi hành pháp luật",
+      "Sử dụng pháp luật"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 30",
-    "category": "knowledge"
+    "correctAnswer": "Tuân thủ pháp luật",
+    "hint": "Kiềm chế, không thực hiện các hành vi bị nghiêm cấm.",
+    "explanation": "Tuân thủ pháp luật là việc cá nhân, tổ chức kiềm chế, không làm những điều mà pháp luật cấm (ví dụ: không buôn bán ma túy, không vượt đèn đỏ, không xả rác bừa bãi)."
   },
   {
     "id": "EconLaw10_W30_Q6",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 6",
+    "question": "Điểm đặc trưng chỉ có ở hình thức 'áp dụng pháp luật' mà ba hình thức còn lại không có là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Luôn có sự tham gia của cơ quan hoặc công chức nhà nước có thẩm quyền ra quyết định pháp lí cụ thể",
+      "Mọi công dân đều có thể tự mình tuyên bản án phạt tù cho người khác",
+      "Hoàn toàn không cần căn cứ vào các văn bản quy phạm pháp luật",
+      "Chỉ do các học sinh phổ thông tự thỏa thuận thực hiện với nhau"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 30",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Luôn có sự tham gia của cơ quan hoặc công chức nhà nước có thẩm quyền ra quyết định pháp lí cụ thể",
+    "hint": "Ai mới được quyền cấp giấy phép, ra quyết định xử phạt, tuyên bản án?",
+    "explanation": "Áp dụng pháp luật là hình thức thực hiện pháp luật đặc thù do cơ quan hoặc công chức nhà nước có thẩm quyền thực hiện để làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ cụ thể."
   },
   {
     "id": "EconLaw10_W30_Q7",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 7",
+    "question": "Anh Nam đi làm đủ thu nhập chịu thuế và chủ động kê khai, nộp thuế thu nhập cá nhân đúng hạn. Anh Nam đang thực hiện pháp luật theo hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Sử dụng pháp luật",
+      "Tuân thủ pháp luật",
+      "Thi hành pháp luật",
+      "Áp dụng pháp luật"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 30",
-    "category": "knowledge"
+    "correctAnswer": "Thi hành pháp luật",
+    "hint": "Nộp thuế là nghĩa vụ pháp luật buộc phải làm bằng hành động cụ thể.",
+    "explanation": "Chủ động kê khai và nộp thuế đúng hạn là thực hiện nghĩa vụ bắt buộc pháp luật quy định phải làm, thuộc hình thức thi hành pháp luật."
   },
   {
     "id": "EconLaw10_W30_Q8",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 8",
+    "question": "Bà Hoa mở cửa hàng bán hoa tươi đúng ngành nghề pháp luật không cấm sau khi hoàn thành thủ tục đăng ký. Hành vi mở cửa hàng của bà Hoa thuộc hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật",
+      "Xử phạt hành chính",
+      "Sử dụng pháp luật"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 30",
-    "category": "knowledge"
+    "correctAnswer": "Sử dụng pháp luật",
+    "hint": "Bà Hoa đang thực hiện quyền tự do kinh doanh pháp luật cho phép.",
+    "explanation": "Kinh doanh ngành nghề pháp luật cho phép là việc cá nhân thực hiện quyền hợp pháp của mình, thuộc hình thức sử dụng pháp luật."
   },
   {
     "id": "EconLaw10_W30_Q9",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 9",
+    "question": "Bạn Quân không chia sẻ các thông tin giả mạo, bôi nhọ người khác dù bị bạn bè rủ rê trên mạng xã hội. Bạn Quân đang thực hiện hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thi hành pháp luật",
+      "Sử dụng pháp luật",
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 30",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tuân thủ pháp luật",
+    "hint": "Quân đã kiềm chế, không làm điều pháp luật nghiêm cấm.",
+    "explanation": "Pháp luật cấm bịa đặt, vu khống, phát tán tin giả gây hại; việc Quân không thực hiện hành vi đó là tuân thủ pháp luật."
   },
   {
     "id": "EconLaw10_W30_Q10",
     "week": 30,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Khái niệm và 4 hình thức thực hiện pháp luật",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 30 - Câu hỏi 10",
+    "question": "Cảnh sát giao thông lập biên bản và ra quyết định xử phạt người điều khiển xe máy vượt đèn đỏ. Đây là hình thức thực hiện pháp luật nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Sử dụng pháp luật",
+      "Áp dụng pháp luật",
+      "Tuân thủ pháp luật",
+      "Thi hành pháp luật"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 30",
-    "category": "knowledge"
+    "correctAnswer": "Áp dụng pháp luật",
+    "hint": "Người có thẩm quyền nhà nước căn cứ vào luật để ra quyết định xử phạt.",
+    "explanation": "Cảnh sát giao thông là người có thẩm quyền căn cứ vào quy định pháp luật để ra quyết định xử phạt đối với người vi phạm, thuộc hình thức áp dụng pháp luật."
   },
   {
     "id": "EconLaw10_W31_Q1",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 1",
+    "question": "Anh K điều khiển ô tô luôn thắt dây an toàn và không sử dụng rượu bia trước khi lái xe. Hai hành vi này lần lượt tương ứng với những hình thức thực hiện pháp luật nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thi hành pháp luật và tuân thủ pháp luật",
+      "Áp dụng pháp luật và sử dụng pháp luật",
+      "Sử dụng pháp luật và áp dụng pháp luật",
+      "Tuân thủ pháp luật và áp dụng pháp luật"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 31",
-    "category": "knowledge"
+    "correctAnswer": "Thi hành pháp luật và tuân thủ pháp luật",
+    "hint": "Thắt dây an toàn = phải làm; không uống rượu bia lái xe = không làm điều cấm.",
+    "explanation": "Thắt dây an toàn là hành động thực hiện nghĩa vụ bắt buộc (thi hành pháp luật); không uống rượu bia khi lái xe là kiềm chế không làm điều cấm (tuân thủ pháp luật)."
   },
   {
     "id": "EconLaw10_W31_Q2",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 2",
+    "question": "Chị M gửi đơn khiếu nại lên cơ quan có thẩm quyền khi bị từ chối cấp giấy chứng nhận quyền sử dụng đất không đúng quy định. Chị M đang thực hiện hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Sử dụng pháp luật",
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật",
+      "Thi hành pháp luật"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Sử dụng pháp luật",
+    "hint": "Khiếu nại là quyền hợp pháp của công dân để bảo vệ lợi ích của mình.",
+    "explanation": "Khiếu nại là việc công dân thực hiện quyền mà pháp luật cho phép nhằm bảo vệ quyền, lợi ích hợp pháp của bản thân, thuộc hình thức sử dụng pháp luật."
   },
   {
     "id": "EconLaw10_W31_Q3",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 3",
+    "question": "Hội đồng xét xử Tòa án nhân dân tuyên phạt tù đối với bị cáo phạm tội cướp tài sản. Đây là biểu hiện của hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tuân thủ pháp luật",
+      "Thi hành pháp luật",
+      "Áp dụng pháp luật",
+      "Sử dụng pháp luật"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 31",
-    "category": "knowledge"
+    "correctAnswer": "Áp dụng pháp luật",
+    "hint": "Cơ quan tư pháp có thẩm quyền ra bản án làm phát sinh nghĩa vụ chấp hành hình phạt.",
+    "explanation": "Tòa án căn cứ vào Bộ luật Hình sự để ra bản án kết tội là hoạt động áp dụng pháp luật của cơ quan nhà nước có thẩm quyền."
   },
   {
     "id": "EconLaw10_W31_Q4",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 4",
+    "question": "Anh trai của một bạn học sinh khi đủ 18 tuổi nhận lệnh gọi khám sức khỏe nghĩa vụ quân sự và đi khám đúng lịch quy định. Hành vi đi khám đúng lịch là hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thi hành pháp luật",
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật",
+      "Sử dụng pháp luật"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thi hành pháp luật",
+    "hint": "Thực hiện nghĩa vụ công dân mà pháp luật bắt buộc phải làm.",
+    "explanation": "Đến khám sức khỏe nghĩa vụ quân sự theo đúng lệnh gọi là hành động thực hiện nghĩa vụ bắt buộc theo Luật Nghĩa vụ quân sự, thuộc hình thức thi hành pháp luật."
   },
   {
     "id": "EconLaw10_W31_Q5",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 5",
+    "question": "Điểm giống nhau giữa ba hình thức sử dụng, thi hành và tuân thủ pháp luật là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Đều làm phát sinh hình phạt tù nếu không có đơn khiếu nại",
+      "Đều chỉ dành riêng cho thẩm phán và công chức hành chính thực hiện",
+      "Đều là những hình thức mà mọi cá nhân, tổ chức đều có thể tự giác thực hiện mà không nhất thiết phải có quyết định của cơ quan nhà nước",
+      "Đều chỉ áp dụng khi xảy ra tranh chấp kiện tụng tại tòa án"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Đều là những hình thức mà mọi cá nhân, tổ chức đều có thể tự giác thực hiện mà không nhất thiết phải có quyết định của cơ quan nhà nước",
+    "hint": "So sánh với hình thức thứ tư là 'áp dụng pháp luật'.",
+    "explanation": "Sử dụng, thi hành và tuân thủ pháp luật do mọi chủ thể (cá nhân, tổ chức) trực tiếp thực hiện. Chỉ áp dụng pháp luật mới bắt buộc gắn với thẩm quyền của cơ quan, công chức nhà nước."
   },
   {
     "id": "EconLaw10_W31_Q6",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 6",
+    "question": "Sở Kế hoạch và Đầu tư cấp Giấy chứng nhận đăng ký doanh nghiệp cho nhóm sinh viên khởi nghiệp đủ điều kiện. Hành động của Sở thuộc hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Áp dụng pháp luật",
+      "Thi hành pháp luật",
+      "Tuân thủ pháp luật",
+      "Sử dụng pháp luật"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Áp dụng pháp luật",
+    "hint": "Cơ quan nhà nước ra quyết định công nhận quyền thành lập doanh nghiệp hợp pháp.",
+    "explanation": "Việc cơ quan đăng ký kinh doanh thẩm định và cấp giấy chứng nhận là hành vi áp dụng pháp luật làm phát sinh tư cách pháp lí mới cho doanh nghiệp."
   },
   {
     "id": "EconLaw10_W31_Q7",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 7",
+    "question": "Một chủ cửa hàng bán lẻ tuyệt đối không buôn bán hàng lậu, hàng giả dù có người chào mời chiết khấu rất cao. Hành vi này thể hiện hình thức nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thi hành pháp luật",
+      "Tuân thủ pháp luật",
+      "Áp dụng pháp luật",
+      "Sử dụng pháp luật"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Tuân thủ pháp luật",
+    "hint": "Không làm những điều pháp luật nghiêm cấm.",
+    "explanation": "Từ chối buôn bán hàng lậu, hàng giả là kiềm chế không thực hiện hành vi pháp luật cấm, thuộc hình thức tuân thủ pháp luật."
   },
   {
     "id": "EconLaw10_W31_Q8",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 8",
+    "question": "Việc giáo dục ý thức 'sống và làm việc theo Hiến pháp và pháp luật' có ý nghĩa gì đối với lứa tuổi học sinh THPT?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Không mang lại lợi ích thực tế nào trước khi đủ 18 tuổi",
+      "Hình thành thói quen ứng xử văn minh, tự bảo vệ quyền lợi hợp pháp và trở thành công dân có trách nhiệm",
+      "Chỉ cần thiết đối với những học sinh dự định thi vào trường luật",
+      "Làm học sinh mất hết sự sáng tạo và năng động trong học tập"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Hình thành thói quen ứng xử văn minh, tự bảo vệ quyền lợi hợp pháp và trở thành công dân có trách nhiệm",
+    "hint": "Pháp luật vừa rèn kỉ luật vừa bảo vệ chính các em trước rủi ro đời sống.",
+    "explanation": "Hiểu và thực hiện đúng pháp luật giúp học sinh tránh các vi phạm đáng tiếc, biết tự bảo vệ mình (trên đường, trên mạng, khi mua bán) và góp phần xây dựng xã hội kỉ cương."
   },
   {
     "id": "EconLaw10_W31_Q9",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 9",
+    "question": "Trong một vụ việc: (1) Ông P tố cáo xưởng gần nhà xả thải trộm; (2) Cơ quan tài nguyên môi trường lập biên bản xử phạt xưởng; (3) Xưởng buộc phải ngừng xả thải trái phép. Ba hành vi này lần lượt là:",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Áp dụng pháp luật -> Tuân thủ pháp luật -> Sử dụng pháp luật",
+      "Thi hành pháp luật -> Sử dụng pháp luật -> Áp dụng pháp luật",
+      "Tuân thủ pháp luật -> Thi hành pháp luật -> Sử dụng pháp luật",
+      "Sử dụng pháp luật -> Áp dụng pháp luật -> Tuân thủ pháp luật"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Sử dụng pháp luật -> Áp dụng pháp luật -> Tuân thủ pháp luật",
+    "hint": "(1) thực hiện quyền tố cáo; (2) cơ quan xử phạt; (3) không làm điều cấm nữa.",
+    "explanation": "(1) Tố cáo là quyền -> sử dụng pháp luật; (2) Cơ quan có thẩm quyền xử phạt -> áp dụng pháp luật; (3) Không xả thải trái phép -> tuân thủ pháp luật."
   },
   {
     "id": "EconLaw10_W31_Q10",
     "week": 31,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tình huống thực hiện pháp luật và trách nhiệm công dân",
+    "category": "application",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 31 - Câu hỏi 10",
+    "question": "Nhận định nào sau đây là SAI về việc thực hiện pháp luật?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ những người đã bị xử phạt một lần mới phải thực hiện hình thức thi hành và tuân thủ pháp luật",
+      "Trong áp dụng pháp luật, quyết định của cơ quan nhà nước phải tuân đúng trình tự, thẩm quyền pháp luật",
+      "Một hành vi có thể đồng thời thể hiện cả ý thức tôn trọng pháp luật và trách nhiệm đạo đức",
+      "Trong sử dụng pháp luật, công dân có quyền thực hiện hoặc không thực hiện quyền của mình trong khuôn khổ luật định"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 31",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Chỉ những người đã bị xử phạt một lần mới phải thực hiện hình thức thi hành và tuân thủ pháp luật",
+    "hint": "Tìm phương án mang tính vô lí và trái ngược đặc trưng bắt buộc chung.",
+    "explanation": "Thi hành pháp luật và tuân thủ pháp luật áp dụng bắt buộc cho mọi cá nhân, tổ chức trong xã hội, không phụ thuộc việc đã từng bị xử phạt hay chưa."
   },
   {
     "id": "EconLaw10_W32_Q1",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 1",
+    "question": "Một hành vi bị coi là vi phạm pháp luật khi hội đủ ba dấu hiệu cơ bản nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ cần suy nghĩ thoáng qua trong đầu dù chưa có hành động thực tế",
+      "Chỉ cần làm bạn bè buồn lòng dù không trái bất kì quy định nào",
+      "Mọi hành vi gây thiệt hại dù do thiên tai hay bất khả kháng hoàn toàn",
+      "Là hành vi trái pháp luật, có lỗi và do người có năng lực trách nhiệm pháp lí thực hiện"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Là hành vi trái pháp luật, có lỗi và do người có năng lực trách nhiệm pháp lí thực hiện",
+    "hint": "Trái luật (hành động/không hành động) + có lỗi + đủ năng lực trách nhiệm pháp lí.",
+    "explanation": "Vi phạm pháp luật phải hội đủ 3 dấu hiệu: (1) là hành vi trái pháp luật; (2) có lỗi (cố ý hoặc vô ý); (3) do người có năng lực trách nhiệm pháp lí thực hiện."
   },
   {
     "id": "EconLaw10_W32_Q2",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 2",
+    "question": "Bốn loại vi phạm pháp luật và trách nhiệm pháp lí tương ứng gồm những loại nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hình sự, hành chính, dân sự và kỉ luật",
+      "Sơ thẩm, phúc thẩm, giám đốc thẩm và tái thẩm",
+      "Thuế vụ, tín dụng, môi trường và giao thông",
+      "Kinh tế, văn hóa, chính trị và giáo dục"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hình sự, hành chính, dân sự và kỉ luật",
+    "hint": "Phân loại dựa vào tính chất, mức độ nguy hiểm của hành vi và quan hệ xã hội bị xâm hại.",
+    "explanation": "Hệ thống pháp luật Việt Nam chia 4 loại vi phạm và trách nhiệm pháp lí tương ứng: hình sự, hành chính, dân sự và kỉ luật."
   },
   {
     "id": "EconLaw10_W32_Q3",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 3",
+    "question": "Theo Bộ luật Hình sự Việt Nam hiện hành, độ tuổi chịu trách nhiệm hình sự được quy định như thế nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Từ đủ 12 tuổi trở lên đã phải chịu trách nhiệm hình sự về mọi tội phạm",
+      "Từ đủ 18 tuổi trở lên mới phải chịu trách nhiệm hình sự về mọi hành vi",
+      "Từ đủ 16 tuổi trở lên chịu trách nhiệm về mọi tội phạm; từ đủ 14 đến dưới 16 tuổi chịu trách nhiệm về tội rất nghiêm trọng, đặc biệt nghiêm trọng do luật định",
+      "Chỉ người từ 21 tuổi trở lên mới bị truy cứu trách nhiệm hình sự"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 32",
-    "category": "knowledge"
+    "correctAnswer": "Từ đủ 16 tuổi trở lên chịu trách nhiệm về mọi tội phạm; từ đủ 14 đến dưới 16 tuổi chịu trách nhiệm về tội rất nghiêm trọng, đặc biệt nghiêm trọng do luật định",
+    "hint": "Điều 12 Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017).",
+    "explanation": "Người từ đủ 16 tuổi trở lên chịu trách nhiệm hình sự về mọi tội phạm. Người từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu TNHS về một số tội rất nghiêm trọng và đặc biệt nghiêm trọng được luật liệt kê."
   },
   {
     "id": "EconLaw10_W32_Q4",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 4",
+    "question": "Hành vi đi xe máy điện không đội mũ bảo hiểm, vượt đèn đỏ gây cản trở giao thông nhưng chưa gây hậu quả nghiêm trọng thuộc loại vi phạm pháp luật nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vi phạm kỉ luật",
+      "Vi phạm hình sự",
+      "Vi phạm hành chính",
+      "Vi phạm dân sự"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Vi phạm hành chính",
+    "hint": "Xâm phạm quy tắc quản lí nhà nước về trật tự an toàn giao thông.",
+    "explanation": "Vượt đèn đỏ, không đội mũ bảo hiểm khi tham gia giao thông là vi phạm hành chính, thường bị xử phạt cảnh cáo hoặc phạt tiền."
   },
   {
     "id": "EconLaw10_W32_Q5",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 5",
+    "question": "Anh T kí hợp đồng thuê nhà của bà V nhưng cố tình không trả tiền thuê nhà đúng hạn và tự ý làm hỏng nội thất. Anh T phải chịu loại trách nhiệm pháp lí nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Trách nhiệm hình sự (phạt tù chung thân)",
+      "Trách nhiệm kỉ luật (hạ bậc lương công chức)",
+      "Trách nhiệm dân sự (trả nợ, bồi thường thiệt hại theo hợp đồng)",
+      "Không phải chịu bất kì trách nhiệm pháp lí nào"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Trách nhiệm dân sự (trả nợ, bồi thường thiệt hại theo hợp đồng)",
+    "hint": "Tranh chấp phát sinh từ hợp đồng tài sản giữa các cá nhân bình đẳng.",
+    "explanation": "Vi phạm nghĩa vụ hợp đồng dân sự và gây hư hại tài sản làm phát sinh trách nhiệm dân sự: tiếp tục thực hiện nghĩa vụ và bồi thường thiệt hại."
   },
   {
     "id": "EconLaw10_W32_Q6",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 6",
+    "question": "Một nhân viên công ty thường xuyên đi làm trễ và tự ý bỏ trực trái nội quy lao động nên bị giám đốc ra quyết định cảnh cáo, kéo dài thời hạn nâng lương. Đây là trách nhiệm pháp lí nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Trách nhiệm hành chính",
+      "Trách nhiệm dân sự",
+      "Trách nhiệm hình sự",
+      "Trách nhiệm kỉ luật"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Trách nhiệm kỉ luật",
+    "hint": "Xảy ra trong nội bộ cơ quan, đơn vị, doanh nghiệp do vi phạm kỉ luật lao động.",
+    "explanation": "Vi phạm nội quy, kỉ luật lao động trong cơ quan, tổ chức bị áp dụng trách nhiệm kỉ luật (khiển trách, cảnh cáo, cách chức, sa thải/buộc thôi việc...)."
   },
   {
     "id": "EconLaw10_W32_Q7",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 7",
+    "question": "Đặc điểm nổi bật phân biệt 'trách nhiệm hình sự' với các loại trách nhiệm pháp lí khác là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ bao gồm hình thức nhắc nhở nội bộ hoặc viết bản kiểm điểm",
+      "Nghiêm khắc nhất, do Tòa án áp dụng hình phạt (cải tạo không giam giữ, tù có thời hạn...) đối với hành vi cấu thành tội phạm",
+      "Chỉ do giám đốc doanh nghiệp hoặc hiệu trưởng nhà trường quyết định áp dụng",
+      "Áp dụng đối với mọi hành vi làm vỡ chén bát trong gia đình"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nghiêm khắc nhất, do Tòa án áp dụng hình phạt (cải tạo không giam giữ, tù có thời hạn...) đối với hành vi cấu thành tội phạm",
+    "hint": "Chỉ tội phạm nguy hiểm cho xã hội mới bị xử lí hình sự bởi Tòa án.",
+    "explanation": "Trách nhiệm hình sự là loại trách nhiệm nghiêm khắc nhất trong pháp luật, chỉ do Tòa án nhân dân tuyên đối với người phạm tội theo Bộ luật Hình sự."
   },
   {
     "id": "EconLaw10_W32_Q8",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 8",
+    "question": "Trong một sự cố bất ngờ, người đi đường chạy xe đúng tốc độ và phần đường, gặp một người bất ngờ ngã trượt trước mũi xe dù đã phanh hết sức nhưng vẫn va chạm nhẹ. Xét dấu hiệu 'lỗi', yếu tố này được xem xét để làm gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Xác định người lái xe có lỗi hay không (nếu hoàn toàn bất khả kháng, không có lỗi thì không bị coi là vi phạm pháp luật)",
+      "Bỏ qua hoàn toàn quá trình điều tra thực tế của cơ quan chức năng",
+      "Cho phép người nhà nạn nhân tự ý phá hủy xe của người lái",
+      "Luôn phạt tù ngay lập tức bất kể người lái xe đi đúng hay sai"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Xác định người lái xe có lỗi hay không (nếu hoàn toàn bất khả kháng, không có lỗi thì không bị coi là vi phạm pháp luật)",
+    "hint": "Vi phạm pháp luật luôn đòi hỏi yếu tố lỗi (cố ý hoặc vô ý).",
+    "explanation": "Trách nhiệm pháp lí chỉ đặt ra đối với hành vi có lỗi. Trường hợp sự kiện bất ngờ, bất khả kháng không có lỗi thì không bị coi là vi phạm pháp luật (trừ trường hợp luật có quy định bồi thường khác)."
   },
   {
     "id": "EconLaw10_W32_Q9",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 9",
+    "question": "Học sinh lớp 10 (15 tuổi) có thể chịu loại trách nhiệm pháp lí nào khi cố tình lái xe máy dung tích 125cc gây tai nạn giao thông nghiêm trọng?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ phải chép phạt 10 lần nội quy của trường học",
+      "Được miễn 100% mọi trách nhiệm vì chưa đủ 18 tuổi",
+      "Chỉ bị cảnh cáo kỉ luật bởi lớp trưởng lớp 10",
+      "Vừa có thể bị xử phạt hành chính, vừa phải bồi thường dân sự (tài sản cá nhân hoặc cha mẹ), thậm chí truy cứu trách nhiệm hình sự nếu đủ yếu tố tội phạm"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 32",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Vừa có thể bị xử phạt hành chính, vừa phải bồi thường dân sự (tài sản cá nhân hoặc cha mẹ), thậm chí truy cứu trách nhiệm hình sự nếu đủ yếu tố tội phạm",
+    "hint": "Một hành vi vi phạm có thể kéo theo đồng thời nhiều loại trách nhiệm pháp lí.",
+    "explanation": "Pháp luật cho phép áp dụng đồng thời nhiều loại trách nhiệm (ví dụ: hành chính/hình sự + dân sự bồi thường thiệt hại) tùy mức độ nguy hiểm và độ tuổi quy định."
   },
   {
     "id": "EconLaw10_W32_Q10",
     "week": 32,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Vi phạm pháp luật và các loại trách nhiệm pháp lí",
+    "category": "advanced",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 32 - Câu hỏi 10",
+    "question": "Mục đích nhân văn cao cả nhất của việc áp dụng trách nhiệm pháp lí đối với người vi phạm là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ nhằm mục tiêu thu càng nhiều tiền phạt càng tốt cho ngân sách",
+      "Buộc chấm dứt hành vi trái pháp luật, giáo dục người vi phạm sửa chữa lỗi lầm, răn đe phòng ngừa chung và bảo vệ trật tự xã hội",
+      "Loại bỏ hoàn toàn cơ hội tái hòa nhập cộng đồng của người từng lầm lỡ",
+      "Trả thù cá nhân một cách tàn nhẫn để làm hài lòng đám đông"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 32",
-    "category": "knowledge"
+    "correctAnswer": "Buộc chấm dứt hành vi trái pháp luật, giáo dục người vi phạm sửa chữa lỗi lầm, răn đe phòng ngừa chung và bảo vệ trật tự xã hội",
+    "hint": "Nhấn mạnh chức năng giáo dục, phòng ngừa và khôi phục trật tự công bằng.",
+    "explanation": "Chế tài pháp lí không nhằm trả thù mà để khôi phục quyền lợi bị xâm hại, giáo dục cải tạo người vi phạm và răn đe phòng ngừa vi phạm trong toàn xã hội."
   },
   {
     "id": "EconLaw10_W33_Q1",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 1",
+    "question": "Theo Luật Phòng, chống tham nhũng, tham nhũng là hành vi nào sau đây?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hành vi bán hàng giảm giá của siêu thị để thu hút khách mua cuối tuần",
+      "Hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi",
+      "Việc công dân tự nguyện đóng góp quỹ giúp đồng bào vùng lũ lụt",
+      "Việc học sinh tặng hoa chúc mừng thầy cô nhân ngày Nhà giáo Việt Nam"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi",
+    "hint": "Ba dấu hiệu cốt lõi: người có chức vụ quyền hạn + lợi dụng chức quyền + vì vụ lợi.",
+    "explanation": "Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi (nhận hối lộ, tham ô tài sản, lạm quyền, lợi dụng ảnh hưởng...)."
   },
   {
     "id": "EconLaw10_W33_Q2",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 2",
+    "question": "Hành vi 'chiếm đoạt tài sản mà mình có trách nhiệm quản lí' của cán bộ, công chức thuộc loại hành vi tham nhũng nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tham ô tài sản",
+      "Trốn thuế giá trị gia tăng",
+      "Cạnh tranh không lành mạnh",
+      "Đưa hối lộ"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Tham ô tài sản",
+    "hint": "Lấy tài sản công do chính mình được giao quản lí để dùng riêng.",
+    "explanation": "Tham ô tài sản là một trong những hành vi tham nhũng nghiêm trọng nhất: người có trách nhiệm quản lí tài sản lại lợi dụng chức vụ chiếm đoạt tài sản đó."
   },
   {
     "id": "EconLaw10_W33_Q3",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 3",
+    "question": "Tác hại nghiêm trọng nhất của tham nhũng đối với đất nước là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Làm giảm bớt khoảng cách giàu nghèo giữa các tầng lớp dân cư",
+      "Tăng thêm tính minh bạch cho các dự án đầu tư công cộng",
+      "Làm thất thoát tài sản công, suy giảm niềm tin của Nhân dân, cản trở phát triển kinh tế và gây bất công xã hội",
+      "Giúp đẩy nhanh tốc độ xây dựng đường cao tốc chất lượng cao"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 33",
-    "category": "knowledge"
+    "correctAnswer": "Làm thất thoát tài sản công, suy giảm niềm tin của Nhân dân, cản trở phát triển kinh tế và gây bất công xã hội",
+    "hint": "Tham nhũng được ví là 'giặc nội xâm' gây tổn hại cả vật chất lẫn lòng tin.",
+    "explanation": "Tham nhũng làm mất mát ngân sách, suy yếu hiệu lực bộ máy nhà nước, làm giảm niềm tin xã hội và bóp méo môi trường cạnh tranh kinh doanh."
   },
   {
     "id": "EconLaw10_W33_Q4",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 4",
+    "question": "Một trong những biện pháp phòng ngừa tham nhũng hiệu quả được pháp luật quy định là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Cho phép cán bộ giữ một vị trí nhạy cảm suốt đời không kiểm tra giám sát",
+      "Giữ kín toàn bộ ngân sách chi tiêu và đấu thầu của cơ quan nhà nước",
+      "Công khai, minh bạch hoạt động công vụ; chuyển đổi số thủ tục hành chính; kê khai tài sản, thu nhập và xử lí nghiêm vi phạm",
+      "Cấm người dân và báo chí tiếp cận thông tin hoạt động của bộ máy hành chính"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Công khai, minh bạch hoạt động công vụ; chuyển đổi số thủ tục hành chính; kê khai tài sản, thu nhập và xử lí nghiêm vi phạm",
+    "hint": "Ánh sáng của sự minh bạch là cách tốt nhất để ngăn chặn tham nhũng.",
+    "explanation": "Công khai minh bạch, cải cách hành chính, thanh toán không dùng tiền mặt, kê khai tài sản thu nhập và giám sát của Nhân dân là những giải pháp phòng ngừa cốt lõi."
   },
   {
     "id": "EconLaw10_W33_Q5",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 5",
+    "question": "Theo Điều 28 Hiến pháp năm 2013, quyền tham gia quản lí nhà nước và xã hội của công dân được thể hiện qua việc nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tham gia thảo luận, kiến nghị với cơ quan nhà nước về các vấn đề của cơ sở, địa phương và cả nước",
+      "Tự mình đình chỉ công tác của các cán bộ cảnh sát giao thông",
+      "Tự ý ban hành nghị quyết tăng thuế thu nhập cá nhân trên toàn quốc",
+      "Bỏ qua việc thực hiện quy định của chính quyền địa phương khi không thích"
     ],
     "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 33",
-    "category": "knowledge"
+    "correctAnswer": "Tham gia thảo luận, kiến nghị với cơ quan nhà nước về các vấn đề của cơ sở, địa phương và cả nước",
+    "hint": "Quyền góp ý xây dựng chính sách, pháp luật và giám sát hoạt động công quyền.",
+    "explanation": "Công dân có quyền tham gia quản lí nhà nước và xã hội thông qua thảo luận, đóng góp ý kiến dự thảo luật, biểu quyết khi trưng cầu ý dân, giám sát công trình công cộng ở cơ sở..."
   },
   {
     "id": "EconLaw10_W33_Q6",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 6",
+    "question": "Phương châm thực hiện dân chủ ở cơ sở tại Việt Nam là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chỉ cán bộ biết, cán bộ bàn và tự quyết định không công khai",
+      "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng",
+      "Dân nghe, dân đóng tiền, không cần hỏi và không được kiểm tra",
+      "Dân bàn nhưng cơ quan nhà nước không bao giờ tiếp thu hay giải trình"
     ],
     "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 33",
-    "category": "knowledge"
+    "correctAnswer": "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng",
+    "hint": "Sáu vế liên hoàn thể hiện quyền làm chủ thực chất của Nhân dân.",
+    "explanation": "Luật Thực hiện dân chủ ở cơ sở (và Nghị quyết Đại hội XIII) khẳng định phương châm: 'Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng'."
   },
   {
     "id": "EconLaw10_W33_Q7",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 7",
+    "question": "Công dân phát hiện một cán bộ xã có hành vi đòi tiền 'bồi dưỡng' ngoài quy định khi giải quyết hồ sơ cấp giấy tờ. Công dân có quyền làm gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Im lặng chịu đựng hoặc đưa tiền gấp đôi để hồ sơ nhanh hơn",
+      "Thu thập chứng cứ hợp pháp và gửi đơn tố cáo đến cơ quan nhà nước có thẩm quyền",
+      "Đăng tải bịa đặt thông tin gia đình cán bộ đó để trả đũa trên mạng",
+      "Huy động người nhà kéo đến đập phá trụ sở ủy ban nhân dân xã"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Thu thập chứng cứ hợp pháp và gửi đơn tố cáo đến cơ quan nhà nước có thẩm quyền",
+    "hint": "Sử dụng đúng quyền tố cáo theo con đường pháp luật.",
+    "explanation": "Pháp luật bảo vệ người tố cáo tham nhũng; việc cung cấp thông tin, chứng cứ cho cơ quan thanh tra, công an hoặc cơ quan cấp trên là cách đấu tranh đúng pháp luật."
   },
   {
     "id": "EconLaw10_W33_Q8",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 8",
+    "question": "Phát huy vai trò 'liêm chính' đối với học sinh trung học phổ thông bắt đầu từ việc làm nhỏ nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ủng hộ việc dùng tiền mua chuộc để bỏ qua lỗi vi phạm giao thông",
+      "Chép bài bạn trong giờ kiểm tra để đạt điểm cao hơn năng lực thật",
+      "Trung thực trong thi cử, minh bạch thu chi quỹ lớp và không đồng tình với hành vi gian lận, 'đi cửa sau'",
+      "Thờ ơ không lên tiếng trước các hành vi gian dối trong tập thể"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Trung thực trong thi cử, minh bạch thu chi quỹ lớp và không đồng tình với hành vi gian lận, 'đi cửa sau'",
+    "hint": "Văn hóa liêm chính được bồi đắp từ ghế nhà trường.",
+    "explanation": "Trung thực trong học tập, công khai quỹ lớp và tôn trọng sự công bằng chính là nền móng xây dựng ý thức phòng, chống tham nhũng cho công dân tương lai."
   },
   {
     "id": "EconLaw10_W33_Q9",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 9",
+    "question": "Hoạt động nào sau đây thể hiện quyền giám sát cộng đồng ở địa phương của người dân?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tự in quyết định xử phạt hành chính dán trước cửa nhà hàng xóm",
+      "Tự ý dừng xe trên quốc lộ kiểm tra giấy tờ người qua đường",
+      "Ngăn cản lực lượng phòng cháy chữa cháy vào hiện trường vụ cháy",
+      "Tham gia Ban Thanh tra nhân dân giám sát chất lượng làm đường bê tông và việc sử dụng tiền đóng góp của thôn, tổ dân phố"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tham gia Ban Thanh tra nhân dân giám sát chất lượng làm đường bê tông và việc sử dụng tiền đóng góp của thôn, tổ dân phố",
+    "hint": "Dân kiểm tra, dân giám sát các công trình công ích ở cơ sở.",
+    "explanation": "Người dân có quyền giám sát trực tiếp hoặc qua Ban Thanh tra nhân dân, Ban Giám sát đầu tư của cộng đồng đối với công trình, ngân sách ở địa phương."
   },
   {
     "id": "EconLaw10_W33_Q10",
     "week": 33,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Phòng, chống tham nhũng và quyền tham gia quản lí",
+    "category": "advanced",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 33 - Câu hỏi 10",
+    "question": "Tại sao việc 'đẩy mạnh dịch vụ công trực tuyến' lại được xem là giải pháp công nghệ hữu hiệu để phòng, chống tham nhũng vặt?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì người dân không cần có giấy tờ tùy thân khi làm thủ tục nhà nước",
+      "Vì dịch vụ công trực tuyến miễn bỏ hoàn toàn mọi điều kiện xét duyệt hồ sơ",
+      "Vì ngăn cản cơ quan thanh tra kiểm tra hồ sơ lưu trữ điện tử",
+      "Vì giảm tiếp xúc trực tiếp không cần thiết giữa người dân và cán bộ, công khai tiến độ và lệ phí theo quy trình minh bạch"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 33",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Vì giảm tiếp xúc trực tiếp không cần thiết giữa người dân và cán bộ, công khai tiến độ và lệ phí theo quy trình minh bạch",
+    "hint": "Quy trình số hóa minh bạch giúp hạn chế tình trạng nhũng nhiễu, gây khó dễ.",
+    "explanation": "Số hóa thủ tục hành chính tạo dấu vết rõ ràng về thời gian xử lí, lệ phí công khai và giảm khoảng trống để cán bộ nhũng nhiễu, đòi 'bôi trơn'."
   },
   {
     "id": "EconLaw10_W34_Q1",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 1",
+    "question": "Chị H thành lập công ty TNHH sản xuất túi vải thân thiện môi trường, đăng ký kinh doanh đầy đủ, đóng thuế đúng hạn và trả lương công bằng cho công nhân. Việc làm của chị H kết nối những nội dung nào của Kinh tế và Pháp luật 10?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vi phạm hành chính, tín dụng đen và hoạt động phân phối độc quyền",
+      "Áp dụng pháp luật, vi phạm kỉ luật và tiêu dùng lãng phí",
+      "Thực hiện quyền tự do kinh doanh (sử dụng pháp luật), nghĩa vụ thuế (thi hành pháp luật) và trách nhiệm xã hội của doanh nghiệp",
+      "Hoạt động tư pháp của tòa án và quyền ứng cử đại biểu Quốc hội"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Thực hiện quyền tự do kinh doanh (sử dụng pháp luật), nghĩa vụ thuế (thi hành pháp luật) và trách nhiệm xã hội của doanh nghiệp",
+    "hint": "Nhìn đồng thời góc độ doanh nghiệp, thuế và hình thức thực hiện pháp luật.",
+    "explanation": "Mở công ty hợp pháp là sử dụng pháp luật; đóng thuế là thi hành pháp luật; sản xuất túi xanh và trả lương công bằng thể hiện trách nhiệm xã hội của doanh nghiệp."
   },
   {
     "id": "EconLaw10_W34_Q2",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 2",
+    "question": "Khi một doanh nghiệp cố tình trốn 5 tỷ đồng tiền thuế TNDN để tăng lợi nhuận riêng, hành vi này xâm hại trực tiếp đến yếu tố nào của đất nước?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nguồn thu ngân sách nhà nước, công bằng cạnh tranh và vi phạm nghĩa vụ nộp thuế theo Hiến pháp 2013",
+      "Quyền tự do học tập cơ bản của học sinh tiểu học tại trường công",
+      "Quyền bầu cử của công dân đủ 18 tuổi trong kì bầu cử Quốc hội",
+      "Chức năng lập hiến riêng của Chủ tịch nước Cộng hòa XHCN Việt Nam"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Nguồn thu ngân sách nhà nước, công bằng cạnh tranh và vi phạm nghĩa vụ nộp thuế theo Hiến pháp 2013",
+    "hint": "Gắn kết bài Thuế, Ngân sách nhà nước và Hiến pháp 2013 (Điều 47).",
+    "explanation": "Trốn thuế gây thất thu NSNN (giảm nguồn lực chi cho đường sá, y tế, giáo dục), tạo cạnh tranh bất bình đẳng và vi phạm nghiêm trọng pháp luật thuế, Hiến pháp 2013."
   },
   {
     "id": "EconLaw10_W34_Q3",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 3",
+    "question": "Phân tích tình huống: Anh P vay tiền qua app tín dụng đen với lãi suất 150%/năm; khi chậm trả, các đối tượng đăng ảnh cắt ghép bôi nhọ anh lên mạng xã hội. Những quyền và quy định nào bị xâm phạm nghiêm trọng?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Quyền ứng cử đại biểu Hội đồng nhân dân cấp tỉnh của người vay",
+      "Pháp luật về tín dụng/lãi suất và quyền được bảo vệ danh dự, nhân phẩm, bí mật đời sống riêng tư theo Hiến pháp 2013",
+      "Chức năng phát hành trái phiếu Chính phủ của Kho bạc Nhà nước",
+      "Quyền biểu quyết một thành viên một phiếu trong hợp tác xã nông nghiệp"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Pháp luật về tín dụng/lãi suất và quyền được bảo vệ danh dự, nhân phẩm, bí mật đời sống riêng tư theo Hiến pháp 2013",
+    "hint": "Nhìn hai khía cạnh: cho vay trái pháp luật và xúc phạm danh dự trên mạng.",
+    "explanation": "Tín dụng đen vi phạm giới hạn lãi suất pháp luật; hành vi cắt ghép ảnh bôi nhọ xâm phạm quyền bất khả xâm phạm về danh dự, nhân phẩm và đời tư (Điều 20, 21 Hiến pháp 2013)."
   },
   {
     "id": "EconLaw10_W34_Q4",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 4",
+    "question": "Khi một công dân vừa là người tiêu dùng tích cực trên sàn thương mại điện tử, vừa là cử tri đi bỏ phiếu bầu đại biểu Quốc hội, người đó đang thực hiện những vai trò nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chủ thể Nhà nước và thẩm phán Tòa án nhân dân tối cao",
+      "Chủ thể tiêu dùng trong nền kinh tế và chủ thể thực hiện quyền chính trị (sử dụng pháp luật) trong hệ thống chính trị",
+      "Chủ thể trung gian tài chính và công chức thực hiện áp dụng pháp luật",
+      "Thành viên hợp danh vô hạn và đối tượng vi phạm hành chính"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Chủ thể tiêu dùng trong nền kinh tế và chủ thể thực hiện quyền chính trị (sử dụng pháp luật) trong hệ thống chính trị",
+    "hint": "Công dân tham gia cả đời sống kinh tế lẫn đời sống chính trị - pháp lí.",
+    "explanation": "Mua sắm online là hành vi của chủ thể tiêu dùng; đi bầu cử ở tuổi 18+ là thực hiện quyền công dân (sử dụng pháp luật) theo Hiến pháp 2013."
   },
   {
     "id": "EconLaw10_W34_Q5",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 5",
+    "question": "Trong các văn bản sau, văn bản nào do cơ quan hành pháp cao nhất ban hành để quy định mức xử phạt đối với hành vi xả rác thải nhựa gây ô nhiễm?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Bản nội quy của câu lạc bộ xanh trong trường THPT",
+      "Nghị định của Chính phủ",
+      "Hiến pháp của Quốc hội",
+      "Quyết định xử phạt của công an phường"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nghị định của Chính phủ",
+    "hint": "Cơ quan hành pháp cao nhất là Chính phủ; văn bản đặc trưng là Nghị định.",
+    "explanation": "Chính phủ (cơ quan hành chính nhà nước cao nhất) ban hành Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường."
   },
   {
     "id": "EconLaw10_W34_Q6",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 6",
+    "question": "Điểm liên kết giữa 'lập kế hoạch tài chính cá nhân' và 'tránh vi phạm pháp luật' đối với thanh niên là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Biết kiểm soát chi tiêu và có quỹ tiết kiệm giúp tránh áp lực nợ nần, không bị lôi kéo vào tín dụng đen hay hành vi kiếm tiền bất chính",
+      "Có kế hoạch tiết kiệm giúp công dân được miễn xử phạt khi vượt đèn đỏ",
+      "Lập kế hoạch chi tiêu thay thế hoàn toàn nghĩa vụ học tập pháp luật ở trường",
+      "Lập kế hoạch tài chính cho phép cá nhân tự đặt ra luật thuế riêng cho mình"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Biết kiểm soát chi tiêu và có quỹ tiết kiệm giúp tránh áp lực nợ nần, không bị lôi kéo vào tín dụng đen hay hành vi kiếm tiền bất chính",
+    "hint": "Nhiều bạn trẻ sa ngã vào nợ nần hoặc lừa đảo vì chi tiêu mất kiểm soát.",
+    "explanation": "Kỉ luật tài chính giúp thanh niên sống chủ động, tránh sa vào ham muốn tiêu dùng vượt khả năng, hạn chế nguy cơ vay nặng lãi hay thực hiện hành vi trái pháp luật vì tiền."
   },
   {
     "id": "EconLaw10_W34_Q7",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 7",
+    "question": "Chính quyền tỉnh X ban hành kế hoạch hỗ trợ tín dụng ưu đãi cho HTX nông nghiệp công nghệ cao và đồng thời công khai toàn bộ danh sách, tiêu chí xét duyệt trên cổng thông tin điện tử. Việc làm này vận dụng hiệu quả hai bài học lớn nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế gián thu bảo vệ môi trường và chế tài xử phạt hành vi hình sự",
+      "Hoạt động tư pháp độc lập của Tòa án và quyền khiếu nại cá nhân",
+      "Vai trò điều tiết kinh tế của Nhà nước qua tín dụng ưu đãi và nguyên tắc công khai, minh bạch phòng chống tham nhũng",
+      "Quy trình sửa đổi Hiến pháp và quyền bất khả xâm phạm về thư tín"
     ],
     "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 34",
-    "category": "knowledge"
+    "correctAnswer": "Vai trò điều tiết kinh tế của Nhà nước qua tín dụng ưu đãi và nguyên tắc công khai, minh bạch phòng chống tham nhũng",
+    "hint": "Hỗ trợ HTX = chính sách tín dụng/kinh tế; công khai tiêu chí = minh bạch chống tiêu cực.",
+    "explanation": "Nhà nước dùng tín dụng ưu đãi thúc đẩy sản xuất xanh (vai trò Nhà nước & tín dụng) và công khai danh sách xét duyệt để Nhân dân giám sát, ngăn chặn lợi dụng chức quyền (phòng chống tham nhũng)."
   },
   {
     "id": "EconLaw10_W34_Q8",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 8",
+    "question": "Sự cố một xưởng hóa chất nhỏ lén xả thải ra kênh làm cá chết hàng loạt. Xét dưới góc độ cả Kinh tế lẫn Pháp luật, sự việc này thể hiện điều gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Ưu điểm vượt trội của cơ chế tự điều tiết giá cả trên thị trường nông sản",
+      "Nhược điểm của cơ chế thị trường khi chạy theo lợi nhuận thuần túy, đồng thời là hành vi vi phạm pháp luật môi trường cần xử lí nghiêm",
+      "Hình thức sử dụng pháp luật hợp pháp để tiết kiệm chi phí doanh nghiệp",
+      "Biểu hiện của quyền tự do kinh doanh không cần bất kì giới hạn nào"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 1,
+    "correctAnswer": "Nhược điểm của cơ chế thị trường khi chạy theo lợi nhuận thuần túy, đồng thời là hành vi vi phạm pháp luật môi trường cần xử lí nghiêm",
+    "hint": "Kinh tế: khuyết tật ngoại tác ô nhiễm. Pháp luật: vi phạm luật và bồi thường.",
+    "explanation": "Xả thải trộm thể hiện mặt trái của cơ chế thị trường (tư lợi, gây hại cộng đồng) và vi phạm pháp luật (Điều 63 Hiến pháp 2013 & Luật Bảo vệ môi trường), buộc phải xử phạt và bồi thường."
   },
   {
     "id": "EconLaw10_W34_Q9",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 9",
+    "question": "Vì sao công dân cần hiểu cả 'kiến thức kinh tế' lẫn 'kiến thức pháp luật' thay vì chỉ học riêng một lĩnh vực?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vì pháp luật luôn ngăn cản mọi hoạt động kinh doanh phát triển",
+      "Vì kiến thức kinh tế và kiến thức pháp luật giống hệt nhau nên chỉ cần nhớ một nửa",
+      "Vì hoạt động kinh tế luôn diễn ra trong khuôn khổ pháp luật; hiểu cả hai giúp làm giàu hợp pháp, tiêu dùng thông minh và bảo vệ quyền lợi bản thân",
+      "Vì chỉ có doanh nhân mới cần luật pháp còn học sinh chỉ cần học tiêu tiền"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Vì hoạt động kinh tế luôn diễn ra trong khuôn khổ pháp luật; hiểu cả hai giúp làm giàu hợp pháp, tiêu dùng thông minh và bảo vệ quyền lợi bản thân",
+    "hint": "Kinh tế tạo ra giá trị, pháp luật giữ sân chơi công bằng và an toàn.",
+    "explanation": "Trong xã hội hiện đại, mọi quyết định kinh tế (mua bán, vay vốn, lập công ty, nộp thuế) đều gắn liền với pháp luật. Nắm vững cả hai tạo nên năng lực công dân toàn diện."
   },
   {
     "id": "EconLaw10_W34_Q10",
     "week": 34,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Tổng ôn tập chuyên đề Kinh tế - Pháp luật 10",
+    "category": "advanced",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 34 - Câu hỏi 10",
+    "question": "Một bạn học sinh lớp 10 nhận được lời mời trên mạng: 'Chỉ cần cho thuê tài khoản ngân hàng của em với giá 500.000 đồng/tháng, không cần làm gì cả'. Cách ứng xử đúng kinh tế và pháp luật nhất là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Từ chối dứt khoát và cảnh báo người thân, vì cho thuê tài khoản có thể tiếp tay cho lừa đảo, rửa tiền và phải chịu trách nhiệm pháp lí nghiêm trọng",
+      "Đồng ý ngay vì đây là cách kiếm thu nhập thụ động hợp pháp rất tốt cho học sinh",
+      "Rủ thêm cả lớp cùng mở tài khoản để chia hoa hồng trung gian",
+      "Cho thuê nhưng yêu cầu bên kia trả trước 1 triệu đồng tiền đặt cọc"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 34",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Từ chối dứt khoát và cảnh báo người thân, vì cho thuê tài khoản có thể tiếp tay cho lừa đảo, rửa tiền và phải chịu trách nhiệm pháp lí nghiêm trọng",
+    "hint": "Không bao giờ có 'việc nhẹ lương cao' cho thuê danh tính tài chính.",
+    "explanation": "Cho thuê, bán tài khoản ngân hàng vi phạm quy định pháp luật và thường bị tội phạm dùng để rửa tiền, lừa đảo chiếm đoạt tài sản, khiến chủ tài khoản liên đới trách nhiệm pháp lí."
   },
   {
     "id": "EconLaw10_W35_Q1",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 1",
+    "question": "Trong nền kinh tế, bốn chủ thể kinh tế cơ bản gồm:",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Doanh nghiệp tư nhân, hộ kinh doanh, hợp tác xã và công ty cổ phần",
+      "Chủ thể sản xuất, chủ thể bảo hiểm, chủ thể ngân hàng và chủ thể kiểm toán",
+      "Chủ thể sản xuất, chủ thể tiêu dùng, chủ thể trung gian và chủ thể Nhà nước",
+      "Quốc hội, Chính phủ, Tòa án nhân dân và Viện kiểm sát nhân dân"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 1",
-    "explanation": "Giải thích câu 1 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Chủ thể sản xuất, chủ thể tiêu dùng, chủ thể trung gian và chủ thể Nhà nước",
+    "hint": "Nhóm chủ thể thuộc Chương 1 - Nền kinh tế và các chủ thể.",
+    "explanation": "Bốn chủ thể chính vận hành nền kinh tế là: chủ thể sản xuất, chủ thể tiêu dùng, chủ thể trung gian và chủ thể Nhà nước."
   },
   {
     "id": "EconLaw10_W35_Q2",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 2",
+    "question": "Khoản thu nào chiếm tỷ trọng lớn nhất và ổn định nhất trong ngân sách nhà nước Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế",
+      "Tiền viện trợ nhân đạo tự nguyện",
+      "Tiền phạt vi phạm hành chính",
+      "Tiền bán thanh lí xe công"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 2",
-    "explanation": "Giải thích câu 2 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Thuế",
+    "hint": "Nghĩa vụ tài chính bắt buộc của tổ chức, cá nhân theo luật định.",
+    "explanation": "Thuế là nguồn thu chủ yếu, ổn định nhất của NSNN, bảo đảm nguồn lực cho Nhà nước duy trì hoạt động và đầu tư công."
   },
   {
     "id": "EconLaw10_W35_Q3",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 3",
+    "question": "Khẳng định nào sau đây phân biệt ĐÚNG giữa thuế trực thu và thuế gián thu?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Thuế trực thu do UBND xã đặt ra; thuế gián thu do doanh nghiệp tự quy định",
+      "Thuế trực thu chỉ thu bằng tiền mặt; thuế gián thu chỉ thu bằng ngoại tệ",
+      "Thuế giá trị gia tăng là thuế trực thu; thuế thu nhập cá nhân là thuế gián thu",
+      "Thuế trực thu có người nộp đồng thời là người chịu thuế; thuế gián thu có người nộp (người bán) khác người chịu thuế (người mua cuối cùng)"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 3",
-    "explanation": "Giải thích câu 3 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Thuế trực thu có người nộp đồng thời là người chịu thuế; thuế gián thu có người nộp (người bán) khác người chịu thuế (người mua cuối cùng)",
+    "hint": "Nhớ cặp ví dụ điển hình: TNCN (trực thu) và GTGT (gián thu).",
+    "explanation": "Thuế trực thu (TNCN, TNDN) đánh trực tiếp vào người chịu thuế. Thuế gián thu (GTGT, TTĐB, BVMT) cộng vào giá bán nên người tiêu dùng cuối chịu thuế."
   },
   {
     "id": "EconLaw10_W35_Q4",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 4",
+    "question": "Đặc trưng nào KHÔNG phải là đặc trưng của mô hình Công ty cổ phần?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Vốn điều lệ được chia thành nhiều phần bằng nhau gọi là cổ phần",
+      "Cổ đông chịu trách nhiệm hữu hạn trong phạm vi số vốn góp",
+      "Có tối thiểu 3 cổ đông và không hạn chế số lượng cổ đông tối đa",
+      "Không có tư cách pháp nhân và chỉ do một cá nhân duy nhất làm chủ"
     ],
     "correctIndex": 3,
-    "hint": "Gợi ý câu 4",
-    "explanation": "Giải thích câu 4 tuần 35",
-    "category": "knowledge"
+    "correctAnswer": "Không có tư cách pháp nhân và chỉ do một cá nhân duy nhất làm chủ",
+    "hint": "Mô tả ở phương án sai thực ra là đặc điểm của Doanh nghiệp tư nhân.",
+    "explanation": "Công ty cổ phần có tư cách pháp nhân, tối thiểu 3 cổ đông, vốn chia thành cổ phần và được phát hành cổ phiếu. Không có tư cách pháp nhân là doanh nghiệp tư nhân."
   },
   {
     "id": "EconLaw10_W35_Q5",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 5",
+    "question": "Bốn dịch vụ tín dụng hợp pháp phổ biến gồm:",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Tín dụng cá nhân, tín dụng gia đình, tín dụng thuế vụ và tín dụng bảo hiểm",
+      "Cho vay thế chấp, cho vay nặng lãi, mua chịu trái phép và cầm đồ chui",
+      "Tín dụng ngân hàng, tín dụng đen, tín dụng thương mại và tín dụng hộ khẩu",
+      "Tín dụng ngân hàng, tín dụng nhà nước, tín dụng thương mại và tín dụng tiêu dùng"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 5",
-    "explanation": "Giải thích câu 5 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Tín dụng ngân hàng, tín dụng nhà nước, tín dụng thương mại và tín dụng tiêu dùng",
+    "hint": "Loại bỏ hoàn toàn các cụm từ liên quan đến tín dụng đen hoặc vay trái phép.",
+    "explanation": "Bốn loại hình tín dụng hợp pháp được học trong GDKT & PL 10 là: tín dụng ngân hàng, tín dụng nhà nước, tín dụng thương mại và tín dụng tiêu dùng."
   },
   {
     "id": "EconLaw10_W35_Q6",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 6",
+    "question": "Trong hệ thống chính trị Việt Nam, cơ chế vận hành chuẩn xác là:",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Nhà nước lãnh đạo, Đảng quản lí, doanh nghiệp làm chủ",
+      "Nhân dân lãnh đạo, Quốc hội quản lí, ngân hàng làm chủ",
+      "Mặt trận lãnh đạo, Tòa án quản lí, Chính phủ làm chủ",
+      "Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 6",
-    "explanation": "Giải thích câu 6 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ",
+    "hint": "Ba vế nền tảng xuyên suốt toàn bộ phần chính trị lớp 10.",
+    "explanation": "Hệ thống chính trị nước CHXHCN Việt Nam vận hành theo cơ chế: Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ."
   },
   {
     "id": "EconLaw10_W35_Q7",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 7",
+    "question": "Theo Hiến pháp năm 2013, cơ quan quyền lực nhà nước cao nhất và cơ quan hành chính nhà nước cao nhất của nước ta lần lượt là:",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Chính phủ và Tòa án nhân dân tối cao",
+      "Viện kiểm sát nhân dân tối cao và Ủy ban nhân dân",
+      "Chủ tịch nước và Hội đồng nhân dân tỉnh",
+      "Quốc hội và Chính phủ"
     ],
-    "correctIndex": 2,
-    "hint": "Gợi ý câu 7",
-    "explanation": "Giải thích câu 7 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 3,
+    "correctAnswer": "Quốc hội và Chính phủ",
+    "hint": "Cơ quan lập pháp cao nhất và cơ quan hành pháp cao nhất.",
+    "explanation": "Điều 69 xác định Quốc hội là cơ quan quyền lực nhà nước cao nhất; Điều 94 xác định Chính phủ là cơ quan hành chính nhà nước cao nhất."
   },
   {
     "id": "EconLaw10_W35_Q8",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 8",
+    "question": "Đặc điểm nào khẳng định vị trí tối cao của Hiến pháp năm 2013 trong hệ thống pháp luật Việt Nam?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Có thể dễ dàng sửa đổi bằng một công văn hướng dẫn của cấp bộ",
+      "Được ban hành sau mỗi kì bầu cử Hội đồng nhân dân cấp xã",
+      "Là luật cơ bản, có hiệu lực pháp lí cao nhất; mọi văn bản pháp luật khác phải phù hợp với Hiến pháp",
+      "Chỉ có hiệu lực đối với cán bộ công chức làm việc tại thủ đô"
     ],
-    "correctIndex": 3,
-    "hint": "Gợi ý câu 8",
-    "explanation": "Giải thích câu 8 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Là luật cơ bản, có hiệu lực pháp lí cao nhất; mọi văn bản pháp luật khác phải phù hợp với Hiến pháp",
+    "hint": "Điều 119 Hiến pháp năm 2013.",
+    "explanation": "Hiến pháp là đạo luật gốc, có hiệu lực pháp lí cao nhất; mọi luật, nghị định, thông tư đều không được trái với Hiến pháp."
   },
   {
     "id": "EconLaw10_W35_Q9",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 9",
+    "question": "Khi anh D không buôn bán pháo nổ trái phép và chủ động nộp lệ phí trước bạ khi đăng ký xe máy mới, anh D lần lượt thực hiện hai hình thức pháp luật nào?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Áp dụng pháp luật và tuân thủ pháp luật",
+      "Sử dụng pháp luật và áp dụng pháp luật",
+      "Tuân thủ pháp luật và thi hành pháp luật",
+      "Thi hành pháp luật và sử dụng pháp luật"
     ],
-    "correctIndex": 0,
-    "hint": "Gợi ý câu 9",
-    "explanation": "Giải thích câu 9 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 2,
+    "correctAnswer": "Tuân thủ pháp luật và thi hành pháp luật",
+    "hint": "Không buôn pháo nổ = không làm điều cấm; nộp lệ phí = làm nghĩa vụ bắt buộc.",
+    "explanation": "Không buôn bán pháo nổ (không làm điều cấm) là tuân thủ pháp luật; nộp lệ phí trước bạ (làm nghĩa vụ bắt buộc) là thi hành pháp luật."
   },
   {
     "id": "EconLaw10_W35_Q10",
     "week": 35,
+    "semester": 2,
+    "stage": 4,
+    "topic": "Đề kiểm tra tổng kết cuối năm GDKT & PL 10",
+    "category": "exam",
+    "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Kiến thức tuần 35 - Câu hỏi 10",
+    "question": "Tổng kết cả năm GDKT & PL 10: Phẩm chất và năng lực quan trọng nhất mà môn học trang bị cho học sinh lớp 10 để bước vào đời sống xã hội là gì?",
     "options": [
-      "Phương án A",
-      "Phương án B",
-      "Phương án C",
-      "Phương án D"
+      "Hiểu quy luật kinh tế và thượng tôn Hiến pháp, pháp luật để tiêu dùng thông minh, quản lí tài chính cá nhân, thực hiện đúng quyền - nghĩa vụ công dân và sống có trách nhiệm",
+      "Tách rời hoàn toàn trách nhiệm cá nhân khỏi sự phát triển của cộng đồng và đất nước",
+      "Biết cách né tránh thuế hợp pháp và lợi dụng khe hở tín dụng để làm giàu nhanh",
+      "Chỉ ghi nhớ thuộc lòng điều luật mà không cần vận dụng vào tình huống đời sống"
     ],
-    "correctIndex": 1,
-    "hint": "Gợi ý câu 10",
-    "explanation": "Giải thích câu 10 tuần 35",
-    "category": "knowledge"
+    "correctIndex": 0,
+    "correctAnswer": "Hiểu quy luật kinh tế và thượng tôn Hiến pháp, pháp luật để tiêu dùng thông minh, quản lí tài chính cá nhân, thực hiện đúng quyền - nghĩa vụ công dân và sống có trách nhiệm",
+    "hint": "Kết nối hài hòa giữa tư duy kinh tế bền vững và ý thức công dân pháp quyền.",
+    "explanation": "Mục tiêu cốt lõi của GDKT & PL 10 là giúp học sinh phát triển năng lực kinh tế (thị trường, thuế, kinh doanh, tín dụng, tài chính cá nhân) và năng lực pháp luật (hệ thống chính trị, Hiến pháp 2013, thực hiện pháp luật, trách nhiệm công dân)."
   }
 ];
 
 export const getQuestionsByWeekEconLaw10 = (weekNum) => {
-  return QUESTION_BANK_ECONLAW10.filter(q => q.week === parseInt(weekNum));
+  const num = parseInt(weekNum, 10);
+  return QUESTION_BANK_ECONLAW10.filter(q => q.week === num);
 };
 
-export const getFilteredQuestionsEconLaw10 = ({ week }) => {
+export const getFilteredQuestionsEconLaw10 = ({ week, semester, stage, category, difficulty, count } = {}) => {
   let filtered = [...QUESTION_BANK_ECONLAW10];
-  if (week) {
-    filtered = filtered.filter(q => q.week === parseInt(week));
+  if (week && week !== 'all') {
+    filtered = filtered.filter(q => q.week === parseInt(week, 10));
+  }
+  if (semester && semester !== 'all') {
+    filtered = filtered.filter(q => q.semester === parseInt(semester, 10));
+  }
+  if (stage && stage !== 'all') {
+    filtered = filtered.filter(q => q.stage === parseInt(stage, 10));
+  }
+  if (category && category !== 'all') {
+    filtered = filtered.filter(q => q.category === category);
+  }
+  if (difficulty && difficulty !== 'all') {
+    filtered = filtered.filter(q => q.difficulty === difficulty);
+  }
+  if (typeof count === 'number' && count > 0) {
+    return filtered.slice(0, count);
   }
   return filtered;
 };

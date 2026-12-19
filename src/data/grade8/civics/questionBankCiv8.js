@@ -259,9 +259,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Truyền thống dân tộc là",
     "options": [
       "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại",
+      "những quy định pháp luật mới được ban hành gần đây",
       "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào",
-      "những quy định pháp luật mới được ban hành gần đây"
+      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại"
     ],
     "correctIndex": 0,
     "correctAnswer": "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
@@ -280,9 +280,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Một trong những truyền thống tốt đẹp của dân tộc Việt Nam là",
     "options": [
       "yêu nước, đoàn kết, tương thân tương ái",
-      "ích kỉ, chỉ quan tâm đến lợi ích cá nhân",
       "thờ ơ, vô cảm trước khó khăn của người khác",
-      "chia rẽ, mất đoàn kết trong cộng đồng"
+      "chia rẽ, mất đoàn kết trong cộng đồng",
+      "ích kỉ, chỉ quan tâm đến lợi ích cá nhân"
     ],
     "correctIndex": 0,
     "correctAnswer": "yêu nước, đoàn kết, tương thân tương ái",
@@ -300,12 +300,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc giữ gìn, phát huy truyền thống dân tộc có ý nghĩa",
     "options": [
+      "khiến đất nước trở nên lạc hậu, chậm phát triển hơn",
       "góp phần bảo tồn bản sắc văn hoá, tạo động lực cho sự phát triển của đất nước",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho xã hội",
       "chỉ có ý nghĩa trong quá khứ, không còn giá trị ở hiện tại",
-      "khiến đất nước trở nên lạc hậu, chậm phát triển hơn"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "góp phần bảo tồn bản sắc văn hoá, tạo động lực cho sự phát triển của đất nước",
     "hint": "Việc này góp phần bảo tồn bản sắc văn hoá, tạo động lực cho sự phát triển của đất nước.",
     "explanation": "Việc giữ gìn, phát huy truyền thống dân tộc có ý nghĩa quan trọng trong việc bảo tồn bản sắc văn hoá riêng của dân tộc, đồng thời tạo động lực tinh thần, nguồn sức mạnh nội sinh cho sự phát triển bền vững của đất nước."
@@ -321,12 +321,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Học sinh có thể góp phần giữ gìn truyền thống dân tộc bằng cách",
     "options": [
+      "chỉ quan tâm đến văn hoá nước ngoài, bỏ qua văn hoá dân tộc",
       "tìm hiểu, trân trọng lịch sử, văn hoá dân tộc và tích cực tham gia các hoạt động truyền thống phù hợp",
       "hoàn toàn thờ ơ, không quan tâm đến lịch sử, văn hoá dân tộc",
-      "chê bai, phủ nhận mọi giá trị truyền thống của dân tộc mình",
-      "chỉ quan tâm đến văn hoá nước ngoài, bỏ qua văn hoá dân tộc"
+      "chê bai, phủ nhận mọi giá trị truyền thống của dân tộc mình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tìm hiểu, trân trọng lịch sử, văn hoá dân tộc và tích cực tham gia các hoạt động truyền thống phù hợp",
     "hint": "Học sinh có thể góp phần bằng cách tìm hiểu, trân trọng lịch sử, văn hoá dân tộc và tích cực tham gia các hoạt động truyền thống phù hợp.",
     "explanation": "Học sinh có thể góp phần giữ gìn truyền thống dân tộc bằng cách chủ động tìm hiểu, trân trọng lịch sử, văn hoá của dân tộc mình, đồng thời tích cực tham gia các hoạt động, lễ hội truyền thống phù hợp với lứa tuổi."
@@ -363,12 +363,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao các lễ hội truyền thống (như lễ hội đền Hùng, Tết Nguyên Đán) lại có vai trò quan trọng trong việc gắn kết cộng đồng, giáo dục thế hệ trẻ về truyền thống dân tộc?",
     "options": [
+      "Vì thế hệ trẻ hoàn toàn không cần thiết phải hiểu biết về truyền thống dân tộc thông qua bất kì hình thức nào",
       "Vì các lễ hội truyền thống tạo ra một không gian, dịp đặc biệt để cộng đồng cùng nhau ôn lại, tưởng nhớ những giá trị lịch sử, văn hoá quan trọng của dân tộc, đồng thời qua các hoạt động cụ thể, sinh động của lễ hội, thế hệ trẻ có cơ hội trực tiếp trải nghiệm, cảm nhận và hiểu sâu sắc hơn về ý nghĩa của truyền thống dân tộc so với việc chỉ học qua sách vở lí thuyết",
-      "Vì các lễ hội truyền thống hoàn toàn không có bất kì vai trò nào trong việc gắn kết cộng đồng hay giáo dục thế hệ trẻ",
       "Vì lễ hội truyền thống chỉ mang tính chất giải trí đơn thuần, không có bất kì ý nghĩa giáo dục nào",
-      "Vì thế hệ trẻ hoàn toàn không cần thiết phải hiểu biết về truyền thống dân tộc thông qua bất kì hình thức nào"
+      "Vì các lễ hội truyền thống hoàn toàn không có bất kì vai trò nào trong việc gắn kết cộng đồng hay giáo dục thế hệ trẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì các lễ hội truyền thống tạo ra một không gian, dịp đặc biệt để cộng đồng cùng nhau ôn lại, tưởng nhớ những giá trị lịch sử, văn hoá quan trọng của dân tộc, đồng thời qua các hoạt động cụ thể, sinh động của lễ hội, thế hệ trẻ có cơ hội trực tiếp trải nghiệm, cảm nhận và hiểu sâu sắc hơn về ý nghĩa của truyền thống dân tộc so với việc chỉ học qua sách vở lí thuyết",
     "hint": "Các lễ hội truyền thống tạo không gian, dịp đặc biệt để cộng đồng ôn lại giá trị lịch sử, văn hoá quan trọng, đồng thời qua hoạt động sinh động, thế hệ trẻ trải nghiệm, hiểu sâu sắc hơn so với chỉ học qua sách vở.",
     "explanation": "Các lễ hội truyền thống có vai trò quan trọng vì chúng tạo ra một không gian, dịp đặc biệt, mang tính cộng đồng, nơi mọi người cùng nhau tham gia các nghi thức, hoạt động có ý nghĩa tưởng nhớ, tôn vinh những giá trị lịch sử, văn hoá quan trọng của dân tộc (như công lao dựng nước của các Vua Hùng, ý nghĩa đoàn tụ gia đình trong dịp Tết); thông qua việc trực tiếp tham gia, trải nghiệm các hoạt động cụ thể, sinh động của lễ hội (như dâng hương, các trò chơi dân gian, phong tục truyền thống), thế hệ trẻ có cơ hội cảm nhận một cách chân thực, sâu sắc hơn nhiều về ý nghĩa, giá trị của truyền thống dân tộc so với việc chỉ tiếp cận thông qua kiến thức lí thuyết trong sách vở, từ đó góp phần hình thành nên tình cảm gắn bó, tự hào, ý thức trách nhiệm giữ gìn truyền thống một cách tự nhiên, bền vững hơn."
@@ -385,9 +385,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Đánh giá vì sao việc giữ gìn, phát huy truyền thống dân tộc trong bối cảnh hội nhập quốc tế hiện nay lại là một thách thức đòi hỏi sự cân bằng khéo léo, thay vì chỉ đơn giản là bảo tồn nguyên vẹn mọi giá trị truyền thống cũ.",
     "options": [
       "Trong bối cảnh hội nhập quốc tế, xu thế toàn cầu hoá mang lại nhiều cơ hội giao lưu văn hoá nhưng cũng tạo áp lực đồng hoá văn hoá, xói mòn bản sắc riêng; việc giữ gìn truyền thống dân tộc đòi hỏi sự cân bằng khéo léo giữa bảo tồn những giá trị cốt lõi, tinh hoa của truyền thống với việc tiếp thu có chọn lọc những yếu tố tiến bộ từ bên ngoài, đồng thời mạnh dạn loại bỏ những yếu tố truyền thống không còn phù hợp với sự phát triển của xã hội hiện đại, thay vì cố gắng bảo tồn nguyên vẹn, cứng nhắc mọi giá trị truyền thống cũ mà không có sự chọn lọc, thích ứng",
-      "Việc giữ gìn truyền thống dân tộc hoàn toàn không gặp phải bất kì thách thức nào trong bối cảnh hội nhập quốc tế hiện nay",
+      "Toàn cầu hoá hoàn toàn không tạo ra bất kì áp lực nào đối với việc bảo tồn bản sắc văn hoá dân tộc",
       "Nên bảo tồn nguyên vẹn, cứng nhắc mọi giá trị truyền thống cũ mà không cần bất kì sự chọn lọc, thích ứng nào với bối cảnh hiện đại",
-      "Toàn cầu hoá hoàn toàn không tạo ra bất kì áp lực nào đối với việc bảo tồn bản sắc văn hoá dân tộc"
+      "Việc giữ gìn truyền thống dân tộc hoàn toàn không gặp phải bất kì thách thức nào trong bối cảnh hội nhập quốc tế hiện nay"
     ],
     "correctIndex": 0,
     "correctAnswer": "Trong bối cảnh hội nhập quốc tế, xu thế toàn cầu hoá mang lại nhiều cơ hội giao lưu văn hoá nhưng cũng tạo áp lực đồng hoá văn hoá, xói mòn bản sắc riêng; việc giữ gìn truyền thống dân tộc đòi hỏi sự cân bằng khéo léo giữa bảo tồn những giá trị cốt lõi, tinh hoa của truyền thống với việc tiếp thu có chọn lọc những yếu tố tiến bộ từ bên ngoài, đồng thời mạnh dạn loại bỏ những yếu tố truyền thống không còn phù hợp với sự phát triển của xã hội hiện đại, thay vì cố gắng bảo tồn nguyên vẹn, cứng nhắc mọi giá trị truyền thống cũ mà không có sự chọn lọc, thích ứng",
@@ -405,12 +405,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Truyền thống hiếu học là một trong những truyền thống tốt đẹp thể hiện qua",
     "options": [
-      "tinh thần ham học hỏi, coi trọng tri thức, sự học của người Việt Nam qua nhiều thế hệ",
       "sự thờ ơ, không coi trọng việc học tập, tri thức",
       "chỉ coi trọng học tập ở một số ít cá nhân trong xã hội",
-      "hoàn toàn không có bất kì giá trị nào đối với sự phát triển của đất nước"
+      "hoàn toàn không có bất kì giá trị nào đối với sự phát triển của đất nước",
+      "tinh thần ham học hỏi, coi trọng tri thức, sự học của người Việt Nam qua nhiều thế hệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tinh thần ham học hỏi, coi trọng tri thức, sự học của người Việt Nam qua nhiều thế hệ",
     "hint": "Truyền thống hiếu học thể hiện tinh thần ham học hỏi, coi trọng tri thức, sự học của người Việt Nam qua nhiều thế hệ.",
     "explanation": "Truyền thống hiếu học là một trong những truyền thống tốt đẹp của dân tộc Việt Nam, thể hiện qua tinh thần ham học hỏi, coi trọng tri thức, sự học được lưu truyền qua nhiều thế hệ, góp phần tạo nên nguồn nhân lực chất lượng cho đất nước."
@@ -469,9 +469,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Sự đa dạng của các dân tộc thể hiện qua",
     "options": [
       "sự khác biệt về ngôn ngữ, phong tục, tập quán, tín ngưỡng giữa các dân tộc khác nhau",
-      "việc mọi dân tộc trên thế giới đều hoàn toàn giống hệt nhau về văn hoá",
       "chỉ có duy nhất một dân tộc tồn tại trên thế giới",
-      "sự vắng mặt hoàn toàn của bất kì nền văn hoá nào"
+      "sự vắng mặt hoàn toàn của bất kì nền văn hoá nào",
+      "việc mọi dân tộc trên thế giới đều hoàn toàn giống hệt nhau về văn hoá"
     ],
     "correctIndex": 0,
     "correctAnswer": "sự khác biệt về ngôn ngữ, phong tục, tập quán, tín ngưỡng giữa các dân tộc khác nhau",
@@ -489,12 +489,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Tôn trọng sự đa dạng của các dân tộc có nghĩa là",
     "options": [
-      "công nhận, trân trọng những giá trị văn hoá khác biệt của các dân tộc khác, không phân biệt đối xử",
+      "áp đặt văn hoá của dân tộc mình lên mọi dân tộc khác",
       "chỉ chấp nhận những dân tộc có văn hoá giống hệt với dân tộc của mình",
-      "coi thường, kì thị những dân tộc có phong tục, tập quán khác biệt",
-      "áp đặt văn hoá của dân tộc mình lên mọi dân tộc khác"
+      "công nhận, trân trọng những giá trị văn hoá khác biệt của các dân tộc khác, không phân biệt đối xử",
+      "coi thường, kì thị những dân tộc có phong tục, tập quán khác biệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "công nhận, trân trọng những giá trị văn hoá khác biệt của các dân tộc khác, không phân biệt đối xử",
     "hint": "Tôn trọng sự đa dạng nghĩa là công nhận, trân trọng những giá trị văn hoá khác biệt, không phân biệt đối xử.",
     "explanation": "Tôn trọng sự đa dạng của các dân tộc có nghĩa là công nhận, trân trọng những giá trị văn hoá khác biệt của các dân tộc khác, không phân biệt đối xử hay kì thị dựa trên sự khác biệt về văn hoá, phong tục, tín ngưỡng."
@@ -510,12 +510,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việt Nam là quốc gia có bao nhiêu dân tộc anh em cùng sinh sống?",
     "options": [
-      "54 dân tộc",
       "Chỉ có 1 dân tộc duy nhất",
-      "2 dân tộc",
-      "Hơn 200 dân tộc"
+      "54 dân tộc",
+      "Hơn 200 dân tộc",
+      "2 dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "54 dân tộc",
     "hint": "Việt Nam là quốc gia có 54 dân tộc anh em cùng sinh sống.",
     "explanation": "Việt Nam là quốc gia đa dân tộc với 54 dân tộc anh em cùng sinh sống, mỗi dân tộc có những nét văn hoá, phong tục riêng, cùng góp phần tạo nên sự đa dạng, phong phú của văn hoá Việt Nam."
@@ -531,12 +531,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hành vi kì thị, phân biệt đối xử với người thuộc dân tộc khác là hành vi",
     "options": [
-      "vi phạm nguyên tắc tôn trọng sự đa dạng, cần được ngăn chặn, phê phán",
       "hoàn toàn phù hợp với chuẩn mực đạo đức, cần được khuyến khích",
-      "chỉ vi phạm khi người bị kì thị có phản ứng gay gắt lại",
-      "không có bất kì ảnh hưởng nào đến người bị kì thị"
+      "vi phạm nguyên tắc tôn trọng sự đa dạng, cần được ngăn chặn, phê phán",
+      "không có bất kì ảnh hưởng nào đến người bị kì thị",
+      "chỉ vi phạm khi người bị kì thị có phản ứng gay gắt lại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vi phạm nguyên tắc tôn trọng sự đa dạng, cần được ngăn chặn, phê phán",
     "hint": "Đây là hành vi vi phạm nguyên tắc tôn trọng sự đa dạng, cần được ngăn chặn, phê phán.",
     "explanation": "Hành vi kì thị, phân biệt đối xử với người thuộc dân tộc khác là hành vi vi phạm nguyên tắc tôn trọng sự đa dạng, gây tổn thương cho người bị kì thị, cần được ngăn chặn, phê phán trong xã hội."
@@ -552,12 +552,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tôn trọng sự đa dạng của các dân tộc lại có ý nghĩa quan trọng đối với sự ổn định, phát triển hài hoà của một quốc gia đa dân tộc như Việt Nam?",
     "options": [
-      "Vì khi các dân tộc khác nhau trong cùng một quốc gia cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng của mình, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại nếu có sự phân biệt đối xử, kì thị giữa các dân tộc, điều này có thể gây ra mâu thuẫn, chia rẽ, ảnh hưởng tiêu cực đến sự ổn định, đoàn kết chung của cả quốc gia",
-      "Vì việc tôn trọng sự đa dạng của các dân tộc hoàn toàn không có bất kì ảnh hưởng nào đến sự ổn định của quốc gia",
+      "Vì sự phân biệt đối xử giữa các dân tộc luôn luôn giúp tăng cường sự ổn định, đoàn kết của quốc gia",
       "Vì các dân tộc khác nhau trong cùng một quốc gia nên hoàn toàn tách biệt, không cần đoàn kết với nhau",
-      "Vì sự phân biệt đối xử giữa các dân tộc luôn luôn giúp tăng cường sự ổn định, đoàn kết của quốc gia"
+      "Vì việc tôn trọng sự đa dạng của các dân tộc hoàn toàn không có bất kì ảnh hưởng nào đến sự ổn định của quốc gia",
+      "Vì khi các dân tộc khác nhau trong cùng một quốc gia cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng của mình, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại nếu có sự phân biệt đối xử, kì thị giữa các dân tộc, điều này có thể gây ra mâu thuẫn, chia rẽ, ảnh hưởng tiêu cực đến sự ổn định, đoàn kết chung của cả quốc gia"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì khi các dân tộc khác nhau trong cùng một quốc gia cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng của mình, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại nếu có sự phân biệt đối xử, kì thị giữa các dân tộc, điều này có thể gây ra mâu thuẫn, chia rẽ, ảnh hưởng tiêu cực đến sự ổn định, đoàn kết chung của cả quốc gia",
     "hint": "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại phân biệt đối xử có thể gây mâu thuẫn, chia rẽ.",
     "explanation": "Việc tôn trọng sự đa dạng của các dân tộc có ý nghĩa quan trọng đối với sự ổn định, phát triển hài hoà của một quốc gia đa dân tộc như Việt Nam vì khi mỗi dân tộc, dù có bản sắc văn hoá, phong tục riêng biệt, đều cảm nhận được sự tôn trọng, đối xử công bằng từ cộng đồng chung và từ nhà nước, họ sẽ có xu hướng phát triển ý thức gắn bó, tự nguyện đoàn kết chặt chẽ hơn với cộng đồng quốc gia rộng lớn, coi sự phát triển chung của đất nước cũng chính là lợi ích của dân tộc mình; ngược lại, nếu tồn tại tình trạng phân biệt đối xử, kì thị, coi thường bản sắc văn hoá của một số dân tộc nào đó, điều này có nguy cơ gây ra tâm lí bất mãn, xa cách, thậm chí mâu thuẫn, chia rẽ sâu sắc giữa các cộng đồng dân tộc với nhau, ảnh hưởng tiêu cực nghiêm trọng đến sự ổn định chính trị - xã hội cũng như khả năng đoàn kết, phát triển hài hoà, bền vững của cả quốc gia nói chung."
@@ -573,12 +573,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc học sinh tìm hiểu về văn hoá, phong tục của các dân tộc thiểu số khác (ngoài dân tộc của chính mình) lại góp phần xây dựng một xã hội đoàn kết, hài hoà hơn?",
     "options": [
-      "Vì việc tìm hiểu, hiểu biết về văn hoá của các dân tộc khác giúp xoá bỏ những định kiến, hiểu lầm có thể phát sinh từ sự thiếu hiểu biết, đồng thời khơi dậy sự trân trọng, đồng cảm đối với những giá trị văn hoá khác biệt, từ đó góp phần xây dựng thái độ tôn trọng, gắn kết chặt chẽ hơn giữa các cộng đồng dân tộc khác nhau trong xã hội",
-      "Vì việc tìm hiểu văn hoá của các dân tộc khác hoàn toàn không mang lại bất kì lợi ích nào cho việc xây dựng xã hội đoàn kết",
       "Vì học sinh chỉ nên tìm hiểu về văn hoá của chính dân tộc mình, không cần quan tâm đến văn hoá của bất kì dân tộc nào khác",
-      "Vì sự thiếu hiểu biết về văn hoá của các dân tộc khác hoàn toàn không gây ra bất kì định kiến hay hiểu lầm nào"
+      "Vì việc tìm hiểu văn hoá của các dân tộc khác hoàn toàn không mang lại bất kì lợi ích nào cho việc xây dựng xã hội đoàn kết",
+      "Vì sự thiếu hiểu biết về văn hoá của các dân tộc khác hoàn toàn không gây ra bất kì định kiến hay hiểu lầm nào",
+      "Vì việc tìm hiểu, hiểu biết về văn hoá của các dân tộc khác giúp xoá bỏ những định kiến, hiểu lầm có thể phát sinh từ sự thiếu hiểu biết, đồng thời khơi dậy sự trân trọng, đồng cảm đối với những giá trị văn hoá khác biệt, từ đó góp phần xây dựng thái độ tôn trọng, gắn kết chặt chẽ hơn giữa các cộng đồng dân tộc khác nhau trong xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc tìm hiểu, hiểu biết về văn hoá của các dân tộc khác giúp xoá bỏ những định kiến, hiểu lầm có thể phát sinh từ sự thiếu hiểu biết, đồng thời khơi dậy sự trân trọng, đồng cảm đối với những giá trị văn hoá khác biệt, từ đó góp phần xây dựng thái độ tôn trọng, gắn kết chặt chẽ hơn giữa các cộng đồng dân tộc khác nhau trong xã hội",
     "hint": "Tìm hiểu, hiểu biết về văn hoá của các dân tộc khác giúp xoá bỏ định kiến, hiểu lầm phát sinh từ thiếu hiểu biết, đồng thời khơi dậy sự trân trọng, đồng cảm đối với giá trị văn hoá khác biệt.",
     "explanation": "Việc học sinh tìm hiểu về văn hoá, phong tục của các dân tộc thiểu số khác góp phần xây dựng một xã hội đoàn kết, hài hoà hơn vì phần lớn những định kiến, hiểu lầm, thậm chí thái độ kì thị giữa các cộng đồng dân tộc thường bắt nguồn từ sự thiếu hiểu biết, thiếu tiếp xúc thực sự với văn hoá, phong tục của những dân tộc khác; khi học sinh chủ động tìm hiểu, tiếp cận với những giá trị văn hoá đa dạng, phong phú của các dân tộc thiểu số khác nhau, các em sẽ dần xoá bỏ được những định kiến, hiểu lầm không có cơ sở, đồng thời phát triển được sự trân trọng, đồng cảm chân thành đối với những nét văn hoá độc đáo, khác biệt đó; sự hiểu biết, trân trọng lẫn nhau này chính là nền tảng quan trọng để xây dựng thái độ tôn trọng, tinh thần gắn kết, đoàn kết chặt chẽ hơn giữa các cộng đồng dân tộc khác nhau trong một xã hội đa dân tộc, góp phần tạo nên một xã hội hài hoà, ổn định hơn."
@@ -615,12 +615,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tổ chức các hoạt động giao lưu văn hoá giữa các dân tộc trong trường học có tác dụng",
     "options": [
-      "giúp học sinh hiểu biết, trân trọng hơn về sự đa dạng văn hoá của các dân tộc khác nhau",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc giáo dục học sinh",
+      "khiến học sinh trở nên xa cách, chia rẽ hơn với các dân tộc khác",
       "chỉ nên tổ chức cho học sinh thuộc một dân tộc duy nhất tham gia",
-      "khiến học sinh trở nên xa cách, chia rẽ hơn với các dân tộc khác"
+      "giúp học sinh hiểu biết, trân trọng hơn về sự đa dạng văn hoá của các dân tộc khác nhau",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc giáo dục học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp học sinh hiểu biết, trân trọng hơn về sự đa dạng văn hoá của các dân tộc khác nhau",
     "hint": "Việc này giúp học sinh hiểu biết, trân trọng hơn về sự đa dạng văn hoá của các dân tộc khác nhau.",
     "explanation": "Việc tổ chức các hoạt động giao lưu văn hoá giữa các dân tộc trong trường học có tác dụng giúp học sinh trực tiếp trải nghiệm, hiểu biết và trân trọng hơn về sự đa dạng văn hoá phong phú của các dân tộc khác nhau, góp phần xây dựng tinh thần đoàn kết."
@@ -636,12 +636,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tổ chức các hoạt động trải nghiệm thực tế (như tham quan bảo tàng dân tộc học, giao lưu văn hoá) lại giúp học sinh hiểu sâu sắc hơn về sự đa dạng dân tộc so với chỉ học qua sách giáo khoa?",
     "options": [
-      "Vì trải nghiệm thực tế cho phép học sinh trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với việc chỉ đọc mô tả bằng chữ viết trong sách giáo khoa, giúp kiến thức trở nên sống động, dễ ghi nhớ và có sức thuyết phục hơn",
+      "Vì học sinh hoàn toàn không có khả năng ghi nhớ, tiếp thu kiến thức thông qua trải nghiệm thực tế",
       "Vì việc học qua sách giáo khoa luôn luôn hiệu quả hơn nhiều so với trải nghiệm thực tế",
-      "Vì trải nghiệm thực tế hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào so với sách giáo khoa",
-      "Vì học sinh hoàn toàn không có khả năng ghi nhớ, tiếp thu kiến thức thông qua trải nghiệm thực tế"
+      "Vì trải nghiệm thực tế cho phép học sinh trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với việc chỉ đọc mô tả bằng chữ viết trong sách giáo khoa, giúp kiến thức trở nên sống động, dễ ghi nhớ và có sức thuyết phục hơn",
+      "Vì trải nghiệm thực tế hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào so với sách giáo khoa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì trải nghiệm thực tế cho phép học sinh trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với việc chỉ đọc mô tả bằng chữ viết trong sách giáo khoa, giúp kiến thức trở nên sống động, dễ ghi nhớ và có sức thuyết phục hơn",
     "hint": "Trải nghiệm thực tế cho phép trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với chỉ đọc mô tả bằng chữ viết trong sách giáo khoa.",
     "explanation": "Việc tổ chức trải nghiệm thực tế giúp học sinh hiểu sâu sắc hơn vì phương pháp này cho phép học sinh trực tiếp quan sát, tương tác với hiện vật, con người và các hoạt động văn hoá cụ thể, sinh động, tạo ra những ấn tượng đa chiều, chân thực hơn nhiều so với việc chỉ tiếp cận thông tin thông qua mô tả bằng chữ viết trong sách giáo khoa, nhờ đó kiến thức về sự đa dạng dân tộc trở nên sống động, dễ ghi nhớ và có sức thuyết phục sâu sắc hơn đối với học sinh."
@@ -657,12 +657,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Chính sách của Nhà nước Việt Nam đối với các dân tộc thiểu số là",
     "options": [
-      "bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển",
       "phân biệt đối xử, ưu tiên một dân tộc duy nhất",
-      "hoàn toàn không có bất kì chính sách hỗ trợ nào",
-      "áp đặt văn hoá của dân tộc đa số lên các dân tộc thiểu số"
+      "áp đặt văn hoá của dân tộc đa số lên các dân tộc thiểu số",
+      "bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển",
+      "hoàn toàn không có bất kì chính sách hỗ trợ nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển",
     "hint": "Chính sách của Nhà nước là bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển.",
     "explanation": "Chính sách của Nhà nước Việt Nam đối với các dân tộc thiểu số là bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển, được ghi nhận trong Hiến pháp và nhiều văn bản pháp luật khác."
@@ -678,12 +678,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động cần cù là",
     "options": [
-      "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
-      "sự lười biếng, trốn tránh công việc được giao",
       "chỉ làm việc khi có người khác giám sát, nhắc nhở",
-      "hoàn toàn không quan tâm đến kết quả công việc"
+      "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
+      "hoàn toàn không quan tâm đến kết quả công việc",
+      "sự lười biếng, trốn tránh công việc được giao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
     "hint": "Lao động cần cù là sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ.",
     "explanation": "Lao động cần cù là sự chăm chỉ, chịu khó, kiên trì, không ngại khó khăn, vất vả trong công việc nhằm hoàn thành tốt nhiệm vụ được giao."
@@ -699,12 +699,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động sáng tạo là",
     "options": [
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
       "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi",
+      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
       "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc"
+      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
     "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
     "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, suy nghĩ để cải tiến phương pháp, cách thức làm việc nhằm đạt được hiệu quả, năng suất cao hơn trong công việc."
@@ -741,12 +741,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động cần cù, sáng tạo mang lại lợi ích",
     "options": [
-      "giúp nâng cao hiệu quả công việc, tạo ra nhiều giá trị hơn cho bản thân và xã hội",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho bản thân hay xã hội",
       "chỉ mang lại lợi ích cho một số ít cá nhân, không có ý nghĩa với xã hội",
-      "khiến con người trở nên mệt mỏi, kiệt sức mà không đạt được bất kì kết quả nào"
+      "khiến con người trở nên mệt mỏi, kiệt sức mà không đạt được bất kì kết quả nào",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho bản thân hay xã hội",
+      "giúp nâng cao hiệu quả công việc, tạo ra nhiều giá trị hơn cho bản thân và xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp nâng cao hiệu quả công việc, tạo ra nhiều giá trị hơn cho bản thân và xã hội",
     "hint": "Lao động cần cù, sáng tạo giúp nâng cao hiệu quả công việc, tạo ra nhiều giá trị hơn cho bản thân và xã hội.",
     "explanation": "Lao động cần cù, sáng tạo mang lại lợi ích quan trọng là giúp nâng cao hiệu quả, năng suất công việc, tạo ra nhiều giá trị vật chất, tinh thần hơn cho bản thân người lao động cũng như đóng góp tích cực cho sự phát triển chung của xã hội."
@@ -763,9 +763,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao lao động cần cù mà thiếu đi sự sáng tạo lại có thể khiến hiệu quả công việc bị hạn chế trong bối cảnh xã hội hiện đại, thay đổi nhanh chóng?",
     "options": [
       "Vì nếu chỉ chăm chỉ làm việc theo những phương pháp cũ, đã quen thuộc mà không có sự đổi mới, cải tiến, người lao động có nguy cơ bị tụt hậu so với những phương pháp, công nghệ mới hiệu quả hơn đang không ngừng xuất hiện, khiến năng suất, chất lượng công việc khó có thể được nâng cao tương xứng với sự nỗ lực, chăm chỉ đã bỏ ra",
+      "Vì xã hội hiện đại hoàn toàn không có bất kì sự thay đổi nào về phương pháp, công nghệ làm việc",
       "Vì lao động cần cù luôn luôn mang lại hiệu quả công việc cao nhất mà không cần bất kì sự sáng tạo nào",
-      "Vì sự sáng tạo trong công việc hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả, năng suất lao động",
-      "Vì xã hội hiện đại hoàn toàn không có bất kì sự thay đổi nào về phương pháp, công nghệ làm việc"
+      "Vì sự sáng tạo trong công việc hoàn toàn không có bất kì ảnh hưởng nào đến hiệu quả, năng suất lao động"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì nếu chỉ chăm chỉ làm việc theo những phương pháp cũ, đã quen thuộc mà không có sự đổi mới, cải tiến, người lao động có nguy cơ bị tụt hậu so với những phương pháp, công nghệ mới hiệu quả hơn đang không ngừng xuất hiện, khiến năng suất, chất lượng công việc khó có thể được nâng cao tương xứng với sự nỗ lực, chăm chỉ đã bỏ ra",
@@ -783,12 +783,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc khuyến khích học sinh thử nghiệm nhiều phương pháp học tập khác nhau (thay vì chỉ áp dụng một cách máy móc phương pháp cố định) lại giúp rèn luyện tinh thần lao động sáng tạo ngay từ khi còn ngồi trên ghế nhà trường?",
     "options": [
-      "Vì việc thử nghiệm nhiều phương pháp khác nhau giúp học sinh tự mình khám phá ra cách học tập phù hợp, hiệu quả nhất với bản thân, đồng thời rèn luyện được thói quen chủ động tìm tòi, không ngại thử nghiệm cái mới, đây chính là nền tảng quan trọng của tinh thần sáng tạo, có thể được áp dụng, phát huy tiếp tục trong công việc, cuộc sống sau này",
       "Vì việc thử nghiệm nhiều phương pháp học tập khác nhau hoàn toàn không mang lại bất kì lợi ích nào cho học sinh",
-      "Vì học sinh chỉ nên áp dụng đúng một phương pháp học tập duy nhất, không cần thử nghiệm bất kì phương pháp nào khác",
-      "Vì tinh thần sáng tạo hoàn toàn không thể được rèn luyện thông qua việc học tập ở trường phổ thông"
+      "Vì tinh thần sáng tạo hoàn toàn không thể được rèn luyện thông qua việc học tập ở trường phổ thông",
+      "Vì việc thử nghiệm nhiều phương pháp khác nhau giúp học sinh tự mình khám phá ra cách học tập phù hợp, hiệu quả nhất với bản thân, đồng thời rèn luyện được thói quen chủ động tìm tòi, không ngại thử nghiệm cái mới, đây chính là nền tảng quan trọng của tinh thần sáng tạo, có thể được áp dụng, phát huy tiếp tục trong công việc, cuộc sống sau này",
+      "Vì học sinh chỉ nên áp dụng đúng một phương pháp học tập duy nhất, không cần thử nghiệm bất kì phương pháp nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc thử nghiệm nhiều phương pháp khác nhau giúp học sinh tự mình khám phá ra cách học tập phù hợp, hiệu quả nhất với bản thân, đồng thời rèn luyện được thói quen chủ động tìm tòi, không ngại thử nghiệm cái mới, đây chính là nền tảng quan trọng của tinh thần sáng tạo, có thể được áp dụng, phát huy tiếp tục trong công việc, cuộc sống sau này",
     "hint": "Việc thử nghiệm nhiều phương pháp khác nhau giúp học sinh tự khám phá cách học phù hợp, hiệu quả nhất với bản thân, đồng thời rèn luyện thói quen chủ động tìm tòi, không ngại thử nghiệm cái mới.",
     "explanation": "Việc khuyến khích học sinh thử nghiệm nhiều phương pháp học tập khác nhau giúp rèn luyện tinh thần lao động sáng tạo vì quá trình chủ động thử nghiệm, so sánh nhiều cách tiếp cận khác nhau trong học tập giúp học sinh tự mình khám phá ra được phương pháp học tập thực sự phù hợp, mang lại hiệu quả cao nhất đối với đặc điểm, sở trường riêng của bản thân, thay vì chỉ áp dụng một cách máy móc, thụ động một phương pháp cố định được áp đặt từ bên ngoài mà không rõ có thực sự phù hợp hay không; quan trọng hơn, chính quá trình chủ động tìm tòi, không ngại thử nghiệm những cách làm mới, khác biệt này rèn luyện cho học sinh một thói quen tư duy, một phẩm chất quan trọng - đó chính là nền tảng cốt lõi của tinh thần lao động sáng tạo, một phẩm chất có giá trị không chỉ trong việc học tập ở trường phổ thông mà còn có thể được tiếp tục vận dụng, phát huy hiệu quả trong công việc, cuộc sống của các em sau này khi trưởng thành."
@@ -804,12 +804,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao trong bối cảnh cách mạng công nghiệp hiện đại, khi máy móc, trí tuệ nhân tạo ngày càng đảm nhận nhiều công việc lặp đi lặp lại, giá trị của lao động sáng tạo lại càng trở nên nổi bật, quan trọng hơn so với lao động cần cù đơn thuần.",
     "options": [
-      "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong việc thực hiện các công việc mang tính lặp đi lặp lại, đòi hỏi sự cần cù, kiên trì đơn thuần mà không cần sáng tạo; trong bối cảnh đó, giá trị đặc biệt, khó thay thế của con người ngày càng tập trung vào khả năng sáng tạo, tư duy đổi mới, giải quyết những vấn đề phức tạp, chưa từng có tiền lệ - những năng lực mà máy móc, trí tuệ nhân tạo hiện tại vẫn còn hạn chế, khiến lao động sáng tạo trở thành yếu tố quyết định giá trị, khả năng cạnh tranh của con người trong thị trường lao động hiện đại",
       "Máy móc, trí tuệ nhân tạo hoàn toàn không có bất kì khả năng nào trong việc thực hiện các công việc lặp đi lặp lại",
       "Trong bối cảnh hiện đại, lao động cần cù đơn thuần vẫn luôn luôn quan trọng hơn nhiều so với lao động sáng tạo",
-      "Giá trị của con người trong thị trường lao động hiện đại hoàn toàn không liên quan gì đến khả năng sáng tạo, tư duy đổi mới"
+      "Giá trị của con người trong thị trường lao động hiện đại hoàn toàn không liên quan gì đến khả năng sáng tạo, tư duy đổi mới",
+      "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong việc thực hiện các công việc mang tính lặp đi lặp lại, đòi hỏi sự cần cù, kiên trì đơn thuần mà không cần sáng tạo; trong bối cảnh đó, giá trị đặc biệt, khó thay thế của con người ngày càng tập trung vào khả năng sáng tạo, tư duy đổi mới, giải quyết những vấn đề phức tạp, chưa từng có tiền lệ - những năng lực mà máy móc, trí tuệ nhân tạo hiện tại vẫn còn hạn chế, khiến lao động sáng tạo trở thành yếu tố quyết định giá trị, khả năng cạnh tranh của con người trong thị trường lao động hiện đại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong việc thực hiện các công việc mang tính lặp đi lặp lại, đòi hỏi sự cần cù, kiên trì đơn thuần mà không cần sáng tạo; trong bối cảnh đó, giá trị đặc biệt, khó thay thế của con người ngày càng tập trung vào khả năng sáng tạo, tư duy đổi mới, giải quyết những vấn đề phức tạp, chưa từng có tiền lệ - những năng lực mà máy móc, trí tuệ nhân tạo hiện tại vẫn còn hạn chế, khiến lao động sáng tạo trở thành yếu tố quyết định giá trị, khả năng cạnh tranh của con người trong thị trường lao động hiện đại",
     "hint": "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong công việc lặp đi lặp lại; giá trị đặc biệt của con người ngày càng tập trung vào khả năng sáng tạo, giải quyết vấn đề phức tạp chưa từng có tiền lệ.",
     "explanation": "Trong bối cảnh cách mạng công nghiệp hiện đại, giá trị của lao động sáng tạo càng trở nên nổi bật, quan trọng hơn vì máy móc, công nghệ trí tuệ nhân tạo ngày càng phát triển mạnh mẽ, đảm nhận được ngày càng nhiều công việc mang tính chất lặp đi lặp lại, có quy tắc rõ ràng, chỉ đòi hỏi sự chính xác, kiên trì thực hiện đơn thuần mà không cần đến sự sáng tạo, và trong những công việc này, máy móc thường thể hiện năng suất, độ chính xác vượt trội hơn nhiều so với con người, khiến giá trị của sự \"cần cù\" đơn thuần trong những công việc này ngày càng bị cạnh tranh gay gắt bởi tự động hoá; trong bối cảnh đó, những giá trị, năng lực đặc biệt của con người mà máy móc, trí tuệ nhân tạo (ít nhất ở giai đoạn phát triển hiện tại) vẫn còn nhiều hạn chế, khó có thể thay thế hoàn toàn, chính là khả năng tư duy sáng tạo, khả năng đưa ra những ý tưởng mới mẻ, độc đáo, khả năng giải quyết những vấn đề phức tạp, mang tính đặc thù, chưa từng có tiền lệ rõ ràng để máy móc có thể học theo, lập trình sẵn; chính vì sự dịch chuyển này trong bản chất của giá trị lao động, khả năng lao động sáng tạo, thay vì chỉ đơn thuần cần cù, chăm chỉ, đang ngày càng trở thành yếu tố then chốt, quyết định trực tiếp đến giá trị, khả năng cạnh tranh của mỗi cá nhân trong thị trường lao động hiện đại, nơi những công việc chỉ đòi hỏi sự cần cù, lặp đi lặp lại đơn thuần đang dần có nguy cơ bị thay thế bởi tự động hoá, máy móc."
@@ -825,12 +825,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tổ chức các cuộc thi, phong trào thi đua sáng tạo trong trường học có tác dụng",
     "options": [
+      "khiến học sinh trở nên lười biếng, thụ động hơn trong học tập",
       "khuyến khích học sinh phát huy tinh thần sáng tạo, tìm tòi những ý tưởng, giải pháp mới",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc rèn luyện tinh thần sáng tạo",
-      "khiến học sinh trở nên lười biếng, thụ động hơn trong học tập",
       "chỉ nên áp dụng cho một số ít học sinh có năng khiếu đặc biệt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "khuyến khích học sinh phát huy tinh thần sáng tạo, tìm tòi những ý tưởng, giải pháp mới",
     "hint": "Việc này khuyến khích học sinh phát huy tinh thần sáng tạo, tìm tòi những ý tưởng, giải pháp mới.",
     "explanation": "Việc tổ chức các cuộc thi, phong trào thi đua sáng tạo trong trường học có tác dụng khuyến khích học sinh chủ động phát huy tinh thần sáng tạo, tìm tòi những ý tưởng, giải pháp mới mẻ, độc đáo trong học tập và cuộc sống."
@@ -867,12 +867,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc áp dụng công nghệ, máy móc hiện đại vào sản xuất là biểu hiện của",
     "options": [
-      "lao động sáng tạo, nhằm nâng cao năng suất, hiệu quả công việc",
-      "sự lười biếng, né tránh công việc lao động chân tay",
+      "sự lãng phí nguồn lực mà không mang lại bất kì hiệu quả nào",
       "hoàn toàn không liên quan đến tinh thần lao động sáng tạo",
-      "sự lãng phí nguồn lực mà không mang lại bất kì hiệu quả nào"
+      "lao động sáng tạo, nhằm nâng cao năng suất, hiệu quả công việc",
+      "sự lười biếng, né tránh công việc lao động chân tay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "lao động sáng tạo, nhằm nâng cao năng suất, hiệu quả công việc",
     "hint": "Đây là biểu hiện của lao động sáng tạo, nhằm nâng cao năng suất, hiệu quả công việc.",
     "explanation": "Việc áp dụng công nghệ, máy móc hiện đại vào sản xuất là biểu hiện của lao động sáng tạo, thể hiện tinh thần tìm tòi, cải tiến phương pháp làm việc nhằm nâng cao năng suất, hiệu quả công việc."
@@ -888,12 +888,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lẽ phải là",
     "options": [
-      "những điều đúng đắn, phù hợp với đạo lí, lợi ích chung của cộng đồng và xã hội",
-      "những điều sai trái, gây hại cho cộng đồng và xã hội",
+      "những quy định hoàn toàn không có bất kì cơ sở đạo đức nào",
       "chỉ những gì mang lại lợi ích cho một cá nhân, bất kể ảnh hưởng đến người khác",
-      "những quy định hoàn toàn không có bất kì cơ sở đạo đức nào"
+      "những điều đúng đắn, phù hợp với đạo lí, lợi ích chung của cộng đồng và xã hội",
+      "những điều sai trái, gây hại cho cộng đồng và xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "những điều đúng đắn, phù hợp với đạo lí, lợi ích chung của cộng đồng và xã hội",
     "hint": "Lẽ phải là những điều đúng đắn, phù hợp với đạo lí, lợi ích chung của cộng đồng và xã hội.",
     "explanation": "Lẽ phải là những điều đúng đắn, phù hợp với đạo lí, chuẩn mực đạo đức và lợi ích chung của cộng đồng, xã hội, được đa số công nhận là đúng."
@@ -909,12 +909,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bảo vệ lẽ phải là",
     "options": [
-      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
       "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân",
-      "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
-      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện"
+      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
+      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện",
+      "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
     "hint": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái.",
     "explanation": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dũng cảm đấu tranh, phê phán những hành vi, việc làm sai trái vi phạm đạo lí, pháp luật."
@@ -930,12 +930,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Biểu hiện của việc bảo vệ lẽ phải ở học sinh là",
     "options": [
-      "dũng cảm lên tiếng khi chứng kiến bạn bè bị bắt nạt, đối xử bất công",
-      "im lặng, không có bất kì phản ứng nào khi chứng kiến hành vi sai trái",
       "tham gia cùng nhóm bạn thực hiện hành vi bắt nạt người khác",
+      "im lặng, không có bất kì phản ứng nào khi chứng kiến hành vi sai trái",
+      "dũng cảm lên tiếng khi chứng kiến bạn bè bị bắt nạt, đối xử bất công",
       "che giấu, bao che cho hành vi sai trái của bạn bè"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "dũng cảm lên tiếng khi chứng kiến bạn bè bị bắt nạt, đối xử bất công",
     "hint": "Biểu hiện là dũng cảm lên tiếng khi chứng kiến bạn bè bị bắt nạt, đối xử bất công.",
     "explanation": "Biểu hiện của việc bảo vệ lẽ phải ở học sinh là dũng cảm lên tiếng, báo cáo với thầy cô hoặc người có trách nhiệm khi chứng kiến bạn bè bị bắt nạt, đối xử bất công, không thờ ơ, im lặng trước hành vi sai trái."
@@ -951,12 +951,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc bảo vệ lẽ phải mang lại ý nghĩa",
     "options": [
-      "góp phần xây dựng một xã hội công bằng, văn minh, nơi cái đúng được tôn trọng, bảo vệ",
       "khiến xã hội trở nên hỗn loạn, mất trật tự hơn",
       "hoàn toàn không mang lại bất kì lợi ích nào cho xã hội",
+      "góp phần xây dựng một xã hội công bằng, văn minh, nơi cái đúng được tôn trọng, bảo vệ",
       "chỉ mang lại lợi ích cho những người thực hiện hành vi sai trái"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "góp phần xây dựng một xã hội công bằng, văn minh, nơi cái đúng được tôn trọng, bảo vệ",
     "hint": "Việc này góp phần xây dựng một xã hội công bằng, văn minh, nơi cái đúng được tôn trọng, bảo vệ.",
     "explanation": "Việc bảo vệ lẽ phải mang lại ý nghĩa quan trọng trong việc góp phần xây dựng một xã hội công bằng, văn minh, nơi những giá trị đúng đắn, tích cực được tôn trọng, bảo vệ, còn những hành vi sai trái bị ngăn chặn, phê phán."
@@ -1035,12 +1035,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tổ chức các buổi sinh hoạt lớp thảo luận về các tình huống đạo đức, bảo vệ lẽ phải có tác dụng",
     "options": [
-      "giúp học sinh rèn luyện kĩ năng nhận diện, xử lí tình huống đúng - sai một cách phù hợp",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc giáo dục đạo đức",
+      "chỉ nên tổ chức khi có sự việc vi phạm đạo đức nghiêm trọng xảy ra",
       "khiến học sinh trở nên bối rối, không biết cách phân biệt đúng - sai",
-      "chỉ nên tổ chức khi có sự việc vi phạm đạo đức nghiêm trọng xảy ra"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc giáo dục đạo đức",
+      "giúp học sinh rèn luyện kĩ năng nhận diện, xử lí tình huống đúng - sai một cách phù hợp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp học sinh rèn luyện kĩ năng nhận diện, xử lí tình huống đúng - sai một cách phù hợp",
     "hint": "Việc này giúp học sinh rèn luyện kĩ năng nhận diện, xử lí tình huống đúng - sai một cách phù hợp.",
     "explanation": "Việc tổ chức các buổi sinh hoạt lớp thảo luận về các tình huống đạo đức, bảo vệ lẽ phải có tác dụng giúp học sinh rèn luyện kĩ năng nhận diện, phân tích và xử lí các tình huống đúng - sai một cách phù hợp, chuẩn bị tốt hơn cho các tình huống thực tế."
@@ -1077,12 +1077,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc phê phán, lên án những hành vi tham nhũng, tiêu cực là biểu hiện của",
     "options": [
-      "tinh thần bảo vệ lẽ phải, đấu tranh chống lại điều sai trái trong xã hội",
-      "sự can thiệp không cần thiết vào công việc của người khác",
       "hành vi vi phạm pháp luật, cần bị xử lí nghiêm khắc",
-      "sự thiếu tôn trọng đối với người có chức vụ, quyền hạn"
+      "sự thiếu tôn trọng đối với người có chức vụ, quyền hạn",
+      "tinh thần bảo vệ lẽ phải, đấu tranh chống lại điều sai trái trong xã hội",
+      "sự can thiệp không cần thiết vào công việc của người khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tinh thần bảo vệ lẽ phải, đấu tranh chống lại điều sai trái trong xã hội",
     "hint": "Đây là biểu hiện của tinh thần bảo vệ lẽ phải, đấu tranh chống lại điều sai trái trong xã hội.",
     "explanation": "Việc phê phán, lên án những hành vi tham nhũng, tiêu cực là biểu hiện của tinh thần bảo vệ lẽ phải, thể hiện thái độ không khoan nhượng, dũng cảm đấu tranh chống lại những điều sai trái, gây hại cho lợi ích chung của xã hội."
@@ -1100,8 +1100,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "các hoạt động nhằm giữ gìn, cải thiện chất lượng môi trường sống, ngăn ngừa ô nhiễm",
       "các hoạt động gây ô nhiễm, phá huỷ môi trường tự nhiên",
-      "chỉ là trách nhiệm của riêng nhà nước, không liên quan đến cá nhân",
-      "hoàn toàn không cần thiết trong xã hội hiện đại"
+      "hoàn toàn không cần thiết trong xã hội hiện đại",
+      "chỉ là trách nhiệm của riêng nhà nước, không liên quan đến cá nhân"
     ],
     "correctIndex": 0,
     "correctAnswer": "các hoạt động nhằm giữ gìn, cải thiện chất lượng môi trường sống, ngăn ngừa ô nhiễm",
@@ -1119,12 +1119,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Tài nguyên thiên nhiên bao gồm",
     "options": [
-      "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
       "chỉ những sản phẩm do con người tạo ra trong nhà máy",
-      "chỉ các loại tiền tệ được lưu hành trong nền kinh tế",
-      "chỉ những công trình xây dựng nhân tạo của con người"
+      "chỉ những công trình xây dựng nhân tạo của con người",
+      "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
+      "chỉ các loại tiền tệ được lưu hành trong nền kinh tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
     "hint": "Tài nguyên thiên nhiên bao gồm đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên.",
     "explanation": "Tài nguyên thiên nhiên bao gồm đất, nước, rừng, khoáng sản, không khí và các nguồn tài nguyên khác có sẵn trong tự nhiên, phục vụ đời sống, sản xuất của con người."
@@ -1140,12 +1140,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hành vi nào sau đây góp phần bảo vệ môi trường?",
     "options": [
-      "phân loại rác thải, tiết kiệm điện nước, trồng cây xanh",
-      "xả rác bừa bãi, lãng phí điện nước",
       "chặt phá rừng bừa bãi, không kiểm soát",
-      "thải chất thải chưa qua xử lí trực tiếp ra môi trường"
+      "xả rác bừa bãi, lãng phí điện nước",
+      "thải chất thải chưa qua xử lí trực tiếp ra môi trường",
+      "phân loại rác thải, tiết kiệm điện nước, trồng cây xanh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phân loại rác thải, tiết kiệm điện nước, trồng cây xanh",
     "hint": "Hành vi phân loại rác thải, tiết kiệm điện nước, trồng cây xanh góp phần bảo vệ môi trường.",
     "explanation": "Hành vi phân loại rác thải trước khi xử lí, tiết kiệm điện nước, tích cực trồng và chăm sóc cây xanh là những hành động cụ thể góp phần bảo vệ môi trường."
@@ -1163,8 +1163,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "đảm bảo nguồn tài nguyên vẫn còn để phục vụ cho các thế hệ tương lai",
       "giúp khai thác cạn kiệt tài nguyên nhanh nhất có thể trong thời gian ngắn",
-      "hoàn toàn không cần quan tâm đến khả năng tái tạo của tài nguyên",
-      "chỉ có ý nghĩa đối với thế hệ hiện tại, không cần quan tâm đến tương lai"
+      "chỉ có ý nghĩa đối với thế hệ hiện tại, không cần quan tâm đến tương lai",
+      "hoàn toàn không cần quan tâm đến khả năng tái tạo của tài nguyên"
     ],
     "correctIndex": 0,
     "correctAnswer": "đảm bảo nguồn tài nguyên vẫn còn để phục vụ cho các thế hệ tương lai",
@@ -1203,12 +1203,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc khai thác tài nguyên thiên nhiên (như rừng, khoáng sản) một cách quá mức, không bền vững lại gây ra hậu quả nghiêm trọng không chỉ đối với môi trường mà còn đối với chính sự phát triển kinh tế lâu dài?",
     "options": [
-      "Vì tài nguyên thiên nhiên, đặc biệt là những loại tài nguyên không thể tái tạo hoặc tái tạo rất chậm, sẽ dần cạn kiệt nếu bị khai thác với tốc độ vượt quá khả năng phục hồi tự nhiên, khi nguồn tài nguyên cạn kiệt, các ngành kinh tế phụ thuộc vào chính nguồn tài nguyên đó sẽ mất đi nền tảng phát triển, gây ra hậu quả kinh tế nghiêm trọng về lâu dài, bên cạnh những tác động tiêu cực trực tiếp đến môi trường sinh thái",
       "Vì việc khai thác tài nguyên thiên nhiên quá mức hoàn toàn không gây ra bất kì hậu quả nào đối với môi trường hay kinh tế",
-      "Vì tài nguyên thiên nhiên luôn luôn có khả năng tái tạo vô hạn, không có nguy cơ cạn kiệt dù khai thác với cường độ nào",
-      "Vì sự phát triển kinh tế hoàn toàn không có bất kì mối liên hệ nào với nguồn tài nguyên thiên nhiên"
+      "Vì sự phát triển kinh tế hoàn toàn không có bất kì mối liên hệ nào với nguồn tài nguyên thiên nhiên",
+      "Vì tài nguyên thiên nhiên, đặc biệt là những loại tài nguyên không thể tái tạo hoặc tái tạo rất chậm, sẽ dần cạn kiệt nếu bị khai thác với tốc độ vượt quá khả năng phục hồi tự nhiên, khi nguồn tài nguyên cạn kiệt, các ngành kinh tế phụ thuộc vào chính nguồn tài nguyên đó sẽ mất đi nền tảng phát triển, gây ra hậu quả kinh tế nghiêm trọng về lâu dài, bên cạnh những tác động tiêu cực trực tiếp đến môi trường sinh thái",
+      "Vì tài nguyên thiên nhiên luôn luôn có khả năng tái tạo vô hạn, không có nguy cơ cạn kiệt dù khai thác với cường độ nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì tài nguyên thiên nhiên, đặc biệt là những loại tài nguyên không thể tái tạo hoặc tái tạo rất chậm, sẽ dần cạn kiệt nếu bị khai thác với tốc độ vượt quá khả năng phục hồi tự nhiên, khi nguồn tài nguyên cạn kiệt, các ngành kinh tế phụ thuộc vào chính nguồn tài nguyên đó sẽ mất đi nền tảng phát triển, gây ra hậu quả kinh tế nghiêm trọng về lâu dài, bên cạnh những tác động tiêu cực trực tiếp đến môi trường sinh thái",
     "hint": "Tài nguyên thiên nhiên, đặc biệt loại không thể tái tạo hoặc tái tạo rất chậm, sẽ dần cạn kiệt nếu khai thác vượt quá khả năng phục hồi, khi cạn kiệt, các ngành kinh tế phụ thuộc vào tài nguyên đó sẽ mất nền tảng phát triển.",
     "explanation": "Việc khai thác tài nguyên thiên nhiên quá mức gây hậu quả nghiêm trọng không chỉ với môi trường mà cả kinh tế lâu dài vì nhiều loại tài nguyên thiên nhiên, đặc biệt là những loại không thể tái tạo (như khoáng sản) hoặc có khả năng tái tạo nhưng với tốc độ rất chậm (như rừng nguyên sinh cần hàng chục, hàng trăm năm để phục hồi), sẽ dần bị suy giảm, cạn kiệt nếu tốc độ khai thác của con người vượt quá xa khả năng tái tạo, phục hồi tự nhiên của chính nguồn tài nguyên đó; khi nguồn tài nguyên quan trọng này cạn kiệt hoàn toàn hoặc suy giảm nghiêm trọng, những ngành kinh tế đang phụ thuộc trực tiếp vào việc khai thác, sử dụng nguồn tài nguyên đó sẽ mất đi nền tảng, nguồn lực cơ bản để tiếp tục duy trì hoạt động sản xuất, phát triển, gây ra những hậu quả kinh tế nghiêm trọng, lâu dài, ảnh hưởng đến sinh kế của nhiều người lao động cũng như sự ổn định của cả nền kinh tế; điều này cho thấy việc khai thác tài nguyên thiên nhiên một cách quá mức, thiếu bền vững không chỉ gây tổn hại trực tiếp đến môi trường sinh thái tự nhiên, mà còn tiềm ẩn nguy cơ đe doạ chính sự phát triển kinh tế bền vững trong tương lai."
@@ -1245,12 +1245,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tổ chức các hoạt động trồng cây xanh, dọn dẹp vệ sinh môi trường tại trường học, khu dân cư có tác dụng",
     "options": [
-      "góp phần cải thiện chất lượng môi trường sống và giáo dục ý thức bảo vệ môi trường cho học sinh",
       "hoàn toàn không mang lại bất kì lợi ích nào cho môi trường hay giáo dục",
       "chỉ mang tính chất hình thức, không có bất kì giá trị thực tiễn nào",
-      "khiến học sinh cảm thấy mệt mỏi mà không thu được bất kì kết quả tích cực nào"
+      "khiến học sinh cảm thấy mệt mỏi mà không thu được bất kì kết quả tích cực nào",
+      "góp phần cải thiện chất lượng môi trường sống và giáo dục ý thức bảo vệ môi trường cho học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "góp phần cải thiện chất lượng môi trường sống và giáo dục ý thức bảo vệ môi trường cho học sinh",
     "hint": "Việc này góp phần cải thiện chất lượng môi trường sống và giáo dục ý thức bảo vệ môi trường cho học sinh.",
     "explanation": "Việc tổ chức các hoạt động trồng cây xanh, dọn dẹp vệ sinh môi trường có tác dụng góp phần cải thiện trực tiếp chất lượng môi trường sống tại trường học, khu dân cư, đồng thời giáo dục, rèn luyện ý thức bảo vệ môi trường cho học sinh thông qua trải nghiệm thực tế."
@@ -1266,12 +1266,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc áp dụng nguyên tắc \"3R\" (Reduce - giảm thiểu, Reuse - tái sử dụng, Recycle - tái chế) lại được coi là một cách tiếp cận hiệu quả trong việc giảm thiểu tác động tiêu cực đến môi trường từ hoạt động tiêu dùng hằng ngày?",
     "options": [
-      "Vì nguyên tắc này tiếp cận vấn đề một cách toàn diện theo trình tự ưu tiên hợp lí: trước hết giảm thiểu lượng tiêu thụ, rác thải phát sinh ngay từ đầu, sau đó tận dụng tái sử dụng những gì có thể, và cuối cùng mới tái chế những gì không thể tái sử dụng, cách tiếp cận theo thứ tự ưu tiên này giúp giảm thiểu tác động môi trường một cách hiệu quả hơn nhiều so với chỉ tập trung vào một biện pháp đơn lẻ",
-      "Vì nguyên tắc 3R hoàn toàn không có bất kì tác dụng nào trong việc giảm thiểu tác động tiêu cực đến môi trường",
       "Vì chỉ cần áp dụng riêng lẻ biện pháp tái chế là đã đủ hiệu quả, không cần quan tâm đến việc giảm thiểu hay tái sử dụng",
-      "Vì việc tiêu dùng hằng ngày của con người hoàn toàn không có bất kì tác động nào đến môi trường"
+      "Vì việc tiêu dùng hằng ngày của con người hoàn toàn không có bất kì tác động nào đến môi trường",
+      "Vì nguyên tắc này tiếp cận vấn đề một cách toàn diện theo trình tự ưu tiên hợp lí: trước hết giảm thiểu lượng tiêu thụ, rác thải phát sinh ngay từ đầu, sau đó tận dụng tái sử dụng những gì có thể, và cuối cùng mới tái chế những gì không thể tái sử dụng, cách tiếp cận theo thứ tự ưu tiên này giúp giảm thiểu tác động môi trường một cách hiệu quả hơn nhiều so với chỉ tập trung vào một biện pháp đơn lẻ",
+      "Vì nguyên tắc 3R hoàn toàn không có bất kì tác dụng nào trong việc giảm thiểu tác động tiêu cực đến môi trường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nguyên tắc này tiếp cận vấn đề một cách toàn diện theo trình tự ưu tiên hợp lí: trước hết giảm thiểu lượng tiêu thụ, rác thải phát sinh ngay từ đầu, sau đó tận dụng tái sử dụng những gì có thể, và cuối cùng mới tái chế những gì không thể tái sử dụng, cách tiếp cận theo thứ tự ưu tiên này giúp giảm thiểu tác động môi trường một cách hiệu quả hơn nhiều so với chỉ tập trung vào một biện pháp đơn lẻ",
     "hint": "Nguyên tắc này tiếp cận toàn diện theo trình tự ưu tiên hợp lí: giảm thiểu tiêu thụ, rác thải trước, sau đó tái sử dụng, cuối cùng mới tái chế, hiệu quả hơn nhiều so với chỉ tập trung vào một biện pháp đơn lẻ.",
     "explanation": "Nguyên tắc \"3R\" được coi là cách tiếp cận hiệu quả vì nó xử lí vấn đề giảm thiểu tác động môi trường theo một trình tự ưu tiên logic, toàn diện: trước tiên ưu tiên giảm thiểu (Reduce) lượng tiêu thụ, rác thải phát sinh ngay từ nguồn gốc, đây là biện pháp có hiệu quả cao nhất vì ngăn chặn vấn đề từ gốc; tiếp theo, đối với những gì đã sử dụng, ưu tiên tái sử dụng (Reuse) tối đa trước khi loại bỏ; và cuối cùng, đối với những gì không thể tái sử dụng nữa, mới đến giải pháp tái chế (Recycle) để biến chúng thành nguyên liệu hữu ích khác thay vì trở thành rác thải hoàn toàn; cách tiếp cận có thứ tự ưu tiên hợp lí, toàn diện này giúp giảm thiểu tác động tiêu cực đến môi trường một cách hiệu quả hơn nhiều so với việc chỉ tập trung vào một biện pháp đơn lẻ (ví dụ chỉ tập trung vào tái chế mà bỏ qua việc giảm thiểu tiêu thụ ngay từ đầu)."
@@ -1287,12 +1287,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng túi vải, hộp đựng có thể tái sử dụng thay cho túi ni lông dùng một lần góp phần",
     "options": [
-      "giảm thiểu rác thải nhựa, bảo vệ môi trường",
-      "làm tăng đáng kể lượng rác thải nhựa ra môi trường",
+      "chỉ có tác dụng về mặt thẩm mĩ, không liên quan đến bảo vệ môi trường",
       "hoàn toàn không có bất kì tác dụng nào đối với môi trường",
-      "chỉ có tác dụng về mặt thẩm mĩ, không liên quan đến bảo vệ môi trường"
+      "làm tăng đáng kể lượng rác thải nhựa ra môi trường",
+      "giảm thiểu rác thải nhựa, bảo vệ môi trường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giảm thiểu rác thải nhựa, bảo vệ môi trường",
     "hint": "Việc này góp phần giảm thiểu rác thải nhựa, bảo vệ môi trường.",
     "explanation": "Việc sử dụng túi vải, hộp đựng có thể tái sử dụng thay cho túi ni lông dùng một lần góp phần giảm thiểu đáng kể lượng rác thải nhựa thải ra môi trường, một trong những nguồn gây ô nhiễm nghiêm trọng hiện nay."
@@ -1308,12 +1308,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Mục tiêu cá nhân là",
     "options": [
-      "kết quả cụ thể mà một người mong muốn đạt được trong một khoảng thời gian nhất định",
-      "những mong muốn hoàn toàn mơ hồ, không có bất kì tính cụ thể nào",
       "chỉ áp dụng cho những người trưởng thành, không liên quan đến học sinh",
-      "hoàn toàn không cần thiết đối với sự phát triển của một cá nhân"
+      "những mong muốn hoàn toàn mơ hồ, không có bất kì tính cụ thể nào",
+      "hoàn toàn không cần thiết đối với sự phát triển của một cá nhân",
+      "kết quả cụ thể mà một người mong muốn đạt được trong một khoảng thời gian nhất định"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "kết quả cụ thể mà một người mong muốn đạt được trong một khoảng thời gian nhất định",
     "hint": "Mục tiêu cá nhân là kết quả cụ thể mà một người mong muốn đạt được trong một khoảng thời gian nhất định.",
     "explanation": "Mục tiêu cá nhân là kết quả cụ thể, rõ ràng mà một người mong muốn đạt được trong một khoảng thời gian nhất định, có thể là mục tiêu ngắn hạn hoặc dài hạn."
@@ -1329,12 +1329,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc xác định mục tiêu cá nhân rõ ràng giúp",
     "options": [
-      "định hướng rõ ràng cho các hành động, nỗ lực cần thực hiện để đạt được kết quả mong muốn",
-      "khiến một người mất phương hướng, không biết cần làm gì trong cuộc sống",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc lập kế hoạch cuộc sống",
-      "chỉ gây thêm áp lực, không có bất kì tác dụng tích cực nào"
+      "chỉ gây thêm áp lực, không có bất kì tác dụng tích cực nào",
+      "khiến một người mất phương hướng, không biết cần làm gì trong cuộc sống",
+      "định hướng rõ ràng cho các hành động, nỗ lực cần thực hiện để đạt được kết quả mong muốn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "định hướng rõ ràng cho các hành động, nỗ lực cần thực hiện để đạt được kết quả mong muốn",
     "hint": "Việc này giúp định hướng rõ ràng cho các hành động, nỗ lực cần thực hiện để đạt được kết quả mong muốn.",
     "explanation": "Việc xác định mục tiêu cá nhân rõ ràng giúp định hướng cụ thể cho các hành động, nỗ lực cần thực hiện, tạo động lực và giúp một người tập trung nguồn lực vào những việc quan trọng để đạt được kết quả mong muốn."
@@ -1351,9 +1351,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Một mục tiêu tốt cần đảm bảo tính chất",
     "options": [
       "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
+      "không thể đo lường, đánh giá được mức độ hoàn thành",
       "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào",
-      "không có bất kì thời hạn hay giới hạn thời gian nào",
-      "không thể đo lường, đánh giá được mức độ hoàn thành"
+      "không có bất kì thời hạn hay giới hạn thời gian nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
@@ -1371,12 +1371,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Sau khi xác định mục tiêu, bước tiếp theo cần thực hiện là",
     "options": [
-      "lập kế hoạch cụ thể với các bước hành động rõ ràng để từng bước đạt được mục tiêu",
-      "hoàn toàn không cần lập bất kì kế hoạch nào, chỉ cần chờ đợi kết quả tự đến",
       "từ bỏ mục tiêu ngay khi vừa mới xác định xong",
-      "chỉ nghĩ về mục tiêu mà không thực hiện bất kì hành động cụ thể nào"
+      "lập kế hoạch cụ thể với các bước hành động rõ ràng để từng bước đạt được mục tiêu",
+      "chỉ nghĩ về mục tiêu mà không thực hiện bất kì hành động cụ thể nào",
+      "hoàn toàn không cần lập bất kì kế hoạch nào, chỉ cần chờ đợi kết quả tự đến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "lập kế hoạch cụ thể với các bước hành động rõ ràng để từng bước đạt được mục tiêu",
     "hint": "Bước tiếp theo là lập kế hoạch cụ thể với các bước hành động rõ ràng để từng bước đạt được mục tiêu.",
     "explanation": "Sau khi xác định mục tiêu, bước tiếp theo cần thực hiện là lập kế hoạch cụ thể, chia nhỏ mục tiêu thành các bước hành động rõ ràng, khả thi để từng bước tiến gần hơn đến việc đạt được mục tiêu đã đề ra."
@@ -1455,12 +1455,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc thường xuyên viết nhật kí hoặc ghi chép về tiến độ thực hiện mục tiêu cá nhân giúp",
     "options": [
-      "theo dõi được quá trình thực hiện, kịp thời điều chỉnh khi cần thiết",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí mục tiêu",
+      "chỉ nên thực hiện sau khi mục tiêu đã hoàn toàn thất bại",
       "khiến việc thực hiện mục tiêu trở nên phức tạp, khó khăn hơn một cách không cần thiết",
-      "chỉ nên thực hiện sau khi mục tiêu đã hoàn toàn thất bại"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí mục tiêu",
+      "theo dõi được quá trình thực hiện, kịp thời điều chỉnh khi cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "theo dõi được quá trình thực hiện, kịp thời điều chỉnh khi cần thiết",
     "hint": "Việc này giúp theo dõi được quá trình thực hiện, kịp thời điều chỉnh khi cần thiết.",
     "explanation": "Việc thường xuyên viết nhật kí hoặc ghi chép về tiến độ thực hiện mục tiêu cá nhân giúp theo dõi được một cách rõ ràng quá trình thực hiện, từ đó kịp thời phát hiện những khó khăn, vướng mắc và điều chỉnh kế hoạch khi cần thiết."
@@ -1477,9 +1477,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc chia sẻ mục tiêu cá nhân với người thân, bạn bè đáng tin cậy đôi khi lại giúp tăng khả năng thực hiện thành công mục tiêu đó?",
     "options": [
       "Vì việc chia sẻ mục tiêu tạo ra một dạng cam kết mang tính xã hội, khi người khác biết về mục tiêu của mình, người thực hiện có xu hướng cảm thấy có trách nhiệm hơn để hoàn thành, đồng thời có thể nhận được sự động viên, hỗ trợ, nhắc nhở từ những người xung quanh trong quá trình thực hiện, giúp duy trì động lực tốt hơn so với khi chỉ giữ mục tiêu một mình",
-      "Vì việc chia sẻ mục tiêu cá nhân với người khác hoàn toàn không mang lại bất kì lợi ích nào cho việc thực hiện mục tiêu",
       "Vì việc giữ kín mục tiêu một mình luôn luôn hiệu quả hơn nhiều so với chia sẻ với người khác",
-      "Vì sự động viên, hỗ trợ từ người thân, bạn bè hoàn toàn không có bất kì ảnh hưởng nào đến động lực thực hiện mục tiêu"
+      "Vì sự động viên, hỗ trợ từ người thân, bạn bè hoàn toàn không có bất kì ảnh hưởng nào đến động lực thực hiện mục tiêu",
+      "Vì việc chia sẻ mục tiêu cá nhân với người khác hoàn toàn không mang lại bất kì lợi ích nào cho việc thực hiện mục tiêu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc chia sẻ mục tiêu tạo ra một dạng cam kết mang tính xã hội, khi người khác biết về mục tiêu của mình, người thực hiện có xu hướng cảm thấy có trách nhiệm hơn để hoàn thành, đồng thời có thể nhận được sự động viên, hỗ trợ, nhắc nhở từ những người xung quanh trong quá trình thực hiện, giúp duy trì động lực tốt hơn so với khi chỉ giữ mục tiêu một mình",
@@ -1497,12 +1497,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Mục tiêu ngắn hạn khác với mục tiêu dài hạn ở điểm",
     "options": [
-      "mục tiêu ngắn hạn có thời gian thực hiện ngắn hơn, thường là nền tảng để đạt được mục tiêu dài hạn",
       "hai loại mục tiêu này hoàn toàn giống hệt nhau về thời gian thực hiện",
+      "mục tiêu ngắn hạn có thời gian thực hiện ngắn hơn, thường là nền tảng để đạt được mục tiêu dài hạn",
       "mục tiêu ngắn hạn luôn luôn quan trọng hơn mục tiêu dài hạn",
       "mục tiêu dài hạn không cần bất kì mục tiêu ngắn hạn nào hỗ trợ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "mục tiêu ngắn hạn có thời gian thực hiện ngắn hơn, thường là nền tảng để đạt được mục tiêu dài hạn",
     "hint": "Mục tiêu ngắn hạn có thời gian thực hiện ngắn hơn, thường là nền tảng để đạt được mục tiêu dài hạn.",
     "explanation": "Mục tiêu ngắn hạn khác với mục tiêu dài hạn ở điểm mục tiêu ngắn hạn có thời gian thực hiện ngắn hơn (thường trong vài tuần đến vài tháng), thường đóng vai trò là nền tảng, bước đệm quan trọng để từng bước đạt được mục tiêu dài hạn có quy mô lớn hơn."
@@ -1539,12 +1539,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực gia đình có thể biểu hiện dưới các hình thức",
     "options": [
-      "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
       "chỉ duy nhất dưới hình thức bạo lực thể chất, không có hình thức nào khác",
+      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình",
       "hoàn toàn không có bất kì hình thức biểu hiện cụ thể nào",
-      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình"
+      "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
     "hint": "Bạo lực gia đình có thể biểu hiện dưới các hình thức bạo lực thể chất, tinh thần, kinh tế, tình dục.",
     "explanation": "Bạo lực gia đình có thể biểu hiện dưới nhiều hình thức khác nhau như bạo lực thể chất (đánh đập), bạo lực tinh thần (chửi mắng, xúc phạm), bạo lực kinh tế (kiểm soát tài chính bất hợp lí), và bạo lực tình dục."
@@ -1560,12 +1560,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực tinh thần trong gia đình có thể bao gồm hành vi",
     "options": [
+      "chỉ xảy ra khi có sự chứng kiến trực tiếp của người ngoài",
       "chửi mắng, xúc phạm, đe doạ, cô lập thành viên khác trong gia đình",
-      "chỉ những hành vi gây tổn thương về mặt thể chất, không liên quan đến tinh thần",
       "hoàn toàn không gây ra bất kì ảnh hưởng nào đến tâm lí của người bị bạo hành",
-      "chỉ xảy ra khi có sự chứng kiến trực tiếp của người ngoài"
+      "chỉ những hành vi gây tổn thương về mặt thể chất, không liên quan đến tinh thần"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "chửi mắng, xúc phạm, đe doạ, cô lập thành viên khác trong gia đình",
     "hint": "Bạo lực tinh thần bao gồm hành vi chửi mắng, xúc phạm, đe doạ, cô lập thành viên khác trong gia đình.",
     "explanation": "Bạo lực tinh thần trong gia đình có thể bao gồm các hành vi như chửi mắng, xúc phạm danh dự, nhân phẩm, đe doạ, cô lập thành viên khác trong gia đình, gây tổn thương nghiêm trọng về mặt tâm lí."
@@ -1582,9 +1582,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Khi nghi ngờ hoặc chứng kiến bạo lực gia đình xảy ra, người biết được thông tin nên",
     "options": [
       "báo cáo với người có trách nhiệm (như thầy cô, chính quyền địa phương, đường dây nóng bảo vệ trẻ em) để được hỗ trợ, can thiệp kịp thời",
-      "hoàn toàn im lặng, coi đó là chuyện riêng tư của gia đình khác, không liên quan đến mình",
       "chỉ bàn tán, lan truyền thông tin mà không có bất kì hành động hỗ trợ cụ thể nào",
-      "khuyến khích nạn nhân tiếp tục chịu đựng mà không cần tìm kiếm sự giúp đỡ"
+      "khuyến khích nạn nhân tiếp tục chịu đựng mà không cần tìm kiếm sự giúp đỡ",
+      "hoàn toàn im lặng, coi đó là chuyện riêng tư của gia đình khác, không liên quan đến mình"
     ],
     "correctIndex": 0,
     "correctAnswer": "báo cáo với người có trách nhiệm (như thầy cô, chính quyền địa phương, đường dây nóng bảo vệ trẻ em) để được hỗ trợ, can thiệp kịp thời",
@@ -1644,12 +1644,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc xây dựng một môi trường học đường mà học sinh cảm thấy an toàn, tin tưởng để chia sẻ về những vấn đề bạo lực gia đình đang gặp phải lại có ý nghĩa quan trọng đối với công tác phòng, chống bạo lực gia đình trong toàn xã hội.",
     "options": [
-      "Trường học thường là môi trường mà trẻ em dành phần lớn thời gian tiếp xúc với người lớn (giáo viên) ngoài phạm vi gia đình, nếu học sinh cảm thấy đủ an toàn, tin tưởng để chia sẻ về tình trạng bạo lực đang xảy ra trong gia đình mình, đây có thể là kênh phát hiện sớm quan trọng, giúp các cơ quan có trách nhiệm can thiệp, hỗ trợ nạn nhân kịp thời trước khi tình trạng bạo lực trở nên nghiêm trọng hơn, do đó việc xây dựng môi trường học đường an toàn, tin cậy góp phần quan trọng vào mạng lưới phòng, chống bạo lực gia đình rộng khắp của toàn xã hội",
-      "Việc xây dựng môi trường học đường an toàn, tin cậy hoàn toàn không có bất kì ý nghĩa nào đối với công tác phòng, chống bạo lực gia đình trong xã hội",
+      "Việc phát hiện sớm tình trạng bạo lực gia đình hoàn toàn không có bất kì vai trò nào trong việc hỗ trợ, bảo vệ nạn nhân kịp thời",
       "Trường học hoàn toàn không phải là môi trường mà trẻ em có thể tiếp xúc với người lớn ngoài phạm vi gia đình",
-      "Việc phát hiện sớm tình trạng bạo lực gia đình hoàn toàn không có bất kì vai trò nào trong việc hỗ trợ, bảo vệ nạn nhân kịp thời"
+      "Trường học thường là môi trường mà trẻ em dành phần lớn thời gian tiếp xúc với người lớn (giáo viên) ngoài phạm vi gia đình, nếu học sinh cảm thấy đủ an toàn, tin tưởng để chia sẻ về tình trạng bạo lực đang xảy ra trong gia đình mình, đây có thể là kênh phát hiện sớm quan trọng, giúp các cơ quan có trách nhiệm can thiệp, hỗ trợ nạn nhân kịp thời trước khi tình trạng bạo lực trở nên nghiêm trọng hơn, do đó việc xây dựng môi trường học đường an toàn, tin cậy góp phần quan trọng vào mạng lưới phòng, chống bạo lực gia đình rộng khắp của toàn xã hội",
+      "Việc xây dựng môi trường học đường an toàn, tin cậy hoàn toàn không có bất kì ý nghĩa nào đối với công tác phòng, chống bạo lực gia đình trong xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Trường học thường là môi trường mà trẻ em dành phần lớn thời gian tiếp xúc với người lớn (giáo viên) ngoài phạm vi gia đình, nếu học sinh cảm thấy đủ an toàn, tin tưởng để chia sẻ về tình trạng bạo lực đang xảy ra trong gia đình mình, đây có thể là kênh phát hiện sớm quan trọng, giúp các cơ quan có trách nhiệm can thiệp, hỗ trợ nạn nhân kịp thời trước khi tình trạng bạo lực trở nên nghiêm trọng hơn, do đó việc xây dựng môi trường học đường an toàn, tin cậy góp phần quan trọng vào mạng lưới phòng, chống bạo lực gia đình rộng khắp của toàn xã hội",
     "hint": "Trường học là môi trường trẻ dành nhiều thời gian tiếp xúc với người lớn ngoài gia đình, nếu học sinh đủ tin tưởng để chia sẻ, đây có thể là kênh phát hiện sớm quan trọng, giúp can thiệp, hỗ trợ nạn nhân kịp thời.",
     "explanation": "Việc xây dựng một môi trường học đường an toàn, tin cậy để học sinh chia sẻ về bạo lực gia đình có ý nghĩa quan trọng đối với công tác phòng, chống bạo lực gia đình trong toàn xã hội vì trường học, với vai trò là môi trường mà trẻ em dành một lượng thời gian đáng kể để tiếp xúc, tương tác thường xuyên với người lớn (đặc biệt là giáo viên) ngoài phạm vi hẹp của gia đình, có tiềm năng trở thành một kênh phát hiện sớm vô cùng quan trọng đối với tình trạng bạo lực gia đình mà trẻ có thể đang phải chịu đựng; nếu học sinh cảm nhận được rằng môi trường học đường thực sự an toàn, đáng tin cậy, nơi các em có thể tự tin chia sẻ về những khó khăn, vấn đề nhạy cảm đang xảy ra trong gia đình mình mà không sợ bị phán xét, kì thị hay gặp phải hậu quả tiêu cực, khả năng những trường hợp bạo lực gia đình được phát hiện sớm, kịp thời sẽ tăng lên đáng kể; việc phát hiện sớm này có ý nghĩa then chốt, tạo cơ hội để các cơ quan, tổ chức có trách nhiệm (như nhà trường, chính quyền địa phương, các tổ chức bảo vệ trẻ em) có thể can thiệp, hỗ trợ nạn nhân một cách kịp thời trước khi tình trạng bạo lực có nguy cơ leo thang, trở nên nghiêm trọng hơn, gây ra những hậu quả khó có thể khắc phục; chính vì vai trò tiềm năng quan trọng như một mắt xích phát hiện sớm này, việc xây dựng được một môi trường học đường thực sự an toàn, tin cậy góp phần đáng kể vào việc củng cố mạng lưới phòng, chống bạo lực gia đình rộng khắp, hiệu quả hơn của toàn xã hội."
@@ -1666,9 +1666,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Việc tổ chức các buổi tuyên truyền, giáo dục về phòng, chống bạo lực gia đình tại trường học có ý nghĩa",
     "options": [
       "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho học sinh",
+      "khiến học sinh trở nên hoang mang, lo sợ một cách không cần thiết",
       "chỉ nên thực hiện khi có trường hợp bạo lực gia đình xảy ra ngay tại lớp học",
-      "khiến học sinh trở nên hoang mang, lo sợ một cách không cần thiết"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho học sinh"
     ],
     "correctIndex": 0,
     "correctAnswer": "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
@@ -1707,12 +1707,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực kinh tế trong gia đình có thể biểu hiện qua hành vi",
     "options": [
+      "hoàn toàn không có bất kì ảnh hưởng nào đến đời sống của các thành viên trong gia đình",
       "kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết",
       "chia sẻ, quản lí tài chính gia đình một cách công bằng, hợp lí giữa các thành viên",
-      "hoàn toàn không có bất kì ảnh hưởng nào đến đời sống của các thành viên trong gia đình",
       "chỉ xảy ra ở những gia đình có điều kiện kinh tế đặc biệt khó khăn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết",
     "hint": "Bạo lực kinh tế có thể biểu hiện qua việc kiểm soát tài chính bất hợp lí, không cho thành viên khác tiếp cận nguồn lực kinh tế cần thiết.",
     "explanation": "Bạo lực kinh tế trong gia đình có thể biểu hiện qua hành vi kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác trong gia đình được tiếp cận nguồn lực kinh tế cần thiết để phục vụ nhu cầu sinh hoạt cơ bản của họ."
@@ -1730,8 +1730,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "tìm kiếm sự giúp đỡ từ người lớn đáng tin cậy như thầy cô, người thân hoặc cơ quan chức năng",
       "hoàn toàn im lặng, chịu đựng một mình mà không tìm kiếm bất kì sự giúp đỡ nào",
-      "tự mình đối đầu trực tiếp, sử dụng bạo lực để đáp trả người gây ra bạo lực",
-      "che giấu hoàn toàn, không để bất kì ai biết về tình trạng đang gặp phải"
+      "che giấu hoàn toàn, không để bất kì ai biết về tình trạng đang gặp phải",
+      "tự mình đối đầu trực tiếp, sử dụng bạo lực để đáp trả người gây ra bạo lực"
     ],
     "correctIndex": 0,
     "correctAnswer": "tìm kiếm sự giúp đỡ từ người lớn đáng tin cậy như thầy cô, người thân hoặc cơ quan chức năng",
@@ -1750,8 +1750,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Đường dây nóng bảo vệ trẻ em (Tổng đài 111) có chức năng",
     "options": [
       "tiếp nhận thông tin, tư vấn, hỗ trợ và can thiệp kịp thời đối với các trường hợp trẻ em bị bạo lực, xâm hại",
-      "chỉ dùng để giải trí, không có bất kì chức năng hỗ trợ nào",
       "chỉ hoạt động trong một khoảng thời gian rất ngắn trong ngày",
+      "chỉ dùng để giải trí, không có bất kì chức năng hỗ trợ nào",
       "hoàn toàn không liên quan đến việc bảo vệ trẻ em khỏi bạo lực gia đình"
     ],
     "correctIndex": 0,
@@ -1791,12 +1791,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Sau khi báo cáo tình trạng bạo lực gia đình với cơ quan chức năng, người bị bạo hành có quyền",
     "options": [
-      "được hỗ trợ, bảo vệ theo quy định của pháp luật về phòng, chống bạo lực gia đình",
+      "phải tự mình giải quyết mọi hậu quả mà không có bất kì sự hỗ trợ nào",
       "hoàn toàn không có bất kì quyền được bảo vệ nào theo pháp luật",
-      "chỉ được hỗ trợ nếu tự mình chi trả toàn bộ chi phí liên quan",
-      "phải tự mình giải quyết mọi hậu quả mà không có bất kì sự hỗ trợ nào"
+      "được hỗ trợ, bảo vệ theo quy định của pháp luật về phòng, chống bạo lực gia đình",
+      "chỉ được hỗ trợ nếu tự mình chi trả toàn bộ chi phí liên quan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "được hỗ trợ, bảo vệ theo quy định của pháp luật về phòng, chống bạo lực gia đình",
     "hint": "Người bị bạo hành có quyền được hỗ trợ, bảo vệ theo quy định của pháp luật về phòng, chống bạo lực gia đình.",
     "explanation": "Sau khi báo cáo tình trạng bạo lực gia đình với cơ quan chức năng, người bị bạo hành có quyền được hỗ trợ, bảo vệ theo quy định của pháp luật về phòng, chống bạo lực gia đình, bao gồm được tư vấn tâm lí, hỗ trợ pháp lí và các biện pháp bảo vệ an toàn cần thiết."
@@ -1812,12 +1812,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc trang bị cho học sinh những kĩ năng, kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ khi gặp bạo lực gia đình lại quan trọng hơn việc chỉ dạy các em nhận biết lí thuyết về khái niệm bạo lực gia đình?",
     "options": [
+      "Vì học sinh hoàn toàn không cần biết bất kì kênh liên hệ cụ thể nào để tìm kiếm sự giúp đỡ khi gặp bạo lực gia đình",
       "Vì việc chỉ hiểu biết lí thuyết về khái niệm, các dạng biểu hiện của bạo lực gia đình mà không biết cách thức, kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ sẽ khiến học sinh, khi thực sự gặp phải tình huống bạo lực gia đình, không biết phải làm gì, phải liên hệ với ai để được hỗ trợ hiệu quả, khiến kiến thức lí thuyết trở nên ít có giá trị thực tiễn trong tình huống khẩn cấp",
       "Vì việc trang bị kĩ năng, kênh liên hệ cụ thể hoàn toàn không mang lại bất kì lợi ích nào so với chỉ dạy lí thuyết",
-      "Vì kiến thức lí thuyết về khái niệm bạo lực gia đình luôn luôn đủ để giúp học sinh tự giải quyết mọi tình huống bạo lực gặp phải",
-      "Vì học sinh hoàn toàn không cần biết bất kì kênh liên hệ cụ thể nào để tìm kiếm sự giúp đỡ khi gặp bạo lực gia đình"
+      "Vì kiến thức lí thuyết về khái niệm bạo lực gia đình luôn luôn đủ để giúp học sinh tự giải quyết mọi tình huống bạo lực gặp phải"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì việc chỉ hiểu biết lí thuyết về khái niệm, các dạng biểu hiện của bạo lực gia đình mà không biết cách thức, kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ sẽ khiến học sinh, khi thực sự gặp phải tình huống bạo lực gia đình, không biết phải làm gì, phải liên hệ với ai để được hỗ trợ hiệu quả, khiến kiến thức lí thuyết trở nên ít có giá trị thực tiễn trong tình huống khẩn cấp",
     "hint": "Chỉ hiểu biết lí thuyết mà không biết cách thức, kênh liên hệ cụ thể sẽ khiến học sinh, khi gặp tình huống thực tế, không biết phải làm gì, phải liên hệ với ai để được hỗ trợ hiệu quả.",
     "explanation": "Việc trang bị kĩ năng, kênh liên hệ cụ thể quan trọng hơn chỉ dạy lí thuyết vì mục tiêu cuối cùng của giáo dục về phòng, chống bạo lực gia đình không chỉ dừng lại ở việc giúp học sinh nhận biết, hiểu được khái niệm bạo lực gia đình là gì, mà quan trọng hơn là trang bị cho các em khả năng ứng phó hiệu quả trong thực tế khi thực sự đối mặt với tình huống đó; nếu học sinh chỉ được trang bị kiến thức lí thuyết mà không biết cụ thể cần phải làm gì, cần liên hệ với ai (như số điện thoại đường dây nóng, cách tiếp cận thầy cô, người lớn đáng tin cậy) khi thực sự gặp phải tình huống bạo lực gia đình trong đời sống, kiến thức lí thuyết đó, dù đúng đắn, vẫn có nguy cơ trở nên ít có giá trị thực tiễn, không giúp ích được nhiều trong tình huống khẩn cấp, cần hành động nhanh chóng, cụ thể để bảo vệ bản thân; do đó, việc trang bị đầy đủ, cụ thể cả kiến thức nhận biết lẫn kĩ năng, kênh liên hệ thực tế để tìm kiếm sự giúp đỡ mới thực sự trang bị cho học sinh khả năng tự bảo vệ mình một cách hiệu quả trước nguy cơ bạo lực gia đình."
@@ -1833,12 +1833,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao một số nạn nhân bạo lực gia đình lại có tâm lí e ngại, không dám lên tiếng tìm kiếm sự giúp đỡ, dù đang phải chịu đựng những tổn thương nghiêm trọng?",
     "options": [
-      "Vì nạn nhân có thể lo sợ về những hậu quả tiêu cực có thể xảy ra sau khi lên tiếng (như bị trả thù, bị đe doạ nghiêm trọng hơn), đồng thời cũng có thể mang tâm lí xấu hổ, tự trách bản thân, hoặc lo ngại về việc gia đình bị mang tiếng xấu, những yếu tố tâm lí phức tạp này khiến việc lên tiếng tìm kiếm sự giúp đỡ trở nên khó khăn hơn nhiều so với tưởng tượng thông thường",
-      "Vì nạn nhân bạo lực gia đình luôn luôn hoàn toàn không có bất kì lo ngại hay khó khăn tâm lí nào khi lên tiếng tìm kiếm sự giúp đỡ",
       "Vì việc lên tiếng tìm kiếm sự giúp đỡ luôn luôn hoàn toàn an toàn, không tiềm ẩn bất kì rủi ro hay hậu quả tiêu cực nào",
+      "Vì nạn nhân bạo lực gia đình luôn luôn hoàn toàn không có bất kì lo ngại hay khó khăn tâm lí nào khi lên tiếng tìm kiếm sự giúp đỡ",
+      "Vì nạn nhân có thể lo sợ về những hậu quả tiêu cực có thể xảy ra sau khi lên tiếng (như bị trả thù, bị đe doạ nghiêm trọng hơn), đồng thời cũng có thể mang tâm lí xấu hổ, tự trách bản thân, hoặc lo ngại về việc gia đình bị mang tiếng xấu, những yếu tố tâm lí phức tạp này khiến việc lên tiếng tìm kiếm sự giúp đỡ trở nên khó khăn hơn nhiều so với tưởng tượng thông thường",
       "Vì nạn nhân bạo lực gia đình hoàn toàn không quan tâm đến việc bản thân hay gia đình có bị ảnh hưởng gì hay không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nạn nhân có thể lo sợ về những hậu quả tiêu cực có thể xảy ra sau khi lên tiếng (như bị trả thù, bị đe doạ nghiêm trọng hơn), đồng thời cũng có thể mang tâm lí xấu hổ, tự trách bản thân, hoặc lo ngại về việc gia đình bị mang tiếng xấu, những yếu tố tâm lí phức tạp này khiến việc lên tiếng tìm kiếm sự giúp đỡ trở nên khó khăn hơn nhiều so với tưởng tượng thông thường",
     "hint": "Nạn nhân có thể lo sợ hậu quả tiêu cực sau khi lên tiếng, đồng thời mang tâm lí xấu hổ, tự trách bản thân, hoặc lo ngại gia đình bị mang tiếng xấu, những yếu tố tâm lí phức tạp này khiến việc lên tiếng trở nên khó khăn hơn.",
     "explanation": "Nhiều nạn nhân bạo lực gia đình e ngại, không dám lên tiếng tìm kiếm sự giúp đỡ vì họ phải đối mặt với một tổ hợp phức tạp các yếu tố tâm lí, xã hội gây cản trở: thứ nhất, nạn nhân có thể lo sợ những hậu quả tiêu cực có thể xảy ra ngay sau khi lên tiếng, như việc bị người gây ra bạo lực trả thù, đe doạ nghiêm trọng hơn nếu phát hiện việc mình đã báo cáo, tố cáo; thứ hai, nạn nhân đôi khi mang tâm lí xấu hổ, mặc cảm, thậm chí tự trách bản thân mình một cách sai lệch, cho rằng bản thân có phần lỗi trong việc để xảy ra tình trạng bạo lực, dù trên thực tế trách nhiệm hoàn toàn thuộc về người gây ra hành vi bạo lực; thứ ba, nạn nhân cũng có thể lo ngại về việc nếu sự việc bị lan truyền, gia đình mình sẽ bị mang tiếng xấu, ảnh hưởng đến danh dự chung của cả gia đình trong mắt cộng đồng xung quanh; sự kết hợp phức tạp của những rào cản tâm lí, xã hội này khiến việc lên tiếng, tìm kiếm sự giúp đỡ trở nên khó khăn hơn nhiều so với những gì người ngoài cuộc có thể hình dung, đây cũng là lí do vì sao cần có sự thấu hiểu, kiên nhẫn và tạo môi trường thực sự an toàn, không phán xét để khuyến khích nạn nhân dám lên tiếng."
@@ -1854,12 +1854,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc xây dựng một hệ thống hỗ trợ đa tầng (gia đình, nhà trường, cộng đồng, cơ quan pháp luật) trong công tác phòng, chống bạo lực gia đình lại hiệu quả hơn nhiều so với việc chỉ dựa vào một kênh hỗ trợ duy nhất.",
     "options": [
-      "Mỗi tầng hỗ trợ trong hệ thống đa tầng có vai trò, ưu thế riêng biệt trong việc phát hiện, can thiệp ở những giai đoạn, mức độ khác nhau của vấn đề bạo lực gia đình (gia đình, người thân có thể phát hiện sớm nhất; nhà trường tạo kênh chia sẻ an toàn cho trẻ; cộng đồng tạo áp lực xã hội tích cực; cơ quan pháp luật có thẩm quyền can thiệp, xử lí chính thức); nếu chỉ dựa vào một kênh hỗ trợ duy nhất, những trường hợp mà kênh đó không tiếp cận được hoặc không phát huy hiệu quả sẽ hoàn toàn bị bỏ sót, trong khi hệ thống đa tầng tạo ra một mạng lưới an toàn có tính bổ trợ, dự phòng lẫn nhau, tăng đáng kể khả năng phát hiện, can thiệp kịp thời cho nhiều trường hợp khác nhau",
-      "Việc chỉ dựa vào một kênh hỗ trợ duy nhất luôn luôn hiệu quả hơn nhiều so với việc xây dựng một hệ thống hỗ trợ đa tầng",
       "Các tầng hỗ trợ khác nhau như gia đình, nhà trường, cộng đồng, cơ quan pháp luật hoàn toàn không có bất kì vai trò hay ưu thế riêng biệt nào trong việc phòng, chống bạo lực gia đình",
-      "Việc xây dựng một hệ thống hỗ trợ đa tầng hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào một kênh hỗ trợ duy nhất"
+      "Việc chỉ dựa vào một kênh hỗ trợ duy nhất luôn luôn hiệu quả hơn nhiều so với việc xây dựng một hệ thống hỗ trợ đa tầng",
+      "Việc xây dựng một hệ thống hỗ trợ đa tầng hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào một kênh hỗ trợ duy nhất",
+      "Mỗi tầng hỗ trợ trong hệ thống đa tầng có vai trò, ưu thế riêng biệt trong việc phát hiện, can thiệp ở những giai đoạn, mức độ khác nhau của vấn đề bạo lực gia đình (gia đình, người thân có thể phát hiện sớm nhất; nhà trường tạo kênh chia sẻ an toàn cho trẻ; cộng đồng tạo áp lực xã hội tích cực; cơ quan pháp luật có thẩm quyền can thiệp, xử lí chính thức); nếu chỉ dựa vào một kênh hỗ trợ duy nhất, những trường hợp mà kênh đó không tiếp cận được hoặc không phát huy hiệu quả sẽ hoàn toàn bị bỏ sót, trong khi hệ thống đa tầng tạo ra một mạng lưới an toàn có tính bổ trợ, dự phòng lẫn nhau, tăng đáng kể khả năng phát hiện, can thiệp kịp thời cho nhiều trường hợp khác nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mỗi tầng hỗ trợ trong hệ thống đa tầng có vai trò, ưu thế riêng biệt trong việc phát hiện, can thiệp ở những giai đoạn, mức độ khác nhau của vấn đề bạo lực gia đình (gia đình, người thân có thể phát hiện sớm nhất; nhà trường tạo kênh chia sẻ an toàn cho trẻ; cộng đồng tạo áp lực xã hội tích cực; cơ quan pháp luật có thẩm quyền can thiệp, xử lí chính thức); nếu chỉ dựa vào một kênh hỗ trợ duy nhất, những trường hợp mà kênh đó không tiếp cận được hoặc không phát huy hiệu quả sẽ hoàn toàn bị bỏ sót, trong khi hệ thống đa tầng tạo ra một mạng lưới an toàn có tính bổ trợ, dự phòng lẫn nhau, tăng đáng kể khả năng phát hiện, can thiệp kịp thời cho nhiều trường hợp khác nhau",
     "hint": "Mỗi tầng hỗ trợ có vai trò, ưu thế riêng trong việc phát hiện, can thiệp ở các giai đoạn khác nhau; hệ thống đa tầng tạo mạng lưới bổ trợ, dự phòng lẫn nhau, tăng khả năng phát hiện, can thiệp kịp thời cho nhiều trường hợp khác nhau.",
     "explanation": "Việc xây dựng một hệ thống hỗ trợ đa tầng hiệu quả hơn nhiều so với chỉ dựa vào một kênh hỗ trợ duy nhất vì mỗi tầng trong hệ thống đa tầng này sở hữu những vai trò, ưu thế đặc thù, bổ trợ lẫn nhau trong việc phát hiện, can thiệp đối với vấn đề bạo lực gia đình ở những giai đoạn, mức độ, bối cảnh khác nhau: gia đình, người thân gần gũi thường là những người có khả năng phát hiện sớm nhất những dấu hiệu bất thường trong đời sống hằng ngày của nạn nhân; nhà trường, thông qua môi trường giáo dục và mối quan hệ thầy trò, có thể tạo ra một kênh chia sẻ an toàn, tin cậy cho trẻ em vốn có thể e ngại chia sẻ trực tiếp với chính người thân trong gia đình; cộng đồng xung quanh, thông qua ý thức quan tâm, giám sát lẫn nhau, có thể tạo ra một áp lực xã hội tích cực, không dung túng cho hành vi bạo lực; và cơ quan pháp luật, với thẩm quyền chính thức, có khả năng can thiệp, xử lí một cách có tính ràng buộc pháp lí đối với những trường hợp nghiêm trọng; nếu công tác phòng, chống bạo lực gia đình chỉ dựa hoàn toàn vào một kênh hỗ trợ duy nhất (ví dụ chỉ trông chờ vào việc chính gia đình tự phát hiện, giải quyết), sẽ có rất nhiều trường hợp mà kênh hỗ trợ đó không thể tiếp cận được hoặc không phát huy hiệu quả (ví dụ chính người thân trong gia đình lại là người thực hiện hành vi bạo lực, khiến kênh gia đình mất tác dụng), dẫn đến việc nhiều trường hợp bạo lực gia đình có nguy cơ hoàn toàn bị bỏ sót, không được phát hiện, can thiệp kịp thời; trong khi đó, một hệ thống hỗ trợ đa tầng, với sự phối hợp, bổ trợ, dự phòng lẫn nhau giữa nhiều kênh khác nhau, tạo ra một mạng lưới an toàn rộng khắp, toàn diện hơn nhiều, giúp tăng đáng kể khả năng phát hiện sớm và can thiệp kịp thời cho nhiều trường hợp, hoàn cảnh khác nhau, kể cả những trường hợp mà một kênh hỗ trợ đơn lẻ không thể tiếp cận, xử lí hiệu quả."
@@ -1875,12 +1875,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc cung cấp cho học sinh số điện thoại của các đường dây nóng hỗ trợ khẩn cấp (như Tổng đài 111) có ý nghĩa",
     "options": [
-      "giúp học sinh có kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ khi cần thiết",
-      "hoàn toàn không mang lại bất kì lợi ích thực tiễn nào cho học sinh",
+      "khiến học sinh trở nên phụ thuộc quá mức, không tự lập được trong cuộc sống",
       "chỉ nên cung cấp cho người lớn, không cần thiết đối với học sinh",
-      "khiến học sinh trở nên phụ thuộc quá mức, không tự lập được trong cuộc sống"
+      "giúp học sinh có kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ khi cần thiết",
+      "hoàn toàn không mang lại bất kì lợi ích thực tiễn nào cho học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp học sinh có kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ khi cần thiết",
     "hint": "Việc này giúp học sinh có kênh liên hệ cụ thể để tìm kiếm sự giúp đỡ khi cần thiết.",
     "explanation": "Việc cung cấp cho học sinh số điện thoại của các đường dây nóng hỗ trợ khẩn cấp có ý nghĩa giúp các em có một kênh liên hệ cụ thể, rõ ràng để tìm kiếm sự giúp đỡ kịp thời khi bản thân hoặc người khác gặp phải tình huống khẩn cấp cần hỗ trợ."
@@ -1897,9 +1897,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc thực hành các tình huống giả định (đóng vai) về cách ứng phó khi gặp bạo lực gia đình lại giúp học sinh chuẩn bị tốt hơn cho tình huống thực tế so với chỉ nghe giảng lí thuyết?",
     "options": [
       "Vì việc thực hành đóng vai giúp học sinh trải nghiệm gần với thực tế hơn về cảm giác, phản ứng cần có trong tình huống cụ thể, từ đó rèn luyện được phản xạ, kĩ năng ứng phó một cách tự nhiên hơn, thay vì chỉ ghi nhớ lí thuyết một cách thụ động mà chưa từng thực sự trải qua cảm giác phải áp dụng kiến thức đó trong một tình huống mô phỏng gần giống thực tế",
+      "Vì học sinh hoàn toàn không cần chuẩn bị bất kì kĩ năng ứng phó nào trước khi gặp phải tình huống thực tế",
       "Vì việc thực hành đóng vai hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ nghe giảng lí thuyết",
-      "Vì việc chỉ nghe giảng lí thuyết luôn luôn hiệu quả hơn nhiều so với thực hành các tình huống giả định",
-      "Vì học sinh hoàn toàn không cần chuẩn bị bất kì kĩ năng ứng phó nào trước khi gặp phải tình huống thực tế"
+      "Vì việc chỉ nghe giảng lí thuyết luôn luôn hiệu quả hơn nhiều so với thực hành các tình huống giả định"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc thực hành đóng vai giúp học sinh trải nghiệm gần với thực tế hơn về cảm giác, phản ứng cần có trong tình huống cụ thể, từ đó rèn luyện được phản xạ, kĩ năng ứng phó một cách tự nhiên hơn, thay vì chỉ ghi nhớ lí thuyết một cách thụ động mà chưa từng thực sự trải qua cảm giác phải áp dụng kiến thức đó trong một tình huống mô phỏng gần giống thực tế",
@@ -1917,12 +1917,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tìm đến sự hỗ trợ của một tổ chức xã hội bảo vệ trẻ em khi gặp bạo lực gia đình là hành động",
     "options": [
+      "chỉ nên thực hiện khi tình trạng bạo lực đã kéo dài trong nhiều năm",
       "phù hợp, cần thiết để được hỗ trợ, bảo vệ kịp thời theo quy định của pháp luật",
       "hoàn toàn không cần thiết, nên tự mình giải quyết mọi vấn đề",
-      "chỉ nên thực hiện khi tình trạng bạo lực đã kéo dài trong nhiều năm",
       "sẽ khiến tình trạng bạo lực trở nên nghiêm trọng hơn, không nên thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "phù hợp, cần thiết để được hỗ trợ, bảo vệ kịp thời theo quy định của pháp luật",
     "hint": "Đây là hành động phù hợp, cần thiết để được hỗ trợ, bảo vệ kịp thời theo quy định của pháp luật.",
     "explanation": "Việc tìm đến sự hỗ trợ của một tổ chức xã hội bảo vệ trẻ em khi gặp bạo lực gia đình là hành động phù hợp, cần thiết để được hỗ trợ, tư vấn và bảo vệ kịp thời theo đúng quy định của pháp luật về phòng, chống bạo lực gia đình."
@@ -1938,12 +1938,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Truyền thống dân tộc là",
     "options": [
-      "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
       "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại",
-      "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào",
-      "những quy định pháp luật mới được ban hành gần đây"
+      "những quy định pháp luật mới được ban hành gần đây",
+      "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
+      "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
     "hint": "Truyền thống dân tộc là những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ.",
     "explanation": "Truyền thống dân tộc là những giá trị tốt đẹp về tư tưởng, đạo đức, lối sống được hình thành, lưu truyền qua nhiều thế hệ, trở thành bản sắc riêng của dân tộc."
@@ -1959,12 +1959,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động sáng tạo là",
     "options": [
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi",
+      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
       "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc"
+      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi",
+      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
     "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
     "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, cải tiến phương pháp, cách thức làm việc để đạt hiệu quả, năng suất cao hơn."
@@ -1980,12 +1980,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bảo vệ lẽ phải là",
     "options": [
-      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
       "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân",
+      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
       "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
       "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
     "hint": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, đấu tranh chống lại điều sai trái.",
     "explanation": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo điều đúng đắn, dũng cảm đấu tranh, phê phán những việc làm sai trái."
@@ -2001,12 +2001,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực gia đình là",
     "options": [
-      "hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình",
-      "chỉ là những xung đột, tranh cãi nhỏ hoàn toàn bình thường trong mọi gia đình",
       "hành vi hoàn toàn không gây ra bất kì tổn hại nào cho các thành viên trong gia đình",
+      "chỉ là những xung đột, tranh cãi nhỏ hoàn toàn bình thường trong mọi gia đình",
+      "hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình",
       "chỉ xảy ra giữa những người không có bất kì quan hệ gia đình nào với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình",
     "hint": "Bạo lực gia đình là hành vi cố ý gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình.",
     "explanation": "Bạo lực gia đình là hành vi cố ý gây tổn hại hoặc có khả năng gây tổn hại về thể chất, tinh thần, kinh tế đối với thành viên khác trong gia đình."
@@ -2043,12 +2043,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao một mục tiêu được xác định quá chung chung, mơ hồ lại kém hiệu quả hơn nhiều so với một mục tiêu cụ thể, có thể đo lường được?",
     "options": [
-      "Mục tiêu chung chung không cung cấp đủ thông tin cụ thể để biết cần làm gì, cần đạt kết quả thế nào để coi là hoàn thành, khiến lập kế hoạch khó khăn, khó đánh giá khách quan liệu mục tiêu đã đạt được hay chưa",
-      "Vì mục tiêu chung chung, mơ hồ luôn luôn hiệu quả hơn nhiều so với mục tiêu cụ thể, có thể đo lường được",
+      "Vì khả năng đo lường, đánh giá mức độ hoàn thành mục tiêu hoàn toàn không có bất kì ý nghĩa nào đối với hiệu quả thực hiện",
       "Vì việc xác định mục tiêu một cách cụ thể, rõ ràng hoàn toàn không mang lại bất kì lợi ích nào so với mục tiêu mơ hồ",
-      "Vì khả năng đo lường, đánh giá mức độ hoàn thành mục tiêu hoàn toàn không có bất kì ý nghĩa nào đối với hiệu quả thực hiện"
+      "Vì mục tiêu chung chung, mơ hồ luôn luôn hiệu quả hơn nhiều so với mục tiêu cụ thể, có thể đo lường được",
+      "Mục tiêu chung chung không cung cấp đủ thông tin cụ thể để biết cần làm gì, cần đạt kết quả thế nào để coi là hoàn thành, khiến lập kế hoạch khó khăn, khó đánh giá khách quan liệu mục tiêu đã đạt được hay chưa"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mục tiêu chung chung không cung cấp đủ thông tin cụ thể để biết cần làm gì, cần đạt kết quả thế nào để coi là hoàn thành, khiến lập kế hoạch khó khăn, khó đánh giá khách quan liệu mục tiêu đã đạt được hay chưa",
     "hint": "Mục tiêu chung chung không cung cấp đủ thông tin để biết cần làm gì, cần đạt kết quả thế nào, khiến lập kế hoạch khó khăn, khó đánh giá khách quan mức độ hoàn thành.",
     "explanation": "Mục tiêu cụ thể, có thể đo lường cung cấp đích đến rõ ràng để định hướng hành động và cho phép đánh giá khách quan liệu mục tiêu đã đạt được hay chưa, khác với mục tiêu mơ hồ, thiếu tiêu chí cụ thể."
@@ -2085,12 +2085,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc xây dựng một hệ thống hỗ trợ đa tầng trong công tác phòng, chống bạo lực gia đình lại hiệu quả hơn nhiều so với việc chỉ dựa vào một kênh hỗ trợ duy nhất.",
     "options": [
+      "Các tầng hỗ trợ khác nhau hoàn toàn không có bất kì vai trò hay ưu thế riêng biệt nào trong việc phòng, chống bạo lực gia đình",
       "Mỗi tầng hỗ trợ có vai trò, ưu thế riêng trong việc phát hiện, can thiệp ở các giai đoạn khác nhau; hệ thống đa tầng tạo mạng lưới bổ trợ, dự phòng lẫn nhau, tăng khả năng phát hiện, can thiệp kịp thời cho nhiều trường hợp khác nhau",
       "Việc chỉ dựa vào một kênh hỗ trợ duy nhất luôn luôn hiệu quả hơn nhiều so với việc xây dựng một hệ thống hỗ trợ đa tầng",
-      "Các tầng hỗ trợ khác nhau hoàn toàn không có bất kì vai trò hay ưu thế riêng biệt nào trong việc phòng, chống bạo lực gia đình",
       "Việc xây dựng một hệ thống hỗ trợ đa tầng hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào một kênh hỗ trợ duy nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mỗi tầng hỗ trợ có vai trò, ưu thế riêng trong việc phát hiện, can thiệp ở các giai đoạn khác nhau; hệ thống đa tầng tạo mạng lưới bổ trợ, dự phòng lẫn nhau, tăng khả năng phát hiện, can thiệp kịp thời cho nhiều trường hợp khác nhau",
     "hint": "Mỗi tầng hỗ trợ (gia đình, nhà trường, cộng đồng, pháp luật) có vai trò riêng, hệ thống đa tầng tạo mạng lưới bổ trợ, tăng khả năng phát hiện, can thiệp kịp thời.",
     "explanation": "Nếu chỉ dựa vào một kênh duy nhất, những trường hợp kênh đó không tiếp cận được sẽ bị bỏ sót, trong khi hệ thống đa tầng bổ trợ lẫn nhau giúp phát hiện, can thiệp kịp thời hơn cho nhiều hoàn cảnh khác nhau."
@@ -2106,12 +2106,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động cần cù là",
     "options": [
+      "hoàn toàn không quan tâm đến kết quả công việc",
       "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
-      "sự lười biếng, trốn tránh công việc được giao",
       "chỉ làm việc khi có người khác giám sát, nhắc nhở",
-      "hoàn toàn không quan tâm đến kết quả công việc"
+      "sự lười biếng, trốn tránh công việc được giao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ",
     "hint": "Lao động cần cù là sự chăm chỉ, chịu khó, không ngại khó khăn trong công việc.",
     "explanation": "Lao động cần cù là sự chăm chỉ, chịu khó, kiên trì, không ngại khó khăn trong công việc để hoàn thành tốt nhiệm vụ được giao."
@@ -2127,12 +2127,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tổ chức các hoạt động trải nghiệm thực tế lại giúp học sinh hiểu sâu sắc hơn về sự đa dạng dân tộc so với chỉ học qua sách giáo khoa?",
     "options": [
-      "Trải nghiệm thực tế cho phép trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với chỉ đọc mô tả bằng chữ viết trong sách giáo khoa",
-      "Vì việc học qua sách giáo khoa luôn luôn hiệu quả hơn nhiều so với trải nghiệm thực tế",
       "Vì trải nghiệm thực tế hoàn toàn không mang lại bất kì giá trị giáo dục bổ sung nào so với sách giáo khoa",
+      "Vì việc học qua sách giáo khoa luôn luôn hiệu quả hơn nhiều so với trải nghiệm thực tế",
+      "Trải nghiệm thực tế cho phép trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với chỉ đọc mô tả bằng chữ viết trong sách giáo khoa",
       "Vì học sinh hoàn toàn không có khả năng ghi nhớ, tiếp thu kiến thức thông qua trải nghiệm thực tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Trải nghiệm thực tế cho phép trực tiếp quan sát, tương tác với hiện vật, con người, hoạt động văn hoá cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với chỉ đọc mô tả bằng chữ viết trong sách giáo khoa",
     "hint": "Trải nghiệm thực tế cho phép trực tiếp quan sát, tương tác với hiện vật, con người cụ thể, tạo ấn tượng sâu sắc, đa chiều hơn nhiều so với chỉ đọc mô tả trong sách giáo khoa.",
     "explanation": "Việc trực tiếp quan sát, tương tác với văn hoá cụ thể tạo ấn tượng sống động, dễ ghi nhớ và có sức thuyết phục sâu sắc hơn nhiều so với chỉ tiếp cận qua mô tả bằng chữ viết trong sách vở."
@@ -2148,12 +2148,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lập kế hoạch chi tiêu là",
     "options": [
+      "chỉ dành cho người trưởng thành, không liên quan đến học sinh",
       "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
       "việc chi tiêu ngẫu nhiên, không có bất kì sự tính toán trước nào",
-      "chỉ dành cho người trưởng thành, không liên quan đến học sinh",
       "việc tiêu hết toàn bộ số tiền có được ngay lập tức"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
     "hint": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả.",
     "explanation": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu nhập, chi tiêu dự kiến trong một khoảng thời gian nhất định để sử dụng tiền một cách hợp lí, hiệu quả, tránh lãng phí hay thiếu hụt."
@@ -2169,12 +2169,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lập kế hoạch chi tiêu mang lại lợi ích",
     "options": [
-      "giúp kiểm soát được dòng tiền, tránh chi tiêu quá mức, tiết kiệm cho mục tiêu tương lai",
-      "khiến người dùng cảm thấy bị gò bó, mất tự do trong việc sử dụng tiền",
       "hoàn toàn không mang lại bất kì lợi ích thực tiễn nào",
+      "khiến người dùng cảm thấy bị gò bó, mất tự do trong việc sử dụng tiền",
+      "giúp kiểm soát được dòng tiền, tránh chi tiêu quá mức, tiết kiệm cho mục tiêu tương lai",
       "chỉ có ý nghĩa khi có một số tiền rất lớn cần quản lí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "giúp kiểm soát được dòng tiền, tránh chi tiêu quá mức, tiết kiệm cho mục tiêu tương lai",
     "hint": "Việc này giúp kiểm soát được dòng tiền, tránh chi tiêu quá mức, tiết kiệm cho mục tiêu tương lai.",
     "explanation": "Lập kế hoạch chi tiêu mang lại lợi ích giúp kiểm soát được dòng tiền vào - ra một cách rõ ràng, tránh tình trạng chi tiêu quá mức không kiểm soát, đồng thời tạo điều kiện để tiết kiệm cho những mục tiêu quan trọng trong tương lai."
@@ -2190,12 +2190,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Một bước quan trọng trong lập kế hoạch chi tiêu là",
     "options": [
-      "phân loại các khoản chi tiêu thành thiết yếu và không thiết yếu để ưu tiên hợp lí",
       "chi tiêu hết toàn bộ số tiền cho những nhu cầu không thiết yếu trước",
+      "chỉ quan tâm đến những khoản chi tiêu có giá trị lớn nhất",
       "hoàn toàn không cần phân loại bất kì khoản chi tiêu nào",
-      "chỉ quan tâm đến những khoản chi tiêu có giá trị lớn nhất"
+      "phân loại các khoản chi tiêu thành thiết yếu và không thiết yếu để ưu tiên hợp lí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phân loại các khoản chi tiêu thành thiết yếu và không thiết yếu để ưu tiên hợp lí",
     "hint": "Một bước quan trọng là phân loại các khoản chi tiêu thành thiết yếu và không thiết yếu để ưu tiên hợp lí.",
     "explanation": "Một bước quan trọng trong lập kế hoạch chi tiêu là phân loại các khoản chi tiêu thành thiết yếu (như ăn uống, học tập) và không thiết yếu (như giải trí) để có thể ưu tiên phân bổ nguồn lực một cách hợp lí."
@@ -2211,12 +2211,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc dành ra một khoản tiết kiệm nhỏ hằng tháng từ tiền tiêu vặt thể hiện",
     "options": [
+      "việc lãng phí tiền bạc một cách không cần thiết",
       "ý thức quản lí tài chính cá nhân hợp lí, có kế hoạch cho tương lai",
       "sự keo kiệt, không biết tận hưởng cuộc sống hiện tại",
-      "hoàn toàn không cần thiết đối với học sinh còn nhỏ tuổi",
-      "việc lãng phí tiền bạc một cách không cần thiết"
+      "hoàn toàn không cần thiết đối với học sinh còn nhỏ tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "ý thức quản lí tài chính cá nhân hợp lí, có kế hoạch cho tương lai",
     "hint": "Việc này thể hiện ý thức quản lí tài chính cá nhân hợp lí, có kế hoạch cho tương lai.",
     "explanation": "Việc dành ra một khoản tiết kiệm nhỏ hằng tháng từ tiền tiêu vặt thể hiện ý thức quản lí tài chính cá nhân hợp lí ngay từ khi còn nhỏ tuổi, có kế hoạch chuẩn bị cho những nhu cầu, mục tiêu trong tương lai."
@@ -2233,9 +2233,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc phân biệt giữa nhu cầu thiết yếu và mong muốn không thiết yếu lại là bước quan trọng đầu tiên khi lập kế hoạch chi tiêu?",
     "options": [
       "Vì việc phân biệt rõ ràng giúp xác định được thứ tự ưu tiên hợp lí trong chi tiêu, đảm bảo những nhu cầu thiết yếu, cần thiết cho cuộc sống được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho những mong muốn không thiết yếu nếu còn dư nguồn lực, tránh tình trạng chi tiêu quá mức cho những thứ không cần thiết trong khi lại thiếu hụt cho những nhu cầu cơ bản",
-      "Vì việc phân biệt nhu cầu thiết yếu và mong muốn không thiết yếu hoàn toàn không có bất kì ý nghĩa nào trong việc lập kế hoạch chi tiêu",
+      "Vì mọi khoản chi tiêu đều có mức độ quan trọng hoàn toàn giống hệt nhau, không cần phân biệt thứ tự ưu tiên",
       "Vì nên ưu tiên chi tiêu cho những mong muốn không thiết yếu trước, sau đó mới quan tâm đến nhu cầu thiết yếu",
-      "Vì mọi khoản chi tiêu đều có mức độ quan trọng hoàn toàn giống hệt nhau, không cần phân biệt thứ tự ưu tiên"
+      "Vì việc phân biệt nhu cầu thiết yếu và mong muốn không thiết yếu hoàn toàn không có bất kì ý nghĩa nào trong việc lập kế hoạch chi tiêu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc phân biệt rõ ràng giúp xác định được thứ tự ưu tiên hợp lí trong chi tiêu, đảm bảo những nhu cầu thiết yếu, cần thiết cho cuộc sống được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho những mong muốn không thiết yếu nếu còn dư nguồn lực, tránh tình trạng chi tiêu quá mức cho những thứ không cần thiết trong khi lại thiếu hụt cho những nhu cầu cơ bản",
@@ -2254,9 +2254,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc áp dụng nguyên tắc \"trả cho bản thân trước\" (dành ra một khoản tiết kiệm ngay khi nhận được tiền, trước khi chi tiêu cho các khoản khác) lại giúp việc tiết kiệm trở nên hiệu quả hơn so với chỉ tiết kiệm phần còn lại sau khi đã chi tiêu?",
     "options": [
       "Vì nếu chỉ tiết kiệm phần còn lại sau khi đã chi tiêu cho các khoản khác, thường sẽ không còn lại nhiều (hoặc không còn gì) để tiết kiệm do xu hướng chi tiêu có thể mở rộng để lấp đầy nguồn lực sẵn có; trong khi nếu chủ động dành riêng một khoản tiết kiệm ngay từ đầu, khoản tiết kiệm đó được đảm bảo, và phần chi tiêu còn lại sẽ tự động được điều chỉnh, giới hạn trong phạm vi nguồn lực còn lại đó",
-      "Vì việc dành ra khoản tiết kiệm ngay từ đầu hoàn toàn không có bất kì lợi ích nào so với tiết kiệm phần còn lại sau khi chi tiêu",
+      "Vì số tiền tiết kiệm được cuối cùng luôn luôn giống hệt nhau bất kể áp dụng cách tiếp cận nào",
       "Vì việc chi tiêu trước, tiết kiệm sau luôn luôn hiệu quả hơn nhiều so với việc tiết kiệm ngay từ đầu",
-      "Vì số tiền tiết kiệm được cuối cùng luôn luôn giống hệt nhau bất kể áp dụng cách tiếp cận nào"
+      "Vì việc dành ra khoản tiết kiệm ngay từ đầu hoàn toàn không có bất kì lợi ích nào so với tiết kiệm phần còn lại sau khi chi tiêu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì nếu chỉ tiết kiệm phần còn lại sau khi đã chi tiêu cho các khoản khác, thường sẽ không còn lại nhiều (hoặc không còn gì) để tiết kiệm do xu hướng chi tiêu có thể mở rộng để lấp đầy nguồn lực sẵn có; trong khi nếu chủ động dành riêng một khoản tiết kiệm ngay từ đầu, khoản tiết kiệm đó được đảm bảo, và phần chi tiêu còn lại sẽ tự động được điều chỉnh, giới hạn trong phạm vi nguồn lực còn lại đó",
@@ -2274,12 +2274,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc hình thành thói quen lập kế hoạch chi tiêu từ khi còn là học sinh, dù số tiền quản lí còn nhỏ, lại có ý nghĩa chuẩn bị quan trọng cho việc quản lí tài chính cá nhân phức tạp hơn khi trưởng thành.",
     "options": [
-      "Những nguyên tắc cơ bản của việc quản lí tài chính hợp lí (phân biệt nhu cầu thiết yếu và không thiết yếu, lập kế hoạch thu chi, ưu tiên tiết kiệm) là những nguyên tắc có tính phổ quát, áp dụng được ở mọi quy mô tài chính, việc thực hành, rèn luyện những nguyên tắc này từ sớm với số tiền nhỏ giúp hình thành tư duy, thói quen quản lí tài chính có kỉ luật, khi trưởng thành và phải quản lí những khoản tài chính lớn hơn, phức tạp hơn (lương, các khoản đầu tư, nợ), người đó đã có sẵn nền tảng tư duy, kỉ luật tài chính cần thiết thay vì phải học lại từ đầu trong bối cảnh áp lực, rủi ro tài chính cao hơn nhiều",
-      "Việc lập kế hoạch chi tiêu chỉ có ý nghĩa khi quản lí những khoản tiền rất lớn, hoàn toàn không cần thiết đối với số tiền nhỏ của học sinh",
       "Các nguyên tắc quản lí tài chính cơ bản hoàn toàn khác biệt, không có bất kì điểm chung nào giữa quy mô tài chính nhỏ và lớn",
-      "Thói quen quản lí tài chính hoàn toàn không thể được hình thành từ khi còn nhỏ, chỉ có thể học được khi đã trưởng thành"
+      "Thói quen quản lí tài chính hoàn toàn không thể được hình thành từ khi còn nhỏ, chỉ có thể học được khi đã trưởng thành",
+      "Những nguyên tắc cơ bản của việc quản lí tài chính hợp lí (phân biệt nhu cầu thiết yếu và không thiết yếu, lập kế hoạch thu chi, ưu tiên tiết kiệm) là những nguyên tắc có tính phổ quát, áp dụng được ở mọi quy mô tài chính, việc thực hành, rèn luyện những nguyên tắc này từ sớm với số tiền nhỏ giúp hình thành tư duy, thói quen quản lí tài chính có kỉ luật, khi trưởng thành và phải quản lí những khoản tài chính lớn hơn, phức tạp hơn (lương, các khoản đầu tư, nợ), người đó đã có sẵn nền tảng tư duy, kỉ luật tài chính cần thiết thay vì phải học lại từ đầu trong bối cảnh áp lực, rủi ro tài chính cao hơn nhiều",
+      "Việc lập kế hoạch chi tiêu chỉ có ý nghĩa khi quản lí những khoản tiền rất lớn, hoàn toàn không cần thiết đối với số tiền nhỏ của học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Những nguyên tắc cơ bản của việc quản lí tài chính hợp lí (phân biệt nhu cầu thiết yếu và không thiết yếu, lập kế hoạch thu chi, ưu tiên tiết kiệm) là những nguyên tắc có tính phổ quát, áp dụng được ở mọi quy mô tài chính, việc thực hành, rèn luyện những nguyên tắc này từ sớm với số tiền nhỏ giúp hình thành tư duy, thói quen quản lí tài chính có kỉ luật, khi trưởng thành và phải quản lí những khoản tài chính lớn hơn, phức tạp hơn (lương, các khoản đầu tư, nợ), người đó đã có sẵn nền tảng tư duy, kỉ luật tài chính cần thiết thay vì phải học lại từ đầu trong bối cảnh áp lực, rủi ro tài chính cao hơn nhiều",
     "hint": "Những nguyên tắc quản lí tài chính hợp lí có tính phổ quát, áp dụng được ở mọi quy mô; thực hành từ sớm với số tiền nhỏ giúp hình thành tư duy, thói quen có kỉ luật, tạo nền tảng khi trưởng thành phải quản lí tài chính phức tạp hơn.",
     "explanation": "Việc hình thành thói quen lập kế hoạch chi tiêu từ khi còn là học sinh có ý nghĩa chuẩn bị quan trọng vì những nguyên tắc cơ bản, cốt lõi của việc quản lí tài chính một cách hợp lí, có kỉ luật (như biết phân biệt, ưu tiên giữa nhu cầu thiết yếu và mong muốn không thiết yếu, biết lập kế hoạch cân đối giữa thu và chi, biết ưu tiên dành một phần nguồn lực cho tiết kiệm) về bản chất là những nguyên tắc mang tính phổ quát, có thể áp dụng ở bất kì quy mô tài chính nào, dù là số tiền tiêu vặt nhỏ của học sinh hay khoản lương, thu nhập lớn hơn nhiều của một người trưởng thành đã đi làm; việc thực hành, rèn luyện áp dụng những nguyên tắc quản lí tài chính này từ sớm, ngay cả khi số tiền thực tế đang quản lí còn khá nhỏ, ít rủi ro, giúp hình thành nên một tư duy quản lí tài chính có kỉ luật, một thói quen cân nhắc, lập kế hoạch trước khi chi tiêu đã trở nên quen thuộc, tự nhiên; khi những học sinh này trưởng thành, bắt đầu phải tự mình quản lí những khoản tài chính có quy mô lớn hơn, phức tạp hơn nhiều (như tiền lương hằng tháng, các khoản chi tiêu cho gia đình, thậm chí là các khoản đầu tư, khoản nợ), họ đã sẵn có một nền tảng tư duy, thói quen kỉ luật tài chính vững chắc được rèn luyện từ trước, giúp việc quản lí tài chính cá nhân phức tạp hơn trở nên thuận lợi hơn nhiều, thay vì phải bắt đầu học hỏi, hình thành những thói quen quản lí tài chính cơ bản này ngay tại thời điểm áp lực, mức độ rủi ro tài chính đã tăng lên đáng kể so với khi còn là học sinh."
@@ -2295,12 +2295,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Thu nhập của học sinh (như tiền tiêu vặt, tiền lì xì) nên được",
     "options": [
-      "quản lí hợp lí, một phần dùng chi tiêu cần thiết, một phần dành tiết kiệm",
       "tiêu hết ngay lập tức mà không có bất kì sự cân nhắc nào",
-      "hoàn toàn không cần được quản lí dưới bất kì hình thức nào",
-      "chỉ nên dùng cho các hoạt động giải trí, không dành tiết kiệm"
+      "quản lí hợp lí, một phần dùng chi tiêu cần thiết, một phần dành tiết kiệm",
+      "chỉ nên dùng cho các hoạt động giải trí, không dành tiết kiệm",
+      "hoàn toàn không cần được quản lí dưới bất kì hình thức nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "quản lí hợp lí, một phần dùng chi tiêu cần thiết, một phần dành tiết kiệm",
     "hint": "Thu nhập nên được quản lí hợp lí, một phần dùng chi tiêu cần thiết, một phần dành tiết kiệm.",
     "explanation": "Thu nhập của học sinh như tiền tiêu vặt, tiền lì xì nên được quản lí hợp lí, một phần dùng cho chi tiêu cần thiết, một phần dành tiết kiệm cho những mục tiêu tương lai."
@@ -2316,12 +2316,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc học sinh tự quản lí một khoản tiền tiêu vặt nhỏ ngay từ bây giờ lại có giá trị thực hành hơn nhiều so với chỉ được cha mẹ giải thích lí thuyết về cách quản lí tiền bạc?",
     "options": [
-      "Vì việc tự quản lí một khoản tiền thực tế, dù nhỏ, buộc học sinh phải tự mình đưa ra quyết định, chịu trách nhiệm về hậu quả của các lựa chọn chi tiêu của bản thân, từ đó rút ra bài học thực tiễn từ chính trải nghiệm cá nhân, sâu sắc hơn nhiều so với việc chỉ được nghe giảng giải lí thuyết mà chưa từng thực sự trải nghiệm quá trình ra quyết định tài chính của chính mình",
       "Vì việc tự quản lí tiền bạc thực tế hoàn toàn không mang lại bất kì giá trị học tập nào so với chỉ nghe giảng lí thuyết",
-      "Vì việc nghe cha mẹ giải thích lí thuyết luôn luôn hiệu quả hơn nhiều so với tự mình trải nghiệm thực tế",
-      "Vì học sinh hoàn toàn không có khả năng tự mình đưa ra bất kì quyết định tài chính nào"
+      "Vì học sinh hoàn toàn không có khả năng tự mình đưa ra bất kì quyết định tài chính nào",
+      "Vì việc tự quản lí một khoản tiền thực tế, dù nhỏ, buộc học sinh phải tự mình đưa ra quyết định, chịu trách nhiệm về hậu quả của các lựa chọn chi tiêu của bản thân, từ đó rút ra bài học thực tiễn từ chính trải nghiệm cá nhân, sâu sắc hơn nhiều so với việc chỉ được nghe giảng giải lí thuyết mà chưa từng thực sự trải nghiệm quá trình ra quyết định tài chính của chính mình",
+      "Vì việc nghe cha mẹ giải thích lí thuyết luôn luôn hiệu quả hơn nhiều so với tự mình trải nghiệm thực tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc tự quản lí một khoản tiền thực tế, dù nhỏ, buộc học sinh phải tự mình đưa ra quyết định, chịu trách nhiệm về hậu quả của các lựa chọn chi tiêu của bản thân, từ đó rút ra bài học thực tiễn từ chính trải nghiệm cá nhân, sâu sắc hơn nhiều so với việc chỉ được nghe giảng giải lí thuyết mà chưa từng thực sự trải nghiệm quá trình ra quyết định tài chính của chính mình",
     "hint": "Việc tự quản lí khoản tiền thực tế buộc học sinh tự đưa ra quyết định, chịu trách nhiệm về hậu quả lựa chọn chi tiêu, rút ra bài học thực tiễn sâu sắc hơn từ chính trải nghiệm cá nhân so với chỉ nghe giảng lí thuyết.",
     "explanation": "Việc tự quản lí một khoản tiền tiêu vặt nhỏ có giá trị thực hành cao hơn vì trải nghiệm thực tế, dù ở quy mô nhỏ, buộc học sinh phải tự mình cân nhắc, đưa ra quyết định cụ thể về việc chi tiêu như thế nào và trực tiếp chứng kiến, chịu trách nhiệm về hậu quả thực tế từ chính những lựa chọn đó (ví dụ nếu chi tiêu quá đà cho một khoản không cần thiết, sẽ không còn đủ tiền cho nhu cầu quan trọng hơn sau đó); những bài học rút ra từ chính trải nghiệm thực tế, có hậu quả cụ thể như vậy thường in sâu, ghi nhớ lâu dài hơn nhiều so với việc chỉ tiếp nhận kiến thức lí thuyết một cách thụ động qua lời giảng giải của cha mẹ, dù nội dung giảng giải đó có đúng đắn đến đâu."
@@ -2358,12 +2358,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc so sánh giá cả giữa nhiều nơi bán trước khi mua một món đồ có giá trị lớn giúp",
     "options": [
-      "lựa chọn được mức giá hợp lí nhất, tránh mua phải giá quá cao không cần thiết",
-      "khiến việc mua sắm trở nên tốn thời gian mà không mang lại bất kì lợi ích nào",
       "hoàn toàn không có bất kì ý nghĩa nào đối với việc quản lí chi tiêu",
-      "chỉ cần thiết khi mua những món đồ có giá trị rất nhỏ"
+      "khiến việc mua sắm trở nên tốn thời gian mà không mang lại bất kì lợi ích nào",
+      "chỉ cần thiết khi mua những món đồ có giá trị rất nhỏ",
+      "lựa chọn được mức giá hợp lí nhất, tránh mua phải giá quá cao không cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "lựa chọn được mức giá hợp lí nhất, tránh mua phải giá quá cao không cần thiết",
     "hint": "Việc này giúp lựa chọn được mức giá hợp lí nhất, tránh mua phải giá quá cao không cần thiết.",
     "explanation": "Việc so sánh giá cả giữa nhiều nơi bán trước khi mua một món đồ có giá trị lớn giúp lựa chọn được mức giá hợp lí, tiết kiệm nhất, tránh mua phải giá quá cao không cần thiết, đây là một kĩ năng quản lí chi tiêu hiệu quả."
@@ -2380,9 +2380,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Việc ghi chép lại các khoản chi tiêu hằng ngày giúp",
     "options": [
       "theo dõi được chính xác dòng tiền đã sử dụng, phát hiện những khoản chi không cần thiết",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí tài chính",
       "khiến việc quản lí chi tiêu trở nên phức tạp một cách không cần thiết",
-      "chỉ cần thiết đối với những người có thu nhập rất cao"
+      "chỉ cần thiết đối với những người có thu nhập rất cao",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí tài chính"
     ],
     "correctIndex": 0,
     "correctAnswer": "theo dõi được chính xác dòng tiền đã sử dụng, phát hiện những khoản chi không cần thiết",
@@ -2400,12 +2400,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Mua sắm theo cảm xúc, không có kế hoạch trước có thể dẫn đến",
     "options": [
-      "chi tiêu vượt quá khả năng tài chính, mua phải những món đồ không thực sự cần thiết",
-      "luôn luôn giúp tiết kiệm được nhiều tiền hơn so với mua sắm có kế hoạch",
+      "giúp quản lí chi tiêu hiệu quả hơn nhiều so với việc lập kế hoạch trước",
       "hoàn toàn không gây ra bất kì hậu quả nào đối với tình hình tài chính cá nhân",
-      "giúp quản lí chi tiêu hiệu quả hơn nhiều so với việc lập kế hoạch trước"
+      "luôn luôn giúp tiết kiệm được nhiều tiền hơn so với mua sắm có kế hoạch",
+      "chi tiêu vượt quá khả năng tài chính, mua phải những món đồ không thực sự cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "chi tiêu vượt quá khả năng tài chính, mua phải những món đồ không thực sự cần thiết",
     "hint": "Việc này có thể dẫn đến chi tiêu vượt quá khả năng tài chính, mua phải những món đồ không thực sự cần thiết.",
     "explanation": "Mua sắm theo cảm xúc, không có kế hoạch trước có thể dẫn đến tình trạng chi tiêu vượt quá khả năng tài chính, mua phải những món đồ không thực sự cần thiết, gây lãng phí nguồn lực tài chính."
@@ -2422,8 +2422,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Việc đặt ra một hạn mức chi tiêu cụ thể cho từng khoản mục (như ăn uống, giải trí) trong tháng giúp",
     "options": [
       "kiểm soát chi tiêu tốt hơn, tránh vượt quá khả năng tài chính cho phép",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí tài chính",
       "khiến người chi tiêu cảm thấy bị gò bó, mất tự do hoàn toàn",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí tài chính",
       "chỉ cần thiết khi thu nhập cá nhân đạt đến một mức rất cao"
     ],
     "correctIndex": 0,
@@ -2443,8 +2443,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc quản lí chi tiêu hiệu quả cần được xem xét trên tổng thể cả tháng hoặc cả năm, thay vì chỉ tập trung vào từng khoản chi tiêu đơn lẻ, riêng biệt?",
     "options": [
       "Vì việc chỉ nhìn nhận từng khoản chi tiêu đơn lẻ có thể khiến người quản lí bỏ sót bức tranh tổng thể về cân đối thu chi, dễ dẫn đến tình trạng chi tiêu hợp lí ở từng khoản riêng lẻ nhưng khi cộng dồn lại trong cả tháng hoặc cả năm lại vượt quá khả năng tài chính tổng thể, trong khi việc xem xét trên tổng thể giúp phát hiện, điều chỉnh kịp thời sự mất cân đối này",
-      "Vì việc xem xét trên tổng thể cả tháng hoặc cả năm hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với xem xét từng khoản riêng lẻ",
       "Vì chỉ cần quản lí tốt từng khoản chi tiêu đơn lẻ là đã đủ để đảm bảo cân đối tài chính tổng thể trong mọi trường hợp",
+      "Vì việc xem xét trên tổng thể cả tháng hoặc cả năm hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với xem xét từng khoản riêng lẻ",
       "Vì tổng số tiền chi tiêu trong cả tháng hoặc cả năm hoàn toàn không liên quan gì đến từng khoản chi tiêu đơn lẻ"
     ],
     "correctIndex": 0,
@@ -2505,12 +2505,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc lập danh sách những thứ cần mua trước khi đi mua sắm giúp",
     "options": [
-      "tránh mua sắm bốc đồng, mua phải những thứ không thực sự cần thiết",
-      "khiến việc mua sắm trở nên tốn thời gian hơn mà không mang lại lợi ích gì",
       "hoàn toàn không có bất kì tác dụng nào đối với việc quản lí chi tiêu",
-      "chỉ cần thiết khi mua sắm với số tiền rất lớn"
+      "chỉ cần thiết khi mua sắm với số tiền rất lớn",
+      "tránh mua sắm bốc đồng, mua phải những thứ không thực sự cần thiết",
+      "khiến việc mua sắm trở nên tốn thời gian hơn mà không mang lại lợi ích gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tránh mua sắm bốc đồng, mua phải những thứ không thực sự cần thiết",
     "hint": "Việc này giúp tránh mua sắm bốc đồng, mua phải những thứ không thực sự cần thiết.",
     "explanation": "Việc lập danh sách những thứ cần mua trước khi đi mua sắm giúp tránh mua sắm bốc đồng, theo cảm xúc, hạn chế việc mua phải những thứ không thực sự cần thiết, không có trong kế hoạch ban đầu."
@@ -2547,12 +2547,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc theo dõi các chương trình khuyến mãi, giảm giá trước khi mua sắm những món đồ cần thiết giúp",
     "options": [
-      "tiết kiệm được một phần chi phí mà vẫn đáp ứng đúng nhu cầu đã xác định trước",
       "khiến người mua sắm chi tiêu nhiều hơn cho những thứ không cần thiết",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí chi tiêu",
-      "chỉ có ý nghĩa khi mua sắm với số lượng rất lớn"
+      "chỉ có ý nghĩa khi mua sắm với số lượng rất lớn",
+      "tiết kiệm được một phần chi phí mà vẫn đáp ứng đúng nhu cầu đã xác định trước",
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc quản lí chi tiêu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tiết kiệm được một phần chi phí mà vẫn đáp ứng đúng nhu cầu đã xác định trước",
     "hint": "Việc này giúp tiết kiệm được một phần chi phí mà vẫn đáp ứng đúng nhu cầu đã xác định trước.",
     "explanation": "Việc theo dõi các chương trình khuyến mãi, giảm giá trước khi mua sắm những món đồ cần thiết (đã nằm trong kế hoạch từ trước) giúp tiết kiệm được một phần chi phí mà vẫn đáp ứng đúng nhu cầu thực sự cần thiết."
@@ -2568,12 +2568,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc cất giữ, tàng trữ trái phép vũ khí, vật liệu nổ tại nhà là hành vi",
     "options": [
+      "không gây ra bất kì nguy hiểm nào nếu được cất giữ cẩn thận",
       "vi phạm pháp luật, tiềm ẩn nguy cơ gây tai nạn nghiêm trọng cho bản thân và người xung quanh",
-      "hoàn toàn hợp pháp, không vi phạm bất kì quy định nào",
       "chỉ vi phạm khi vũ khí, vật liệu nổ đó được sử dụng để gây hại cho người khác",
-      "không gây ra bất kì nguy hiểm nào nếu được cất giữ cẩn thận"
+      "hoàn toàn hợp pháp, không vi phạm bất kì quy định nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vi phạm pháp luật, tiềm ẩn nguy cơ gây tai nạn nghiêm trọng cho bản thân và người xung quanh",
     "hint": "Đây là hành vi vi phạm pháp luật, tiềm ẩn nguy cơ gây tai nạn nghiêm trọng.",
     "explanation": "Việc cất giữ, tàng trữ trái phép vũ khí, vật liệu nổ tại nhà là hành vi vi phạm pháp luật, đồng thời tiềm ẩn nguy cơ gây tai nạn nghiêm trọng cho chính người cất giữ và những người xung quanh."
@@ -2589,12 +2589,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Khi phát hiện vật thể lạ nghi là bom, mìn, vật liệu nổ còn sót lại sau chiến tranh, học sinh nên",
     "options": [
+      "hoàn toàn phớt lờ, không có bất kì hành động nào liên quan",
       "tránh xa, không chạm vào và báo ngay cho người lớn hoặc cơ quan chức năng",
-      "tự mình đến gần để kiểm tra, xác định xem đó có phải là vật liệu nổ hay không",
       "nhặt lên để mang về nhà tìm hiểu thêm về vật thể đó",
-      "hoàn toàn phớt lờ, không có bất kì hành động nào liên quan"
+      "tự mình đến gần để kiểm tra, xác định xem đó có phải là vật liệu nổ hay không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tránh xa, không chạm vào và báo ngay cho người lớn hoặc cơ quan chức năng",
     "hint": "Học sinh nên tránh xa, không chạm vào và báo ngay cho người lớn hoặc cơ quan chức năng.",
     "explanation": "Khi phát hiện vật thể lạ nghi là bom, mìn, vật liệu nổ còn sót lại sau chiến tranh, học sinh nên tránh xa ngay lập tức, tuyệt đối không chạm vào hay di chuyển vật thể đó, đồng thời báo ngay cho người lớn hoặc cơ quan chức năng để được xử lí an toàn."
@@ -2610,12 +2610,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật Việt Nam quy định về việc sử dụng vũ khí, vật liệu nổ, công cụ hỗ trợ là",
     "options": [
-      "chỉ những cơ quan, tổ chức, cá nhân được cấp phép mới được phép sở hữu, sử dụng theo quy định nghiêm ngặt",
-      "bất kì cá nhân nào cũng có thể tự do sở hữu, sử dụng mà không cần bất kì giấy phép nào",
+      "chỉ áp dụng đối với cơ quan quân đội, không áp dụng cho các đối tượng khác",
       "hoàn toàn không có bất kì quy định pháp luật nào liên quan đến vấn đề này",
-      "chỉ áp dụng đối với cơ quan quân đội, không áp dụng cho các đối tượng khác"
+      "chỉ những cơ quan, tổ chức, cá nhân được cấp phép mới được phép sở hữu, sử dụng theo quy định nghiêm ngặt",
+      "bất kì cá nhân nào cũng có thể tự do sở hữu, sử dụng mà không cần bất kì giấy phép nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "chỉ những cơ quan, tổ chức, cá nhân được cấp phép mới được phép sở hữu, sử dụng theo quy định nghiêm ngặt",
     "hint": "Chỉ những cơ quan, tổ chức, cá nhân được cấp phép mới được phép sở hữu, sử dụng theo quy định nghiêm ngặt.",
     "explanation": "Pháp luật Việt Nam quy định nghiêm ngặt rằng chỉ những cơ quan, tổ chức, cá nhân được cấp phép hợp pháp mới được phép sở hữu, sử dụng vũ khí, vật liệu nổ, công cụ hỗ trợ, việc vi phạm quy định này sẽ bị xử lí theo pháp luật."
@@ -2631,12 +2631,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hậu quả của tai nạn liên quan đến vũ khí, chất nổ thường",
     "options": [
-      "rất nghiêm trọng, có thể gây thương tích, tử vong và thiệt hại lớn về tài sản",
       "hoàn toàn không gây ra bất kì thiệt hại nào cho người và tài sản",
       "chỉ gây ra những thiệt hại rất nhỏ, không đáng kể",
+      "rất nghiêm trọng, có thể gây thương tích, tử vong và thiệt hại lớn về tài sản",
       "chỉ ảnh hưởng đến người trực tiếp gây ra tai nạn, không ảnh hưởng đến người khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "rất nghiêm trọng, có thể gây thương tích, tử vong và thiệt hại lớn về tài sản",
     "hint": "Hậu quả thường rất nghiêm trọng, có thể gây thương tích, tử vong và thiệt hại lớn về tài sản.",
     "explanation": "Hậu quả của tai nạn liên quan đến vũ khí, chất nổ thường rất nghiêm trọng, có thể gây thương tích nặng, tử vong cho nhiều người và thiệt hại lớn về tài sản, ảnh hưởng không chỉ đến người trực tiếp liên quan mà cả những người xung quanh."
@@ -2694,12 +2694,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc trang bị kiến thức, kĩ năng phòng ngừa tai nạn vũ khí, chất nổ cho học sinh không chỉ mang tính chất bảo vệ cá nhân mà còn có ý nghĩa lan toả, góp phần xây dựng một cộng đồng an toàn hơn.",
     "options": [
-      "Học sinh được trang bị kiến thức, kĩ năng phòng ngừa không chỉ tự bảo vệ được bản thân mình mà còn có khả năng chia sẻ, nhắc nhở những kiến thức này với bạn bè, người thân trong gia đình, từ đó tạo ra hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng về nguy cơ, cách phòng tránh tai nạn vũ khí, chất nổ, góp phần xây dựng một môi trường sống an toàn hơn không chỉ cho riêng cá nhân học sinh đó mà cho cả những người xung quanh",
-      "Việc trang bị kiến thức phòng ngừa tai nạn vũ khí, chất nổ cho học sinh chỉ có ý nghĩa bảo vệ cá nhân, hoàn toàn không có bất kì tác động lan toả nào đến cộng đồng",
       "Học sinh hoàn toàn không có khả năng chia sẻ, truyền đạt lại bất kì kiến thức nào đã học được cho người khác trong gia đình, cộng đồng",
-      "Việc nâng cao nhận thức của cộng đồng về nguy cơ tai nạn vũ khí, chất nổ hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với sự an toàn chung"
+      "Học sinh được trang bị kiến thức, kĩ năng phòng ngừa không chỉ tự bảo vệ được bản thân mình mà còn có khả năng chia sẻ, nhắc nhở những kiến thức này với bạn bè, người thân trong gia đình, từ đó tạo ra hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng về nguy cơ, cách phòng tránh tai nạn vũ khí, chất nổ, góp phần xây dựng một môi trường sống an toàn hơn không chỉ cho riêng cá nhân học sinh đó mà cho cả những người xung quanh",
+      "Việc nâng cao nhận thức của cộng đồng về nguy cơ tai nạn vũ khí, chất nổ hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với sự an toàn chung",
+      "Việc trang bị kiến thức phòng ngừa tai nạn vũ khí, chất nổ cho học sinh chỉ có ý nghĩa bảo vệ cá nhân, hoàn toàn không có bất kì tác động lan toả nào đến cộng đồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Học sinh được trang bị kiến thức, kĩ năng phòng ngừa không chỉ tự bảo vệ được bản thân mình mà còn có khả năng chia sẻ, nhắc nhở những kiến thức này với bạn bè, người thân trong gia đình, từ đó tạo ra hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng về nguy cơ, cách phòng tránh tai nạn vũ khí, chất nổ, góp phần xây dựng một môi trường sống an toàn hơn không chỉ cho riêng cá nhân học sinh đó mà cho cả những người xung quanh",
     "hint": "Học sinh được trang bị kiến thức không chỉ tự bảo vệ bản thân mà còn có thể chia sẻ, nhắc nhở kiến thức này với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng.",
     "explanation": "Việc trang bị kiến thức, kĩ năng phòng ngừa tai nạn vũ khí, chất nổ cho học sinh có ý nghĩa lan toả vì học sinh, sau khi được trang bị đầy đủ kiến thức về cách nhận biết nguy cơ, biện pháp phòng tránh phù hợp, không chỉ đơn thuần tự bảo vệ được an toàn cho chính bản thân mình trong những tình huống có thể gặp phải nguy hiểm liên quan đến vũ khí, chất nổ, mà còn đóng vai trò như một kênh lan toả thông tin quan trọng trong môi trường sống của mình; các em hoàn toàn có khả năng chia sẻ, nhắc nhở lại những kiến thức, kĩ năng đã được học với bạn bè cùng trang lứa (những người có thể chưa được tiếp cận đầy đủ với kiến thức này), cũng như với các thành viên khác trong gia đình mình, đặc biệt là những em nhỏ tuổi hơn trong gia đình có thể chưa đủ nhận thức để tự bảo vệ mình; thông qua quá trình chia sẻ, lan toả tự nhiên này diễn ra trong đời sống hằng ngày, phạm vi tác động tích cực của việc giáo dục kiến thức phòng ngừa tai nạn vũ khí, chất nổ có thể vượt ra ngoài phạm vi cá nhân học sinh được giáo dục trực tiếp ban đầu, góp phần từng bước nâng cao nhận thức chung của cả cộng đồng xung quanh về những nguy cơ tiềm ẩn cũng như cách phòng tránh phù hợp, từ đó đóng góp thiết thực vào việc xây dựng một môi trường sống an toàn hơn cho không chỉ riêng học sinh đó mà cho cả cộng đồng rộng lớn hơn xung quanh."
@@ -2715,12 +2715,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc phổ biến kiến thức nhận biết bom, mìn còn sót lại sau chiến tranh cho cộng đồng dân cư có ý nghĩa",
     "options": [
-      "giúp giảm thiểu nguy cơ tai nạn đáng tiếc, đặc biệt đối với trẻ em ở khu vực từng là chiến trường",
-      "hoàn toàn không mang lại bất kì lợi ích thực tiễn nào cho cộng đồng",
       "chỉ cần thiết đối với lực lượng quân đội, không liên quan đến người dân",
-      "khiến người dân trở nên hoang mang, lo sợ một cách không cần thiết"
+      "hoàn toàn không mang lại bất kì lợi ích thực tiễn nào cho cộng đồng",
+      "khiến người dân trở nên hoang mang, lo sợ một cách không cần thiết",
+      "giúp giảm thiểu nguy cơ tai nạn đáng tiếc, đặc biệt đối với trẻ em ở khu vực từng là chiến trường"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp giảm thiểu nguy cơ tai nạn đáng tiếc, đặc biệt đối với trẻ em ở khu vực từng là chiến trường",
     "hint": "Việc này giúp giảm thiểu nguy cơ tai nạn đáng tiếc, đặc biệt đối với trẻ em ở khu vực từng là chiến trường.",
     "explanation": "Việc phổ biến kiến thức nhận biết bom, mìn còn sót lại cho cộng đồng dân cư có ý nghĩa giúp giảm thiểu đáng kể nguy cơ tai nạn đáng tiếc, đặc biệt quan trọng đối với trẻ em sinh sống ở những khu vực từng là chiến trường trong quá khứ."
@@ -2737,8 +2737,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc xử lí, rà phá bom, mìn còn sót lại sau chiến tranh lại là một quá trình đòi hỏi thời gian dài, nguồn lực lớn, không thể hoàn thành nhanh chóng?",
     "options": [
       "Vì bom, mìn có thể nằm rải rác trên một diện tích rất rộng lớn, ở nhiều vị trí khác nhau, một số đã bị vùi lấp sâu dưới lòng đất qua nhiều năm, việc rà soát, xác định chính xác vị trí và xử lí an toàn từng quả bom, mìn đòi hỏi kĩ thuật chuyên môn cao, quy trình thận trọng, tỉ mỉ để tránh gây ra tai nạn trong chính quá trình rà phá, do đó cần nhiều thời gian, nguồn lực để thực hiện một cách an toàn, triệt để",
-      "Vì việc rà phá bom, mìn hoàn toàn không đòi hỏi bất kì thời gian hay nguồn lực nào để thực hiện",
       "Vì bom, mìn còn sót lại sau chiến tranh luôn luôn tập trung ở một vị trí duy nhất, dễ dàng xử lí ngay lập tức",
+      "Vì việc rà phá bom, mìn hoàn toàn không đòi hỏi bất kì thời gian hay nguồn lực nào để thực hiện",
       "Vì quá trình rà phá bom, mìn hoàn toàn không cần bất kì kĩ thuật chuyên môn hay sự thận trọng nào"
     ],
     "correctIndex": 0,
@@ -2758,9 +2758,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Việc học sinh chủ động báo cáo cho gia đình, nhà trường khi phát hiện khu vực có nguy cơ tồn tại vật liệu nổ gần nơi sinh sống là hành động",
     "options": [
       "có trách nhiệm, góp phần bảo vệ an toàn cho bản thân và cộng đồng xung quanh",
-      "hoàn toàn không cần thiết, có thể tự mình xử lí mà không cần báo cáo",
+      "gây phiền hà không cần thiết cho gia đình, nhà trường",
       "chỉ nên thực hiện khi đã xảy ra tai nạn liên quan đến vật liệu nổ đó",
-      "gây phiền hà không cần thiết cho gia đình, nhà trường"
+      "hoàn toàn không cần thiết, có thể tự mình xử lí mà không cần báo cáo"
     ],
     "correctIndex": 0,
     "correctAnswer": "có trách nhiệm, góp phần bảo vệ an toàn cho bản thân và cộng đồng xung quanh",
@@ -2779,8 +2779,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Nguyên nhân phổ biến gây ra cháy, nổ trong sinh hoạt hằng ngày là",
     "options": [
       "sử dụng thiết bị điện không đúng cách, chập điện, để lửa gần vật liệu dễ cháy",
-      "việc tuân thủ đầy đủ các quy định về an toàn phòng cháy, chữa cháy",
       "chỉ xảy ra do những nguyên nhân hoàn toàn ngẫu nhiên, không thể phòng tránh",
+      "việc tuân thủ đầy đủ các quy định về an toàn phòng cháy, chữa cháy",
       "việc kiểm tra, bảo dưỡng thiết bị điện định kì, thường xuyên"
     ],
     "correctIndex": 0,
@@ -2799,12 +2799,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Khi phát hiện đám cháy nhỏ, biện pháp xử lí ban đầu phù hợp là",
     "options": [
+      "chỉ đứng quan sát mà không thực hiện bất kì biện pháp xử lí nào",
       "sử dụng bình chữa cháy hoặc các vật dụng phù hợp để dập tắt kịp thời, đồng thời báo động cho mọi người xung quanh",
       "hoàn toàn phớt lờ, không có bất kì hành động xử lí nào",
-      "tự ý sử dụng nước để dập tắt mọi loại đám cháy mà không cần xác định nguyên nhân",
-      "chỉ đứng quan sát mà không thực hiện bất kì biện pháp xử lí nào"
+      "tự ý sử dụng nước để dập tắt mọi loại đám cháy mà không cần xác định nguyên nhân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "sử dụng bình chữa cháy hoặc các vật dụng phù hợp để dập tắt kịp thời, đồng thời báo động cho mọi người xung quanh",
     "hint": "Biện pháp phù hợp là sử dụng bình chữa cháy hoặc vật dụng phù hợp để dập tắt kịp thời, đồng thời báo động cho mọi người xung quanh.",
     "explanation": "Khi phát hiện đám cháy nhỏ, biện pháp xử lí ban đầu phù hợp là sử dụng bình chữa cháy hoặc các vật dụng phù hợp (như chăn ướt) để dập tắt kịp thời nếu có thể, đồng thời báo động ngay cho mọi người xung quanh biết để cùng ứng phó."
@@ -2820,12 +2820,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là",
     "options": [
-      "114",
-      "111",
       "113",
+      "111",
+      "114",
       "115"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "114",
     "hint": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là 114.",
     "explanation": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là 114, đây là số điện thoại của lực lượng cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ."
@@ -2841,12 +2841,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc trang bị bình chữa cháy tại nhà, nơi làm việc có ý nghĩa",
     "options": [
-      "giúp xử lí kịp thời khi có đám cháy nhỏ mới phát sinh, hạn chế thiệt hại lan rộng",
       "hoàn toàn không cần thiết, chỉ gây tốn kém chi phí không cần thiết",
+      "không mang lại bất kì tác dụng thực tế nào trong việc phòng cháy",
       "chỉ cần thiết đối với các cơ quan, tổ chức lớn, không cần cho hộ gia đình",
-      "không mang lại bất kì tác dụng thực tế nào trong việc phòng cháy"
+      "giúp xử lí kịp thời khi có đám cháy nhỏ mới phát sinh, hạn chế thiệt hại lan rộng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp xử lí kịp thời khi có đám cháy nhỏ mới phát sinh, hạn chế thiệt hại lan rộng",
     "hint": "Việc này giúp xử lí kịp thời khi có đám cháy nhỏ mới phát sinh, hạn chế thiệt hại lan rộng.",
     "explanation": "Việc trang bị bình chữa cháy tại nhà, nơi làm việc có ý nghĩa quan trọng, giúp xử lí kịp thời ngay khi có đám cháy nhỏ mới phát sinh, hạn chế nguy cơ đám cháy lan rộng, gây thiệt hại nghiêm trọng hơn."
@@ -2862,12 +2862,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc để nhiều thiết bị điện cùng cắm chung vào một ổ cắm điện duy nhất lại tiềm ẩn nguy cơ gây chập cháy?",
     "options": [
-      "Vì khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây ra hiện tượng quá tải, sinh nhiệt quá mức tại điểm tiếp xúc, có thể dẫn đến chập điện, cháy nổ nếu không được kiểm soát kịp thời",
+      "Vì hiện tượng quá tải điện hoàn toàn không có bất kì mối liên hệ nào với nguy cơ cháy nổ",
       "Vì việc cắm nhiều thiết bị điện vào cùng một ổ cắm hoàn toàn không gây ra bất kì nguy cơ nào về chập cháy",
-      "Vì ổ cắm điện luôn luôn có khả năng chịu tải vô hạn, không có bất kì giới hạn công suất nào",
-      "Vì hiện tượng quá tải điện hoàn toàn không có bất kì mối liên hệ nào với nguy cơ cháy nổ"
+      "Vì khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây ra hiện tượng quá tải, sinh nhiệt quá mức tại điểm tiếp xúc, có thể dẫn đến chập điện, cháy nổ nếu không được kiểm soát kịp thời",
+      "Vì ổ cắm điện luôn luôn có khả năng chịu tải vô hạn, không có bất kì giới hạn công suất nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây ra hiện tượng quá tải, sinh nhiệt quá mức tại điểm tiếp xúc, có thể dẫn đến chập điện, cháy nổ nếu không được kiểm soát kịp thời",
     "hint": "Khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ.",
     "explanation": "Việc để nhiều thiết bị điện cùng cắm chung vào một ổ cắm tiềm ẩn nguy cơ chập cháy vì mỗi ổ cắm điện, dây dẫn điện đều được thiết kế với một giới hạn công suất chịu tải an toàn nhất định; khi nhiều thiết bị điện có công suất tiêu thụ đáng kể cùng được cắm và hoạt động đồng thời qua cùng một ổ cắm, tổng công suất điện tiêu thụ thực tế có nguy cơ vượt quá giới hạn chịu tải an toàn mà ổ cắm và dây dẫn điện đó được thiết kế để chịu đựng, gây ra hiện tượng quá tải điện; hiện tượng quá tải này khiến dòng điện chạy qua dây dẫn, điểm tiếp xúc tại ổ cắm sinh ra nhiệt lượng lớn hơn nhiều so với mức bình thường, nếu nhiệt lượng sinh ra quá lớn mà không được tản nhiệt kịp thời, nó có thể làm nóng chảy lớp vỏ cách điện, gây chập điện hoặc thậm chí bốc cháy tại điểm quá tải đó, đây chính là nguy cơ tiềm ẩn nghiêm trọng khi sử dụng chung một ổ cắm cho quá nhiều thiết bị điện có công suất lớn cùng một lúc."
@@ -2883,12 +2883,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tổ chức diễn tập phòng cháy, chữa cháy định kì tại trường học lại có giá trị thực tiễn hơn nhiều so với việc chỉ học lí thuyết về các bước xử lí khi có cháy?",
     "options": [
+      "Vì việc chỉ học lí thuyết luôn luôn đủ để giúp học sinh xử lí hiệu quả trong mọi tình huống cháy thực tế",
       "Vì diễn tập thực tế giúp học sinh trải nghiệm trực tiếp, rèn luyện phản xạ nhanh nhạy, đúng đắn trong tình huống khẩn cấp cần hành động ngay lập tức, khác với việc chỉ ghi nhớ lí thuyết một cách thụ động mà chưa từng thực hành, khi xảy ra tình huống cháy thật, phản xạ đã được rèn luyện qua diễn tập giúp học sinh phản ứng nhanh, chính xác hơn nhiều so với việc phải cố nhớ lại lí thuyết trong tình huống hoảng loạn",
       "Vì việc diễn tập phòng cháy, chữa cháy hoàn toàn không mang lại bất kì giá trị thực tiễn nào so với chỉ học lí thuyết",
-      "Vì việc chỉ học lí thuyết luôn luôn đủ để giúp học sinh xử lí hiệu quả trong mọi tình huống cháy thực tế",
       "Vì tình huống cháy thực tế hoàn toàn không đòi hỏi bất kì phản xạ nhanh nhạy nào từ người liên quan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì diễn tập thực tế giúp học sinh trải nghiệm trực tiếp, rèn luyện phản xạ nhanh nhạy, đúng đắn trong tình huống khẩn cấp cần hành động ngay lập tức, khác với việc chỉ ghi nhớ lí thuyết một cách thụ động mà chưa từng thực hành, khi xảy ra tình huống cháy thật, phản xạ đã được rèn luyện qua diễn tập giúp học sinh phản ứng nhanh, chính xác hơn nhiều so với việc phải cố nhớ lại lí thuyết trong tình huống hoảng loạn",
     "hint": "Diễn tập thực tế giúp học sinh trải nghiệm trực tiếp, rèn luyện phản xạ nhanh nhạy, đúng đắn trong tình huống khẩn cấp, khác với ghi nhớ lí thuyết thụ động, khi xảy ra cháy thật, phản xạ đã rèn luyện giúp phản ứng nhanh, chính xác hơn.",
     "explanation": "Việc tổ chức diễn tập phòng cháy, chữa cháy định kì có giá trị thực tiễn hơn nhiều vì trong một tình huống cháy thực tế, thời gian để phản ứng thường rất ngắn, đòi hỏi những hành động chính xác, kịp thời gần như ngay lập tức, trong khi tâm lí con người khi đối mặt với tình huống khẩn cấp, nguy hiểm thực sự thường có xu hướng hoảng loạn, khó có thể bình tĩnh nhớ lại một cách chính xác, đầy đủ những kiến thức lí thuyết đã học một cách thụ động trước đó; việc tổ chức diễn tập thực tế, mô phỏng gần giống với tình huống cháy thật, giúp học sinh có cơ hội trực tiếp trải nghiệm, thực hành lặp đi lặp lại các bước hành động cần thiết (như cách thoát hiểm, cách sử dụng bình chữa cháy, cách báo động), qua đó rèn luyện được những phản xạ tự nhiên, ăn sâu vào tiềm thức, thay vì chỉ dừng lại ở mức độ ghi nhớ lí thuyết đơn thuần; nhờ có những phản xạ đã được rèn luyện qua quá trình diễn tập thực tế này, khi thực sự phải đối mặt với một tình huống cháy có thật, học sinh có khả năng phản ứng nhanh nhạy, chính xác hơn nhiều so với việc chỉ dựa vào trí nhớ về lí thuyết đã học trong một trạng thái tâm lí hoảng loạn, căng thẳng."
@@ -2925,12 +2925,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc lắp đặt thiết bị báo khói, báo cháy tự động tại nhà có tác dụng",
     "options": [
-      "phát hiện sớm dấu hiệu cháy, giúp mọi người kịp thời ứng phó, thoát hiểm an toàn",
-      "hoàn toàn không mang lại bất kì tác dụng thực tế nào trong việc phòng cháy",
+      "khiến việc sinh hoạt hằng ngày trở nên phức tạp hơn không cần thiết",
       "chỉ cần thiết đối với các công trình, toà nhà lớn, không cần cho hộ gia đình",
-      "khiến việc sinh hoạt hằng ngày trở nên phức tạp hơn không cần thiết"
+      "phát hiện sớm dấu hiệu cháy, giúp mọi người kịp thời ứng phó, thoát hiểm an toàn",
+      "hoàn toàn không mang lại bất kì tác dụng thực tế nào trong việc phòng cháy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "phát hiện sớm dấu hiệu cháy, giúp mọi người kịp thời ứng phó, thoát hiểm an toàn",
     "hint": "Thiết bị này phát hiện sớm dấu hiệu cháy, giúp mọi người kịp thời ứng phó, thoát hiểm an toàn.",
     "explanation": "Việc lắp đặt thiết bị báo khói, báo cháy tự động tại nhà có tác dụng phát hiện sớm dấu hiệu cháy ngay từ giai đoạn đầu, giúp mọi người trong gia đình kịp thời phát hiện, ứng phó và thoát hiểm an toàn trước khi đám cháy lan rộng."
@@ -2967,12 +2967,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc kiểm tra định kì hệ thống dây điện, thiết bị điện trong nhà giúp",
     "options": [
-      "phát hiện sớm những hư hỏng, nguy cơ tiềm ẩn, ngăn ngừa sự cố chập cháy",
-      "hoàn toàn không mang lại bất kì lợi ích thực tế nào cho việc phòng cháy",
       "khiến việc sinh hoạt trở nên phức tạp hơn một cách không cần thiết",
-      "chỉ cần thiết khi hệ thống điện đã có dấu hiệu hỏng hóc rõ ràng"
+      "hoàn toàn không mang lại bất kì lợi ích thực tế nào cho việc phòng cháy",
+      "chỉ cần thiết khi hệ thống điện đã có dấu hiệu hỏng hóc rõ ràng",
+      "phát hiện sớm những hư hỏng, nguy cơ tiềm ẩn, ngăn ngừa sự cố chập cháy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "phát hiện sớm những hư hỏng, nguy cơ tiềm ẩn, ngăn ngừa sự cố chập cháy",
     "hint": "Việc này giúp phát hiện sớm những hư hỏng, nguy cơ tiềm ẩn, ngăn ngừa sự cố chập cháy.",
     "explanation": "Việc kiểm tra định kì hệ thống dây điện, thiết bị điện trong nhà giúp phát hiện sớm những hư hỏng, nguy cơ tiềm ẩn (như dây điện cũ, hở) để kịp thời sửa chữa, ngăn ngừa sự cố chập cháy có thể xảy ra."
@@ -2988,12 +2988,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Chất độc hại trong sinh hoạt, học tập có thể bao gồm",
     "options": [
-      "hoá chất tẩy rửa mạnh, thuốc trừ sâu, một số loại hoá chất dùng trong thí nghiệm",
       "chỉ những chất hoàn toàn vô hại, không gây ra bất kì nguy hiểm nào",
-      "chỉ các loại thực phẩm tươi sống, không qua chế biến",
-      "chỉ những vật dụng học tập thông thường như bút, vở"
+      "chỉ những vật dụng học tập thông thường như bút, vở",
+      "hoá chất tẩy rửa mạnh, thuốc trừ sâu, một số loại hoá chất dùng trong thí nghiệm",
+      "chỉ các loại thực phẩm tươi sống, không qua chế biến"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "hoá chất tẩy rửa mạnh, thuốc trừ sâu, một số loại hoá chất dùng trong thí nghiệm",
     "hint": "Chất độc hại có thể bao gồm hoá chất tẩy rửa mạnh, thuốc trừ sâu, một số loại hoá chất dùng trong thí nghiệm.",
     "explanation": "Chất độc hại trong sinh hoạt, học tập có thể bao gồm hoá chất tẩy rửa mạnh, thuốc trừ sâu, một số loại hoá chất dùng trong các thí nghiệm khoa học, nếu tiếp xúc không đúng cách có thể gây hại cho sức khoẻ."
@@ -3010,9 +3010,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Khi thực hành thí nghiệm hoá học có sử dụng hoá chất, học sinh cần",
     "options": [
       "tuân thủ nghiêm ngặt hướng dẫn của giáo viên, sử dụng đầy đủ thiết bị bảo hộ cần thiết",
-      "tự ý pha trộn các loại hoá chất khác nhau mà không cần bất kì sự hướng dẫn nào",
+      "nếm thử hoặc ngửi trực tiếp các loại hoá chất để tìm hiểu tính chất",
       "hoàn toàn không cần quan tâm đến các quy tắc an toàn trong phòng thí nghiệm",
-      "nếm thử hoặc ngửi trực tiếp các loại hoá chất để tìm hiểu tính chất"
+      "tự ý pha trộn các loại hoá chất khác nhau mà không cần bất kì sự hướng dẫn nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "tuân thủ nghiêm ngặt hướng dẫn của giáo viên, sử dụng đầy đủ thiết bị bảo hộ cần thiết",
@@ -3030,12 +3030,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc cất giữ hoá chất tẩy rửa, thuốc trừ sâu tại gia đình cần",
     "options": [
-      "để ở nơi an toàn, xa tầm tay trẻ em, có nhãn mác rõ ràng, tránh nhầm lẫn với thực phẩm",
       "để lẫn lộn với thực phẩm, đồ ăn trong cùng một khu vực",
-      "để ở nơi trẻ em dễ dàng tiếp cận, lấy được",
-      "hoàn toàn không cần dán nhãn hay ghi chú thông tin về loại hoá chất"
+      "hoàn toàn không cần dán nhãn hay ghi chú thông tin về loại hoá chất",
+      "để ở nơi an toàn, xa tầm tay trẻ em, có nhãn mác rõ ràng, tránh nhầm lẫn với thực phẩm",
+      "để ở nơi trẻ em dễ dàng tiếp cận, lấy được"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "để ở nơi an toàn, xa tầm tay trẻ em, có nhãn mác rõ ràng, tránh nhầm lẫn với thực phẩm",
     "hint": "Cần để ở nơi an toàn, xa tầm tay trẻ em, có nhãn mác rõ ràng, tránh nhầm lẫn với thực phẩm.",
     "explanation": "Việc cất giữ hoá chất tẩy rửa, thuốc trừ sâu tại gia đình cần để ở nơi an toàn, xa tầm tay của trẻ em, có nhãn mác ghi rõ tên, thành phần, cách sử dụng để tránh nhầm lẫn với thực phẩm, đồ uống, gây nguy hiểm."
@@ -3051,12 +3051,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Khi bị ngộ độc do tiếp xúc với hoá chất, chất độc hại, việc cần làm ngay là",
     "options": [
+      "hoàn toàn không thông báo cho bất kì ai về tình trạng đã xảy ra",
       "nhanh chóng đưa nạn nhân ra khỏi khu vực nguy hiểm và gọi cấp cứu, thông báo cho người lớn",
       "chờ đợi triệu chứng tự khỏi mà không cần bất kì sự can thiệp y tế nào",
-      "tự ý cho nạn nhân uống các loại thuốc không rõ nguồn gốc, công dụng",
-      "hoàn toàn không thông báo cho bất kì ai về tình trạng đã xảy ra"
+      "tự ý cho nạn nhân uống các loại thuốc không rõ nguồn gốc, công dụng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "nhanh chóng đưa nạn nhân ra khỏi khu vực nguy hiểm và gọi cấp cứu, thông báo cho người lớn",
     "hint": "Việc cần làm ngay là nhanh chóng đưa nạn nhân ra khỏi khu vực nguy hiểm và gọi cấp cứu, thông báo cho người lớn.",
     "explanation": "Khi bị ngộ độc do tiếp xúc với hoá chất, chất độc hại, việc cần làm ngay là nhanh chóng đưa nạn nhân ra khỏi khu vực nguy hiểm, gọi cấp cứu (số 115) và thông báo ngay cho người lớn để được hỗ trợ, xử lí kịp thời."
@@ -3072,12 +3072,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc dán nhãn rõ ràng, đầy đủ thông tin trên các loại hoá chất, thuốc trừ sâu tại gia đình lại có vai trò quan trọng trong việc phòng ngừa tai nạn ngộ độc?",
     "options": [
-      "Vì nếu không có nhãn mác rõ ràng, các chai lọ đựng hoá chất, thuốc trừ sâu có thể dễ bị nhầm lẫn với các loại đồ uống, thực phẩm thông thường do hình dạng bên ngoài tương tự nhau, dẫn đến nguy cơ một người (đặc biệt là trẻ em) vô tình uống hoặc sử dụng nhầm phải chất độc hại đó, gây ra hậu quả ngộ độc nghiêm trọng, trong khi việc dán nhãn rõ ràng giúp mọi người dễ dàng nhận biết, phân biệt để tránh nhầm lẫn nguy hiểm này",
       "Vì việc dán nhãn trên các loại hoá chất hoàn toàn không có bất kì tác dụng nào trong việc phòng ngừa tai nạn ngộ độc",
+      "Vì trẻ em hoàn toàn không có nguy cơ nhầm lẫn giữa hoá chất và thực phẩm dưới bất kì hoàn cảnh nào",
       "Vì mọi loại hoá chất, thuốc trừ sâu đều có hình dạng, màu sắc hoàn toàn khác biệt so với thực phẩm, không có nguy cơ nhầm lẫn",
-      "Vì trẻ em hoàn toàn không có nguy cơ nhầm lẫn giữa hoá chất và thực phẩm dưới bất kì hoàn cảnh nào"
+      "Vì nếu không có nhãn mác rõ ràng, các chai lọ đựng hoá chất, thuốc trừ sâu có thể dễ bị nhầm lẫn với các loại đồ uống, thực phẩm thông thường do hình dạng bên ngoài tương tự nhau, dẫn đến nguy cơ một người (đặc biệt là trẻ em) vô tình uống hoặc sử dụng nhầm phải chất độc hại đó, gây ra hậu quả ngộ độc nghiêm trọng, trong khi việc dán nhãn rõ ràng giúp mọi người dễ dàng nhận biết, phân biệt để tránh nhầm lẫn nguy hiểm này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nếu không có nhãn mác rõ ràng, các chai lọ đựng hoá chất, thuốc trừ sâu có thể dễ bị nhầm lẫn với các loại đồ uống, thực phẩm thông thường do hình dạng bên ngoài tương tự nhau, dẫn đến nguy cơ một người (đặc biệt là trẻ em) vô tình uống hoặc sử dụng nhầm phải chất độc hại đó, gây ra hậu quả ngộ độc nghiêm trọng, trong khi việc dán nhãn rõ ràng giúp mọi người dễ dàng nhận biết, phân biệt để tránh nhầm lẫn nguy hiểm này",
     "hint": "Nếu không có nhãn mác rõ ràng, các chai lọ đựng hoá chất có thể dễ bị nhầm lẫn với đồ uống, thực phẩm thông thường do hình dạng tương tự, dẫn đến nguy cơ vô tình uống hoặc sử dụng nhầm phải chất độc hại.",
     "explanation": "Việc dán nhãn rõ ràng trên các loại hoá chất, thuốc trừ sâu có vai trò quan trọng trong phòng ngừa ngộ độc vì trên thực tế, nhiều loại hoá chất, thuốc trừ sâu được đựng trong các chai lọ có hình dạng, kích thước tương tự như các chai lọ đựng đồ uống, thực phẩm thông thường (như chai nước ngọt, chai nước lọc), nếu không có nhãn mác ghi rõ ràng tên gọi, thành phần, mức độ nguy hiểm của chất bên trong, người sử dụng, đặc biệt là trẻ em vốn chưa có đầy đủ khả năng nhận thức, phân biệt, rất dễ nhầm lẫn những chai lọ chứa hoá chất độc hại này với đồ uống, thực phẩm thông thường, dẫn đến việc vô tình uống hoặc tiếp xúc trực tiếp với chất độc hại, gây ra hậu quả ngộ độc nghiêm trọng, thậm chí đe doạ tính mạng; việc dán nhãn mác rõ ràng, đầy đủ thông tin ngay trên bao bì các loại hoá chất giúp mọi thành viên trong gia đình, đặc biệt là trẻ em khi được hướng dẫn nhận biết, có thể dễ dàng phân biệt, tránh được nguy cơ nhầm lẫn nguy hiểm này, đây là một biện pháp phòng ngừa đơn giản nhưng có hiệu quả thiết thực."
@@ -3135,12 +3135,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc đọc kĩ hướng dẫn sử dụng trên nhãn mác trước khi sử dụng bất kì loại hoá chất, thuốc trừ sâu nào là hành động",
     "options": [
-      "cần thiết, giúp sử dụng đúng cách, tránh gây ra tai nạn ngộ độc, cháy nổ ngoài ý muốn",
       "hoàn toàn không cần thiết, có thể sử dụng theo cảm tính mà không cần đọc hướng dẫn",
-      "chỉ cần thiết đối với những loại hoá chất có giá thành cao",
-      "chỉ nên thực hiện sau khi đã xảy ra sự cố liên quan đến hoá chất đó"
+      "cần thiết, giúp sử dụng đúng cách, tránh gây ra tai nạn ngộ độc, cháy nổ ngoài ý muốn",
+      "chỉ nên thực hiện sau khi đã xảy ra sự cố liên quan đến hoá chất đó",
+      "chỉ cần thiết đối với những loại hoá chất có giá thành cao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "cần thiết, giúp sử dụng đúng cách, tránh gây ra tai nạn ngộ độc, cháy nổ ngoài ý muốn",
     "hint": "Đây là hành động cần thiết, giúp sử dụng đúng cách, tránh gây ra tai nạn ngộ độc, cháy nổ ngoài ý muốn.",
     "explanation": "Việc đọc kĩ hướng dẫn sử dụng trên nhãn mác trước khi sử dụng bất kì loại hoá chất, thuốc trừ sâu nào là hành động cần thiết, giúp sử dụng đúng cách, đúng liều lượng, tránh gây ra tai nạn ngộ độc hoặc các sự cố nguy hiểm khác ngoài ý muốn."
@@ -3157,8 +3157,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc sử dụng thuốc trừ sâu, hoá chất nông nghiệp không đúng liều lượng khuyến cáo lại tiềm ẩn nguy cơ không chỉ đối với sức khoẻ của người trực tiếp sử dụng mà còn ảnh hưởng đến người tiêu dùng sản phẩm nông nghiệp sau này?",
     "options": [
       "Vì việc sử dụng quá liều lượng khuyến cáo có thể khiến dư lượng hoá chất tồn dư trong sản phẩm nông nghiệp vượt quá mức an toàn cho phép, khi người tiêu dùng sử dụng những sản phẩm có dư lượng hoá chất vượt ngưỡng an toàn này, họ có nguy cơ bị ảnh hưởng tiêu cực đến sức khoẻ dù không trực tiếp tiếp xúc với hoá chất trong quá trình sử dụng ban đầu",
-      "Vì việc sử dụng thuốc trừ sâu, hoá chất nông nghiệp không đúng liều lượng hoàn toàn không gây ra bất kì ảnh hưởng nào đến sản phẩm nông nghiệp sau này",
       "Vì dư lượng hoá chất trong sản phẩm nông nghiệp hoàn toàn không có bất kì mối liên hệ nào với liều lượng hoá chất đã được sử dụng ban đầu",
+      "Vì việc sử dụng thuốc trừ sâu, hoá chất nông nghiệp không đúng liều lượng hoàn toàn không gây ra bất kì ảnh hưởng nào đến sản phẩm nông nghiệp sau này",
       "Vì người tiêu dùng sản phẩm nông nghiệp hoàn toàn không thể bị ảnh hưởng bởi bất kì loại hoá chất nào đã được sử dụng trong quá trình sản xuất"
     ],
     "correctIndex": 0,
@@ -3177,12 +3177,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc phân loại, xử lí đúng cách các loại rác thải chứa hoá chất (như pin đã qua sử dụng) thay vì vứt lẫn với rác thải sinh hoạt thông thường giúp",
     "options": [
+      "khiến việc xử lí rác thải trở nên phức tạp hơn một cách không cần thiết",
       "giảm nguy cơ ô nhiễm môi trường và ảnh hưởng đến sức khoẻ con người từ các chất độc hại",
       "hoàn toàn không mang lại bất kì lợi ích nào cho môi trường hay sức khoẻ",
-      "khiến việc xử lí rác thải trở nên phức tạp hơn một cách không cần thiết",
       "chỉ cần thiết đối với các nhà máy công nghiệp lớn, không liên quan đến hộ gia đình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "giảm nguy cơ ô nhiễm môi trường và ảnh hưởng đến sức khoẻ con người từ các chất độc hại",
     "hint": "Việc này giúp giảm nguy cơ ô nhiễm môi trường và ảnh hưởng đến sức khoẻ con người từ các chất độc hại.",
     "explanation": "Việc phân loại, xử lí đúng cách các loại rác thải chứa hoá chất như pin đã qua sử dụng giúp giảm đáng kể nguy cơ ô nhiễm môi trường đất, nước và ảnh hưởng tiêu cực đến sức khoẻ con người từ các chất độc hại có thể rò rỉ ra môi trường."
@@ -3241,9 +3241,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Một mục tiêu tốt cần đảm bảo tính chất",
     "options": [
       "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
-      "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào",
+      "không thể đo lường, đánh giá được mức độ hoàn thành",
       "không có bất kì thời hạn hay giới hạn thời gian nào",
-      "không thể đo lường, đánh giá được mức độ hoàn thành"
+      "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
@@ -3261,12 +3261,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lập kế hoạch chi tiêu là",
     "options": [
-      "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
       "việc chi tiêu ngẫu nhiên, không có bất kì sự tính toán trước nào",
-      "chỉ dành cho người trưởng thành, không liên quan đến học sinh",
-      "việc tiêu hết toàn bộ số tiền có được ngay lập tức"
+      "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
+      "việc tiêu hết toàn bộ số tiền có được ngay lập tức",
+      "chỉ dành cho người trưởng thành, không liên quan đến học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
     "hint": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả.",
     "explanation": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu nhập, chi tiêu dự kiến để sử dụng tiền hợp lí, tránh lãng phí hay thiếu hụt."
@@ -3303,12 +3303,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phân biệt giữa nhu cầu thiết yếu và mong muốn không thiết yếu lại là bước quan trọng đầu tiên khi lập kế hoạch chi tiêu?",
     "options": [
-      "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho mong muốn không thiết yếu nếu còn dư nguồn lực",
-      "Vì việc phân biệt nhu cầu thiết yếu và mong muốn không thiết yếu hoàn toàn không có bất kì ý nghĩa nào trong việc lập kế hoạch chi tiêu",
+      "Vì mọi khoản chi tiêu đều có mức độ quan trọng hoàn toàn giống hệt nhau, không cần phân biệt thứ tự ưu tiên",
       "Vì nên ưu tiên chi tiêu cho những mong muốn không thiết yếu trước, sau đó mới quan tâm đến nhu cầu thiết yếu",
-      "Vì mọi khoản chi tiêu đều có mức độ quan trọng hoàn toàn giống hệt nhau, không cần phân biệt thứ tự ưu tiên"
+      "Vì việc phân biệt nhu cầu thiết yếu và mong muốn không thiết yếu hoàn toàn không có bất kì ý nghĩa nào trong việc lập kế hoạch chi tiêu",
+      "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho mong muốn không thiết yếu nếu còn dư nguồn lực"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước, sau đó mới cân nhắc chi tiêu cho mong muốn không thiết yếu nếu còn dư nguồn lực",
     "hint": "Việc phân biệt rõ ràng giúp xác định thứ tự ưu tiên hợp lí, đảm bảo nhu cầu thiết yếu được đáp ứng đầy đủ trước.",
     "explanation": "Nhu cầu thiết yếu cần được ưu tiên đáp ứng trước, chỉ khi còn dư nguồn lực mới nên cân nhắc chi tiêu cho mong muốn không thiết yếu, tránh thiếu hụt cho những nhu cầu cơ bản."
@@ -3324,12 +3324,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc trang bị kiến thức, kĩ năng phòng ngừa tai nạn vũ khí, chất nổ cho học sinh không chỉ mang tính chất bảo vệ cá nhân mà còn có ý nghĩa lan toả, góp phần xây dựng một cộng đồng an toàn hơn.",
     "options": [
-      "Học sinh được trang bị kiến thức không chỉ tự bảo vệ bản thân mà còn có thể chia sẻ, nhắc nhở kiến thức này với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng",
       "Việc trang bị kiến thức phòng ngừa tai nạn vũ khí, chất nổ cho học sinh chỉ có ý nghĩa bảo vệ cá nhân, hoàn toàn không có bất kì tác động lan toả nào đến cộng đồng",
-      "Học sinh hoàn toàn không có khả năng chia sẻ, truyền đạt lại bất kì kiến thức nào đã học được cho người khác trong gia đình, cộng đồng",
-      "Việc nâng cao nhận thức của cộng đồng về nguy cơ tai nạn vũ khí, chất nổ hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với sự an toàn chung"
+      "Học sinh được trang bị kiến thức không chỉ tự bảo vệ bản thân mà còn có thể chia sẻ, nhắc nhở kiến thức này với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng",
+      "Việc nâng cao nhận thức của cộng đồng về nguy cơ tai nạn vũ khí, chất nổ hoàn toàn không có bất kì ý nghĩa thực tiễn nào đối với sự an toàn chung",
+      "Học sinh hoàn toàn không có khả năng chia sẻ, truyền đạt lại bất kì kiến thức nào đã học được cho người khác trong gia đình, cộng đồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Học sinh được trang bị kiến thức không chỉ tự bảo vệ bản thân mà còn có thể chia sẻ, nhắc nhở kiến thức này với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng",
     "hint": "Học sinh được trang bị kiến thức có thể chia sẻ, nhắc nhở với bạn bè, người thân, tạo hiệu ứng lan toả, nâng cao nhận thức chung của cộng đồng.",
     "explanation": "Việc chia sẻ tự nhiên trong đời sống hằng ngày giúp phạm vi tác động của giáo dục an toàn vượt ra ngoài phạm vi cá nhân, góp phần xây dựng môi trường sống an toàn hơn cho cả cộng đồng."
@@ -3345,12 +3345,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc phòng ngừa tai nạn liên quan đến chất độc hại đòi hỏi sự phối hợp chặt chẽ giữa trách nhiệm quản lí của gia đình, nhà trường và ý thức tự giác của chính học sinh.",
     "options": [
-      "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp",
-      "Chỉ cần một trong ba yếu tố là đã đủ để đảm bảo phòng ngừa hiệu quả tai nạn chất độc hại, không cần sự phối hợp của các yếu tố còn lại",
+      "Việc phối hợp giữa các yếu tố khác nhau trong công tác phòng ngừa tai nạn hoàn toàn không mang lại bất kì hiệu quả bổ sung nào",
       "Gia đình, nhà trường và ý thức tự giác của học sinh hoàn toàn không có bất kì vai trò khác biệt nào trong việc phòng ngừa tai nạn chất độc hại",
-      "Việc phối hợp giữa các yếu tố khác nhau trong công tác phòng ngừa tai nạn hoàn toàn không mang lại bất kì hiệu quả bổ sung nào"
+      "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp",
+      "Chỉ cần một trong ba yếu tố là đã đủ để đảm bảo phòng ngừa hiệu quả tai nạn chất độc hại, không cần sự phối hợp của các yếu tố còn lại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp",
     "hint": "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau trong việc phòng ngừa tai nạn chất độc hại.",
     "explanation": "Nếu thiếu sự phối hợp đồng bộ, sẽ luôn tồn tại những khoảng trống rủi ro mà chỉ riêng một yếu tố không thể bao quát hết được."
@@ -3366,12 +3366,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Tài nguyên thiên nhiên bao gồm",
     "options": [
-      "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
-      "chỉ những sản phẩm do con người tạo ra trong nhà máy",
       "chỉ các loại tiền tệ được lưu hành trong nền kinh tế",
-      "chỉ những công trình xây dựng nhân tạo của con người"
+      "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
+      "chỉ những công trình xây dựng nhân tạo của con người",
+      "chỉ những sản phẩm do con người tạo ra trong nhà máy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên",
     "hint": "Tài nguyên thiên nhiên bao gồm đất, nước, rừng, khoáng sản và các nguồn tài nguyên khác có sẵn trong tự nhiên.",
     "explanation": "Tài nguyên thiên nhiên bao gồm đất, nước, rừng, khoáng sản, không khí và các nguồn tài nguyên khác có sẵn trong tự nhiên."
@@ -3387,12 +3387,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc khai thác tài nguyên thiên nhiên một cách quá mức, không bền vững lại gây ra hậu quả nghiêm trọng không chỉ đối với môi trường mà còn đối với chính sự phát triển kinh tế lâu dài?",
     "options": [
+      "Vì sự phát triển kinh tế hoàn toàn không có bất kì mối liên hệ nào với nguồn tài nguyên thiên nhiên",
       "Tài nguyên thiên nhiên, đặc biệt loại không thể tái tạo hoặc tái tạo rất chậm, sẽ dần cạn kiệt nếu khai thác vượt quá khả năng phục hồi, khi cạn kiệt, các ngành kinh tế phụ thuộc vào tài nguyên đó sẽ mất nền tảng phát triển",
-      "Vì việc khai thác tài nguyên thiên nhiên quá mức hoàn toàn không gây ra bất kì hậu quả nào đối với môi trường hay kinh tế",
       "Vì tài nguyên thiên nhiên luôn luôn có khả năng tái tạo vô hạn, không có nguy cơ cạn kiệt dù khai thác với cường độ nào",
-      "Vì sự phát triển kinh tế hoàn toàn không có bất kì mối liên hệ nào với nguồn tài nguyên thiên nhiên"
+      "Vì việc khai thác tài nguyên thiên nhiên quá mức hoàn toàn không gây ra bất kì hậu quả nào đối với môi trường hay kinh tế"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tài nguyên thiên nhiên, đặc biệt loại không thể tái tạo hoặc tái tạo rất chậm, sẽ dần cạn kiệt nếu khai thác vượt quá khả năng phục hồi, khi cạn kiệt, các ngành kinh tế phụ thuộc vào tài nguyên đó sẽ mất nền tảng phát triển",
     "hint": "Tài nguyên thiên nhiên sẽ dần cạn kiệt nếu khai thác vượt quá khả năng phục hồi, khi cạn kiệt, các ngành kinh tế phụ thuộc vào tài nguyên đó sẽ mất nền tảng phát triển.",
     "explanation": "Nhiều loại tài nguyên không thể tái tạo hoặc tái tạo rất chậm, khai thác quá mức gây hậu quả nghiêm trọng cả về môi trường lẫn nền tảng phát triển kinh tế lâu dài phụ thuộc vào chính nguồn tài nguyên đó."
@@ -3408,12 +3408,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Khi chứng kiến bạn bè có ý định thử hút thuốc lá, học sinh nên",
     "options": [
-      "khuyên can bạn dừng lại, giải thích tác hại và báo cho người lớn nếu cần thiết",
-      "tham gia cùng bạn để thể hiện tình bạn thân thiết",
+      "khuyến khích bạn thực hiện hành vi đó nhiều hơn",
       "hoàn toàn im lặng, không có bất kì phản ứng nào",
-      "khuyến khích bạn thực hiện hành vi đó nhiều hơn"
+      "tham gia cùng bạn để thể hiện tình bạn thân thiết",
+      "khuyên can bạn dừng lại, giải thích tác hại và báo cho người lớn nếu cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "khuyên can bạn dừng lại, giải thích tác hại và báo cho người lớn nếu cần thiết",
     "hint": "Học sinh nên khuyên can bạn dừng lại, giải thích tác hại và báo cho người lớn nếu cần thiết.",
     "explanation": "Khi chứng kiến bạn bè có ý định thử hút thuốc lá, học sinh nên khuyên can bạn dừng lại, giải thích rõ những tác hại nghiêm trọng đối với sức khoẻ, đồng thời báo cho người lớn nếu tình huống cần sự can thiệp kịp thời."
@@ -3429,12 +3429,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Khi có mâu thuẫn nhỏ với bạn cùng lớp, cách ứng xử phù hợp là",
     "options": [
-      "bình tĩnh trao đổi, tìm hiểu nguyên nhân và giải quyết một cách ôn hoà, xây dựng",
-      "sử dụng bạo lực để giải quyết mâu thuẫn ngay lập tức",
+      "lan truyền thông tin sai lệch về bạn để gây tổn hại danh dự",
       "tẩy chay, cô lập bạn hoàn toàn trong tập thể lớp",
-      "lan truyền thông tin sai lệch về bạn để gây tổn hại danh dự"
+      "sử dụng bạo lực để giải quyết mâu thuẫn ngay lập tức",
+      "bình tĩnh trao đổi, tìm hiểu nguyên nhân và giải quyết một cách ôn hoà, xây dựng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bình tĩnh trao đổi, tìm hiểu nguyên nhân và giải quyết một cách ôn hoà, xây dựng",
     "hint": "Cách ứng xử phù hợp là bình tĩnh trao đổi, tìm hiểu nguyên nhân và giải quyết một cách ôn hoà, xây dựng.",
     "explanation": "Khi có mâu thuẫn nhỏ với bạn cùng lớp, cách ứng xử phù hợp là bình tĩnh trao đổi, tìm hiểu rõ nguyên nhân và cùng nhau giải quyết mâu thuẫn một cách ôn hoà, xây dựng, tránh sử dụng bạo lực hay các hành vi tiêu cực khác."
@@ -3450,12 +3450,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc đặt ra mục tiêu cải thiện điểm số một môn học cụ thể trong học kì tới, kèm theo kế hoạch ôn tập chi tiết là ví dụ về",
     "options": [
-      "việc áp dụng đúng nguyên tắc xác định mục tiêu cụ thể, có thể đo lường được, có thời hạn rõ ràng",
       "một mục tiêu hoàn toàn mơ hồ, không có bất kì tính cụ thể nào",
+      "một kế hoạch không có bất kì giá trị thực tiễn nào",
       "việc hoàn toàn không cần thiết đối với quá trình học tập của học sinh",
-      "một kế hoạch không có bất kì giá trị thực tiễn nào"
+      "việc áp dụng đúng nguyên tắc xác định mục tiêu cụ thể, có thể đo lường được, có thời hạn rõ ràng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "việc áp dụng đúng nguyên tắc xác định mục tiêu cụ thể, có thể đo lường được, có thời hạn rõ ràng",
     "hint": "Đây là ví dụ về việc áp dụng đúng nguyên tắc xác định mục tiêu cụ thể, có thể đo lường được, có thời hạn rõ ràng.",
     "explanation": "Việc đặt ra mục tiêu cải thiện điểm số môn học cụ thể kèm kế hoạch ôn tập chi tiết là ví dụ điển hình về việc áp dụng đúng nguyên tắc xác định mục tiêu cụ thể, có thể đo lường, có thời hạn rõ ràng, giúp việc thực hiện trở nên khả thi, hiệu quả hơn."
@@ -3472,9 +3472,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Khi phát hiện một chai lọ không rõ nhãn mác chứa chất lỏng lạ tại trường học, học sinh nên",
     "options": [
       "không tự ý chạm vào, mở nắp và báo ngay cho giáo viên để được xử lí an toàn",
-      "tự ý mở ra để ngửi, kiểm tra xem đó là chất gì",
       "mang về nhà để tìm hiểu thêm về chất lỏng đó",
-      "hoàn toàn phớt lờ, không có bất kì hành động nào"
+      "hoàn toàn phớt lờ, không có bất kì hành động nào",
+      "tự ý mở ra để ngửi, kiểm tra xem đó là chất gì"
     ],
     "correctIndex": 0,
     "correctAnswer": "không tự ý chạm vào, mở nắp và báo ngay cho giáo viên để được xử lí an toàn",
@@ -3513,12 +3513,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc khuyến khích học sinh tự đưa ra giải pháp cho một tình huống đạo đức giả định (thay vì chỉ được cung cấp sẵn đáp án đúng) lại giúp phát triển tư duy đạo đức một cách sâu sắc hơn?",
     "options": [
-      "Vì quá trình tự suy nghĩ, cân nhắc để đưa ra giải pháp cho một tình huống đòi hỏi học sinh phải chủ động phân tích, đánh giá các khía cạnh khác nhau của vấn đề, từ đó thực sự hiểu được lí do tại sao một cách hành xử được coi là phù hợp, thay vì chỉ đơn thuần ghi nhớ máy móc đáp án đúng mà không thực sự hiểu được bản chất, lí do đằng sau nó",
       "Vì việc khuyến khích học sinh tự đưa ra giải pháp hoàn toàn không mang lại bất kì lợi ích nào so với chỉ cung cấp sẵn đáp án đúng",
+      "Vì tư duy đạo đức của học sinh hoàn toàn không thể được phát triển thông qua bất kì hình thức thảo luận, thực hành nào",
       "Vì việc cung cấp sẵn đáp án đúng luôn luôn giúp học sinh phát triển tư duy đạo đức sâu sắc hơn nhiều so với việc để các em tự suy nghĩ",
-      "Vì tư duy đạo đức của học sinh hoàn toàn không thể được phát triển thông qua bất kì hình thức thảo luận, thực hành nào"
+      "Vì quá trình tự suy nghĩ, cân nhắc để đưa ra giải pháp cho một tình huống đòi hỏi học sinh phải chủ động phân tích, đánh giá các khía cạnh khác nhau của vấn đề, từ đó thực sự hiểu được lí do tại sao một cách hành xử được coi là phù hợp, thay vì chỉ đơn thuần ghi nhớ máy móc đáp án đúng mà không thực sự hiểu được bản chất, lí do đằng sau nó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì quá trình tự suy nghĩ, cân nhắc để đưa ra giải pháp cho một tình huống đòi hỏi học sinh phải chủ động phân tích, đánh giá các khía cạnh khác nhau của vấn đề, từ đó thực sự hiểu được lí do tại sao một cách hành xử được coi là phù hợp, thay vì chỉ đơn thuần ghi nhớ máy móc đáp án đúng mà không thực sự hiểu được bản chất, lí do đằng sau nó",
     "hint": "Quá trình tự suy nghĩ, cân nhắc đòi hỏi chủ động phân tích, đánh giá các khía cạnh khác nhau của vấn đề, từ đó thực sự hiểu được lí do đằng sau cách hành xử phù hợp, thay vì chỉ ghi nhớ máy móc đáp án đúng.",
     "explanation": "Việc khuyến khích học sinh tự đưa ra giải pháp giúp phát triển tư duy đạo đức sâu sắc hơn vì quá trình chủ động suy nghĩ, phân tích tình huống từ nhiều góc độ khác nhau trước khi đưa ra quyết định giúp học sinh thực sự thấu hiểu được bản chất, lí do sâu xa tại sao một cách ứng xử được coi là đúng đắn, phù hợp về mặt đạo đức, thay vì chỉ đơn thuần tiếp nhận, ghi nhớ một cách thụ động đáp án đã được cung cấp sẵn mà không thực sự trải qua quá trình tư duy, cân nhắc cần thiết; sự khác biệt này có ý nghĩa quan trọng vì khi học sinh thực sự hiểu được bản chất, lí do đằng sau một nguyên tắc đạo đức thông qua chính quá trình tự tư duy của mình, các em có khả năng vận dụng linh hoạt, sáng tạo nguyên tắc đó vào những tình huống mới, khác biệt trong tương lai, thay vì chỉ có thể áp dụng một cách máy móc trong đúng những tình huống giống hệt với những gì đã được học thuộc lòng trước đó."
@@ -3534,12 +3534,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc học sinh được rèn luyện năng lực tự đưa ra quyết định đạo đức trong các tình huống giả định ở trường học lại có ý nghĩa chuẩn bị quan trọng cho việc đưa ra những quyết định đạo đức phức tạp hơn khi trưởng thành, khi không còn sự hướng dẫn trực tiếp của thầy cô.",
     "options": [
+      "Năng lực tư duy đạo đức độc lập hoàn toàn không thể được rèn luyện thông qua bất kì hình thức giáo dục nào ở trường học",
       "Khi trưởng thành, một người sẽ phải đối mặt với vô số tình huống đạo đức phức tạp trong cuộc sống, công việc mà không có sẵn thầy cô hay người hướng dẫn trực tiếp đưa ra lời khuyên tức thời; việc được rèn luyện từ sớm năng lực tự phân tích tình huống, cân nhắc các khía cạnh đạo đức khác nhau và tự đưa ra quyết định phù hợp thông qua các tình huống giả định ở trường học giúp hình thành một năng lực tư duy đạo đức độc lập, có thể tiếp tục được vận dụng, phát huy hiệu quả khi phải tự mình đưa ra những quyết định đạo đức phức tạp hơn trong cuộc sống thực tế sau này",
-      "Việc rèn luyện năng lực tự đưa ra quyết định đạo đức trong các tình huống giả định ở trường học hoàn toàn không có bất kì ý nghĩa chuẩn bị nào cho tương lai",
       "Khi trưởng thành, con người sẽ luôn luôn có sẵn thầy cô hoặc người hướng dẫn trực tiếp để đưa ra mọi quyết định đạo đức thay cho mình",
-      "Năng lực tư duy đạo đức độc lập hoàn toàn không thể được rèn luyện thông qua bất kì hình thức giáo dục nào ở trường học"
+      "Việc rèn luyện năng lực tự đưa ra quyết định đạo đức trong các tình huống giả định ở trường học hoàn toàn không có bất kì ý nghĩa chuẩn bị nào cho tương lai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Khi trưởng thành, một người sẽ phải đối mặt với vô số tình huống đạo đức phức tạp trong cuộc sống, công việc mà không có sẵn thầy cô hay người hướng dẫn trực tiếp đưa ra lời khuyên tức thời; việc được rèn luyện từ sớm năng lực tự phân tích tình huống, cân nhắc các khía cạnh đạo đức khác nhau và tự đưa ra quyết định phù hợp thông qua các tình huống giả định ở trường học giúp hình thành một năng lực tư duy đạo đức độc lập, có thể tiếp tục được vận dụng, phát huy hiệu quả khi phải tự mình đưa ra những quyết định đạo đức phức tạp hơn trong cuộc sống thực tế sau này",
     "hint": "Khi trưởng thành sẽ phải đối mặt với nhiều tình huống đạo đức phức tạp mà không có thầy cô hướng dẫn trực tiếp; rèn luyện từ sớm năng lực tự phân tích, cân nhắc và quyết định giúp hình thành tư duy đạo đức độc lập.",
     "explanation": "Việc thực hành qua tình huống giả định từ sớm giúp hình thành năng lực tư duy đạo đức độc lập, bền vững, có thể tiếp tục vận dụng khi phải tự mình đưa ra quyết định phức tạp hơn trong cuộc sống thực tế khi trưởng thành."
@@ -3555,12 +3555,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc phân tích tình huống từ nhiều góc độ khác nhau trước khi đưa ra quyết định đạo đức giúp",
     "options": [
-      "đánh giá toàn diện hơn các khía cạnh liên quan, đưa ra quyết định phù hợp, cân bằng hơn",
       "hoàn toàn không mang lại bất kì lợi ích nào cho việc đưa ra quyết định",
+      "đánh giá toàn diện hơn các khía cạnh liên quan, đưa ra quyết định phù hợp, cân bằng hơn",
       "khiến việc ra quyết định trở nên chậm trễ mà không có bất kì lợi ích nào",
       "chỉ cần thiết khi tình huống hoàn toàn đơn giản, không có bất kì sự phức tạp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đánh giá toàn diện hơn các khía cạnh liên quan, đưa ra quyết định phù hợp, cân bằng hơn",
     "hint": "Việc này giúp đánh giá toàn diện hơn các khía cạnh liên quan, đưa ra quyết định phù hợp, cân bằng hơn.",
     "explanation": "Việc phân tích tình huống từ nhiều góc độ khác nhau trước khi đưa ra quyết định đạo đức giúp đánh giá toàn diện hơn các khía cạnh liên quan (như hậu quả đối với các bên khác nhau), từ đó đưa ra quyết định phù hợp, cân bằng hơn."
@@ -3577,9 +3577,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc tham khảo ý kiến của nhiều người khác nhau (thầy cô, bạn bè, người thân) trước khi đưa ra một quyết định đạo đức quan trọng lại giúp đưa ra quyết định sáng suốt hơn so với chỉ dựa vào suy nghĩ của riêng bản thân?",
     "options": [
       "Vì mỗi người, do có kinh nghiệm sống, góc nhìn khác nhau, có thể nhìn nhận được những khía cạnh của vấn đề mà bản thân người ra quyết định có thể chưa nghĩ tới, việc tổng hợp nhiều góc nhìn khác nhau giúp có được một bức tranh toàn diện hơn về tình huống trước khi đưa ra quyết định cuối cùng, giảm thiểu nguy cơ bỏ sót những yếu tố quan trọng do hạn chế trong góc nhìn cá nhân",
-      "Vì việc tham khảo ý kiến của người khác hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào suy nghĩ cá nhân",
+      "Vì mọi người đều có góc nhìn, kinh nghiệm hoàn toàn giống hệt nhau, không có bất kì sự khác biệt nào cần tham khảo",
       "Vì suy nghĩ của một cá nhân duy nhất luôn luôn đầy đủ, toàn diện hơn nhiều so với việc tổng hợp ý kiến của nhiều người khác nhau",
-      "Vì mọi người đều có góc nhìn, kinh nghiệm hoàn toàn giống hệt nhau, không có bất kì sự khác biệt nào cần tham khảo"
+      "Vì việc tham khảo ý kiến của người khác hoàn toàn không mang lại bất kì lợi ích bổ sung nào so với chỉ dựa vào suy nghĩ cá nhân"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì mỗi người, do có kinh nghiệm sống, góc nhìn khác nhau, có thể nhìn nhận được những khía cạnh của vấn đề mà bản thân người ra quyết định có thể chưa nghĩ tới, việc tổng hợp nhiều góc nhìn khác nhau giúp có được một bức tranh toàn diện hơn về tình huống trước khi đưa ra quyết định cuối cùng, giảm thiểu nguy cơ bỏ sót những yếu tố quan trọng do hạn chế trong góc nhìn cá nhân",
@@ -3618,12 +3618,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động sáng tạo là",
     "options": [
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi",
+      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
       "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc"
+      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
+      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
     "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
     "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả, năng suất cao hơn."
@@ -3640,9 +3640,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Bảo vệ lẽ phải là",
     "options": [
       "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân",
+      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện",
       "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
-      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện"
+      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân"
     ],
     "correctIndex": 0,
     "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
@@ -3660,12 +3660,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực gia đình có thể biểu hiện dưới các hình thức",
     "options": [
-      "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
+      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình",
       "chỉ duy nhất dưới hình thức bạo lực thể chất, không có hình thức nào khác",
       "hoàn toàn không có bất kì hình thức biểu hiện cụ thể nào",
-      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình"
+      "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
     "hint": "Bạo lực gia đình có thể biểu hiện dưới các hình thức bạo lực thể chất, tinh thần, kinh tế, tình dục.",
     "explanation": "Bạo lực gia đình biểu hiện dưới nhiều hình thức như bạo lực thể chất, tinh thần, kinh tế, tình dục."
@@ -3681,12 +3681,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là",
     "options": [
-      "114",
-      "111",
+      "115",
       "113",
-      "115"
+      "114",
+      "111"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "114",
     "hint": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là 114.",
     "explanation": "Số 114 là số điện thoại của lực lượng cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ tại Việt Nam."
@@ -3702,12 +3702,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tôn trọng sự đa dạng của các dân tộc lại có ý nghĩa quan trọng đối với sự ổn định, phát triển hài hoà của một quốc gia đa dân tộc như Việt Nam?",
     "options": [
-      "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại phân biệt đối xử có thể gây mâu thuẫn, chia rẽ",
-      "Vì việc tôn trọng sự đa dạng của các dân tộc hoàn toàn không có bất kì ảnh hưởng nào đến sự ổn định của quốc gia",
       "Vì các dân tộc khác nhau trong cùng một quốc gia nên hoàn toàn tách biệt, không cần đoàn kết với nhau",
-      "Vì sự phân biệt đối xử giữa các dân tộc luôn luôn giúp tăng cường sự ổn định, đoàn kết của quốc gia"
+      "Vì sự phân biệt đối xử giữa các dân tộc luôn luôn giúp tăng cường sự ổn định, đoàn kết của quốc gia",
+      "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại phân biệt đối xử có thể gây mâu thuẫn, chia rẽ",
+      "Vì việc tôn trọng sự đa dạng của các dân tộc hoàn toàn không có bất kì ảnh hưởng nào đến sự ổn định của quốc gia"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng đối với bản sắc văn hoá riêng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung, ngược lại phân biệt đối xử có thể gây mâu thuẫn, chia rẽ",
     "hint": "Khi các dân tộc cảm nhận được sự tôn trọng, công bằng, họ sẽ có ý thức gắn bó, đoàn kết hơn với cộng đồng quốc gia chung.",
     "explanation": "Sự tôn trọng bản sắc văn hoá riêng của mỗi dân tộc góp phần xây dựng tinh thần đoàn kết, tránh mâu thuẫn, chia rẽ có thể phát sinh từ kì thị."
@@ -3723,12 +3723,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc áp dụng nguyên tắc \"trả cho bản thân trước\" lại giúp việc tiết kiệm trở nên hiệu quả hơn so với chỉ tiết kiệm phần còn lại sau khi chi tiêu?",
     "options": [
-      "Nếu chỉ tiết kiệm phần còn lại sau khi chi tiêu, thường sẽ không còn lại nhiều do chi tiêu có xu hướng mở rộng để lấp đầy nguồn lực sẵn có; nếu dành riêng khoản tiết kiệm ngay từ đầu, khoản đó được đảm bảo",
+      "Vì số tiền tiết kiệm được cuối cùng luôn luôn giống hệt nhau bất kể áp dụng cách tiếp cận nào",
       "Vì việc dành ra khoản tiết kiệm ngay từ đầu hoàn toàn không có bất kì lợi ích nào so với tiết kiệm phần còn lại sau khi chi tiêu",
-      "Vì việc chi tiêu trước, tiết kiệm sau luôn luôn hiệu quả hơn nhiều so với việc tiết kiệm ngay từ đầu",
-      "Vì số tiền tiết kiệm được cuối cùng luôn luôn giống hệt nhau bất kể áp dụng cách tiếp cận nào"
+      "Nếu chỉ tiết kiệm phần còn lại sau khi chi tiêu, thường sẽ không còn lại nhiều do chi tiêu có xu hướng mở rộng để lấp đầy nguồn lực sẵn có; nếu dành riêng khoản tiết kiệm ngay từ đầu, khoản đó được đảm bảo",
+      "Vì việc chi tiêu trước, tiết kiệm sau luôn luôn hiệu quả hơn nhiều so với việc tiết kiệm ngay từ đầu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nếu chỉ tiết kiệm phần còn lại sau khi chi tiêu, thường sẽ không còn lại nhiều do chi tiêu có xu hướng mở rộng để lấp đầy nguồn lực sẵn có; nếu dành riêng khoản tiết kiệm ngay từ đầu, khoản đó được đảm bảo",
     "hint": "Nếu chỉ tiết kiệm phần còn lại sau chi tiêu, thường không còn lại nhiều do chi tiêu có xu hướng mở rộng; dành riêng khoản tiết kiệm ngay từ đầu đảm bảo được khoản đó.",
     "explanation": "Chi tiêu có xu hướng mở rộng để lấp đầy nguồn lực sẵn có, dành riêng khoản tiết kiệm trước buộc phần chi tiêu còn lại phải điều chỉnh trong phạm vi hẹp hơn."
@@ -3744,12 +3744,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao chính sách bình đẳng, đoàn kết dân tộc của Nhà nước Việt Nam lại phản ánh sự nhận thức đúng đắn về mối quan hệ giữa tôn trọng đa dạng văn hoá và công bằng xã hội thực chất.",
     "options": [
-      "Chính sách này thể hiện nhận thức rằng tôn trọng đa dạng văn hoá không chỉ dừng ở thái độ mà cần đi kèm hành động thực chất nhằm thu hẹp khoảng cách phát triển kinh tế - xã hội giữa các vùng, các dân tộc",
-      "Chính sách bình đẳng, đoàn kết dân tộc của Nhà nước Việt Nam hoàn toàn không có bất kì ý nghĩa hay tác dụng thực tiễn nào",
       "Việc tôn trọng đa dạng văn hoá hoàn toàn không cần đi kèm với bất kì hành động thực chất nào về mặt kinh tế - xã hội",
-      "Mọi dân tộc ở Việt Nam đều hoàn toàn có điều kiện phát triển kinh tế - xã hội giống hệt nhau, không cần bất kì chính sách hỗ trợ nào"
+      "Mọi dân tộc ở Việt Nam đều hoàn toàn có điều kiện phát triển kinh tế - xã hội giống hệt nhau, không cần bất kì chính sách hỗ trợ nào",
+      "Chính sách này thể hiện nhận thức rằng tôn trọng đa dạng văn hoá không chỉ dừng ở thái độ mà cần đi kèm hành động thực chất nhằm thu hẹp khoảng cách phát triển kinh tế - xã hội giữa các vùng, các dân tộc",
+      "Chính sách bình đẳng, đoàn kết dân tộc của Nhà nước Việt Nam hoàn toàn không có bất kì ý nghĩa hay tác dụng thực tiễn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Chính sách này thể hiện nhận thức rằng tôn trọng đa dạng văn hoá không chỉ dừng ở thái độ mà cần đi kèm hành động thực chất nhằm thu hẹp khoảng cách phát triển kinh tế - xã hội giữa các vùng, các dân tộc",
     "hint": "Chính sách này thể hiện nhận thức rằng tôn trọng đa dạng văn hoá cần đi kèm hành động thực chất nhằm thu hẹp khoảng cách phát triển kinh tế - xã hội giữa các dân tộc.",
     "explanation": "Nếu chỉ tôn trọng về mặt hình thức mà bỏ qua chênh lệch phát triển thực tế, sự tôn trọng đó vẫn chưa đảm bảo được công bằng xã hội thực chất cho các dân tộc thiểu số."
@@ -3765,12 +3765,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc phòng ngừa tai nạn liên quan đến chất độc hại đòi hỏi sự phối hợp chặt chẽ giữa trách nhiệm quản lí của gia đình, nhà trường và ý thức tự giác của chính học sinh.",
     "options": [
-      "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp",
+      "Việc phối hợp giữa các yếu tố khác nhau trong công tác phòng ngừa tai nạn hoàn toàn không mang lại bất kì hiệu quả bổ sung nào",
       "Chỉ cần một trong ba yếu tố là đã đủ để đảm bảo phòng ngừa hiệu quả tai nạn chất độc hại, không cần sự phối hợp của các yếu tố còn lại",
       "Gia đình, nhà trường và ý thức tự giác của học sinh hoàn toàn không có bất kì vai trò khác biệt nào trong việc phòng ngừa tai nạn chất độc hại",
-      "Việc phối hợp giữa các yếu tố khác nhau trong công tác phòng ngừa tai nạn hoàn toàn không mang lại bất kì hiệu quả bổ sung nào"
+      "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau: gia đình quản lí hoá chất sinh hoạt, nhà trường giám sát an toàn thí nghiệm, ý thức tự giác của học sinh là yếu tố quyết định khi không có giám sát trực tiếp",
     "hint": "Mỗi yếu tố đóng vai trò bổ trợ, không thể thay thế hoàn toàn cho nhau trong việc phòng ngừa tai nạn chất độc hại.",
     "explanation": "Nếu thiếu sự phối hợp đồng bộ giữa gia đình, nhà trường, và ý thức tự giác của học sinh, sẽ luôn tồn tại những khoảng trống rủi ro mà chỉ riêng một yếu tố không thể bao quát hết."
@@ -3787,9 +3787,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Bạo lực kinh tế trong gia đình có thể biểu hiện qua hành vi",
     "options": [
       "kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết",
+      "chỉ xảy ra ở những gia đình có điều kiện kinh tế đặc biệt khó khăn",
       "chia sẻ, quản lí tài chính gia đình một cách công bằng, hợp lí giữa các thành viên",
-      "hoàn toàn không có bất kì ảnh hưởng nào đến đời sống của các thành viên trong gia đình",
-      "chỉ xảy ra ở những gia đình có điều kiện kinh tế đặc biệt khó khăn"
+      "hoàn toàn không có bất kì ảnh hưởng nào đến đời sống của các thành viên trong gia đình"
     ],
     "correctIndex": 0,
     "correctAnswer": "kiểm soát tài chính một cách bất hợp lí, không cho thành viên khác được tiếp cận nguồn lực kinh tế cần thiết",
@@ -3808,8 +3808,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc chia nhỏ một mục tiêu lớn, dài hạn thành nhiều mục tiêu nhỏ hơn, ngắn hạn lại giúp tăng khả năng thực hiện thành công mục tiêu tổng thể?",
     "options": [
       "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực, thay vì cảm thấy choáng ngợp, dễ nản lòng khi chỉ nhìn vào mục tiêu lớn, xa vời",
-      "Vì việc chia nhỏ mục tiêu lớn thành nhiều mục tiêu nhỏ hơn hoàn toàn không mang lại bất kì lợi ích nào",
       "Vì mục tiêu lớn, dài hạn luôn luôn dễ thực hiện hơn nhiều so với các mục tiêu nhỏ, ngắn hạn",
+      "Vì việc chia nhỏ mục tiêu lớn thành nhiều mục tiêu nhỏ hơn hoàn toàn không mang lại bất kì lợi ích nào",
       "Vì việc duy trì động lực trong quá trình thực hiện mục tiêu hoàn toàn không liên quan gì đến cách thức chia nhỏ mục tiêu"
     ],
     "correctIndex": 0,
@@ -3828,12 +3828,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việt Nam là quốc gia có bao nhiêu dân tộc anh em cùng sinh sống?",
     "options": [
-      "54 dân tộc",
       "Chỉ có 1 dân tộc duy nhất",
+      "Hơn 200 dân tộc",
       "2 dân tộc",
-      "Hơn 200 dân tộc"
+      "54 dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "54 dân tộc",
     "hint": "Việt Nam là quốc gia có 54 dân tộc anh em cùng sinh sống.",
     "explanation": "Việt Nam có 54 dân tộc anh em cùng sinh sống, mỗi dân tộc có những nét văn hoá, phong tục riêng."
@@ -3871,9 +3871,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Khi phát hiện vật thể lạ nghi là bom, mìn, vật liệu nổ, học sinh nên",
     "options": [
       "tránh xa, không chạm vào và báo ngay cho người lớn hoặc cơ quan chức năng",
+      "hoàn toàn phớt lờ, không có bất kì hành động nào liên quan",
       "tự mình đến gần để kiểm tra, xác định xem đó có phải là vật liệu nổ hay không",
-      "nhặt lên để mang về nhà tìm hiểu thêm về vật thể đó",
-      "hoàn toàn phớt lờ, không có bất kì hành động nào liên quan"
+      "nhặt lên để mang về nhà tìm hiểu thêm về vật thể đó"
     ],
     "correctIndex": 0,
     "correctAnswer": "tránh xa, không chạm vào và báo ngay cho người lớn hoặc cơ quan chức năng",
@@ -3891,12 +3891,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc dán nhãn rõ ràng, đầy đủ thông tin trên các loại hoá chất tại gia đình có vai trò",
     "options": [
-      "giúp phòng ngừa nguy cơ nhầm lẫn với thực phẩm, đồ uống gây ngộ độc",
+      "khiến việc sử dụng hoá chất trở nên phức tạp hơn không cần thiết",
       "hoàn toàn không có bất kì tác dụng nào trong việc phòng ngừa tai nạn",
       "chỉ có ý nghĩa về mặt hình thức, không liên quan đến an toàn",
-      "khiến việc sử dụng hoá chất trở nên phức tạp hơn không cần thiết"
+      "giúp phòng ngừa nguy cơ nhầm lẫn với thực phẩm, đồ uống gây ngộ độc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp phòng ngừa nguy cơ nhầm lẫn với thực phẩm, đồ uống gây ngộ độc",
     "hint": "Việc này giúp phòng ngừa nguy cơ nhầm lẫn với thực phẩm, đồ uống gây ngộ độc.",
     "explanation": "Nhãn mác rõ ràng giúp mọi người dễ dàng phân biệt, tránh nhầm lẫn nguy hiểm giữa hoá chất và thực phẩm."
@@ -3912,12 +3912,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao sự im lặng, thờ ơ trước hành vi sai trái đôi khi lại được coi là một hình thức gián tiếp tiếp tay, dung túng cho hành vi đó tiếp diễn?",
     "options": [
-      "Khi một người chứng kiến hành vi sai trái nhưng im lặng, không can thiệp, sự im lặng đó có thể gửi tín hiệu ngầm rằng hành vi đó được chấp nhận, khiến người thực hiện hành vi sai trái cảm thấy được khuyến khích tiếp tục",
       "Vì sự im lặng, thờ ơ trước hành vi sai trái hoàn toàn không có bất kì ảnh hưởng nào đến việc hành vi đó có tiếp diễn hay không",
-      "Vì việc lên tiếng, can thiệp trước hành vi sai trái luôn luôn khiến tình hình trở nên tồi tệ hơn so với việc im lặng",
-      "Vì người thực hiện hành vi sai trái hoàn toàn không bị ảnh hưởng bởi phản ứng của những người xung quanh"
+      "Khi một người chứng kiến hành vi sai trái nhưng im lặng, không can thiệp, sự im lặng đó có thể gửi tín hiệu ngầm rằng hành vi đó được chấp nhận, khiến người thực hiện hành vi sai trái cảm thấy được khuyến khích tiếp tục",
+      "Vì người thực hiện hành vi sai trái hoàn toàn không bị ảnh hưởng bởi phản ứng của những người xung quanh",
+      "Vì việc lên tiếng, can thiệp trước hành vi sai trái luôn luôn khiến tình hình trở nên tồi tệ hơn so với việc im lặng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Khi một người chứng kiến hành vi sai trái nhưng im lặng, không can thiệp, sự im lặng đó có thể gửi tín hiệu ngầm rằng hành vi đó được chấp nhận, khiến người thực hiện hành vi sai trái cảm thấy được khuyến khích tiếp tục",
     "hint": "Sự im lặng có thể gửi tín hiệu ngầm rằng hành vi sai trái đó được chấp nhận, khiến người thực hiện cảm thấy được khuyến khích tiếp tục.",
     "explanation": "Không có phản ứng, sự can thiệp nào có thể vô tình tạo cảm giác an toàn để người gây ra hành vi sai trái tiếp tục thực hiện mà không lo sợ bị ngăn chặn."
@@ -3933,12 +3933,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc để nhiều thiết bị điện cùng cắm chung vào một ổ cắm điện duy nhất lại tiềm ẩn nguy cơ gây chập cháy?",
     "options": [
-      "Khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ",
-      "Vì việc cắm nhiều thiết bị điện vào cùng một ổ cắm hoàn toàn không gây ra bất kì nguy cơ nào về chập cháy",
+      "Vì hiện tượng quá tải điện hoàn toàn không có bất kì mối liên hệ nào với nguy cơ cháy nổ",
       "Vì ổ cắm điện luôn luôn có khả năng chịu tải vô hạn, không có bất kì giới hạn công suất nào",
-      "Vì hiện tượng quá tải điện hoàn toàn không có bất kì mối liên hệ nào với nguy cơ cháy nổ"
+      "Khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ",
+      "Vì việc cắm nhiều thiết bị điện vào cùng một ổ cắm hoàn toàn không gây ra bất kì nguy cơ nào về chập cháy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khi nhiều thiết bị điện cùng hoạt động, tổng công suất tiêu thụ điện có thể vượt quá khả năng chịu tải an toàn của ổ cắm và dây dẫn điện, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ",
     "hint": "Tổng công suất tiêu thụ có thể vượt quá khả năng chịu tải an toàn, gây quá tải, sinh nhiệt quá mức, có thể dẫn đến chập điện, cháy nổ.",
     "explanation": "Mỗi ổ cắm có giới hạn công suất chịu tải nhất định, vượt quá giới hạn đó dễ gây sinh nhiệt quá mức tại điểm tiếp xúc, dẫn đến chập cháy."
@@ -3976,9 +3976,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Đánh giá vì sao việc học sinh được rèn luyện năng lực tự đưa ra quyết định đạo đức trong các tình huống giả định ở trường học lại có ý nghĩa chuẩn bị quan trọng cho việc đưa ra những quyết định đạo đức phức tạp hơn khi trưởng thành.",
     "options": [
       "Khi trưởng thành sẽ phải đối mặt với nhiều tình huống đạo đức phức tạp mà không có thầy cô hướng dẫn trực tiếp; rèn luyện từ sớm năng lực tự phân tích, cân nhắc và quyết định giúp hình thành tư duy đạo đức độc lập",
-      "Việc rèn luyện năng lực tự đưa ra quyết định đạo đức trong các tình huống giả định ở trường học hoàn toàn không có bất kì ý nghĩa chuẩn bị nào cho tương lai",
+      "Năng lực tư duy đạo đức độc lập hoàn toàn không thể được rèn luyện thông qua bất kì hình thức giáo dục nào ở trường học",
       "Khi trưởng thành, con người sẽ luôn luôn có sẵn thầy cô hoặc người hướng dẫn trực tiếp để đưa ra mọi quyết định đạo đức thay cho mình",
-      "Năng lực tư duy đạo đức độc lập hoàn toàn không thể được rèn luyện thông qua bất kì hình thức giáo dục nào ở trường học"
+      "Việc rèn luyện năng lực tự đưa ra quyết định đạo đức trong các tình huống giả định ở trường học hoàn toàn không có bất kì ý nghĩa chuẩn bị nào cho tương lai"
     ],
     "correctIndex": 0,
     "correctAnswer": "Khi trưởng thành sẽ phải đối mặt với nhiều tình huống đạo đức phức tạp mà không có thầy cô hướng dẫn trực tiếp; rèn luyện từ sớm năng lực tự phân tích, cân nhắc và quyết định giúp hình thành tư duy đạo đức độc lập",
@@ -3996,12 +3996,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tổ chức các buổi tuyên truyền, giáo dục về phòng, chống bạo lực gia đình tại trường học có ý nghĩa",
     "options": [
-      "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
+      "khiến học sinh trở nên hoang mang, lo sợ một cách không cần thiết",
       "hoàn toàn không mang lại bất kì lợi ích nào cho học sinh",
-      "chỉ nên thực hiện khi có trường hợp bạo lực gia đình xảy ra ngay tại lớp học",
-      "khiến học sinh trở nên hoang mang, lo sợ một cách không cần thiết"
+      "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
+      "chỉ nên thực hiện khi có trường hợp bạo lực gia đình xảy ra ngay tại lớp học"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp",
     "hint": "Việc này nâng cao nhận thức của học sinh về vấn đề này, giúp các em biết cách nhận biết, ứng phó phù hợp.",
     "explanation": "Việc tuyên truyền, giáo dục nâng cao nhận thức của học sinh, giúp các em biết cách nhận biết dấu hiệu, ứng phó phù hợp khi cần thiết."
@@ -4017,12 +4017,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc rèn luyện thói quen bảo vệ lẽ phải từ những tình huống nhỏ trong đời sống học đường lại có ý nghĩa quan trọng trong việc hình thành nên những công dân có trách nhiệm khi trưởng thành?",
     "options": [
-      "Rèn luyện thói quen bảo vệ lẽ phải từ tình huống nhỏ giúp học sinh tích luỹ sự tự tin, bản lĩnh, kĩ năng lên tiếng trước cái sai, những trải nghiệm này có xu hướng trở thành phẩm chất đạo đức bền vững khi trưởng thành",
       "Việc rèn luyện thói quen bảo vệ lẽ phải từ những tình huống nhỏ trong đời sống học đường hoàn toàn không có bất kì ý nghĩa nào đối với việc hình thành nhân cách sau này",
       "Bảo vệ lẽ phải trong những tình huống nhỏ ở trường học hoàn toàn không có bất kì mối liên hệ nào với việc đấu tranh cho công lí trong xã hội khi trưởng thành",
-      "Học sinh không cần thiết phải rèn luyện bất kì thói quen đạo đức nào từ khi còn nhỏ, những phẩm chất này sẽ tự nhiên hình thành khi trưởng thành mà không cần bất kì sự rèn luyện nào"
+      "Học sinh không cần thiết phải rèn luyện bất kì thói quen đạo đức nào từ khi còn nhỏ, những phẩm chất này sẽ tự nhiên hình thành khi trưởng thành mà không cần bất kì sự rèn luyện nào",
+      "Rèn luyện thói quen bảo vệ lẽ phải từ tình huống nhỏ giúp học sinh tích luỹ sự tự tin, bản lĩnh, kĩ năng lên tiếng trước cái sai, những trải nghiệm này có xu hướng trở thành phẩm chất đạo đức bền vững khi trưởng thành"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Rèn luyện thói quen bảo vệ lẽ phải từ tình huống nhỏ giúp học sinh tích luỹ sự tự tin, bản lĩnh, kĩ năng lên tiếng trước cái sai, những trải nghiệm này có xu hướng trở thành phẩm chất đạo đức bền vững khi trưởng thành",
     "hint": "Rèn luyện thói quen từ những tình huống nhỏ giúp tích luỹ sự tự tin, bản lĩnh và kĩ năng cần thiết để lên tiếng trước cái sai, những trải nghiệm này có xu hướng trở thành phẩm chất đạo đức bền vững.",
     "explanation": "Những trải nghiệm tích luỹ qua nhiều tình huống nhỏ trong đời sống học đường có xu hướng kết tinh thành phẩm chất đạo đức bền vững, tạo nền tảng để đứng lên bảo vệ công lí khi trưởng thành."
@@ -4060,8 +4060,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Nghĩa vụ lao động của công dân bao gồm",
     "options": [
       "tuân thủ pháp luật lao động, thực hiện đúng các quy định về hợp đồng lao động",
-      "hoàn toàn không cần tuân thủ bất kì quy định pháp luật nào liên quan đến lao động",
       "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước",
+      "hoàn toàn không cần tuân thủ bất kì quy định pháp luật nào liên quan đến lao động",
       "chỉ áp dụng đối với người sử dụng lao động, không áp dụng cho người lao động"
     ],
     "correctIndex": 0,
@@ -4080,12 +4080,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động (trừ một số công việc đặc thù được pháp luật cho phép) là",
     "options": [
-      "15 tuổi",
-      "5 tuổi",
       "10 tuổi",
-      "25 tuổi"
+      "5 tuổi",
+      "25 tuổi",
+      "15 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "15 tuổi",
     "hint": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi.",
     "explanation": "Pháp luật lao động Việt Nam quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi (trừ một số công việc đặc thù, nhẹ nhàng được pháp luật cho phép áp dụng với độ tuổi thấp hơn trong điều kiện cụ thể)."
@@ -4101,12 +4101,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc sử dụng lao động trẻ em dưới độ tuổi quy định, làm những công việc nặng nhọc, độc hại là hành vi",
     "options": [
-      "vi phạm pháp luật lao động, gây ảnh hưởng nghiêm trọng đến sự phát triển của trẻ em",
       "hoàn toàn hợp pháp nếu được sự đồng ý của cha mẹ trẻ",
       "chỉ vi phạm khi trẻ em từ chối thực hiện công việc đó",
-      "không gây ra bất kì ảnh hưởng nào đến trẻ em"
+      "không gây ra bất kì ảnh hưởng nào đến trẻ em",
+      "vi phạm pháp luật lao động, gây ảnh hưởng nghiêm trọng đến sự phát triển của trẻ em"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "vi phạm pháp luật lao động, gây ảnh hưởng nghiêm trọng đến sự phát triển của trẻ em",
     "hint": "Đây là hành vi vi phạm pháp luật lao động, gây ảnh hưởng nghiêm trọng đến sự phát triển của trẻ em.",
     "explanation": "Việc sử dụng lao động trẻ em dưới độ tuổi quy định, làm những công việc nặng nhọc, độc hại là hành vi vi phạm nghiêm trọng pháp luật lao động, gây ảnh hưởng tiêu cực đến sự phát triển thể chất, tinh thần của trẻ em."
@@ -4185,12 +4185,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc trả lương công bằng, tương xứng với công sức lao động là nghĩa vụ của",
     "options": [
-      "người sử dụng lao động đối với người lao động theo quy định pháp luật",
       "chỉ là một hành động tự nguyện, không có bất kì ràng buộc pháp lí nào",
+      "người sử dụng lao động đối với người lao động theo quy định pháp luật",
       "hoàn toàn không cần thiết trong quan hệ lao động",
       "chỉ áp dụng khi người sử dụng lao động có đủ điều kiện tài chính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "người sử dụng lao động đối với người lao động theo quy định pháp luật",
     "hint": "Đây là nghĩa vụ của người sử dụng lao động đối với người lao động theo quy định pháp luật.",
     "explanation": "Việc trả lương công bằng, tương xứng với công sức lao động là nghĩa vụ bắt buộc của người sử dụng lao động đối với người lao động theo quy định của pháp luật lao động."
@@ -4228,9 +4228,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Bảo hiểm xã hội, bảo hiểm y tế là chế độ mà người lao động",
     "options": [
       "được hưởng theo quy định pháp luật khi tham gia quan hệ lao động chính thức",
-      "hoàn toàn không được hưởng dưới bất kì hình thức nào",
+      "chỉ áp dụng đối với lao động làm việc tại nước ngoài",
       "chỉ được hưởng khi tự nguyện đóng góp thêm một khoản phí rất lớn",
-      "chỉ áp dụng đối với lao động làm việc tại nước ngoài"
+      "hoàn toàn không được hưởng dưới bất kì hình thức nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "được hưởng theo quy định pháp luật khi tham gia quan hệ lao động chính thức",
@@ -4248,12 +4248,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hợp đồng lao động là",
     "options": [
-      "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
       "chỉ là một lời hứa miệng, không cần bất kì văn bản ghi nhận nào",
-      "văn bản hoàn toàn không có bất kì giá trị pháp lí nào",
-      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước"
+      "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
+      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước",
+      "văn bản hoàn toàn không có bất kì giá trị pháp lí nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
     "hint": "Hợp đồng lao động là thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc.",
     "explanation": "Hợp đồng lao động là sự thoả thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động."
@@ -4269,12 +4269,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc kí kết hợp đồng lao động bằng văn bản có ý nghĩa",
     "options": [
-      "ghi nhận rõ ràng quyền, nghĩa vụ của các bên, làm căn cứ pháp lí khi có tranh chấp xảy ra",
       "hoàn toàn không mang lại bất kì lợi ích nào so với thoả thuận miệng",
       "chỉ cần thiết đối với những công việc có mức lương rất cao",
+      "ghi nhận rõ ràng quyền, nghĩa vụ của các bên, làm căn cứ pháp lí khi có tranh chấp xảy ra",
       "khiến quan hệ lao động trở nên phức tạp một cách không cần thiết"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ghi nhận rõ ràng quyền, nghĩa vụ của các bên, làm căn cứ pháp lí khi có tranh chấp xảy ra",
     "hint": "Việc này ghi nhận rõ ràng quyền, nghĩa vụ của các bên, làm căn cứ pháp lí khi có tranh chấp xảy ra.",
     "explanation": "Việc kí kết hợp đồng lao động bằng văn bản có ý nghĩa ghi nhận rõ ràng, cụ thể quyền, nghĩa vụ của cả người lao động và người sử dụng lao động, làm căn cứ pháp lí quan trọng để giải quyết khi có tranh chấp phát sinh."
@@ -4290,12 +4290,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Nội dung cơ bản của hợp đồng lao động bao gồm",
     "options": [
+      "hoàn toàn không cần quy định về công việc cụ thể phải thực hiện",
       "công việc phải làm, thời hạn hợp đồng, mức lương, thời gian làm việc, nghỉ ngơi",
       "chỉ bao gồm duy nhất thông tin về mức lương, không có bất kì nội dung nào khác",
-      "hoàn toàn không cần quy định về công việc cụ thể phải thực hiện",
       "chỉ cần ghi tên của người lao động, không cần bất kì thông tin nào khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "công việc phải làm, thời hạn hợp đồng, mức lương, thời gian làm việc, nghỉ ngơi",
     "hint": "Nội dung cơ bản bao gồm công việc phải làm, thời hạn hợp đồng, mức lương, thời gian làm việc, nghỉ ngơi.",
     "explanation": "Nội dung cơ bản của hợp đồng lao động bao gồm công việc phải làm, thời hạn hợp đồng, mức lương, thời gian làm việc, nghỉ ngơi và các điều khoản khác về quyền, nghĩa vụ của các bên."
@@ -4311,12 +4311,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc một bên đơn phương vi phạm các điều khoản đã cam kết trong hợp đồng lao động có thể dẫn đến",
     "options": [
-      "bị xử lí theo quy định của pháp luật, phải bồi thường thiệt hại nếu gây ra tổn hại cho bên kia",
       "hoàn toàn không có bất kì hậu quả pháp lí nào",
+      "bị xử lí theo quy định của pháp luật, phải bồi thường thiệt hại nếu gây ra tổn hại cho bên kia",
       "chỉ cần xin lỗi bằng miệng là có thể tiếp tục thực hiện hợp đồng bình thường",
       "được pháp luật hoàn toàn ủng hộ, khuyến khích thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "bị xử lí theo quy định của pháp luật, phải bồi thường thiệt hại nếu gây ra tổn hại cho bên kia",
     "hint": "Việc này có thể dẫn đến bị xử lí theo quy định của pháp luật, phải bồi thường thiệt hại nếu gây ra tổn hại.",
     "explanation": "Việc một bên đơn phương vi phạm các điều khoản đã cam kết trong hợp đồng lao động có thể dẫn đến bị xử lí theo quy định của pháp luật, phải bồi thường thiệt hại nếu hành vi vi phạm đó gây ra tổn hại cho bên còn lại."
@@ -4374,12 +4374,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc thiếu kiến thức pháp luật lao động cơ bản lại đặt người lao động, đặc biệt là lao động trẻ, mới bắt đầu tham gia thị trường lao động, vào thế bất lợi khi thương lượng, kí kết hợp đồng lao động.",
     "options": [
-      "Kiến thức pháp luật lao động cung cấp cho người lao động một khung tham chiếu quan trọng để nhận biết được đâu là những quyền lợi hợp pháp mà mình được hưởng, đâu là những điều khoản bất hợp lí, thậm chí vi phạm pháp luật mà người sử dụng lao động có thể cố tình đưa vào hợp đồng; nếu thiếu kiến thức nền tảng này, người lao động, đặc biệt là lao động trẻ, mới bắt đầu tham gia thị trường lao động, thiếu kinh nghiệm thực tế, dễ rơi vào thế bị động, khó nhận biết được những điều khoản bất lợi, thậm chí có thể bị lợi dụng, chấp nhận những điều kiện làm việc không công bằng mà không hề hay biết quyền lợi chính đáng của mình đang bị xâm phạm",
+      "Người sử dụng lao động hoàn toàn không bao giờ đưa ra những điều khoản bất lợi, không công bằng trong hợp đồng lao động",
       "Việc thiếu kiến thức pháp luật lao động hoàn toàn không gây ra bất kì bất lợi nào cho người lao động khi thương lượng, kí kết hợp đồng",
       "Lao động trẻ, mới bắt đầu tham gia thị trường lao động luôn luôn có đầy đủ kiến thức, kinh nghiệm để tự bảo vệ quyền lợi của mình mà không cần bất kì kiến thức pháp luật bổ sung nào",
-      "Người sử dụng lao động hoàn toàn không bao giờ đưa ra những điều khoản bất lợi, không công bằng trong hợp đồng lao động"
+      "Kiến thức pháp luật lao động cung cấp cho người lao động một khung tham chiếu quan trọng để nhận biết được đâu là những quyền lợi hợp pháp mà mình được hưởng, đâu là những điều khoản bất hợp lí, thậm chí vi phạm pháp luật mà người sử dụng lao động có thể cố tình đưa vào hợp đồng; nếu thiếu kiến thức nền tảng này, người lao động, đặc biệt là lao động trẻ, mới bắt đầu tham gia thị trường lao động, thiếu kinh nghiệm thực tế, dễ rơi vào thế bị động, khó nhận biết được những điều khoản bất lợi, thậm chí có thể bị lợi dụng, chấp nhận những điều kiện làm việc không công bằng mà không hề hay biết quyền lợi chính đáng của mình đang bị xâm phạm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Kiến thức pháp luật lao động cung cấp cho người lao động một khung tham chiếu quan trọng để nhận biết được đâu là những quyền lợi hợp pháp mà mình được hưởng, đâu là những điều khoản bất hợp lí, thậm chí vi phạm pháp luật mà người sử dụng lao động có thể cố tình đưa vào hợp đồng; nếu thiếu kiến thức nền tảng này, người lao động, đặc biệt là lao động trẻ, mới bắt đầu tham gia thị trường lao động, thiếu kinh nghiệm thực tế, dễ rơi vào thế bị động, khó nhận biết được những điều khoản bất lợi, thậm chí có thể bị lợi dụng, chấp nhận những điều kiện làm việc không công bằng mà không hề hay biết quyền lợi chính đáng của mình đang bị xâm phạm",
     "hint": "Kiến thức pháp luật lao động cung cấp khung tham chiếu để nhận biết đâu là quyền lợi hợp pháp, đâu là điều khoản bất hợp lí; thiếu kiến thức này, lao động trẻ dễ rơi vào thế bị động, khó nhận biết điều khoản bất lợi.",
     "explanation": "Việc thiếu kiến thức pháp luật lao động cơ bản đặt người lao động, đặc biệt là lao động trẻ mới bắt đầu tham gia thị trường lao động, vào thế bất lợi vì kiến thức pháp luật lao động đóng vai trò như một khung tham chiếu quan trọng, thiết yếu giúp người lao động có khả năng nhận biết, phân biệt được một cách rõ ràng đâu là những quyền lợi hợp pháp, chính đáng mà bản thân mình được hưởng theo quy định của pháp luật (như mức lương tối thiểu, thời gian làm việc, các chế độ phúc lợi cơ bản), và đâu là những điều khoản có thể mang tính bất hợp lí, thậm chí vi phạm pháp luật mà người sử dụng lao động, vì nhiều lí do khác nhau, có thể cố tình đưa vào nội dung hợp đồng nhằm giảm bớt trách nhiệm hoặc tăng lợi ích của mình; nếu người lao động thiếu đi nền tảng kiến thức pháp luật cơ bản này, đặc biệt là những lao động trẻ, mới lần đầu tham gia vào thị trường lao động, chưa có nhiều kinh nghiệm thực tế trong việc thương lượng, đàm phán các điều khoản hợp đồng, họ dễ rơi vào một thế bị động, thiếu tự tin và khó có khả năng nhận biết một cách chính xác đâu là những điều khoản đang gây bất lợi, thậm chí xâm phạm đến quyền lợi hợp pháp của chính mình được nêu trong bản dự thảo hợp đồng; hậu quả tiềm tàng là những lao động trẻ thiếu kiến thức này có nguy cơ bị lợi dụng, vô tình chấp nhận những điều kiện làm việc không công bằng, bất lợi cho bản thân mà không hề nhận thức được rằng quyền lợi chính đáng của mình đang bị xâm phạm ngay tại thời điểm kí kết hợp đồng; chính vì những rủi ro tiềm tàng này, việc trang bị đầy đủ kiến thức pháp luật lao động cơ bản cho người lao động, đặc biệt là thế hệ trẻ chuẩn bị bước vào thị trường lao động, có ý nghĩa quan trọng trong việc giúp họ tự tin, chủ động hơn trong việc bảo vệ quyền lợi hợp pháp của chính mình."
@@ -4458,12 +4458,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động chưa thành niên là",
     "options": [
-      "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
-      "người lao động đã đủ 18 tuổi trở lên, không có bất kì quy định đặc biệt nào",
       "người hoàn toàn không được phép tham gia bất kì hoạt động lao động nào",
-      "chỉ áp dụng đối với người lao động làm việc trong lĩnh vực nông nghiệp"
+      "người lao động đã đủ 18 tuổi trở lên, không có bất kì quy định đặc biệt nào",
+      "chỉ áp dụng đối với người lao động làm việc trong lĩnh vực nông nghiệp",
+      "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
     "hint": "Lao động chưa thành niên là người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt.",
     "explanation": "Lao động chưa thành niên là người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt (như thời gian làm việc, loại công việc được phép) nhằm bảo vệ sự phát triển toàn diện của các em."
@@ -4479,12 +4479,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật quy định lao động chưa thành niên không được làm những công việc",
     "options": [
-      "nặng nhọc, độc hại, nguy hiểm hoặc ảnh hưởng xấu đến nhân cách của các em",
-      "nhẹ nhàng, phù hợp với sức khoẻ và độ tuổi của các em",
       "có tính chất giáo dục, rèn luyện kĩ năng phù hợp với lứa tuổi",
-      "được thực hiện trong thời gian ngắn, có sự giám sát của người lớn"
+      "nhẹ nhàng, phù hợp với sức khoẻ và độ tuổi của các em",
+      "được thực hiện trong thời gian ngắn, có sự giám sát của người lớn",
+      "nặng nhọc, độc hại, nguy hiểm hoặc ảnh hưởng xấu đến nhân cách của các em"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "nặng nhọc, độc hại, nguy hiểm hoặc ảnh hưởng xấu đến nhân cách của các em",
     "hint": "Pháp luật quy định không được làm những công việc nặng nhọc, độc hại, nguy hiểm hoặc ảnh hưởng xấu đến nhân cách.",
     "explanation": "Pháp luật quy định lao động chưa thành niên không được làm những công việc nặng nhọc, độc hại, nguy hiểm hoặc những công việc có thể ảnh hưởng xấu đến nhân cách, sự phát triển của các em."
@@ -4500,12 +4500,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Thời gian làm việc của lao động chưa thành niên theo quy định pháp luật thường",
     "options": [
-      "bị giới hạn ngắn hơn so với người lao động đã thành niên để đảm bảo sức khoẻ, việc học tập",
       "không có bất kì giới hạn nào, có thể làm việc không giới hạn thời gian",
+      "hoàn toàn giống hệt như người lao động đã thành niên, không có bất kì sự khác biệt nào",
       "luôn luôn dài hơn nhiều so với người lao động đã thành niên",
-      "hoàn toàn giống hệt như người lao động đã thành niên, không có bất kì sự khác biệt nào"
+      "bị giới hạn ngắn hơn so với người lao động đã thành niên để đảm bảo sức khoẻ, việc học tập"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "bị giới hạn ngắn hơn so với người lao động đã thành niên để đảm bảo sức khoẻ, việc học tập",
     "hint": "Thời gian làm việc thường bị giới hạn ngắn hơn so với người lao động đã thành niên để đảm bảo sức khoẻ, việc học tập.",
     "explanation": "Thời gian làm việc của lao động chưa thành niên theo quy định pháp luật thường bị giới hạn ngắn hơn so với người lao động đã thành niên, nhằm đảm bảo sức khoẻ và thời gian dành cho việc học tập của các em."
@@ -4521,12 +4521,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc phát hiện một cơ sở sản xuất sử dụng lao động trẻ em trái quy định pháp luật, học sinh nên",
     "options": [
-      "báo cáo cho người lớn đáng tin cậy hoặc cơ quan chức năng để được xử lí kịp thời",
       "hoàn toàn im lặng, coi đó là chuyện không liên quan đến bản thân",
+      "báo cáo cho người lớn đáng tin cậy hoặc cơ quan chức năng để được xử lí kịp thời",
       "tự mình đến can thiệp trực tiếp mà không cần báo cáo cho ai",
       "chỉ bàn tán mà không có bất kì hành động cụ thể nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "báo cáo cho người lớn đáng tin cậy hoặc cơ quan chức năng để được xử lí kịp thời",
     "hint": "Học sinh nên báo cáo cho người lớn đáng tin cậy hoặc cơ quan chức năng để được xử lí kịp thời.",
     "explanation": "Khi phát hiện một cơ sở sản xuất sử dụng lao động trẻ em trái quy định pháp luật, học sinh nên báo cáo cho người lớn đáng tin cậy như thầy cô hoặc cơ quan chức năng để được xử lí kịp thời, bảo vệ trẻ em bị bóc lột."
@@ -4563,12 +4563,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc giới hạn thời gian làm việc của lao động chưa thành niên lại có ý nghĩa quan trọng đối với việc đảm bảo quyền được học tập của các em?",
     "options": [
-      "Vì nếu thời gian làm việc của lao động chưa thành niên không được giới hạn hợp lí, các em có nguy cơ phải dành phần lớn thời gian, sức lực cho công việc, không còn đủ thời gian, năng lượng cần thiết để tham gia học tập, hoàn thành chương trình giáo dục phổ thông, ảnh hưởng tiêu cực đến quyền được học tập và cơ hội phát triển toàn diện trong tương lai của các em",
+      "Vì việc học tập và lao động của người chưa thành niên hoàn toàn có thể được thực hiện đồng thời mà không cần bất kì sự cân đối thời gian nào",
       "Vì việc giới hạn thời gian làm việc hoàn toàn không có bất kì mối liên hệ nào với quyền được học tập của lao động chưa thành niên",
       "Vì lao động chưa thành niên hoàn toàn không có bất kì nhu cầu học tập nào, chỉ cần tập trung vào công việc",
-      "Vì việc học tập và lao động của người chưa thành niên hoàn toàn có thể được thực hiện đồng thời mà không cần bất kì sự cân đối thời gian nào"
+      "Vì nếu thời gian làm việc của lao động chưa thành niên không được giới hạn hợp lí, các em có nguy cơ phải dành phần lớn thời gian, sức lực cho công việc, không còn đủ thời gian, năng lượng cần thiết để tham gia học tập, hoàn thành chương trình giáo dục phổ thông, ảnh hưởng tiêu cực đến quyền được học tập và cơ hội phát triển toàn diện trong tương lai của các em"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nếu thời gian làm việc của lao động chưa thành niên không được giới hạn hợp lí, các em có nguy cơ phải dành phần lớn thời gian, sức lực cho công việc, không còn đủ thời gian, năng lượng cần thiết để tham gia học tập, hoàn thành chương trình giáo dục phổ thông, ảnh hưởng tiêu cực đến quyền được học tập và cơ hội phát triển toàn diện trong tương lai của các em",
     "hint": "Nếu thời gian làm việc không được giới hạn hợp lí, các em có nguy cơ phải dành phần lớn thời gian, sức lực cho công việc, không còn đủ thời gian, năng lượng để tham gia học tập, ảnh hưởng tiêu cực đến quyền được học tập.",
     "explanation": "Việc giới hạn thời gian làm việc của lao động chưa thành niên có ý nghĩa quan trọng đối với quyền được học tập vì nếu không có sự giới hạn hợp lí về thời gian dành cho công việc, các em có nguy cơ bị cuốn vào việc phải làm việc trong một khoảng thời gian quá dài, chiếm phần lớn quỹ thời gian và sức lực hằng ngày của mình, khiến các em không còn đủ thời gian, tinh thần, năng lượng cần thiết để tham gia đầy đủ, hiệu quả vào việc học tập tại trường lớp cũng như tự học tại nhà; điều này có nguy cơ ảnh hưởng nghiêm trọng đến khả năng hoàn thành chương trình giáo dục phổ thông của các em, cản trở quyền được học tập - một quyền cơ bản, quan trọng đối với sự phát triển toàn diện của trẻ em; chính vì nhận thức được mối liên hệ chặt chẽ giữa thời gian dành cho lao động và khả năng đảm bảo quyền được học tập này, pháp luật cần có những quy định giới hạn hợp lí về thời gian làm việc tối đa đối với lao động chưa thành niên, nhằm đảm bảo các em vẫn có đủ thời gian, điều kiện cần thiết để vừa có thể tham gia lao động ở mức độ phù hợp (nếu có nhu cầu), vừa không bị ảnh hưởng đến quyền được học tập, phát triển toàn diện."
@@ -4584,12 +4584,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc bảo vệ lao động chưa thành niên không chỉ là trách nhiệm của riêng người sử dụng lao động mà còn cần sự giám sát chặt chẽ từ gia đình, nhà trường và toàn xã hội.",
     "options": [
-      "Nguy cơ vi phạm quyền lợi của lao động chưa thành niên có thể xuất phát từ nhiều phía khác nhau, không chỉ giới hạn trong phạm vi trách nhiệm của người sử dụng lao động (như một số trường hợp chính gia đình vì hoàn cảnh khó khăn có thể vô tình đẩy con em vào những công việc không phù hợp); do đó, việc bảo vệ hiệu quả quyền lợi của lao động chưa thành niên đòi hỏi sự giám sát, phối hợp đồng bộ từ nhiều phía: gia đình cần nhận thức đúng đắn để không vô tình đẩy con em vào lao động sớm, không phù hợp; nhà trường có vai trò giáo dục, phát hiện sớm những trường hợp học sinh có dấu hiệu bị ảnh hưởng bởi lao động không phù hợp; và toàn xã hội cần có ý thức giám sát, phát hiện, báo cáo kịp thời các trường hợp vi phạm để bảo vệ hiệu quả quyền lợi của các em",
       "Việc bảo vệ lao động chưa thành niên hoàn toàn chỉ là trách nhiệm của người sử dụng lao động, không cần bất kì sự giám sát nào từ gia đình, nhà trường hay xã hội",
       "Nguy cơ vi phạm quyền lợi của lao động chưa thành niên hoàn toàn chỉ xuất phát từ phía người sử dụng lao động, không có bất kì nguồn nguy cơ nào khác",
-      "Gia đình, nhà trường và xã hội hoàn toàn không có bất kì vai trò nào trong việc giám sát, bảo vệ quyền lợi của lao động chưa thành niên"
+      "Gia đình, nhà trường và xã hội hoàn toàn không có bất kì vai trò nào trong việc giám sát, bảo vệ quyền lợi của lao động chưa thành niên",
+      "Nguy cơ vi phạm quyền lợi của lao động chưa thành niên có thể xuất phát từ nhiều phía khác nhau, không chỉ giới hạn trong phạm vi trách nhiệm của người sử dụng lao động (như một số trường hợp chính gia đình vì hoàn cảnh khó khăn có thể vô tình đẩy con em vào những công việc không phù hợp); do đó, việc bảo vệ hiệu quả quyền lợi của lao động chưa thành niên đòi hỏi sự giám sát, phối hợp đồng bộ từ nhiều phía: gia đình cần nhận thức đúng đắn để không vô tình đẩy con em vào lao động sớm, không phù hợp; nhà trường có vai trò giáo dục, phát hiện sớm những trường hợp học sinh có dấu hiệu bị ảnh hưởng bởi lao động không phù hợp; và toàn xã hội cần có ý thức giám sát, phát hiện, báo cáo kịp thời các trường hợp vi phạm để bảo vệ hiệu quả quyền lợi của các em"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Nguy cơ vi phạm quyền lợi của lao động chưa thành niên có thể xuất phát từ nhiều phía khác nhau, không chỉ giới hạn trong phạm vi trách nhiệm của người sử dụng lao động (như một số trường hợp chính gia đình vì hoàn cảnh khó khăn có thể vô tình đẩy con em vào những công việc không phù hợp); do đó, việc bảo vệ hiệu quả quyền lợi của lao động chưa thành niên đòi hỏi sự giám sát, phối hợp đồng bộ từ nhiều phía: gia đình cần nhận thức đúng đắn để không vô tình đẩy con em vào lao động sớm, không phù hợp; nhà trường có vai trò giáo dục, phát hiện sớm những trường hợp học sinh có dấu hiệu bị ảnh hưởng bởi lao động không phù hợp; và toàn xã hội cần có ý thức giám sát, phát hiện, báo cáo kịp thời các trường hợp vi phạm để bảo vệ hiệu quả quyền lợi của các em",
     "hint": "Nguy cơ vi phạm quyền lợi có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động; cần sự giám sát, phối hợp đồng bộ từ gia đình, nhà trường và toàn xã hội để bảo vệ hiệu quả.",
     "explanation": "Việc bảo vệ lao động chưa thành niên đòi hỏi sự giám sát chặt chẽ từ nhiều phía vì nguy cơ vi phạm quyền lợi của các em trên thực tế có thể xuất phát từ nhiều nguồn khác nhau, không chỉ giới hạn trong phạm vi trách nhiệm của một mình người sử dụng lao động; trong một số trường hợp thực tế, chính hoàn cảnh khó khăn về kinh tế của gia đình có thể vô tình dẫn đến việc gia đình đẩy con em mình vào việc tham gia lao động sớm, thậm chí trong những điều kiện, công việc không thực sự phù hợp với độ tuổi, sức khoẻ của các em, dù bản thân gia đình không có ý định gây hại; chính vì nguồn gốc nguy cơ có thể đến từ nhiều phía phức tạp như vậy, việc bảo vệ hiệu quả quyền lợi của lao động chưa thành niên đòi hỏi một cơ chế giám sát, phối hợp đồng bộ, toàn diện từ nhiều bên liên quan: gia đình cần được nâng cao nhận thức đầy đủ về pháp luật lao động, tầm quan trọng của việc đảm bảo con em được học tập, phát triển đầy đủ, tránh vô tình đẩy các em vào lao động sớm không phù hợp; nhà trường, với vai trò tiếp xúc thường xuyên với học sinh, có thể đóng vai trò quan trọng trong việc giáo dục, đồng thời phát hiện sớm những trường hợp học sinh có dấu hiệu bị ảnh hưởng tiêu cực bởi việc tham gia lao động không phù hợp (như thường xuyên mệt mỏi, sa sút học tập) để có biện pháp hỗ trợ, can thiệp kịp thời; và toàn xã hội nói chung cần có ý thức quan tâm, giám sát, sẵn sàng phát hiện và báo cáo kịp thời cho cơ quan chức năng khi phát hiện các trường hợp vi phạm quyền lợi của lao động chưa thành niên tại bất kì đâu trong cộng đồng; chỉ khi có sự phối hợp, giám sát đồng bộ, chặt chẽ từ tất cả các phía liên quan như vậy, quyền lợi của lao động chưa thành niên mới có thể được bảo vệ một cách toàn diện, hiệu quả trong thực tế."
@@ -4605,12 +4605,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc yêu cầu lao động chưa thành niên làm việc trong môi trường độc hại, tiếp xúc với hoá chất nguy hiểm là hành vi",
     "options": [
-      "vi phạm nghiêm trọng pháp luật lao động, cần bị xử lí theo quy định",
       "hoàn toàn hợp pháp nếu người lao động chưa thành niên tự nguyện đồng ý",
-      "chỉ vi phạm khi xảy ra tai nạn lao động cụ thể",
-      "không gây ra bất kì ảnh hưởng nào đến sức khoẻ của người lao động chưa thành niên"
+      "vi phạm nghiêm trọng pháp luật lao động, cần bị xử lí theo quy định",
+      "không gây ra bất kì ảnh hưởng nào đến sức khoẻ của người lao động chưa thành niên",
+      "chỉ vi phạm khi xảy ra tai nạn lao động cụ thể"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vi phạm nghiêm trọng pháp luật lao động, cần bị xử lí theo quy định",
     "hint": "Đây là hành vi vi phạm nghiêm trọng pháp luật lao động, cần bị xử lí theo quy định.",
     "explanation": "Việc yêu cầu lao động chưa thành niên làm việc trong môi trường độc hại, tiếp xúc với hoá chất nguy hiểm là hành vi vi phạm nghiêm trọng pháp luật lao động, cần bị xử lí nghiêm theo quy định của pháp luật."
@@ -4648,9 +4648,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Việc tổ chức các buổi tư vấn hướng nghiệp cho học sinh về các quy định pháp luật lao động liên quan đến lứa tuổi có ý nghĩa",
     "options": [
       "giúp học sinh chuẩn bị kiến thức cần thiết trước khi tham gia thị trường lao động sau này",
+      "khiến học sinh cảm thấy áp lực không cần thiết về tương lai",
       "hoàn toàn không mang lại bất kì lợi ích nào cho học sinh",
-      "chỉ cần thiết đối với học sinh đã có kế hoạch đi làm ngay lập tức",
-      "khiến học sinh cảm thấy áp lực không cần thiết về tương lai"
+      "chỉ cần thiết đối với học sinh đã có kế hoạch đi làm ngay lập tức"
     ],
     "correctIndex": 0,
     "correctAnswer": "giúp học sinh chuẩn bị kiến thức cần thiết trước khi tham gia thị trường lao động sau này",
@@ -4668,12 +4668,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là",
     "options": [
-      "đủ 20 tuổi",
-      "đủ 15 tuổi",
+      "không có quy định về độ tuổi tối thiểu",
       "đủ 12 tuổi",
-      "không có quy định về độ tuổi tối thiểu"
+      "đủ 20 tuổi",
+      "đủ 15 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "đủ 20 tuổi",
     "hint": "Pháp luật quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi.",
     "explanation": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi, đối với nữ là đủ 18 tuổi."
@@ -4710,12 +4710,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Tảo hôn (kết hôn khi chưa đủ tuổi theo quy định pháp luật) là hành vi",
     "options": [
-      "vi phạm pháp luật, gây ảnh hưởng tiêu cực đến sự phát triển của người chưa đủ tuổi",
       "hoàn toàn hợp pháp nếu được sự đồng ý của gia đình hai bên",
+      "vi phạm pháp luật, gây ảnh hưởng tiêu cực đến sự phát triển của người chưa đủ tuổi",
       "chỉ vi phạm khi một trong hai bên không đồng ý kết hôn",
       "không gây ra bất kì ảnh hưởng nào đến người kết hôn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vi phạm pháp luật, gây ảnh hưởng tiêu cực đến sự phát triển của người chưa đủ tuổi",
     "hint": "Tảo hôn là hành vi vi phạm pháp luật, gây ảnh hưởng tiêu cực đến sự phát triển của người chưa đủ tuổi.",
     "explanation": "Tảo hôn là hành vi vi phạm pháp luật, gây ảnh hưởng tiêu cực nghiêm trọng đến sức khoẻ, tâm lí, cơ hội học tập và phát triển toàn diện của người chưa đủ tuổi kết hôn theo quy định."
@@ -4731,12 +4731,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc đăng kí kết hôn tại cơ quan nhà nước có thẩm quyền có ý nghĩa",
     "options": [
-      "là cơ sở pháp lí công nhận quan hệ vợ chồng, bảo vệ quyền lợi hợp pháp của các bên",
-      "hoàn toàn không cần thiết, chỉ cần tổ chức lễ cưới theo phong tục là đủ",
       "chỉ có ý nghĩa về mặt hình thức, không mang lại bất kì giá trị pháp lí nào",
+      "hoàn toàn không cần thiết, chỉ cần tổ chức lễ cưới theo phong tục là đủ",
+      "là cơ sở pháp lí công nhận quan hệ vợ chồng, bảo vệ quyền lợi hợp pháp của các bên",
       "chỉ cần thiết đối với những cặp đôi có tài sản chung lớn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "là cơ sở pháp lí công nhận quan hệ vợ chồng, bảo vệ quyền lợi hợp pháp của các bên",
     "hint": "Việc này là cơ sở pháp lí công nhận quan hệ vợ chồng, bảo vệ quyền lợi hợp pháp của các bên.",
     "explanation": "Việc đăng kí kết hôn tại cơ quan nhà nước có thẩm quyền có ý nghĩa là cơ sở pháp lí quan trọng để công nhận quan hệ vợ chồng, từ đó bảo vệ quyền lợi hợp pháp của cả hai bên trong quan hệ hôn nhân, gia đình."
@@ -4752,12 +4752,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao pháp luật quy định độ tuổi tối thiểu được phép kết hôn thay vì cho phép mọi người tự do kết hôn ở bất kì độ tuổi nào?",
     "options": [
-      "Vì hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để có thể đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái một cách phù hợp, nếu kết hôn quá sớm khi chưa đạt đến độ tuổi trưởng thành cần thiết, có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển và khả năng thực hiện tốt trách nhiệm trong hôn nhân, gia đình của người đó",
-      "Vì việc kết hôn hoàn toàn không đòi hỏi bất kì sự trưởng thành nào về thể chất hay tâm lí",
+      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi quy định về việc kết hôn",
       "Vì mọi độ tuổi đều hoàn toàn có đủ khả năng đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái như nhau",
-      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi quy định về việc kết hôn"
+      "Vì hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để có thể đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái một cách phù hợp, nếu kết hôn quá sớm khi chưa đạt đến độ tuổi trưởng thành cần thiết, có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển và khả năng thực hiện tốt trách nhiệm trong hôn nhân, gia đình của người đó",
+      "Vì việc kết hôn hoàn toàn không đòi hỏi bất kì sự trưởng thành nào về thể chất hay tâm lí"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để có thể đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái một cách phù hợp, nếu kết hôn quá sớm khi chưa đạt đến độ tuổi trưởng thành cần thiết, có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển và khả năng thực hiện tốt trách nhiệm trong hôn nhân, gia đình của người đó",
     "hint": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển.",
     "explanation": "Pháp luật quy định độ tuổi tối thiểu được phép kết hôn vì hôn nhân là một mối quan hệ có tính chất trách nhiệm nặng nề, lâu dài, đòi hỏi cả hai bên phải có sự trưởng thành nhất định về mặt thể chất (đủ sức khoẻ để đảm nhận vai trò làm cha, làm mẹ), tâm lí (đủ chín chắn, ổn định về cảm xúc để xây dựng, duy trì một mối quan hệ vợ chồng lâu dài) và nhận thức xã hội (đủ hiểu biết để đảm nhận tốt trách nhiệm xây dựng gia đình, nuôi dạy con cái); nếu một người kết hôn khi còn quá trẻ, chưa đạt đến ngưỡng trưởng thành cần thiết này (như trường hợp tảo hôn), họ có nguy cơ phải đối mặt với nhiều khó khăn, thách thức vượt quá khả năng của bản thân ở độ tuổi đó, gây ảnh hưởng tiêu cực đến sức khoẻ (đặc biệt đối với việc mang thai, sinh con ở độ tuổi quá trẻ), cơ hội học tập, phát triển bản thân, cũng như khả năng thực hiện tốt vai trò, trách nhiệm của mình trong quan hệ hôn nhân, gia đình sau này; chính vì những nguy cơ, hệ luỵ tiêu cực tiềm tàng này, pháp luật cần thiết phải đặt ra một độ tuổi tối thiểu hợp lí được phép kết hôn, nhằm đảm bảo những người bước vào hôn nhân đã đạt đến một mức độ trưởng thành nhất định, có đủ khả năng đảm nhận trách nhiệm quan trọng này."
@@ -4836,12 +4836,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao nguyên tắc \"một vợ một chồng\" lại được coi là nền tảng quan trọng của chế độ hôn nhân tiến bộ trong xã hội hiện đại?",
     "options": [
-      "Vì nguyên tắc này đảm bảo sự bình đẳng, công bằng giữa vợ và chồng trong quan hệ hôn nhân, tránh tình trạng một người có nhiều vợ hoặc nhiều chồng dẫn đến sự bất bình đẳng, tổn thương về mặt tình cảm, quyền lợi cho những người trong cuộc, đồng thời góp phần xây dựng một gia đình ổn định, gắn kết dựa trên tình cảm chung thuỷ giữa hai người",
-      "Vì nguyên tắc một vợ một chồng hoàn toàn không có bất kì ý nghĩa nào đối với sự bình đẳng trong hôn nhân",
+      "Vì sự bình đẳng giữa vợ và chồng hoàn toàn không cần được đảm bảo trong chế độ hôn nhân hiện đại",
       "Vì việc cho phép một người có nhiều vợ hoặc nhiều chồng luôn luôn mang lại hạnh phúc, ổn định hơn cho gia đình",
-      "Vì sự bình đẳng giữa vợ và chồng hoàn toàn không cần được đảm bảo trong chế độ hôn nhân hiện đại"
+      "Vì nguyên tắc một vợ một chồng hoàn toàn không có bất kì ý nghĩa nào đối với sự bình đẳng trong hôn nhân",
+      "Vì nguyên tắc này đảm bảo sự bình đẳng, công bằng giữa vợ và chồng trong quan hệ hôn nhân, tránh tình trạng một người có nhiều vợ hoặc nhiều chồng dẫn đến sự bất bình đẳng, tổn thương về mặt tình cảm, quyền lợi cho những người trong cuộc, đồng thời góp phần xây dựng một gia đình ổn định, gắn kết dựa trên tình cảm chung thuỷ giữa hai người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì nguyên tắc này đảm bảo sự bình đẳng, công bằng giữa vợ và chồng trong quan hệ hôn nhân, tránh tình trạng một người có nhiều vợ hoặc nhiều chồng dẫn đến sự bất bình đẳng, tổn thương về mặt tình cảm, quyền lợi cho những người trong cuộc, đồng thời góp phần xây dựng một gia đình ổn định, gắn kết dựa trên tình cảm chung thuỷ giữa hai người",
     "hint": "Nguyên tắc này đảm bảo sự bình đẳng, công bằng giữa vợ và chồng, tránh tình trạng bất bình đẳng, tổn thương tình cảm nếu một người có nhiều vợ hoặc nhiều chồng, góp phần xây dựng gia đình ổn định dựa trên tình cảm chung thuỷ.",
     "explanation": "Nguyên tắc \"một vợ một chồng\" được coi là nền tảng quan trọng của chế độ hôn nhân tiến bộ vì nguyên tắc này đảm bảo được sự bình đẳng, công bằng thực chất giữa hai bên vợ và chồng trong quan hệ hôn nhân, mỗi bên đều có vị thế, quyền lợi ngang nhau trong mối quan hệ, tránh được tình trạng bất bình đẳng nghiêm trọng có thể phát sinh nếu cho phép một người có nhiều vợ hoặc nhiều chồng cùng lúc, khi đó những người trong cuộc thường phải chịu đựng sự tổn thương về mặt tình cảm, bị chia sẻ tình cảm, sự quan tâm không trọn vẹn, cũng như có thể phát sinh nhiều mâu thuẫn, bất công về quyền lợi giữa những người cùng chung sống với một người; đồng thời, nguyên tắc một vợ một chồng còn góp phần quan trọng vào việc xây dựng một nền tảng gia đình ổn định, bền vững hơn, dựa trên tình cảm chung thuỷ, gắn bó sâu sắc giữa hai người, tạo môi trường thuận lợi hơn cho việc nuôi dạy con cái cũng như sự phát triển hài hoà của cả gia đình."
@@ -4857,12 +4857,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc kết hôn có yếu tố nước ngoài (giữa công dân Việt Nam và người nước ngoài) cần tuân theo",
     "options": [
-      "quy định của pháp luật Việt Nam và các điều ước quốc tế liên quan mà Việt Nam tham gia",
+      "không cần đăng kí tại bất kì cơ quan có thẩm quyền nào",
       "hoàn toàn không cần tuân theo bất kì quy định pháp luật nào",
-      "chỉ cần tuân theo quy định của quốc gia mà người nước ngoài đó mang quốc tịch",
-      "không cần đăng kí tại bất kì cơ quan có thẩm quyền nào"
+      "quy định của pháp luật Việt Nam và các điều ước quốc tế liên quan mà Việt Nam tham gia",
+      "chỉ cần tuân theo quy định của quốc gia mà người nước ngoài đó mang quốc tịch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "quy định của pháp luật Việt Nam và các điều ước quốc tế liên quan mà Việt Nam tham gia",
     "hint": "Việc này cần tuân theo quy định của pháp luật Việt Nam và các điều ước quốc tế liên quan mà Việt Nam tham gia.",
     "explanation": "Việc kết hôn có yếu tố nước ngoài cần tuân theo quy định của pháp luật Việt Nam và các điều ước quốc tế liên quan mà Việt Nam đã tham gia kí kết, đảm bảo tính hợp pháp của cuộc hôn nhân."
@@ -4899,12 +4899,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Con cái có nghĩa vụ đối với cha mẹ là",
     "options": [
-      "kính trọng, biết ơn, chăm sóc, phụng dưỡng cha mẹ, đặc biệt khi cha mẹ già yếu",
       "hoàn toàn không có bất kì nghĩa vụ nào đối với cha mẹ",
+      "kính trọng, biết ơn, chăm sóc, phụng dưỡng cha mẹ, đặc biệt khi cha mẹ già yếu",
       "chỉ cần quan tâm đến cha mẹ khi bản thân có nhu cầu cần sự giúp đỡ",
       "được phép đối xử bất kính, không tôn trọng cha mẹ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "kính trọng, biết ơn, chăm sóc, phụng dưỡng cha mẹ, đặc biệt khi cha mẹ già yếu",
     "hint": "Con cái có nghĩa vụ kính trọng, biết ơn, chăm sóc, phụng dưỡng cha mẹ, đặc biệt khi cha mẹ già yếu.",
     "explanation": "Con cái có nghĩa vụ kính trọng, biết ơn, chăm sóc, phụng dưỡng cha mẹ, đặc biệt là khi cha mẹ già yếu, ốm đau, không có khả năng lao động."
@@ -4921,9 +4921,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Hành vi cha mẹ đối xử phân biệt, thiên vị giữa con trai và con gái trong gia đình là",
     "options": [
       "vi phạm nguyên tắc bình đẳng, không phù hợp với quy định pháp luật và đạo đức",
-      "hoàn toàn phù hợp với truyền thống, được pháp luật khuyến khích thực hiện",
       "chỉ vi phạm khi con gái phản đối trực tiếp với cha mẹ",
-      "không gây ra bất kì ảnh hưởng nào đến các con trong gia đình"
+      "không gây ra bất kì ảnh hưởng nào đến các con trong gia đình",
+      "hoàn toàn phù hợp với truyền thống, được pháp luật khuyến khích thực hiện"
     ],
     "correctIndex": 0,
     "correctAnswer": "vi phạm nguyên tắc bình đẳng, không phù hợp với quy định pháp luật và đạo đức",
@@ -4962,12 +4962,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao pháp luật lại quy định rõ ràng nghĩa vụ của con cái trong việc chăm sóc, phụng dưỡng cha mẹ khi về già, thay vì để đây hoàn toàn là vấn đề tự nguyện, không có ràng buộc pháp lí?",
     "options": [
-      "Vì việc quy định rõ ràng nghĩa vụ này giúp đảm bảo quyền lợi cơ bản của người cao tuổi được chăm sóc, bảo vệ, đặc biệt trong trường hợp không phải mọi người con đều tự nguyện thực hiện trách nhiệm này dựa trên tình cảm đơn thuần, việc có quy định pháp lí rõ ràng tạo ra một cơ sở ràng buộc, đảm bảo quyền lợi chính đáng của cha mẹ già yếu được bảo vệ một cách chắc chắn hơn, không hoàn toàn phụ thuộc vào ý thức tự nguyện của từng cá nhân",
-      "Vì việc quy định nghĩa vụ chăm sóc, phụng dưỡng cha mẹ trong pháp luật hoàn toàn không mang lại bất kì ý nghĩa thực tiễn nào",
       "Vì mọi người con đều luôn luôn tự nguyện chăm sóc, phụng dưỡng cha mẹ mà không cần bất kì quy định pháp luật nào",
-      "Vì cha mẹ già yếu hoàn toàn không có bất kì nhu cầu nào cần được con cái chăm sóc, phụng dưỡng"
+      "Vì việc quy định nghĩa vụ chăm sóc, phụng dưỡng cha mẹ trong pháp luật hoàn toàn không mang lại bất kì ý nghĩa thực tiễn nào",
+      "Vì cha mẹ già yếu hoàn toàn không có bất kì nhu cầu nào cần được con cái chăm sóc, phụng dưỡng",
+      "Vì việc quy định rõ ràng nghĩa vụ này giúp đảm bảo quyền lợi cơ bản của người cao tuổi được chăm sóc, bảo vệ, đặc biệt trong trường hợp không phải mọi người con đều tự nguyện thực hiện trách nhiệm này dựa trên tình cảm đơn thuần, việc có quy định pháp lí rõ ràng tạo ra một cơ sở ràng buộc, đảm bảo quyền lợi chính đáng của cha mẹ già yếu được bảo vệ một cách chắc chắn hơn, không hoàn toàn phụ thuộc vào ý thức tự nguyện của từng cá nhân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc quy định rõ ràng nghĩa vụ này giúp đảm bảo quyền lợi cơ bản của người cao tuổi được chăm sóc, bảo vệ, đặc biệt trong trường hợp không phải mọi người con đều tự nguyện thực hiện trách nhiệm này dựa trên tình cảm đơn thuần, việc có quy định pháp lí rõ ràng tạo ra một cơ sở ràng buộc, đảm bảo quyền lợi chính đáng của cha mẹ già yếu được bảo vệ một cách chắc chắn hơn, không hoàn toàn phụ thuộc vào ý thức tự nguyện của từng cá nhân",
     "hint": "Việc quy định rõ ràng nghĩa vụ này giúp đảm bảo quyền lợi cơ bản của người cao tuổi được chăm sóc, bảo vệ, đặc biệt khi không phải mọi người con đều tự nguyện thực hiện trách nhiệm này dựa trên tình cảm đơn thuần.",
     "explanation": "Pháp luật quy định rõ ràng nghĩa vụ của con cái trong việc chăm sóc, phụng dưỡng cha mẹ khi về già vì mặc dù về mặt lí tưởng, tình cảm gia đình, đạo đức truyền thống đã có thể khuyến khích con cái tự nguyện thực hiện trách nhiệm này đối với cha mẹ, trên thực tế xã hội, không phải trường hợp nào cũng diễn ra như mong đợi, có những trường hợp con cái, vì nhiều lí do khác nhau, không thực hiện đầy đủ trách nhiệm chăm sóc, phụng dưỡng cha mẹ khi về già, để cha mẹ rơi vào tình cảnh khó khăn, thiếu thốn sự chăm sóc cần thiết; việc pháp luật quy định rõ ràng, cụ thể về nghĩa vụ này không chỉ đơn thuần dừng lại ở mức độ khuyến khích về mặt đạo đức mà tạo ra một cơ sở ràng buộc mang tính pháp lí chính thức, giúp đảm bảo quyền lợi cơ bản, chính đáng của người cao tuổi được chăm sóc, bảo vệ một cách chắc chắn hơn, có căn cứ pháp lí rõ ràng để có thể yêu cầu, thậm chí xử lí theo pháp luật trong những trường hợp con cái cố tình không thực hiện nghĩa vụ này mà không có lí do chính đáng, thay vì hoàn toàn phụ thuộc vào ý thức tự nguyện, có thể không đồng đều giữa từng cá nhân, gia đình khác nhau trong xã hội."
@@ -5025,12 +5025,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc cha mẹ tôn trọng ý kiến, nguyện vọng của con cái trong những vấn đề liên quan đến bản thân con (như chọn ngành học phù hợp) thể hiện",
     "options": [
-      "sự tôn trọng quyền được bày tỏ ý kiến của con cái, phù hợp với nguyên tắc giáo dục hiện đại",
       "sự thiếu trách nhiệm của cha mẹ trong việc định hướng cho con cái",
       "hoàn toàn không cần thiết, cha mẹ nên áp đặt hoàn toàn quyết định của mình",
-      "chỉ nên thực hiện khi con cái đã hoàn toàn trưởng thành, không áp dụng khi còn nhỏ"
+      "chỉ nên thực hiện khi con cái đã hoàn toàn trưởng thành, không áp dụng khi còn nhỏ",
+      "sự tôn trọng quyền được bày tỏ ý kiến của con cái, phù hợp với nguyên tắc giáo dục hiện đại"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "sự tôn trọng quyền được bày tỏ ý kiến của con cái, phù hợp với nguyên tắc giáo dục hiện đại",
     "hint": "Việc này thể hiện sự tôn trọng quyền được bày tỏ ý kiến của con cái, phù hợp với nguyên tắc giáo dục hiện đại.",
     "explanation": "Việc cha mẹ tôn trọng ý kiến, nguyện vọng của con cái trong những vấn đề liên quan đến bản thân con thể hiện sự tôn trọng quyền được bày tỏ ý kiến của trẻ em, phù hợp với nguyên tắc giáo dục hiện đại, tôn trọng nhân cách của trẻ."
@@ -5067,12 +5067,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc cha mẹ đại diện cho con chưa thành niên trong các giao dịch dân sự quan trọng thể hiện",
     "options": [
-      "trách nhiệm bảo vệ quyền lợi hợp pháp của con trong những giao dịch mà con chưa đủ năng lực tự thực hiện",
       "sự can thiệp không cần thiết vào quyền tự quyết của con cái",
-      "hành vi vi phạm pháp luật, xâm phạm quyền của con",
-      "chỉ áp dụng khi con cái đã hoàn toàn trưởng thành"
+      "chỉ áp dụng khi con cái đã hoàn toàn trưởng thành",
+      "trách nhiệm bảo vệ quyền lợi hợp pháp của con trong những giao dịch mà con chưa đủ năng lực tự thực hiện",
+      "hành vi vi phạm pháp luật, xâm phạm quyền của con"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "trách nhiệm bảo vệ quyền lợi hợp pháp của con trong những giao dịch mà con chưa đủ năng lực tự thực hiện",
     "hint": "Việc này thể hiện trách nhiệm bảo vệ quyền lợi hợp pháp của con trong những giao dịch mà con chưa đủ năng lực tự thực hiện.",
     "explanation": "Việc cha mẹ đại diện cho con chưa thành niên trong các giao dịch dân sự quan trọng thể hiện trách nhiệm bảo vệ quyền lợi hợp pháp của con trong những giao dịch mà con chưa đủ năng lực hành vi dân sự để tự mình thực hiện."
@@ -5089,9 +5089,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Anh chị em trong gia đình có nghĩa vụ đối với nhau là",
     "options": [
       "thương yêu, chăm sóc, giúp đỡ lẫn nhau, đùm bọc nhau trong cuộc sống",
-      "hoàn toàn không có bất kì nghĩa vụ nào đối với nhau",
+      "được phép ganh đua, cạnh tranh gay gắt với nhau trong mọi việc",
       "chỉ cần quan tâm đến bản thân, không cần quan tâm đến anh chị em",
-      "được phép ganh đua, cạnh tranh gay gắt với nhau trong mọi việc"
+      "hoàn toàn không có bất kì nghĩa vụ nào đối với nhau"
     ],
     "correctIndex": 0,
     "correctAnswer": "thương yêu, chăm sóc, giúp đỡ lẫn nhau, đùm bọc nhau trong cuộc sống",
@@ -5109,12 +5109,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Ông bà có quyền, nghĩa vụ đối với cháu là",
     "options": [
-      "trông nom, chăm sóc, giáo dục cháu, đặc biệt khi cha mẹ của cháu không có điều kiện thực hiện",
       "hoàn toàn không có bất kì quyền, nghĩa vụ nào đối với cháu",
+      "có quyền áp đặt hoàn toàn ý muốn của mình lên cháu mà không cần lắng nghe",
       "chỉ được phép can thiệp khi cha mẹ của cháu hoàn toàn đồng ý",
-      "có quyền áp đặt hoàn toàn ý muốn của mình lên cháu mà không cần lắng nghe"
+      "trông nom, chăm sóc, giáo dục cháu, đặc biệt khi cha mẹ của cháu không có điều kiện thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "trông nom, chăm sóc, giáo dục cháu, đặc biệt khi cha mẹ của cháu không có điều kiện thực hiện",
     "hint": "Ông bà có quyền, nghĩa vụ trông nom, chăm sóc, giáo dục cháu, đặc biệt khi cha mẹ của cháu không có điều kiện thực hiện.",
     "explanation": "Ông bà có quyền, nghĩa vụ trông nom, chăm sóc, giáo dục cháu, đặc biệt trong trường hợp cha mẹ của cháu không có điều kiện, khả năng thực hiện đầy đủ trách nhiệm này."
@@ -5131,9 +5131,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Cháu có nghĩa vụ đối với ông bà là",
     "options": [
       "kính trọng, chăm sóc, phụng dưỡng ông bà, đặc biệt khi ông bà không có người chăm sóc khác",
-      "hoàn toàn không có bất kì nghĩa vụ nào đối với ông bà",
       "chỉ cần quan tâm đến ông bà vào những dịp lễ, tết đặc biệt",
-      "được phép đối xử bất kính, không tôn trọng ông bà"
+      "được phép đối xử bất kính, không tôn trọng ông bà",
+      "hoàn toàn không có bất kì nghĩa vụ nào đối với ông bà"
     ],
     "correctIndex": 0,
     "correctAnswer": "kính trọng, chăm sóc, phụng dưỡng ông bà, đặc biệt khi ông bà không có người chăm sóc khác",
@@ -5153,8 +5153,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "tinh thần đùm bọc, giúp đỡ lẫn nhau giữa anh chị em trong gia đình",
       "hành vi hoàn toàn không cần thiết, không liên quan đến trách nhiệm gia đình",
-      "sự can thiệp quá mức, không nên thực hiện dưới bất kì hình thức nào",
-      "chỉ nên thực hiện khi được cha mẹ yêu cầu trực tiếp"
+      "chỉ nên thực hiện khi được cha mẹ yêu cầu trực tiếp",
+      "sự can thiệp quá mức, không nên thực hiện dưới bất kì hình thức nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "tinh thần đùm bọc, giúp đỡ lẫn nhau giữa anh chị em trong gia đình",
@@ -5193,12 +5193,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao mối quan hệ tương trợ, giúp đỡ lẫn nhau giữa anh chị em trong gia đình lại có ý nghĩa quan trọng, không chỉ trong giai đoạn còn nhỏ mà còn kéo dài trong suốt cuộc đời?",
     "options": [
+      "Vì anh chị em hoàn toàn không cần duy trì bất kì mối quan hệ tương trợ nào sau khi đã trưởng thành, tự lập",
       "Vì mối quan hệ anh chị em, khác với nhiều mối quan hệ xã hội khác có thể thay đổi, kết thúc theo thời gian, thường là một trong những mối quan hệ bền vững, gắn bó lâu dài nhất trong cuộc đời một người, kéo dài từ khi còn nhỏ cho đến khi trưởng thành, già đi; sự tương trợ, giúp đỡ lẫn nhau giữa anh chị em không chỉ có ý nghĩa trong giai đoạn thơ ấu mà còn tiếp tục đóng vai trò quan trọng như một nguồn hỗ trợ tinh thần, thậm chí vật chất đáng tin cậy trong suốt cuộc đời, đặc biệt trong những giai đoạn khó khăn hoặc khi các mối quan hệ xã hội khác có thể không còn đầy đủ",
       "Vì mối quan hệ tương trợ giữa anh chị em hoàn toàn chỉ có ý nghĩa trong giai đoạn còn nhỏ tuổi, không còn giá trị khi đã trưởng thành",
-      "Vì anh chị em hoàn toàn không cần duy trì bất kì mối quan hệ tương trợ nào sau khi đã trưởng thành, tự lập",
       "Vì các mối quan hệ xã hội khác luôn luôn bền vững, đáng tin cậy hơn nhiều so với mối quan hệ anh chị em trong gia đình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì mối quan hệ anh chị em, khác với nhiều mối quan hệ xã hội khác có thể thay đổi, kết thúc theo thời gian, thường là một trong những mối quan hệ bền vững, gắn bó lâu dài nhất trong cuộc đời một người, kéo dài từ khi còn nhỏ cho đến khi trưởng thành, già đi; sự tương trợ, giúp đỡ lẫn nhau giữa anh chị em không chỉ có ý nghĩa trong giai đoạn thơ ấu mà còn tiếp tục đóng vai trò quan trọng như một nguồn hỗ trợ tinh thần, thậm chí vật chất đáng tin cậy trong suốt cuộc đời, đặc biệt trong những giai đoạn khó khăn hoặc khi các mối quan hệ xã hội khác có thể không còn đầy đủ",
     "hint": "Mối quan hệ anh chị em thường là một trong những mối quan hệ bền vững, gắn bó lâu dài nhất trong cuộc đời, kéo dài từ khi còn nhỏ đến khi trưởng thành, già đi, tiếp tục đóng vai trò như nguồn hỗ trợ đáng tin cậy trong suốt cuộc đời.",
     "explanation": "Mối quan hệ tương trợ, giúp đỡ lẫn nhau giữa anh chị em có ý nghĩa quan trọng, kéo dài suốt cuộc đời vì đặc điểm nổi bật của mối quan hệ này là tính bền vững, lâu dài đặc biệt so với nhiều mối quan hệ xã hội khác mà một người có thể trải qua trong đời (như bạn bè, đồng nghiệp, những mối quan hệ này có thể thay đổi, kết thúc theo thời gian, hoàn cảnh sống); mối quan hệ anh chị em, xuất phát từ cùng chung huyết thống, gắn bó từ những năm tháng đầu đời trong cùng một gia đình, thường có xu hướng duy trì được sự gắn kết bền chặt xuyên suốt các giai đoạn khác nhau của cuộc đời, từ thời thơ ấu cho đến khi trưởng thành, thậm chí đến tuổi già; chính vì tính chất bền vững đặc biệt này, sự tương trợ, giúp đỡ lẫn nhau giữa anh chị em không chỉ có ý nghĩa quan trọng trong giai đoạn còn nhỏ (như hỗ trợ nhau trong học tập, vui chơi), mà còn tiếp tục đóng vai trò như một nguồn hỗ trợ tinh thần vững chắc, đáng tin cậy, thậm chí có thể là sự hỗ trợ về vật chất khi cần thiết, trong suốt hành trình cuộc đời sau này, đặc biệt có ý nghĩa quan trọng trong những giai đoạn khó khăn của cuộc sống, khi các mối quan hệ xã hội khác có thể không còn đầy đủ, sẵn có như mối quan hệ gắn bó, bền chặt giữa những người anh chị em cùng chung huyết thống, cùng lớn lên trong một mái nhà."
@@ -5235,12 +5235,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc cháu chăm sóc, thăm hỏi ông bà thường xuyên khi ông bà không sống cùng nhà thể hiện",
     "options": [
-      "tinh thần hiếu thảo, quan tâm đến ông bà dù không sống cùng một nơi",
-      "hành vi hoàn toàn không cần thiết, không liên quan đến trách nhiệm của cháu",
       "sự can thiệp không phù hợp vào cuộc sống riêng tư của ông bà",
+      "hành vi hoàn toàn không cần thiết, không liên quan đến trách nhiệm của cháu",
+      "tinh thần hiếu thảo, quan tâm đến ông bà dù không sống cùng một nơi",
       "chỉ nên thực hiện vào những dịp lễ, tết đặc biệt trong năm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tinh thần hiếu thảo, quan tâm đến ông bà dù không sống cùng một nơi",
     "hint": "Việc này thể hiện tinh thần hiếu thảo, quan tâm đến ông bà dù không sống cùng một nơi.",
     "explanation": "Việc cháu chăm sóc, thăm hỏi ông bà thường xuyên khi không sống cùng nhà thể hiện tinh thần hiếu thảo, sự quan tâm chân thành đến ông bà, một biểu hiện tốt đẹp của tình cảm gia đình vượt qua khoảng cách địa lí."
@@ -5257,8 +5257,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao mối quan hệ tốt đẹp giữa các thành viên khác trong gia đình (ông bà, anh chị em) lại góp phần quan trọng vào việc xây dựng một môi trường phát triển tâm lí lành mạnh cho trẻ em, bên cạnh vai trò của cha mẹ?",
     "options": [
       "Vì mỗi mối quan hệ trong gia đình mang lại một dạng hỗ trợ tình cảm, kinh nghiệm sống khác biệt, bổ trợ cho những gì cha mẹ có thể cung cấp; ông bà thường mang lại sự bao dung, kinh nghiệm sống phong phú, trong khi anh chị em mang lại sự đồng hành, chia sẻ ở cùng thế hệ, sự đa dạng các mối quan hệ hỗ trợ này giúp trẻ em phát triển toàn diện hơn về mặt tâm lí, xã hội so với chỉ có duy nhất mối quan hệ với cha mẹ",
-      "Vì mối quan hệ với ông bà, anh chị em hoàn toàn không có bất kì ảnh hưởng nào đến sự phát triển tâm lí của trẻ em",
       "Vì chỉ có mối quan hệ với cha mẹ mới có ý nghĩa đối với sự phát triển tâm lí của trẻ em, các mối quan hệ khác hoàn toàn không quan trọng",
+      "Vì mối quan hệ với ông bà, anh chị em hoàn toàn không có bất kì ảnh hưởng nào đến sự phát triển tâm lí của trẻ em",
       "Vì trẻ em hoàn toàn không cần bất kì sự hỗ trợ tình cảm nào ngoài phạm vi mối quan hệ với cha mẹ"
     ],
     "correctIndex": 0,
@@ -5277,12 +5277,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc gia đình tổ chức các hoạt động sum họp, gắn kết giữa các thế hệ (ông bà, cha mẹ, con cháu) có ý nghĩa",
     "options": [
-      "củng cố tình cảm gia đình, tạo môi trường giáo dục truyền thống tốt đẹp cho thế hệ trẻ",
       "hoàn toàn không mang lại bất kì lợi ích nào cho các thành viên trong gia đình",
+      "gây tốn kém thời gian, công sức mà không thu được lợi ích tương xứng",
       "chỉ có ý nghĩa hình thức, không có bất kì giá trị thực tiễn nào",
-      "gây tốn kém thời gian, công sức mà không thu được lợi ích tương xứng"
+      "củng cố tình cảm gia đình, tạo môi trường giáo dục truyền thống tốt đẹp cho thế hệ trẻ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "củng cố tình cảm gia đình, tạo môi trường giáo dục truyền thống tốt đẹp cho thế hệ trẻ",
     "hint": "Việc này củng cố tình cảm gia đình, tạo môi trường giáo dục truyền thống tốt đẹp cho thế hệ trẻ.",
     "explanation": "Việc gia đình tổ chức các hoạt động sum họp, gắn kết giữa các thế hệ có ý nghĩa củng cố tình cảm gia đình, tạo môi trường giáo dục truyền thống tốt đẹp, giúp thế hệ trẻ hiểu, trân trọng giá trị gia đình."
@@ -5298,12 +5298,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Khi quyền lợi hợp pháp trong gia đình bị xâm phạm, thành viên bị ảnh hưởng có thể",
     "options": [
-      "yêu cầu sự can thiệp, hỗ trợ từ cơ quan có thẩm quyền hoặc khởi kiện ra toà án để được bảo vệ",
-      "hoàn toàn không có bất kì biện pháp nào để bảo vệ quyền lợi của mình",
       "chỉ có thể tự mình giải quyết mà không được phép nhờ đến sự hỗ trợ từ bên ngoài",
-      "phải chấp nhận hoàn toàn, không được phép phản đối dưới bất kì hình thức nào"
+      "phải chấp nhận hoàn toàn, không được phép phản đối dưới bất kì hình thức nào",
+      "hoàn toàn không có bất kì biện pháp nào để bảo vệ quyền lợi của mình",
+      "yêu cầu sự can thiệp, hỗ trợ từ cơ quan có thẩm quyền hoặc khởi kiện ra toà án để được bảo vệ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "yêu cầu sự can thiệp, hỗ trợ từ cơ quan có thẩm quyền hoặc khởi kiện ra toà án để được bảo vệ",
     "hint": "Thành viên bị ảnh hưởng có thể yêu cầu sự can thiệp, hỗ trợ từ cơ quan có thẩm quyền hoặc khởi kiện ra toà án.",
     "explanation": "Khi quyền lợi hợp pháp trong gia đình bị xâm phạm, thành viên bị ảnh hưởng có thể yêu cầu sự can thiệp, hỗ trợ từ cơ quan có thẩm quyền hoặc khởi kiện ra toà án để được bảo vệ quyền lợi hợp pháp của mình."
@@ -5320,9 +5320,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Việc phân chia tài sản chung của vợ chồng khi li hôn cần tuân theo nguyên tắc",
     "options": [
       "công bằng, hợp lí, có xem xét đến công sức đóng góp và hoàn cảnh của mỗi bên",
-      "hoàn toàn tuỳ tiện, không cần tuân theo bất kì nguyên tắc pháp lí nào",
+      "không cần xem xét đến quyền lợi của con cái trong quá trình phân chia",
       "chỉ dành toàn bộ tài sản cho một bên duy nhất mà không xem xét đến bên còn lại",
-      "không cần xem xét đến quyền lợi của con cái trong quá trình phân chia"
+      "hoàn toàn tuỳ tiện, không cần tuân theo bất kì nguyên tắc pháp lí nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "công bằng, hợp lí, có xem xét đến công sức đóng góp và hoàn cảnh của mỗi bên",
@@ -5340,12 +5340,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Cơ quan có thẩm quyền giải quyết các tranh chấp về hôn nhân, gia đình (như li hôn, tranh chấp tài sản) là",
     "options": [
+      "không có bất kì cơ quan nào có thẩm quyền giải quyết các tranh chấp này",
       "toà án nhân dân theo quy định của pháp luật",
-      "chỉ có thể được giải quyết thông qua sự thoả thuận riêng của các bên mà không cần cơ quan nào",
       "chỉ có thể được giải quyết bởi chính quyền địa phương cấp xã, phường",
-      "không có bất kì cơ quan nào có thẩm quyền giải quyết các tranh chấp này"
+      "chỉ có thể được giải quyết thông qua sự thoả thuận riêng của các bên mà không cần cơ quan nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "toà án nhân dân theo quy định của pháp luật",
     "hint": "Cơ quan có thẩm quyền là toà án nhân dân theo quy định của pháp luật.",
     "explanation": "Cơ quan có thẩm quyền giải quyết các tranh chấp về hôn nhân, gia đình như li hôn, tranh chấp tài sản là toà án nhân dân theo quy định của pháp luật hôn nhân và gia đình."
@@ -5361,12 +5361,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tư vấn pháp lí trước khi thực hiện các thủ tục liên quan đến hôn nhân, gia đình (như li hôn, phân chia tài sản) có ý nghĩa",
     "options": [
-      "giúp các bên hiểu rõ quyền, nghĩa vụ, thủ tục pháp lí cần thiết để bảo vệ quyền lợi hợp pháp của mình",
-      "hoàn toàn không cần thiết, có thể tự mình giải quyết mà không cần bất kì sự tư vấn nào",
+      "khiến quá trình giải quyết trở nên phức tạp hơn một cách không cần thiết",
       "chỉ cần thiết đối với những trường hợp có tài sản rất lớn",
-      "khiến quá trình giải quyết trở nên phức tạp hơn một cách không cần thiết"
+      "hoàn toàn không cần thiết, có thể tự mình giải quyết mà không cần bất kì sự tư vấn nào",
+      "giúp các bên hiểu rõ quyền, nghĩa vụ, thủ tục pháp lí cần thiết để bảo vệ quyền lợi hợp pháp của mình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp các bên hiểu rõ quyền, nghĩa vụ, thủ tục pháp lí cần thiết để bảo vệ quyền lợi hợp pháp của mình",
     "hint": "Việc này giúp các bên hiểu rõ quyền, nghĩa vụ, thủ tục pháp lí cần thiết để bảo vệ quyền lợi hợp pháp của mình.",
     "explanation": "Việc tư vấn pháp lí trước khi thực hiện các thủ tục liên quan đến hôn nhân, gia đình có ý nghĩa giúp các bên hiểu rõ quyền, nghĩa vụ, thủ tục pháp lí cần thiết để bảo vệ quyền lợi hợp pháp của mình một cách đầy đủ, đúng đắn."
@@ -5382,12 +5382,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc quy định nguyên tắc phân chia tài sản chung của vợ chồng khi li hôn cần xem xét đến \"công sức đóng góp\" của mỗi bên, thay vì chỉ đơn thuần chia đều theo tỉ lệ 50-50 trong mọi trường hợp?",
     "options": [
-      "Vì trong thực tế, mức độ đóng góp của mỗi bên vợ, chồng vào việc tạo dựng, duy trì tài sản chung của gia đình có thể không hoàn toàn giống nhau (ví dụ một bên có thể đóng góp nhiều hơn về mặt kinh tế, trong khi bên còn lại đóng góp nhiều hơn về công sức chăm sóc gia đình, nuôi dạy con cái), việc xem xét đến công sức đóng góp thực tế của từng bên giúp đảm bảo việc phân chia tài sản diễn ra công bằng, hợp lí hơn, phản ánh đúng thực chất sự đóng góp của mỗi người, thay vì áp dụng một công thức chia đều máy móc không tính đến sự khác biệt thực tế này",
-      "Vì việc xem xét công sức đóng góp của mỗi bên hoàn toàn không mang lại bất kì ý nghĩa nào trong việc phân chia tài sản",
       "Vì mọi cặp vợ chồng đều luôn luôn có mức độ đóng góp hoàn toàn giống hệt nhau vào tài sản chung của gia đình",
-      "Vì việc chia đều tài sản theo tỉ lệ 50-50 trong mọi trường hợp luôn luôn là cách phân chia công bằng, hợp lí nhất"
+      "Vì việc chia đều tài sản theo tỉ lệ 50-50 trong mọi trường hợp luôn luôn là cách phân chia công bằng, hợp lí nhất",
+      "Vì việc xem xét công sức đóng góp của mỗi bên hoàn toàn không mang lại bất kì ý nghĩa nào trong việc phân chia tài sản",
+      "Vì trong thực tế, mức độ đóng góp của mỗi bên vợ, chồng vào việc tạo dựng, duy trì tài sản chung của gia đình có thể không hoàn toàn giống nhau (ví dụ một bên có thể đóng góp nhiều hơn về mặt kinh tế, trong khi bên còn lại đóng góp nhiều hơn về công sức chăm sóc gia đình, nuôi dạy con cái), việc xem xét đến công sức đóng góp thực tế của từng bên giúp đảm bảo việc phân chia tài sản diễn ra công bằng, hợp lí hơn, phản ánh đúng thực chất sự đóng góp của mỗi người, thay vì áp dụng một công thức chia đều máy móc không tính đến sự khác biệt thực tế này"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì trong thực tế, mức độ đóng góp của mỗi bên vợ, chồng vào việc tạo dựng, duy trì tài sản chung của gia đình có thể không hoàn toàn giống nhau (ví dụ một bên có thể đóng góp nhiều hơn về mặt kinh tế, trong khi bên còn lại đóng góp nhiều hơn về công sức chăm sóc gia đình, nuôi dạy con cái), việc xem xét đến công sức đóng góp thực tế của từng bên giúp đảm bảo việc phân chia tài sản diễn ra công bằng, hợp lí hơn, phản ánh đúng thực chất sự đóng góp của mỗi người, thay vì áp dụng một công thức chia đều máy móc không tính đến sự khác biệt thực tế này",
     "hint": "Mức độ đóng góp của mỗi bên vào tài sản chung có thể không hoàn toàn giống nhau, xem xét công sức đóng góp thực tế giúp đảm bảo việc phân chia diễn ra công bằng, hợp lí hơn, phản ánh đúng thực chất sự đóng góp của mỗi người.",
     "explanation": "Việc quy định xem xét đến \"công sức đóng góp\" của mỗi bên khi phân chia tài sản chung khi li hôn, thay vì chỉ đơn thuần chia đều theo tỉ lệ cố định trong mọi trường hợp, phản ánh một cách tiếp cận công bằng, thực tế hơn về bản chất của quá trình tạo dựng, duy trì tài sản chung trong một gia đình; trên thực tế, mức độ đóng góp cụ thể của mỗi bên vợ, chồng vào việc tạo dựng khối tài sản chung của gia đình thường không hoàn toàn đồng đều, giống hệt nhau, mà có thể khác biệt đáng kể tuỳ theo hoàn cảnh cụ thể của từng gia đình; ví dụ, có những trường hợp một bên (thường phổ biến là người chồng hoặc người vợ) đóng góp phần lớn về mặt thu nhập, tài chính trực tiếp thông qua công việc bên ngoài, trong khi bên còn lại tuy không tạo ra thu nhập bằng tiền trực tiếp nhưng lại đóng góp một lượng công sức đáng kể, không thể đo đếm bằng tiền bạc một cách đơn giản vào việc chăm sóc gia đình, nuôi dạy con cái, quản lí công việc nhà, những đóng góp này dù không trực tiếp tạo ra tài sản bằng tiền mặt nhưng vẫn có giá trị quan trọng, gián tiếp góp phần vào việc duy trì, phát triển khối tài sản chung của cả gia đình; nếu chỉ áp dụng một công thức chia đều máy móc, cố định theo tỉ lệ như 50-50 trong mọi trường hợp mà không xem xét đến những khác biệt thực tế về mức độ, hình thức đóng góp của mỗi bên như vậy, cách phân chia đó có nguy cơ không phản ánh đúng, công bằng thực chất sự đóng góp của từng người vào tài sản chung, gây ra sự bất công cho bên đã có những đóng góp lớn hơn, dù dưới hình thức khác biệt; chính vì lẽ đó, việc pháp luật quy định cần xem xét đến yếu tố công sức đóng góp thực tế của mỗi bên khi phân chia tài sản, thay vì chỉ áp dụng một công thức cứng nhắc, giúp đảm bảo kết quả phân chia phản ánh đúng đắn, công bằng hơn thực chất tình hình của từng trường hợp cụ thể."
@@ -5403,12 +5403,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc quy định quyền được yêu cầu sự can thiệp của cơ quan có thẩm quyền khi quyền lợi trong gia đình bị xâm phạm lại có ý nghĩa quan trọng, đặc biệt đối với những thành viên yếu thế hơn trong gia đình (như trẻ em, người cao tuổi)?",
     "options": [
-      "Vì những thành viên yếu thế hơn trong gia đình, do hạn chế về khả năng tự bảo vệ, tự lên tiếng (như trẻ em còn nhỏ tuổi, người cao tuổi có sức khoẻ suy giảm), thường gặp khó khăn hơn trong việc tự mình đấu tranh, bảo vệ quyền lợi của bản thân khi bị xâm phạm bởi chính những thành viên khác có quyền lực, ảnh hưởng lớn hơn trong gia đình, việc có sẵn cơ chế pháp lí cho phép yêu cầu sự can thiệp từ bên ngoài (cơ quan có thẩm quyền) tạo ra một kênh bảo vệ quan trọng, độc lập với mối quan hệ quyền lực nội bộ trong gia đình, giúp bảo vệ hiệu quả hơn quyền lợi của những đối tượng dễ bị tổn thương này",
-      "Vì việc quy định quyền yêu cầu sự can thiệp của cơ quan có thẩm quyền hoàn toàn không có bất kì ý nghĩa đặc biệt nào đối với thành viên yếu thế trong gia đình",
       "Vì trẻ em, người cao tuổi luôn luôn có đầy đủ khả năng tự bảo vệ quyền lợi của mình mà không cần bất kì sự hỗ trợ nào từ bên ngoài",
-      "Vì mối quan hệ quyền lực trong gia đình hoàn toàn không có bất kì ảnh hưởng nào đến khả năng tự bảo vệ quyền lợi của các thành viên"
+      "Vì những thành viên yếu thế hơn trong gia đình, do hạn chế về khả năng tự bảo vệ, tự lên tiếng (như trẻ em còn nhỏ tuổi, người cao tuổi có sức khoẻ suy giảm), thường gặp khó khăn hơn trong việc tự mình đấu tranh, bảo vệ quyền lợi của bản thân khi bị xâm phạm bởi chính những thành viên khác có quyền lực, ảnh hưởng lớn hơn trong gia đình, việc có sẵn cơ chế pháp lí cho phép yêu cầu sự can thiệp từ bên ngoài (cơ quan có thẩm quyền) tạo ra một kênh bảo vệ quan trọng, độc lập với mối quan hệ quyền lực nội bộ trong gia đình, giúp bảo vệ hiệu quả hơn quyền lợi của những đối tượng dễ bị tổn thương này",
+      "Vì mối quan hệ quyền lực trong gia đình hoàn toàn không có bất kì ảnh hưởng nào đến khả năng tự bảo vệ quyền lợi của các thành viên",
+      "Vì việc quy định quyền yêu cầu sự can thiệp của cơ quan có thẩm quyền hoàn toàn không có bất kì ý nghĩa đặc biệt nào đối với thành viên yếu thế trong gia đình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì những thành viên yếu thế hơn trong gia đình, do hạn chế về khả năng tự bảo vệ, tự lên tiếng (như trẻ em còn nhỏ tuổi, người cao tuổi có sức khoẻ suy giảm), thường gặp khó khăn hơn trong việc tự mình đấu tranh, bảo vệ quyền lợi của bản thân khi bị xâm phạm bởi chính những thành viên khác có quyền lực, ảnh hưởng lớn hơn trong gia đình, việc có sẵn cơ chế pháp lí cho phép yêu cầu sự can thiệp từ bên ngoài (cơ quan có thẩm quyền) tạo ra một kênh bảo vệ quan trọng, độc lập với mối quan hệ quyền lực nội bộ trong gia đình, giúp bảo vệ hiệu quả hơn quyền lợi của những đối tượng dễ bị tổn thương này",
     "hint": "Những thành viên yếu thế hơn do hạn chế về khả năng tự bảo vệ, tự lên tiếng thường gặp khó khăn hơn trong việc tự đấu tranh bảo vệ quyền lợi, việc có cơ chế pháp lí cho phép yêu cầu sự can thiệp từ bên ngoài tạo ra kênh bảo vệ quan trọng, độc lập.",
     "explanation": "Việc quy định quyền được yêu cầu sự can thiệp của cơ quan có thẩm quyền khi quyền lợi trong gia đình bị xâm phạm có ý nghĩa quan trọng, đặc biệt đối với những thành viên yếu thế hơn trong gia đình vì trong thực tế cấu trúc, quan hệ quyền lực nội bộ của một gia đình, không phải mọi thành viên đều có vị thế, khả năng ngang nhau trong việc tự mình đấu tranh, lên tiếng bảo vệ quyền lợi chính đáng của bản thân khi bị xâm phạm; những thành viên có tính chất yếu thế hơn, như trẻ em còn nhỏ tuổi (chưa đủ nhận thức, khả năng tự bảo vệ đầy đủ) hay người cao tuổi (có thể gặp hạn chế về sức khoẻ, thể lực), thường gặp nhiều khó khăn, bất lợi hơn khi phải tự mình đối mặt, đấu tranh trực tiếp với những thành viên khác trong gia đình có vị thế, quyền lực lớn hơn (như cha mẹ đối với con cái, hoặc con cái đối với ông bà) nếu quyền lợi của họ bị xâm phạm; nếu hệ thống pháp luật chỉ trông chờ hoàn toàn vào khả năng tự giải quyết nội bộ trong gia đình mà không có bất kì kênh bảo vệ nào từ bên ngoài, những thành viên yếu thế này có nguy cơ rất cao bị bỏ mặc, quyền lợi chính đáng của họ không được bảo vệ đầy đủ do sự chênh lệch về vị thế, quyền lực nội bộ; chính vì nhận thức được thực tế này, việc pháp luật quy định rõ ràng quyền được yêu cầu sự can thiệp, hỗ trợ từ các cơ quan có thẩm quyền bên ngoài gia đình tạo ra một kênh bảo vệ quan trọng, độc lập, không hoàn toàn phụ thuộc vào tương quan quyền lực nội bộ trong chính gia đình đó, giúp bảo vệ hiệu quả hơn, kịp thời hơn quyền lợi chính đáng của những thành viên dễ bị tổn thương, yếu thế trong gia đình."
@@ -5424,12 +5424,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc xây dựng một hệ thống pháp luật bảo vệ quyền lợi gia đình toàn diện, dễ tiếp cận lại có ý nghĩa quan trọng trong việc phòng ngừa, giảm thiểu các xung đột, tranh chấp gia đình nghiêm trọng trước khi chúng leo thang.",
     "options": [
-      "Khi các thành viên trong gia đình nhận thức được rằng có sẵn một hệ thống pháp luật rõ ràng, dễ tiếp cận để bảo vệ quyền lợi hợp pháp của mình nếu cần thiết, họ có xu hướng tự điều chỉnh hành vi, tôn trọng quyền lợi của các thành viên khác hơn ngay từ đầu, đồng thời khi có mâu thuẫn phát sinh, các bên có xu hướng tìm kiếm giải pháp thông qua các kênh chính thức, có trật tự (như tư vấn pháp lí, hoà giải) thay vì để mâu thuẫn tích tụ, leo thang thành xung đột nghiêm trọng, thậm chí bạo lực do thiếu kênh giải quyết rõ ràng, phù hợp",
       "Việc xây dựng hệ thống pháp luật bảo vệ quyền lợi gia đình hoàn toàn không có bất kì tác dụng phòng ngừa nào đối với xung đột, tranh chấp gia đình",
+      "Khi các thành viên trong gia đình nhận thức được rằng có sẵn một hệ thống pháp luật rõ ràng, dễ tiếp cận để bảo vệ quyền lợi hợp pháp của mình nếu cần thiết, họ có xu hướng tự điều chỉnh hành vi, tôn trọng quyền lợi của các thành viên khác hơn ngay từ đầu, đồng thời khi có mâu thuẫn phát sinh, các bên có xu hướng tìm kiếm giải pháp thông qua các kênh chính thức, có trật tự (như tư vấn pháp lí, hoà giải) thay vì để mâu thuẫn tích tụ, leo thang thành xung đột nghiêm trọng, thậm chí bạo lực do thiếu kênh giải quyết rõ ràng, phù hợp",
       "Xung đột, tranh chấp gia đình hoàn toàn không thể được ngăn ngừa, giảm thiểu bằng bất kì biện pháp pháp lí nào",
       "Việc có sẵn hệ thống pháp luật bảo vệ quyền lợi gia đình sẽ luôn luôn khiến các thành viên trong gia đình trở nên xung đột, tranh chấp nhiều hơn thay vì ít hơn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Khi các thành viên trong gia đình nhận thức được rằng có sẵn một hệ thống pháp luật rõ ràng, dễ tiếp cận để bảo vệ quyền lợi hợp pháp của mình nếu cần thiết, họ có xu hướng tự điều chỉnh hành vi, tôn trọng quyền lợi của các thành viên khác hơn ngay từ đầu, đồng thời khi có mâu thuẫn phát sinh, các bên có xu hướng tìm kiếm giải pháp thông qua các kênh chính thức, có trật tự (như tư vấn pháp lí, hoà giải) thay vì để mâu thuẫn tích tụ, leo thang thành xung đột nghiêm trọng, thậm chí bạo lực do thiếu kênh giải quyết rõ ràng, phù hợp",
     "hint": "Khi nhận thức được có sẵn hệ thống pháp luật bảo vệ, các thành viên có xu hướng tự điều chỉnh hành vi, tôn trọng quyền lợi lẫn nhau, đồng thời khi có mâu thuẫn phát sinh, tìm kiếm giải pháp qua kênh chính thức thay vì để leo thang.",
     "explanation": "Việc xây dựng một hệ thống pháp luật bảo vệ quyền lợi gia đình toàn diện, dễ tiếp cận có ý nghĩa quan trọng trong việc phòng ngừa, giảm thiểu xung đột gia đình nghiêm trọng vì sự tồn tại rõ ràng, dễ tiếp cận của một hệ thống pháp luật như vậy tạo ra hai cơ chế tác động tích cực, bổ trợ lẫn nhau: thứ nhất, về mặt phòng ngừa từ gốc, khi các thành viên trong gia đình nhận thức rõ ràng rằng có sẵn những quy định pháp luật cụ thể bảo vệ quyền lợi hợp pháp của mỗi người, cũng như có những chế tài xử lí nghiêm minh đối với hành vi xâm phạm quyền lợi của người khác, họ có xu hướng tự giác điều chỉnh hành vi của mình ngay từ đầu theo hướng tôn trọng quyền lợi chính đáng của các thành viên khác trong gia đình hơn, nhằm tránh những hậu quả pháp lí bất lợi có thể xảy ra nếu vi phạm; thứ hai, về mặt giải quyết mâu thuẫn khi đã phát sinh, khi trong gia đình xuất hiện những bất đồng, mâu thuẫn ban đầu, việc biết rằng có sẵn những kênh giải quyết chính thức, có trật tự, được pháp luật công nhận (như tư vấn pháp lí chuyên nghiệp, các hình thức hoà giải được pháp luật khuyến khích, hay khả năng yêu cầu sự can thiệp của cơ quan có thẩm quyền khi cần thiết) khuyến khích các bên liên quan tìm đến những giải pháp ôn hoà, có trật tự này để giải quyết mâu thuẫn ngay từ giai đoạn đầu, thay vì để những bất đồng nhỏ ban đầu tích tụ dần theo thời gian do thiếu một kênh giải quyết rõ ràng, phù hợp, cuối cùng có nguy cơ leo thang thành những xung đột gia đình nghiêm trọng hơn nhiều, thậm chí có thể dẫn đến những hành vi bạo lực gia đình đáng tiếc; chính nhờ hai cơ chế tác động tích cực này, một hệ thống pháp luật bảo vệ quyền lợi gia đình toàn diện, dễ tiếp cận đóng vai trò quan trọng như một biện pháp phòng ngừa hiệu quả, giúp giảm thiểu đáng kể nguy cơ xảy ra những xung đột, tranh chấp gia đình nghiêm trọng trong thực tế."
@@ -5445,12 +5445,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc hoà giải trước khi tiến hành các thủ tục li hôn tại toà án có ý nghĩa",
     "options": [
-      "tạo cơ hội để các bên có thể xem xét lại, tìm kiếm giải pháp hàn gắn nếu còn có thể",
-      "hoàn toàn không mang lại bất kì ý nghĩa thực tiễn nào",
       "chỉ là một thủ tục hình thức, không cần thiết trong quá trình giải quyết li hôn",
-      "khiến quá trình giải quyết li hôn trở nên phức tạp hơn không cần thiết"
+      "tạo cơ hội để các bên có thể xem xét lại, tìm kiếm giải pháp hàn gắn nếu còn có thể",
+      "khiến quá trình giải quyết li hôn trở nên phức tạp hơn không cần thiết",
+      "hoàn toàn không mang lại bất kì ý nghĩa thực tiễn nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tạo cơ hội để các bên có thể xem xét lại, tìm kiếm giải pháp hàn gắn nếu còn có thể",
     "hint": "Việc này tạo cơ hội để các bên có thể xem xét lại, tìm kiếm giải pháp hàn gắn nếu còn có thể.",
     "explanation": "Việc hoà giải trước khi tiến hành các thủ tục li hôn tại toà án có ý nghĩa tạo cơ hội để các bên có thể bình tĩnh xem xét lại, tìm kiếm giải pháp hàn gắn mối quan hệ nếu vẫn còn khả năng, trước khi đưa ra quyết định cuối cùng."
@@ -5466,12 +5466,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc quy định quyền được nuôi con sau li hôn cần ưu tiên xem xét đến lợi ích tốt nhất của trẻ, thay vì chỉ dựa trên mong muốn của cha hoặc mẹ?",
     "options": [
+      "Vì trẻ em hoàn toàn không chịu bất kì ảnh hưởng nào từ quyết định về quyền nuôi con sau li hôn của cha mẹ",
       "Vì trẻ em là đối tượng chịu ảnh hưởng trực tiếp, sâu sắc nhất từ quyết định về quyền nuôi con sau li hôn, nhưng lại là bên có ít tiếng nói, khả năng tự bảo vệ quyền lợi của mình nhất trong quá trình này, việc ưu tiên xem xét lợi ích tốt nhất của trẻ đảm bảo quyết định cuối cùng thực sự phục vụ cho sự phát triển toàn diện của trẻ, thay vì chỉ phản ánh mong muốn, lợi ích riêng của cha hoặc mẹ mà có thể không hoàn toàn phù hợp với nhu cầu thực sự của trẻ",
       "Vì lợi ích của trẻ em hoàn toàn không cần được xem xét khi quyết định về quyền nuôi con sau li hôn",
-      "Vì mong muốn của cha hoặc mẹ luôn luôn phản ánh chính xác lợi ích tốt nhất của trẻ em",
-      "Vì trẻ em hoàn toàn không chịu bất kì ảnh hưởng nào từ quyết định về quyền nuôi con sau li hôn của cha mẹ"
+      "Vì mong muốn của cha hoặc mẹ luôn luôn phản ánh chính xác lợi ích tốt nhất của trẻ em"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì trẻ em là đối tượng chịu ảnh hưởng trực tiếp, sâu sắc nhất từ quyết định về quyền nuôi con sau li hôn, nhưng lại là bên có ít tiếng nói, khả năng tự bảo vệ quyền lợi của mình nhất trong quá trình này, việc ưu tiên xem xét lợi ích tốt nhất của trẻ đảm bảo quyết định cuối cùng thực sự phục vụ cho sự phát triển toàn diện của trẻ, thay vì chỉ phản ánh mong muốn, lợi ích riêng của cha hoặc mẹ mà có thể không hoàn toàn phù hợp với nhu cầu thực sự của trẻ",
     "hint": "Trẻ em là đối tượng chịu ảnh hưởng trực tiếp, sâu sắc nhất nhưng lại có ít tiếng nói, khả năng tự bảo vệ quyền lợi nhất, việc ưu tiên lợi ích tốt nhất của trẻ đảm bảo quyết định thực sự phục vụ cho sự phát triển toàn diện của trẻ.",
     "explanation": "Việc quy định ưu tiên xem xét lợi ích tốt nhất của trẻ khi quyết định quyền nuôi con sau li hôn cần thiết vì trẻ em là đối tượng chịu tác động trực tiếp, sâu sắc và lâu dài nhất từ quyết định này, ảnh hưởng đến môi trường sống, sự chăm sóc, giáo dục mà các em nhận được trong những năm tháng quan trọng của quá trình trưởng thành; tuy nhiên, trẻ em, đặc biệt là những em còn nhỏ tuổi, lại thường là bên có ít khả năng nhất trong việc tự mình lên tiếng, bày tỏ đầy đủ nguyện vọng hay tự bảo vệ quyền lợi của bản thân trong quá trình pháp lí phức tạp này, so với cha và mẹ - những người trưởng thành, có đầy đủ khả năng trình bày quan điểm, mong muốn của chính mình; nếu quyết định về quyền nuôi con chỉ đơn thuần dựa trên mong muốn, lợi ích riêng của cha hoặc mẹ mà không đặt lợi ích của trẻ làm trọng tâm xem xét, có nguy cơ quyết định cuối cùng phản ánh chủ yếu ý muốn của người lớn mà chưa thực sự phù hợp, phục vụ tốt nhất cho nhu cầu phát triển thực sự của trẻ; chính vì vậy, việc pháp luật quy định nguyên tắc ưu tiên xem xét lợi ích tốt nhất của trẻ như một tiêu chí quan trọng hàng đầu khi quyết định quyền nuôi con sau li hôn giúp đảm bảo quyết định cuối cùng thực sự đặt trọng tâm vào việc bảo vệ, phục vụ cho sự phát triển toàn diện, lành mạnh của trẻ em, đối tượng dễ bị tổn thương nhất trong quá trình này."
@@ -5487,12 +5487,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc thoả thuận phân chia tài sản trước hôn nhân (nếu có) cần được lập thành",
     "options": [
+      "chỉ cần thông báo cho gia đình hai bên biết mà không cần thủ tục pháp lí",
       "văn bản có công chứng hoặc chứng thực theo quy định pháp luật để đảm bảo giá trị pháp lí",
       "chỉ cần thoả thuận miệng giữa hai bên mà không cần bất kì văn bản nào",
-      "hoàn toàn không cần thiết dưới bất kì hình thức nào",
-      "chỉ cần thông báo cho gia đình hai bên biết mà không cần thủ tục pháp lí"
+      "hoàn toàn không cần thiết dưới bất kì hình thức nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "văn bản có công chứng hoặc chứng thực theo quy định pháp luật để đảm bảo giá trị pháp lí",
     "hint": "Việc này cần được lập thành văn bản có công chứng hoặc chứng thực theo quy định pháp luật để đảm bảo giá trị pháp lí.",
     "explanation": "Việc thoả thuận phân chia tài sản trước hôn nhân cần được lập thành văn bản có công chứng hoặc chứng thực theo quy định pháp luật để đảm bảo giá trị pháp lí, tránh tranh chấp về sau."
@@ -5508,12 +5508,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hành vi tảo hôn (kết hôn khi chưa đủ tuổi) có thể bị xử lí theo quy định",
     "options": [
+      "được pháp luật hoàn toàn khuyến khích, không coi là hành vi vi phạm",
       "pháp luật về xử phạt vi phạm hành chính hoặc hình sự tuỳ theo mức độ nghiêm trọng",
       "hoàn toàn không có bất kì hình thức xử lí nào theo pháp luật",
-      "chỉ bị nhắc nhở bằng miệng mà không có bất kì hậu quả pháp lí nào",
-      "được pháp luật hoàn toàn khuyến khích, không coi là hành vi vi phạm"
+      "chỉ bị nhắc nhở bằng miệng mà không có bất kì hậu quả pháp lí nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "pháp luật về xử phạt vi phạm hành chính hoặc hình sự tuỳ theo mức độ nghiêm trọng",
     "hint": "Hành vi này có thể bị xử lí theo quy định pháp luật về xử phạt vi phạm hành chính hoặc hình sự tuỳ theo mức độ nghiêm trọng.",
     "explanation": "Hành vi tảo hôn có thể bị xử lí theo quy định pháp luật về xử phạt vi phạm hành chính hoặc thậm chí truy cứu trách nhiệm hình sự tuỳ theo mức độ nghiêm trọng của hành vi."
@@ -5551,8 +5551,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Hành vi bạo lực gia đình, tuỳ theo mức độ nghiêm trọng, có thể bị xử lí theo",
     "options": [
       "quy định pháp luật về xử phạt vi phạm hành chính hoặc truy cứu trách nhiệm hình sự",
-      "hoàn toàn không có bất kì hình thức xử lí pháp lí nào",
       "chỉ bị xử lí nếu nạn nhân là người ngoài gia đình, không áp dụng cho thành viên gia đình",
+      "hoàn toàn không có bất kì hình thức xử lí pháp lí nào",
       "chỉ cần xin lỗi bằng miệng là có thể được miễn trừ mọi trách nhiệm"
     ],
     "correctIndex": 0,
@@ -5571,12 +5571,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc không thực hiện nghĩa vụ cấp dưỡng cho con sau khi li hôn (nếu có nghĩa vụ theo phán quyết của toà án) là hành vi",
     "options": [
-      "vi phạm pháp luật, có thể bị cưỡng chế thi hành hoặc xử lí theo quy định",
-      "hoàn toàn hợp pháp nếu người có nghĩa vụ không có mong muốn thực hiện",
       "chỉ vi phạm khi con đã trưởng thành, không áp dụng khi con còn nhỏ tuổi",
-      "không gây ra bất kì ảnh hưởng nào đến quyền lợi của con"
+      "không gây ra bất kì ảnh hưởng nào đến quyền lợi của con",
+      "vi phạm pháp luật, có thể bị cưỡng chế thi hành hoặc xử lí theo quy định",
+      "hoàn toàn hợp pháp nếu người có nghĩa vụ không có mong muốn thực hiện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "vi phạm pháp luật, có thể bị cưỡng chế thi hành hoặc xử lí theo quy định",
     "hint": "Đây là hành vi vi phạm pháp luật, có thể bị cưỡng chế thi hành hoặc xử lí theo quy định.",
     "explanation": "Việc không thực hiện nghĩa vụ cấp dưỡng cho con sau khi li hôn theo phán quyết của toà án là hành vi vi phạm pháp luật, có thể bị cưỡng chế thi hành hoặc xử lí theo quy định pháp luật hiện hành."
@@ -5655,12 +5655,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hành vi ép buộc con cái phải kết hôn theo ý muốn của cha mẹ, trái với nguyện vọng của con là hành vi",
     "options": [
-      "vi phạm pháp luật về hôn nhân và gia đình, xâm phạm quyền tự do kết hôn của con",
-      "hoàn toàn hợp pháp nếu xuất phát từ mong muốn tốt đẹp của cha mẹ dành cho con",
       "chỉ vi phạm khi con cái công khai phản đối trước mặt người khác",
-      "không gây ra bất kì ảnh hưởng nào đến hạnh phúc của con cái sau này"
+      "không gây ra bất kì ảnh hưởng nào đến hạnh phúc của con cái sau này",
+      "hoàn toàn hợp pháp nếu xuất phát từ mong muốn tốt đẹp của cha mẹ dành cho con",
+      "vi phạm pháp luật về hôn nhân và gia đình, xâm phạm quyền tự do kết hôn của con"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "vi phạm pháp luật về hôn nhân và gia đình, xâm phạm quyền tự do kết hôn của con",
     "hint": "Đây là hành vi vi phạm pháp luật về hôn nhân và gia đình, xâm phạm quyền tự do kết hôn của con.",
     "explanation": "Hành vi ép buộc con cái phải kết hôn theo ý muốn của cha mẹ, trái với nguyện vọng của con là hành vi vi phạm pháp luật về hôn nhân và gia đình, xâm phạm nghiêm trọng quyền tự do kết hôn của con."
@@ -5676,12 +5676,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc pháp luật quy định các biện pháp bảo vệ nạn nhân trong quá trình xử lí các vụ việc vi phạm pháp luật về hôn nhân, gia đình (như bạo lực gia đình) lại quan trọng không kém việc xử lí người vi phạm?",
     "options": [
-      "Vì nếu chỉ tập trung xử lí người vi phạm mà không có biện pháp bảo vệ nạn nhân kịp thời trong suốt quá trình xử lí vụ việc, nạn nhân có thể tiếp tục phải đối mặt với nguy cơ bị trả thù, đe doạ hoặc tổn thương thêm trong khoảng thời gian vụ việc đang được xử lí, việc bảo vệ nạn nhân song song với xử lí người vi phạm đảm bảo an toàn thực sự cho nạn nhân trong suốt quá trình pháp lí",
       "Vì việc bảo vệ nạn nhân hoàn toàn không quan trọng bằng việc xử lí người vi phạm",
       "Vì nạn nhân hoàn toàn không có bất kì nguy cơ nào trong quá trình vụ việc vi phạm đang được xử lí",
+      "Vì nếu chỉ tập trung xử lí người vi phạm mà không có biện pháp bảo vệ nạn nhân kịp thời trong suốt quá trình xử lí vụ việc, nạn nhân có thể tiếp tục phải đối mặt với nguy cơ bị trả thù, đe doạ hoặc tổn thương thêm trong khoảng thời gian vụ việc đang được xử lí, việc bảo vệ nạn nhân song song với xử lí người vi phạm đảm bảo an toàn thực sự cho nạn nhân trong suốt quá trình pháp lí",
       "Vì việc xử lí người vi phạm đã tự động đảm bảo an toàn hoàn toàn cho nạn nhân mà không cần bất kì biện pháp bảo vệ bổ sung nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì nếu chỉ tập trung xử lí người vi phạm mà không có biện pháp bảo vệ nạn nhân kịp thời trong suốt quá trình xử lí vụ việc, nạn nhân có thể tiếp tục phải đối mặt với nguy cơ bị trả thù, đe doạ hoặc tổn thương thêm trong khoảng thời gian vụ việc đang được xử lí, việc bảo vệ nạn nhân song song với xử lí người vi phạm đảm bảo an toàn thực sự cho nạn nhân trong suốt quá trình pháp lí",
     "hint": "Nếu chỉ tập trung xử lí người vi phạm mà không có biện pháp bảo vệ nạn nhân kịp thời, nạn nhân có thể tiếp tục đối mặt với nguy cơ bị trả thù, đe doạ trong khoảng thời gian vụ việc đang được xử lí.",
     "explanation": "Việc pháp luật quy định các biện pháp bảo vệ nạn nhân song song với xử lí người vi phạm quan trọng vì quá trình xử lí một vụ việc vi phạm pháp luật, từ khi phát hiện, điều tra cho đến khi có kết luận, xử lí chính thức, thường cần một khoảng thời gian nhất định, và trong suốt khoảng thời gian này, nếu không có biện pháp bảo vệ kịp thời, nạn nhân vẫn có nguy cơ tiếp tục phải đối mặt với những rủi ro đáng lo ngại, như việc bị người vi phạm (hoặc những người có liên quan) tìm cách trả thù, đe doạ, gây thêm tổn thương nhằm gây áp lực buộc nạn nhân rút lại tố cáo hoặc không hợp tác đầy đủ với cơ quan chức năng; nếu chỉ tập trung toàn bộ nỗ lực vào việc xử lí, trừng phạt người vi phạm mà bỏ qua khía cạnh bảo vệ an toàn thực sự cho nạn nhân trong suốt quá trình xử lí, mục tiêu cuối cùng của việc thực thi pháp luật (bảo vệ công lí, bảo vệ quyền lợi của người bị xâm phạm) có nguy cơ không đạt được một cách trọn vẹn, thậm chí nạn nhân có thể phải chịu thêm tổn thương trong chính quá trình tìm kiếm công lí cho mình; chính vì vậy, việc quy định các biện pháp bảo vệ nạn nhân đồng thời, song song với quá trình xử lí người vi phạm là cần thiết, không kém phần quan trọng để đảm bảo an toàn thực sự, toàn diện cho nạn nhân trong suốt quá trình pháp lí."
@@ -5699,8 +5699,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "nâng cao nhận thức, giảm thiểu các hành vi vi phạm pháp luật xuất phát từ thiếu hiểu biết",
       "hoàn toàn không mang lại bất kì lợi ích nào cho người dân",
-      "chỉ cần thiết tại các khu vực thành phố lớn, không cần cho nông thôn, miền núi",
-      "khiến người dân cảm thấy bị áp đặt, không phù hợp với phong tục địa phương"
+      "khiến người dân cảm thấy bị áp đặt, không phù hợp với phong tục địa phương",
+      "chỉ cần thiết tại các khu vực thành phố lớn, không cần cho nông thôn, miền núi"
     ],
     "correctIndex": 0,
     "correctAnswer": "nâng cao nhận thức, giảm thiểu các hành vi vi phạm pháp luật xuất phát từ thiếu hiểu biết",
@@ -5718,12 +5718,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Quyền lao động của công dân là",
     "options": [
-      "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
+      "quyền chỉ áp dụng đối với những công dân đã đủ 18 tuổi trở lên",
       "quyền chỉ dành cho một số ít cá nhân trong xã hội, không áp dụng cho mọi công dân",
       "quyền hoàn toàn không được pháp luật bảo vệ dưới bất kì hình thức nào",
-      "quyền chỉ áp dụng đối với những công dân đã đủ 18 tuổi trở lên"
+      "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
     "hint": "Quyền lao động là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử.",
     "explanation": "Quyền lao động của công dân là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử."
@@ -5739,12 +5739,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động (trừ một số công việc đặc thù) là",
     "options": [
-      "15 tuổi",
       "5 tuổi",
-      "10 tuổi",
-      "25 tuổi"
+      "15 tuổi",
+      "25 tuổi",
+      "10 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "15 tuổi",
     "hint": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi.",
     "explanation": "Pháp luật lao động Việt Nam quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi."
@@ -5760,12 +5760,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Hợp đồng lao động là",
     "options": [
-      "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
       "chỉ là một lời hứa miệng, không cần bất kì văn bản ghi nhận nào",
-      "văn bản hoàn toàn không có bất kì giá trị pháp lí nào",
-      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước"
+      "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
+      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước",
+      "văn bản hoàn toàn không có bất kì giá trị pháp lí nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
     "hint": "Hợp đồng lao động là thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc.",
     "explanation": "Hợp đồng lao động là sự thoả thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động."
@@ -5781,12 +5781,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là",
     "options": [
+      "không có quy định về độ tuổi tối thiểu",
       "đủ 20 tuổi",
-      "đủ 15 tuổi",
       "đủ 12 tuổi",
-      "không có quy định về độ tuổi tối thiểu"
+      "đủ 15 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "đủ 20 tuổi",
     "hint": "Pháp luật quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi.",
     "explanation": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi, đối với nữ là đủ 18 tuổi."
@@ -5802,12 +5802,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao pháp luật lại quy định độ tuổi tối thiểu được phép tham gia lao động thay vì cho phép trẻ em ở mọi độ tuổi được tự do lao động?",
     "options": [
-      "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định độ tuổi tối thiểu nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
       "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi cho phép công dân tham gia lao động",
-      "Vì trẻ em ở mọi độ tuổi đều có đầy đủ khả năng thể chất, tâm lí để tham gia lao động như người trưởng thành",
-      "Vì việc quy định độ tuổi tối thiểu tham gia lao động hoàn toàn không có bất kì mục đích bảo vệ nào đối với trẻ em"
+      "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định độ tuổi tối thiểu nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
+      "Vì việc quy định độ tuổi tối thiểu tham gia lao động hoàn toàn không có bất kì mục đích bảo vệ nào đối với trẻ em",
+      "Vì trẻ em ở mọi độ tuổi đều có đầy đủ khả năng thể chất, tâm lí để tham gia lao động như người trưởng thành"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định độ tuổi tối thiểu nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
     "hint": "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động.",
     "explanation": "Việc quy định độ tuổi tối thiểu nhằm đảm bảo trẻ em có đủ thời gian, điều kiện để phát triển toàn diện về thể chất, học tập trước khi tham gia vào thị trường lao động."
@@ -5823,12 +5823,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao pháp luật quy định độ tuổi tối thiểu được phép kết hôn thay vì cho phép mọi người tự do kết hôn ở bất kì độ tuổi nào?",
     "options": [
-      "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển",
-      "Vì việc kết hôn hoàn toàn không đòi hỏi bất kì sự trưởng thành nào về thể chất hay tâm lí",
       "Vì mọi độ tuổi đều hoàn toàn có đủ khả năng đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái như nhau",
-      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi quy định về việc kết hôn"
+      "Vì việc kết hôn hoàn toàn không đòi hỏi bất kì sự trưởng thành nào về thể chất hay tâm lí",
+      "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi quy định về việc kết hôn",
+      "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức để đảm nhận trách nhiệm xây dựng gia đình, nuôi dạy con cái phù hợp, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển",
     "hint": "Hôn nhân đòi hỏi sự trưởng thành nhất định về thể chất, tâm lí và nhận thức, kết hôn quá sớm có nguy cơ gây ảnh hưởng tiêu cực đến sức khoẻ, sự phát triển.",
     "explanation": "Quy định độ tuổi tối thiểu nhằm đảm bảo những người bước vào hôn nhân đã đạt đến mức độ trưởng thành nhất định, có đủ khả năng đảm nhận trách nhiệm quan trọng này."
@@ -5844,12 +5844,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc bảo vệ quyền lao động của công dân lại cần được thực hiện song song với việc yêu cầu công dân thực hiện đầy đủ nghĩa vụ lao động tương ứng.",
     "options": [
+      "Quyền và nghĩa vụ lao động hoàn toàn không có bất kì mối liên hệ nào với nhau, có thể xem xét hoàn toàn độc lập",
       "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
       "Chỉ cần nhấn mạnh quyền lợi của người lao động là đã đủ, hoàn toàn không cần yêu cầu bất kì nghĩa vụ tương ứng nào",
-      "Quyền và nghĩa vụ lao động hoàn toàn không có bất kì mối liên hệ nào với nhau, có thể xem xét hoàn toàn độc lập",
       "Việc yêu cầu công dân thực hiện nghĩa vụ lao động sẽ luôn luôn làm giảm đi quyền lợi mà họ được hưởng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
     "hint": "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng.",
     "explanation": "Nếu chỉ nhấn mạnh quyền lợi mà bỏ qua nghĩa vụ tương ứng, có nguy cơ dẫn đến tình trạng lạm dụng quyền lợi, gây mất cân bằng, bất công trong quan hệ lao động."
@@ -5865,12 +5865,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái trong gia đình lại mang tính chất \"hai chiều, luân phiên theo thời gian\" thay vì chỉ là một chiều cố định.",
     "options": [
-      "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng, chăm sóc; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
       "Mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái luôn luôn cố định, một chiều duy nhất trong suốt cả cuộc đời, không có bất kì sự thay đổi nào theo thời gian",
       "Cha mẹ luôn luôn là bên duy nhất thực hiện nghĩa vụ, con cái luôn luôn chỉ là bên được hưởng quyền lợi trong mọi giai đoạn của cuộc đời",
+      "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng, chăm sóc; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
       "Con cái luôn luôn là bên duy nhất thực hiện nghĩa vụ ngay từ khi còn nhỏ tuổi, cha mẹ hoàn toàn không có bất kì nghĩa vụ nào đối với con cái"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng, chăm sóc; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
     "hint": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều tự nhiên theo thời gian.",
     "explanation": "Sự luân phiên vai trò theo từng giai đoạn của cuộc đời phản ánh chu trình tự nhiên, hợp lí của mối quan hệ gia đình, khác biệt so với một mối quan hệ quyền, nghĩa vụ cố định."
@@ -5907,12 +5907,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc trả lương công bằng, tương xứng với công sức lao động là nghĩa vụ của",
     "options": [
+      "chỉ áp dụng khi người sử dụng lao động có đủ điều kiện tài chính",
       "người sử dụng lao động đối với người lao động theo quy định pháp luật",
       "chỉ là một hành động tự nguyện, không có bất kì ràng buộc pháp lí nào",
-      "hoàn toàn không cần thiết trong quan hệ lao động",
-      "chỉ áp dụng khi người sử dụng lao động có đủ điều kiện tài chính"
+      "hoàn toàn không cần thiết trong quan hệ lao động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "người sử dụng lao động đối với người lao động theo quy định pháp luật",
     "hint": "Đây là nghĩa vụ của người sử dụng lao động đối với người lao động theo quy định pháp luật.",
     "explanation": "Việc trả lương công bằng, tương xứng với công sức lao động là nghĩa vụ bắt buộc của người sử dụng lao động theo quy định của pháp luật lao động."
@@ -5928,12 +5928,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một học sinh 14 tuổi được thuê làm việc tại một xưởng sản xuất, nhận định đúng là",
     "options": [
-      "việc này vi phạm pháp luật vì học sinh chưa đủ tuổi tối thiểu được phép tham gia lao động",
+      "hoàn toàn không có bất kì vấn đề pháp lí nào cần quan tâm",
       "hoàn toàn hợp pháp nếu học sinh đó tự nguyện đồng ý làm việc",
       "chỉ vi phạm khi công việc đó gây ra tai nạn lao động cụ thể",
-      "hoàn toàn không có bất kì vấn đề pháp lí nào cần quan tâm"
+      "việc này vi phạm pháp luật vì học sinh chưa đủ tuổi tối thiểu được phép tham gia lao động"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "việc này vi phạm pháp luật vì học sinh chưa đủ tuổi tối thiểu được phép tham gia lao động",
     "hint": "Việc này vi phạm pháp luật vì học sinh chưa đủ tuổi tối thiểu được phép tham gia lao động.",
     "explanation": "Trong tình huống này, việc thuê học sinh 14 tuổi làm việc là vi phạm pháp luật vì học sinh chưa đủ tuổi tối thiểu (15 tuổi) được phép tham gia lao động theo quy định."
@@ -5949,12 +5949,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một người lao động bị người sử dụng lao động giữ lại toàn bộ giấy tờ tuỳ thân, không cho phép nghỉ việc dù đã hết hạn hợp đồng, cách xử lí phù hợp là",
     "options": [
-      "báo cáo với cơ quan chức năng có thẩm quyền để được can thiệp, bảo vệ quyền lợi",
       "chấp nhận tiếp tục làm việc mà không có bất kì phản ứng nào",
       "tự ý bỏ trốn mà không thông báo cho bất kì ai",
+      "báo cáo với cơ quan chức năng có thẩm quyền để được can thiệp, bảo vệ quyền lợi",
       "sử dụng bạo lực để lấy lại giấy tờ của mình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "báo cáo với cơ quan chức năng có thẩm quyền để được can thiệp, bảo vệ quyền lợi",
     "hint": "Cách xử lí phù hợp là báo cáo với cơ quan chức năng có thẩm quyền để được can thiệp, bảo vệ quyền lợi.",
     "explanation": "Trong tình huống này, cách xử lí phù hợp là báo cáo với cơ quan chức năng có thẩm quyền (như công an, cơ quan quản lí lao động) để được can thiệp, bảo vệ quyền lợi hợp pháp của người lao động một cách an toàn, đúng pháp luật."
@@ -5970,12 +5970,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống hai bên đã thoả thuận miệng về công việc, tiền lương nhưng không kí hợp đồng bằng văn bản, khi phát sinh tranh chấp, người lao động",
     "options": [
+      "sẽ luôn luôn thắng kiện dù không có bất kì bằng chứng nào",
       "có thể gặp khó khăn hơn trong việc chứng minh quyền lợi của mình so với khi có hợp đồng bằng văn bản",
       "hoàn toàn không gặp bất kì khó khăn nào trong việc bảo vệ quyền lợi",
-      "sẽ luôn luôn thắng kiện dù không có bất kì bằng chứng nào",
       "không cần bất kì bằng chứng nào để bảo vệ quyền lợi của mình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "có thể gặp khó khăn hơn trong việc chứng minh quyền lợi của mình so với khi có hợp đồng bằng văn bản",
     "hint": "Người lao động có thể gặp khó khăn hơn trong việc chứng minh quyền lợi của mình so với khi có hợp đồng bằng văn bản.",
     "explanation": "Trong tình huống chỉ thoả thuận miệng mà không có hợp đồng văn bản, khi phát sinh tranh chấp, người lao động có thể gặp khó khăn hơn nhiều trong việc chứng minh quyền lợi của mình do thiếu bằng chứng rõ ràng, cụ thể."
@@ -5991,12 +5991,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc một doanh nghiệp trả lương thấp hơn mức lương tối thiểu vùng theo quy định của Nhà nước là hành vi",
     "options": [
-      "vi phạm pháp luật lao động, người lao động có quyền khiếu nại, yêu cầu xử lí",
-      "hoàn toàn hợp pháp nếu người lao động tự nguyện chấp nhận mức lương đó",
       "chỉ vi phạm khi có nhiều người lao động cùng khiếu nại",
-      "không gây ra bất kì ảnh hưởng nào đến quyền lợi của người lao động"
+      "không gây ra bất kì ảnh hưởng nào đến quyền lợi của người lao động",
+      "vi phạm pháp luật lao động, người lao động có quyền khiếu nại, yêu cầu xử lí",
+      "hoàn toàn hợp pháp nếu người lao động tự nguyện chấp nhận mức lương đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "vi phạm pháp luật lao động, người lao động có quyền khiếu nại, yêu cầu xử lí",
     "hint": "Đây là hành vi vi phạm pháp luật lao động, người lao động có quyền khiếu nại, yêu cầu xử lí.",
     "explanation": "Việc trả lương thấp hơn mức lương tối thiểu vùng theo quy định là hành vi vi phạm pháp luật lao động, người lao động có quyền khiếu nại lên cơ quan chức năng để yêu cầu xử lí, bảo vệ quyền lợi."
@@ -6012,12 +6012,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một công ty yêu cầu nhân viên làm thêm giờ liên tục mà không trả thêm bất kì khoản tiền lương nào cho phần thời gian tăng ca đó, phân tích đúng về tình huống này là",
     "options": [
-      "công ty đã vi phạm pháp luật lao động vì người lao động có quyền được trả lương tương xứng cho thời gian làm thêm giờ theo quy định pháp luật",
       "công ty hoàn toàn không vi phạm bất kì quy định pháp luật nào",
+      "người lao động hoàn toàn không có quyền được trả thêm lương cho thời gian làm thêm giờ",
       "chỉ vi phạm khi người lao động làm thêm giờ trong một khoảng thời gian rất dài",
-      "người lao động hoàn toàn không có quyền được trả thêm lương cho thời gian làm thêm giờ"
+      "công ty đã vi phạm pháp luật lao động vì người lao động có quyền được trả lương tương xứng cho thời gian làm thêm giờ theo quy định pháp luật"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "công ty đã vi phạm pháp luật lao động vì người lao động có quyền được trả lương tương xứng cho thời gian làm thêm giờ theo quy định pháp luật",
     "hint": "Công ty đã vi phạm pháp luật lao động vì người lao động có quyền được trả lương tương xứng cho thời gian làm thêm giờ theo quy định pháp luật.",
     "explanation": "Trong tình huống này, công ty đã vi phạm pháp luật lao động vì theo quy định, người lao động có quyền được trả lương làm thêm giờ tương xứng, thường cao hơn mức lương giờ làm việc bình thường, việc không trả bất kì khoản tiền nào cho thời gian tăng ca là hành vi xâm phạm quyền lợi hợp pháp của người lao động, cần được báo cáo, xử lí theo quy định."
@@ -6033,12 +6033,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một người lao động chưa thành niên (16 tuổi) được yêu cầu làm việc liên tục 10 giờ mỗi ngày tại một cơ sở sản xuất, phân tích đúng về tình huống này là",
     "options": [
-      "đây là hành vi vi phạm pháp luật vì thời gian làm việc vượt quá giới hạn cho phép đối với lao động chưa thành niên",
+      "thời gian làm việc của lao động chưa thành niên hoàn toàn không có bất kì giới hạn nào theo quy định",
       "đây là hành vi hoàn toàn hợp pháp vì người lao động đã đủ 16 tuổi",
       "chỉ vi phạm khi người lao động chưa thành niên đó từ chối làm việc",
-      "thời gian làm việc của lao động chưa thành niên hoàn toàn không có bất kì giới hạn nào theo quy định"
+      "đây là hành vi vi phạm pháp luật vì thời gian làm việc vượt quá giới hạn cho phép đối với lao động chưa thành niên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đây là hành vi vi phạm pháp luật vì thời gian làm việc vượt quá giới hạn cho phép đối với lao động chưa thành niên",
     "hint": "Đây là hành vi vi phạm pháp luật vì thời gian làm việc vượt quá giới hạn cho phép đối với lao động chưa thành niên.",
     "explanation": "Trong tình huống này, việc yêu cầu lao động chưa thành niên (16 tuổi) làm việc liên tục 10 giờ mỗi ngày là hành vi vi phạm pháp luật vì đã vượt quá giới hạn thời gian làm việc tối đa cho phép đối với lao động chưa thành niên theo quy định, cần được can thiệp, xử lí để bảo vệ sức khoẻ, sự phát triển của người lao động này."
@@ -6075,12 +6075,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống người sử dụng lao động yêu cầu người lao động làm việc mà không kí bất kì hợp đồng lao động nào, cách xử lí phù hợp là",
     "options": [
-      "yêu cầu kí kết hợp đồng lao động bằng văn bản để đảm bảo quyền lợi hợp pháp của bản thân",
       "chấp nhận làm việc mà không cần bất kì hợp đồng nào",
       "hoàn toàn không cần quan tâm đến việc có hợp đồng hay không",
-      "tự ý nghỉ việc ngay lập tức mà không tìm hiểu quyền lợi của mình"
+      "tự ý nghỉ việc ngay lập tức mà không tìm hiểu quyền lợi của mình",
+      "yêu cầu kí kết hợp đồng lao động bằng văn bản để đảm bảo quyền lợi hợp pháp của bản thân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "yêu cầu kí kết hợp đồng lao động bằng văn bản để đảm bảo quyền lợi hợp pháp của bản thân",
     "hint": "Cách xử lí phù hợp là yêu cầu kí kết hợp đồng lao động bằng văn bản để đảm bảo quyền lợi hợp pháp của bản thân.",
     "explanation": "Trong tình huống này, cách xử lí phù hợp là yêu cầu kí kết hợp đồng lao động bằng văn bản trước khi bắt đầu làm việc, để đảm bảo quyền lợi hợp pháp của bản thân được ghi nhận rõ ràng, có căn cứ pháp lí khi cần thiết."
@@ -6096,12 +6096,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một công ty tuyển dụng công khai từ chối nhận hồ sơ ứng tuyển của một ứng viên chỉ vì lí do giới tính, dù ứng viên đó có đầy đủ năng lực phù hợp với công việc, phân tích đúng về tình huống này là",
     "options": [
-      "công ty đã vi phạm pháp luật lao động về nghiêm cấm phân biệt đối xử trong tuyển dụng",
+      "việc phân biệt đối xử dựa trên giới tính hoàn toàn không gây ra bất kì ảnh hưởng nào",
       "công ty hoàn toàn có quyền tự do lựa chọn ứng viên dựa trên bất kì tiêu chí nào mình muốn",
-      "chỉ vi phạm khi ứng viên đó chính thức khiếu nại lên cơ quan chức năng",
-      "việc phân biệt đối xử dựa trên giới tính hoàn toàn không gây ra bất kì ảnh hưởng nào"
+      "công ty đã vi phạm pháp luật lao động về nghiêm cấm phân biệt đối xử trong tuyển dụng",
+      "chỉ vi phạm khi ứng viên đó chính thức khiếu nại lên cơ quan chức năng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "công ty đã vi phạm pháp luật lao động về nghiêm cấm phân biệt đối xử trong tuyển dụng",
     "hint": "Công ty đã vi phạm pháp luật lao động về nghiêm cấm phân biệt đối xử trong tuyển dụng.",
     "explanation": "Trong tình huống này, việc công ty từ chối hồ sơ chỉ vì lí do giới tính, dù ứng viên có đầy đủ năng lực phù hợp, là hành vi vi phạm pháp luật lao động về nghiêm cấm phân biệt đối xử trong tuyển dụng, ứng viên có quyền khiếu nại để bảo vệ quyền lợi của mình."
@@ -6117,12 +6117,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống người lao động phát hiện điều kiện làm việc thực tế không đúng như đã cam kết trong hợp đồng, cách xử lí phù hợp là",
     "options": [
-      "trao đổi với người sử dụng lao động để yêu cầu thực hiện đúng cam kết, nếu không được giải quyết có thể khiếu nại lên cơ quan chức năng",
       "im lặng chấp nhận mà không có bất kì hành động nào",
+      "trao đổi với người sử dụng lao động để yêu cầu thực hiện đúng cam kết, nếu không được giải quyết có thể khiếu nại lên cơ quan chức năng",
       "tự ý nghỉ việc ngay lập tức mà không thông báo trước",
       "sử dụng biện pháp bạo lực để giải quyết vấn đề"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "trao đổi với người sử dụng lao động để yêu cầu thực hiện đúng cam kết, nếu không được giải quyết có thể khiếu nại lên cơ quan chức năng",
     "hint": "Cách xử lí phù hợp là trao đổi với người sử dụng lao động để yêu cầu thực hiện đúng cam kết, nếu không được giải quyết có thể khiếu nại lên cơ quan chức năng.",
     "explanation": "Trong tình huống này, cách xử lí phù hợp là trước tiên trao đổi trực tiếp với người sử dụng lao động để yêu cầu thực hiện đúng những cam kết đã ghi trong hợp đồng, nếu vẫn không được giải quyết thoả đáng thì có thể khiếu nại lên cơ quan chức năng có thẩm quyền để được hỗ trợ."
@@ -6138,12 +6138,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một gia đình muốn tổ chức hôn lễ cho con gái mới 16 tuổi, nhận định đúng là",
     "options": [
+      "chỉ vi phạm khi cô gái đó công khai phản đối việc kết hôn",
       "việc này vi phạm pháp luật vì chưa đủ độ tuổi tối thiểu được phép kết hôn theo quy định",
       "hoàn toàn hợp pháp nếu gia đình hai bên đều đồng ý",
-      "chỉ vi phạm khi cô gái đó công khai phản đối việc kết hôn",
       "hoàn toàn không có bất kì vấn đề pháp lí nào cần quan tâm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "việc này vi phạm pháp luật vì chưa đủ độ tuổi tối thiểu được phép kết hôn theo quy định",
     "hint": "Việc này vi phạm pháp luật vì chưa đủ độ tuổi tối thiểu được phép kết hôn theo quy định.",
     "explanation": "Trong tình huống này, việc tổ chức hôn lễ cho con gái 16 tuổi là vi phạm pháp luật vì chưa đủ độ tuổi tối thiểu được phép kết hôn (18 tuổi đối với nữ) theo quy định của Luật Hôn nhân và Gia đình."
@@ -6159,12 +6159,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống cha mẹ thường xuyên la mắng, xúc phạm nặng nề con cái mỗi khi con mắc lỗi nhỏ, cách nhìn nhận phù hợp là",
     "options": [
-      "đây có thể là biểu hiện của bạo lực tinh thần, cần được xem xét, điều chỉnh phù hợp",
-      "đây hoàn toàn là phương pháp giáo dục đúng đắn, cần được duy trì, phát huy",
+      "đây hoàn toàn không gây ra bất kì ảnh hưởng nào đến con cái",
       "đây chỉ là chuyện bình thường trong mọi gia đình, không cần quan tâm",
-      "đây hoàn toàn không gây ra bất kì ảnh hưởng nào đến con cái"
+      "đây có thể là biểu hiện của bạo lực tinh thần, cần được xem xét, điều chỉnh phù hợp",
+      "đây hoàn toàn là phương pháp giáo dục đúng đắn, cần được duy trì, phát huy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "đây có thể là biểu hiện của bạo lực tinh thần, cần được xem xét, điều chỉnh phù hợp",
     "hint": "Đây có thể là biểu hiện của bạo lực tinh thần, cần được xem xét, điều chỉnh phù hợp.",
     "explanation": "Trong tình huống này, việc cha mẹ thường xuyên la mắng, xúc phạm nặng nề con cái mỗi khi con mắc lỗi nhỏ có thể là biểu hiện của bạo lực tinh thần, cần được xem xét, điều chỉnh phương pháp giáo dục phù hợp hơn."
@@ -6180,12 +6180,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống hai vợ chồng thoả thuận li hôn nhưng không thống nhất được về quyền nuôi con, cơ quan có thẩm quyền giải quyết là",
     "options": [
-      "toà án nhân dân, dựa trên nguyên tắc bảo vệ lợi ích tốt nhất của con",
-      "chỉ có thể tự thoả thuận giữa hai bên mà không cần bất kì cơ quan nào can thiệp",
       "chính quyền địa phương cấp xã, phường có thẩm quyền duy nhất",
-      "hoàn toàn không có cơ quan nào có thẩm quyền giải quyết vấn đề này"
+      "chỉ có thể tự thoả thuận giữa hai bên mà không cần bất kì cơ quan nào can thiệp",
+      "hoàn toàn không có cơ quan nào có thẩm quyền giải quyết vấn đề này",
+      "toà án nhân dân, dựa trên nguyên tắc bảo vệ lợi ích tốt nhất của con"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "toà án nhân dân, dựa trên nguyên tắc bảo vệ lợi ích tốt nhất của con",
     "hint": "Cơ quan có thẩm quyền giải quyết là toà án nhân dân, dựa trên nguyên tắc bảo vệ lợi ích tốt nhất của con.",
     "explanation": "Trong tình huống này, toà án nhân dân là cơ quan có thẩm quyền giải quyết, sẽ đưa ra quyết định về quyền nuôi con dựa trên nguyên tắc bảo vệ lợi ích tốt nhất của con."
@@ -6201,12 +6201,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống con cái đã trưởng thành, có điều kiện kinh tế nhưng từ chối chăm sóc, phụng dưỡng cha mẹ già yếu, ốm đau, hành vi này",
     "options": [
+      "chỉ vi phạm khi cha mẹ chính thức khởi kiện ra toà án",
       "vi phạm nghĩa vụ pháp lí và đạo đức của con cái đối với cha mẹ",
       "hoàn toàn không vi phạm bất kì quy định pháp luật hay đạo đức nào",
-      "chỉ vi phạm khi cha mẹ chính thức khởi kiện ra toà án",
       "là quyền tự do cá nhân hoàn toàn được pháp luật chấp nhận"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "vi phạm nghĩa vụ pháp lí và đạo đức của con cái đối với cha mẹ",
     "hint": "Hành vi này vi phạm nghĩa vụ pháp lí và đạo đức của con cái đối với cha mẹ.",
     "explanation": "Trong tình huống này, việc con cái đã trưởng thành, có điều kiện kinh tế nhưng từ chối chăm sóc, phụng dưỡng cha mẹ già yếu, ốm đau là hành vi vi phạm nghĩa vụ pháp lí và đạo đức của con cái đối với cha mẹ theo quy định."
@@ -6223,9 +6223,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Trong tình huống một người chồng kiểm soát toàn bộ thu nhập của vợ, không cho vợ được sử dụng bất kì khoản tiền nào dù vợ có nhu cầu chính đáng, phân tích đúng về tình huống này là",
     "options": [
       "đây là biểu hiện của bạo lực kinh tế trong gia đình, vi phạm quyền bình đẳng giữa vợ chồng",
+      "đây là quyền hoàn toàn hợp pháp của người chồng trong gia đình",
       "đây hoàn toàn là cách quản lí tài chính gia đình hợp lí, không có bất kì vấn đề nào",
-      "chỉ vi phạm khi người vợ công khai phản đối trước mặt người khác",
-      "đây là quyền hoàn toàn hợp pháp của người chồng trong gia đình"
+      "chỉ vi phạm khi người vợ công khai phản đối trước mặt người khác"
     ],
     "correctIndex": 0,
     "correctAnswer": "đây là biểu hiện của bạo lực kinh tế trong gia đình, vi phạm quyền bình đẳng giữa vợ chồng",
@@ -6243,12 +6243,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống ông bà nội, ngoại có mâu thuẫn với việc chăm sóc, giáo dục cháu do quan điểm khác biệt với cha mẹ, cách xử lí phù hợp nhất là",
     "options": [
-      "các bên cùng ngồi lại trao đổi, tìm tiếng nói chung, ưu tiên lợi ích tốt nhất của trẻ trong quyết định cuối cùng",
-      "cha mẹ hoàn toàn phớt lờ ý kiến của ông bà mà không cần trao đổi",
       "ông bà hoàn toàn áp đặt quan điểm của mình lên cha mẹ và cháu",
-      "để mâu thuẫn tự nhiên tồn tại mà không có bất kì nỗ lực giải quyết nào"
+      "để mâu thuẫn tự nhiên tồn tại mà không có bất kì nỗ lực giải quyết nào",
+      "cha mẹ hoàn toàn phớt lờ ý kiến của ông bà mà không cần trao đổi",
+      "các bên cùng ngồi lại trao đổi, tìm tiếng nói chung, ưu tiên lợi ích tốt nhất của trẻ trong quyết định cuối cùng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "các bên cùng ngồi lại trao đổi, tìm tiếng nói chung, ưu tiên lợi ích tốt nhất của trẻ trong quyết định cuối cùng",
     "hint": "Cách xử lí phù hợp là các bên cùng ngồi lại trao đổi, tìm tiếng nói chung, ưu tiên lợi ích tốt nhất của trẻ.",
     "explanation": "Trong tình huống này, cách xử lí phù hợp nhất là các bên (ông bà, cha mẹ) cùng ngồi lại trao đổi thẳng thắn, cởi mở, tìm kiếm tiếng nói chung, đồng thời luôn ưu tiên lợi ích tốt nhất, sự phát triển lành mạnh của trẻ làm tiêu chí quan trọng nhất trong quyết định cuối cùng, tránh để mâu thuẫn giữa người lớn ảnh hưởng tiêu cực đến trẻ."
@@ -6285,12 +6285,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trong tình huống một cặp vợ chồng có mâu thuẫn nhưng chưa đến mức nghiêm trọng, giải pháp phù hợp trước khi nghĩ đến li hôn là",
     "options": [
-      "tìm kiếm sự tư vấn, hoà giải để cùng nhau giải quyết mâu thuẫn, hàn gắn mối quan hệ",
       "ngay lập tức quyết định li hôn mà không cần bất kì nỗ lực hàn gắn nào",
-      "sử dụng bạo lực để giải quyết mâu thuẫn giữa hai người",
-      "hoàn toàn phớt lờ mâu thuẫn, không có bất kì hành động nào"
+      "hoàn toàn phớt lờ mâu thuẫn, không có bất kì hành động nào",
+      "tìm kiếm sự tư vấn, hoà giải để cùng nhau giải quyết mâu thuẫn, hàn gắn mối quan hệ",
+      "sử dụng bạo lực để giải quyết mâu thuẫn giữa hai người"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tìm kiếm sự tư vấn, hoà giải để cùng nhau giải quyết mâu thuẫn, hàn gắn mối quan hệ",
     "hint": "Giải pháp phù hợp là tìm kiếm sự tư vấn, hoà giải để cùng nhau giải quyết mâu thuẫn, hàn gắn mối quan hệ.",
     "explanation": "Trong tình huống này, giải pháp phù hợp trước khi nghĩ đến li hôn là tìm kiếm sự tư vấn, hoà giải từ người có kinh nghiệm hoặc chuyên gia để cùng nhau giải quyết mâu thuẫn, cố gắng hàn gắn mối quan hệ nếu còn có thể."
@@ -6307,9 +6307,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Trong tình huống một người con đã trưởng thành, lập gia đình riêng nhưng vẫn thường xuyên yêu cầu cha mẹ già hỗ trợ tài chính quá mức cần thiết mà không có sự đóng góp tương xứng, phân tích phù hợp về tình huống này là",
     "options": [
       "đây là hành vi thiếu trách nhiệm, chưa phù hợp với đạo lí về việc con cái nên tự lập, đồng thời có trách nhiệm chăm sóc, hỗ trợ ngược lại cha mẹ khi cần thiết",
+      "con cái đã trưởng thành hoàn toàn không cần phải có bất kì trách nhiệm tài chính nào đối với gia đình riêng của mình",
       "đây hoàn toàn là quyền hợp pháp của con cái, cha mẹ có nghĩa vụ phải đáp ứng vô điều kiện",
-      "đây là hành vi hoàn toàn bình thường, không cần bất kì sự xem xét hay điều chỉnh nào",
-      "con cái đã trưởng thành hoàn toàn không cần phải có bất kì trách nhiệm tài chính nào đối với gia đình riêng của mình"
+      "đây là hành vi hoàn toàn bình thường, không cần bất kì sự xem xét hay điều chỉnh nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "đây là hành vi thiếu trách nhiệm, chưa phù hợp với đạo lí về việc con cái nên tự lập, đồng thời có trách nhiệm chăm sóc, hỗ trợ ngược lại cha mẹ khi cần thiết",
@@ -6348,12 +6348,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Trách nhiệm công dân với cộng đồng là",
     "options": [
-      "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
+      "chỉ áp dụng đối với những người có chức vụ, quyền hạn trong xã hội",
       "chỉ quan tâm đến lợi ích cá nhân, hoàn toàn bỏ qua lợi ích chung",
-      "hoàn toàn không cần thiết đối với mỗi cá nhân trong xã hội",
-      "chỉ áp dụng đối với những người có chức vụ, quyền hạn trong xã hội"
+      "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
+      "hoàn toàn không cần thiết đối với mỗi cá nhân trong xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
     "hint": "Trách nhiệm công dân với cộng đồng là ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội.",
     "explanation": "Trách nhiệm công dân với cộng đồng là ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội, thể hiện qua nhiều hành động cụ thể trong đời sống hằng ngày."
@@ -6369,12 +6369,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Biểu hiện của trách nhiệm công dân với cộng đồng ở học sinh là",
     "options": [
-      "tham gia các hoạt động tình nguyện, giúp đỡ những người có hoàn cảnh khó khăn",
-      "chỉ quan tâm đến lợi ích, thành tích cá nhân của bản thân",
+      "từ chối tham gia bất kì hoạt động tập thể nào",
       "hoàn toàn thờ ơ với các vấn đề chung của lớp, trường, cộng đồng",
-      "từ chối tham gia bất kì hoạt động tập thể nào"
+      "tham gia các hoạt động tình nguyện, giúp đỡ những người có hoàn cảnh khó khăn",
+      "chỉ quan tâm đến lợi ích, thành tích cá nhân của bản thân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "tham gia các hoạt động tình nguyện, giúp đỡ những người có hoàn cảnh khó khăn",
     "hint": "Biểu hiện là tham gia các hoạt động tình nguyện, giúp đỡ những người có hoàn cảnh khó khăn.",
     "explanation": "Biểu hiện của trách nhiệm công dân với cộng đồng ở học sinh là tích cực tham gia các hoạt động tình nguyện, giúp đỡ những người có hoàn cảnh khó khăn, đóng góp vào các hoạt động chung của lớp, trường."
@@ -6390,12 +6390,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tuân thủ các quy định chung của cộng đồng (như giữ gìn vệ sinh nơi công cộng) thể hiện",
     "options": [
-      "ý thức trách nhiệm, tôn trọng lợi ích chung của cộng đồng",
-      "sự thiếu tự do cá nhân, không nên thực hiện",
+      "chỉ cần thực hiện khi có người khác giám sát, nhắc nhở",
       "hành vi hoàn toàn không cần thiết trong xã hội hiện đại",
-      "chỉ cần thực hiện khi có người khác giám sát, nhắc nhở"
+      "sự thiếu tự do cá nhân, không nên thực hiện",
+      "ý thức trách nhiệm, tôn trọng lợi ích chung của cộng đồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "ý thức trách nhiệm, tôn trọng lợi ích chung của cộng đồng",
     "hint": "Việc này thể hiện ý thức trách nhiệm, tôn trọng lợi ích chung của cộng đồng.",
     "explanation": "Việc tuân thủ các quy định chung của cộng đồng thể hiện ý thức trách nhiệm, tôn trọng lợi ích chung, góp phần xây dựng một môi trường sống văn minh, sạch đẹp cho tất cả mọi người."
@@ -6411,12 +6411,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tham gia đóng góp ý kiến xây dựng cho các hoạt động chung của lớp, trường thể hiện",
     "options": [
+      "chỉ nên thực hiện khi được yêu cầu trực tiếp bởi giáo viên",
       "tinh thần trách nhiệm, mong muốn đóng góp tích cực cho tập thể",
       "sự can thiệp không cần thiết vào công việc chung",
-      "hành vi hoàn toàn không phù hợp với vai trò của học sinh",
-      "chỉ nên thực hiện khi được yêu cầu trực tiếp bởi giáo viên"
+      "hành vi hoàn toàn không phù hợp với vai trò của học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "tinh thần trách nhiệm, mong muốn đóng góp tích cực cho tập thể",
     "hint": "Việc này thể hiện tinh thần trách nhiệm, mong muốn đóng góp tích cực cho tập thể.",
     "explanation": "Việc tham gia đóng góp ý kiến xây dựng cho các hoạt động chung của lớp, trường thể hiện tinh thần trách nhiệm, mong muốn đóng góp tích cực cho tập thể, một biểu hiện của trách nhiệm công dân ngay từ khi còn là học sinh."
@@ -6432,12 +6432,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc mỗi cá nhân có ý thức trách nhiệm với cộng đồng lại có ý nghĩa quan trọng đối với việc giải quyết những vấn đề chung mà một cá nhân đơn lẻ không thể tự mình giải quyết được?",
     "options": [
-      "Vì nhiều vấn đề chung của cộng đồng, xã hội (như bảo vệ môi trường, giữ gìn trật tự an toàn xã hội) có quy mô, tính chất phức tạp vượt quá khả năng giải quyết của bất kì một cá nhân đơn lẻ nào, chỉ khi có sự chung tay, đóng góp có trách nhiệm của đông đảo các thành viên trong cộng đồng, những vấn đề chung này mới có thể được giải quyết một cách hiệu quả, bền vững",
       "Vì mọi vấn đề trong xã hội đều hoàn toàn có thể được giải quyết bởi một cá nhân đơn lẻ mà không cần sự chung tay của cộng đồng",
+      "Vì nhiều vấn đề chung của cộng đồng, xã hội (như bảo vệ môi trường, giữ gìn trật tự an toàn xã hội) có quy mô, tính chất phức tạp vượt quá khả năng giải quyết của bất kì một cá nhân đơn lẻ nào, chỉ khi có sự chung tay, đóng góp có trách nhiệm của đông đảo các thành viên trong cộng đồng, những vấn đề chung này mới có thể được giải quyết một cách hiệu quả, bền vững",
       "Vì ý thức trách nhiệm với cộng đồng của mỗi cá nhân hoàn toàn không có bất kì ảnh hưởng nào đến việc giải quyết các vấn đề chung",
       "Vì các vấn đề chung của cộng đồng, xã hội hoàn toàn không cần đến sự đóng góp của bất kì cá nhân nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì nhiều vấn đề chung của cộng đồng, xã hội (như bảo vệ môi trường, giữ gìn trật tự an toàn xã hội) có quy mô, tính chất phức tạp vượt quá khả năng giải quyết của bất kì một cá nhân đơn lẻ nào, chỉ khi có sự chung tay, đóng góp có trách nhiệm của đông đảo các thành viên trong cộng đồng, những vấn đề chung này mới có thể được giải quyết một cách hiệu quả, bền vững",
     "hint": "Nhiều vấn đề chung của cộng đồng có quy mô, tính chất phức tạp vượt quá khả năng giải quyết của một cá nhân đơn lẻ, chỉ khi có sự chung tay, đóng góp có trách nhiệm của đông đảo thành viên mới có thể giải quyết hiệu quả, bền vững.",
     "explanation": "Việc mỗi cá nhân có ý thức trách nhiệm với cộng đồng có ý nghĩa quan trọng vì nhiều vấn đề chung của xã hội, cộng đồng có tính chất phức tạp, quy mô lớn, vượt xa khả năng giải quyết của bất kì một cá nhân đơn lẻ nào, dù cá nhân đó có năng lực, thiện chí đến đâu; những vấn đề như bảo vệ môi trường sống chung, giữ gìn trật tự, an toàn xã hội, hay xây dựng một cộng đồng văn minh, đoàn kết đều đòi hỏi sự chung tay, đóng góp đồng thời từ đông đảo các thành viên trong cộng đồng, mỗi người thực hiện tốt phần trách nhiệm nhỏ của mình; khi mỗi cá nhân đều có ý thức trách nhiệm, tự giác đóng góp phần việc của mình cho lợi ích chung, tổng hợp lại những đóng góp nhỏ lẻ đó từ đông đảo thành viên có thể tạo ra sức mạnh tổng hợp đủ lớn để giải quyết hiệu quả những vấn đề chung phức tạp mà một cá nhân đơn lẻ không thể tự mình giải quyết được; ngược lại, nếu mỗi cá nhân đều thờ ơ, thiếu ý thức trách nhiệm, chỉ trông chờ vào người khác hoặc cơ quan chức năng giải quyết mà không tự mình đóng góp phần trách nhiệm của bản thân, những vấn đề chung của cộng đồng sẽ khó có thể được giải quyết một cách hiệu quả, bền vững."
@@ -6453,12 +6453,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc rèn luyện trách nhiệm công dân từ những hành động nhỏ trong đời sống học đường (như giữ gìn vệ sinh lớp học) lại có ý nghĩa chuẩn bị cho trách nhiệm công dân ở quy mô lớn hơn khi trưởng thành?",
     "options": [
-      "Vì những hành động nhỏ trong đời sống học đường là môi trường thực hành ban đầu, giúp học sinh hình thành thói quen, ý thức trách nhiệm với cộng đồng ngay từ những việc đơn giản, gần gũi nhất, những thói quen, nhận thức này có xu hướng được duy trì, mở rộng khi học sinh trưởng thành, tham gia vào những vai trò công dân có trách nhiệm lớn hơn trong xã hội",
+      "Vì việc giữ gìn vệ sinh lớp học hoàn toàn không liên quan gì đến khái niệm trách nhiệm công dân với cộng đồng",
       "Vì những hành động nhỏ trong đời sống học đường hoàn toàn không có bất kì mối liên hệ nào với trách nhiệm công dân khi trưởng thành",
-      "Vì trách nhiệm công dân chỉ cần được hình thành khi đã trưởng thành, không cần bất kì sự rèn luyện nào từ khi còn là học sinh",
-      "Vì việc giữ gìn vệ sinh lớp học hoàn toàn không liên quan gì đến khái niệm trách nhiệm công dân với cộng đồng"
+      "Vì những hành động nhỏ trong đời sống học đường là môi trường thực hành ban đầu, giúp học sinh hình thành thói quen, ý thức trách nhiệm với cộng đồng ngay từ những việc đơn giản, gần gũi nhất, những thói quen, nhận thức này có xu hướng được duy trì, mở rộng khi học sinh trưởng thành, tham gia vào những vai trò công dân có trách nhiệm lớn hơn trong xã hội",
+      "Vì trách nhiệm công dân chỉ cần được hình thành khi đã trưởng thành, không cần bất kì sự rèn luyện nào từ khi còn là học sinh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì những hành động nhỏ trong đời sống học đường là môi trường thực hành ban đầu, giúp học sinh hình thành thói quen, ý thức trách nhiệm với cộng đồng ngay từ những việc đơn giản, gần gũi nhất, những thói quen, nhận thức này có xu hướng được duy trì, mở rộng khi học sinh trưởng thành, tham gia vào những vai trò công dân có trách nhiệm lớn hơn trong xã hội",
     "hint": "Những hành động nhỏ trong đời sống học đường là môi trường thực hành ban đầu, giúp hình thành thói quen, ý thức trách nhiệm ngay từ những việc đơn giản, gần gũi nhất, có xu hướng được duy trì, mở rộng khi trưởng thành.",
     "explanation": "Việc rèn luyện trách nhiệm công dân từ những hành động nhỏ trong đời sống học đường có ý nghĩa chuẩn bị quan trọng vì môi trường học đường, với những hoạt động, mối quan hệ tương đối gần gũi, đơn giản, đóng vai trò như một \"phòng thực hành\" đầu tiên, nơi học sinh có cơ hội trải nghiệm, thực hành trực tiếp ý thức trách nhiệm với tập thể, cộng đồng thông qua những hành động cụ thể, dễ tiếp cận (như giữ gìn vệ sinh lớp học, tôn trọng quy định chung của trường); việc thực hành, lặp lại những hành động thể hiện trách nhiệm với cộng đồng ở quy mô nhỏ, gần gũi này giúp hình thành dần dần trong nhận thức, thói quen của học sinh một ý thức trách nhiệm với tập thể, cộng đồng như một phần tự nhiên trong cách suy nghĩ, hành xử của bản thân; những thói quen, nhận thức về trách nhiệm cộng đồng được rèn luyện từ sớm, ở quy mô nhỏ như vậy có xu hướng được duy trì, tiếp tục phát triển, mở rộng phạm vi khi học sinh trưởng thành, bước ra khỏi môi trường học đường để tham gia vào những vai trò, trách nhiệm công dân có quy mô lớn hơn, phức tạp hơn nhiều trong xã hội rộng lớn (như tham gia các hoạt động cộng đồng, đóng góp cho sự phát triển chung của đất nước); nếu không có sự rèn luyện, thực hành từ sớm ở quy mô nhỏ, phù hợp như vậy, việc hình thành ý thức trách nhiệm công dân một cách tự nhiên, bền vững khi đã trưởng thành sẽ khó khăn hơn nhiều."
@@ -6474,12 +6474,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc cân bằng giữa quyền tự do cá nhân và trách nhiệm đối với cộng đồng lại là một thách thức quan trọng trong việc xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết.",
     "options": [
-      "Quyền tự do cá nhân và trách nhiệm với cộng đồng, dù đôi khi có vẻ đối lập, thực chất cần được cân bằng hài hoà: một xã hội chỉ đề cao tuyệt đối quyền tự do cá nhân mà bỏ qua trách nhiệm với cộng đồng có nguy cơ dẫn đến tình trạng mỗi người chỉ theo đuổi lợi ích riêng, gây tổn hại đến lợi ích chung; ngược lại, một xã hội chỉ nhấn mạnh trách nhiệm tập thể mà không tôn trọng quyền tự do cá nhân có nguy cơ kìm hãm sự phát triển, sáng tạo của mỗi cá nhân; việc tìm ra điểm cân bằng phù hợp, nơi mỗi cá nhân vừa được tôn trọng quyền tự do chính đáng của mình vừa có ý thức trách nhiệm đóng góp cho lợi ích chung, là nền tảng quan trọng để xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết bền vững",
-      "Quyền tự do cá nhân và trách nhiệm với cộng đồng hoàn toàn không có bất kì mối liên hệ hay xung đột nào cần cân bằng",
       "Một xã hội chỉ cần đề cao tuyệt đối quyền tự do cá nhân, hoàn toàn không cần quan tâm đến trách nhiệm với cộng đồng",
-      "Một xã hội chỉ cần nhấn mạnh trách nhiệm tập thể, hoàn toàn không cần tôn trọng bất kì quyền tự do cá nhân nào"
+      "Một xã hội chỉ cần nhấn mạnh trách nhiệm tập thể, hoàn toàn không cần tôn trọng bất kì quyền tự do cá nhân nào",
+      "Quyền tự do cá nhân và trách nhiệm với cộng đồng hoàn toàn không có bất kì mối liên hệ hay xung đột nào cần cân bằng",
+      "Quyền tự do cá nhân và trách nhiệm với cộng đồng, dù đôi khi có vẻ đối lập, thực chất cần được cân bằng hài hoà: một xã hội chỉ đề cao tuyệt đối quyền tự do cá nhân mà bỏ qua trách nhiệm với cộng đồng có nguy cơ dẫn đến tình trạng mỗi người chỉ theo đuổi lợi ích riêng, gây tổn hại đến lợi ích chung; ngược lại, một xã hội chỉ nhấn mạnh trách nhiệm tập thể mà không tôn trọng quyền tự do cá nhân có nguy cơ kìm hãm sự phát triển, sáng tạo của mỗi cá nhân; việc tìm ra điểm cân bằng phù hợp, nơi mỗi cá nhân vừa được tôn trọng quyền tự do chính đáng của mình vừa có ý thức trách nhiệm đóng góp cho lợi ích chung, là nền tảng quan trọng để xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết bền vững"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Quyền tự do cá nhân và trách nhiệm với cộng đồng, dù đôi khi có vẻ đối lập, thực chất cần được cân bằng hài hoà: một xã hội chỉ đề cao tuyệt đối quyền tự do cá nhân mà bỏ qua trách nhiệm với cộng đồng có nguy cơ dẫn đến tình trạng mỗi người chỉ theo đuổi lợi ích riêng, gây tổn hại đến lợi ích chung; ngược lại, một xã hội chỉ nhấn mạnh trách nhiệm tập thể mà không tôn trọng quyền tự do cá nhân có nguy cơ kìm hãm sự phát triển, sáng tạo của mỗi cá nhân; việc tìm ra điểm cân bằng phù hợp, nơi mỗi cá nhân vừa được tôn trọng quyền tự do chính đáng của mình vừa có ý thức trách nhiệm đóng góp cho lợi ích chung, là nền tảng quan trọng để xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết bền vững",
     "hint": "Quyền tự do cá nhân và trách nhiệm với cộng đồng cần được cân bằng hài hoà: quá đề cao tự do cá nhân có nguy cơ gây tổn hại lợi ích chung, quá nhấn mạnh trách nhiệm tập thể có nguy cơ kìm hãm sự phát triển cá nhân.",
     "explanation": "Việc cân bằng giữa quyền tự do cá nhân và trách nhiệm đối với cộng đồng là thách thức quan trọng trong việc xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết vì hai giá trị này, dù đôi khi có vẻ mang tính đối lập, xung đột nhau trong một số tình huống cụ thể, thực chất là hai yếu tố cần được cân bằng hài hoà, bổ trợ lẫn nhau để xây dựng một xã hội thực sự lành mạnh, bền vững; nếu một xã hội chỉ tuyệt đối đề cao quyền tự do cá nhân mà hoàn toàn bỏ qua ý thức trách nhiệm đối với cộng đồng, có nguy cơ dẫn đến tình trạng mỗi cá nhân chỉ tập trung theo đuổi lợi ích, mong muốn riêng của bản thân mình mà không quan tâm đến tác động, ảnh hưởng của hành vi đó đối với người khác, đối với lợi ích chung của cộng đồng, dẫn đến tình trạng manh mún, thiếu sự gắn kết, thậm chí xung đột lợi ích gay gắt giữa các cá nhân trong xã hội; ngược lại, nếu một xã hội chỉ tập trung nhấn mạnh quá mức trách nhiệm, nghĩa vụ đối với tập thể mà không có sự tôn trọng thoả đáng đối với quyền tự do, không gian riêng tư chính đáng của mỗi cá nhân, xã hội đó có nguy cơ kìm hãm sự phát triển tự nhiên, khả năng sáng tạo, thể hiện bản thân của mỗi cá nhân, tạo ra một môi trường xã hội cứng nhắc, thiếu sức sống; chính vì lẽ đó, việc tìm kiếm được một điểm cân bằng phù hợp, hài hoà giữa hai giá trị này - nơi mỗi cá nhân vừa được tôn trọng đầy đủ quyền tự do chính đáng của bản thân, vừa có ý thức tự giác đóng góp trách nhiệm của mình cho lợi ích chung của cộng đồng - được coi là một thách thức quan trọng, nhưng cũng là nền tảng thiết yếu để xây dựng nên một xã hội vừa tôn trọng giá trị cá nhân, vừa duy trì được sự gắn kết, đoàn kết bền vững giữa các thành viên."
@@ -6495,12 +6495,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc học sinh tham gia các hoạt động quyên góp, ủng hộ đồng bào gặp thiên tai thể hiện",
     "options": [
-      "tinh thần trách nhiệm, tương thân tương ái đối với cộng đồng",
-      "hoàn toàn không mang lại bất kì ý nghĩa thực tế nào",
+      "chỉ nên thực hiện khi được nhà trường yêu cầu bắt buộc",
       "hành vi hoàn toàn không phù hợp với vai trò của học sinh",
-      "chỉ nên thực hiện khi được nhà trường yêu cầu bắt buộc"
+      "hoàn toàn không mang lại bất kì ý nghĩa thực tế nào",
+      "tinh thần trách nhiệm, tương thân tương ái đối với cộng đồng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "tinh thần trách nhiệm, tương thân tương ái đối với cộng đồng",
     "hint": "Việc này thể hiện tinh thần trách nhiệm, tương thân tương ái đối với cộng đồng.",
     "explanation": "Việc học sinh tham gia các hoạt động quyên góp, ủng hộ đồng bào gặp thiên tai thể hiện tinh thần trách nhiệm, tương thân tương ái đối với cộng đồng, một biểu hiện tốt đẹp của trách nhiệm công dân ngay từ khi còn là học sinh."
@@ -6516,12 +6516,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc tham gia các hoạt động cộng đồng (như dọn dẹp vệ sinh khu phố, trồng cây xanh) không chỉ mang lại lợi ích cho cộng đồng mà còn có ý nghĩa giáo dục quan trọng đối với chính bản thân người tham gia?",
     "options": [
-      "Vì thông qua việc trực tiếp tham gia, đóng góp công sức cho lợi ích chung, người tham gia không chỉ tạo ra giá trị thiết thực cho cộng đồng mà còn tự mình trải nghiệm, cảm nhận được ý nghĩa của sự đóng góp, từ đó hình thành, củng cố ý thức trách nhiệm công dân một cách sâu sắc, thực chất hơn nhiều so với chỉ được nghe giảng lí thuyết về khái niệm trách nhiệm công dân",
       "Vì việc tham gia các hoạt động cộng đồng hoàn toàn không mang lại bất kì ý nghĩa giáo dục nào đối với người tham gia",
       "Vì việc nghe giảng lí thuyết về trách nhiệm công dân luôn luôn hiệu quả hơn nhiều so với việc trực tiếp tham gia hoạt động thực tế",
-      "Vì lợi ích cho cộng đồng và ý nghĩa giáo dục đối với người tham gia hoàn toàn không có bất kì mối liên hệ nào với nhau"
+      "Vì lợi ích cho cộng đồng và ý nghĩa giáo dục đối với người tham gia hoàn toàn không có bất kì mối liên hệ nào với nhau",
+      "Vì thông qua việc trực tiếp tham gia, đóng góp công sức cho lợi ích chung, người tham gia không chỉ tạo ra giá trị thiết thực cho cộng đồng mà còn tự mình trải nghiệm, cảm nhận được ý nghĩa của sự đóng góp, từ đó hình thành, củng cố ý thức trách nhiệm công dân một cách sâu sắc, thực chất hơn nhiều so với chỉ được nghe giảng lí thuyết về khái niệm trách nhiệm công dân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì thông qua việc trực tiếp tham gia, đóng góp công sức cho lợi ích chung, người tham gia không chỉ tạo ra giá trị thiết thực cho cộng đồng mà còn tự mình trải nghiệm, cảm nhận được ý nghĩa của sự đóng góp, từ đó hình thành, củng cố ý thức trách nhiệm công dân một cách sâu sắc, thực chất hơn nhiều so với chỉ được nghe giảng lí thuyết về khái niệm trách nhiệm công dân",
     "hint": "Thông qua việc trực tiếp tham gia, đóng góp công sức, người tham gia không chỉ tạo giá trị cho cộng đồng mà còn tự mình trải nghiệm, cảm nhận ý nghĩa của sự đóng góp, hình thành ý thức trách nhiệm công dân sâu sắc hơn.",
     "explanation": "Việc tham gia các hoạt động cộng đồng có ý nghĩa giáo dục quan trọng vì trải nghiệm trực tiếp đóng góp công sức cho lợi ích chung giúp người tham gia cảm nhận được một cách chân thực, sâu sắc ý nghĩa thực sự của việc đóng góp, phục vụ cộng đồng, thay vì chỉ tiếp nhận khái niệm trách nhiệm công dân một cách trừu tượng qua lời giảng lí thuyết; chính trải nghiệm thực tế này giúp hình thành, củng cố ý thức trách nhiệm công dân một cách bền vững, thực chất hơn nhiều."
@@ -6537,12 +6537,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc tham gia bầu cử, đóng góp ý kiến cho các vấn đề chung của khu dân cư khi đã trưởng thành là biểu hiện của",
     "options": [
-      "trách nhiệm công dân trong việc tham gia xây dựng cộng đồng, đất nước",
       "hành vi hoàn toàn không cần thiết đối với một công dân",
-      "sự can thiệp không phù hợp vào công việc của người khác",
-      "chỉ nên thực hiện khi có lợi ích trực tiếp cho bản thân"
+      "chỉ nên thực hiện khi có lợi ích trực tiếp cho bản thân",
+      "trách nhiệm công dân trong việc tham gia xây dựng cộng đồng, đất nước",
+      "sự can thiệp không phù hợp vào công việc của người khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "trách nhiệm công dân trong việc tham gia xây dựng cộng đồng, đất nước",
     "hint": "Việc này là biểu hiện của trách nhiệm công dân trong việc tham gia xây dựng cộng đồng, đất nước.",
     "explanation": "Việc tham gia bầu cử, đóng góp ý kiến cho các vấn đề chung của khu dân cư là biểu hiện của trách nhiệm công dân trong việc tham gia xây dựng cộng đồng, đất nước, một quyền và nghĩa vụ quan trọng của mỗi công dân trưởng thành."
@@ -6580,9 +6580,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Khi bị bạn bè bắt nạt, học sinh nên",
     "options": [
       "báo cho thầy cô, cha mẹ hoặc người lớn đáng tin cậy để được hỗ trợ, can thiệp kịp thời",
+      "che giấu hoàn toàn, không để bất kì ai biết về tình trạng đang gặp phải",
       "hoàn toàn im lặng, chịu đựng một mình mà không tìm kiếm bất kì sự giúp đỡ nào",
-      "tự mình sử dụng bạo lực để đáp trả lại người bắt nạt",
-      "che giấu hoàn toàn, không để bất kì ai biết về tình trạng đang gặp phải"
+      "tự mình sử dụng bạo lực để đáp trả lại người bắt nạt"
     ],
     "correctIndex": 0,
     "correctAnswer": "báo cho thầy cô, cha mẹ hoặc người lớn đáng tin cậy để được hỗ trợ, can thiệp kịp thời",
@@ -6601,9 +6601,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Khi chứng kiến bạn bè bị bắt nạt, học sinh nên",
     "options": [
       "lên tiếng bảo vệ nếu an toàn hoặc báo ngay cho người lớn để can thiệp kịp thời",
-      "hoàn toàn đứng nhìn mà không có bất kì hành động nào",
+      "quay video, chia sẻ lên mạng xã hội mà không báo cho người lớn",
       "tham gia cùng nhóm bắt nạt để không bị cô lập",
-      "quay video, chia sẻ lên mạng xã hội mà không báo cho người lớn"
+      "hoàn toàn đứng nhìn mà không có bất kì hành động nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "lên tiếng bảo vệ nếu an toàn hoặc báo ngay cho người lớn để can thiệp kịp thời",
@@ -6622,9 +6622,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Hậu quả của bạo lực học đường đối với nạn nhân có thể bao gồm",
     "options": [
       "tổn thương về thể chất, tâm lí, ảnh hưởng đến kết quả học tập và sự phát triển lâu dài",
-      "hoàn toàn không gây ra bất kì ảnh hưởng nào đến nạn nhân",
       "chỉ ảnh hưởng trong một thời gian rất ngắn rồi tự động biến mất",
-      "chỉ ảnh hưởng đến người trực tiếp gây ra bạo lực, không ảnh hưởng đến nạn nhân"
+      "chỉ ảnh hưởng đến người trực tiếp gây ra bạo lực, không ảnh hưởng đến nạn nhân",
+      "hoàn toàn không gây ra bất kì ảnh hưởng nào đến nạn nhân"
     ],
     "correctIndex": 0,
     "correctAnswer": "tổn thương về thể chất, tâm lí, ảnh hưởng đến kết quả học tập và sự phát triển lâu dài",
@@ -6644,8 +6644,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "Vì nếu những người chứng kiến im lặng, không báo cáo cho người lớn, người gây ra hành vi bắt nạt sẽ không phải đối mặt với bất kì hậu quả hay sự can thiệp nào, khiến họ cảm thấy hành vi của mình được \"dung túng\", có thể tiếp tục thực hiện hoặc thậm chí gia tăng mức độ nghiêm trọng của hành vi bắt nạt trong tương lai do không có bất kì rào cản nào ngăn chặn",
       "Vì việc chứng kiến bạo lực học đường mà không báo cáo hoàn toàn không có bất kì ảnh hưởng nào đến việc tình trạng đó có tiếp diễn hay không",
-      "Vì việc báo cáo bạo lực học đường cho người lớn luôn luôn khiến tình trạng đó trở nên nghiêm trọng hơn so với việc im lặng",
-      "Vì người gây ra hành vi bắt nạt hoàn toàn không bị ảnh hưởng bởi phản ứng của những người chứng kiến xung quanh"
+      "Vì người gây ra hành vi bắt nạt hoàn toàn không bị ảnh hưởng bởi phản ứng của những người chứng kiến xung quanh",
+      "Vì việc báo cáo bạo lực học đường cho người lớn luôn luôn khiến tình trạng đó trở nên nghiêm trọng hơn so với việc im lặng"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì nếu những người chứng kiến im lặng, không báo cáo cho người lớn, người gây ra hành vi bắt nạt sẽ không phải đối mặt với bất kì hậu quả hay sự can thiệp nào, khiến họ cảm thấy hành vi của mình được \"dung túng\", có thể tiếp tục thực hiện hoặc thậm chí gia tăng mức độ nghiêm trọng của hành vi bắt nạt trong tương lai do không có bất kì rào cản nào ngăn chặn",
@@ -6705,12 +6705,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Việc xây dựng đường dây nóng, hộp thư góp ý để học sinh có thể báo cáo tình trạng bạo lực học đường một cách kín đáo có ý nghĩa",
     "options": [
-      "giúp học sinh mạnh dạn báo cáo hơn mà không lo sợ bị trả thù hay lộ danh tính",
-      "hoàn toàn không mang lại bất kì lợi ích nào cho việc phòng chống bạo lực học đường",
       "chỉ nên thực hiện khi đã có nhiều trường hợp bạo lực nghiêm trọng xảy ra",
-      "khiến học sinh trở nên e ngại hơn khi cần báo cáo"
+      "hoàn toàn không mang lại bất kì lợi ích nào cho việc phòng chống bạo lực học đường",
+      "khiến học sinh trở nên e ngại hơn khi cần báo cáo",
+      "giúp học sinh mạnh dạn báo cáo hơn mà không lo sợ bị trả thù hay lộ danh tính"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "giúp học sinh mạnh dạn báo cáo hơn mà không lo sợ bị trả thù hay lộ danh tính",
     "hint": "Việc này giúp học sinh mạnh dạn báo cáo hơn mà không lo sợ bị trả thù hay lộ danh tính.",
     "explanation": "Việc xây dựng đường dây nóng, hộp thư góp ý kín đáo có ý nghĩa giúp học sinh mạnh dạn báo cáo tình trạng bạo lực học đường hơn mà không lo sợ bị trả thù hay lộ danh tính, tạo điều kiện phát hiện sớm các trường hợp cần can thiệp."
@@ -6728,8 +6728,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "Vì việc nhận biết sớm các dấu hiệu cảnh báo (như lời nói đe doạ, thái độ thù địch gia tăng) cho phép can thiệp, hoà giải kịp thời ngay khi mâu thuẫn còn ở giai đoạn đầu, dễ giải quyết hơn nhiều so với khi đã leo thang thành hành vi bạo lực thực sự, việc này giúp ngăn chặn vấn đề từ gốc thay vì chỉ xử lí hậu quả sau khi đã xảy ra",
       "Vì việc nhận biết sớm dấu hiệu mâu thuẫn hoàn toàn không có bất kì giá trị phòng ngừa nào",
-      "Vì việc chỉ dạy cách xử lí sau khi bạo lực đã xảy ra luôn luôn hiệu quả hơn nhiều so với nhận biết sớm dấu hiệu",
-      "Vì mâu thuẫn giữa học sinh hoàn toàn không có bất kì dấu hiệu cảnh báo nào có thể nhận biết trước"
+      "Vì mâu thuẫn giữa học sinh hoàn toàn không có bất kì dấu hiệu cảnh báo nào có thể nhận biết trước",
+      "Vì việc chỉ dạy cách xử lí sau khi bạo lực đã xảy ra luôn luôn hiệu quả hơn nhiều so với nhận biết sớm dấu hiệu"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì việc nhận biết sớm các dấu hiệu cảnh báo (như lời nói đe doạ, thái độ thù địch gia tăng) cho phép can thiệp, hoà giải kịp thời ngay khi mâu thuẫn còn ở giai đoạn đầu, dễ giải quyết hơn nhiều so với khi đã leo thang thành hành vi bạo lực thực sự, việc này giúp ngăn chặn vấn đề từ gốc thay vì chỉ xử lí hậu quả sau khi đã xảy ra",
@@ -6749,8 +6749,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "trang bị kĩ năng cần thiết để học sinh tự giải quyết mâu thuẫn mà không cần dùng đến bạo lực",
       "hoàn toàn không mang lại bất kì lợi ích thực tế nào cho học sinh",
-      "chỉ cần thiết khi đã xảy ra bạo lực học đường nghiêm trọng",
-      "khiến học sinh trở nên nhút nhát, không dám bảo vệ bản thân"
+      "khiến học sinh trở nên nhút nhát, không dám bảo vệ bản thân",
+      "chỉ cần thiết khi đã xảy ra bạo lực học đường nghiêm trọng"
     ],
     "correctIndex": 0,
     "correctAnswer": "trang bị kĩ năng cần thiết để học sinh tự giải quyết mâu thuẫn mà không cần dùng đến bạo lực",
@@ -6768,12 +6768,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Quyền lao động của công dân là",
     "options": [
-      "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
-      "quyền chỉ dành cho một số ít cá nhân trong xã hội, không áp dụng cho mọi công dân",
       "quyền hoàn toàn không được pháp luật bảo vệ dưới bất kì hình thức nào",
+      "quyền chỉ dành cho một số ít cá nhân trong xã hội, không áp dụng cho mọi công dân",
+      "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
       "quyền chỉ áp dụng đối với những công dân đã đủ 18 tuổi trở lên"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử",
     "hint": "Quyền lao động là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử.",
     "explanation": "Quyền lao động của công dân là quyền tự do lựa chọn việc làm, nghề nghiệp phù hợp với khả năng, không bị phân biệt đối xử về giới tính, dân tộc, tôn giáo."
@@ -6789,12 +6789,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là",
     "options": [
-      "đủ 20 tuổi",
-      "đủ 15 tuổi",
       "đủ 12 tuổi",
-      "không có quy định về độ tuổi tối thiểu"
+      "đủ 15 tuổi",
+      "không có quy định về độ tuổi tối thiểu",
+      "đủ 20 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "đủ 20 tuổi",
     "hint": "Pháp luật quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi.",
     "explanation": "Pháp luật Việt Nam quy định độ tuổi tối thiểu được phép kết hôn đối với nam là đủ 20 tuổi."
@@ -6812,8 +6812,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
       "chỉ quan tâm đến lợi ích cá nhân, hoàn toàn bỏ qua lợi ích chung",
-      "hoàn toàn không cần thiết đối với mỗi cá nhân trong xã hội",
-      "chỉ áp dụng đối với những người có chức vụ, quyền hạn trong xã hội"
+      "chỉ áp dụng đối với những người có chức vụ, quyền hạn trong xã hội",
+      "hoàn toàn không cần thiết đối với mỗi cá nhân trong xã hội"
     ],
     "correctIndex": 0,
     "correctAnswer": "ý thức và hành động đóng góp tích cực cho lợi ích chung của cộng đồng, xã hội",
@@ -6831,12 +6831,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực học đường là",
     "options": [
-      "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác",
       "chỉ là những trò đùa vui vẻ, hoàn toàn không gây ra bất kì tổn hại nào",
+      "chỉ xảy ra khi có sự chứng kiến của giáo viên",
       "hoàn toàn không tồn tại trong môi trường học đường hiện đại",
-      "chỉ xảy ra khi có sự chứng kiến của giáo viên"
+      "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác",
     "hint": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác.",
     "explanation": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, gây tổn hại nghiêm trọng đến nạn nhân."
@@ -6852,12 +6852,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao pháp luật lại quy định độ tuổi tối thiểu được phép tham gia lao động thay vì cho phép trẻ em ở mọi độ tuổi được tự do lao động?",
     "options": [
-      "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
       "Vì pháp luật hoàn toàn không cần quan tâm đến độ tuổi khi cho phép công dân tham gia lao động",
+      "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
       "Vì trẻ em ở mọi độ tuổi đều có đầy đủ khả năng thể chất, tâm lí để tham gia lao động như người trưởng thành",
       "Vì việc quy định độ tuổi tối thiểu tham gia lao động hoàn toàn không có bất kì mục đích bảo vệ nào đối với trẻ em"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Trẻ em ở độ tuổi quá nhỏ chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ trẻ em khỏi bị bóc lột sức lao động",
     "hint": "Trẻ em chưa phát triển đầy đủ về thể chất, tâm lí để tham gia lao động an toàn, hiệu quả, quy định nhằm bảo vệ khỏi bị bóc lột sức lao động.",
     "explanation": "Quy định độ tuổi tối thiểu đảm bảo trẻ em có đủ thời gian, điều kiện phát triển toàn diện, học tập trước khi tham gia lao động."
@@ -6873,12 +6873,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc chứng kiến bạo lực học đường mà không báo cáo lại có thể góp phần khiến tình trạng này tiếp tục kéo dài, thậm chí trở nên nghiêm trọng hơn?",
     "options": [
+      "Vì người gây ra hành vi bắt nạt hoàn toàn không bị ảnh hưởng bởi phản ứng của những người chứng kiến xung quanh",
       "Nếu người chứng kiến im lặng, không báo cáo, người gây ra bắt nạt sẽ không phải đối mặt với bất kì hậu quả nào, khiến họ cảm thấy hành vi được dung túng, có thể tiếp tục hoặc gia tăng mức độ nghiêm trọng",
-      "Vì việc chứng kiến bạo lực học đường mà không báo cáo hoàn toàn không có bất kì ảnh hưởng nào đến việc tình trạng đó có tiếp diễn hay không",
       "Vì việc báo cáo bạo lực học đường cho người lớn luôn luôn khiến tình trạng đó trở nên nghiêm trọng hơn so với việc im lặng",
-      "Vì người gây ra hành vi bắt nạt hoàn toàn không bị ảnh hưởng bởi phản ứng của những người chứng kiến xung quanh"
+      "Vì việc chứng kiến bạo lực học đường mà không báo cáo hoàn toàn không có bất kì ảnh hưởng nào đến việc tình trạng đó có tiếp diễn hay không"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nếu người chứng kiến im lặng, không báo cáo, người gây ra bắt nạt sẽ không phải đối mặt với bất kì hậu quả nào, khiến họ cảm thấy hành vi được dung túng, có thể tiếp tục hoặc gia tăng mức độ nghiêm trọng",
     "hint": "Nếu người chứng kiến im lặng, người gây ra bắt nạt không phải đối mặt với hậu quả, cảm thấy hành vi được dung túng, có thể tiếp tục hoặc gia tăng mức độ nghiêm trọng.",
     "explanation": "Việc báo cáo kịp thời giúp nhà trường can thiệp sớm, xử lí phù hợp, ngăn chặn tình trạng bắt nạt tiếp tục kéo dài, leo thang nghiêm trọng hơn."
@@ -6894,12 +6894,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái trong gia đình lại mang tính chất \"hai chiều, luân phiên theo thời gian\" thay vì chỉ là một chiều cố định.",
     "options": [
-      "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
-      "Mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái luôn luôn cố định, một chiều duy nhất trong suốt cả cuộc đời, không có bất kì sự thay đổi nào theo thời gian",
       "Cha mẹ luôn luôn là bên duy nhất thực hiện nghĩa vụ, con cái luôn luôn chỉ là bên được hưởng quyền lợi trong mọi giai đoạn của cuộc đời",
+      "Mối quan hệ quyền và nghĩa vụ giữa cha mẹ và con cái luôn luôn cố định, một chiều duy nhất trong suốt cả cuộc đời, không có bất kì sự thay đổi nào theo thời gian",
+      "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
       "Con cái luôn luôn là bên duy nhất thực hiện nghĩa vụ ngay từ khi còn nhỏ tuổi, cha mẹ hoàn toàn không có bất kì nghĩa vụ nào đối với con cái"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều, con cái đảm nhận trách nhiệm chăm sóc, phụng dưỡng cha mẹ",
     "hint": "Khi con cái còn nhỏ, cha mẹ đảm nhận nghĩa vụ nuôi dưỡng; khi con cái trưởng thành và cha mẹ già yếu, vai trò đảo chiều một cách tự nhiên.",
     "explanation": "Sự luân phiên vai trò theo từng giai đoạn cuộc đời phản ánh chu trình tự nhiên của mối quan hệ gia đình, khác với mối quan hệ quyền, nghĩa vụ cố định một chiều."
@@ -6915,12 +6915,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc giải quyết vấn đề bạo lực học đường đòi hỏi một cách tiếp cận toàn diện, kết hợp nhiều biện pháp thay vì chỉ dựa vào một biện pháp duy nhất.",
     "options": [
-      "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
+      "Việc kết hợp nhiều biện pháp khác nhau hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với chỉ áp dụng một biện pháp duy nhất",
       "Chỉ cần áp dụng biện pháp kỉ luật nghiêm khắc là đã đủ để giải quyết triệt để vấn đề bạo lực học đường",
-      "Bạo lực học đường hoàn toàn chỉ có một nguyên nhân duy nhất, đơn giản, không có bất kì sự đan xen phức tạp nào",
-      "Việc kết hợp nhiều biện pháp khác nhau hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với chỉ áp dụng một biện pháp duy nhất"
+      "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
+      "Bạo lực học đường hoàn toàn chỉ có một nguyên nhân duy nhất, đơn giản, không có bất kì sự đan xen phức tạp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
     "hint": "Bạo lực học đường có nhiều nguyên nhân đan xen (tâm lí, gia đình, xã hội, thiếu kĩ năng giải quyết xung đột), mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh của vấn đề.",
     "explanation": "Chỉ khi kết hợp đồng bộ giáo dục, hỗ trợ tâm lí và kỉ luật mới có thể giải quyết vấn đề bạo lực học đường một cách toàn diện, hiệu quả, bền vững hơn."
@@ -6979,9 +6979,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Truyền thống dân tộc là",
     "options": [
       "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
-      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại",
       "chỉ những giá trị vật chất, không có bất kì giá trị tinh thần nào",
-      "những quy định pháp luật mới được ban hành gần đây"
+      "những quy định pháp luật mới được ban hành gần đây",
+      "những phong tục đã hoàn toàn mất đi ý nghĩa trong xã hội hiện đại"
     ],
     "correctIndex": 0,
     "correctAnswer": "những giá trị tốt đẹp được hình thành, lưu truyền qua nhiều thế hệ của một dân tộc",
@@ -6999,12 +6999,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lập kế hoạch chi tiêu là",
     "options": [
-      "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
-      "việc chi tiêu ngẫu nhiên, không có bất kì sự tính toán trước nào",
+      "việc tiêu hết toàn bộ số tiền có được ngay lập tức",
       "chỉ dành cho người trưởng thành, không liên quan đến học sinh",
-      "việc tiêu hết toàn bộ số tiền có được ngay lập tức"
+      "việc chi tiêu ngẫu nhiên, không có bất kì sự tính toán trước nào",
+      "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả",
     "hint": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu, chi để sử dụng tiền một cách hợp lí, hiệu quả.",
     "explanation": "Lập kế hoạch chi tiêu là việc xác định trước các khoản thu nhập, chi tiêu dự kiến để sử dụng tiền hợp lí."
@@ -7021,9 +7021,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Hợp đồng lao động là",
     "options": [
       "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
-      "chỉ là một lời hứa miệng, không cần bất kì văn bản ghi nhận nào",
+      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước",
       "văn bản hoàn toàn không có bất kì giá trị pháp lí nào",
-      "chỉ áp dụng đối với người lao động làm việc tại cơ quan nhà nước"
+      "chỉ là một lời hứa miệng, không cần bất kì văn bản ghi nhận nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "thoả thuận giữa người lao động và người sử dụng lao động về việc làm, tiền lương, điều kiện làm việc",
@@ -7041,12 +7041,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bạo lực học đường là",
     "options": [
-      "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác",
-      "chỉ là những trò đùa vui vẻ, hoàn toàn không gây ra bất kì tổn hại nào",
       "hoàn toàn không tồn tại trong môi trường học đường hiện đại",
-      "chỉ xảy ra khi có sự chứng kiến của giáo viên"
+      "chỉ là những trò đùa vui vẻ, hoàn toàn không gây ra bất kì tổn hại nào",
+      "chỉ xảy ra khi có sự chứng kiến của giáo viên",
+      "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác",
     "hint": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, gây tổn hại đến nạn nhân.",
     "explanation": "Bạo lực học đường là hành vi bạo lực xảy ra trong môi trường học đường, giữa học sinh với nhau hoặc với người khác."
@@ -7104,12 +7104,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc bảo vệ quyền lao động của công dân lại cần được thực hiện song song với việc yêu cầu công dân thực hiện đầy đủ nghĩa vụ lao động tương ứng.",
     "options": [
-      "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
-      "Chỉ cần nhấn mạnh quyền lợi của người lao động là đã đủ, hoàn toàn không cần yêu cầu bất kì nghĩa vụ tương ứng nào",
       "Quyền và nghĩa vụ lao động hoàn toàn không có bất kì mối liên hệ nào với nhau, có thể xem xét hoàn toàn độc lập",
-      "Việc yêu cầu công dân thực hiện nghĩa vụ lao động sẽ luôn luôn làm giảm đi quyền lợi mà họ được hưởng"
+      "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
+      "Việc yêu cầu công dân thực hiện nghĩa vụ lao động sẽ luôn luôn làm giảm đi quyền lợi mà họ được hưởng",
+      "Chỉ cần nhấn mạnh quyền lợi của người lao động là đã đủ, hoàn toàn không cần yêu cầu bất kì nghĩa vụ tương ứng nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, hai chiều: quyền lao động chỉ có thể được đảm bảo bền vững khi chính người đó cũng thực hiện đầy đủ nghĩa vụ tương ứng của mình",
     "hint": "Mối quan hệ giữa quyền và nghĩa vụ lao động mang tính biện chứng, quyền lao động chỉ được đảm bảo bền vững khi thực hiện đầy đủ nghĩa vụ tương ứng.",
     "explanation": "Nếu chỉ nhấn mạnh quyền lợi mà bỏ qua nghĩa vụ, có nguy cơ dẫn đến lạm dụng quyền lợi, gây mất cân bằng, bất công trong quan hệ lao động."
@@ -7125,12 +7125,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc giải quyết vấn đề bạo lực học đường đòi hỏi một cách tiếp cận toàn diện, kết hợp nhiều biện pháp thay vì chỉ dựa vào một biện pháp duy nhất.",
     "options": [
-      "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
+      "Việc kết hợp nhiều biện pháp khác nhau hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với chỉ áp dụng một biện pháp duy nhất",
       "Chỉ cần áp dụng biện pháp kỉ luật nghiêm khắc là đã đủ để giải quyết triệt để vấn đề bạo lực học đường",
-      "Bạo lực học đường hoàn toàn chỉ có một nguyên nhân duy nhất, đơn giản, không có bất kì sự đan xen phức tạp nào",
-      "Việc kết hợp nhiều biện pháp khác nhau hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với chỉ áp dụng một biện pháp duy nhất"
+      "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
+      "Bạo lực học đường hoàn toàn chỉ có một nguyên nhân duy nhất, đơn giản, không có bất kì sự đan xen phức tạp nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh: giáo dục nâng cao nhận thức, hỗ trợ tâm lí giải quyết vấn đề tiềm ẩn, kỉ luật răn đe trường hợp nghiêm trọng",
     "hint": "Bạo lực học đường có nhiều nguyên nhân đan xen, mỗi biện pháp riêng lẻ chỉ giải quyết được một phần khía cạnh của toàn bộ vấn đề.",
     "explanation": "Chỉ khi kết hợp đồng bộ giáo dục, hỗ trợ tâm lí và kỉ luật mới có thể giải quyết vấn đề một cách toàn diện, bền vững hơn."
@@ -7146,12 +7146,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao khi ôn tập cho đề thi cuối năm, việc kết nối kiến thức đạo đức (như bảo vệ lẽ phải, trách nhiệm công dân) với kiến thức pháp luật (như quy định về lao động, hôn nhân gia đình) lại giúp học sinh hiểu bài một cách toàn diện hơn?",
     "options": [
-      "Vì việc kết nối giúp học sinh nhận thấy được mối liên hệ chặt chẽ giữa các chuẩn mực đạo đức và quy định pháp luật cụ thể, hiểu được rằng pháp luật thường được xây dựng dựa trên nền tảng các giá trị đạo đức cơ bản của xã hội, từ đó có cái nhìn hệ thống hơn thay vì chỉ ghi nhớ rời rạc từng phần kiến thức riêng lẻ",
-      "Vì đạo đức và pháp luật hoàn toàn không có bất kì mối liên hệ nào với nhau",
       "Vì việc kết nối kiến thức đạo đức và pháp luật hoàn toàn không mang lại bất kì lợi ích học tập nào",
-      "Vì học sinh chỉ cần ghi nhớ rời rạc từng phần kiến thức mà không cần hiểu mối liên hệ giữa chúng"
+      "Vì học sinh chỉ cần ghi nhớ rời rạc từng phần kiến thức mà không cần hiểu mối liên hệ giữa chúng",
+      "Vì việc kết nối giúp học sinh nhận thấy được mối liên hệ chặt chẽ giữa các chuẩn mực đạo đức và quy định pháp luật cụ thể, hiểu được rằng pháp luật thường được xây dựng dựa trên nền tảng các giá trị đạo đức cơ bản của xã hội, từ đó có cái nhìn hệ thống hơn thay vì chỉ ghi nhớ rời rạc từng phần kiến thức riêng lẻ",
+      "Vì đạo đức và pháp luật hoàn toàn không có bất kì mối liên hệ nào với nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì việc kết nối giúp học sinh nhận thấy được mối liên hệ chặt chẽ giữa các chuẩn mực đạo đức và quy định pháp luật cụ thể, hiểu được rằng pháp luật thường được xây dựng dựa trên nền tảng các giá trị đạo đức cơ bản của xã hội, từ đó có cái nhìn hệ thống hơn thay vì chỉ ghi nhớ rời rạc từng phần kiến thức riêng lẻ",
     "hint": "Việc kết nối giúp học sinh nhận thấy mối liên hệ chặt chẽ giữa chuẩn mực đạo đức và quy định pháp luật cụ thể, hiểu rằng pháp luật thường được xây dựng dựa trên nền tảng giá trị đạo đức cơ bản của xã hội.",
     "explanation": "Cách tiếp cận kết nối giúp học sinh có cái nhìn hệ thống hơn về mối quan hệ giữa đạo đức và pháp luật, thay vì chỉ ghi nhớ rời rạc từng phần kiến thức riêng lẻ."
@@ -7167,12 +7167,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc học sinh chủ động tự kiểm tra lại bài làm sau khi hoàn thành đề thi thử, thay vì nộp bài ngay khi vừa làm xong, lại giúp phát hiện và sửa chữa những sai sót đáng tiếc?",
     "options": [
-      "Vì việc kiểm tra lại giúp phát hiện những lỗi sai sót do bất cẩn (như đọc nhầm câu hỏi, tô nhầm đáp án) mà bản thân có thể đã bỏ qua trong quá trình làm bài do tập trung vào nội dung, những lỗi này hoàn toàn có thể được sửa chữa nếu có đủ thời gian kiểm tra lại cẩn thận trước khi nộp bài",
-      "Vì việc kiểm tra lại bài làm hoàn toàn không mang lại bất kì lợi ích nào cho kết quả bài thi",
       "Vì học sinh luôn luôn làm bài hoàn toàn chính xác ngay từ lần đầu tiên, không cần kiểm tra lại",
-      "Vì việc nộp bài ngay khi vừa làm xong luôn luôn tốt hơn nhiều so với dành thời gian kiểm tra lại"
+      "Vì việc kiểm tra lại bài làm hoàn toàn không mang lại bất kì lợi ích nào cho kết quả bài thi",
+      "Vì việc nộp bài ngay khi vừa làm xong luôn luôn tốt hơn nhiều so với dành thời gian kiểm tra lại",
+      "Vì việc kiểm tra lại giúp phát hiện những lỗi sai sót do bất cẩn (như đọc nhầm câu hỏi, tô nhầm đáp án) mà bản thân có thể đã bỏ qua trong quá trình làm bài do tập trung vào nội dung, những lỗi này hoàn toàn có thể được sửa chữa nếu có đủ thời gian kiểm tra lại cẩn thận trước khi nộp bài"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì việc kiểm tra lại giúp phát hiện những lỗi sai sót do bất cẩn (như đọc nhầm câu hỏi, tô nhầm đáp án) mà bản thân có thể đã bỏ qua trong quá trình làm bài do tập trung vào nội dung, những lỗi này hoàn toàn có thể được sửa chữa nếu có đủ thời gian kiểm tra lại cẩn thận trước khi nộp bài",
     "hint": "Việc kiểm tra lại giúp phát hiện những lỗi sai sót do bất cẩn mà bản thân có thể đã bỏ qua trong quá trình làm bài do tập trung vào nội dung, những lỗi này có thể được sửa chữa nếu có đủ thời gian kiểm tra lại.",
     "explanation": "Việc dành thời gian kiểm tra lại bài làm trước khi nộp giúp phát hiện, sửa chữa kịp thời những sai sót đáng tiếc do bất cẩn, giúp cải thiện kết quả bài thi so với việc nộp bài ngay mà không kiểm tra lại."
@@ -7188,12 +7188,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Bảo vệ lẽ phải là",
     "options": [
-      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
-      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân",
       "im lặng, thờ ơ trước những hành vi sai trái xảy ra xung quanh",
-      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện"
+      "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
+      "ủng hộ cả những điều sai trái nếu điều đó được nhiều người thực hiện",
+      "chỉ ủng hộ điều đúng đắn khi điều đó mang lại lợi ích cho bản thân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, dám đấu tranh chống lại điều sai trái",
     "hint": "Bảo vệ lẽ phải là công nhận, ủng hộ, tuân theo và bảo vệ những điều đúng đắn, đấu tranh chống lại điều sai trái.",
     "explanation": "Bảo vệ lẽ phải là công nhận, ủng hộ điều đúng đắn, dũng cảm đấu tranh, phê phán việc làm sai trái."
@@ -7211,8 +7211,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
       "hoàn toàn mơ hồ, không có bất kì tiêu chí đánh giá cụ thể nào",
-      "không có bất kì thời hạn hay giới hạn thời gian nào",
-      "không thể đo lường, đánh giá được mức độ hoàn thành"
+      "không thể đo lường, đánh giá được mức độ hoàn thành",
+      "không có bất kì thời hạn hay giới hạn thời gian nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "cụ thể, có thể đo lường được, có thời hạn xác định rõ ràng",
@@ -7231,8 +7231,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Số điện thoại gọi báo cháy khẩn cấp tại Việt Nam là",
     "options": [
       "114",
-      "111",
       "113",
+      "111",
       "115"
     ],
     "correctIndex": 0,
@@ -7251,12 +7251,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động chưa thành niên là",
     "options": [
-      "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
-      "người lao động đã đủ 18 tuổi trở lên, không có bất kì quy định đặc biệt nào",
       "người hoàn toàn không được phép tham gia bất kì hoạt động lao động nào",
-      "chỉ áp dụng đối với người lao động làm việc trong lĩnh vực nông nghiệp"
+      "chỉ áp dụng đối với người lao động làm việc trong lĩnh vực nông nghiệp",
+      "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
+      "người lao động đã đủ 18 tuổi trở lên, không có bất kì quy định đặc biệt nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt để bảo vệ",
     "hint": "Lao động chưa thành niên là người lao động dưới 18 tuổi, được pháp luật quy định các điều kiện lao động đặc biệt.",
     "explanation": "Lao động chưa thành niên là người lao động dưới 18 tuổi, được pháp luật bảo vệ bằng các quy định đặc biệt."
@@ -7293,12 +7293,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao pháp luật lại quy định chế tài xử lí nghiêm khắc đối với hành vi cưỡng ép kết hôn, thay vì chỉ coi đây là vấn đề riêng tư của mỗi gia đình?",
     "options": [
-      "Hôn nhân là quyết định có ảnh hưởng sâu sắc, lâu dài đến cuộc đời một cá nhân, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản, gây hậu quả tiêu cực lâu dài",
-      "Vì hành vi cưỡng ép kết hôn hoàn toàn không gây ra bất kì hậu quả tiêu cực nào đối với người bị cưỡng ép",
       "Vì hôn nhân hoàn toàn chỉ là vấn đề riêng tư của mỗi gia đình, không cần bất kì sự can thiệp nào từ pháp luật",
-      "Vì quyền tự do, tự quyết trong việc kết hôn hoàn toàn không phải là một quyền con người cơ bản cần được bảo vệ"
+      "Hôn nhân là quyết định có ảnh hưởng sâu sắc, lâu dài đến cuộc đời một cá nhân, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản, gây hậu quả tiêu cực lâu dài",
+      "Vì quyền tự do, tự quyết trong việc kết hôn hoàn toàn không phải là một quyền con người cơ bản cần được bảo vệ",
+      "Vì hành vi cưỡng ép kết hôn hoàn toàn không gây ra bất kì hậu quả tiêu cực nào đối với người bị cưỡng ép"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Hôn nhân là quyết định có ảnh hưởng sâu sắc, lâu dài đến cuộc đời một cá nhân, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản, gây hậu quả tiêu cực lâu dài",
     "hint": "Hôn nhân là quyết định có ảnh hưởng sâu sắc đến cuộc đời một người, cưỡng ép kết hôn xâm phạm nghiêm trọng quyền tự do, tự quyết cơ bản.",
     "explanation": "Đây là vấn đề liên quan đến bảo vệ quyền con người cơ bản, không thể chỉ coi là vấn đề riêng tư nội bộ gia đình."
@@ -7314,12 +7314,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao trong bối cảnh cách mạng công nghiệp hiện đại, giá trị của lao động sáng tạo lại càng trở nên nổi bật, quan trọng hơn so với lao động cần cù đơn thuần.",
     "options": [
-      "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong công việc lặp đi lặp lại, giá trị đặc biệt của con người ngày càng tập trung vào khả năng sáng tạo, giải quyết vấn đề phức tạp chưa từng có tiền lệ",
+      "Giá trị của con người trong thị trường lao động hiện đại hoàn toàn không liên quan gì đến khả năng sáng tạo, tư duy đổi mới",
       "Máy móc, trí tuệ nhân tạo hoàn toàn không có bất kì khả năng nào trong việc thực hiện các công việc lặp đi lặp lại",
-      "Trong bối cảnh hiện đại, lao động cần cù đơn thuần vẫn luôn luôn quan trọng hơn nhiều so với lao động sáng tạo",
-      "Giá trị của con người trong thị trường lao động hiện đại hoàn toàn không liên quan gì đến khả năng sáng tạo, tư duy đổi mới"
+      "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong công việc lặp đi lặp lại, giá trị đặc biệt của con người ngày càng tập trung vào khả năng sáng tạo, giải quyết vấn đề phức tạp chưa từng có tiền lệ",
+      "Trong bối cảnh hiện đại, lao động cần cù đơn thuần vẫn luôn luôn quan trọng hơn nhiều so với lao động sáng tạo"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Máy móc, trí tuệ nhân tạo có khả năng vượt trội con người trong công việc lặp đi lặp lại, giá trị đặc biệt của con người ngày càng tập trung vào khả năng sáng tạo, giải quyết vấn đề phức tạp chưa từng có tiền lệ",
     "hint": "Máy móc có khả năng vượt trội trong công việc lặp đi lặp lại, giá trị đặc biệt của con người ngày càng tập trung vào khả năng sáng tạo, giải quyết vấn đề mới.",
     "explanation": "Khả năng lao động sáng tạo đang trở thành yếu tố then chốt quyết định giá trị, khả năng cạnh tranh của mỗi cá nhân trong thị trường lao động hiện đại."
@@ -7335,12 +7335,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc bảo vệ lao động chưa thành niên không chỉ là trách nhiệm của riêng người sử dụng lao động mà còn cần sự giám sát chặt chẽ từ gia đình, nhà trường và toàn xã hội.",
     "options": [
+      "Gia đình, nhà trường và xã hội hoàn toàn không có bất kì vai trò nào trong việc giám sát, bảo vệ quyền lợi của lao động chưa thành niên",
       "Nguy cơ vi phạm quyền lợi có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động; cần sự giám sát, phối hợp đồng bộ từ gia đình, nhà trường và toàn xã hội để bảo vệ hiệu quả",
-      "Việc bảo vệ lao động chưa thành niên hoàn toàn chỉ là trách nhiệm của người sử dụng lao động, không cần bất kì sự giám sát nào từ gia đình, nhà trường hay xã hội",
       "Nguy cơ vi phạm quyền lợi của lao động chưa thành niên hoàn toàn chỉ xuất phát từ phía người sử dụng lao động",
-      "Gia đình, nhà trường và xã hội hoàn toàn không có bất kì vai trò nào trong việc giám sát, bảo vệ quyền lợi của lao động chưa thành niên"
+      "Việc bảo vệ lao động chưa thành niên hoàn toàn chỉ là trách nhiệm của người sử dụng lao động, không cần bất kì sự giám sát nào từ gia đình, nhà trường hay xã hội"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Nguy cơ vi phạm quyền lợi có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động; cần sự giám sát, phối hợp đồng bộ từ gia đình, nhà trường và toàn xã hội để bảo vệ hiệu quả",
     "hint": "Nguy cơ vi phạm có thể xuất phát từ nhiều phía, không chỉ giới hạn ở người sử dụng lao động, cần sự giám sát, phối hợp đồng bộ từ nhiều bên.",
     "explanation": "Nếu thiếu sự phối hợp đồng bộ, sẽ luôn tồn tại những khoảng trống rủi ro mà chỉ riêng một bên không thể bao quát hết được."
@@ -7378,9 +7378,9 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Vì sao việc giữ tâm lí bình tĩnh, tự tin trong suốt quá trình làm bài kiểm tra lại quan trọng đối với việc phát huy đầy đủ kiến thức đã ôn tập?",
     "options": [
       "Vì tâm lí căng thẳng, lo lắng quá mức có thể ảnh hưởng tiêu cực đến khả năng tư duy, ghi nhớ của học sinh, khiến các em khó có thể nhớ lại, vận dụng chính xác những kiến thức đã ôn tập kĩ lưỡng trước đó, trong khi tâm lí bình tĩnh, tự tin giúp học sinh phát huy tốt hơn khả năng tư duy, ghi nhớ của mình trong suốt quá trình làm bài",
+      "Vì việc ôn tập kĩ lưỡng trước đó hoàn toàn không có bất kì giá trị nào nếu tâm lí trong lúc làm bài không tốt",
       "Vì tâm lí trong quá trình làm bài hoàn toàn không có bất kì ảnh hưởng nào đến khả năng vận dụng kiến thức đã ôn tập",
-      "Vì tâm lí càng căng thẳng, lo lắng thì càng giúp học sinh phát huy tốt hơn khả năng tư duy, ghi nhớ của mình",
-      "Vì việc ôn tập kĩ lưỡng trước đó hoàn toàn không có bất kì giá trị nào nếu tâm lí trong lúc làm bài không tốt"
+      "Vì tâm lí càng căng thẳng, lo lắng thì càng giúp học sinh phát huy tốt hơn khả năng tư duy, ghi nhớ của mình"
     ],
     "correctIndex": 0,
     "correctAnswer": "Vì tâm lí căng thẳng, lo lắng quá mức có thể ảnh hưởng tiêu cực đến khả năng tư duy, ghi nhớ của học sinh, khiến các em khó có thể nhớ lại, vận dụng chính xác những kiến thức đã ôn tập kĩ lưỡng trước đó, trong khi tâm lí bình tĩnh, tự tin giúp học sinh phát huy tốt hơn khả năng tư duy, ghi nhớ của mình trong suốt quá trình làm bài",
@@ -7398,12 +7398,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Lao động sáng tạo là",
     "options": [
-      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
-      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi",
+      "từ chối áp dụng bất kì phương pháp mới nào trong công việc",
       "hoàn toàn sao chép cách làm của người khác mà không có bất kì sự cải tiến nào",
-      "từ chối áp dụng bất kì phương pháp mới nào trong công việc"
+      "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
+      "chỉ làm việc theo đúng một cách duy nhất, không bao giờ thay đổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn",
     "hint": "Lao động sáng tạo là luôn tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả cao hơn.",
     "explanation": "Lao động sáng tạo là luôn chủ động tìm tòi, cải tiến phương pháp làm việc để đạt hiệu quả, năng suất cao hơn."
@@ -7421,8 +7421,8 @@ export const QUESTION_BANK_CIV8 = [
     "options": [
       "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
       "chỉ duy nhất dưới hình thức bạo lực thể chất, không có hình thức nào khác",
-      "hoàn toàn không có bất kì hình thức biểu hiện cụ thể nào",
-      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình"
+      "chỉ xảy ra khi có sự chứng kiến của người ngoài gia đình",
+      "hoàn toàn không có bất kì hình thức biểu hiện cụ thể nào"
     ],
     "correctIndex": 0,
     "correctAnswer": "bạo lực thể chất, bạo lực tinh thần, bạo lực kinh tế, bạo lực tình dục",
@@ -7440,12 +7440,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động (trừ một số công việc đặc thù) là",
     "options": [
-      "15 tuổi",
       "5 tuổi",
-      "10 tuổi",
-      "25 tuổi"
+      "25 tuổi",
+      "15 tuổi",
+      "10 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "15 tuổi",
     "hint": "Pháp luật lao động quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi.",
     "explanation": "Pháp luật lao động Việt Nam quy định độ tuổi tối thiểu được phép tham gia lao động là 15 tuổi."
@@ -7461,12 +7461,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Cha mẹ có nghĩa vụ đối với con cái là",
     "options": [
-      "nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện",
-      "hoàn toàn không có bất kì nghĩa vụ nào đối với con cái",
       "chỉ cần nuôi dưỡng con về mặt vật chất, không cần quan tâm đến giáo dục",
+      "hoàn toàn không có bất kì nghĩa vụ nào đối với con cái",
+      "nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện",
       "có quyền đối xử bất công, phân biệt giữa các con trong gia đình"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện",
     "hint": "Cha mẹ có nghĩa vụ nuôi dưỡng, giáo dục, chăm sóc con cái, tạo điều kiện cho con phát triển toàn diện.",
     "explanation": "Cha mẹ có nghĩa vụ nuôi dưỡng, giáo dục, chăm sóc con cái về cả mặt vật chất lẫn tinh thần."
@@ -7482,12 +7482,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc chia nhỏ một mục tiêu lớn, dài hạn thành nhiều mục tiêu nhỏ hơn, ngắn hạn lại giúp tăng khả năng thực hiện thành công mục tiêu tổng thể?",
     "options": [
-      "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực trong suốt quá trình dài",
-      "Vì việc chia nhỏ mục tiêu lớn thành nhiều mục tiêu nhỏ hơn hoàn toàn không mang lại bất kì lợi ích nào",
+      "Vì việc duy trì động lực trong quá trình thực hiện mục tiêu hoàn toàn không liên quan gì đến cách thức chia nhỏ mục tiêu",
       "Vì mục tiêu lớn, dài hạn luôn luôn dễ thực hiện hơn nhiều so với các mục tiêu nhỏ, ngắn hạn",
-      "Vì việc duy trì động lực trong quá trình thực hiện mục tiêu hoàn toàn không liên quan gì đến cách thức chia nhỏ mục tiêu"
+      "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực trong suốt quá trình dài",
+      "Vì việc chia nhỏ mục tiêu lớn thành nhiều mục tiêu nhỏ hơn hoàn toàn không mang lại bất kì lợi ích nào"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Các mục tiêu nhỏ, ngắn hạn thường dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực trong suốt quá trình dài",
     "hint": "Các mục tiêu nhỏ, ngắn hạn dễ hình dung, dễ thực hiện hơn, tạo cảm giác tiến bộ, thành công từng bước, giúp duy trì động lực.",
     "explanation": "Hoàn thành từng mục tiêu nhỏ tạo cảm giác tiến bộ cụ thể, tránh cảm giác choáng ngợp khi chỉ nhìn vào mục tiêu lớn, xa vời."
@@ -7525,8 +7525,8 @@ export const QUESTION_BANK_CIV8 = [
     "question": "Đánh giá vì sao việc cân bằng giữa quyền tự do cá nhân và trách nhiệm đối với cộng đồng lại là một thách thức quan trọng trong việc xây dựng một xã hội vừa tôn trọng cá nhân vừa gắn kết, đoàn kết.",
     "options": [
       "Quyền tự do cá nhân và trách nhiệm với cộng đồng cần được cân bằng hài hoà: quá đề cao tự do cá nhân có nguy cơ gây tổn hại lợi ích chung, quá nhấn mạnh trách nhiệm tập thể có nguy cơ kìm hãm sự phát triển cá nhân",
-      "Quyền tự do cá nhân và trách nhiệm với cộng đồng hoàn toàn không có bất kì mối liên hệ hay xung đột nào cần cân bằng",
       "Một xã hội chỉ cần đề cao tuyệt đối quyền tự do cá nhân, hoàn toàn không cần quan tâm đến trách nhiệm với cộng đồng",
+      "Quyền tự do cá nhân và trách nhiệm với cộng đồng hoàn toàn không có bất kì mối liên hệ hay xung đột nào cần cân bằng",
       "Một xã hội chỉ cần nhấn mạnh trách nhiệm tập thể, hoàn toàn không cần tôn trọng bất kì quyền tự do cá nhân nào"
     ],
     "correctIndex": 0,
@@ -7545,12 +7545,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Đánh giá vì sao việc kết hợp giữa biện pháp xử lí pháp lí nghiêm khắc và các biện pháp giáo dục, tuyên truyền nâng cao nhận thức lại hiệu quả hơn nhiều so với việc chỉ dựa vào một trong hai biện pháp để giải quyết vấn đề vi phạm pháp luật về hôn nhân, gia đình.",
     "options": [
-      "Biện pháp xử lí pháp lí tác động ở giai đoạn hậu vi phạm, trong khi giáo dục, tuyên truyền tác động sâu sắc hơn ở giai đoạn phòng ngừa từ gốc, thay đổi tận gốc rễ nhận thức sai lệch",
-      "Chỉ cần áp dụng biện pháp xử lí pháp lí nghiêm khắc là đã đủ để giải quyết triệt để vấn đề, không cần bất kì biện pháp giáo dục, tuyên truyền nào",
+      "Việc kết hợp giữa hai biện pháp này hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với việc chỉ áp dụng riêng lẻ một trong hai biện pháp",
       "Chỉ cần áp dụng biện pháp giáo dục, tuyên truyền nâng cao nhận thức là đã đủ để giải quyết triệt để vấn đề, không cần bất kì biện pháp xử lí pháp lí nào",
-      "Việc kết hợp giữa hai biện pháp này hoàn toàn không mang lại bất kì hiệu quả bổ sung nào so với việc chỉ áp dụng riêng lẻ một trong hai biện pháp"
+      "Chỉ cần áp dụng biện pháp xử lí pháp lí nghiêm khắc là đã đủ để giải quyết triệt để vấn đề, không cần bất kì biện pháp giáo dục, tuyên truyền nào",
+      "Biện pháp xử lí pháp lí tác động ở giai đoạn hậu vi phạm, trong khi giáo dục, tuyên truyền tác động sâu sắc hơn ở giai đoạn phòng ngừa từ gốc, thay đổi tận gốc rễ nhận thức sai lệch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Biện pháp xử lí pháp lí tác động ở giai đoạn hậu vi phạm, trong khi giáo dục, tuyên truyền tác động sâu sắc hơn ở giai đoạn phòng ngừa từ gốc, thay đổi tận gốc rễ nhận thức sai lệch",
     "hint": "Biện pháp xử lí tác động ở giai đoạn hậu vi phạm, giáo dục tuyên truyền tác động sâu sắc hơn ở giai đoạn phòng ngừa từ gốc.",
     "explanation": "Sự kết hợp đồng bộ giữa hai biện pháp tạo ra một chiến lược toàn diện, giải quyết vấn đề từ cả gốc rễ nguyên nhân lẫn hậu quả cụ thể."
@@ -7566,12 +7566,12 @@ export const QUESTION_BANK_CIV8 = [
     "type": "multiple-choice",
     "question": "Vì sao việc phân bổ thời gian làm bài hợp lí giữa các câu hỏi có mức độ khó khác nhau (nhận biết, thông hiểu, vận dụng) lại là một kĩ năng quan trọng khi làm bài kiểm tra cuối năm?",
     "options": [
+      "Vì học sinh nên dành toàn bộ thời gian làm bài chỉ cho những câu hỏi khó nhất, bỏ qua hoàn toàn câu hỏi dễ",
       "Vì nếu dành quá nhiều thời gian cho những câu hỏi khó, phức tạp ngay từ đầu mà không cân đối hợp lí, học sinh có nguy cơ không còn đủ thời gian để hoàn thành những câu hỏi dễ hơn ở phần sau, dẫn đến mất điểm đáng tiếc ở cả những phần đáng lẽ có thể làm tốt",
-      "Vì việc phân bổ thời gian hợp lí hoàn toàn không có bất kì ảnh hưởng nào đến kết quả bài làm",
       "Vì mọi câu hỏi trong đề kiểm tra đều có mức độ khó hoàn toàn giống hệt nhau, không cần phân bổ thời gian khác nhau",
-      "Vì học sinh nên dành toàn bộ thời gian làm bài chỉ cho những câu hỏi khó nhất, bỏ qua hoàn toàn câu hỏi dễ"
+      "Vì việc phân bổ thời gian hợp lí hoàn toàn không có bất kì ảnh hưởng nào đến kết quả bài làm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Vì nếu dành quá nhiều thời gian cho những câu hỏi khó, phức tạp ngay từ đầu mà không cân đối hợp lí, học sinh có nguy cơ không còn đủ thời gian để hoàn thành những câu hỏi dễ hơn ở phần sau, dẫn đến mất điểm đáng tiếc ở cả những phần đáng lẽ có thể làm tốt",
     "hint": "Nếu dành quá nhiều thời gian cho câu hỏi khó ngay từ đầu mà không cân đối hợp lí, học sinh có nguy cơ không còn đủ thời gian hoàn thành câu hỏi dễ hơn ở phần sau, dẫn đến mất điểm đáng tiếc.",
     "explanation": "Việc phân bổ thời gian hợp lí đảm bảo học sinh có thể hoàn thành đầy đủ các câu hỏi trong khả năng của mình, tối đa hoá điểm số đạt được trong giới hạn thời gian của bài kiểm tra."

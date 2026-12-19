@@ -621,7 +621,7 @@ export const STAGE_1_MATH5_QUESTIONS = [
       "609 cm",
       "69 cm",
       "6009 cm",
-      "69 cm"
+      "690 cm"
     ],
     "correctIndex": 0,
     "hint": "1 m = 100 cm.",
@@ -640,7 +640,7 @@ export const STAGE_1_MATH5_QUESTIONS = [
       "812 cm",
       "92 cm",
       "8012 cm",
-      "92 cm"
+      "820 cm"
     ],
     "correctIndex": 0,
     "hint": "1 m = 100 cm.",

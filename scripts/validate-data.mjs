@@ -13,10 +13,13 @@
  *   E4  category khong ton tai trong TOPIC_CATEGORIES -> cau bi mat khi loc theo chu de
  *   E5  trung id trong cung mot ngan hang
  *   E6  thieu de bai hoac loi giai
+ *   E10 trung phuong an trong cung mot cau hoi
  *   W1  cau hoi trung y nguyen trong cung mot tuan
  *   W2  tuan co it hon 10 cau
  *   W3  WEEKS_METADATA rong -> lo trinh chi hien "Bai Hoc Tuan N" chung chung
  *   W4  cau hoi sinh tu dong, khong co noi dung hoc thuat
+ *   W5  phan bo dap an dung bi lech nang (>55% o mot vi tri)
+ *   W6  cau hoi trung y nguyen giua cac tuan trong cung mot ngan hang
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,6 +38,9 @@ const FILLER_PATTERNS = [
   /Để thực hiện thí nghiệm hoặc tính toán đại lượng đặc trưng trong/i,
   /Ứng dụng thực tiễn hoặc ý nghĩa đời sống của bài học/i,
   /Bản chất khoa học chính xác được định nghĩa trong SGK/i,
+  /\[[^\]]*Tuần\s*\d+/i,
+  /^(Kiến thức tuần \d+|Câu hỏi tuần \d+)/i,
+  /Giải thích câu \d+ tuần \d+/i,
 ];
 const isFillerOption = (o) => /^Đáp án [ABCD]$/.test(String(o).trim());
 const isFiller = (q) =>
@@ -75,15 +81,20 @@ for (const file of files) {
   const add = (list, code, msg, n) => list.push({ name, code, msg, n });
   const seenIds = new Map();
   const byWeek = new Map();
-  let e1 = 0, e2 = 0, e3 = 0, e4 = 0, e6 = 0, w4 = 0;
+  const globalSeenQ = new Set();
+  const dist = [0, 0, 0, 0];
+  let e1 = 0, e2 = 0, e3 = 0, e4 = 0, e6 = 0, e10 = 0, w4 = 0;
 
   for (const q of bank) {
     if (typeof q.correctIndex !== 'number' || !Number.isInteger(q.correctIndex)) e1++;
     else if (!Array.isArray(q.options) || q.options.length !== 4) e2++;
     else if (q.correctIndex < 0 || q.correctIndex >= q.options.length) e3++;
+    else dist[q.correctIndex]++;
+    if (Array.isArray(q.options) && new Set(q.options.map((o) => String(o).trim())).size < q.options.length) e10++;
     if (catIds.size && q.category && q.category !== 'all' && !catIds.has(q.category)) e4++;
     if (!q.question || !q.explanation) e6++;
     if (q.id) seenIds.set(q.id, (seenIds.get(q.id) || 0) + 1);
+    if (q.question) globalSeenQ.add(String(q.question).trim().toLowerCase());
     if (isFiller(q)) w4++;
     if (!byWeek.has(q.week)) byWeek.set(q.week, []);
     byWeek.get(q.week).push(q);
@@ -94,6 +105,7 @@ for (const file of files) {
   if (e3) add(errors, 'E3', 'correctIndex ngoai pham vi options', e3);
   if (e4) add(errors, 'E4', 'category khong co trong TOPIC_CATEGORIES', e4);
   if (e6) add(errors, 'E6', 'thieu de bai hoac loi giai', e6);
+  if (e10) add(errors, 'E10', 'trung phuong an trong cung cau hoi', e10);
   const dupId = [...seenIds.values()].filter((v) => v > 1).length;
   if (dupId) add(errors, 'E5', 'trung id trong cung ngan hang', dupId);
 
@@ -104,10 +116,14 @@ for (const file of files) {
     const uniq = new Set(arr.map((q) => String(q.question).trim().toLowerCase()));
     w1 += arr.length - uniq.size;
   }
+  const w6 = bank.length - globalSeenQ.size;
+  const maxDist = Math.max(...dist);
   if (w1) add(warnings, 'W1', 'cau trung y nguyen trong cung tuan', w1);
   if (w2) add(warnings, 'W2', 'tuan co duoi 10 cau', w2);
   if (wkKey && Object.keys(weeksMeta).length === 0) add(warnings, 'W3', 'WEEKS_METADATA rong', 1);
   if (w4) add(warnings, 'W4', 'cau sinh tu dong, khong co noi dung', w4);
+  if (bank.length >= 20 && maxDist / bank.length > 0.55) add(warnings, 'W5', `phan bo dap an lech nang [${dist.join(',')}]`, maxDist);
+  if (w6 > 0) add(warnings, 'W6', 'cau trung y nguyen giua cac tuan', w6);
 }
 
 // Cau hoi dang Dung/Sai (tf) va Tra loi ngan (short) cua cac file examFormat*.js

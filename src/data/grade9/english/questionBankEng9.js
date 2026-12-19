@@ -258,12 +258,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Life in the countryside is often _____ than in the city.",
     "options": [
-      "more peaceful",
-      "peacefuler",
       "most peaceful",
-      "peaceful than"
+      "peaceful than",
+      "peacefuler",
+      "more peaceful"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "more peaceful",
     "hint": "So sánh hơn với tính từ dài dùng \"more\".",
     "explanation": "\"Peaceful\" là tính từ dài (3 âm tiết trở lên tính theo cách chia thông thường), so sánh hơn dùng \"more peaceful\"."
@@ -279,12 +279,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"hamlet\" is a very small _____.",
     "options": [
-      "village",
+      "continent",
       "city",
-      "country",
-      "continent"
+      "village",
+      "country"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "village",
     "hint": "\"Hamlet\" nghĩa là một xóm/ấp nhỏ.",
     "explanation": "\"Hamlet\" nghĩa là một làng, xóm rất nhỏ, nhỏ hơn cả \"village\"."
@@ -300,12 +300,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "People in rural areas often rely on _____ for their living.",
     "options": [
-      "farming",
-      "banking",
+      "advertising",
       "programming",
-      "advertising"
+      "banking",
+      "farming"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "farming",
     "hint": "Nông thôn gắn liền với nghề nông.",
     "explanation": "Người dân nông thôn thường sống dựa vào nghề nông (farming) để mưu sinh."
@@ -323,8 +323,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "fresher",
       "freshest",
-      "more fresh",
-      "fresh than"
+      "fresh than",
+      "more fresh"
     ],
     "correctIndex": 0,
     "correctAnswer": "fresher",
@@ -343,8 +343,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "One advantage of living in the countryside is that _____.",
     "options": [
       "the environment is less polluted",
-      "the traffic is heavier",
       "job opportunities are more diverse",
+      "the traffic is heavier",
       "public services are more modern"
     ],
     "correctIndex": 0,
@@ -363,12 +363,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence.",
     "options": [
-      "The countryside is far quieter than the city.",
-      "The countryside is far quiet than the city.",
       "The countryside is more far quiet than the city.",
-      "The countryside is quieter far than the city."
+      "The countryside is far quieter than the city.",
+      "The countryside is quieter far than the city.",
+      "The countryside is far quiet than the city."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "The countryside is far quieter than the city.",
     "hint": "\"Far\" dùng để nhấn mạnh so sánh hơn.",
     "explanation": "\"Far\" được dùng trước tính từ so sánh hơn để nhấn mạnh mức độ chênh lệch: \"far quieter than\"."
@@ -385,9 +385,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The word \"sustainable\" in \"sustainable farming\" is closest in meaning to _____.",
     "options": [
       "able to continue without harming the environment",
-      "very profitable",
+      "imported from abroad",
       "old-fashioned",
-      "imported from abroad"
+      "very profitable"
     ],
     "correctIndex": 0,
     "correctAnswer": "able to continue without harming the environment",
@@ -406,9 +406,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Which sentence uses a comparative structure correctly?",
     "options": [
       "The more people move to cities, the more crowded they become.",
+      "The people move more to cities, the more crowded.",
       "The more people move to cities, the crowded they become.",
-      "More people move to cities, the more crowded.",
-      "The people move more to cities, the more crowded."
+      "More people move to cities, the more crowded."
     ],
     "correctIndex": 0,
     "correctAnswer": "The more people move to cities, the more crowded they become.",
@@ -427,8 +427,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"Despite having fewer modern facilities, rural areas attract city dwellers seeking a slower pace of life.\" What does \"a slower pace of life\" imply?",
     "options": [
       "Life in the countryside moves less hurriedly than in the city",
-      "Life in the countryside is more modern",
       "Rural areas have better facilities than cities",
+      "Life in the countryside is more modern",
       "City dwellers want to work faster"
     ],
     "correctIndex": 0,
@@ -447,12 +447,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct word order for emphasis.",
     "options": [
+      "Not until the 1990s did reach electricity many remote villages.",
       "Not until the 1990s did electricity reach many remote villages.",
       "Not until the 1990s electricity reached many remote villages.",
-      "Not until the 1990s did reach electricity many remote villages.",
       "Electricity not until the 1990s reached many remote villages."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Not until the 1990s did electricity reach many remote villages.",
     "hint": "Đảo ngữ với \"Not until\" cần trợ động từ đứng trước chủ ngữ.",
     "explanation": "Khi câu bắt đầu bằng cụm phủ định \"Not until...\", cần đảo ngữ: trợ động từ + chủ ngữ + động từ chính, ở đây là \"did electricity reach\"."
@@ -469,9 +469,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Many students feel _____ before important exams.",
     "options": [
       "stressed",
-      "stressful",
       "stress",
-      "stressing"
+      "stressing",
+      "stressful"
     ],
     "correctIndex": 0,
     "correctAnswer": "stressed",
@@ -489,12 +489,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Doing regular exercise can help relieve _____.",
     "options": [
-      "stress",
+      "stressing",
       "stressed",
       "stressful",
-      "stressing"
+      "stress"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "stress",
     "hint": "Danh từ chỉ trạng thái căng thẳng.",
     "explanation": "\"Stress\" là danh từ chỉ sự căng thẳng; \"relieve stress\" nghĩa là giảm bớt căng thẳng."
@@ -510,12 +510,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The exam was so _____ that some students cried.",
     "options": [
-      "stressful",
       "stressed",
       "stress",
+      "stressful",
       "unstressed"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "stressful",
     "hint": "\"Stressful\" miêu tả sự việc/tình huống gây căng thẳng.",
     "explanation": "\"Stressful\" (gây căng thẳng) dùng để miêu tả một tình huống, sự việc, khác với \"stressed\" tả cảm xúc con người."
@@ -533,8 +533,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "trust",
       "distrust",
-      "suspect",
-      "ignore"
+      "ignore",
+      "suspect"
     ],
     "correctIndex": 0,
     "correctAnswer": "trust",
@@ -552,12 +552,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about causes of stress.",
     "options": [
-      "Heavy workloads and high expectations often cause stress among students.",
       "Heavy workloads and high expectations often causes stress among students.",
+      "Heavy workloads and high expectations often caused stress among student.",
       "Heavy workload and high expectation often cause stress among students.",
-      "Heavy workloads and high expectations often caused stress among student."
+      "Heavy workloads and high expectations often cause stress among students."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Heavy workloads and high expectations often cause stress among students.",
     "hint": "Chủ ngữ số nhiều đi với động từ số nhiều.",
     "explanation": "Chủ ngữ ghép số nhiều \"Heavy workloads and high expectations\" cần động từ số nhiều \"cause\" (không thêm -s)."
@@ -573,12 +573,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"so...that\"?",
     "options": [
-      "She was so tired that she fell asleep in class.",
+      "She was so tired for she fell asleep in class.",
       "She was so tired so that she fell asleep in class.",
-      "She was too tired that she fell asleep in class.",
-      "She was so tired for she fell asleep in class."
+      "She was so tired that she fell asleep in class.",
+      "She was too tired that she fell asleep in class."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She was so tired that she fell asleep in class.",
     "hint": "Cấu trúc \"so + adj + that + clause\" diễn tả kết quả.",
     "explanation": "Cấu trúc \"so + tính từ + that + mệnh đề\" diễn tả một kết quả xảy ra do mức độ quá cao của tính từ."
@@ -594,12 +594,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"burn out\" in the context of stress means _____.",
     "options": [
-      "to become extremely exhausted from work or study",
-      "to become extremely happy",
       "to succeed brilliantly",
-      "to start a new hobby"
+      "to start a new hobby",
+      "to become extremely happy",
+      "to become extremely exhausted from work or study"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "to become extremely exhausted from work or study",
     "hint": "\"Burn out\" là thành ngữ chỉ tình trạng kiệt sức.",
     "explanation": "\"Burn out\" là thành ngữ nghĩa là kiệt sức, cạn kiệt năng lượng do làm việc hoặc học tập quá sức trong thời gian dài."
@@ -615,12 +615,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although a moderate amount of pressure can motivate students, excessive stress often leads to anxiety and poor academic performance.\" What can be inferred?",
     "options": [
-      "Not all pressure is harmful; only excessive amounts cause problems",
-      "All pressure is harmful to students",
       "Pressure never affects academic performance",
-      "Students should avoid all forms of pressure"
+      "Students should avoid all forms of pressure",
+      "Not all pressure is harmful; only excessive amounts cause problems",
+      "All pressure is harmful to students"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Not all pressure is harmful; only excessive amounts cause problems",
     "hint": "Chú ý từ \"moderate\" và \"excessive\".",
     "explanation": "Đoạn văn phân biệt giữa áp lực vừa phải (moderate, có thể tạo động lực) và áp lực quá mức (excessive, gây hại), nên không phải mọi áp lực đều xấu."
@@ -657,12 +657,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"such...that\"?",
     "options": [
-      "It was such a stressful week that she couldn't sleep properly.",
-      "It was such stressful week that she couldn't sleep properly.",
+      "It was such a stressful week so she couldn't sleep properly.",
       "It was so a stressful week that she couldn't sleep properly.",
-      "It was such a stressful week so she couldn't sleep properly."
+      "It was such a stressful week that she couldn't sleep properly.",
+      "It was such stressful week that she couldn't sleep properly."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "It was such a stressful week that she couldn't sleep properly.",
     "hint": "\"Such + a + adj + noun + that\" diễn tả kết quả.",
     "explanation": "Cấu trúc \"such + a/an + tính từ + danh từ số ít + that\" diễn tả một kết quả xảy ra do mức độ cao của tính từ."
@@ -680,8 +680,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "own age",
       "parents",
-      "teachers",
-      "younger siblings"
+      "younger siblings",
+      "teachers"
     ],
     "correctIndex": 0,
     "correctAnswer": "own age",
@@ -699,12 +699,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "It takes courage to say \"_____\" when your friends pressure you to do something wrong.",
     "options": [
+      "sure",
       "no",
-      "yes",
       "maybe",
-      "sure"
+      "yes"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "no",
     "hint": "Từ chối làm điều sai trái cần sự dũng cảm.",
     "explanation": "Cần sự dũng cảm để nói \"no\" (không) khi bạn bè gây áp lực làm điều sai trái."
@@ -720,12 +720,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A positive example of peer influence is when friends _____ you to study harder.",
     "options": [
-      "encourage",
       "discourage",
       "force",
-      "threaten"
+      "threaten",
+      "encourage"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "encourage",
     "hint": "Ảnh hưởng tích cực là khích lệ, không phải ép buộc.",
     "explanation": "\"Encourage\" (khích lệ) là ảnh hưởng tích cực từ bạn bè, khác với ép buộc hay đe doạ."
@@ -741,12 +741,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "She refused to smoke even though her friends _____ her to.",
     "options": [
-      "pressured",
-      "encouraged",
       "helped",
-      "thanked"
+      "thanked",
+      "pressured",
+      "encouraged"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "pressured",
     "hint": "Bạn bè gây áp lực để làm việc không tốt.",
     "explanation": "\"Pressured\" (gây áp lực) phù hợp trong ngữ cảnh bạn bè thúc ép làm việc có hại như hút thuốc."
@@ -762,12 +762,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence.",
     "options": [
+      "If you feel pressure, you should talked to a trusted adult.",
       "If you feel pressured, you should talk to a trusted adult.",
-      "If you feel pressured, you should talk to a trusted adult you.",
       "If you felt pressured, you should talk to a trusted adult.",
-      "If you feel pressure, you should talked to a trusted adult."
+      "If you feel pressured, you should talk to a trusted adult you."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "If you feel pressured, you should talk to a trusted adult.",
     "hint": "Câu điều kiện loại 1: If + hiện tại đơn, ... should + V.",
     "explanation": "Câu điều kiện loại 1 diễn tả lời khuyên: \"If + S + V (hiện tại đơn), S + should + V (nguyên thể)\"."
@@ -784,9 +784,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The phrase \"stand up for yourself\" means _____.",
     "options": [
       "to defend your own opinions and rights confidently",
+      "to copy what others do",
       "to stand while others are sitting",
-      "to give up your opinion easily",
-      "to copy what others do"
+      "to give up your opinion easily"
     ],
     "correctIndex": 0,
     "correctAnswer": "to defend your own opinions and rights confidently",
@@ -804,12 +804,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"used to\"?",
     "options": [
+      "He was used to give in to peer pressure, but now he is more confident.",
       "He used to give in to peer pressure, but now he is more confident.",
-      "He used to gave in to peer pressure, but now he is more confident.",
       "He use to give in to peer pressure, but now he is more confident.",
-      "He was used to give in to peer pressure, but now he is more confident."
+      "He used to gave in to peer pressure, but now he is more confident."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "He used to give in to peer pressure, but now he is more confident.",
     "hint": "\"Used to + V nguyên thể\" diễn tả thói quen trong quá khứ.",
     "explanation": "\"Used to + động từ nguyên thể\" diễn tả một thói quen, tình trạng đã từng xảy ra trong quá khứ nhưng nay không còn nữa."
@@ -826,8 +826,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"Teenagers who have strong self-esteem are generally less likely to give in to negative peer pressure.\" What does this suggest about self-esteem?",
     "options": [
       "It can act as a protective factor against harmful peer influence",
-      "It always leads to negative peer pressure",
       "It has no connection to peer pressure",
+      "It always leads to negative peer pressure",
       "It makes teenagers more likely to be pressured"
     ],
     "correctIndex": 0,
@@ -846,12 +846,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct passive voice.",
     "options": [
-      "Teenagers are often influenced by their friends' opinions and behaviour.",
       "Teenagers are often influence by their friends' opinions and behaviour.",
-      "Teenagers often influenced by their friends' opinions and behaviour.",
-      "Teenagers are often influencing by their friends' opinions and behaviour."
+      "Teenagers are often influenced by their friends' opinions and behaviour.",
+      "Teenagers are often influencing by their friends' opinions and behaviour.",
+      "Teenagers often influenced by their friends' opinions and behaviour."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Teenagers are often influenced by their friends' opinions and behaviour.",
     "hint": "Câu bị động: to be + V3/ed.",
     "explanation": "Cấu trúc bị động đúng là \"to be + động từ ở dạng quá khứ phân từ (V3/ed)\": \"are influenced\"."
@@ -867,12 +867,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct conditional giving advice about peer pressure.",
     "options": [
-      "If your friends pressure you into doing something risky, you should walk away.",
-      "If your friends pressure you into doing something risky, you walk away.",
       "If your friends pressured you into doing something risky, you should walk away.",
-      "If your friends pressure you into doing something risky, you should walked away."
+      "If your friends pressure you into doing something risky, you should walked away.",
+      "If your friends pressure you into doing something risky, you should walk away.",
+      "If your friends pressure you into doing something risky, you walk away."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "If your friends pressure you into doing something risky, you should walk away.",
     "hint": "Câu điều kiện loại 1 cho lời khuyên.",
     "explanation": "Câu điều kiện loại 1: \"If + hiện tại đơn, S + should + V nguyên thể\" dùng để đưa ra lời khuyên."
@@ -888,12 +888,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "In the past, people _____ letters to communicate with relatives far away.",
     "options": [
-      "wrote",
       "write",
       "writes",
-      "were write"
+      "were write",
+      "wrote"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "wrote",
     "hint": "\"In the past\" báo hiệu thì quá khứ đơn.",
     "explanation": "\"In the past\" chỉ thời gian đã qua, nên động từ chia ở thì quá khứ đơn: \"wrote\"."
@@ -909,12 +909,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Nowadays, most people _____ smartphones to stay connected.",
     "options": [
-      "use",
-      "used",
       "uses",
+      "used",
+      "use",
       "using"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "use",
     "hint": "\"Nowadays\" báo hiệu thì hiện tại đơn.",
     "explanation": "\"Nowadays\" (ngày nay) là dấu hiệu của thì hiện tại đơn: \"use\" (chủ ngữ số nhiều \"most people\")."
@@ -930,12 +930,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Fifty years ago, there _____ no internet.",
     "options": [
-      "was",
-      "is",
+      "are",
       "were",
-      "are"
+      "is",
+      "was"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "was",
     "hint": "\"No internet\" là danh từ không đếm được, số ít.",
     "explanation": "\"Internet\" là danh từ không đếm được nên dùng \"was\" (số ít) ở thì quá khứ."
@@ -951,12 +951,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Life today is much _____ than it used to be, thanks to technology.",
     "options": [
+      "convenient than",
       "more convenient",
       "convenienter",
-      "most convenient",
-      "convenient than"
+      "most convenient"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "more convenient",
     "hint": "So sánh hơn với tính từ dài dùng \"more\".",
     "explanation": "\"Convenient\" là tính từ dài, so sánh hơn dùng \"more convenient\"."
@@ -972,12 +972,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence comparing past and present education.",
     "options": [
+      "Students today have access to far more learning resource than students in the past did.",
       "Students today have access to far more learning resources than students in the past did.",
-      "Students today have access to far more learning resources than students in the past do.",
       "Students today has access to far more learning resources than students in the past did.",
-      "Students today have access to far more learning resource than students in the past did."
+      "Students today have access to far more learning resources than students in the past do."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Students today have access to far more learning resources than students in the past did.",
     "hint": "So sánh hai thời điểm khác nhau cần đúng thì ở từng vế.",
     "explanation": "Vế đầu ở hiện tại (\"have\"), vế so sánh với quá khứ dùng \"did\" để thay cho \"had\" ở quá khứ, tránh lặp từ."
@@ -993,12 +993,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The idiom \"the good old days\" refers to _____.",
     "options": [
-      "a time in the past that people remember fondly",
-      "a time in the future",
+      "a specific historical date",
       "the present moment",
-      "a specific historical date"
+      "a time in the past that people remember fondly",
+      "a time in the future"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "a time in the past that people remember fondly",
     "hint": "Thành ngữ hoài niệm về quá khứ.",
     "explanation": "\"The good old days\" là thành ngữ chỉ một thời gian trong quá khứ mà người ta nhớ về với cảm giác hoài niệm, tốt đẹp."
@@ -1014,12 +1014,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence uses \"while\" correctly to contrast past and present?",
     "options": [
-      "While people used to rely on letters, they now use instant messaging.",
       "While people use to rely on letters, they now used instant messaging.",
+      "People used to rely on letters while now they used instant messaging.",
       "While people used to relied on letters, they now use instant messaging.",
-      "People used to rely on letters while now they used instant messaging."
+      "While people used to rely on letters, they now use instant messaging."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "While people used to rely on letters, they now use instant messaging.",
     "hint": "\"While\" dùng để đối chiếu hai thời điểm hoặc hai sự việc.",
     "explanation": "\"While\" nối hai mệnh đề đối lập: quá khứ (\"used to rely\") và hiện tại (\"now use\"), thể hiện sự tương phản."
@@ -1037,8 +1037,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "Technology brings both benefits and drawbacks to human life",
       "Technology only brings benefits with no drawbacks",
-      "Technology has no effect on human connections",
-      "People were more connected to nature because of technology"
+      "People were more connected to nature because of technology",
+      "Technology has no effect on human connections"
     ],
     "correctIndex": 0,
     "correctAnswer": "Technology brings both benefits and drawbacks to human life",
@@ -1056,12 +1056,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of the past perfect.",
     "options": [
-      "By the time smartphones became popular, many people had already stopped using landlines.",
       "By the time smartphones became popular, many people already stopped using landlines.",
-      "By the time smartphones become popular, many people had already stopped using landlines.",
-      "By the time smartphones became popular, many people have already stopped using landlines."
+      "By the time smartphones became popular, many people had already stopped using landlines.",
+      "By the time smartphones became popular, many people have already stopped using landlines.",
+      "By the time smartphones become popular, many people had already stopped using landlines."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "By the time smartphones became popular, many people had already stopped using landlines.",
     "hint": "\"By the time\" + quá khứ đơn, mệnh đề kia dùng quá khứ hoàn thành.",
     "explanation": "Cấu trúc \"By the time + quá khứ đơn, S + had + V3\" diễn tả một hành động đã hoàn thành trước một thời điểm khác trong quá khứ."
@@ -1078,8 +1078,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Which sentence best contrasts past and present using \"whereas\"?",
     "options": [
       "People used to write letters, whereas they now send instant messages.",
-      "People used to write letters, whereas they now sent instant messages.",
       "People used to write letters, where they now send instant messages.",
+      "People used to write letters, whereas they now sent instant messages.",
       "People use to write letters, whereas they now send instant messages."
     ],
     "correctIndex": 0,
@@ -1098,12 +1098,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The telephone was _____ by Alexander Graham Bell.",
     "options": [
+      "found",
       "invented",
       "discovered",
-      "found",
       "created by himself"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "invented",
     "hint": "\"Invent\" dùng cho vật do con người sáng tạo ra.",
     "explanation": "\"Invented\" phù hợp vì điện thoại là một phát minh do con người tạo ra, khác với \"discover\" (khám phá vật có sẵn trong tự nhiên)."
@@ -1140,12 +1140,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The printing press was one of the _____ inventions in human history.",
     "options": [
+      "more important",
       "most important",
       "importanter",
-      "more important",
       "importantest"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "most important",
     "hint": "So sánh nhất với tính từ dài dùng \"the most\".",
     "explanation": "Tính từ dài \"important\" ở dạng so sánh nhất là \"the most important\"."
@@ -1162,9 +1162,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Penicillin, an important _____, saved millions of lives.",
     "options": [
       "discovery",
+      "design",
       "invention",
-      "creation by hand",
-      "design"
+      "creation by hand"
     ],
     "correctIndex": 0,
     "correctAnswer": "discovery",
@@ -1182,12 +1182,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence using the superlative form correctly.",
     "options": [
-      "The internet is one of the most influential inventions of the 20th century.",
       "The internet is one of the most influentialest inventions of the 20th century.",
       "The internet is the most influential invention of 20th century ever than.",
+      "The internet is one of the most influential inventions of the 20th century.",
       "The internet is one of most influential invention of the 20th century."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The internet is one of the most influential inventions of the 20th century.",
     "hint": "\"One of the + so sánh nhất + danh từ số nhiều\".",
     "explanation": "Cấu trúc \"one of the + tính từ so sánh nhất + danh từ số nhiều\" diễn tả một trong số những thứ hàng đầu."
@@ -1203,12 +1203,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The passive voice is correctly used in which sentence?",
     "options": [
-      "The computer has been continuously improved since it was first invented.",
+      "The computer has continuously been improving since it was first invent.",
       "The computer has continuously improved since it was first invented.",
       "The computer has been continuously improve since it was first invented.",
-      "The computer has continuously been improving since it was first invent."
+      "The computer has been continuously improved since it was first invented."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The computer has been continuously improved since it was first invented.",
     "hint": "Câu bị động thì hiện tại hoàn thành: has/have been + V3.",
     "explanation": "Câu bị động ở thì hiện tại hoàn thành có cấu trúc: \"has/have been + V3/ed\" - \"has been improved\"."
@@ -1224,12 +1224,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"a game changer\" refers to an invention that _____.",
     "options": [
-      "completely changes the way things are done",
       "is used only in games",
       "is very cheap to produce",
+      "completely changes the way things are done",
       "has no real impact"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "completely changes the way things are done",
     "hint": "Thành ngữ chỉ sự thay đổi mang tính đột phá.",
     "explanation": "\"A game changer\" là thành ngữ chỉ một điều (thường là phát minh) làm thay đổi hoàn toàn cách mọi việc được thực hiện trước đó."
@@ -1245,12 +1245,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"While the wheel is often cited as humanity's greatest invention due to its impact on transportation and machinery, some historians argue that written language had an even greater influence on civilization.\" What is being compared?",
     "options": [
+      "The countries where the wheel and writing were invented",
       "The relative importance of two significant inventions/discoveries in human history",
       "The cost of producing wheels versus written language",
-      "The countries where the wheel and writing were invented",
       "The materials used to make wheels and books"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "The relative importance of two significant inventions/discoveries in human history",
     "hint": "Đoạn văn so sánh mức độ ảnh hưởng của hai phát minh.",
     "explanation": "Đoạn văn so sánh tầm quan trọng tương đối giữa bánh xe và chữ viết đối với sự phát triển của nền văn minh nhân loại."
@@ -1266,12 +1266,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correctly punctuated non-defining relative clause.",
     "options": [
-      "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
       "The World Wide Web which was invented by Tim Berners-Lee revolutionised global communication.",
-      "The World Wide Web, that was invented by Tim Berners-Lee, revolutionised global communication.",
-      "The World Wide Web which invented by Tim Berners-Lee, revolutionised global communication."
+      "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
+      "The World Wide Web which invented by Tim Berners-Lee, revolutionised global communication.",
+      "The World Wide Web, that was invented by Tim Berners-Lee, revolutionised global communication."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
     "hint": "Mệnh đề quan hệ không xác định dùng dấu phẩy và \"which\", không dùng \"that\".",
     "explanation": "Mệnh đề quan hệ không xác định (cung cấp thông tin thêm) được ngăn cách bằng dấu phẩy và dùng \"which\" (không dùng \"that\")."
@@ -1308,12 +1308,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I am tired,\" she said. Reported: She said (that) she _____ tired.",
     "options": [
-      "was",
+      "has been",
       "is",
-      "were",
-      "has been"
+      "was",
+      "were"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "was",
     "hint": "Thì hiện tại đơn lùi thành quá khứ đơn trong câu tường thuật.",
     "explanation": "Khi tường thuật, \"am\" (hiện tại đơn) lùi thành \"was\" (quá khứ đơn), và \"I\" đổi thành \"she\"."
@@ -1329,12 +1329,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I will help you,\" he said. Reported: He said (that) he _____ help me.",
     "options": [
-      "would",
+      "shall",
       "will",
-      "can",
-      "shall"
+      "would",
+      "can"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "would",
     "hint": "\"Will\" lùi thành \"would\" trong câu tường thuật.",
     "explanation": "Trong câu tường thuật, động từ khuyết thiếu \"will\" lùi thành \"would\"."
@@ -1351,8 +1351,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Direct: \"I have finished my homework,\" she said. Reported: She said (that) she _____ her homework.",
     "options": [
       "had finished",
-      "has finished",
       "finished",
+      "has finished",
       "was finishing"
     ],
     "correctIndex": 0,
@@ -1373,8 +1373,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "could",
       "can",
-      "will can",
-      "would"
+      "would",
+      "will can"
     ],
     "correctIndex": 0,
     "correctAnswer": "could",
@@ -1392,12 +1392,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I went to Hanoi yesterday,\" she said. Reported: She said (that) she _____ to Hanoi the day before.",
     "options": [
-      "had gone",
       "went",
-      "has gone",
-      "would go"
+      "would go",
+      "had gone",
+      "has gone"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "had gone",
     "hint": "Quá khứ đơn lùi thành quá khứ hoàn thành, đổi trạng từ thời gian.",
     "explanation": "Thì quá khứ đơn (\"went\") lùi thành quá khứ hoàn thành (\"had gone\"), và \"yesterday\" đổi thành \"the day before\"."
@@ -1413,12 +1413,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"Don't touch that wire!\" the teacher said. Reported: The teacher told us _____ that wire.",
     "options": [
-      "not to touch",
       "to not touch",
-      "don't touch",
-      "not touch"
+      "not touch",
+      "not to touch",
+      "don't touch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "not to touch",
     "hint": "Câu mệnh lệnh phủ định tường thuật bằng \"not to + V\".",
     "explanation": "Câu mệnh lệnh phủ định trong lời tường thuật có cấu trúc: \"told/asked + tân ngữ + not to + động từ nguyên thể\"."
@@ -1434,12 +1434,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly reports a yes/no question?",
     "options": [
-      "She asked me if I had finished my homework.",
-      "She asked me that I had finished my homework.",
       "She asked me had I finished my homework.",
-      "She asked me if had I finished my homework."
+      "She asked me that I had finished my homework.",
+      "She asked me if had I finished my homework.",
+      "She asked me if I had finished my homework."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "She asked me if I had finished my homework.",
     "hint": "Câu hỏi Yes/No tường thuật bằng \"if/whether\" và trật tự câu kể.",
     "explanation": "Câu hỏi Yes/No khi tường thuật dùng \"if\" hoặc \"whether\", theo sau là trật tự câu kể (chủ ngữ trước động từ), không đảo ngữ."
@@ -1456,9 +1456,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Direct: \"Where do you live?\" the officer asked her. Reported: The officer asked her _____.",
     "options": [
       "where she lived",
+      "where does she live",
       "where did she live",
-      "where she live",
-      "where does she live"
+      "where she live"
     ],
     "correctIndex": 0,
     "correctAnswer": "where she lived",
@@ -1476,12 +1476,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly reports: \"Let's go to the beach this weekend,\" suggested Lan.",
     "options": [
-      "Lan suggested going to the beach that weekend.",
-      "Lan suggested to go to the beach that weekend.",
+      "Lan suggested we go to beach this weekend.",
       "Lan suggested that go to the beach this weekend.",
-      "Lan suggested we go to beach this weekend."
+      "Lan suggested to go to the beach that weekend.",
+      "Lan suggested going to the beach that weekend."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Lan suggested going to the beach that weekend.",
     "hint": "\"Suggest\" tường thuật thường theo sau bởi V-ing.",
     "explanation": "Động từ \"suggest\" trong câu tường thuật thường được theo sau bởi V-ing (\"suggested going\"), và \"this weekend\" đổi thành \"that weekend\"."
@@ -1497,12 +1497,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I'm going to visit my grandmother tomorrow,\" she said. Reported: She said (that) she _____ visit her grandmother the following day.",
     "options": [
+      "will",
       "was going to",
       "is going to",
-      "will",
       "would going to"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "was going to",
     "hint": "\"Am/is going to\" lùi thành \"was/were going to\".",
     "explanation": "Cấu trúc \"be going to\" khi tường thuật lùi thành \"was/were going to\", và \"tomorrow\" đổi thành \"the following day\"."
@@ -1518,12 +1518,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Active: They build many houses every year. Passive: Many houses _____ every year.",
     "options": [
-      "are built",
-      "is built",
       "were built",
-      "build"
+      "is built",
+      "build",
+      "are built"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "are built",
     "hint": "Thì hiện tại đơn bị động: is/are + V3.",
     "explanation": "Câu bị động ở thì hiện tại đơn: \"am/is/are + V3/ed\". Chủ ngữ số nhiều \"houses\" đi với \"are built\"."
@@ -1539,12 +1539,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Active: Someone stole my bike yesterday. Passive: My bike _____ yesterday.",
     "options": [
-      "was stolen",
-      "is stolen",
+      "steal",
       "has been stolen",
-      "steal"
+      "is stolen",
+      "was stolen"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "was stolen",
     "hint": "Thì quá khứ đơn bị động: was/were + V3.",
     "explanation": "Câu bị động ở thì quá khứ đơn: \"was/were + V3/ed\". Chủ ngữ số ít \"bike\" đi với \"was stolen\"."
@@ -1562,8 +1562,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "is being built",
       "is build",
-      "was being built",
-      "has being built"
+      "has being built",
+      "was being built"
     ],
     "correctIndex": 0,
     "correctAnswer": "is being built",
@@ -1581,12 +1581,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Active: They have completed the project. Passive: The project _____.",
     "options": [
-      "has been completed",
-      "has completed",
       "was completed",
-      "is completed"
+      "has completed",
+      "is completed",
+      "has been completed"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "has been completed",
     "hint": "Thì hiện tại hoàn thành bị động: has/have been + V3.",
     "explanation": "Câu bị động ở thì hiện tại hoàn thành: \"has/have been + V3/ed\" - \"has been completed\"."
@@ -1602,12 +1602,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Active: People speak English in many countries. Passive: English _____ in many countries.",
     "options": [
-      "is spoken",
+      "was spoken",
       "is speaking",
-      "speaks",
-      "was spoken"
+      "is spoken",
+      "speaks"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "is spoken",
     "hint": "Sự thật hiển nhiên dùng thì hiện tại đơn bị động.",
     "explanation": "Vì đây là sự thật hiển nhiên, luôn đúng, câu bị động dùng thì hiện tại đơn: \"is spoken\"."
@@ -1623,12 +1623,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct passive sentence with a modal verb.",
     "options": [
-      "This medicine must be taken twice a day.",
-      "This medicine must taken twice a day.",
+      "This medicine must be took twice a day.",
       "This medicine must be take twice a day.",
-      "This medicine must be took twice a day."
+      "This medicine must be taken twice a day.",
+      "This medicine must taken twice a day."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "This medicine must be taken twice a day.",
     "hint": "Bị động với động từ khuyết thiếu: modal + be + V3.",
     "explanation": "Câu bị động với động từ khuyết thiếu có cấu trúc: \"modal verb + be + V3/ed\" - \"must be taken\"."
@@ -1644,12 +1644,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Active: They will announce the results tomorrow. Passive: The results _____ tomorrow.",
     "options": [
-      "will be announced",
-      "will announce",
       "are announced",
-      "will being announced"
+      "will announce",
+      "will being announced",
+      "will be announced"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "will be announced",
     "hint": "Thì tương lai đơn bị động: will be + V3.",
     "explanation": "Câu bị động ở thì tương lai đơn: \"will be + V3/ed\" - \"will be announced\"."
@@ -1665,12 +1665,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct passive sentence for: \"People say that the museum was built in the 19th century.\"",
     "options": [
-      "The museum is said to have been built in the 19th century.",
-      "The museum is said to be built in the 19th century.",
       "It is said the museum was built in the 19th century by people.",
-      "The museum said to have been built in the 19th century."
+      "The museum is said to be built in the 19th century.",
+      "The museum said to have been built in the 19th century.",
+      "The museum is said to have been built in the 19th century."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The museum is said to have been built in the 19th century.",
     "hint": "Bị động kép với động từ tường thuật (\"say\", \"believe\").",
     "explanation": "Với cấu trúc \"S + is said to have + V3\" diễn tả một hành động đã xảy ra trước đó được người ta đồn/nói tới; đây là dạng bị động đặc biệt với các động từ tường thuật."
@@ -1686,12 +1686,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly turns this into the passive: \"They should have informed us earlier.\"",
     "options": [
-      "We should have been informed earlier.",
       "We should have informed earlier.",
       "We should be informed earlier.",
+      "We should have been informed earlier.",
       "We should had been informed earlier."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "We should have been informed earlier.",
     "hint": "Bị động với \"should have + V3\" -> \"should have been + V3\".",
     "explanation": "Cấu trúc \"should have + V3\" (chủ động) chuyển sang bị động là \"should have been + V3/ed\": \"should have been informed\"."
@@ -1708,8 +1708,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct passive sentence for: \"People believe that the bridge is over 100 years old.\"",
     "options": [
       "The bridge is believed to be over 100 years old.",
-      "The bridge is believed to being over 100 years old.",
       "It is believed the bridge over 100 years old.",
+      "The bridge is believed to being over 100 years old.",
       "The bridge believed to be over 100 years old."
     ],
     "correctIndex": 0,
@@ -1728,12 +1728,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The woman _____ lives next door is a doctor.",
     "options": [
-      "who",
-      "which",
+      "whom",
       "whose",
-      "whom"
+      "which",
+      "who"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "who",
     "hint": "\"Who\" thay thế cho người làm chủ ngữ.",
     "explanation": "\"Who\" dùng để thay thế cho người (the woman) trong vai trò chủ ngữ của mệnh đề quan hệ."
@@ -1749,12 +1749,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "This is the book _____ I borrowed from the library.",
     "options": [
-      "which",
-      "who",
       "whose",
-      "whom"
+      "which",
+      "whom",
+      "who"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "which",
     "hint": "\"Which\" thay thế cho vật.",
     "explanation": "\"Which\" dùng để thay thế cho vật (the book) trong mệnh đề quan hệ."
@@ -1770,12 +1770,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I know a boy _____ father is a famous singer.",
     "options": [
-      "whose",
-      "who",
       "which",
+      "who",
+      "whose",
       "whom"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "whose",
     "hint": "\"Whose\" chỉ sở hữu.",
     "explanation": "\"Whose\" dùng để chỉ quan hệ sở hữu (cha của cậu bé), tương đương \"his father\"."
@@ -1791,12 +1791,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The restaurant _____ we ate last night was excellent.",
     "options": [
-      "where",
       "which",
-      "who",
-      "whose"
+      "where",
+      "whose",
+      "who"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "where",
     "hint": "\"Where\" thay thế cho nơi chốn.",
     "explanation": "\"Where\" dùng để thay thế cho nơi chốn (the restaurant) trong mệnh đề quan hệ."
@@ -1814,8 +1814,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "The man I met yesterday is my new teacher.",
       "The man which I met yesterday is my new teacher.",
-      "The whom I met yesterday is my new teacher.",
-      "The man who I met yesterday him is my new teacher."
+      "The man who I met yesterday him is my new teacher.",
+      "The whom I met yesterday is my new teacher."
     ],
     "correctIndex": 0,
     "correctAnswer": "The man I met yesterday is my new teacher.",
@@ -1833,12 +1833,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence uses \"that\" correctly?",
     "options": [
+      "This is the phone whose I want to buy.",
       "This is the phone that I want to buy.",
       "This is the phone, that I want to buy.",
-      "This is the phone that I want to buy it.",
-      "This is the phone whose I want to buy."
+      "This is the phone that I want to buy it."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "This is the phone that I want to buy.",
     "hint": "\"That\" thay cho vật trong mệnh đề xác định, không dùng dấu phẩy.",
     "explanation": "\"That\" có thể thay thế cho \"which\" trong mệnh đề quan hệ xác định (không dùng dấu phẩy trước \"that\"), và không lặp lại tân ngữ."
@@ -1854,12 +1854,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The girl _____ won the competition is my classmate.",
     "options": [
-      "who",
-      "whom",
       "which",
-      "whose"
+      "who",
+      "whose",
+      "whom"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "who",
     "hint": "\"Who\" làm chủ ngữ, thay thế cho người.",
     "explanation": "\"Who\" đóng vai trò chủ ngữ trong mệnh đề quan hệ, thay thế cho \"the girl\" (người thắng cuộc thi)."
@@ -1875,12 +1875,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct reduced relative clause.",
     "options": [
-      "The man standing at the door is my uncle.",
-      "The man stands at the door is my uncle.",
+      "The man stood at the door is my uncle.",
       "The man who standing at the door is my uncle.",
-      "The man stood at the door is my uncle."
+      "The man stands at the door is my uncle.",
+      "The man standing at the door is my uncle."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The man standing at the door is my uncle.",
     "hint": "Rút gọn mệnh đề quan hệ chủ động bằng V-ing.",
     "explanation": "Mệnh đề quan hệ chủ động (\"who is standing\") có thể được rút gọn thành cụm phân từ hiện tại: \"standing at the door\"."
@@ -1896,12 +1896,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly combines these two using a relative clause: \"The scientist won the Nobel Prize. Her research changed modern medicine.\"",
     "options": [
-      "The scientist whose research changed modern medicine won the Nobel Prize.",
-      "The scientist who research changed modern medicine won the Nobel Prize.",
       "The scientist which research changed modern medicine won the Nobel Prize.",
-      "The scientist her research changed modern medicine won the Nobel Prize."
+      "The scientist her research changed modern medicine won the Nobel Prize.",
+      "The scientist who research changed modern medicine won the Nobel Prize.",
+      "The scientist whose research changed modern medicine won the Nobel Prize."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The scientist whose research changed modern medicine won the Nobel Prize.",
     "hint": "\"Whose\" thay cho \"her\" chỉ sở hữu.",
     "explanation": "\"Whose\" thay thế cho tính từ sở hữu \"her\" (nghiên cứu của cô ấy), nối hai câu thành một câu có mệnh đề quan hệ."
@@ -1938,12 +1938,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Life in the countryside is often _____ than in the city.",
     "options": [
+      "most peaceful",
       "more peaceful",
       "peacefuler",
-      "most peaceful",
       "peaceful than"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "more peaceful",
     "hint": "So sánh hơn với tính từ dài.",
     "explanation": "\"Peaceful\" là tính từ dài, so sánh hơn dùng \"more peaceful\"."
@@ -1959,12 +1959,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Peer pressure means being influenced by people of your _____.",
     "options": [
-      "own age",
-      "parents",
       "teachers",
-      "younger siblings"
+      "own age",
+      "younger siblings",
+      "parents"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "own age",
     "hint": "\"Peer\" nghĩa là người cùng trang lứa.",
     "explanation": "\"Peer pressure\" là áp lực từ người cùng độ tuổi."
@@ -1980,12 +1980,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The telephone was _____ by Alexander Graham Bell.",
     "options": [
-      "invented",
       "discovered",
+      "created by himself",
       "found",
-      "created by himself"
+      "invented"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "invented",
     "hint": "\"Invent\" dùng cho vật do con người sáng tạo.",
     "explanation": "\"Invented\" phù hợp vì điện thoại là phát minh của con người."
@@ -2001,12 +2001,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I am tired,\" she said. Reported: She said (that) she _____ tired.",
     "options": [
-      "was",
       "is",
       "were",
-      "has been"
+      "has been",
+      "was"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "was",
     "hint": "Hiện tại đơn lùi thành quá khứ đơn.",
     "explanation": "\"Am\" lùi thành \"was\" trong câu tường thuật."
@@ -2023,9 +2023,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "One advantage of living in the countryside is that _____.",
     "options": [
       "the environment is less polluted",
+      "public services are more modern",
       "the traffic is heavier",
-      "job opportunities are more diverse",
-      "public services are more modern"
+      "job opportunities are more diverse"
     ],
     "correctIndex": 0,
     "correctAnswer": "the environment is less polluted",
@@ -2045,8 +2045,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "Heavy workloads and high expectations often cause stress among students.",
       "Heavy workloads and high expectations often causes stress among students.",
-      "Heavy workload and high expectation often cause stress among students.",
-      "Heavy workloads and high expectations often caused stress among student."
+      "Heavy workloads and high expectations often caused stress among student.",
+      "Heavy workload and high expectation often cause stress among students."
     ],
     "correctIndex": 0,
     "correctAnswer": "Heavy workloads and high expectations often cause stress among students.",
@@ -2064,12 +2064,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Active: They build many houses every year. Passive: Many houses _____ every year.",
     "options": [
-      "are built",
       "is built",
-      "were built",
-      "build"
+      "build",
+      "are built",
+      "were built"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "are built",
     "hint": "Bị động hiện tại đơn: are + V3.",
     "explanation": "Chủ ngữ số nhiều \"houses\" đi với \"are built\"."
@@ -2106,12 +2106,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although a moderate amount of pressure can motivate students, excessive stress often leads to anxiety.\" What can be inferred?",
     "options": [
-      "Not all pressure is harmful; only excessive amounts cause problems",
-      "All pressure is harmful to students",
+      "Students should avoid all forms of pressure",
       "Pressure never affects academic performance",
-      "Students should avoid all forms of pressure"
+      "Not all pressure is harmful; only excessive amounts cause problems",
+      "All pressure is harmful to students"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Not all pressure is harmful; only excessive amounts cause problems",
     "hint": "Chú ý từ \"moderate\" và \"excessive\".",
     "explanation": "Áp lực vừa phải có thể tạo động lực, chỉ áp lực quá mức mới gây hại."
@@ -2127,12 +2127,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"Where do you live?\" the officer asked her. Reported: The officer asked her _____.",
     "options": [
-      "where she lived",
       "where did she live",
-      "where she live",
-      "where does she live"
+      "where does she live",
+      "where she lived",
+      "where she live"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "where she lived",
     "hint": "Câu hỏi Wh- theo trật tự câu kể, lùi thì.",
     "explanation": "Câu hỏi Wh- tường thuật giữ từ để hỏi, theo trật tự câu kể, lùi thì."
@@ -2148,12 +2148,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A _____ is a violent tropical storm with strong winds and heavy rain.",
     "options": [
-      "typhoon",
-      "drought",
       "earthquake",
-      "volcano"
+      "drought",
+      "volcano",
+      "typhoon"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "typhoon",
     "hint": "Bão nhiệt đới mạnh với gió lớn, mưa to.",
     "explanation": "\"Typhoon\" là cơn bão nhiệt đới có gió mạnh và mưa lớn."
@@ -2169,12 +2169,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Global warming is causing sea levels to _____.",
     "options": [
-      "rise",
-      "fall",
       "freeze",
-      "disappear"
+      "disappear",
+      "rise",
+      "fall"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "rise",
     "hint": "Băng tan làm nước biển tăng lên.",
     "explanation": "Sự nóng lên toàn cầu làm băng tan, khiến mực nước biển dâng lên (rise)."
@@ -2190,12 +2190,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A long period without rain is called a _____.",
     "options": [
-      "drought",
-      "flood",
+      "blizzard",
       "hurricane",
-      "blizzard"
+      "drought",
+      "flood"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "drought",
     "hint": "Thời gian dài không có mưa.",
     "explanation": "\"Drought\" (hạn hán) là một khoảng thời gian dài không có mưa."
@@ -2232,12 +2232,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about the effects of climate change.",
     "options": [
-      "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
-      "If we don't reduce carbon emissions, extreme weather events become more frequent.",
+      "If we won't reduce carbon emissions, extreme weather events will become more frequent.",
       "If we didn't reduce carbon emissions, extreme weather events will become more frequent.",
-      "If we won't reduce carbon emissions, extreme weather events will become more frequent."
+      "If we don't reduce carbon emissions, extreme weather events become more frequent.",
+      "If we don't reduce carbon emissions, extreme weather events will become more frequent."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
     "hint": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
     "explanation": "Câu điều kiện loại 1: \"If + hiện tại đơn, S + will + V nguyên thể\" diễn tả kết quả có khả năng xảy ra ở tương lai."
@@ -2254,9 +2254,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The phrase \"extreme weather\" refers to _____.",
     "options": [
       "unusually severe weather conditions such as heatwaves or storms",
+      "weather forecasts",
       "normal daily weather",
-      "only cold weather",
-      "weather forecasts"
+      "only cold weather"
     ],
     "correctIndex": 0,
     "correctAnswer": "unusually severe weather conditions such as heatwaves or storms",
@@ -2274,12 +2274,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"unless\"?",
     "options": [
-      "Unless we take action now, the planet will continue to warm.",
-      "Unless we take action now, the planet will not continue to warm.",
       "Unless we don't take action now, the planet will continue to warm.",
-      "Unless we won't take action now, the planet will continue to warm."
+      "Unless we take action now, the planet will not continue to warm.",
+      "Unless we won't take action now, the planet will continue to warm.",
+      "Unless we take action now, the planet will continue to warm."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Unless we take action now, the planet will continue to warm.",
     "hint": "\"Unless\" = \"if not\", không dùng phủ định kép.",
     "explanation": "\"Unless\" đã mang nghĩa phủ định (\"nếu không\"), nên không cần thêm \"not\" trong mệnh đề theo sau nó."
@@ -2295,12 +2295,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Scientists warn that unless global emissions are cut significantly within the next decade, the consequences of climate change may become irreversible.\" What is the main warning?",
     "options": [
-      "Urgent action is needed soon, or the damage from climate change cannot be undone",
       "Emissions have already been cut significantly",
       "Climate change has no serious consequences",
+      "Urgent action is needed soon, or the damage from climate change cannot be undone",
       "The next decade will see no change in emissions"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Urgent action is needed soon, or the damage from climate change cannot be undone",
     "hint": "\"Irreversible\" nghĩa là không thể đảo ngược.",
     "explanation": "Đoạn văn cảnh báo rằng nếu không giảm khí thải đáng kể trong thập kỉ tới, hậu quả của biến đổi khí hậu có thể trở nên không thể khắc phục được."
@@ -2316,12 +2316,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct third conditional.",
     "options": [
-      "If governments had acted sooner, the damage might have been less severe.",
-      "If governments acted sooner, the damage might have been less severe.",
       "If governments had acted sooner, the damage might be less severe.",
-      "If governments have acted sooner, the damage might have been less severe."
+      "If governments had acted sooner, the damage might have been less severe.",
+      "If governments have acted sooner, the damage might have been less severe.",
+      "If governments acted sooner, the damage might have been less severe."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "If governments had acted sooner, the damage might have been less severe.",
     "hint": "Câu điều kiện loại 3: If + quá khứ hoàn thành, would/might have + V3.",
     "explanation": "Câu điều kiện loại 3 diễn tả điều không có thật trong quá khứ: \"If + had + V3, S + might/would + have + V3\"."
@@ -2337,12 +2337,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct conditional about climate action.",
     "options": [
+      "If more people had used public transport, air pollution would decrease significantly.",
       "If more people used public transport, air pollution would decrease significantly.",
       "If more people use public transport, air pollution would decrease significantly.",
-      "If more people used public transport, air pollution will decrease significantly.",
-      "If more people had used public transport, air pollution would decrease significantly."
+      "If more people used public transport, air pollution will decrease significantly."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "If more people used public transport, air pollution would decrease significantly.",
     "hint": "Câu điều kiện loại 2: If + quá khứ đơn, would + V.",
     "explanation": "Câu điều kiện loại 2 diễn tả giả định trái thực tế ở hiện tại: \"If + quá khứ đơn, S + would + V nguyên thể\"."
@@ -2358,12 +2358,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Plastic waste in the ocean is very harmful to _____.",
     "options": [
+      "desert plants",
       "marine life",
       "mountain animals",
-      "desert plants",
       "space exploration"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "marine life",
     "hint": "Sinh vật biển bị ảnh hưởng bởi rác nhựa đại dương.",
     "explanation": "Rác thải nhựa trong đại dương gây hại nghiêm trọng cho sinh vật biển (marine life)."
@@ -2381,8 +2381,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "spill",
       "drop",
-      "leak of water",
-      "puddle"
+      "puddle",
+      "leak of water"
     ],
     "correctIndex": 0,
     "correctAnswer": "spill",
@@ -2400,12 +2400,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Many countries are trying to reduce single-use _____ to protect the ocean.",
     "options": [
-      "plastic",
       "paper",
       "glass bottles only",
+      "plastic",
       "metal cans"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "plastic",
     "hint": "Nhựa dùng một lần là nguồn gây ô nhiễm chính.",
     "explanation": "Nhựa dùng một lần (single-use plastic) là một trong những nguồn gây ô nhiễm đại dương lớn nhất."
@@ -2421,12 +2421,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Coral reefs are dying because of rising ocean _____.",
     "options": [
-      "temperatures",
+      "deserts",
       "mountains",
       "currents of air",
-      "deserts"
+      "temperatures"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "temperatures",
     "hint": "Nhiệt độ nước biển tăng gây tẩy trắng san hô.",
     "explanation": "Nhiệt độ đại dương tăng cao (rising ocean temperatures) là nguyên nhân chính gây hiện tượng tẩy trắng, chết san hô."
@@ -2443,9 +2443,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct sentence about ocean conservation.",
     "options": [
       "It is important that we reduce the amount of plastic we throw into the sea.",
+      "It is important that we reduced the amount of plastic we throw into the sea.",
       "It is important that we reducing the amount of plastic we throw into the sea.",
-      "It is important we reduce the amount of plastic we throw into the sea it.",
-      "It is important that we reduced the amount of plastic we throw into the sea."
+      "It is important we reduce the amount of plastic we throw into the sea it."
     ],
     "correctIndex": 0,
     "correctAnswer": "It is important that we reduce the amount of plastic we throw into the sea.",
@@ -2463,12 +2463,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"sustainable fishing\" means _____.",
     "options": [
-      "catching fish in a way that doesn't deplete fish populations",
-      "catching as many fish as possible",
+      "banning all fishing activities",
       "fishing only for sport",
-      "banning all fishing activities"
+      "catching fish in a way that doesn't deplete fish populations",
+      "catching as many fish as possible"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "catching fish in a way that doesn't deplete fish populations",
     "hint": "Đánh bắt bền vững không làm cạn kiệt nguồn cá.",
     "explanation": "\"Sustainable fishing\" nghĩa là đánh bắt cá theo cách không làm cạn kiệt nguồn lợi thuỷ sản, duy trì được lâu dài."
@@ -2486,8 +2486,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "Reducing plastic waste helps protect marine ecosystems.",
       "Reduce plastic waste helps protect marine ecosystems.",
-      "To reducing plastic waste helps protect marine ecosystems.",
-      "Reduced plastic waste helps protect marine ecosystems."
+      "Reduced plastic waste helps protect marine ecosystems.",
+      "To reducing plastic waste helps protect marine ecosystems."
     ],
     "correctIndex": 0,
     "correctAnswer": "Reducing plastic waste helps protect marine ecosystems.",
@@ -2507,8 +2507,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "The pervasive and far-reaching impact of microplastic pollution on ocean ecosystems",
       "Microplastics only affect surface-dwelling ocean creatures",
-      "Microplastics are too large to be found in deep water",
-      "The ocean food chain is unaffected by pollution"
+      "The ocean food chain is unaffected by pollution",
+      "Microplastics are too large to be found in deep water"
     ],
     "correctIndex": 0,
     "correctAnswer": "The pervasive and far-reaching impact of microplastic pollution on ocean ecosystems",
@@ -2526,12 +2526,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct causative structure.",
     "options": [
-      "Governments should have factories treat their wastewater before releasing it into rivers.",
       "Governments should have factories treated their wastewater before releasing it into rivers.",
       "Governments should have factories to treat their wastewater before releasing it into rivers.",
-      "Governments should have factories treating their wastewater before releasing it into rivers."
+      "Governments should have factories treating their wastewater before releasing it into rivers.",
+      "Governments should have factories treat their wastewater before releasing it into rivers."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Governments should have factories treat their wastewater before releasing it into rivers.",
     "hint": "Cấu trúc gây khiến: have + tân ngữ + V nguyên thể.",
     "explanation": "Cấu trúc \"have + người/vật + V nguyên thể\" diễn tả việc yêu cầu/khiến ai đó làm gì: \"have factories treat\"."
@@ -2547,12 +2547,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"as a result of\"?",
     "options": [
-      "Many marine species have died as a result of ocean pollution.",
       "Many marine species have died as a result ocean pollution.",
+      "Many marine species have died as a result of ocean pollution.",
       "Many marine species have died as result of ocean pollution.",
       "Many marine species have died for a result of ocean pollution."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Many marine species have died as a result of ocean pollution.",
     "hint": "\"As a result of\" + danh từ/cụm danh từ.",
     "explanation": "\"As a result of\" nghĩa là \"do hậu quả của\", được theo sau bởi một cụm danh từ."
@@ -2568,12 +2568,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Solar power comes from the energy of the _____.",
     "options": [
-      "sun",
-      "wind",
       "water",
-      "coal"
+      "wind",
+      "coal",
+      "sun"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "sun",
     "hint": "Năng lượng mặt trời.",
     "explanation": "\"Solar power\" (điện năng lượng mặt trời) có nguồn gốc từ năng lượng của mặt trời (sun)."
@@ -2632,9 +2632,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Hydropower is generated from the energy of flowing _____.",
     "options": [
       "water",
-      "wind",
       "sunlight",
-      "coal"
+      "coal",
+      "wind"
     ],
     "correctIndex": 0,
     "correctAnswer": "water",
@@ -2652,12 +2652,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about the benefits of renewable energy.",
     "options": [
-      "The more countries invest in renewable energy, the less they depend on fossil fuels.",
-      "The more countries invest in renewable energy, the least they depend on fossil fuels.",
+      "The more countries invest in renewable energy, less they depend on fossil fuels.",
       "More countries invest in renewable energy, the less they depend on fossil fuels.",
-      "The more countries invest in renewable energy, less they depend on fossil fuels."
+      "The more countries invest in renewable energy, the least they depend on fossil fuels.",
+      "The more countries invest in renewable energy, the less they depend on fossil fuels."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The more countries invest in renewable energy, the less they depend on fossil fuels.",
     "hint": "Cấu trúc song song \"the more..., the less...\".",
     "explanation": "Cấu trúc \"The more..., the less...\" diễn tả mối quan hệ tỉ lệ nghịch giữa hai sự việc."
@@ -2673,12 +2673,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The term \"carbon footprint\" refers to _____.",
     "options": [
-      "the total amount of greenhouse gases produced by a person or activity",
-      "the size of a person's foot",
       "a type of renewable energy",
+      "the size of a person's foot",
+      "the total amount of greenhouse gases produced by a person or activity",
       "a measurement of solar panels"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "the total amount of greenhouse gases produced by a person or activity",
     "hint": "\"Carbon footprint\" đo lượng khí thải nhà kính.",
     "explanation": "\"Carbon footprint\" (dấu chân các-bon) là tổng lượng khí thải nhà kính mà một người hoặc hoạt động tạo ra."
@@ -2696,8 +2696,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "Despite being expensive to install, solar panels save money in the long run.",
       "Despite it is expensive to install, solar panels save money in the long run.",
-      "Despite being expensive to install, but solar panels save money in the long run.",
-      "Despite expensive to install, solar panels save money in the long run."
+      "Despite expensive to install, solar panels save money in the long run.",
+      "Despite being expensive to install, but solar panels save money in the long run."
     ],
     "correctIndex": 0,
     "correctAnswer": "Despite being expensive to install, solar panels save money in the long run.",
@@ -2715,12 +2715,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although the initial cost of renewable energy infrastructure can be high, the long-term savings and environmental benefits often outweigh this upfront investment.\" What is the author's conclusion?",
     "options": [
-      "The long-term advantages of renewable energy generally justify its initial costs",
       "Renewable energy is always cheaper to install than fossil fuels",
       "The environmental benefits of renewable energy are not significant",
+      "The long-term advantages of renewable energy generally justify its initial costs",
       "Renewable energy infrastructure never saves money in the long run"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The long-term advantages of renewable energy generally justify its initial costs",
     "hint": "\"Outweigh\" nghĩa là vượt trội hơn, đáng giá hơn.",
     "explanation": "\"Outweigh\" nghĩa là vượt trội hơn; tác giả kết luận rằng lợi ích lâu dài thường lớn hơn chi phí ban đầu, nên đáng đầu tư."
@@ -2736,12 +2736,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct participle clause showing reason.",
     "options": [
-      "Being a clean source of energy, solar power is becoming increasingly popular worldwide.",
-      "Being a clean source of energy, solar power becoming increasingly popular worldwide.",
       "Been a clean source of energy, solar power is becoming increasingly popular worldwide.",
-      "Be a clean source of energy, solar power is becoming increasingly popular worldwide."
+      "Be a clean source of energy, solar power is becoming increasingly popular worldwide.",
+      "Being a clean source of energy, solar power becoming increasingly popular worldwide.",
+      "Being a clean source of energy, solar power is becoming increasingly popular worldwide."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Being a clean source of energy, solar power is becoming increasingly popular worldwide.",
     "hint": "Cụm phân từ \"Being + tính từ/danh từ\" diễn tả lí do.",
     "explanation": "Cụm phân từ hiện tại \"Being a clean source of energy\" (Vì là một nguồn năng lượng sạch) diễn tả lí do cho mệnh đề chính theo sau."
@@ -2758,9 +2758,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the sentence with the correct use of \"not only... but also...\" about renewable energy.",
     "options": [
       "Renewable energy not only reduces pollution but also creates new job opportunities.",
+      "Not only renewable energy reduces pollution but also creates new job opportunities.",
       "Renewable energy not only reduce pollution but also creates new job opportunities.",
-      "Renewable energy not only reduces pollution but also create new job opportunities.",
-      "Not only renewable energy reduces pollution but also creates new job opportunities."
+      "Renewable energy not only reduces pollution but also create new job opportunities."
     ],
     "correctIndex": 0,
     "correctAnswer": "Renewable energy not only reduces pollution but also creates new job opportunities.",
@@ -2779,9 +2779,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "If I _____ more time, I would travel around the world.",
     "options": [
       "had",
-      "have",
+      "has",
       "will have",
-      "has"
+      "have"
     ],
     "correctIndex": 0,
     "correctAnswer": "had",
@@ -2799,12 +2799,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If she _____ harder, she would pass the exam.",
     "options": [
-      "studied",
-      "studies",
       "will study",
+      "studies",
+      "studied",
       "had studied"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "studied",
     "hint": "Câu điều kiện loại 2: If + quá khứ đơn.",
     "explanation": "Câu điều kiện loại 2: \"If + quá khứ đơn (studied), S + would + V nguyên thể\"."
@@ -2820,12 +2820,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I had known about the traffic, I _____ left earlier.",
     "options": [
-      "would have",
-      "would",
       "will have",
-      "had"
+      "would",
+      "had",
+      "would have"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "would have",
     "hint": "Câu điều kiện loại 3: would have + V3.",
     "explanation": "Câu điều kiện loại 3 diễn tả kết quả giả định trong quá khứ: \"would have + V3/ed\" - \"would have left\"."
@@ -2841,12 +2841,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If it _____ yesterday, we would have gone hiking.",
     "options": [
-      "hadn't rained",
       "didn't rain",
       "wasn't raining",
-      "hasn't rained"
+      "hasn't rained",
+      "hadn't rained"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "hadn't rained",
     "hint": "Câu điều kiện loại 3: If + quá khứ hoàn thành.",
     "explanation": "Câu điều kiện loại 3: \"If + quá khứ hoàn thành (hadn't rained), S + would have + V3\"."
@@ -2862,12 +2862,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly mixes type 2 and 3 conditionals: \"If I had studied medicine, I would be a doctor now.\"",
     "options": [
-      "This sentence correctly combines a past condition with a present result.",
+      "This sentence should use \"will be\" instead of \"would be\".",
       "This sentence is grammatically incorrect and should use \"would have been\".",
-      "This sentence should use \"studied\" instead of \"had studied\".",
-      "This sentence should use \"will be\" instead of \"would be\"."
+      "This sentence correctly combines a past condition with a present result.",
+      "This sentence should use \"studied\" instead of \"had studied\"."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "This sentence correctly combines a past condition with a present result.",
     "hint": "Câu điều kiện hỗn hợp: điều kiện quá khứ, kết quả hiện tại.",
     "explanation": "Đây là câu điều kiện hỗn hợp (mixed conditional) đúng ngữ pháp: điều kiện ở quá khứ (\"had studied\") dẫn tới kết quả ở hiện tại (\"would be... now\")."
@@ -2883,12 +2883,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I were you, I _____ apologise to her.",
     "options": [
-      "would",
-      "will",
       "had",
+      "will",
+      "would",
       "am"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "would",
     "hint": "\"If I were you\" là cấu trúc cố định của điều kiện loại 2.",
     "explanation": "\"If I were you\" là cách nói cố định để đưa ra lời khuyên, theo sau bởi \"would + V nguyên thể\"."
@@ -2904,12 +2904,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly expresses regret about the past using \"wish\"?",
     "options": [
-      "I wish I had studied harder for the test.",
       "I wish I studied harder for the test.",
+      "I wish I have studied harder for the test.",
       "I wish I would study harder for the test.",
-      "I wish I have studied harder for the test."
+      "I wish I had studied harder for the test."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "I wish I had studied harder for the test.",
     "hint": "\"Wish\" + quá khứ hoàn thành diễn tả tiếc nuối về quá khứ.",
     "explanation": "Để diễn tả sự tiếc nuối về một việc trong quá khứ, dùng cấu trúc \"wish + S + had + V3/ed\": \"wish I had studied\"."
@@ -2925,12 +2925,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct inverted conditional (formal style) for: \"If I had known, I would have helped.\"",
     "options": [
+      "Have I known, I would have helped.",
       "Had I known, I would have helped.",
       "Had I know, I would have helped.",
-      "Have I known, I would have helped.",
       "Had I known, I would help."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Had I known, I would have helped.",
     "hint": "Đảo ngữ câu điều kiện loại 3: Had + S + V3.",
     "explanation": "Trong văn phong trang trọng, câu điều kiện loại 3 có thể đảo ngữ bằng cách bỏ \"if\" và đảo \"had\" lên trước chủ ngữ: \"Had I known...\"."
@@ -2967,12 +2967,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly mixes type 2 and 3 conditionals for: \"If I had studied medicine, I would be a doctor now.\"",
     "options": [
+      "This sentence should use \"will be\" instead of \"would be\".",
       "This sentence correctly combines a past condition with a present result.",
       "This sentence is grammatically incorrect and should use \"would have been\".",
-      "This sentence should use \"studied\" instead of \"had studied\".",
-      "This sentence should use \"will be\" instead of \"would be\"."
+      "This sentence should use \"studied\" instead of \"had studied\"."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "This sentence correctly combines a past condition with a present result.",
     "hint": "Câu điều kiện hỗn hợp: điều kiện quá khứ, kết quả hiện tại.",
     "explanation": "Đây là câu điều kiện hỗn hợp đúng ngữ pháp: điều kiện ở quá khứ dẫn tới kết quả ở hiện tại."
@@ -2988,12 +2988,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The first person to walk on the moon was an _____.",
     "options": [
-      "astronaut",
-      "architect",
       "astrologer",
-      "athlete"
+      "athlete",
+      "architect",
+      "astronaut"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "astronaut",
     "hint": "Người du hành vũ trụ.",
     "explanation": "\"Astronaut\" (phi hành gia) là người được đào tạo để du hành vào không gian."
@@ -3009,12 +3009,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A _____ is a huge ball of hot gas that produces light and heat.",
     "options": [
-      "star",
       "planet",
+      "star",
       "moon",
       "comet"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "star",
     "hint": "Ngôi sao là quả cầu khí nóng phát sáng.",
     "explanation": "\"Star\" (ngôi sao) là một khối cầu khí nóng khổng lồ tự phát ra ánh sáng và nhiệt."
@@ -3030,12 +3030,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A spacecraft that travels around a planet is called a _____.",
     "options": [
-      "satellite",
       "submarine",
       "helicopter",
-      "glider"
+      "glider",
+      "satellite"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "satellite",
     "hint": "Vệ tinh bay quanh quỹ đạo hành tinh.",
     "explanation": "\"Satellite\" (vệ tinh) là một thiết bị bay quanh quỹ đạo của một hành tinh."
@@ -3051,12 +3051,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Scientists use _____ to observe distant stars and galaxies.",
     "options": [
-      "telescopes",
       "microscopes",
-      "thermometers",
-      "compasses"
+      "telescopes",
+      "compasses",
+      "thermometers"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "telescopes",
     "hint": "Kính thiên văn dùng để quan sát vũ trụ.",
     "explanation": "\"Telescopes\" (kính thiên văn) được dùng để quan sát các ngôi sao và thiên hà xa xôi."
@@ -3072,12 +3072,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about space exploration.",
     "options": [
-      "Space exploration has led to many technological advances that benefit everyday life.",
-      "Space exploration has leaded to many technological advances that benefit everyday life.",
       "Space exploration led to many technological advances that benefit everyday life since.",
+      "Space exploration has leaded to many technological advances that benefit everyday life.",
+      "Space exploration has led to many technological advances that benefit everyday life.",
       "Space exploration has led to many technological advance that benefit everyday life."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Space exploration has led to many technological advances that benefit everyday life.",
     "hint": "Thì hiện tại hoàn thành diễn tả kết quả kéo dài tới hiện tại.",
     "explanation": "Thì hiện tại hoàn thành (\"has led to\") phù hợp để diễn tả một quá trình bắt đầu trong quá khứ và có ảnh hưởng liên tục tới hiện tại."
@@ -3093,12 +3093,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The term \"zero gravity\" describes the condition where _____.",
     "options": [
-      "objects appear to float because there is no gravitational pull",
-      "objects become extremely heavy",
       "temperatures drop to zero degrees",
-      "there is no air to breathe"
+      "objects appear to float because there is no gravitational pull",
+      "there is no air to breathe",
+      "objects become extremely heavy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "objects appear to float because there is no gravitational pull",
     "hint": "Trạng thái không trọng lực khiến vật thể bay lơ lửng.",
     "explanation": "\"Zero gravity\" (trạng thái không trọng lực) là điều kiện mà các vật thể dường như trôi nổi vì không có lực hấp dẫn tác động."
@@ -3114,12 +3114,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"in order to\"?",
     "options": [
+      "Astronauts train for years in order to preparing for the challenges of space travel.",
       "Astronauts train for years in order to prepare for the challenges of space travel.",
       "Astronauts train for years in order that prepare for the challenges of space travel.",
-      "Astronauts train for years in order to preparing for the challenges of space travel.",
       "Astronauts train for years for order to prepare for the challenges of space travel."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Astronauts train for years in order to prepare for the challenges of space travel.",
     "hint": "\"In order to\" + V nguyên thể diễn tả mục đích.",
     "explanation": "\"In order to\" được theo sau bởi động từ nguyên thể để diễn tả mục đích của hành động."
@@ -3135,12 +3135,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Space exploration, once the exclusive domain of government agencies, has increasingly become a field where private companies play a significant role.\" What change does this describe?",
     "options": [
+      "Space exploration has become less significant over time",
       "Private companies are now more involved in space exploration than before",
       "Government agencies have completely stopped space exploration",
-      "Private companies were always the main players in space exploration",
-      "Space exploration has become less significant over time"
+      "Private companies were always the main players in space exploration"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Private companies are now more involved in space exploration than before",
     "hint": "\"Once... has increasingly become...\" báo hiệu sự thay đổi theo thời gian.",
     "explanation": "Câu văn mô tả sự thay đổi: trước đây chỉ có các cơ quan chính phủ tham gia, nhưng nay các công ty tư nhân ngày càng đóng vai trò quan trọng trong thám hiểm không gian."
@@ -3156,12 +3156,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of the future perfect.",
     "options": [
-      "By 2030, scientists will have sent several more missions to Mars.",
       "By 2030, scientists will send several more missions to Mars.",
-      "By 2030, scientists have sent several more missions to Mars.",
-      "By 2030, scientists will have send several more missions to Mars."
+      "By 2030, scientists will have sent several more missions to Mars.",
+      "By 2030, scientists will have send several more missions to Mars.",
+      "By 2030, scientists have sent several more missions to Mars."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "By 2030, scientists will have sent several more missions to Mars.",
     "hint": "Thì tương lai hoàn thành: will have + V3.",
     "explanation": "Thì tương lai hoàn thành (\"will have + V3/ed\") diễn tả một hành động sẽ hoàn thành trước một thời điểm xác định trong tương lai."
@@ -3177,12 +3177,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"so that\" to express purpose in space missions?",
     "options": [
-      "Astronauts wear special suits so that they can survive in space.",
-      "Astronauts wear special suits so that they could survived in space.",
       "Astronauts wear special suits so they that can survive in space.",
-      "Astronauts wear special suits for that they can survive in space."
+      "Astronauts wear special suits so that they can survive in space.",
+      "Astronauts wear special suits for that they can survive in space.",
+      "Astronauts wear special suits so that they could survived in space."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Astronauts wear special suits so that they can survive in space.",
     "hint": "\"So that + S + can/could + V\" diễn tả mục đích.",
     "explanation": "Cấu trúc \"so that + S + can/could/will + V\" diễn tả mục đích của hành động ở mệnh đề trước."
@@ -3198,12 +3198,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Solar power comes from the energy of the _____.",
     "options": [
-      "sun",
-      "wind",
       "water",
-      "coal"
+      "coal",
+      "sun",
+      "wind"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "sun",
     "hint": "Năng lượng mặt trời.",
     "explanation": "\"Solar power\" có nguồn gốc từ năng lượng mặt trời."
@@ -3219,12 +3219,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I _____ more time, I would travel around the world.",
     "options": [
-      "had",
       "have",
       "will have",
-      "has"
+      "has",
+      "had"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "had",
     "hint": "Câu điều kiện loại 2.",
     "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn sau \"if\"."
@@ -3241,9 +3241,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The first person to walk on the moon was an _____.",
     "options": [
       "astronaut",
-      "architect",
       "astrologer",
-      "athlete"
+      "athlete",
+      "architect"
     ],
     "correctIndex": 0,
     "correctAnswer": "astronaut",
@@ -3261,12 +3261,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A _____ is a violent tropical storm with strong winds and heavy rain.",
     "options": [
+      "volcano",
       "typhoon",
-      "drought",
       "earthquake",
-      "volcano"
+      "drought"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "typhoon",
     "hint": "Bão nhiệt đới mạnh.",
     "explanation": "\"Typhoon\" là cơn bão nhiệt đới mạnh."
@@ -3284,8 +3284,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "The more countries invest in renewable energy, the less they depend on fossil fuels.",
       "The more countries invest in renewable energy, the least they depend on fossil fuels.",
-      "More countries invest in renewable energy, the less they depend on fossil fuels.",
-      "The more countries invest in renewable energy, less they depend on fossil fuels."
+      "The more countries invest in renewable energy, less they depend on fossil fuels.",
+      "More countries invest in renewable energy, the less they depend on fossil fuels."
     ],
     "correctIndex": 0,
     "correctAnswer": "The more countries invest in renewable energy, the less they depend on fossil fuels.",
@@ -3303,12 +3303,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If she _____ harder, she would pass the exam.",
     "options": [
-      "studied",
-      "studies",
       "will study",
+      "studies",
+      "studied",
       "had studied"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "studied",
     "hint": "Câu điều kiện loại 2.",
     "explanation": "Câu điều kiện loại 2: \"If + quá khứ đơn, S + would + V\"."
@@ -3324,12 +3324,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about the effects of climate change.",
     "options": [
-      "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
       "If we don't reduce carbon emissions, extreme weather events become more frequent.",
-      "If we didn't reduce carbon emissions, extreme weather events will become more frequent.",
-      "If we won't reduce carbon emissions, extreme weather events will become more frequent."
+      "If we won't reduce carbon emissions, extreme weather events will become more frequent.",
+      "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
+      "If we didn't reduce carbon emissions, extreme weather events will become more frequent."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
     "hint": "Câu điều kiện loại 1.",
     "explanation": "Câu điều kiện loại 1: \"If + hiện tại đơn, will + V\"."
@@ -3345,12 +3345,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The term \"carbon footprint\" refers to _____.",
     "options": [
-      "the total amount of greenhouse gases produced by a person or activity",
+      "a measurement of solar panels",
       "the size of a person's foot",
       "a type of renewable energy",
-      "a measurement of solar panels"
+      "the total amount of greenhouse gases produced by a person or activity"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "the total amount of greenhouse gases produced by a person or activity",
     "hint": "Đo lượng khí thải nhà kính.",
     "explanation": "\"Carbon footprint\" là tổng lượng khí thải nhà kính."
@@ -3367,9 +3367,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"Scientists warn that unless global emissions are cut significantly within the next decade, the consequences of climate change may become irreversible.\" What is the main warning?",
     "options": [
       "Urgent action is needed soon, or the damage from climate change cannot be undone",
-      "Emissions have already been cut significantly",
       "Climate change has no serious consequences",
-      "The next decade will see no change in emissions"
+      "The next decade will see no change in emissions",
+      "Emissions have already been cut significantly"
     ],
     "correctIndex": 0,
     "correctAnswer": "Urgent action is needed soon, or the damage from climate change cannot be undone",
@@ -3387,12 +3387,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of the future perfect.",
     "options": [
-      "By 2030, scientists will have sent several more missions to Mars.",
+      "By 2030, scientists will have send several more missions to Mars.",
       "By 2030, scientists will send several more missions to Mars.",
       "By 2030, scientists have sent several more missions to Mars.",
-      "By 2030, scientists will have send several more missions to Mars."
+      "By 2030, scientists will have sent several more missions to Mars."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "By 2030, scientists will have sent several more missions to Mars.",
     "hint": "Thì tương lai hoàn thành: will have + V3.",
     "explanation": "Thì tương lai hoàn thành diễn tả hành động hoàn thành trước một mốc tương lai."
@@ -3408,12 +3408,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"hamlet\" is a very small _____.",
     "options": [
+      "country",
       "village",
       "city",
-      "country",
       "continent"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "village",
     "hint": "\"Hamlet\" nghĩa là xóm/ấp nhỏ.",
     "explanation": "\"Hamlet\" là một làng, xóm rất nhỏ."
@@ -3429,12 +3429,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Doing regular exercise can help relieve _____.",
     "options": [
-      "stress",
       "stressed",
+      "stress",
       "stressful",
       "stressing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "stress",
     "hint": "Danh từ chỉ căng thẳng.",
     "explanation": "\"Stress\" là danh từ chỉ sự căng thẳng."
@@ -3450,12 +3450,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "It takes courage to say \"_____\" when your friends pressure you to do something wrong.",
     "options": [
-      "no",
       "yes",
+      "sure",
       "maybe",
-      "sure"
+      "no"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "no",
     "hint": "Từ chối cần dũng cảm.",
     "explanation": "Cần dũng cảm để nói \"no\"."
@@ -3471,12 +3471,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "In the past, people _____ letters to communicate with relatives far away.",
     "options": [
-      "wrote",
-      "write",
       "writes",
+      "write",
+      "wrote",
       "were write"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "wrote",
     "hint": "\"In the past\" báo hiệu quá khứ đơn.",
     "explanation": "\"In the past\" là dấu hiệu quá khứ đơn."
@@ -3492,12 +3492,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence.",
     "options": [
+      "If you feel pressure, you should talked to a trusted adult.",
       "If you feel pressured, you should talk to a trusted adult.",
       "If you feel pressured, you should talk to a trusted adult you.",
-      "If you felt pressured, you should talk to a trusted adult.",
-      "If you feel pressure, you should talked to a trusted adult."
+      "If you felt pressured, you should talk to a trusted adult."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "If you feel pressured, you should talk to a trusted adult.",
     "hint": "Câu điều kiện loại 1.",
     "explanation": "Câu điều kiện loại 1: \"If + hiện tại đơn, should + V\"."
@@ -3514,9 +3514,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct sentence comparing past and present education.",
     "options": [
       "Students today have access to far more learning resources than students in the past did.",
-      "Students today have access to far more learning resources than students in the past do.",
       "Students today has access to far more learning resources than students in the past did.",
-      "Students today have access to far more learning resource than students in the past did."
+      "Students today have access to far more learning resource than students in the past did.",
+      "Students today have access to far more learning resources than students in the past do."
     ],
     "correctIndex": 0,
     "correctAnswer": "Students today have access to far more learning resources than students in the past did.",
@@ -3536,8 +3536,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "The internet is one of the most influential inventions of the 20th century.",
       "The internet is one of the most influentialest inventions of the 20th century.",
-      "The internet is the most influential invention of 20th century ever than.",
-      "The internet is one of most influential invention of the 20th century."
+      "The internet is one of most influential invention of the 20th century.",
+      "The internet is the most influential invention of 20th century ever than."
     ],
     "correctIndex": 0,
     "correctAnswer": "The internet is one of the most influential inventions of the 20th century.",
@@ -3555,12 +3555,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I will help you,\" he said. Reported: He said (that) he _____ help me.",
     "options": [
-      "would",
       "will",
+      "shall",
       "can",
-      "shall"
+      "would"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "would",
     "hint": "\"Will\" lùi thành \"would\".",
     "explanation": "Trong câu tường thuật, \"will\" lùi thành \"would\"."
@@ -3576,12 +3576,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Teenagers who have strong self-esteem are generally less likely to give in to negative peer pressure.\" What does this suggest?",
     "options": [
-      "It can act as a protective factor against harmful peer influence",
+      "It makes teenagers more likely to be pressured",
       "It always leads to negative peer pressure",
-      "It has no connection to peer pressure",
-      "It makes teenagers more likely to be pressured"
+      "It can act as a protective factor against harmful peer influence",
+      "It has no connection to peer pressure"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "It can act as a protective factor against harmful peer influence",
     "hint": "\"Less likely to give in\" cho biết mối quan hệ.",
     "explanation": "Sự tự tin cao giúp giảm khả năng bị áp lực tiêu cực chi phối."
@@ -3597,12 +3597,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correctly punctuated non-defining relative clause.",
     "options": [
-      "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
-      "The World Wide Web which was invented by Tim Berners-Lee revolutionised global communication.",
       "The World Wide Web, that was invented by Tim Berners-Lee, revolutionised global communication.",
-      "The World Wide Web which invented by Tim Berners-Lee, revolutionised global communication."
+      "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
+      "The World Wide Web which invented by Tim Berners-Lee, revolutionised global communication.",
+      "The World Wide Web which was invented by Tim Berners-Lee revolutionised global communication."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
     "hint": "Mệnh đề không xác định dùng dấu phẩy và \"which\".",
     "explanation": "Mệnh đề quan hệ không xác định ngăn cách bằng dấu phẩy, dùng \"which\" không dùng \"that\"."
@@ -3618,12 +3618,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Nowadays, most people _____ smartphones to stay connected.",
     "options": [
-      "use",
       "used",
-      "uses",
-      "using"
+      "use",
+      "using",
+      "uses"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "use",
     "hint": "\"Nowadays\" báo hiệu hiện tại đơn.",
     "explanation": "\"Nowadays\" là dấu hiệu thì hiện tại đơn."
@@ -3639,12 +3639,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which of these is considered one of the greatest inventions in history?",
     "options": [
-      "The wheel",
-      "The rainbow",
       "The moon",
+      "The rainbow",
+      "The wheel",
       "The ocean"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The wheel",
     "hint": "Bánh xe là phát minh của con người.",
     "explanation": "Bánh xe là một phát minh vĩ đại."
@@ -3660,12 +3660,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A long period without rain is called a _____.",
     "options": [
-      "drought",
       "flood",
+      "blizzard",
       "hurricane",
-      "blizzard"
+      "drought"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "drought",
     "hint": "Thời gian dài không mưa.",
     "explanation": "\"Drought\" (hạn hán) là thời gian dài không mưa."
@@ -3682,9 +3682,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Wind turbines convert wind energy into _____.",
     "options": [
       "electricity",
+      "petrol",
       "heat directly",
-      "water",
-      "petrol"
+      "water"
     ],
     "correctIndex": 0,
     "correctAnswer": "electricity",
@@ -3704,8 +3704,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "had finished",
       "has finished",
-      "finished",
-      "was finishing"
+      "was finishing",
+      "finished"
     ],
     "correctIndex": 0,
     "correctAnswer": "had finished",
@@ -3724,8 +3724,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Active: Someone stole my bike yesterday. Passive: My bike _____ yesterday.",
     "options": [
       "was stolen",
-      "is stolen",
       "has been stolen",
+      "is stolen",
       "steal"
     ],
     "correctIndex": 0,
@@ -3745,9 +3745,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "This is the book _____ I borrowed from the library.",
     "options": [
       "which",
+      "whom",
       "who",
-      "whose",
-      "whom"
+      "whose"
     ],
     "correctIndex": 0,
     "correctAnswer": "which",
@@ -3765,12 +3765,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I had known about the traffic, I _____ left earlier.",
     "options": [
-      "would have",
-      "would",
       "will have",
-      "had"
+      "would",
+      "had",
+      "would have"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "would have",
     "hint": "Câu điều kiện loại 3.",
     "explanation": "Câu điều kiện loại 3 dùng \"would have + V3\"."
@@ -3786,12 +3786,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although technology has made life more convenient, some argue that it has also made people less connected to nature and to each other.\" What is the author's main point?",
     "options": [
-      "Technology brings both benefits and drawbacks to human life",
-      "Technology only brings benefits with no drawbacks",
       "Technology has no effect on human connections",
-      "People were more connected to nature because of technology"
+      "People were more connected to nature because of technology",
+      "Technology only brings benefits with no drawbacks",
+      "Technology brings both benefits and drawbacks to human life"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Technology brings both benefits and drawbacks to human life",
     "hint": "Cấu trúc nhượng bộ báo hiệu hai mặt.",
     "explanation": "Công nghệ có cả mặt lợi và mặt hại."
@@ -3808,8 +3808,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the sentence that correctly turns this into the passive: \"They should have informed us earlier.\"",
     "options": [
       "We should have been informed earlier.",
-      "We should have informed earlier.",
       "We should be informed earlier.",
+      "We should have informed earlier.",
       "We should had been informed earlier."
     ],
     "correctIndex": 0,
@@ -3828,12 +3828,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The air in the countryside is usually _____ than in big cities.",
     "options": [
-      "fresher",
-      "freshest",
+      "fresh than",
       "more fresh",
-      "fresh than"
+      "fresher",
+      "freshest"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "fresher",
     "hint": "Tính từ ngắn thêm \"-er\".",
     "explanation": "\"Fresh\" thêm \"-er\" để so sánh hơn."
@@ -3849,12 +3849,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "One way to cope with pressure is to talk to someone you _____.",
     "options": [
+      "suspect",
       "trust",
       "distrust",
-      "suspect",
       "ignore"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "trust",
     "hint": "Chia sẻ với người tin cậy.",
     "explanation": "Nói chuyện với người mình tin tưởng để đối phó áp lực."
@@ -3870,12 +3870,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The printing press was one of the _____ inventions in human history.",
     "options": [
-      "most important",
       "importanter",
       "more important",
+      "most important",
       "importantest"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "most important",
     "hint": "So sánh nhất với tính từ dài.",
     "explanation": "\"Most important\" là dạng so sánh nhất."
@@ -3891,12 +3891,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The main cause of climate change is the increase in _____ gases.",
     "options": [
-      "greenhouse",
       "oxygen",
+      "noble",
       "nitrogen",
-      "noble"
+      "greenhouse"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "greenhouse",
     "hint": "Khí nhà kính gây biến đổi khí hậu.",
     "explanation": "Khí nhà kính là nguyên nhân chính gây biến đổi khí hậu."
@@ -3913,9 +3913,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Direct: \"Don't touch that wire!\" the teacher said. Reported: The teacher told us _____ that wire.",
     "options": [
       "not to touch",
+      "not touch",
       "to not touch",
-      "don't touch",
-      "not touch"
+      "don't touch"
     ],
     "correctIndex": 0,
     "correctAnswer": "not to touch",
@@ -3933,12 +3933,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct passive sentence with a modal verb.",
     "options": [
-      "This medicine must be taken twice a day.",
-      "This medicine must taken twice a day.",
+      "This medicine must be took twice a day.",
       "This medicine must be take twice a day.",
-      "This medicine must be took twice a day."
+      "This medicine must be taken twice a day.",
+      "This medicine must taken twice a day."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "This medicine must be taken twice a day.",
     "hint": "Bị động với động từ khuyết thiếu.",
     "explanation": "\"Modal + be + V3\" là cấu trúc bị động với động từ khuyết thiếu."
@@ -3954,12 +3954,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I know a boy _____ father is a famous singer.",
     "options": [
+      "whom",
       "whose",
       "who",
-      "which",
-      "whom"
+      "which"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "whose",
     "hint": "\"Whose\" chỉ sở hữu.",
     "explanation": "\"Whose\" dùng để chỉ quan hệ sở hữu."
@@ -3975,12 +3975,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I were you, I _____ apologise to her.",
     "options": [
-      "would",
       "will",
+      "am",
       "had",
-      "am"
+      "would"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "would",
     "hint": "\"If I were you\" là cấu trúc cố định.",
     "explanation": "Cấu trúc cố định \"If I were you, I would...\"."
@@ -3996,12 +3996,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although the initial cost of renewable energy infrastructure can be high, the long-term savings and environmental benefits often outweigh this upfront investment.\" What is the author's conclusion?",
     "options": [
-      "The long-term advantages of renewable energy generally justify its initial costs",
       "Renewable energy is always cheaper to install than fossil fuels",
+      "The long-term advantages of renewable energy generally justify its initial costs",
       "The environmental benefits of renewable energy are not significant",
       "Renewable energy infrastructure never saves money in the long run"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "The long-term advantages of renewable energy generally justify its initial costs",
     "hint": "\"Outweigh\" nghĩa là vượt trội hơn.",
     "explanation": "Lợi ích lâu dài thường lớn hơn chi phí ban đầu."
@@ -4017,12 +4017,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct reduced relative clause.",
     "options": [
-      "The man standing at the door is my uncle.",
-      "The man stands at the door is my uncle.",
+      "The man stood at the door is my uncle.",
       "The man who standing at the door is my uncle.",
-      "The man stood at the door is my uncle."
+      "The man stands at the door is my uncle.",
+      "The man standing at the door is my uncle."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The man standing at the door is my uncle.",
     "hint": "Rút gọn mệnh đề quan hệ chủ động bằng V-ing.",
     "explanation": "Mệnh đề quan hệ chủ động rút gọn thành cụm phân từ hiện tại."
@@ -4038,12 +4038,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Urbanization refers to the process of _____.",
     "options": [
-      "more people moving to live in cities",
       "people moving away from cities",
-      "building more farms",
-      "reducing city populations"
+      "reducing city populations",
+      "more people moving to live in cities",
+      "building more farms"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "more people moving to live in cities",
     "hint": "Đô thị hoá là quá trình dân số thành phố tăng.",
     "explanation": "\"Urbanization\" là quá trình ngày càng nhiều người chuyển tới sinh sống ở các thành phố."
@@ -4059,12 +4059,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"skyscraper\" is a very tall _____.",
     "options": [
+      "bridge",
       "building",
-      "mountain",
       "tree",
-      "bridge"
+      "mountain"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "building",
     "hint": "Toà nhà chọc trời.",
     "explanation": "\"Skyscraper\" là một toà nhà rất cao, thường thấy ở các thành phố lớn."
@@ -4080,12 +4080,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "One problem caused by rapid urbanization is traffic _____.",
     "options": [
-      "congestion",
+      "shortage of noise",
       "freedom",
-      "silence",
-      "shortage of noise"
+      "congestion",
+      "silence"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "congestion",
     "hint": "Tắc nghẽn giao thông.",
     "explanation": "\"Traffic congestion\" (tắc nghẽn giao thông) là một vấn đề phổ biến do đô thị hoá nhanh gây ra."
@@ -4101,12 +4101,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Many cities are developing _____ transport systems to reduce pollution.",
     "options": [
-      "public",
+      "animal-powered",
       "private only",
-      "no",
-      "animal-powered"
+      "public",
+      "no"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "public",
     "hint": "Giao thông công cộng giúp giảm ô nhiễm.",
     "explanation": "Phát triển hệ thống giao thông công cộng (public transport) giúp giảm ô nhiễm và ùn tắc."
@@ -4122,12 +4122,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about urban problems.",
     "options": [
-      "The faster a city grows, the more infrastructure it needs.",
       "The faster a city grows, the most infrastructure it needs.",
-      "Faster a city grows, the more infrastructure it needs.",
-      "The faster a city grows, more infrastructure it needs."
+      "The faster a city grows, more infrastructure it needs.",
+      "The faster a city grows, the more infrastructure it needs.",
+      "Faster a city grows, the more infrastructure it needs."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The faster a city grows, the more infrastructure it needs.",
     "hint": "Cấu trúc song song \"the + so sánh hơn..., the + so sánh hơn...\".",
     "explanation": "Cấu trúc song song \"The + so sánh hơn..., the + so sánh hơn...\" diễn tả quan hệ tỉ lệ thuận."
@@ -4143,12 +4143,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"urban sprawl\" refers to _____.",
     "options": [
+      "a city's official name",
       "the uncontrolled expansion of a city into surrounding areas",
       "a type of public park",
-      "a traffic law",
-      "a city's official name"
+      "a traffic law"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "the uncontrolled expansion of a city into surrounding areas",
     "hint": "Sự mở rộng đô thị không kiểm soát.",
     "explanation": "\"Urban sprawl\" nghĩa là sự mở rộng không kiểm soát của một thành phố ra các vùng xung quanh."
@@ -4164,12 +4164,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"so that\"?",
     "options": [
-      "The city built more bus lanes so that traffic could flow more smoothly.",
-      "The city built more bus lanes so that traffic could flowed more smoothly.",
       "The city built more bus lanes so traffic that could flow more smoothly.",
-      "The city built more bus lanes for that traffic could flow more smoothly."
+      "The city built more bus lanes for that traffic could flow more smoothly.",
+      "The city built more bus lanes so that traffic could flow more smoothly.",
+      "The city built more bus lanes so that traffic could flowed more smoothly."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The city built more bus lanes so that traffic could flow more smoothly.",
     "hint": "\"So that\" + S + can/could + V diễn tả mục đích.",
     "explanation": "Cấu trúc \"so that + S + can/could/will + V\" diễn tả mục đích của hành động ở mệnh đề trước."
@@ -4185,12 +4185,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"As cities continue to expand, urban planners face the challenge of balancing economic growth with the need for green spaces and affordable housing.\" What challenge is described?",
     "options": [
-      "Finding a balance between multiple competing needs in city development",
-      "Only focusing on economic growth in cities",
       "Removing all green spaces to build more housing",
+      "Only focusing on economic growth in cities",
+      "Finding a balance between multiple competing needs in city development",
       "Ignoring the need for affordable housing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Finding a balance between multiple competing needs in city development",
     "hint": "\"Balancing... with...\" cho biết cần cân bằng nhiều yếu tố.",
     "explanation": "Đoạn văn mô tả thách thức của việc cân bằng giữa phát triển kinh tế, không gian xanh và nhà ở giá cả phải chăng khi quy hoạch đô thị."
@@ -4207,9 +4207,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the sentence with the correct cleft structure for emphasis: \"Poor planning caused the traffic crisis.\"",
     "options": [
       "It was poor planning that caused the traffic crisis.",
-      "It was poor planning who caused the traffic crisis.",
+      "It was poor planning caused the traffic crisis.",
       "That was poor planning that caused the traffic crisis.",
-      "It was poor planning caused the traffic crisis."
+      "It was poor planning who caused the traffic crisis."
     ],
     "correctIndex": 0,
     "correctAnswer": "It was poor planning that caused the traffic crisis.",
@@ -4227,12 +4227,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"as a consequence\"?",
     "options": [
-      "Traffic congestion has worsened; as a consequence, commuting times have increased.",
-      "Traffic congestion has worsened; as a consequence commuting times has increased.",
+      "Traffic congestion worsened; as consequence, commuting times have increased.",
       "Traffic congestion has worsened as a consequence of commuting times have increased.",
-      "Traffic congestion worsened; as consequence, commuting times have increased."
+      "Traffic congestion has worsened; as a consequence commuting times has increased.",
+      "Traffic congestion has worsened; as a consequence, commuting times have increased."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Traffic congestion has worsened; as a consequence, commuting times have increased.",
     "hint": "\"As a consequence\" nối hai mệnh đề nhân quả.",
     "explanation": "\"As a consequence\" (theo sau bởi dấu phẩy) nghĩa là \"hệ quả là\", nối hai mệnh đề có quan hệ nhân quả."
@@ -4248,12 +4248,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "English is spoken as a first or second language in many _____ around the world.",
     "options": [
-      "countries",
-      "planets",
       "oceans",
-      "continents only"
+      "planets",
+      "continents only",
+      "countries"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "countries",
     "hint": "Tiếng Anh được dùng ở nhiều quốc gia.",
     "explanation": "Tiếng Anh được sử dụng như ngôn ngữ thứ nhất hoặc thứ hai ở rất nhiều quốc gia trên thế giới."
@@ -4269,12 +4269,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"native speaker\" of English is someone who _____.",
     "options": [
-      "learned English as their first language from childhood",
-      "studies English as a foreign language",
       "has never spoken English",
-      "teaches English abroad only"
+      "learned English as their first language from childhood",
+      "teaches English abroad only",
+      "studies English as a foreign language"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "learned English as their first language from childhood",
     "hint": "Người bản ngữ học tiếng Anh từ nhỏ.",
     "explanation": "\"Native speaker\" là người học tiếng Anh như ngôn ngữ đầu tiên ngay từ khi còn nhỏ."
@@ -4290,12 +4290,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "British English and American English have some differences in _____.",
     "options": [
-      "spelling and vocabulary",
-      "the alphabet used",
       "grammar rules only",
-      "the number of letters"
+      "the number of letters",
+      "the alphabet used",
+      "spelling and vocabulary"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "spelling and vocabulary",
     "hint": "Khác biệt về chính tả và từ vựng.",
     "explanation": "Tiếng Anh Anh và tiếng Anh Mỹ có một số khác biệt về chính tả (spelling) và từ vựng (vocabulary), ví dụ \"colour\" và \"color\"."
@@ -4312,9 +4312,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "English is often used as a _____ language for international communication.",
     "options": [
       "common",
-      "forbidden",
       "secret",
-      "useless"
+      "useless",
+      "forbidden"
     ],
     "correctIndex": 0,
     "correctAnswer": "common",
@@ -4333,9 +4333,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct sentence about global English.",
     "options": [
       "The number of non-native English speakers now exceeds that of native speakers.",
+      "The number of non-native English speakers now exceeds those of native speakers.",
       "The number of non-native English speakers now exceed that of native speakers.",
-      "The number of non-native English speaker now exceeds that of native speakers.",
-      "The number of non-native English speakers now exceeds those of native speakers."
+      "The number of non-native English speaker now exceeds that of native speakers."
     ],
     "correctIndex": 0,
     "correctAnswer": "The number of non-native English speakers now exceeds that of native speakers.",
@@ -4354,9 +4354,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The term \"lingua franca\" refers to _____.",
     "options": [
       "a common language used by speakers of different native languages",
-      "a type of dessert",
+      "a formal writing style",
       "a language that no longer exists",
-      "a formal writing style"
+      "a type of dessert"
     ],
     "correctIndex": 0,
     "correctAnswer": "a common language used by speakers of different native languages",
@@ -4374,12 +4374,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"regardless of\"?",
     "options": [
-      "English can be understood in many countries, regardless of the local language spoken.",
       "English can be understood in many countries, regardless the local language spoken.",
+      "English can be understood in many countries, regardless of the local language spoken.",
       "English can be understood in many countries, regard of the local language spoken.",
       "English can be understood in many countries, regardless of what the local language is spoken."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "English can be understood in many countries, regardless of the local language spoken.",
     "hint": "\"Regardless of\" + danh từ/cụm danh từ.",
     "explanation": "\"Regardless of\" được theo sau bởi một cụm danh từ, nghĩa là \"bất kể, không phân biệt\"."
@@ -4396,9 +4396,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"As English continues to spread globally, many linguists argue that no single variety, whether British or American, should be considered the only 'correct' form of the language.\" What is the main idea?",
     "options": [
       "Different varieties of English are all equally valid, not just one standard form",
+      "English should not be spread globally",
       "British English is the only correct form of English",
-      "American English should replace all other varieties",
-      "English should not be spread globally"
+      "American English should replace all other varieties"
     ],
     "correctIndex": 0,
     "correctAnswer": "Different varieties of English are all equally valid, not just one standard form",
@@ -4416,12 +4416,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct subject-verb agreement.",
     "options": [
-      "Neither the teacher nor the students were aware of the new rule.",
       "Neither the teacher nor the students was aware of the new rule.",
+      "Neither the teacher nor the students were aware of the new rule.",
       "Neither the teacher nor the students is aware of the new rule.",
       "Neither the teacher nor the students being aware of the new rule."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Neither the teacher nor the students were aware of the new rule.",
     "hint": "\"Neither...nor\" chia theo chủ ngữ gần động từ nhất.",
     "explanation": "Với cấu trúc \"neither...nor\", động từ chia theo chủ ngữ đứng gần nó nhất; ở đây là \"the students\" (số nhiều) nên dùng \"were\"."
@@ -4437,12 +4437,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about the spread of English using the present perfect.",
     "options": [
-      "English has become one of the most widely used languages in the world.",
       "English has become one of the most widely use languages in the world.",
-      "English become one of the most widely used languages in the world.",
-      "English have become one of the most widely used languages in the world."
+      "English has become one of the most widely used languages in the world.",
+      "English have become one of the most widely used languages in the world.",
+      "English become one of the most widely used languages in the world."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "English has become one of the most widely used languages in the world.",
     "hint": "Thì hiện tại hoàn thành cho quá trình kéo dài tới hiện tại.",
     "explanation": "Thì hiện tại hoàn thành (\"has become\") phù hợp để diễn tả một quá trình đã và đang diễn ra, có kết quả tới hiện tại."
@@ -4459,9 +4459,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "When choosing a career, it is important to consider your _____ and skills.",
     "options": [
       "interests",
-      "neighbours",
       "weather preferences",
-      "shoe size"
+      "shoe size",
+      "neighbours"
     ],
     "correctIndex": 0,
     "correctAnswer": "interests",
@@ -4479,12 +4479,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"career counsellor\" helps students _____.",
     "options": [
+      "drive vehicles",
       "choose a suitable career path",
-      "repair computers",
       "cook meals",
-      "drive vehicles"
+      "repair computers"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "choose a suitable career path",
     "hint": "Tư vấn hướng nghiệp giúp chọn nghề phù hợp.",
     "explanation": "\"Career counsellor\" là người tư vấn hướng nghiệp, giúp học sinh chọn con đường nghề nghiệp phù hợp."
@@ -4500,12 +4500,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Before applying for a job, you usually need to write a _____.",
     "options": [
-      "CV (résumé)",
-      "poem",
       "shopping list",
-      "diary entry"
+      "diary entry",
+      "CV (résumé)",
+      "poem"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "CV (résumé)",
     "hint": "Hồ sơ xin việc gồm CV.",
     "explanation": "Trước khi xin việc, người ta thường cần chuẩn bị một bản CV (résumé) tóm tắt kinh nghiệm, học vấn."
@@ -4521,12 +4521,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A job that requires you to work with your hands and tools is often called a _____ job.",
     "options": [
-      "manual",
-      "managerial",
       "mental only",
-      "imaginary"
+      "imaginary",
+      "managerial",
+      "manual"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "manual",
     "hint": "Công việc dùng tay chân, dụng cụ.",
     "explanation": "\"Manual job\" là công việc đòi hỏi lao động chân tay và sử dụng công cụ."
@@ -4542,12 +4542,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about career planning.",
     "options": [
-      "It is advisable to gain work experience before deciding on a long-term career.",
       "It is advisable gaining work experience before deciding on a long-term career.",
-      "It is advisable to gained work experience before deciding on a long-term career.",
-      "It is advisable that gain work experience before deciding on a long-term career."
+      "It is advisable that gain work experience before deciding on a long-term career.",
+      "It is advisable to gain work experience before deciding on a long-term career.",
+      "It is advisable to gained work experience before deciding on a long-term career."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "It is advisable to gain work experience before deciding on a long-term career.",
     "hint": "\"It is advisable to + V nguyên thể\".",
     "explanation": "Cấu trúc \"It is advisable to + động từ nguyên thể\" diễn tả một lời khuyên."
@@ -4563,12 +4563,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"work-life balance\" refers to _____.",
     "options": [
-      "having enough time for both your job and personal life",
       "working as many hours as possible",
       "never taking a break from work",
-      "only working part-time"
+      "only working part-time",
+      "having enough time for both your job and personal life"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "having enough time for both your job and personal life",
     "hint": "Cân bằng giữa công việc và cuộc sống cá nhân.",
     "explanation": "\"Work-life balance\" nghĩa là có đủ thời gian cân bằng giữa công việc và cuộc sống cá nhân."
@@ -4584,12 +4584,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"as long as\"?",
     "options": [
-      "You can choose any career as long as you are willing to work hard.",
       "You can choose any career so long that you are willing to work hard.",
-      "You can choose any career as long that you are willing to work hard.",
-      "You can choose any career as long you are willing to work hard."
+      "You can choose any career as long you are willing to work hard.",
+      "You can choose any career as long as you are willing to work hard.",
+      "You can choose any career as long that you are willing to work hard."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "You can choose any career as long as you are willing to work hard.",
     "hint": "\"As long as\" + mệnh đề diễn tả điều kiện.",
     "explanation": "\"As long as\" nghĩa là \"miễn là\", được theo sau bởi một mệnh đề đầy đủ diễn tả điều kiện."
@@ -4626,12 +4626,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"would rather\".",
     "options": [
+      "I would rather work in a creative field than following a strict routine.",
       "I would rather work in a creative field than follow a strict routine.",
       "I would rather working in a creative field than follow a strict routine.",
-      "I would rather to work in a creative field than follow a strict routine.",
-      "I would rather work in a creative field than following a strict routine."
+      "I would rather to work in a creative field than follow a strict routine."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I would rather work in a creative field than follow a strict routine.",
     "hint": "\"Would rather\" + V nguyên thể + \"than\" + V nguyên thể.",
     "explanation": "\"Would rather + V nguyên thể + than + V nguyên thể\" diễn tả sự ưu tiên lựa chọn giữa hai việc."
@@ -4647,12 +4647,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct conditional about career choices.",
     "options": [
-      "If you follow your true interests, you will likely enjoy your career more.",
       "If you followed your true interests, you will likely enjoy your career more.",
       "If you follow your true interests, you would likely enjoy your career more.",
-      "If you will follow your true interests, you will likely enjoy your career more."
+      "If you will follow your true interests, you will likely enjoy your career more.",
+      "If you follow your true interests, you will likely enjoy your career more."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "If you follow your true interests, you will likely enjoy your career more.",
     "hint": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
     "explanation": "Câu điều kiện loại 1 diễn tả một kết quả có khả năng xảy ra trong tương lai nếu điều kiện được đáp ứng."
@@ -4668,12 +4668,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I wish I _____ taller.",
     "options": [
-      "were",
       "am",
-      "will be",
-      "was being"
+      "were",
+      "was being",
+      "will be"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "were",
     "hint": "Wish + quá khứ đơn cho ước muốn ở hiện tại.",
     "explanation": "Cấu trúc \"wish + S + were\" (dùng \"were\" cho mọi ngôi) diễn tả ước muốn trái với thực tế ở hiện tại."
@@ -4689,12 +4689,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "She wishes she _____ speak French fluently.",
     "options": [
-      "could",
-      "can",
+      "would",
       "will",
-      "would"
+      "could",
+      "can"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "could",
     "hint": "Wish + could diễn tả mong muốn có khả năng.",
     "explanation": "Cấu trúc \"wish + S + could + V\" diễn tả mong muốn có khả năng làm gì đó ở hiện tại."
@@ -4710,12 +4710,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I wish I _____ studied harder last year.",
     "options": [
+      "has",
       "had",
       "have",
-      "has",
       "would have"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "had",
     "hint": "Wish + quá khứ hoàn thành cho tiếc nuối quá khứ.",
     "explanation": "Cấu trúc \"wish + S + had + V3\" diễn tả sự tiếc nuối về một việc đã xảy ra (hoặc không xảy ra) trong quá khứ."
@@ -4731,12 +4731,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I would rather _____ at home tonight than go out.",
     "options": [
-      "stay",
-      "stayed",
       "staying",
-      "to stay"
+      "to stay",
+      "stayed",
+      "stay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "stay",
     "hint": "\"Would rather\" + V nguyên thể.",
     "explanation": "\"Would rather\" được theo sau bởi động từ nguyên thể không \"to\": \"would rather stay\"."
@@ -4753,9 +4753,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct sentence expressing a wish about someone else's behaviour.",
     "options": [
       "I wish you would stop making so much noise.",
-      "I wish you stop making so much noise.",
+      "I wish you will stop making so much noise.",
       "I wish you stopped making so much noise.",
-      "I wish you will stop making so much noise."
+      "I wish you stop making so much noise."
     ],
     "correctIndex": 0,
     "correctAnswer": "I wish you would stop making so much noise.",
@@ -4773,12 +4773,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence with \"would rather\" referring to another person's action.",
     "options": [
-      "I would rather you didn't tell anyone about this.",
-      "I would rather you don't tell anyone about this.",
       "I would rather you not tell anyone about this.",
+      "I would rather you don't tell anyone about this.",
+      "I would rather you didn't tell anyone about this.",
       "I would rather you wouldn't tell anyone about this."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "I would rather you didn't tell anyone about this.",
     "hint": "\"Would rather + S + quá khứ đơn\" khi nói về hành động của người khác.",
     "explanation": "Khi \"would rather\" đề cập tới hành động của một người khác, mệnh đề sau dùng động từ ở dạng quá khứ đơn (mang nghĩa hiện tại/tương lai): \"would rather you didn't tell\"."
@@ -4794,12 +4794,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly expresses a wish about the present?",
     "options": [
-      "I wish I knew the answer to this question.",
+      "I wish I will know the answer to this question.",
       "I wish I know the answer to this question.",
       "I wish I have known the answer to this question.",
-      "I wish I will know the answer to this question."
+      "I wish I knew the answer to this question."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "I wish I knew the answer to this question.",
     "hint": "Wish + quá khứ đơn cho hiện tại.",
     "explanation": "Để diễn tả ước muốn về một điều trái với thực tế ở hiện tại, dùng \"wish + S + quá khứ đơn\": \"wish I knew\"."
@@ -4815,12 +4815,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly combines a past regret with \"wish\".",
     "options": [
-      "I wish I hadn't said such unkind words to my friend.",
       "I wish I didn't say such unkind words to my friend.",
-      "I wish I haven't said such unkind words to my friend.",
-      "I wish I wouldn't say such unkind words to my friend."
+      "I wish I hadn't said such unkind words to my friend.",
+      "I wish I wouldn't say such unkind words to my friend.",
+      "I wish I haven't said such unkind words to my friend."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I wish I hadn't said such unkind words to my friend.",
     "hint": "Wish + quá khứ hoàn thành phủ định cho tiếc nuối về việc đã làm.",
     "explanation": "\"Wish + S + hadn't + V3\" diễn tả sự tiếc nuối về một việc đã làm trong quá khứ mà giờ ước không làm."
@@ -4836,12 +4836,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read the sentence: \"I wish it were possible to turn back time.\" What does this sentence express?",
     "options": [
-      "A wish for something impossible, contrary to reality",
+      "A polite request to someone",
       "A realistic plan for the future",
       "A fact that is currently true",
-      "A polite request to someone"
+      "A wish for something impossible, contrary to reality"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "A wish for something impossible, contrary to reality",
     "hint": "\"Were possible\" (giả định) cho thấy điều ước không có thật.",
     "explanation": "Cấu trúc \"wish + were\" diễn tả một điều ước về một việc không thể xảy ra, trái với thực tế (không thể quay ngược thời gian)."
@@ -4857,12 +4857,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"wish\" for a present situation you cannot change.",
     "options": [
-      "I wish I could be in two places at once.",
       "I wish I can be in two places at once.",
-      "I wish I would be in two places at once.",
-      "I wish I am able to be in two places at once."
+      "I wish I am able to be in two places at once.",
+      "I wish I could be in two places at once.",
+      "I wish I would be in two places at once."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "I wish I could be in two places at once.",
     "hint": "\"Wish + could\" diễn tả mong muốn có khả năng ở hiện tại.",
     "explanation": "Cấu trúc \"wish + S + could + V\" diễn tả mong muốn có khả năng làm điều gì đó ở hiện tại mà thực tế không thể."
@@ -4879,9 +4879,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Ha Long Bay is a famous _____ site in Vietnam.",
     "options": [
       "tourist",
-      "industrial",
+      "residential",
       "military",
-      "residential"
+      "industrial"
     ],
     "correctIndex": 0,
     "correctAnswer": "tourist",
@@ -4899,12 +4899,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Many tourists visit Hoi An to see its ancient _____.",
     "options": [
-      "architecture",
-      "factories",
+      "highways",
       "airports",
-      "highways"
+      "architecture",
+      "factories"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "architecture",
     "hint": "Kiến trúc cổ Hội An thu hút du khách.",
     "explanation": "Kiến trúc cổ (ancient architecture) của phố cổ Hội An là điểm thu hút chính đối với du khách."
@@ -4920,12 +4920,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"guidebook\" gives tourists information about _____.",
     "options": [
-      "places to visit",
+      "traffic laws",
       "weather forecasts only",
-      "stock prices",
-      "traffic laws"
+      "places to visit",
+      "stock prices"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "places to visit",
     "hint": "Sách hướng dẫn cung cấp thông tin điểm tham quan.",
     "explanation": "Sách hướng dẫn du lịch (guidebook) cung cấp thông tin về các địa điểm tham quan cho du khách."
@@ -4941,12 +4941,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Tourism can bring economic benefits, but it may also cause _____ to the environment.",
     "options": [
-      "damage",
       "improvement",
-      "profit",
-      "celebration"
+      "damage",
+      "celebration",
+      "profit"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "damage",
     "hint": "Du lịch cũng có thể gây hại môi trường.",
     "explanation": "Bên cạnh lợi ích kinh tế, du lịch phát triển quá mức có thể gây thiệt hại (damage) cho môi trường."
@@ -4962,12 +4962,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about eco-tourism.",
     "options": [
-      "Eco-tourism aims to minimise the negative impact of tourism on the environment.",
       "Eco-tourism aims to minimising the negative impact of tourism on the environment.",
-      "Eco-tourism aims minimise the negative impact of tourism on the environment.",
-      "Eco-tourism aim to minimise the negative impact of tourism on the environment."
+      "Eco-tourism aim to minimise the negative impact of tourism on the environment.",
+      "Eco-tourism aims to minimise the negative impact of tourism on the environment.",
+      "Eco-tourism aims minimise the negative impact of tourism on the environment."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Eco-tourism aims to minimise the negative impact of tourism on the environment.",
     "hint": "\"Aim to + V nguyên thể\" diễn tả mục đích.",
     "explanation": "Cấu trúc \"aim to + động từ nguyên thể\" diễn tả mục đích của một hoạt động hoặc tổ chức."
@@ -4983,12 +4983,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"off the beaten track\" describes a place that is _____.",
     "options": [
+      "located in a city centre",
       "not well known or visited by many tourists",
       "extremely popular and crowded",
-      "located in a city centre",
       "dangerous to visit"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "not well known or visited by many tourists",
     "hint": "Địa điểm ít người biết đến, chưa nổi tiếng.",
     "explanation": "\"Off the beaten track\" là thành ngữ chỉ những nơi ít người biết đến hoặc ít khách du lịch ghé thăm."
@@ -5004,12 +5004,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"provided that\"?",
     "options": [
-      "Tourists can visit the cave, provided that they wear proper safety equipment.",
-      "Tourists can visit the cave, provided they that wear proper safety equipment.",
       "Tourists can visit the cave, provided that wear proper safety equipment.",
-      "Tourists can visit the cave, provide that they wear proper safety equipment."
+      "Tourists can visit the cave, provided that they wear proper safety equipment.",
+      "Tourists can visit the cave, provide that they wear proper safety equipment.",
+      "Tourists can visit the cave, provided they that wear proper safety equipment."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Tourists can visit the cave, provided that they wear proper safety equipment.",
     "hint": "\"Provided that\" + mệnh đề diễn tả điều kiện.",
     "explanation": "\"Provided that\" nghĩa là \"miễn là, với điều kiện là\", theo sau bởi một mệnh đề đầy đủ."
@@ -5025,12 +5025,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"While mass tourism can generate significant revenue for local economies, it often places considerable strain on infrastructure and natural resources.\" What contrast is presented?",
     "options": [
-      "The economic benefits of tourism versus its potential negative impact on infrastructure and resources",
+      "Two types of infrastructure damage caused by tourism",
       "The benefits of tourism for tourists versus local residents",
       "The high cost of tourism versus its low cost",
-      "Two types of infrastructure damage caused by tourism"
+      "The economic benefits of tourism versus its potential negative impact on infrastructure and resources"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The economic benefits of tourism versus its potential negative impact on infrastructure and resources",
     "hint": "\"While... it often...\" báo hiệu hai mặt đối lập của du lịch đại chúng.",
     "explanation": "Đoạn văn đối chiếu giữa lợi ích kinh tế của du lịch đại chúng với những áp lực nó gây ra cho cơ sở hạ tầng và tài nguyên thiên nhiên."
@@ -5047,9 +5047,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the sentence with the correct use of \"no matter how\".",
     "options": [
       "No matter how popular a destination becomes, local culture should be respected and preserved.",
-      "No matter how popular a destination become, local culture should be respected and preserved.",
       "No matter popular a destination becomes, local culture should be respected and preserved.",
-      "No matter how a destination becomes popular, local culture should be respected and preserved."
+      "No matter how a destination becomes popular, local culture should be respected and preserved.",
+      "No matter how popular a destination become, local culture should be respected and preserved."
     ],
     "correctIndex": 0,
     "correctAnswer": "No matter how popular a destination becomes, local culture should be respected and preserved.",
@@ -5067,12 +5067,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"such as\" to give examples of tourist attractions?",
     "options": [
-      "Vietnam has many natural wonders, such as Ha Long Bay and Phong Nha Cave.",
-      "Vietnam has many natural wonders, such as Ha Long Bay and Phong Nha Cave for example.",
+      "Vietnam has many natural wonders, as such Ha Long Bay and Phong Nha Cave.",
       "Vietnam has many natural wonders, such Ha Long Bay and Phong Nha Cave.",
-      "Vietnam has many natural wonders, as such Ha Long Bay and Phong Nha Cave."
+      "Vietnam has many natural wonders, such as Ha Long Bay and Phong Nha Cave.",
+      "Vietnam has many natural wonders, such as Ha Long Bay and Phong Nha Cave for example."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vietnam has many natural wonders, such as Ha Long Bay and Phong Nha Cave.",
     "hint": "\"Such as\" đưa ra ví dụ cụ thể.",
     "explanation": "\"Such as\" được dùng để đưa ra ví dụ cụ thể minh hoạ cho một danh từ hoặc cụm danh từ đứng trước."
@@ -5089,9 +5089,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Recycling helps reduce the amount of _____ sent to landfills.",
     "options": [
       "waste",
-      "electricity",
       "water for drinking",
-      "sunlight"
+      "sunlight",
+      "electricity"
     ],
     "correctIndex": 0,
     "correctAnswer": "waste",
@@ -5109,12 +5109,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Items made of glass, paper, and plastic can often be _____.",
     "options": [
-      "recycled",
-      "burned only",
       "buried forever",
-      "ignored"
+      "recycled",
+      "ignored",
+      "burned only"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "recycled",
     "hint": "Thuỷ tinh, giấy, nhựa có thể tái chế.",
     "explanation": "Các vật liệu như thuỷ tinh, giấy, nhựa thường có thể được tái chế (recycled)."
@@ -5130,12 +5130,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Reducing, reusing, and recycling are known as the three _____.",
     "options": [
+      "W's",
       "R's",
       "C's",
-      "W's",
       "G's"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "R's",
     "hint": "Ba chữ R trong bảo vệ môi trường.",
     "explanation": "\"The three R's\" (Reduce, Reuse, Recycle) là nguyên tắc cơ bản trong bảo vệ môi trường."
@@ -5152,9 +5152,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "A \"landfill\" is a place where _____ is buried underground.",
     "options": [
       "waste",
-      "clean water",
       "fresh food",
-      "electricity"
+      "electricity",
+      "clean water"
     ],
     "correctIndex": 0,
     "correctAnswer": "waste",
@@ -5173,9 +5173,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct sentence about environmental responsibility.",
     "options": [
       "It is our responsibility to reduce waste and protect natural resources.",
-      "It is our responsibility reducing waste and protect natural resources.",
+      "It is our responsibility to reduced waste and protect natural resources.",
       "It is our responsibility to reduce waste and protecting natural resources.",
-      "It is our responsibility to reduced waste and protect natural resources."
+      "It is our responsibility reducing waste and protect natural resources."
     ],
     "correctIndex": 0,
     "correctAnswer": "It is our responsibility to reduce waste and protect natural resources.",
@@ -5193,12 +5193,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The term \"biodegradable\" describes materials that _____.",
     "options": [
-      "can break down naturally over time",
-      "last forever without decomposing",
+      "cannot be recycled",
       "are always made of plastic",
-      "cannot be recycled"
+      "last forever without decomposing",
+      "can break down naturally over time"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "can break down naturally over time",
     "hint": "Vật liệu tự phân huỷ theo thời gian.",
     "explanation": "\"Biodegradable\" mô tả những vật liệu có thể tự phân huỷ một cách tự nhiên theo thời gian, ví dụ lá cây, giấy."
@@ -5214,12 +5214,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"instead of\"?",
     "options": [
+      "Using a reusable bag instead of use a plastic one helps reduce waste.",
       "Using a reusable bag instead of a plastic one helps reduce waste.",
       "Using a reusable bag instead a plastic one helps reduce waste.",
-      "Using a reusable bag instead of use a plastic one helps reduce waste.",
       "Using a reusable bag instead to a plastic one helps reduce waste."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Using a reusable bag instead of a plastic one helps reduce waste.",
     "hint": "\"Instead of\" + V-ing/danh từ.",
     "explanation": "\"Instead of\" được theo sau bởi V-ing hoặc cụm danh từ, nghĩa là \"thay vì\"."
@@ -5235,12 +5235,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although recycling is a valuable practice, experts emphasise that reducing consumption in the first place is even more effective in tackling the waste crisis.\" What is being emphasised?",
     "options": [
+      "Recycling is more effective than reducing consumption",
       "Preventing waste through reduced consumption is more effective than recycling alone",
       "Recycling is not a valuable practice at all",
-      "Consumption should be increased to solve the waste crisis",
-      "Recycling is more effective than reducing consumption"
+      "Consumption should be increased to solve the waste crisis"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Preventing waste through reduced consumption is more effective than recycling alone",
     "hint": "\"Even more effective\" cho thấy thứ tự ưu tiên.",
     "explanation": "Đoạn văn nhấn mạnh rằng giảm tiêu thụ ngay từ đầu (reducing consumption) còn hiệu quả hơn cả việc tái chế trong việc giải quyết khủng hoảng rác thải."
@@ -5256,12 +5256,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct participle clause.",
     "options": [
+      "Made from recycled materials, this bag are both eco-friendly and durable.",
       "Made from recycled materials, this bag is both eco-friendly and durable.",
-      "Making from recycled materials, this bag is both eco-friendly and durable.",
       "Make from recycled materials, this bag is both eco-friendly and durable.",
-      "Made from recycled materials, this bag are both eco-friendly and durable."
+      "Making from recycled materials, this bag is both eco-friendly and durable."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Made from recycled materials, this bag is both eco-friendly and durable.",
     "hint": "Cụm phân từ quá khứ \"Made from...\" diễn tả bị động.",
     "explanation": "Cụm phân từ quá khứ \"Made from recycled materials\" (được làm từ vật liệu tái chế) mang nghĩa bị động, bổ nghĩa cho danh từ chính \"this bag\"."
@@ -5277,12 +5277,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"unless\" about recycling habits.",
     "options": [
-      "Unless we change our habits, plastic waste will keep piling up.",
+      "Unless we changed our habits, plastic waste will keep piling up.",
       "Unless we don't change our habits, plastic waste will keep piling up.",
       "Unless we change our habits, plastic waste won't keep piling up.",
-      "Unless we changed our habits, plastic waste will keep piling up."
+      "Unless we change our habits, plastic waste will keep piling up."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Unless we change our habits, plastic waste will keep piling up.",
     "hint": "\"Unless\" = \"if not\", không dùng phủ định kép.",
     "explanation": "\"Unless\" đã mang nghĩa phủ định nên không cần thêm \"not\" trong mệnh đề theo sau, và mệnh đề chính giữ nguyên nghĩa khẳng định về hậu quả."
@@ -5298,12 +5298,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"volunteer\" is someone who works _____ payment.",
     "options": [
-      "without",
       "only for",
-      "to demand",
-      "against"
+      "against",
+      "without",
+      "to demand"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "without",
     "hint": "Tình nguyện viên làm việc không nhận lương.",
     "explanation": "\"Volunteer\" (tình nguyện viên) là người làm việc mà không nhận tiền lương (without payment)."
@@ -5319,12 +5319,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Many students join community service to help _____ in their local area.",
     "options": [
+      "nobody",
       "those in need",
       "only their friends",
-      "nobody",
       "themselves exclusively"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "those in need",
     "hint": "Giúp đỡ những người cần giúp đỡ trong cộng đồng.",
     "explanation": "Học sinh tham gia phục vụ cộng đồng để giúp đỡ những người cần giúp đỡ (those in need) tại địa phương."
@@ -5340,12 +5340,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Volunteering can help develop skills such as teamwork and _____.",
     "options": [
+      "carelessness",
       "communication",
-      "laziness",
       "selfishness",
-      "carelessness"
+      "laziness"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "communication",
     "hint": "Tình nguyện rèn luyện kĩ năng giao tiếp.",
     "explanation": "Hoạt động tình nguyện giúp phát triển các kĩ năng như làm việc nhóm và giao tiếp (communication)."
@@ -5361,12 +5361,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Donating old clothes and books to charity is a simple way to _____ others.",
     "options": [
-      "help",
-      "harm",
       "ignore",
+      "harm",
+      "help",
       "criticise"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "help",
     "hint": "Quyên góp là cách đơn giản giúp đỡ người khác.",
     "explanation": "Quyên góp quần áo, sách cũ cho từ thiện là một cách đơn giản để giúp đỡ (help) người khác."
@@ -5382,12 +5382,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about the benefits of volunteering.",
     "options": [
-      "Volunteering not only benefits the community but also helps students grow personally.",
       "Volunteering not only benefits the community but also help students grow personally.",
       "Volunteering not only benefit the community but also helps students grow personally.",
-      "Volunteering not only benefits the community but helps also students grow personally."
+      "Volunteering not only benefits the community but helps also students grow personally.",
+      "Volunteering not only benefits the community but also helps students grow personally."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Volunteering not only benefits the community but also helps students grow personally.",
     "hint": "\"Not only... but also...\" nối hai vế song song.",
     "explanation": "Cấu trúc \"not only... but also...\" nối hai thành phần song song về mặt ngữ pháp; động từ chia theo chủ ngữ \"volunteering\" (số ít)."
@@ -5404,9 +5404,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The phrase \"give back to the community\" means _____.",
     "options": [
       "to help and contribute to the people around you",
+      "to criticise local authorities",
       "to return borrowed money",
-      "to move away from your hometown",
-      "to criticise local authorities"
+      "to move away from your hometown"
     ],
     "correctIndex": 0,
     "correctAnswer": "to help and contribute to the people around you",
@@ -5424,12 +5424,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"by + V-ing\" to show method?",
     "options": [
-      "By volunteering regularly, she has made a positive difference in her neighbourhood.",
-      "By volunteer regularly, she has made a positive difference in her neighbourhood.",
       "By to volunteer regularly, she has made a positive difference in her neighbourhood.",
+      "By volunteer regularly, she has made a positive difference in her neighbourhood.",
+      "By volunteering regularly, she has made a positive difference in her neighbourhood.",
       "By volunteered regularly, she has made a positive difference in her neighbourhood."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "By volunteering regularly, she has made a positive difference in her neighbourhood.",
     "hint": "\"By + V-ing\" diễn tả cách thức thực hiện.",
     "explanation": "Cấu trúc \"by + V-ing\" diễn tả phương thức, cách thức để đạt được một kết quả."
@@ -5445,12 +5445,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"While volunteering is often seen as an act of giving, many volunteers report that they gain just as much, if not more, from the experience themselves.\" What does this suggest?",
     "options": [
-      "Volunteering can be mutually beneficial for both the helper and those being helped",
       "Volunteering only benefits the people receiving help",
+      "Volunteering is purely a one-way act of charity",
       "Volunteers never gain anything from their work",
-      "Volunteering is purely a one-way act of charity"
+      "Volunteering can be mutually beneficial for both the helper and those being helped"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Volunteering can be mutually beneficial for both the helper and those being helped",
     "hint": "\"Gain just as much... themselves\" cho thấy lợi ích hai chiều.",
     "explanation": "Đoạn văn cho thấy tình nguyện không chỉ mang lại lợi ích cho người được giúp mà bản thân tình nguyện viên cũng nhận được nhiều giá trị từ trải nghiệm đó."
@@ -5466,12 +5466,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"the fact that\".",
     "options": [
-      "The fact that she volunteers every weekend shows her strong commitment to helping others.",
-      "The fact she volunteers every weekend shows her strong commitment to helping others.",
       "The fact that she volunteer every weekend shows her strong commitment to helping others.",
-      "The fact that volunteers every weekend shows her strong commitment to helping others."
+      "The fact that volunteers every weekend shows her strong commitment to helping others.",
+      "The fact that she volunteers every weekend shows her strong commitment to helping others.",
+      "The fact she volunteers every weekend shows her strong commitment to helping others."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The fact that she volunteers every weekend shows her strong commitment to helping others.",
     "hint": "\"The fact that + mệnh đề đầy đủ\" làm chủ ngữ.",
     "explanation": "Cụm \"the fact that + mệnh đề đầy đủ\" có thể đóng vai trò chủ ngữ của câu, động từ chính chia theo \"the fact\" (số ít)."
@@ -5487,12 +5487,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"in spite of\" about volunteering?",
     "options": [
-      "In spite of her busy schedule, she still finds time to volunteer every week.",
-      "In spite her busy schedule, she still finds time to volunteer every week.",
+      "Despite of her busy schedule, she still finds time to volunteer every week.",
       "In spite of she is busy, she still finds time to volunteer every week.",
-      "Despite of her busy schedule, she still finds time to volunteer every week."
+      "In spite of her busy schedule, she still finds time to volunteer every week.",
+      "In spite her busy schedule, she still finds time to volunteer every week."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "In spite of her busy schedule, she still finds time to volunteer every week.",
     "hint": "\"In spite of\" + danh từ/cụm danh từ.",
     "explanation": "\"In spite of\" được theo sau bởi một cụm danh từ, nghĩa là \"mặc dù\"."
@@ -5508,12 +5508,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "ASEAN stands for the Association of _____ Nations.",
     "options": [
+      "Northern European",
       "Southeast Asian",
       "South American",
-      "Northern European",
       "Central African"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Southeast Asian",
     "hint": "ASEAN là Hiệp hội các quốc gia Đông Nam Á.",
     "explanation": "ASEAN là viết tắt của \"Association of Southeast Asian Nations\" (Hiệp hội các quốc gia Đông Nam Á)."
@@ -5529,12 +5529,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Vietnam became a member of ASEAN in _____.",
     "options": [
-      "1995",
-      "1945",
+      "2020",
       "2000",
-      "2020"
+      "1945",
+      "1995"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "1995",
     "hint": "Việt Nam gia nhập ASEAN năm 1995.",
     "explanation": "Việt Nam chính thức trở thành thành viên của ASEAN vào năm 1995."
@@ -5550,12 +5550,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "International cooperation helps countries work together to solve _____ problems.",
     "options": [
-      "global",
-      "only local",
+      "non-existent",
       "imaginary",
-      "non-existent"
+      "global",
+      "only local"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "global",
     "hint": "Hợp tác quốc tế giải quyết vấn đề toàn cầu.",
     "explanation": "Hợp tác quốc tế giúp các quốc gia cùng nhau giải quyết những vấn đề mang tính toàn cầu (global)."
@@ -5593,9 +5593,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the correct sentence about ASEAN cooperation.",
     "options": [
       "ASEAN countries have agreed to cooperate on issues such as trade, education, and environmental protection.",
-      "ASEAN countries have agree to cooperate on issues such as trade, education, and environmental protection.",
+      "ASEAN countries have agreed cooperating on issues such as trade, education, and environmental protection.",
       "ASEAN countries has agreed to cooperate on issues such as trade, education, and environmental protection.",
-      "ASEAN countries have agreed cooperating on issues such as trade, education, and environmental protection."
+      "ASEAN countries have agree to cooperate on issues such as trade, education, and environmental protection."
     ],
     "correctIndex": 0,
     "correctAnswer": "ASEAN countries have agreed to cooperate on issues such as trade, education, and environmental protection.",
@@ -5613,12 +5613,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The phrase \"mutual benefit\" refers to an outcome that _____.",
     "options": [
-      "is advantageous to all parties involved",
       "only benefits one side",
+      "is advantageous to all parties involved",
       "causes harm to everyone",
       "is purely theoretical"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "is advantageous to all parties involved",
     "hint": "Lợi ích chung có lợi cho tất cả các bên.",
     "explanation": "\"Mutual benefit\" nghĩa là kết quả có lợi cho tất cả các bên tham gia, không chỉ riêng một bên."
@@ -5634,12 +5634,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"in terms of\"?",
     "options": [
-      "ASEAN countries differ greatly in terms of language and culture.",
       "ASEAN countries differ greatly in term of language and culture.",
       "ASEAN countries differ greatly in terms for language and culture.",
+      "ASEAN countries differ greatly in terms of language and culture.",
       "ASEAN countries differ greatly by terms of language and culture."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "ASEAN countries differ greatly in terms of language and culture.",
     "hint": "\"In terms of\" + danh từ diễn tả khía cạnh.",
     "explanation": "\"In terms of\" nghĩa là \"xét về mặt\", được theo sau bởi một cụm danh từ chỉ khía cạnh cụ thể."
@@ -5656,9 +5656,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"Despite differences in language, religion, and political systems, ASEAN member states have found common ground in pursuing regional peace and economic development.\" What does \"common ground\" mean here?",
     "options": [
       "Shared goals or interests despite other differences",
-      "A physical piece of land shared by all countries",
       "A disagreement between countries",
-      "A type of international law"
+      "A type of international law",
+      "A physical piece of land shared by all countries"
     ],
     "correctIndex": 0,
     "correctAnswer": "Shared goals or interests despite other differences",
@@ -5676,12 +5676,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"not only... but also...\" for parallel structure.",
     "options": [
-      "ASEAN promotes not only economic growth but also cultural understanding among its members.",
-      "ASEAN promotes not only economic growth but also cultural understanding among its members' countries too.",
       "ASEAN promotes not only economic growth but also promotes cultural understanding among its members.",
-      "ASEAN not only promotes economic growth but also cultural understanding among its members."
+      "ASEAN promotes not only economic growth but also cultural understanding among its members.",
+      "ASEAN not only promotes economic growth but also cultural understanding among its members.",
+      "ASEAN promotes not only economic growth but also cultural understanding among its members' countries too."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "ASEAN promotes not only economic growth but also cultural understanding among its members.",
     "hint": "Cấu trúc song song giữa hai thành phần sau \"not only\" và \"but also\".",
     "explanation": "Trong cấu trúc \"not only... but also...\", hai thành phần được nối cần song song về mặt ngữ pháp (ở đây đều là cụm danh từ: \"economic growth\" và \"cultural understanding\")."
@@ -5697,12 +5697,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"as long as\" about ASEAN cooperation.",
     "options": [
-      "Cooperation can succeed as long as member countries respect each other's differences.",
       "Cooperation can succeed as long that member countries respect each other's differences.",
-      "Cooperation can succeed so long as member countries respected each other's differences.",
-      "Cooperation can succeed as long as member countries respects each other's differences."
+      "Cooperation can succeed as long as member countries respect each other's differences.",
+      "Cooperation can succeed as long as member countries respects each other's differences.",
+      "Cooperation can succeed so long as member countries respected each other's differences."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Cooperation can succeed as long as member countries respect each other's differences.",
     "hint": "\"As long as\" + mệnh đề diễn tả điều kiện.",
     "explanation": "\"As long as\" nghĩa là \"miễn là\", theo sau bởi một mệnh đề đầy đủ với động từ chia đúng theo chủ ngữ số nhiều \"countries\"."
@@ -5740,8 +5740,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "When choosing a career, it is important to consider your _____ and skills.",
     "options": [
       "interests",
-      "neighbours",
       "weather preferences",
+      "neighbours",
       "shoe size"
     ],
     "correctIndex": 0,
@@ -5760,12 +5760,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I wish I _____ taller.",
     "options": [
-      "were",
       "am",
-      "will be",
-      "was being"
+      "were",
+      "was being",
+      "will be"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "were",
     "hint": "Wish + quá khứ đơn cho hiện tại.",
     "explanation": "Cấu trúc \"wish + were\" diễn tả ước muốn trái thực tế."
@@ -5782,9 +5782,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Recycling helps reduce the amount of _____ sent to landfills.",
     "options": [
       "waste",
-      "electricity",
+      "sunlight",
       "water for drinking",
-      "sunlight"
+      "electricity"
     ],
     "correctIndex": 0,
     "correctAnswer": "waste",
@@ -5802,12 +5802,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about urban problems.",
     "options": [
+      "The faster a city grows, more infrastructure it needs.",
       "The faster a city grows, the more infrastructure it needs.",
       "The faster a city grows, the most infrastructure it needs.",
-      "Faster a city grows, the more infrastructure it needs.",
-      "The faster a city grows, more infrastructure it needs."
+      "Faster a city grows, the more infrastructure it needs."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "The faster a city grows, the more infrastructure it needs.",
     "hint": "Cấu trúc song song \"the...the...\".",
     "explanation": "Cấu trúc song song diễn tả quan hệ tỉ lệ thuận."
@@ -5823,12 +5823,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence about career planning.",
     "options": [
-      "It is advisable to gain work experience before deciding on a long-term career.",
-      "It is advisable gaining work experience before deciding on a long-term career.",
       "It is advisable to gained work experience before deciding on a long-term career.",
-      "It is advisable that gain work experience before deciding on a long-term career."
+      "It is advisable to gain work experience before deciding on a long-term career.",
+      "It is advisable that gain work experience before deciding on a long-term career.",
+      "It is advisable gaining work experience before deciding on a long-term career."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "It is advisable to gain work experience before deciding on a long-term career.",
     "hint": "\"It is advisable to + V nguyên thể\".",
     "explanation": "Cấu trúc \"It is advisable to + V\" diễn tả lời khuyên."
@@ -5844,12 +5844,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence expressing a wish about someone else's behaviour.",
     "options": [
-      "I wish you would stop making so much noise.",
-      "I wish you stop making so much noise.",
       "I wish you stopped making so much noise.",
-      "I wish you will stop making so much noise."
+      "I wish you would stop making so much noise.",
+      "I wish you will stop making so much noise.",
+      "I wish you stop making so much noise."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I wish you would stop making so much noise.",
     "hint": "\"Wish + would\" cho sự bực bội.",
     "explanation": "Cấu trúc \"wish + would\" diễn tả bực bội về hành động người khác."
@@ -5865,12 +5865,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "The term \"biodegradable\" describes materials that _____.",
     "options": [
-      "can break down naturally over time",
       "last forever without decomposing",
+      "cannot be recycled",
       "are always made of plastic",
-      "cannot be recycled"
+      "can break down naturally over time"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "can break down naturally over time",
     "hint": "Vật liệu tự phân huỷ theo thời gian.",
     "explanation": "\"Biodegradable\" mô tả vật liệu tự phân huỷ tự nhiên."
@@ -5887,8 +5887,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"As cities continue to expand, urban planners face the challenge of balancing economic growth with the need for green spaces and affordable housing.\" What challenge is described?",
     "options": [
       "Finding a balance between multiple competing needs in city development",
-      "Only focusing on economic growth in cities",
       "Removing all green spaces to build more housing",
+      "Only focusing on economic growth in cities",
       "Ignoring the need for affordable housing"
     ],
     "correctIndex": 0,
@@ -5908,9 +5908,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"Although recycling is a valuable practice, experts emphasise that reducing consumption in the first place is even more effective in tackling the waste crisis.\" What is being emphasised?",
     "options": [
       "Preventing waste through reduced consumption is more effective than recycling alone",
-      "Recycling is not a valuable practice at all",
+      "Recycling is more effective than reducing consumption",
       "Consumption should be increased to solve the waste crisis",
-      "Recycling is more effective than reducing consumption"
+      "Recycling is not a valuable practice at all"
     ],
     "correctIndex": 0,
     "correctAnswer": "Preventing waste through reduced consumption is more effective than recycling alone",
@@ -5928,12 +5928,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"Please help me,\" she said. Reported: She asked me _____ her.",
     "options": [
-      "to help",
-      "help",
       "helping",
-      "helped"
+      "helped",
+      "to help",
+      "help"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "to help",
     "hint": "Lời yêu cầu tường thuật bằng \"to + V nguyên thể\".",
     "explanation": "Lời yêu cầu lịch sự khi tường thuật dùng cấu trúc \"asked + tân ngữ + to + V nguyên thể\"."
@@ -5949,12 +5949,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"Sit down!\" the teacher said. Reported: The teacher told us _____ down.",
     "options": [
+      "sitting",
       "to sit",
       "sit",
-      "sitting",
       "sat"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "to sit",
     "hint": "Mệnh lệnh khẳng định tường thuật bằng \"to + V\".",
     "explanation": "Câu mệnh lệnh khẳng định khi tường thuật dùng \"told + tân ngữ + to + V nguyên thể\"."
@@ -5991,12 +5991,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"What time is it?\" she asked. Reported: She asked what time it _____.",
     "options": [
-      "was",
-      "is",
+      "would be",
       "has been",
-      "would be"
+      "is",
+      "was"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "was",
     "hint": "Hiện tại đơn lùi thành quá khứ đơn.",
     "explanation": "Thì hiện tại đơn (\"is\") lùi thành quá khứ đơn (\"was\") trong câu tường thuật."
@@ -6012,12 +6012,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly reports: \"Congratulations on your success!\" he said to her.",
     "options": [
-      "He congratulated her on her success.",
-      "He congratulated her for her success.",
       "He said congratulations on her success.",
-      "He congratulated to her on her success."
+      "He congratulated to her on her success.",
+      "He congratulated her on her success.",
+      "He congratulated her for her success."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "He congratulated her on her success.",
     "hint": "\"Congratulate someone on something\" là cấu trúc chuẩn.",
     "explanation": "Động từ tường thuật \"congratulate\" đi với giới từ \"on\": \"congratulated her on her success\"."
@@ -6033,12 +6033,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I'm sorry I broke your phone,\" he said. Reported: He apologised _____ my phone.",
     "options": [
-      "for breaking",
       "to break",
+      "for breaking",
       "for break",
       "breaking"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "for breaking",
     "hint": "\"Apologise for + V-ing\" là cấu trúc chuẩn.",
     "explanation": "Động từ tường thuật \"apologise\" đi với giới từ \"for\" và V-ing: \"apologised for breaking\"."
@@ -6054,12 +6054,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly reports a suggestion using \"recommend\"?",
     "options": [
-      "The doctor recommended that I get more rest.",
       "The doctor recommended that I to get more rest.",
       "The doctor recommended me getting more rest.",
+      "The doctor recommended that I get more rest.",
       "The doctor recommended I got more rest."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "The doctor recommended that I get more rest.",
     "hint": "\"Recommend that + S + V nguyên thể\" (subjunctive).",
     "explanation": "Động từ \"recommend\" trong câu tường thuật thường theo sau bởi \"that + S + V nguyên thể\" (dạng giả định, không chia theo ngôi)."
@@ -6075,12 +6075,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"You should have told me earlier,\" she said to him. Reported: She told him that _____ told her earlier.",
     "options": [
-      "he should have",
       "he should",
+      "he should have",
       "he had",
       "he would have"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "he should have",
     "hint": "\"Should have + V3\" giữ nguyên khi tường thuật.",
     "explanation": "Động từ khuyết thiếu hoàn thành \"should have + V3\" thường giữ nguyên không lùi thì khi chuyển sang câu tường thuật."
@@ -6096,12 +6096,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly reports: \"Why don't we go to the cinema?\" suggested Mai.",
     "options": [
-      "Mai suggested going to the cinema.",
-      "Mai suggested that we going to the cinema.",
       "Mai suggested us to go to the cinema.",
-      "Mai suggested why we go to the cinema."
+      "Mai suggested why we go to the cinema.",
+      "Mai suggested going to the cinema.",
+      "Mai suggested that we going to the cinema."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Mai suggested going to the cinema.",
     "hint": "\"Suggest\" tường thuật với V-ing.",
     "explanation": "Câu gợi ý \"Why don't we...?\" khi tường thuật với \"suggest\" thường chuyển thành \"suggested + V-ing\"."
@@ -6117,12 +6117,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence that correctly reports an offer: \"Shall I carry your bag?\" he asked.",
     "options": [
-      "He offered to carry my bag.",
-      "He offered carry my bag.",
       "He offered carrying my bag.",
-      "He asked shall carry my bag."
+      "He asked shall carry my bag.",
+      "He offered to carry my bag.",
+      "He offered carry my bag."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "He offered to carry my bag.",
     "hint": "\"Offer to + V\" tường thuật một lời đề nghị.",
     "explanation": "Câu đề nghị \"Shall I...?\" khi tường thuật thường dùng động từ \"offer to + V nguyên thể\"."
@@ -6138,12 +6138,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "_____ had I arrived home when the phone rang.",
     "options": [
-      "No sooner",
-      "As soon as",
       "Hardly then",
-      "Not until"
+      "Not until",
+      "No sooner",
+      "As soon as"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "No sooner",
     "hint": "\"No sooner... than...\" là cấu trúc đảo ngữ cố định.",
     "explanation": "\"No sooner had + S + V3... than + S + V (quá khứ)\" là cấu trúc đảo ngữ diễn tả hai hành động xảy ra liên tiếp."
@@ -6159,12 +6159,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Never _____ seen such a beautiful sunset.",
     "options": [
-      "have I",
-      "I have",
+      "I had",
       "had I",
-      "I had"
+      "I have",
+      "have I"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "have I",
     "hint": "Đảo ngữ với trạng từ phủ định \"never\".",
     "explanation": "Khi câu bắt đầu bằng trạng từ phủ định \"Never\", cần đảo ngữ: trợ động từ + chủ ngữ + động từ chính."
@@ -6180,12 +6180,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Not only _____ late, but she also forgot her homework.",
     "options": [
+      "is she",
       "was she",
       "she was",
-      "is she",
       "she is"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "was she",
     "hint": "Đảo ngữ với \"Not only\" ở đầu câu.",
     "explanation": "Khi \"Not only\" đứng đầu câu, cần đảo ngữ: trợ động từ (was) + chủ ngữ (she) + tính từ (late)."
@@ -6201,12 +6201,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "It was _____ who first told me about the news.",
     "options": [
-      "Nam",
-      "Nam that told",
       "that Nam told me",
-      "told Nam"
+      "told Nam",
+      "Nam",
+      "Nam that told"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Nam",
     "hint": "Cấu trúc nhấn mạnh \"It was...who...\".",
     "explanation": "Cấu trúc chẻ câu để nhấn mạnh chủ ngữ: \"It was + [đối tượng nhấn mạnh] + who/that + mệnh đề\"."
@@ -6222,12 +6222,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct inversion after \"Only after\".",
     "options": [
-      "Only after the exam did she feel relaxed.",
-      "Only after the exam she did feel relaxed.",
+      "Only after the exam did she felt relaxed.",
       "Only after the exam she felt relaxed.",
-      "Only after the exam did she felt relaxed."
+      "Only after the exam she did feel relaxed.",
+      "Only after the exam did she feel relaxed."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Only after the exam did she feel relaxed.",
     "hint": "Đảo ngữ sau \"Only after\" ở đầu câu.",
     "explanation": "Khi \"Only after + cụm từ\" đứng đầu câu, mệnh đề chính cần đảo ngữ: trợ động từ + chủ ngữ + động từ nguyên thể."
@@ -6243,12 +6243,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"So + adjective + that\"?",
     "options": [
+      "So difficult was the exam so that many students failed.",
       "So difficult was the exam that many students failed.",
-      "So difficult the exam was that many students failed.",
       "So the exam was difficult that many students failed.",
-      "So difficult was the exam so that many students failed."
+      "So difficult the exam was that many students failed."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "So difficult was the exam that many students failed.",
     "hint": "Đảo ngữ với \"So + adj + be + S + that\".",
     "explanation": "Cấu trúc nhấn mạnh \"So + tính từ + trợ động từ (was) + chủ ngữ + that + mệnh đề\" đảo ngữ để nhấn mạnh mức độ."
@@ -6266,8 +6266,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "It was this letter that she wrote.",
       "It was this letter what she wrote.",
-      "This was the letter that she wrote it.",
-      "It was this letter she wrote that."
+      "It was this letter she wrote that.",
+      "This was the letter that she wrote it."
     ],
     "correctIndex": 0,
     "correctAnswer": "It was this letter that she wrote.",
@@ -6285,12 +6285,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct inversion for a conditional: \"If you should need any help, call me.\"",
     "options": [
-      "Should you need any help, call me.",
-      "Should you needed any help, call me.",
+      "Should need you any help, call me.",
       "You should need any help, call me.",
-      "Should need you any help, call me."
+      "Should you needed any help, call me.",
+      "Should you need any help, call me."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Should you need any help, call me.",
     "hint": "Đảo ngữ câu điều kiện với \"should\": Should + S + V.",
     "explanation": "Trong văn phong trang trọng, câu điều kiện có \"should\" có thể đảo ngữ bằng cách bỏ \"if\" và đưa \"should\" lên trước chủ ngữ: \"Should you need...\"."
@@ -6308,8 +6308,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "Little did he realise that his decision would change his life forever.",
       "Little he did realise that his decision would change his life forever.",
-      "Little he realised that his decision would change his life forever.",
-      "Little did he realised that his decision would change his life forever."
+      "Little did he realised that his decision would change his life forever.",
+      "Little he realised that his decision would change his life forever."
     ],
     "correctIndex": 0,
     "correctAnswer": "Little did he realise that his decision would change his life forever.",
@@ -6327,12 +6327,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct inversion after \"Not until\".",
     "options": [
+      "Not until did she apologise he forgive her.",
       "Not until she apologised did he forgive her.",
-      "Not until she apologised he did forgive her.",
       "Not until she apologised he forgave her.",
-      "Not until did she apologise he forgive her."
+      "Not until she apologised he did forgive her."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Not until she apologised did he forgive her.",
     "hint": "Đảo ngữ sau \"Not until\" ở đầu câu.",
     "explanation": "Khi \"Not until\" đứng đầu câu, mệnh đề chính cần đảo ngữ: trợ động từ + chủ ngữ + động từ nguyên thể."
@@ -6348,12 +6348,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "She enjoys _____ novels in her free time.",
     "options": [
-      "reading",
-      "to read",
       "read",
-      "reads"
+      "reads",
+      "to read",
+      "reading"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "reading",
     "hint": "\"Enjoy\" luôn theo sau bởi V-ing.",
     "explanation": "Động từ \"enjoy\" luôn được theo sau bởi danh động từ (V-ing): \"enjoys reading\"."
@@ -6369,12 +6369,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "He decided _____ his own business.",
     "options": [
-      "to start",
-      "starting",
       "start",
-      "started"
+      "to start",
+      "started",
+      "starting"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "to start",
     "hint": "\"Decide\" luôn theo sau bởi to + V.",
     "explanation": "Động từ \"decide\" luôn được theo sau bởi động từ nguyên mẫu có \"to\": \"decided to start\"."
@@ -6390,12 +6390,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "I look forward to _____ from you soon.",
     "options": [
-      "hearing",
       "hear",
-      "heard",
-      "to hear"
+      "to hear",
+      "hearing",
+      "heard"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "hearing",
     "hint": "\"Look forward to\" theo sau bởi V-ing (to là giới từ).",
     "explanation": "Trong \"look forward to\", \"to\" là giới từ nên theo sau bởi danh động từ (V-ing): \"to hearing\"."
@@ -6411,12 +6411,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "They avoid _____ junk food.",
     "options": [
-      "eating",
       "to eat",
-      "eat",
-      "ate"
+      "eating",
+      "ate",
+      "eat"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "eating",
     "hint": "\"Avoid\" luôn theo sau bởi V-ing.",
     "explanation": "Động từ \"avoid\" luôn được theo sau bởi danh động từ (V-ing): \"avoid eating\"."
@@ -6434,8 +6434,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "I remember locking the door before leaving.",
       "I remember to lock the door before leaving, but I did it.",
-      "I remember lock the door before leaving.",
-      "I remembered locking the door means I will lock it later."
+      "I remembered locking the door means I will lock it later.",
+      "I remember lock the door before leaving."
     ],
     "correctIndex": 0,
     "correctAnswer": "I remember locking the door before leaving.",
@@ -6453,12 +6453,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"stop\" with a change in meaning?",
     "options": [
+      "He stopped to smoke means he paused another activity in order to smoke.",
       "He stopped smoking last year.",
       "He stopped to smoking last year.",
-      "He stopped to smoke means he paused another activity in order to smoke.",
       "Both options describe the exact same meaning."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "He stopped smoking last year.",
     "hint": "\"Stop + V-ing\" nghĩa là ngừng hẳn thói quen; \"stop to V\" nghĩa là dừng lại để làm việc khác.",
     "explanation": "\"Stop smoking\" nghĩa là ngừng hẳn việc hút thuốc (bỏ thuốc); \"stop to smoke\" nghĩa là dừng một việc khác lại để hút thuốc - hai nghĩa khác nhau."
@@ -6474,12 +6474,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct gerund after a preposition.",
     "options": [
-      "She is interested in learning new languages.",
       "She is interested to learn new languages.",
-      "She is interested learning new languages.",
-      "She is interested for learning new languages."
+      "She is interested for learning new languages.",
+      "She is interested in learning new languages.",
+      "She is interested learning new languages."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She is interested in learning new languages.",
     "hint": "Sau giới từ \"in\" dùng V-ing.",
     "explanation": "Sau giới từ (ở đây là \"in\"), động từ theo sau luôn ở dạng danh động từ (V-ing): \"interested in learning\"."
@@ -6496,9 +6496,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the sentence that correctly distinguishes \"try to do\" from \"try doing\".",
     "options": [
       "Try turning off the router; it might fix the connection issue.",
+      "Tried turn off the router might fix the connection issue.",
       "Try to turn off the router means the same as try turning off the router in all contexts.",
-      "Try to turning off the router might fix the connection issue.",
-      "Tried turn off the router might fix the connection issue."
+      "Try to turning off the router might fix the connection issue."
     ],
     "correctIndex": 0,
     "correctAnswer": "Try turning off the router; it might fix the connection issue.",
@@ -6516,12 +6516,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with a correct perfect gerund.",
     "options": [
-      "She admitted having made a mistake in the report.",
+      "She admitted having make a mistake in the report.",
       "She admitted to have made a mistake in the report.",
       "She admitted make a mistake in the report.",
-      "She admitted having make a mistake in the report."
+      "She admitted having made a mistake in the report."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "She admitted having made a mistake in the report.",
     "hint": "Danh động từ hoàn thành \"having + V3\" diễn tả hành động xảy ra trước.",
     "explanation": "Danh động từ hoàn thành \"having + V3/ed\" diễn tả một hành động đã xảy ra trước hành động chính trong câu: \"admitted having made\"."
@@ -6537,12 +6537,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct gerund after \"spend time\".",
     "options": [
-      "She spends a lot of time reading books about science.",
-      "She spends a lot of time to read books about science.",
       "She spends a lot of time read books about science.",
+      "She spends a lot of time to read books about science.",
+      "She spends a lot of time reading books about science.",
       "She spent a lot of time to reading books about science."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She spends a lot of time reading books about science.",
     "hint": "\"Spend time + V-ing\" là cấu trúc chuẩn.",
     "explanation": "Cấu trúc \"spend + time + V-ing\" diễn tả việc dành thời gian làm gì đó."
@@ -6558,12 +6558,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I _____ you, I wouldn't worry so much.",
     "options": [
-      "were",
-      "am",
+      "was being",
       "will be",
-      "was being"
+      "were",
+      "am"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "were",
     "hint": "Câu điều kiện loại 2 dùng \"were\" cho mọi ngôi.",
     "explanation": "Trong câu điều kiện loại 2 với động từ to be, ta thường dùng \"were\" cho mọi ngôi, kể cả \"I\"."
@@ -6579,12 +6579,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "By the time she arrived, the meeting _____ already started.",
     "options": [
-      "had",
-      "has",
       "have",
-      "was"
+      "has",
+      "was",
+      "had"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "had",
     "hint": "\"By the time\" + quá khứ đơn dùng quá khứ hoàn thành ở vế kia.",
     "explanation": "Với \"by the time\" ở thì quá khứ, mệnh đề kia dùng quá khứ hoàn thành: \"had already started\"."
@@ -6600,12 +6600,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "While I _____ dinner, the phone rang.",
     "options": [
-      "was cooking",
-      "cook",
       "cooked",
-      "have cooked"
+      "have cooked",
+      "was cooking",
+      "cook"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "was cooking",
     "hint": "Hành động đang diễn ra dùng quá khứ tiếp diễn.",
     "explanation": "Hành động đang diễn ra thì bị gián đoạn dùng thì quá khứ tiếp diễn: \"was cooking\"."
@@ -6621,12 +6621,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If she had taken the earlier train, she _____ late for the meeting now.",
     "options": [
-      "wouldn't be",
       "wouldn't have been",
       "isn't",
-      "won't be"
+      "won't be",
+      "wouldn't be"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "wouldn't be",
     "hint": "Câu điều kiện hỗn hợp: quá khứ - hiện tại.",
     "explanation": "Câu điều kiện hỗn hợp: điều kiện quá khứ (\"had taken\"), kết quả hiện tại dùng \"wouldn't be\"."
@@ -6642,12 +6642,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct tense for an action still ongoing.",
     "options": [
-      "She has been studying English for five years.",
+      "She studies English since five years.",
       "She has studying English for five years.",
-      "She had been studying English for five years now.",
-      "She studies English since five years."
+      "She has been studying English for five years.",
+      "She had been studying English for five years now."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "She has been studying English for five years.",
     "hint": "Thì hiện tại hoàn thành tiếp diễn cho hành động kéo dài tới hiện tại.",
     "explanation": "Hành động bắt đầu trong quá khứ và vẫn tiếp diễn tới hiện tại dùng thì hiện tại hoàn thành tiếp diễn: \"has been studying\"."
@@ -6664,8 +6664,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Which sentence correctly combines a past habit with \"would\"?",
     "options": [
       "When I was a child, I would spend hours playing in the garden.",
-      "When I was a child, I would spent hours playing in the garden.",
       "When I am a child, I would spend hours playing in the garden.",
+      "When I was a child, I would spent hours playing in the garden.",
       "When I was a child, I will spend hours playing in the garden."
     ],
     "correctIndex": 0,
@@ -6684,12 +6684,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct mixed conditional (past condition, present result).",
     "options": [
-      "If I hadn't missed the flight, I would be at home now.",
       "If I didn't miss the flight, I would be at home now.",
+      "If I haven't missed the flight, I would be at home now.",
       "If I hadn't missed the flight, I would have been at home now.",
-      "If I haven't missed the flight, I would be at home now."
+      "If I hadn't missed the flight, I would be at home now."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "If I hadn't missed the flight, I would be at home now.",
     "hint": "Điều kiện quá khứ hoàn thành, kết quả hiện tại đơn giản.",
     "explanation": "Câu điều kiện hỗn hợp: \"If + had + V3 (điều kiện quá khứ), S + would + V nguyên thể (kết quả hiện tại)\"."
@@ -6705,12 +6705,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct combination of tenses in a complex narrative.",
     "options": [
-      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
+      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by.",
       "By the time the ambulance arrives, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by."
+      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
+      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
     "hint": "Kết hợp quá khứ hoàn thành bị động cho hành động xảy ra trước.",
     "explanation": "Câu cần quá khứ hoàn thành bị động (\"had already been taken\") vì hành động này xảy ra trước một mốc khác trong quá khứ (\"by the time the ambulance arrived\")."
@@ -6727,9 +6727,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Choose the sentence that correctly expresses a present unreal situation resulting from a past unreal condition.",
     "options": [
       "If people hadn't discovered penicillin, many more people would be dying from infections today.",
-      "If people didn't discover penicillin, many more people would be dying from infections today.",
       "If people hadn't discovered penicillin, many more people would have died from infections today.",
-      "If people haven't discovered penicillin, many more people would be dying from infections today."
+      "If people haven't discovered penicillin, many more people would be dying from infections today.",
+      "If people didn't discover penicillin, many more people would be dying from infections today."
     ],
     "correctIndex": 0,
     "correctAnswer": "If people hadn't discovered penicillin, many more people would be dying from infections today.",
@@ -6747,12 +6747,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct tense for a habitual past action contrasted with the present.",
     "options": [
-      "People used to travel by boat, but now they travel by plane.",
-      "People use to travel by boat, but now they travel by plane.",
+      "People were used to travel by boat, but now they travel by plane.",
       "People used to travel by boat, but now they traveled by plane.",
-      "People were used to travel by boat, but now they travel by plane."
+      "People use to travel by boat, but now they travel by plane.",
+      "People used to travel by boat, but now they travel by plane."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "People used to travel by boat, but now they travel by plane.",
     "hint": "\"Used to + V\" cho thói quen quá khứ, tương phản với hiện tại đơn.",
     "explanation": "\"Used to + V nguyên thể\" diễn tả thói quen trong quá khứ, tương phản với thì hiện tại đơn ở mệnh đề sau."
@@ -6770,8 +6770,8 @@ export const QUESTION_BANK_ENG9 = [
     "options": [
       "to help",
       "help",
-      "helping",
-      "helped"
+      "helped",
+      "helping"
     ],
     "correctIndex": 0,
     "correctAnswer": "to help",
@@ -6789,12 +6789,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Never _____ seen such a beautiful sunset.",
     "options": [
-      "have I",
-      "I have",
+      "I had",
       "had I",
-      "I had"
+      "have I",
+      "I have"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "have I",
     "hint": "Đảo ngữ với \"Never\".",
     "explanation": "Khi câu bắt đầu bằng \"Never\" cần đảo ngữ."
@@ -6810,12 +6810,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "She enjoys _____ novels in her free time.",
     "options": [
-      "reading",
-      "to read",
       "read",
-      "reads"
+      "to read",
+      "reads",
+      "reading"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "reading",
     "hint": "\"Enjoy\" theo sau bởi V-ing.",
     "explanation": "Động từ \"enjoy\" luôn theo sau bởi V-ing."
@@ -6831,12 +6831,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I _____ you, I wouldn't worry so much.",
     "options": [
-      "were",
-      "am",
       "will be",
-      "was being"
+      "were",
+      "was being",
+      "am"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "were",
     "hint": "Câu điều kiện loại 2 dùng \"were\".",
     "explanation": "Trong điều kiện loại 2, dùng \"were\" cho mọi ngôi."
@@ -6852,12 +6852,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"Did you see the movie?\" he asked me. Reported: He asked me if I _____ the movie.",
     "options": [
+      "have seen",
       "had seen",
       "saw",
-      "have seen",
       "see"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "had seen",
     "hint": "Quá khứ đơn lùi thành quá khứ hoàn thành.",
     "explanation": "Quá khứ đơn lùi thành quá khứ hoàn thành trong câu tường thuật."
@@ -6873,12 +6873,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct inversion after \"Only after\".",
     "options": [
-      "Only after the exam did she feel relaxed.",
       "Only after the exam she did feel relaxed.",
+      "Only after the exam did she feel relaxed.",
       "Only after the exam she felt relaxed.",
       "Only after the exam did she felt relaxed."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Only after the exam did she feel relaxed.",
     "hint": "Đảo ngữ sau \"Only after\".",
     "explanation": "Khi \"Only after\" đứng đầu câu, mệnh đề chính đảo ngữ."
@@ -6894,12 +6894,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence with a verb that can take both gerund and infinitive with different meanings.",
     "options": [
-      "I remember locking the door before leaving.",
       "I remember to lock the door before leaving, but I did it.",
       "I remember lock the door before leaving.",
+      "I remember locking the door before leaving.",
       "I remembered locking the door means I will lock it later."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "I remember locking the door before leaving.",
     "hint": "\"Remember + V-ing\" khác \"remember + to V\".",
     "explanation": "\"Remember + V-ing\" nghĩa là nhớ lại việc đã làm."
@@ -6936,12 +6936,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"You should have told me earlier,\" she said to him. Reported: She told him that _____ told her earlier.",
     "options": [
-      "he should have",
-      "he should",
       "he had",
-      "he would have"
+      "he should",
+      "he would have",
+      "he should have"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "he should have",
     "hint": "\"Should have + V3\" giữ nguyên khi tường thuật.",
     "explanation": "Động từ khuyết thiếu hoàn thành thường giữ nguyên khi tường thuật."
@@ -6957,12 +6957,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct combination of tenses in a complex narrative.",
     "options": [
-      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
       "By the time the ambulance arrives, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by."
+      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
+      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by.",
+      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
     "hint": "Quá khứ hoàn thành bị động cho hành động trước đó.",
     "explanation": "Câu cần quá khứ hoàn thành bị động vì hành động xảy ra trước mốc quá khứ khác."
@@ -6978,12 +6978,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"hamlet\" is a very small _____.",
     "options": [
-      "village",
-      "city",
       "country",
-      "continent"
+      "continent",
+      "city",
+      "village"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "village",
     "hint": "\"Hamlet\" nghĩa là xóm/ấp nhỏ.",
     "explanation": "\"Hamlet\" là một làng, xóm rất nhỏ."
@@ -6999,12 +6999,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Urbanization refers to the process of _____.",
     "options": [
-      "more people moving to live in cities",
-      "people moving away from cities",
       "building more farms",
-      "reducing city populations"
+      "people moving away from cities",
+      "reducing city populations",
+      "more people moving to live in cities"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "more people moving to live in cities",
     "hint": "Đô thị hoá là quá trình dân số thành phố tăng.",
     "explanation": "\"Urbanization\" là quá trình dân số thành phố tăng."
@@ -7021,9 +7021,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "ASEAN stands for the Association of _____ Nations.",
     "options": [
       "Southeast Asian",
+      "Central African",
       "South American",
-      "Northern European",
-      "Central African"
+      "Northern European"
     ],
     "correctIndex": 0,
     "correctAnswer": "Southeast Asian",
@@ -7062,12 +7062,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"I will help you,\" he said. Reported: He said (that) he _____ help me.",
     "options": [
-      "would",
-      "will",
       "can",
-      "shall"
+      "will",
+      "shall",
+      "would"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "would",
     "hint": "\"Will\" lùi thành \"would\".",
     "explanation": "Trong câu tường thuật, \"will\" lùi thành \"would\"."
@@ -7104,12 +7104,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the correct sentence expressing a wish about someone else's behaviour.",
     "options": [
+      "I wish you will stop making so much noise.",
       "I wish you would stop making so much noise.",
       "I wish you stop making so much noise.",
-      "I wish you stopped making so much noise.",
-      "I wish you will stop making so much noise."
+      "I wish you stopped making so much noise."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "I wish you would stop making so much noise.",
     "hint": "\"Wish + would\" cho sự bực bội.",
     "explanation": "Cấu trúc \"wish + would\" diễn tả bực bội về hành động người khác."
@@ -7126,8 +7126,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The woman _____ lives next door is a doctor.",
     "options": [
       "who",
-      "which",
       "whose",
+      "which",
       "whom"
     ],
     "correctIndex": 0,
@@ -7146,12 +7146,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Read: \"Although recycling is a valuable practice, experts emphasise that reducing consumption in the first place is even more effective in tackling the waste crisis.\" What is being emphasised?",
     "options": [
-      "Preventing waste through reduced consumption is more effective than recycling alone",
+      "Recycling is more effective than reducing consumption",
       "Recycling is not a valuable practice at all",
       "Consumption should be increased to solve the waste crisis",
-      "Recycling is more effective than reducing consumption"
+      "Preventing waste through reduced consumption is more effective than recycling alone"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Preventing waste through reduced consumption is more effective than recycling alone",
     "hint": "\"Even more effective\" cho thấy thứ tự ưu tiên.",
     "explanation": "Giảm tiêu thụ ngay từ đầu hiệu quả hơn cả tái chế."
@@ -7167,12 +7167,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of the future perfect.",
     "options": [
-      "By 2030, scientists will have sent several more missions to Mars.",
+      "By 2030, scientists will have send several more missions to Mars.",
       "By 2030, scientists will send several more missions to Mars.",
       "By 2030, scientists have sent several more missions to Mars.",
-      "By 2030, scientists will have send several more missions to Mars."
+      "By 2030, scientists will have sent several more missions to Mars."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "By 2030, scientists will have sent several more missions to Mars.",
     "hint": "Thì tương lai hoàn thành: will have + V3.",
     "explanation": "Thì tương lai hoàn thành diễn tả hành động hoàn thành trước một mốc tương lai."
@@ -7189,9 +7189,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Life in the countryside is often _____ than in the city.",
     "options": [
       "more peaceful",
-      "peacefuler",
+      "peaceful than",
       "most peaceful",
-      "peaceful than"
+      "peacefuler"
     ],
     "correctIndex": 0,
     "correctAnswer": "more peaceful",
@@ -7209,12 +7209,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"career counsellor\" helps students _____.",
     "options": [
-      "choose a suitable career path",
-      "repair computers",
       "cook meals",
-      "drive vehicles"
+      "repair computers",
+      "drive vehicles",
+      "choose a suitable career path"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "choose a suitable career path",
     "hint": "Tư vấn hướng nghiệp.",
     "explanation": "Người tư vấn hướng nghiệp giúp học sinh chọn con đường nghề nghiệp."
@@ -7230,12 +7230,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "A \"volunteer\" is someone who works _____ payment.",
     "options": [
-      "without",
       "only for",
-      "to demand",
-      "against"
+      "against",
+      "without",
+      "to demand"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "without",
     "hint": "Tình nguyện viên làm việc không lương.",
     "explanation": "Tình nguyện viên làm việc không nhận tiền lương."
@@ -7251,12 +7251,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "If I _____ you, I wouldn't worry so much.",
     "options": [
-      "were",
       "am",
       "will be",
+      "were",
       "was being"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "were",
     "hint": "Câu điều kiện loại 2 dùng \"were\".",
     "explanation": "Trong điều kiện loại 2, dùng \"were\" cho mọi ngôi."
@@ -7293,12 +7293,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"provided that\"?",
     "options": [
-      "Tourists can visit the cave, provided that they wear proper safety equipment.",
       "Tourists can visit the cave, provided they that wear proper safety equipment.",
-      "Tourists can visit the cave, provided that wear proper safety equipment.",
-      "Tourists can visit the cave, provide that they wear proper safety equipment."
+      "Tourists can visit the cave, provide that they wear proper safety equipment.",
+      "Tourists can visit the cave, provided that they wear proper safety equipment.",
+      "Tourists can visit the cave, provided that wear proper safety equipment."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tourists can visit the cave, provided that they wear proper safety equipment.",
     "hint": "\"Provided that\" + mệnh đề.",
     "explanation": "\"Provided that\" nghĩa là \"miễn là\"."
@@ -7314,12 +7314,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct inversion after \"Only after\".",
     "options": [
-      "Only after the exam did she feel relaxed.",
       "Only after the exam she did feel relaxed.",
-      "Only after the exam she felt relaxed.",
-      "Only after the exam did she felt relaxed."
+      "Only after the exam did she felt relaxed.",
+      "Only after the exam did she feel relaxed.",
+      "Only after the exam she felt relaxed."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Only after the exam did she feel relaxed.",
     "hint": "Đảo ngữ sau \"Only after\".",
     "explanation": "Khi \"Only after\" đứng đầu câu, mệnh đề chính đảo ngữ."
@@ -7335,12 +7335,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct mixed conditional (past condition, present result).",
     "options": [
-      "If I hadn't missed the flight, I would be at home now.",
-      "If I didn't miss the flight, I would be at home now.",
+      "If I haven't missed the flight, I would be at home now.",
       "If I hadn't missed the flight, I would have been at home now.",
-      "If I haven't missed the flight, I would be at home now."
+      "If I didn't miss the flight, I would be at home now.",
+      "If I hadn't missed the flight, I would be at home now."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "If I hadn't missed the flight, I would be at home now.",
     "hint": "Điều kiện quá khứ, kết quả hiện tại.",
     "explanation": "Câu điều kiện hỗn hợp: quá khứ hoàn thành - kết quả hiện tại."
@@ -7377,12 +7377,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"no matter how\".",
     "options": [
-      "No matter how popular a destination becomes, local culture should be respected and preserved.",
-      "No matter how popular a destination become, local culture should be respected and preserved.",
       "No matter popular a destination becomes, local culture should be respected and preserved.",
-      "No matter how a destination becomes popular, local culture should be respected and preserved."
+      "No matter how popular a destination becomes, local culture should be respected and preserved.",
+      "No matter how a destination becomes popular, local culture should be respected and preserved.",
+      "No matter how popular a destination become, local culture should be respected and preserved."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "No matter how popular a destination becomes, local culture should be respected and preserved.",
     "hint": "\"No matter how\" + tính từ + mệnh đề.",
     "explanation": "\"No matter how\" theo sau bởi tính từ rồi tới mệnh đề."
@@ -7399,9 +7399,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "The air in the countryside is usually _____ than in big cities.",
     "options": [
       "fresher",
+      "fresh than",
       "freshest",
-      "more fresh",
-      "fresh than"
+      "more fresh"
     ],
     "correctIndex": 0,
     "correctAnswer": "fresher",
@@ -7420,9 +7420,9 @@ export const QUESTION_BANK_ENG9 = [
     "question": "A _____ is a violent tropical storm with strong winds and heavy rain.",
     "options": [
       "typhoon",
-      "drought",
       "earthquake",
-      "volcano"
+      "volcano",
+      "drought"
     ],
     "correctIndex": 0,
     "correctAnswer": "typhoon",
@@ -7440,12 +7440,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Recycling helps reduce the amount of _____ sent to landfills.",
     "options": [
-      "waste",
       "electricity",
-      "water for drinking",
-      "sunlight"
+      "sunlight",
+      "waste",
+      "water for drinking"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "waste",
     "hint": "Tái chế giúp giảm rác thải.",
     "explanation": "Tái chế giúp giảm rác thải đưa tới bãi chôn lấp."
@@ -7461,12 +7461,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "She enjoys _____ novels in her free time.",
     "options": [
-      "reading",
-      "to read",
       "read",
-      "reads"
+      "reading",
+      "reads",
+      "to read"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "reading",
     "hint": "\"Enjoy\" theo sau bởi V-ing.",
     "explanation": "Động từ \"enjoy\" theo sau bởi V-ing."
@@ -7482,12 +7482,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Direct: \"Where do you live?\" the officer asked her. Reported: The officer asked her _____.",
     "options": [
-      "where she lived",
-      "where did she live",
       "where she live",
-      "where does she live"
+      "where did she live",
+      "where does she live",
+      "where she lived"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "where she lived",
     "hint": "Câu hỏi Wh- theo trật tự câu kể, lùi thì.",
     "explanation": "Câu hỏi Wh- tường thuật giữ từ để hỏi, theo trật tự câu kể."
@@ -7503,12 +7503,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Which sentence correctly uses \"so that\"?",
     "options": [
-      "The city built more bus lanes so that traffic could flow more smoothly.",
+      "The city built more bus lanes for that traffic could flow more smoothly.",
       "The city built more bus lanes so that traffic could flowed more smoothly.",
       "The city built more bus lanes so traffic that could flow more smoothly.",
-      "The city built more bus lanes for that traffic could flow more smoothly."
+      "The city built more bus lanes so that traffic could flow more smoothly."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "The city built more bus lanes so that traffic could flow more smoothly.",
     "hint": "\"So that + S + can/could + V\".",
     "explanation": "Cấu trúc \"so that\" diễn tả mục đích."
@@ -7524,12 +7524,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with correct subject-verb agreement.",
     "options": [
+      "Neither the teacher nor the students being aware of the new rule.",
       "Neither the teacher nor the students were aware of the new rule.",
-      "Neither the teacher nor the students was aware of the new rule.",
       "Neither the teacher nor the students is aware of the new rule.",
-      "Neither the teacher nor the students being aware of the new rule."
+      "Neither the teacher nor the students was aware of the new rule."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "Neither the teacher nor the students were aware of the new rule.",
     "hint": "\"Neither...nor\" chia theo chủ ngữ gần.",
     "explanation": "Động từ chia theo chủ ngữ đứng gần nó nhất."
@@ -7545,12 +7545,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct use of \"would rather\".",
     "options": [
-      "I would rather work in a creative field than follow a strict routine.",
       "I would rather working in a creative field than follow a strict routine.",
-      "I would rather to work in a creative field than follow a strict routine.",
-      "I would rather work in a creative field than following a strict routine."
+      "I would rather work in a creative field than following a strict routine.",
+      "I would rather work in a creative field than follow a strict routine.",
+      "I would rather to work in a creative field than follow a strict routine."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "I would rather work in a creative field than follow a strict routine.",
     "hint": "\"Would rather\" + V nguyên thể + \"than\" + V.",
     "explanation": "\"Would rather + V + than + V\" diễn tả sự ưu tiên."
@@ -7567,8 +7567,8 @@ export const QUESTION_BANK_ENG9 = [
     "question": "Read: \"While mass tourism can generate significant revenue for local economies, it often places considerable strain on infrastructure and natural resources.\" What contrast is presented?",
     "options": [
       "The economic benefits of tourism versus its potential negative impact on infrastructure and resources",
-      "The benefits of tourism for tourists versus local residents",
       "The high cost of tourism versus its low cost",
+      "The benefits of tourism for tourists versus local residents",
       "Two types of infrastructure damage caused by tourism"
     ],
     "correctIndex": 0,
@@ -7587,12 +7587,12 @@ export const QUESTION_BANK_ENG9 = [
     "type": "multiple-choice",
     "question": "Choose the sentence with the correct combination of tenses in a complex narrative.",
     "options": [
-      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
       "By the time the ambulance arrives, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by."
+      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
+      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by.",
+      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
     "hint": "Quá khứ hoàn thành bị động cho hành động trước đó.",
     "explanation": "Cần quá khứ hoàn thành bị động vì hành động xảy ra trước mốc quá khứ khác."

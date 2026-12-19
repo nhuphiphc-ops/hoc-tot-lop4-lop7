@@ -5747,17 +5747,17 @@ export const QUESTION_BANK_CS10 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Danh sách (list) trong Python được khai báo bằng cặp dấu nào?",
+    "question": "Trong Python, phương thức nào dùng để thêm một phần tử mới vào cuối danh sách (list)?",
     "options": [
-      "( )",
-      "{ }",
-      "[ ]",
-      "< >"
+      "add()",
+      "push()",
+      "append()",
+      "pop()"
     ],
     "correctIndex": 2,
-    "correctAnswer": "[ ]",
-    "hint": "Danh sách dùng dấu ngoặc vuông.",
-    "explanation": "Danh sách trong Python được khai báo bằng cặp dấu ngoặc vuông [ ], ví dụ [1, 2, 3]."
+    "correctAnswer": "append()",
+    "hint": "Phương thức này có nghĩa tiếng Anh là \"nối thêm vào cuối\".",
+    "explanation": "Trong Python, phương thức append(x) dùng để thêm một phần tử x vào vị trí cuối cùng của danh sách (list). Ngược lại, pop() dùng để xoá phần tử, add() thuộc kiểu tập hợp (set), còn push() không phải phương thức của list trong Python."
   },
   {
     "id": "CS10_W27_Q3",
@@ -7070,17 +7070,17 @@ export const QUESTION_BANK_CS10 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chức năng trộn thư (Mail Merge) trong phần mềm soạn thảo văn bản dùng để làm gì?",
+    "question": "Chức năng Header và Footer (Đầu trang và chân trang) trong phần mềm soạn thảo văn bản dùng để làm gì?",
     "options": [
-      "Xoá các đoạn văn bản trùng lặp",
-      "Tự động tạo nhiều bản văn bản cá nhân hoá từ một mẫu chung kết hợp với nguồn dữ liệu",
-      "Chuyển văn bản thành tệp âm thanh",
-      "Chỉ dùng để gửi email trực tiếp"
+      "Tự động kiểm tra và sửa lỗi chính tả cho toàn bộ tài liệu",
+      "Hiển thị thông tin lặp lại (như tiêu đề tài liệu, tên tác giả, số trang) ở lề trên hoặc lề dưới của các trang",
+      "Xoá toàn bộ định dạng phông chữ trong đoạn văn bản đang chọn",
+      "Mã hoá tệp văn bản bằng mật khẩu trước khi gửi qua mạng"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Tự động tạo nhiều bản văn bản cá nhân hoá từ một mẫu chung kết hợp với nguồn dữ liệu",
-    "hint": "Mail Merge tạo tài liệu hàng loạt có nội dung cá nhân hoá.",
-    "explanation": "Trộn thư (Mail Merge) cho phép kết hợp một văn bản mẫu chung với một nguồn dữ liệu có cấu trúc để tự động tạo ra nhiều bản văn bản cá nhân hoá khác nhau."
+    "correctAnswer": "Hiển thị thông tin lặp lại (như tiêu đề tài liệu, tên tác giả, số trang) ở lề trên hoặc lề dưới của các trang",
+    "hint": "Header nằm ở phần lề trên, còn Footer nằm ở phần lề dưới mỗi trang.",
+    "explanation": "Header (đầu trang) và Footer (chân trang) là hai vùng nằm ở lề trên và lề dưới của trang văn bản, cho phép chèn các thông tin hiển thị lặp lại xuyên suốt nhiều trang như tên tài liệu, tên chương, ngày tạo, tác giả hoặc số trang."
   },
   {
     "id": "CS10_W33_Q6",
