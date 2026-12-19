@@ -3763,17 +3763,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đông Nam Bộ trở thành vùng công nghiệp phát triển nhất cả nước?",
+    "question": "Vì sao các nhà máy thuỷ điện lớn của nước ta chủ yếu tập trung ở vùng trung du và miền núi?",
     "options": [
-      "Vì vùng này có khí hậu lạnh quanh năm thuận lợi cho công nghiệp nặng",
-      "Vì vùng này có trữ lượng than đá lớn nhất cả nước",
-      "Vì vùng này không cần đến nguồn vốn đầu tư nước ngoài",
-      "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn"
+      "Vì các tỉnh miền núi tập trung trữ lượng dầu mỏ và khí đốt tự nhiên lớn nhất nước ta",
+      "Vì sông có lưu lượng nước lớn chảy qua địa hình dốc, tạo ra trữ năng thuỷ điện dồi dào",
+      "Vì khí hậu miền núi quanh năm khô hạn nên thuận lợi cho việc vận hành các nhà máy điện",
+      "Vì khu vực miền núi có mật độ dân cư và nhu cầu tiêu thụ điện năng cao nhất cả nước"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn",
-    "hint": "Đã học ở tuần 15.",
-    "explanation": "Đông Nam Bộ có vị trí địa lí thuận lợi, hạ tầng giao thông - cảng biển phát triển, nguồn lao động có tay nghề và khả năng thu hút vốn đầu tư lớn, trở thành vùng công nghiệp phát triển nhất cả nước."
+    "correctIndex": 1,
+    "correctAnswer": "Vì sông có lưu lượng nước lớn chảy qua địa hình dốc, tạo ra trữ năng thuỷ điện dồi dào",
+    "hint": "Liên hệ điều kiện phát triển nguồn năng lượng trong ngành công nghiệp điện lực (tuần 15).",
+    "explanation": "Các nhà máy thuỷ điện cần lưu lượng nước lớn, ổn định và độ dốc dòng chảy cao để tạo thế năng quay tua-bin phát điện. Vùng trung du và miền núi nước ta có hệ thống sông ngòi dốc, nhiều thác ghềnh và lượng mưa dồi dào (như lưu vực sông Đà, sông Xê Xan, sông Xrê Pôk), nhờ đó tập trung phần lớn tiềm năng thuỷ điện của cả nước."
   },
   {
     "id": "HG9_W17_Q9",
@@ -3826,17 +3826,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chiến tranh thế giới thứ hai bùng nổ vào năm nào?",
+    "question": "Ai là người soạn thảo Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10/1930)?",
     "options": [
-      "1945",
-      "1929",
-      "1939",
-      "1917"
+      "Hà Huy Tập",
+      "Trần Phú",
+      "Nguyễn Ái Quốc",
+      "Lê Hồng Phong"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "1939",
-    "hint": "Đã học ở tuần 4.",
-    "explanation": "Ngày 1/9/1939, Đức tấn công Ba Lan, mở đầu Chiến tranh thế giới thứ hai."
+    "correctIndex": 1,
+    "correctAnswer": "Trần Phú",
+    "hint": "Đây là Tổng Bí thư đầu tiên của Đảng ta, gắn với phong trào cách mạng 1930-1931.",
+    "explanation": "Tại Hội nghị lần thứ nhất Ban Chấp hành Trung ương lâm thời của Đảng (tháng 10/1930) ở Hương Cảng (Trung Quốc), đồng chí Trần Phú đã trình bày bản Luận cương chính trị của Đảng Cộng sản Đông Dương và được bầu làm Tổng Bí thư đầu tiên của Đảng."
   },
   {
     "id": "HG9_W18_Q2",
@@ -3889,17 +3889,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vùng nào là vựa lúa lớn nhất cả nước?",
+    "question": "Tuyến đường bộ nào đóng vai trò trục giao thông Bắc - Nam quan trọng bậc nhất ở nước ta?",
     "options": [
-      "Đông Nam Bộ",
-      "Trung du miền núi Bắc Bộ",
-      "Tây Nguyên",
-      "Đồng bằng sông Cửu Long"
+      "Quốc lộ 14",
+      "Quốc lộ 9",
+      "Quốc lộ 5",
+      "Quốc lộ 1"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Đồng bằng sông Cửu Long",
-    "hint": "Đã học ở tuần 14.",
-    "explanation": "Đồng bằng sông Cửu Long là vựa lúa lớn nhất cả nước nhờ diện tích rộng và đất phù sa màu mỡ."
+    "correctAnswer": "Quốc lộ 1",
+    "hint": "Nhớ lại kiến thức về mạng lưới giao thông vận tải đường bộ đã học ở tuần 16.",
+    "explanation": "Quốc lộ 1 là tuyến đường bộ huyết mạch xuyên Việt, kéo dài từ cửa khẩu Hữu Nghị (Lạng Sơn) đến Năm Căn (Cà Mau), kết nối hầu hết các vùng kinh tế, trung tâm công nghiệp và đô thị lớn dọc chiều dài đất nước."
   },
   {
     "id": "HG9_W18_Q5",
@@ -3910,17 +3910,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Cách mạng tháng Mười Nga được coi là cuộc cách mạng vô sản đầu tiên thành công trên thế giới?",
+    "question": "Vì sao cuộc bãi công của công nhân xưởng đóng tàu Ba Son (8/1925) đánh dấu bước phát triển mới của phong trào công nhân Việt Nam?",
     "options": [
-      "Vì cách mạng này không làm thay đổi bất kì thể chế chính trị nào",
-      "Vì giai cấp công nhân liên minh với nông dân lật đổ chính quyền tư sản, lập nên chính quyền Xô viết của công nông",
-      "Vì đây là cuộc cách mạng đầu tiên trong lịch sử loài người",
-      "Vì cách mạng do giai cấp tư sản lãnh đạo"
+      "Vì công nhân đã buộc thực dân Pháp phải kí hiệp định công nhận độc lập cho Việt Nam",
+      "Vì cuộc bãi công đã trực tiếp lật đổ ách thống trị của thực dân Pháp trên toàn miền Nam",
+      "Vì công nhân đã đấu tranh có tổ chức, mang mục tiêu chính trị và tinh thần đoàn kết quốc tế",
+      "Vì cuộc bãi công diễn ra dưới sự lãnh đạo trực tiếp của Mặt trận Việt Minh và Quân đội"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì giai cấp công nhân liên minh với nông dân lật đổ chính quyền tư sản, lập nên chính quyền Xô viết của công nông",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Cách mạng tháng Mười do giai cấp công nhân liên minh với nông dân lãnh đạo, lật đổ chính quyền tư sản, thiết lập chính quyền Xô viết của công nông, nên được coi là cuộc cách mạng vô sản đầu tiên thành công trên thế giới."
+    "correctIndex": 2,
+    "correctAnswer": "Vì công nhân đã đấu tranh có tổ chức, mang mục tiêu chính trị và tinh thần đoàn kết quốc tế",
+    "hint": "Liên hệ bước chuyển của phong trào công nhân Việt Nam từ tự phát sang tự giác (tuần 5).",
+    "explanation": "Tháng 8/1925, công nhân xưởng đóng tàu Ba Son (Sài Gòn) bãi công để ngăn cản tàu chiến Pháp chở lính sang đàn áp cách mạng Trung Quốc, đồng thời đòi tăng lương, giảm giờ làm. Sự kiện này chứng tỏ phong trào công nhân Việt Nam bắt đầu chuyển từ đấu tranh tự phát sang tự giác, có tổ chức, mục tiêu chính trị và tinh thần đoàn kết quốc tế."
   },
   {
     "id": "HG9_W18_Q6",
@@ -6850,17 +6850,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đảng ta phải tiến hành công cuộc Đổi mới đất nước từ năm 1986?",
+    "question": "Việc Việt Nam chính thức gia nhập ASEAN (7/1995) có ý nghĩa quan trọng nào đối với công cuộc Đổi mới đất nước?",
     "options": [
-      "Vì nền kinh tế nước ta đã phát triển đến mức cao nhất thế giới",
-      "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp không còn phù hợp",
-      "Vì các nước khác yêu cầu Việt Nam phải đổi mới",
-      "Vì không có bất kì khó khăn nào trong đời sống kinh tế - xã hội lúc bấy giờ"
+      "Thu hẹp quan hệ thương mại giữa Việt Nam với các quốc gia nằm ngoài khu vực Đông Nam Á",
+      "Thay thế vai trò quản lí kinh tế của Nhà nước bằng các quy định chung của toàn khu vực",
+      "Chấm dứt hoàn toàn sự chênh lệch về trình độ phát triển kinh tế giữa các nước Đông Nam Á",
+      "Mở rộng quan hệ đối ngoại, tạo môi trường khu vực ổn định và thúc đẩy hội nhập kinh tế quốc tế"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế kế hoạch hoá tập trung, quan liêu, bao cấp không còn phù hợp",
-    "hint": "Đã học ở tuần 28.",
-    "explanation": "Cuối những năm 1970, đầu 1980, đất nước lâm vào khủng hoảng kinh tế - xã hội nghiêm trọng do cơ chế cũ không còn phù hợp, đặt ra yêu cầu cấp thiết phải đổi mới toàn diện."
+    "correctIndex": 3,
+    "correctAnswer": "Mở rộng quan hệ đối ngoại, tạo môi trường khu vực ổn định và thúc đẩy hội nhập kinh tế quốc tế",
+    "hint": "Liên hệ thành tựu đối ngoại và hội nhập trong giai đoạn Đổi mới (tuần 28).",
+    "explanation": "Tháng 7/1995, Việt Nam trở thành thành viên thứ 7 của Hiệp hội các quốc gia Đông Nam Á (ASEAN). Sự kiện này góp phần phá vỡ thế bao vây, cô lập, mở rộng quan hệ hợp tác khu vực, tranh thủ vốn, công nghệ và thị trường để phục vụ công nghiệp hoá, hiện đại hoá đất nước."
   },
   {
     "id": "HG9_W32_Q6",
@@ -6913,17 +6913,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đông Nam Bộ trở thành vùng kinh tế phát triển năng động, dẫn đầu cả nước?",
+    "question": "Vì sao vấn đề xây dựng công trình thuỷ lợi và giữ ẩm đất lại đặc biệt cấp thiết đối với sản xuất nông nghiệp ở Tây Nguyên?",
     "options": [
-      "Vì vùng này có diện tích lãnh thổ lớn nhất cả nước",
-      "Vì đây là vùng duy nhất có hoạt động sản xuất công nghiệp",
-      "Nhờ vị trí thuận lợi, tài nguyên phong phú, hạ tầng hiện đại và nguồn lao động có trình độ, thu hút vốn đầu tư lớn",
-      "Vì vùng này không cần đến nguồn lao động để phát triển"
+      "Vì Tây Nguyên quanh năm có lũ lụt lớn và tình trạng ngập úng kéo dài trên diện rộng",
+      "Vì đất ba dan ở Tây Nguyên hoàn toàn không có khả năng thấm nước và giữ độ ẩm tự nhiên",
+      "Vì Tây Nguyên có mùa khô kéo dài và sâu sắc, dễ gây thiếu nước tưới cho cây trồng",
+      "Vì Tây Nguyên nằm giáp biển nên thường xuyên chịu tác động trực tiếp của xâm nhập mặn"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Nhờ vị trí thuận lợi, tài nguyên phong phú, hạ tầng hiện đại và nguồn lao động có trình độ, thu hút vốn đầu tư lớn",
-    "hint": "Đã học ở tuần 30.",
-    "explanation": "Vị trí thuận lợi, tài nguyên (đất, dầu khí) phong phú, hạ tầng hiện đại và nguồn lao động có trình độ giúp Đông Nam Bộ trở thành vùng kinh tế phát triển năng động, dẫn đầu cả nước."
+    "correctAnswer": "Vì Tây Nguyên có mùa khô kéo dài và sâu sắc, dễ gây thiếu nước tưới cho cây trồng",
+    "hint": "Nhớ lại đặc điểm khí hậu phân mùa rõ rệt của vùng Tây Nguyên (tuần 29).",
+    "explanation": "Khí hậu Tây Nguyên có hai mùa mưa và khô rõ rệt; mùa khô kéo dài khoảng 4-5 tháng với lượng mưa rất ít và bốc hơi mạnh. Việc phát triển thuỷ lợi kết hợp bảo vệ rừng giúp điều tiết nguồn nước, hạn chế thiếu nước tưới cho các cây công nghiệp lâu năm như cà phê, hồ tiêu, cao su."
   },
   {
     "id": "HG9_W32_Q9",
@@ -6976,17 +6976,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cách mạng tháng Mười Nga diễn ra vào năm nào?",
+    "question": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) được thành lập vào năm nào?",
     "options": [
-      "1917",
       "1945",
-      "1939",
-      "1929"
+      "1967",
+      "1975",
+      "1995"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "1917",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Cách mạng tháng Mười Nga diễn ra năm 1917 do V.I. Lê-nin lãnh đạo, thành lập nhà nước Xô viết đầu tiên."
+    "correctIndex": 1,
+    "correctAnswer": "1967",
+    "hint": "Nhớ lại sự phát triển của các nước Đông Nam Á sau Chiến tranh thế giới thứ hai (tuần 20).",
+    "explanation": "Ngày 8/8/1967, tại Băng Cốc (Thái Lan), năm nước Đông Nam Á gồm In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan đã kí Tuyên bố Băng Cốc, thành lập Hiệp hội các quốc gia Đông Nam Á (ASEAN). Việt Nam gia nhập tổ chức này vào năm 1995."
   },
   {
     "id": "HG9_W33_Q2",
@@ -6997,17 +6997,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đảng Cộng sản Việt Nam được thành lập vào năm nào?",
+    "question": "Cuộc Tổng tuyển cử đầu tiên bầu Quốc hội nước Việt Nam Dân chủ Cộng hoà diễn ra vào ngày nào?",
     "options": [
-      "1930",
-      "1945",
-      "1925",
-      "1911"
+      "19/12/1946",
+      "30/4/1975",
+      "2/9/1945",
+      "6/1/1946"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "1930",
-    "hint": "Đã học ở tuần 6.",
-    "explanation": "Đảng Cộng sản Việt Nam được thành lập đầu năm 1930 trên cơ sở hợp nhất ba tổ chức cộng sản."
+    "correctIndex": 3,
+    "correctAnswer": "6/1/1946",
+    "hint": "Sự kiện diễn ra đầu năm 1946 nhằm củng cố chính quyền cách mạng non trẻ (tuần 21).",
+    "explanation": "Ngày 6/1/1946, cả nước tiến hành cuộc Tổng tuyển cử đầu tiên bầu Quốc hội khoá I nước Việt Nam Dân chủ Cộng hoà. Đây là thắng lợi chính trị to lớn, khẳng định quyền làm chủ của nhân dân và cơ sở pháp lí vững chắc cho chính quyền cách mạng."
   },
   {
     "id": "HG9_W33_Q3",
@@ -7039,17 +7039,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vùng nào là vựa lúa lớn nhất cả nước?",
+    "question": "Cảng biển nào là đầu mối giao thông đường biển lớn nhất vùng Đồng bằng sông Hồng?",
     "options": [
-      "Đồng bằng sông Cửu Long",
-      "Tây Nguyên",
-      "Đông Nam Bộ",
-      "Trung du miền núi Bắc Bộ"
+      "Cảng Cát Lái",
+      "Cảng Đà Nẵng",
+      "Cảng Hải Phòng",
+      "Cảng Cam Ranh"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Đồng bằng sông Cửu Long",
-    "hint": "Đã học ở tuần 14 và tuần 31.",
-    "explanation": "Đồng bằng sông Cửu Long là vựa lúa lớn nhất cả nước nhờ diện tích rộng và đất phù sa màu mỡ."
+    "correctIndex": 2,
+    "correctAnswer": "Cảng Hải Phòng",
+    "hint": "Nhớ lại các trung tâm giao thông và cảng biển quan trọng của vùng Đồng bằng sông Hồng (tuần 25).",
+    "explanation": "Cảng Hải Phòng là cảng biển lớn nhất khu vực miền Bắc và vùng Đồng bằng sông Hồng, đóng vai trò cửa ngõ xuất nhập khẩu hàng hoá quan trọng cho Thủ đô Hà Nội và các tỉnh phía Bắc."
   },
   {
     "id": "HG9_W33_Q5",
@@ -7102,17 +7102,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đông Nam Bộ trở thành vùng công nghiệp phát triển nhất cả nước?",
+    "question": "Vì sao Đồng bằng sông Cửu Long đứng đầu cả nước về sản lượng thuỷ sản (cả khai thác lẫn nuôi trồng)?",
     "options": [
-      "Vì vùng này có trữ lượng than đá lớn nhất cả nước",
-      "Vì vùng này không cần đến vốn đầu tư nước ngoài",
-      "Vì vùng này có khí hậu lạnh quanh năm",
-      "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn"
+      "Nhờ mùa đông lạnh kéo dài giúp phát triển mạnh các loài cá nước lạnh vùng ôn đới",
+      "Nhờ địa hình cao nguyên xếp tầng dốc đứng thuận lợi xây dựng các hồ chứa thuỷ điện",
+      "Nhờ diện tích đất ba dan màu mỡ phân bố rộng khắp, ít chịu ảnh hưởng của thuỷ triều",
+      "Nhờ bờ biển dài, ngư trường rộng, sông rạch chằng chịt và khí hậu nóng ẩm quanh năm"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì có vị trí thuận lợi, hạ tầng giao thông - cảng biển phát triển, lao động tay nghề cao và thu hút vốn đầu tư lớn",
-    "hint": "Đã học ở tuần 15 và tuần 30.",
-    "explanation": "Vị trí thuận lợi, hạ tầng phát triển, lao động tay nghề cao và khả năng thu hút vốn đầu tư lớn giúp Đông Nam Bộ dẫn đầu cả nước về công nghiệp."
+    "correctAnswer": "Nhờ bờ biển dài, ngư trường rộng, sông rạch chằng chịt và khí hậu nóng ẩm quanh năm",
+    "hint": "Liên hệ điều kiện tự nhiên thuận lợi cho kinh tế thuỷ sản ở Đồng bằng sông Cửu Long (tuần 31).",
+    "explanation": "Đồng bằng sông Cửu Long có vùng biển rộng với các ngư trường lớn (như Cà Mau - Kiên Giang), mạng lưới sông ngòi, kênh rạch chằng chịt, nhiều bãi triều, rừng ngập mặn và khí hậu cận xích đạo nóng ẩm quanh năm. Đây là những điều kiện thuận lợi để phát triển cả khai thác lẫn nuôi trồng thuỷ sản."
   },
   {
     "id": "HG9_W33_Q8",
@@ -7186,17 +7186,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chiến tranh thế giới thứ hai kết thúc vào năm nào?",
+    "question": "Chế độ xã hội chủ nghĩa ở Liên Xô sụp đổ hoàn toàn vào năm nào?",
     "options": [
-      "1918",
-      "1939",
-      "1929",
-      "1945"
+      "1975",
+      "1986",
+      "1960",
+      "1991"
     ],
     "correctIndex": 3,
-    "correctAnswer": "1945",
-    "hint": "Đã học ở tuần 4.",
-    "explanation": "Chiến tranh thế giới thứ hai kết thúc năm 1945 khi phát xít Đức và Nhật lần lượt đầu hàng Đồng minh."
+    "correctAnswer": "1991",
+    "hint": "Sự kiện này khép lại hoàn toàn trật tự thế giới hai cực I-an-ta (tuần 19).",
+    "explanation": "Tháng 12/1991, Liên bang Cộng hoà Xã hội chủ nghĩa Xô viết chính thức giải thể. Sự kiện này chấm dứt sự tồn tại của chế độ xã hội chủ nghĩa ở Liên Xô và đánh dấu sự sụp đổ hoàn toàn của trật tự hai cực I-an-ta."
   },
   {
     "id": "HG9_W34_Q2",
@@ -7207,17 +7207,17 @@ export const QUESTION_BANK_HG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập vào ngày nào?",
+    "question": "Hiệp định nào được Chính phủ Việt Nam Dân chủ Cộng hoà kí với Pháp ngày 6/3/1946 để hoà hoãn, tranh thủ thời gian chuẩn bị kháng chiến?",
     "options": [
-      "2/9/1945",
-      "22/12/1944",
-      "9/3/1945",
-      "19/8/1945"
+      "Tạm ước 14/9",
+      "Hiệp định Pa-ri",
+      "Hiệp định Sơ bộ",
+      "Hiệp định Giơ-ne-vơ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "2/9/1945",
-    "hint": "Đã học ở tuần 13.",
-    "explanation": "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hoà."
+    "correctIndex": 2,
+    "correctAnswer": "Hiệp định Sơ bộ",
+    "hint": "Nhớ lại sách lược ngoại giao của ta với Pháp trong năm đầu sau Cách mạng tháng Tám (tuần 21).",
+    "explanation": "Ngày 6/3/1946, Chủ tịch Hồ Chí Minh thay mặt Chính phủ Việt Nam Dân chủ Cộng hoà kí với đại diện Pháp bản Hiệp định Sơ bộ. Nhờ đó, ta đẩy được quân Trung Hoa Dân quốc về nước, tránh phải đối phó cùng lúc với nhiều kẻ thù và có thêm thời gian củng cố lực lượng."
   },
   {
     "id": "HG9_W34_Q3",

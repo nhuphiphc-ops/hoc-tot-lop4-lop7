@@ -760,17 +760,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence.",
+    "question": "Some teenagers change their hairstyle just to _____ in with the popular group at school.",
     "options": [
-      "If you feel pressure, you should talked to a trusted adult.",
-      "If you feel pressured, you should talk to a trusted adult.",
-      "If you felt pressured, you should talk to a trusted adult.",
-      "If you feel pressured, you should talk to a trusted adult you."
+      "turn",
+      "run",
+      "fit",
+      "put"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "If you feel pressured, you should talk to a trusted adult.",
-    "hint": "Câu điều kiện loại 1: If + hiện tại đơn, ... should + V.",
-    "explanation": "Câu điều kiện loại 1 diễn tả lời khuyên: \"If + S + V (hiện tại đơn), S + should + V (nguyên thể)\"."
+    "correctIndex": 2,
+    "correctAnswer": "fit",
+    "hint": "Cụm động từ mang nghĩa \"hòa nhập với ai đó\".",
+    "explanation": "\"fit in with sb\" nghĩa là hòa nhập, phù hợp với một nhóm người (thường dùng khi nói về áp lực đồng trang lứa)."
   },
   {
     "id": "Eng9_W3_Q6",
@@ -1936,17 +1936,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Life in the countryside is often _____ than in the city.",
+    "question": "Our village artisans have _____ down the traditional pottery-making skills for five generations.",
     "options": [
-      "most peaceful",
-      "more peaceful",
-      "peacefuler",
-      "peaceful than"
+      "turned",
+      "broken",
+      "closed",
+      "passed"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "more peaceful",
-    "hint": "So sánh hơn với tính từ dài.",
-    "explanation": "\"Peaceful\" là tính từ dài, so sánh hơn dùng \"more peaceful\"."
+    "correctIndex": 3,
+    "correctAnswer": "passed",
+    "hint": "Cụm động từ mang nghĩa \"truyền lại (cho thế hệ sau)\".",
+    "explanation": "\"pass down\" nghĩa là truyền lại nghề truyền thống, phong tục từ thế hệ trước cho thế hệ sau."
   },
   {
     "id": "Eng9_W9_Q2",
@@ -1957,17 +1957,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Peer pressure means being influenced by people of your _____.",
+    "question": "You have never visited a traditional craft village in Hue, _____?",
     "options": [
-      "teachers",
-      "own age",
-      "younger siblings",
-      "parents"
+      "have you",
+      "do you",
+      "haven't you",
+      "did you"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "own age",
-    "hint": "\"Peer\" nghĩa là người cùng trang lứa.",
-    "explanation": "\"Peer pressure\" là áp lực từ người cùng độ tuổi."
+    "correctIndex": 0,
+    "correctAnswer": "have you",
+    "hint": "Từ \"never\" mang nghĩa phủ định trong mệnh đề chính.",
+    "explanation": "Trong câu hỏi đuôi, \"never\" tạo nghĩa phủ định nên phần đuôi phải ở dạng khẳng định cùng trợ động từ \"have\": \"have you?\""
   },
   {
     "id": "Eng9_W9_Q3",
@@ -1978,17 +1978,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "The telephone was _____ by Alexander Graham Bell.",
+    "question": "The internet has made it much _____ for students to search for learning materials.",
     "options": [
-      "discovered",
-      "created by himself",
-      "found",
-      "invented"
+      "easier",
+      "easily",
+      "easy",
+      "most easy"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "invented",
-    "hint": "\"Invent\" dùng cho vật do con người sáng tạo.",
-    "explanation": "\"Invented\" phù hợp vì điện thoại là phát minh của con người."
+    "correctIndex": 0,
+    "correctAnswer": "easier",
+    "hint": "Cấu trúc \"make it + tính từ so sánh hơn + for sb + to V\".",
+    "explanation": "Sau \"make it\" cần tính từ; có \"much\" nhấn mạnh nên dùng so sánh hơn \"easier\"."
   },
   {
     "id": "Eng9_W9_Q4",
@@ -1999,17 +1999,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Direct: \"I am tired,\" she said. Reported: She said (that) she _____ tired.",
+    "question": "Nick said he _____ a documentary about ancient Egyptian inventions the previous night.",
     "options": [
-      "is",
-      "were",
-      "has been",
-      "was"
+      "will watch",
+      "is watching",
+      "watches",
+      "had watched"
     ],
     "correctIndex": 3,
-    "correctAnswer": "was",
-    "hint": "Hiện tại đơn lùi thành quá khứ đơn.",
-    "explanation": "\"Am\" lùi thành \"was\" trong câu tường thuật."
+    "correctAnswer": "had watched",
+    "hint": "\"the previous night\" gợi ý thì quá khứ đơn ở câu trực tiếp.",
+    "explanation": "Khi chuyển sang câu tường thuật, quá khứ đơn (\"watched ... last night\") lùi thành quá khứ hoàn thành (\"had watched ... the previous night\")."
   },
   {
     "id": "Eng9_W9_Q5",
@@ -2020,17 +2020,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "One advantage of living in the countryside is that _____.",
+    "question": "The _____ you manage your study time, the less stressed you will feel before exams.",
     "options": [
-      "the environment is less polluted",
-      "public services are more modern",
-      "the traffic is heavier",
-      "job opportunities are more diverse"
+      "best",
+      "well",
+      "better",
+      "good"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "the environment is less polluted",
-    "hint": "Ưu điểm của nông thôn so với thành thị.",
-    "explanation": "Nông thôn ít ô nhiễm hơn thành phố."
+    "correctIndex": 2,
+    "correctAnswer": "better",
+    "hint": "Cấu trúc so sánh kép: \"The + so sánh hơn..., the + so sánh hơn...\".",
+    "explanation": "So sánh kép diễn tả hai vế thay đổi cùng nhau: \"The better ..., the less stressed ...\"."
   },
   {
     "id": "Eng9_W9_Q6",
@@ -2041,17 +2041,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence about causes of stress.",
+    "question": "She asked me whether I _____ cope with the pressure of moving to a new school.",
     "options": [
-      "Heavy workloads and high expectations often cause stress among students.",
-      "Heavy workloads and high expectations often causes stress among students.",
-      "Heavy workloads and high expectations often caused stress among student.",
-      "Heavy workload and high expectation often cause stress among students."
+      "can",
+      "am able",
+      "could",
+      "will"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Heavy workloads and high expectations often cause stress among students.",
-    "hint": "Chủ ngữ số nhiều đi với động từ số nhiều.",
-    "explanation": "Chủ ngữ ghép số nhiều cần động từ số nhiều \"cause\"."
+    "correctIndex": 2,
+    "correctAnswer": "could",
+    "hint": "Tường thuật câu hỏi Yes/No thì quá khứ phải lùi thì động từ khuyết thiếu.",
+    "explanation": "Trong câu tường thuật với \"asked\", động từ khuyết thiếu \"can\" lùi thì thành \"could\"."
   },
   {
     "id": "Eng9_W9_Q7",
@@ -2062,17 +2062,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Active: They build many houses every year. Passive: Many houses _____ every year.",
+    "question": "A new community library _____ in the town centre since last September.",
     "options": [
-      "is built",
-      "build",
-      "are built",
-      "were built"
+      "is building",
+      "has been built",
+      "has built",
+      "was built"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "are built",
-    "hint": "Bị động hiện tại đơn: are + V3.",
-    "explanation": "Chủ ngữ số nhiều \"houses\" đi với \"are built\"."
+    "correctIndex": 1,
+    "correctAnswer": "has been built",
+    "hint": "Có \"since last September\" và chủ ngữ là vật chịu tác động.",
+    "explanation": "\"since + mốc thời gian\" đi với hiện tại hoàn thành; thư viện là vật được xây nên dùng bị động \"has been built\"."
   },
   {
     "id": "Eng9_W9_Q8",
@@ -2083,17 +2083,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "The woman _____ lives next door is a doctor.",
+    "question": "The conical hat, _____ is known as \"non la\", is a famous handicraft of Vietnam.",
     "options": [
-      "who",
-      "which",
+      "that",
       "whose",
-      "whom"
+      "who",
+      "which"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "who",
-    "hint": "\"Who\" thay cho người làm chủ ngữ.",
-    "explanation": "\"Who\" thay thế cho người (the woman) làm chủ ngữ."
+    "correctIndex": 3,
+    "correctAnswer": "which",
+    "hint": "Mệnh đề quan hệ không xác định có dấu phẩy chỉ vật.",
+    "explanation": "Trong mệnh đề quan hệ không xác định (có dấu phẩy), không dùng \"that\"; thay cho danh từ chỉ vật \"The conical hat\" dùng \"which\"."
   },
   {
     "id": "Eng9_W9_Q9",
@@ -2125,17 +2125,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Direct: \"Where do you live?\" the officer asked her. Reported: The officer asked her _____.",
+    "question": "We had our old bicycles _____ by the local mechanic before cycling to the countryside.",
     "options": [
-      "where did she live",
-      "where does she live",
-      "where she lived",
-      "where she live"
+      "repairing",
+      "repair",
+      "to repair",
+      "repaired"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "where she lived",
-    "hint": "Câu hỏi Wh- theo trật tự câu kể, lùi thì.",
-    "explanation": "Câu hỏi Wh- tường thuật giữ từ để hỏi, theo trật tự câu kể, lùi thì."
+    "correctIndex": 3,
+    "correctAnswer": "repaired",
+    "hint": "Cấu trúc bị động truyền khiến: \"have + something + V3/ed\".",
+    "explanation": "Cấu trúc \"have something done\" (nhờ ai làm gì cho mình) luôn dùng quá khứ phân từ \"repaired\"."
   },
   {
     "id": "Eng9_W10_Q1",
@@ -3196,17 +3196,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Solar power comes from the energy of the _____.",
+    "question": "Solar panels are installed on rooftops to _____ clean electricity from sunlight.",
     "options": [
-      "water",
-      "coal",
-      "sun",
-      "wind"
+      "waste",
+      "pollute",
+      "destroy",
+      "produce"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "sun",
-    "hint": "Năng lượng mặt trời.",
-    "explanation": "\"Solar power\" có nguồn gốc từ năng lượng mặt trời."
+    "correctIndex": 3,
+    "correctAnswer": "produce",
+    "hint": "Động từ nghĩa là \"tạo ra, sản xuất (điện)\".",
+    "explanation": "Pin mặt trời được lắp để tạo ra điện sạch (\"produce clean electricity\") từ ánh sáng mặt trời."
   },
   {
     "id": "Eng9_W15_Q2",
@@ -3217,17 +3217,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "If I _____ more time, I would travel around the world.",
+    "question": "If we _____ more trees along the coast, floods would be less severe.",
     "options": [
-      "have",
-      "will have",
-      "has",
-      "had"
+      "planted",
+      "plant",
+      "have planted",
+      "will plant"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "had",
-    "hint": "Câu điều kiện loại 2.",
-    "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn sau \"if\"."
+    "correctIndex": 0,
+    "correctAnswer": "planted",
+    "hint": "Mệnh đề chính dùng \"would + V\" (câu điều kiện loại 2).",
+    "explanation": "Câu điều kiện loại 2 có cấu trúc \"If + S + V2/ed, S + would + V\" nên chọn \"planted\"."
   },
   {
     "id": "Eng9_W15_Q3",
@@ -3238,17 +3238,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "The first person to walk on the moon was an _____.",
+    "question": "Saturn is well known for the bright _____ that circle around the planet.",
     "options": [
-      "astronaut",
-      "astrologer",
-      "athlete",
-      "architect"
+      "rings",
+      "clouds",
+      "waves",
+      "rivers"
     ],
     "correctIndex": 0,
-    "correctAnswer": "astronaut",
-    "hint": "Người du hành vũ trụ.",
-    "explanation": "\"Astronaut\" là phi hành gia."
+    "correctAnswer": "rings",
+    "hint": "Đặc điểm nổi tiếng nhất của sao Thổ (Saturn).",
+    "explanation": "Sao Thổ nổi tiếng với hệ thống các vành đai (\"rings\") sáng bao quanh."
   },
   {
     "id": "Eng9_W15_Q4",
@@ -3259,17 +3259,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A _____ is a violent tropical storm with strong winds and heavy rain.",
+    "question": "Heavy rainfall triggered a dangerous _____ that blocked the mountain road.",
     "options": [
-      "volcano",
-      "typhoon",
-      "earthquake",
-      "drought"
+      "drought",
+      "sunrise",
+      "landslide",
+      "heatwave"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "typhoon",
-    "hint": "Bão nhiệt đới mạnh.",
-    "explanation": "\"Typhoon\" là cơn bão nhiệt đới mạnh."
+    "correctIndex": 2,
+    "correctAnswer": "landslide",
+    "hint": "Thiên tai xảy ra ở vùng núi sau mưa lớn, đất đá sạt xuống.",
+    "explanation": "\"landslide\" nghĩa là sạt lở đất, thường xảy ra do mưa lớn ở vùng đồi núi."
   },
   {
     "id": "Eng9_W15_Q5",
@@ -3280,17 +3280,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence about the benefits of renewable energy.",
+    "question": "We must cut _____ on single-use plastic bottles to keep our oceans clean.",
     "options": [
-      "The more countries invest in renewable energy, the less they depend on fossil fuels.",
-      "The more countries invest in renewable energy, the least they depend on fossil fuels.",
-      "The more countries invest in renewable energy, less they depend on fossil fuels.",
-      "More countries invest in renewable energy, the less they depend on fossil fuels."
+      "up",
+      "down",
+      "off",
+      "out"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "The more countries invest in renewable energy, the less they depend on fossil fuels.",
-    "hint": "Cấu trúc song song \"the more..., the less...\".",
-    "explanation": "Cấu trúc \"The more..., the less...\" diễn tả mối quan hệ tỉ lệ nghịch."
+    "correctIndex": 1,
+    "correctAnswer": "down",
+    "hint": "Cụm động từ mang nghĩa \"cắt giảm\".",
+    "explanation": "\"cut down on something\" nghĩa là cắt giảm lượng sử dụng thứ gì đó."
   },
   {
     "id": "Eng9_W15_Q6",
@@ -3301,17 +3301,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "If she _____ harder, she would pass the exam.",
+    "question": "Had the warning arrived earlier, fewer homes _____ damaged by the typhoon.",
     "options": [
-      "will study",
-      "studies",
-      "studied",
-      "had studied"
+      "had been",
+      "would have been",
+      "would be",
+      "will be"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "studied",
-    "hint": "Câu điều kiện loại 2.",
-    "explanation": "Câu điều kiện loại 2: \"If + quá khứ đơn, S + would + V\"."
+    "correctIndex": 1,
+    "correctAnswer": "would have been",
+    "hint": "Đảo ngữ câu điều kiện loại 3 thể bị động.",
+    "explanation": "Đảo ngữ điều kiện loại 3: \"Had + S + V3/ed, S + would have been + V3/ed\" (chủ ngữ \"fewer homes\" chịu tác động)."
   },
   {
     "id": "Eng9_W15_Q7",
@@ -3322,17 +3322,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence about the effects of climate change.",
+    "question": "Many coastal families had to be _____ to safer shelters before the storm hit.",
     "options": [
-      "If we don't reduce carbon emissions, extreme weather events become more frequent.",
-      "If we won't reduce carbon emissions, extreme weather events will become more frequent.",
-      "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
-      "If we didn't reduce carbon emissions, extreme weather events will become more frequent."
+      "entertained",
+      "invited",
+      "celebrated",
+      "evacuated"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "If we don't reduce carbon emissions, extreme weather events will become more frequent.",
-    "hint": "Câu điều kiện loại 1.",
-    "explanation": "Câu điều kiện loại 1: \"If + hiện tại đơn, will + V\"."
+    "correctIndex": 3,
+    "correctAnswer": "evacuated",
+    "hint": "Động từ nghĩa là \"sơ tán\" khi có thiên tai.",
+    "explanation": "\"evacuate\" (bị động: \"be evacuated\") nghĩa là sơ tán người dân đến nơi an toàn."
   },
   {
     "id": "Eng9_W15_Q8",
@@ -3343,17 +3343,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "The term \"carbon footprint\" refers to _____.",
+    "question": "_____ the high initial cost, wind farms are becoming popular in many coastal provinces.",
     "options": [
-      "a measurement of solar panels",
-      "the size of a person's foot",
-      "a type of renewable energy",
-      "the total amount of greenhouse gases produced by a person or activity"
+      "Because",
+      "However",
+      "Despite",
+      "Although"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "the total amount of greenhouse gases produced by a person or activity",
-    "hint": "Đo lượng khí thải nhà kính.",
-    "explanation": "\"Carbon footprint\" là tổng lượng khí thải nhà kính."
+    "correctIndex": 2,
+    "correctAnswer": "Despite",
+    "hint": "Sau chỗ trống là một cụm danh từ (\"the high initial cost\").",
+    "explanation": "\"Despite + danh từ/cụm danh từ\" diễn tả sự nhượng bộ (mặc dù); \"Although\" cần theo sau bởi một mệnh đề."
   },
   {
     "id": "Eng9_W15_Q9",
@@ -3364,17 +3364,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"Scientists warn that unless global emissions are cut significantly within the next decade, the consequences of climate change may become irreversible.\" What is the main warning?",
+    "question": "Read: \"Astronomers use infrared telescopes to detect distant galaxies hidden behind thick clouds of cosmic dust.\" Why are infrared telescopes useful?",
     "options": [
-      "Urgent action is needed soon, or the damage from climate change cannot be undone",
-      "Climate change has no serious consequences",
-      "The next decade will see no change in emissions",
-      "Emissions have already been cut significantly"
+      "They carry astronauts directly to other galaxies.",
+      "They completely remove dust from outer space.",
+      "They can observe galaxies obscured by cosmic dust.",
+      "They replace sunlight inside a spacecraft."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Urgent action is needed soon, or the damage from climate change cannot be undone",
-    "hint": "\"Irreversible\" nghĩa là không thể đảo ngược.",
-    "explanation": "Cần hành động khẩn cấp, nếu không hậu quả sẽ không thể khắc phục."
+    "correctIndex": 2,
+    "correctAnswer": "They can observe galaxies obscured by cosmic dust.",
+    "hint": "Chú ý cụm \"detect distant galaxies hidden behind thick clouds\".",
+    "explanation": "Đoạn văn cho biết kính thiên văn hồng ngoại giúp phát hiện các thiên hà ở xa bị che khuất sau các đám mây bụi vũ trụ."
   },
   {
     "id": "Eng9_W15_Q10",
@@ -3385,17 +3385,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct use of the future perfect.",
+    "question": "Scientists expect that by 2040, renewable energy _____ over half of the country's power demand.",
     "options": [
-      "By 2030, scientists will have send several more missions to Mars.",
-      "By 2030, scientists will send several more missions to Mars.",
-      "By 2030, scientists have sent several more missions to Mars.",
-      "By 2030, scientists will have sent several more missions to Mars."
+      "met",
+      "has met",
+      "was meeting",
+      "will have met"
     ],
     "correctIndex": 3,
-    "correctAnswer": "By 2030, scientists will have sent several more missions to Mars.",
-    "hint": "Thì tương lai hoàn thành: will have + V3.",
-    "explanation": "Thì tương lai hoàn thành diễn tả hành động hoàn thành trước một mốc tương lai."
+    "correctAnswer": "will have met",
+    "hint": "\"by 2040\" là mốc thời gian hoàn thành trong tương lai.",
+    "explanation": "\"by + mốc tương lai\" dùng thì tương lai hoàn thành: \"will have + V3/ed\" (\"will have met\")."
   },
   {
     "id": "Eng9_W16_Q1",
@@ -3406,17 +3406,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A \"hamlet\" is a very small _____.",
+    "question": "The artisan spent three hours carefully _____ a wooden statue by hand.",
     "options": [
-      "country",
-      "village",
-      "city",
-      "continent"
+      "melting",
+      "knitting",
+      "pouring",
+      "carving"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "village",
-    "hint": "\"Hamlet\" nghĩa là xóm/ấp nhỏ.",
-    "explanation": "\"Hamlet\" là một làng, xóm rất nhỏ."
+    "correctIndex": 3,
+    "correctAnswer": "carving",
+    "hint": "Động từ chỉ việc chạm khắc gỗ.",
+    "explanation": "\"carve\" nghĩa là chạm khắc (gỗ, đá). Sau \"spend time\" dùng V-ing nên chọn \"carving\"."
   },
   {
     "id": "Eng9_W16_Q2",
@@ -3427,17 +3427,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Doing regular exercise can help relieve _____.",
+    "question": "Taking short breaks while studying helps prevent mental _____.",
     "options": [
-      "stressed",
-      "stress",
-      "stressful",
-      "stressing"
+      "population",
+      "exhaustion",
+      "decoration",
+      "excitement"
     ],
     "correctIndex": 1,
-    "correctAnswer": "stress",
-    "hint": "Danh từ chỉ căng thẳng.",
-    "explanation": "\"Stress\" là danh từ chỉ sự căng thẳng."
+    "correctAnswer": "exhaustion",
+    "hint": "Danh từ nghĩa là \"sự kiệt sức (tinh thần)\".",
+    "explanation": "\"mental exhaustion\" nghĩa là sự kiệt sức về tinh thần do học tập hoặc làm việc căng thẳng."
   },
   {
     "id": "Eng9_W16_Q3",
@@ -3448,17 +3448,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "It takes courage to say \"_____\" when your friends pressure you to do something wrong.",
+    "question": "Let's join the beach clean-up campaign this Sunday, _____?",
     "options": [
-      "yes",
-      "sure",
-      "maybe",
-      "no"
+      "do we",
+      "aren't we",
+      "will we",
+      "shall we"
     ],
     "correctIndex": 3,
-    "correctAnswer": "no",
-    "hint": "Từ chối cần dũng cảm.",
-    "explanation": "Cần dũng cảm để nói \"no\"."
+    "correctAnswer": "shall we",
+    "hint": "Câu hỏi đuôi đặc biệt của câu rủ bắt đầu bằng \"Let's\".",
+    "explanation": "Câu bắt đầu bằng \"Let's + V\" luôn dùng câu hỏi đuôi \"shall we?\"."
   },
   {
     "id": "Eng9_W16_Q4",
@@ -3469,17 +3469,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "In the past, people _____ letters to communicate with relatives far away.",
+    "question": "My grandfather _____ walk five kilometres to school when he was a boy.",
     "options": [
-      "writes",
-      "write",
-      "wrote",
-      "were write"
+      "used to",
+      "uses to",
+      "was using",
+      "is used to"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "wrote",
-    "hint": "\"In the past\" báo hiệu quá khứ đơn.",
-    "explanation": "\"In the past\" là dấu hiệu quá khứ đơn."
+    "correctIndex": 0,
+    "correctAnswer": "used to",
+    "hint": "Thói quen trong quá khứ nay không còn nữa + V nguyên thể.",
+    "explanation": "\"used to + V\" diễn tả thói quen đã từng làm trong quá khứ và hiện tại không còn nữa."
   },
   {
     "id": "Eng9_W16_Q5",
@@ -3490,17 +3490,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence.",
+    "question": "They had to _____ off the outdoor concert because of the sudden thunderstorm.",
     "options": [
-      "If you feel pressure, you should talked to a trusted adult.",
-      "If you feel pressured, you should talk to a trusted adult.",
-      "If you feel pressured, you should talk to a trusted adult you.",
-      "If you felt pressured, you should talk to a trusted adult."
+      "put",
+      "make",
+      "set",
+      "give"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "If you feel pressured, you should talk to a trusted adult.",
-    "hint": "Câu điều kiện loại 1.",
-    "explanation": "Câu điều kiện loại 1: \"If + hiện tại đơn, should + V\"."
+    "correctIndex": 0,
+    "correctAnswer": "put",
+    "hint": "Cụm động từ mang nghĩa \"hoãn lại\".",
+    "explanation": "\"put off\" nghĩa là trì hoãn một sự kiện hay kế hoạch."
   },
   {
     "id": "Eng9_W16_Q6",
@@ -3511,17 +3511,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence comparing past and present education.",
+    "question": "The museum _____ ancient stone tools are displayed attracts thousands of visitors yearly.",
     "options": [
-      "Students today have access to far more learning resources than students in the past did.",
-      "Students today has access to far more learning resources than students in the past did.",
-      "Students today have access to far more learning resource than students in the past did.",
-      "Students today have access to far more learning resources than students in the past do."
+      "where",
+      "which",
+      "whose",
+      "who"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Students today have access to far more learning resources than students in the past did.",
-    "hint": "So sánh hai thời điểm cần đúng thì.",
-    "explanation": "Vế đầu ở hiện tại, vế so sánh với quá khứ dùng \"did\"."
+    "correctAnswer": "where",
+    "hint": "Mệnh đề sau đã đủ chủ ngữ và vị ngữ, chỉ địa điểm.",
+    "explanation": "Thay thế cho danh từ chỉ nơi chốn \"The museum\" với vai trò trạng ngữ chỉ nơi chốn (\"in which\"), dùng \"where\"."
   },
   {
     "id": "Eng9_W16_Q7",
@@ -3532,17 +3532,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence using the superlative form correctly.",
+    "question": "The coach reminded the players _____ enough water before the afternoon match.",
     "options": [
-      "The internet is one of the most influential inventions of the 20th century.",
-      "The internet is one of the most influentialest inventions of the 20th century.",
-      "The internet is one of most influential invention of the 20th century.",
-      "The internet is the most influential invention of 20th century ever than."
+      "to drink",
+      "drink",
+      "drinking",
+      "drank"
     ],
     "correctIndex": 0,
-    "correctAnswer": "The internet is one of the most influential inventions of the 20th century.",
-    "hint": "\"One of the + so sánh nhất + danh từ số nhiều\".",
-    "explanation": "Cấu trúc so sánh nhất với \"one of the\"."
+    "correctAnswer": "to drink",
+    "hint": "Cấu trúc \"remind sb + to V\".",
+    "explanation": "Động từ tường thuật \"remind\" đi với cấu trúc \"remind somebody to do something\" (nhắc ai làm gì)."
   },
   {
     "id": "Eng9_W16_Q8",
@@ -3553,17 +3553,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Direct: \"I will help you,\" he said. Reported: He said (that) he _____ help me.",
+    "question": "Not a single plastic bag _____ in this zero-waste grocery store.",
     "options": [
-      "will",
-      "shall",
-      "can",
-      "would"
+      "sells",
+      "has sold",
+      "is selling",
+      "is sold"
     ],
     "correctIndex": 3,
-    "correctAnswer": "would",
-    "hint": "\"Will\" lùi thành \"would\".",
-    "explanation": "Trong câu tường thuật, \"will\" lùi thành \"would\"."
+    "correctAnswer": "is sold",
+    "hint": "Chủ ngữ là vật (\"plastic bag\"), diễn tả sự thật hiện tại.",
+    "explanation": "Túi nilon không thể tự bán mà \"được bán\" ở cửa hàng, nên dùng bị động hiện tại đơn \"is sold\"."
   },
   {
     "id": "Eng9_W16_Q9",
@@ -3595,17 +3595,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with a correctly punctuated non-defining relative clause.",
+    "question": "_____ by the invention of the smartphone, traditional paper maps are rarely used today.",
     "options": [
-      "The World Wide Web, that was invented by Tim Berners-Lee, revolutionised global communication.",
-      "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
-      "The World Wide Web which invented by Tim Berners-Lee, revolutionised global communication.",
-      "The World Wide Web which was invented by Tim Berners-Lee revolutionised global communication."
+      "To replace",
+      "Replacing",
+      "Having replaced",
+      "Replaced"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "The World Wide Web, which was invented by Tim Berners-Lee, revolutionised global communication.",
-    "hint": "Mệnh đề không xác định dùng dấu phẩy và \"which\".",
-    "explanation": "Mệnh đề quan hệ không xác định ngăn cách bằng dấu phẩy, dùng \"which\" không dùng \"that\"."
+    "correctIndex": 3,
+    "correctAnswer": "Replaced",
+    "hint": "Rút gọn mệnh đề trạng ngữ mang nghĩa bị động.",
+    "explanation": "Chủ ngữ \"traditional paper maps\" chịu tác động \"bị thay thế bởi điện thoại thông minh\", nên rút gọn bằng V3/ed \"Replaced\"."
   },
   {
     "id": "Eng9_W17_Q1",
@@ -3616,17 +3616,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nowadays, most people _____ smartphones to stay connected.",
+    "question": "Traditional wooden bridges in Vietnam are much _____ than modern concrete ones.",
     "options": [
-      "used",
-      "use",
-      "using",
-      "uses"
+      "more fragile",
+      "most fragile",
+      "as fragile",
+      "fragile"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "use",
-    "hint": "\"Nowadays\" báo hiệu hiện tại đơn.",
-    "explanation": "\"Nowadays\" là dấu hiệu thì hiện tại đơn."
+    "correctIndex": 0,
+    "correctAnswer": "more fragile",
+    "hint": "Có \"than\" và \"fragile\" là tính từ dùng so sánh với \"more\".",
+    "explanation": "So sánh hơn với \"fragile\" dùng \"more fragile than\" (dễ hỏng/kém bền hơn)."
   },
   {
     "id": "Eng9_W17_Q2",
@@ -3637,17 +3637,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Which of these is considered one of the greatest inventions in history?",
+    "question": "Thomas Edison is famous for _____ the practical incandescent light bulb.",
     "options": [
-      "The moon",
-      "The rainbow",
-      "The wheel",
-      "The ocean"
+      "to invent",
+      "inventing",
+      "invent",
+      "invented"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "The wheel",
-    "hint": "Bánh xe là phát minh của con người.",
-    "explanation": "Bánh xe là một phát minh vĩ đại."
+    "correctIndex": 1,
+    "correctAnswer": "inventing",
+    "hint": "Sau giới từ \"for\" cần động từ ở dạng nào?",
+    "explanation": "Sau giới từ (\"famous for\") luôn dùng danh động từ V-ing: \"inventing\"."
   },
   {
     "id": "Eng9_W17_Q3",
@@ -3658,17 +3658,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A long period without rain is called a _____.",
+    "question": "When the tsunami alert sounded, villagers quickly moved to _____ ground.",
     "options": [
-      "flood",
-      "blizzard",
-      "hurricane",
-      "drought"
+      "deeper",
+      "softer",
+      "higher",
+      "lower"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "drought",
-    "hint": "Thời gian dài không mưa.",
-    "explanation": "\"Drought\" (hạn hán) là thời gian dài không mưa."
+    "correctIndex": 2,
+    "correctAnswer": "higher",
+    "hint": "Khi có sóng thần, người dân cần di chuyển tới vùng đất như thế nào?",
+    "explanation": "Để tránh sóng thần, mọi người phải di chuyển lên vùng đất cao hơn (\"higher ground\")."
   },
   {
     "id": "Eng9_W17_Q4",
@@ -3679,17 +3679,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Wind turbines convert wind energy into _____.",
+    "question": "Biogas is a clean fuel produced from _____ waste on farms.",
     "options": [
-      "electricity",
-      "petrol",
-      "heat directly",
-      "water"
+      "organic",
+      "plastic",
+      "toxic",
+      "metallic"
     ],
     "correctIndex": 0,
-    "correctAnswer": "electricity",
-    "hint": "Tua-bin gió chuyển gió thành điện.",
-    "explanation": "Tua-bin gió chuyển đổi năng lượng gió thành điện năng."
+    "correctAnswer": "organic",
+    "hint": "Khí sinh học (biogas) được tạo từ chất thải gì?",
+    "explanation": "\"organic waste\" nghĩa là chất thải hữu cơ (phân gia súc, rác thực vật), dùng để tạo khí sinh học."
   },
   {
     "id": "Eng9_W17_Q5",
@@ -3700,17 +3700,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Direct: \"I have finished my homework,\" she said. Reported: She said (that) she _____ her homework.",
+    "question": "Mai asked her brother how long he _____ been waiting outside the station.",
     "options": [
-      "had finished",
-      "has finished",
-      "was finishing",
-      "finished"
+      "is",
+      "will",
+      "has",
+      "had"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "had finished",
-    "hint": "Hiện tại hoàn thành lùi thành quá khứ hoàn thành.",
-    "explanation": "Thì hiện tại hoàn thành lùi thành quá khứ hoàn thành trong câu tường thuật."
+    "correctIndex": 3,
+    "correctAnswer": "had",
+    "hint": "Câu tường thuật lùi thì từ hiện tại hoàn thành tiếp diễn.",
+    "explanation": "Hiện tại hoàn thành tiếp diễn (\"have been waiting\") khi tường thuật ở quá khứ lùi thành quá khứ hoàn thành tiếp diễn (\"had been waiting\")."
   },
   {
     "id": "Eng9_W17_Q6",
@@ -3721,17 +3721,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Active: Someone stole my bike yesterday. Passive: My bike _____ yesterday.",
+    "question": "All electronic devices must _____ off before the plane takes off.",
     "options": [
-      "was stolen",
-      "has been stolen",
-      "is stolen",
-      "steal"
+      "turned",
+      "be turned",
+      "turning",
+      "turn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "was stolen",
-    "hint": "Bị động quá khứ đơn: was/were + V3.",
-    "explanation": "Câu bị động ở thì quá khứ đơn dùng \"was stolen\"."
+    "correctIndex": 1,
+    "correctAnswer": "be turned",
+    "hint": "Bị động với động từ khuyết thiếu: \"must + be + V3/ed\".",
+    "explanation": "Thiết bị điện tử chịu tác động \"phải được tắt\", nên dùng cấu trúc \"must be turned off\"."
   },
   {
     "id": "Eng9_W17_Q7",
@@ -3742,17 +3742,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "This is the book _____ I borrowed from the library.",
+    "question": "The marine biologist _____ research saved the coral reef received a national award.",
     "options": [
-      "which",
-      "whom",
       "who",
+      "whom",
+      "which",
       "whose"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "which",
-    "hint": "\"Which\" thay cho vật.",
-    "explanation": "\"Which\" dùng để thay thế cho vật."
+    "correctIndex": 3,
+    "correctAnswer": "whose",
+    "hint": "Danh từ \"research\" thuộc sở hữu của nhà sinh vật học biển.",
+    "explanation": "Dùng đại từ quan hệ sở hữu \"whose\" trước danh từ \"research\" (nghiên cứu của người đó)."
   },
   {
     "id": "Eng9_W17_Q8",
@@ -3763,17 +3763,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "If I had known about the traffic, I _____ left earlier.",
+    "question": "If she _____ her helmet properly, she wouldn't have suffered a head injury.",
     "options": [
-      "will have",
-      "would",
-      "had",
-      "would have"
+      "wears",
+      "wore",
+      "had worn",
+      "would wear"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "would have",
-    "hint": "Câu điều kiện loại 3.",
-    "explanation": "Câu điều kiện loại 3 dùng \"would have + V3\"."
+    "correctIndex": 2,
+    "correctAnswer": "had worn",
+    "hint": "Mệnh đề chính dùng \"wouldn't have + V3/ed\" (điều kiện loại 3).",
+    "explanation": "Câu điều kiện loại 3 giả định quá khứ: \"If + S + had + V3/ed, S + would(n't) have + V3/ed\"."
   },
   {
     "id": "Eng9_W17_Q9",
@@ -3784,17 +3784,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"Although technology has made life more convenient, some argue that it has also made people less connected to nature and to each other.\" What is the author's main point?",
+    "question": "Read: \"Before streetlights were introduced, city roads grew completely quiet after sunset as few residents dared to travel in the dark.\" What changed after streetlights appeared?",
     "options": [
-      "Technology has no effect on human connections",
-      "People were more connected to nature because of technology",
-      "Technology only brings benefits with no drawbacks",
-      "Technology brings both benefits and drawbacks to human life"
+      "Residents stopped working during daylight hours.",
+      "Cities banned all forms of outdoor lighting.",
+      "Traffic jams disappeared completely from every street.",
+      "People could move around the city more safely at night."
     ],
     "correctIndex": 3,
-    "correctAnswer": "Technology brings both benefits and drawbacks to human life",
-    "hint": "Cấu trúc nhượng bộ báo hiệu hai mặt.",
-    "explanation": "Công nghệ có cả mặt lợi và mặt hại."
+    "correctAnswer": "People could move around the city more safely at night.",
+    "hint": "Suy luận từ hệ quả trước khi có đèn đường (\"few residents dared to travel in the dark\").",
+    "explanation": "Trước khi có đèn đường ít người dám ra ngoài ban đêm vì tối; suy ra khi có đèn đường, việc đi lại ban đêm trở nên an toàn hơn."
   },
   {
     "id": "Eng9_W17_Q10",
@@ -3805,17 +3805,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence that correctly turns this into the passive: \"They should have informed us earlier.\"",
+    "question": "It is widely _____ that early vaccination dramatically reduced childhood diseases.",
     "options": [
-      "We should have been informed earlier.",
-      "We should be informed earlier.",
-      "We should have informed earlier.",
-      "We should had been informed earlier."
+      "acknowledged",
+      "acknowledge",
+      "to acknowledge",
+      "acknowledging"
     ],
     "correctIndex": 0,
-    "correctAnswer": "We should have been informed earlier.",
-    "hint": "Bị động với \"should have + V3\".",
-    "explanation": "\"Should have + V3\" chuyển thành \"should have been + V3\"."
+    "correctAnswer": "acknowledged",
+    "hint": "Cấu trúc bị động khách quan: \"It is + V3/ed + that...\".",
+    "explanation": "Cấu trúc bị động không ngôi \"It is widely acknowledged that...\" (Người ta công nhận rộng rãi rằng...)."
   },
   {
     "id": "Eng9_W18_Q1",
@@ -3826,17 +3826,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "The air in the countryside is usually _____ than in big cities.",
+    "question": "Walking through the peaceful _____ fields always makes me feel refreshed.",
     "options": [
-      "fresh than",
-      "more fresh",
-      "fresher",
-      "freshest"
+      "paddy",
+      "traffic",
+      "factory",
+      "concrete"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "fresher",
-    "hint": "Tính từ ngắn thêm \"-er\".",
-    "explanation": "\"Fresh\" thêm \"-er\" để so sánh hơn."
+    "correctIndex": 0,
+    "correctAnswer": "paddy",
+    "hint": "Cụm từ quen thuộc chỉ \"cánh đồng lúa\" ở nông thôn Việt Nam.",
+    "explanation": "\"paddy fields\" nghĩa là cánh đồng lúa nước, hình ảnh đặc trưng của làng quê Việt Nam."
   },
   {
     "id": "Eng9_W18_Q2",
@@ -3847,17 +3847,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "One way to cope with pressure is to talk to someone you _____.",
+    "question": "I can't _____ with all these extra assignments due on the same day.",
     "options": [
-      "suspect",
-      "trust",
-      "distrust",
-      "ignore"
+      "dream",
+      "belong",
+      "agree",
+      "cope"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "trust",
-    "hint": "Chia sẻ với người tin cậy.",
-    "explanation": "Nói chuyện với người mình tin tưởng để đối phó áp lực."
+    "correctIndex": 3,
+    "correctAnswer": "cope",
+    "hint": "Động từ đi với giới từ \"with\" nghĩa là \"đối phó, xoay xở\".",
+    "explanation": "\"cope with something\" nghĩa là đối phó, giải quyết tình huống khó khăn hoặc áp lực."
   },
   {
     "id": "Eng9_W18_Q3",
@@ -3868,17 +3868,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "The printing press was one of the _____ inventions in human history.",
+    "question": "The microscope is one of the most useful scientific _____ ever made.",
     "options": [
-      "importanter",
-      "more important",
-      "most important",
-      "importantest"
+      "accidents",
+      "traditions",
+      "instruments",
+      "holidays"
     ],
     "correctIndex": 2,
-    "correctAnswer": "most important",
-    "hint": "So sánh nhất với tính từ dài.",
-    "explanation": "\"Most important\" là dạng so sánh nhất."
+    "correctAnswer": "instruments",
+    "hint": "Danh từ nghĩa là \"dụng cụ, thiết bị (khoa học)\".",
+    "explanation": "Kính hiển vi là một dụng cụ khoa học (\"scientific instrument\") quan trọng."
   },
   {
     "id": "Eng9_W18_Q4",
@@ -3889,17 +3889,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "The main cause of climate change is the increase in _____ gases.",
+    "question": "Because of the prolonged heatwave, several reservoirs have almost _____ dry.",
     "options": [
-      "oxygen",
-      "noble",
-      "nitrogen",
-      "greenhouse"
+      "kept",
+      "made",
+      "run",
+      "got"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "greenhouse",
-    "hint": "Khí nhà kính gây biến đổi khí hậu.",
-    "explanation": "Khí nhà kính là nguyên nhân chính gây biến đổi khí hậu."
+    "correctIndex": 2,
+    "correctAnswer": "run",
+    "hint": "Cụm từ \"cạn kiệt nước\": \"run _____\".",
+    "explanation": "\"run dry\" nghĩa là cạn khô (hồ, sông, giếng nước) do nắng nóng kéo dài."
   },
   {
     "id": "Eng9_W18_Q5",
@@ -3910,17 +3910,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Direct: \"Don't touch that wire!\" the teacher said. Reported: The teacher told us _____ that wire.",
+    "question": "Nam promised _____ late for the group presentation again.",
     "options": [
-      "not to touch",
-      "not touch",
-      "to not touch",
-      "don't touch"
+      "to not being",
+      "not to be",
+      "don't be",
+      "not being"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "not to touch",
-    "hint": "Mệnh lệnh phủ định: not to + V.",
-    "explanation": "Mệnh lệnh phủ định tường thuật bằng \"not to + V nguyên thể\"."
+    "correctIndex": 1,
+    "correctAnswer": "not to be",
+    "hint": "Cấu trúc phủ định với \"promise\": \"promise not to V\".",
+    "explanation": "Động từ tường thuật \"promise\" đi với động từ nguyên mẫu có \"to\"; dạng phủ định là \"not to be\"."
   },
   {
     "id": "Eng9_W18_Q6",
@@ -3931,17 +3931,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct passive sentence with a modal verb.",
+    "question": "The old town hall is currently _____ into a modern youth cultural centre.",
     "options": [
-      "This medicine must be took twice a day.",
-      "This medicine must be take twice a day.",
-      "This medicine must be taken twice a day.",
-      "This medicine must taken twice a day."
+      "been converted",
+      "to convert",
+      "converting",
+      "being converted"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "This medicine must be taken twice a day.",
-    "hint": "Bị động với động từ khuyết thiếu.",
-    "explanation": "\"Modal + be + V3\" là cấu trúc bị động với động từ khuyết thiếu."
+    "correctIndex": 3,
+    "correctAnswer": "being converted",
+    "hint": "Hiện tại tiếp diễn thể bị động: \"is being + V3/ed\".",
+    "explanation": "Có \"is currently\" và chủ ngữ là vật chịu tác động, nên dùng bị động hiện tại tiếp diễn \"being converted\"."
   },
   {
     "id": "Eng9_W18_Q7",
@@ -3952,17 +3952,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "I know a boy _____ father is a famous singer.",
+    "question": "The engineers to _____ we sent our solar car design gave helpful feedback.",
     "options": [
-      "whom",
-      "whose",
       "who",
-      "which"
+      "which",
+      "whom",
+      "whose"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "whose",
-    "hint": "\"Whose\" chỉ sở hữu.",
-    "explanation": "\"Whose\" dùng để chỉ quan hệ sở hữu."
+    "correctIndex": 2,
+    "correctAnswer": "whom",
+    "hint": "Đại từ quan hệ chỉ người đứng ngay sau giới từ \"to\".",
+    "explanation": "Ngay sau giới từ (\"to\") khi thay cho danh từ chỉ người (\"The engineers\"), bắt buộc dùng \"whom\"."
   },
   {
     "id": "Eng9_W18_Q8",
@@ -3973,17 +3973,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "If I were you, I _____ apologise to her.",
+    "question": "_____ you unplug unused chargers, they still consume a small amount of electricity.",
     "options": [
-      "will",
-      "am",
-      "had",
-      "would"
+      "Unless",
+      "Provided",
+      "Because",
+      "If"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "would",
-    "hint": "\"If I were you\" là cấu trúc cố định.",
-    "explanation": "Cấu trúc cố định \"If I were you, I would...\"."
+    "correctIndex": 0,
+    "correctAnswer": "Unless",
+    "hint": "Từ nối mang nghĩa \"trừ khi\" (nếu không).",
+    "explanation": "\"Unless = If ... not\": Trừ khi bạn rút các cục sạc không dùng, chúng vẫn tiêu thụ một lượng điện nhỏ."
   },
   {
     "id": "Eng9_W18_Q9",
@@ -3994,17 +3994,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"Although the initial cost of renewable energy infrastructure can be high, the long-term savings and environmental benefits often outweigh this upfront investment.\" What is the author's conclusion?",
+    "question": "Hardly _____ the astronauts left the capsule when journalists crowded around them.",
     "options": [
-      "Renewable energy is always cheaper to install than fossil fuels",
-      "The long-term advantages of renewable energy generally justify its initial costs",
-      "The environmental benefits of renewable energy are not significant",
-      "Renewable energy infrastructure never saves money in the long run"
+      "have",
+      "had",
+      "did",
+      "were"
     ],
     "correctIndex": 1,
-    "correctAnswer": "The long-term advantages of renewable energy generally justify its initial costs",
-    "hint": "\"Outweigh\" nghĩa là vượt trội hơn.",
-    "explanation": "Lợi ích lâu dài thường lớn hơn chi phí ban đầu."
+    "correctAnswer": "had",
+    "hint": "Cấu trúc đảo ngữ \"Hardly + had + S + V3/ed + when + S + V2/ed\".",
+    "explanation": "\"Hardly ... when ...\" dùng đảo ngữ với thì quá khứ hoàn thành: \"Hardly had the astronauts left ...\"."
   },
   {
     "id": "Eng9_W18_Q10",
@@ -4015,17 +4015,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with a correct reduced relative clause.",
+    "question": "Read: \"While ecotourism protects delicate coral reefs from mass tourism, strict limits on visitor numbers remain essential.\" What is the main condition for success?",
     "options": [
-      "The man stood at the door is my uncle.",
-      "The man who standing at the door is my uncle.",
-      "The man stands at the door is my uncle.",
-      "The man standing at the door is my uncle."
+      "Coral reefs must be moved to local aquariums.",
+      "All boats must stop visiting the coast forever.",
+      "Tourists should be allowed without any rules.",
+      "Visitor numbers must be carefully controlled."
     ],
     "correctIndex": 3,
-    "correctAnswer": "The man standing at the door is my uncle.",
-    "hint": "Rút gọn mệnh đề quan hệ chủ động bằng V-ing.",
-    "explanation": "Mệnh đề quan hệ chủ động rút gọn thành cụm phân từ hiện tại."
+    "correctAnswer": "Visitor numbers must be carefully controlled.",
+    "hint": "Đọc kỹ vế \"strict limits on visitor numbers remain essential\".",
+    "explanation": "Tác giả nhấn mạnh điều kiện thiết yếu để bảo vệ rạn san hô là phải kiểm soát chặt chẽ số lượng du khách."
   },
   {
     "id": "Eng9_W19_Q1",
@@ -5716,17 +5716,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Urbanization refers to the process of _____.",
+    "question": "Expanding the metro line will help reduce daily traffic _____ during rush hour.",
     "options": [
-      "more people moving to live in cities",
-      "people moving away from cities",
-      "building more farms",
-      "reducing city populations"
+      "decoration",
+      "competition",
+      "celebration",
+      "congestion"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "more people moving to live in cities",
-    "hint": "Đô thị hoá là quá trình dân số thành phố tăng.",
-    "explanation": "\"Urbanization\" là quá trình dân số thành phố tăng lên."
+    "correctIndex": 3,
+    "correctAnswer": "congestion",
+    "hint": "Danh từ chỉ tình trạng \"tắc nghẽn giao thông\".",
+    "explanation": "\"traffic congestion\" nghĩa là tình trạng ùn tắc giao thông vào giờ cao điểm."
   },
   {
     "id": "Eng9_W27_Q2",
@@ -5737,17 +5737,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "When choosing a career, it is important to consider your _____ and skills.",
+    "question": "Students should develop good _____ skills to stay calm and meet deadlines at work.",
     "options": [
-      "interests",
-      "weather preferences",
-      "neighbours",
-      "shoe size"
+      "sightseeing",
+      "time-management",
+      "sunbathing",
+      "handicraft"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "interests",
-    "hint": "Sở thích và kĩ năng quyết định nghề phù hợp.",
-    "explanation": "Sở thích và kĩ năng là yếu tố quan trọng khi chọn nghề."
+    "correctIndex": 1,
+    "correctAnswer": "time-management",
+    "hint": "Kỹ năng liên quan đến việc sắp xếp thời gian hợp lý.",
+    "explanation": "\"time-management skills\" (kỹ năng quản lý thời gian) giúp giữ bình tĩnh và hoàn thành đúng hạn."
   },
   {
     "id": "Eng9_W27_Q3",
@@ -5758,17 +5758,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "I wish I _____ taller.",
+    "question": "I wish my neighbourhood _____ more quiet parks for children to play in.",
     "options": [
-      "am",
-      "were",
-      "was being",
-      "will be"
+      "will have",
+      "had",
+      "having",
+      "has"
     ],
     "correctIndex": 1,
-    "correctAnswer": "were",
-    "hint": "Wish + quá khứ đơn cho hiện tại.",
-    "explanation": "Cấu trúc \"wish + were\" diễn tả ước muốn trái thực tế."
+    "correctAnswer": "had",
+    "hint": "Câu ước cho điều không có thật ở hiện tại: \"wish + S + V2/ed\".",
+    "explanation": "Ước một điều khác với thực tế hiện tại dùng thì quá khứ đơn sau \"wish\": \"I wish my neighbourhood had ...\"."
   },
   {
     "id": "Eng9_W27_Q4",
@@ -5779,17 +5779,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Recycling helps reduce the amount of _____ sent to landfills.",
+    "question": "Remember to sort household _____ into organic, recyclable, and general bins.",
     "options": [
+      "weather",
       "waste",
-      "sunlight",
-      "water for drinking",
-      "electricity"
+      "steam",
+      "noise"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "correctAnswer": "waste",
-    "hint": "Tái chế giúp giảm rác thải.",
-    "explanation": "Tái chế giúp giảm lượng rác thải đưa tới bãi chôn lấp."
+    "hint": "Danh từ nghĩa là \"rác thải (sinh hoạt)\".",
+    "explanation": "\"household waste\" nghĩa là rác thải sinh hoạt trong gia đình cần được phân loại."
   },
   {
     "id": "Eng9_W27_Q5",
@@ -5800,17 +5800,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence about urban problems.",
+    "question": "She turned _____ the job offer because the office was too far from her hometown.",
     "options": [
-      "The faster a city grows, more infrastructure it needs.",
-      "The faster a city grows, the more infrastructure it needs.",
-      "The faster a city grows, the most infrastructure it needs.",
-      "Faster a city grows, the more infrastructure it needs."
+      "on",
+      "into",
+      "down",
+      "up"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "The faster a city grows, the more infrastructure it needs.",
-    "hint": "Cấu trúc song song \"the...the...\".",
-    "explanation": "Cấu trúc song song diễn tả quan hệ tỉ lệ thuận."
+    "correctIndex": 2,
+    "correctAnswer": "down",
+    "hint": "Cụm động từ mang nghĩa \"từ chối (lời mời làm việc)\".",
+    "explanation": "\"turn down\" nghĩa là từ chối một lời đề nghị hoặc cơ hội việc làm."
   },
   {
     "id": "Eng9_W27_Q6",
@@ -5821,17 +5821,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence about career planning.",
+    "question": "Lan would rather her classmates _____ litter around the school courtyard.",
     "options": [
-      "It is advisable to gained work experience before deciding on a long-term career.",
-      "It is advisable to gain work experience before deciding on a long-term career.",
-      "It is advisable that gain work experience before deciding on a long-term career.",
-      "It is advisable gaining work experience before deciding on a long-term career."
+      "don't drop",
+      "not drop",
+      "didn't drop",
+      "won't drop"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "It is advisable to gain work experience before deciding on a long-term career.",
-    "hint": "\"It is advisable to + V nguyên thể\".",
-    "explanation": "Cấu trúc \"It is advisable to + V\" diễn tả lời khuyên."
+    "correctIndex": 2,
+    "correctAnswer": "didn't drop",
+    "hint": "\"would rather + S2 + V2/ed\" khi muốn người khác làm/không làm gì ở hiện tại.",
+    "explanation": "Khi có chủ ngữ thứ hai sau \"would rather\", động từ chia quá khứ đơn mang nghĩa mong muốn ở hiện tại: \"didn't drop\"."
   },
   {
     "id": "Eng9_W27_Q7",
@@ -5842,17 +5842,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence expressing a wish about someone else's behaviour.",
+    "question": "Knowing English fluently gives young graduates a clear advantage when _____ for international jobs.",
     "options": [
-      "I wish you stopped making so much noise.",
-      "I wish you would stop making so much noise.",
-      "I wish you will stop making so much noise.",
-      "I wish you stop making so much noise."
+      "to apply",
+      "apply",
+      "applied",
+      "applying"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "I wish you would stop making so much noise.",
-    "hint": "\"Wish + would\" cho sự bực bội.",
-    "explanation": "Cấu trúc \"wish + would\" diễn tả bực bội về hành động người khác."
+    "correctIndex": 3,
+    "correctAnswer": "applying",
+    "hint": "Rút gọn mệnh đề trạng ngữ chủ động sau liên từ \"when\".",
+    "explanation": "Sau \"when\" rút gọn cùng chủ ngữ mang nghĩa chủ động dùng V-ing: \"when applying for international jobs\"."
   },
   {
     "id": "Eng9_W27_Q8",
@@ -5863,17 +5863,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "The term \"biodegradable\" describes materials that _____.",
+    "question": "The youth club was set _____ last spring to tutor disadvantaged primary students.",
     "options": [
-      "last forever without decomposing",
-      "cannot be recycled",
-      "are always made of plastic",
-      "can break down naturally over time"
+      "up",
+      "off",
+      "away",
+      "out"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "can break down naturally over time",
-    "hint": "Vật liệu tự phân huỷ theo thời gian.",
-    "explanation": "\"Biodegradable\" mô tả vật liệu tự phân huỷ tự nhiên."
+    "correctIndex": 0,
+    "correctAnswer": "up",
+    "hint": "Cụm động từ mang nghĩa \"thành lập (một tổ chức/câu lạc bộ)\".",
+    "explanation": "\"set up\" (bị động: \"be set up\") nghĩa là thành lập, sáng lập một câu lạc bộ hay tổ chức."
   },
   {
     "id": "Eng9_W27_Q9",
@@ -5884,17 +5884,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"As cities continue to expand, urban planners face the challenge of balancing economic growth with the need for green spaces and affordable housing.\" What challenge is described?",
+    "question": "Read: \"Many cities are turning abandoned railways into shaded walking paths, which cools dense neighbourhoods and encourages active commuting.\" What is one benefit mentioned?",
     "options": [
-      "Finding a balance between multiple competing needs in city development",
-      "Removing all green spaces to build more housing",
-      "Only focusing on economic growth in cities",
-      "Ignoring the need for affordable housing"
+      "It forces residents to buy larger private cars.",
+      "It lowers temperatures in crowded city areas.",
+      "It increases the number of freight trains daily.",
+      "It destroys every public park in the city centre."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Finding a balance between multiple competing needs in city development",
-    "hint": "\"Balancing... with...\" cần cân bằng nhiều yếu tố.",
-    "explanation": "Thách thức là cân bằng giữa kinh tế, không gian xanh và nhà ở."
+    "correctIndex": 1,
+    "correctAnswer": "It lowers temperatures in crowded city areas.",
+    "hint": "Chú ý cụm \"cools dense neighbourhoods\".",
+    "explanation": "Đoạn văn nêu rõ việc biến đường ray bỏ hoang thành lối đi rợp bóng cây giúp làm mát các khu dân cư đông đúc."
   },
   {
     "id": "Eng9_W27_Q10",
@@ -5905,17 +5905,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"Although recycling is a valuable practice, experts emphasise that reducing consumption in the first place is even more effective in tackling the waste crisis.\" What is being emphasised?",
+    "question": "If only I _____ the career workshop yesterday; the speakers shared really practical tips.",
     "options": [
-      "Preventing waste through reduced consumption is more effective than recycling alone",
-      "Recycling is more effective than reducing consumption",
-      "Consumption should be increased to solve the waste crisis",
-      "Recycling is not a valuable practice at all"
+      "hadn't missed",
+      "haven't missed",
+      "didn't miss",
+      "wouldn't miss"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Preventing waste through reduced consumption is more effective than recycling alone",
-    "hint": "\"Even more effective\" cho thấy thứ tự ưu tiên.",
-    "explanation": "Giảm tiêu thụ ngay từ đầu hiệu quả hơn cả tái chế."
+    "correctAnswer": "hadn't missed",
+    "hint": "\"If only\" diễn tả sự tiếc nuối về sự việc đã xảy ra (\"yesterday\").",
+    "explanation": "Tiếc nuối điều đã xảy ra trong quá khứ dùng \"If only + S + had(n't) + V3/ed\": \"hadn't missed\"."
   },
   {
     "id": "Eng9_W28_Q1",
@@ -6766,17 +6766,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Direct: \"Please help me,\" she said. Reported: She asked me _____ her.",
+    "question": "The librarian warned us _____ too loudly inside the reading room.",
     "options": [
-      "to help",
-      "help",
-      "helped",
-      "helping"
+      "not to talk",
+      "not talking",
+      "don't talk",
+      "to not talking"
     ],
     "correctIndex": 0,
-    "correctAnswer": "to help",
-    "hint": "Lời yêu cầu tường thuật bằng \"to + V\".",
-    "explanation": "Lời yêu cầu lịch sự tường thuật bằng \"asked + tân ngữ + to + V\"."
+    "correctAnswer": "not to talk",
+    "hint": "Cấu trúc \"warn sb not to V\".",
+    "explanation": "Động từ tường thuật \"warn somebody not to do something\" nghĩa là cảnh báo ai không làm gì."
   },
   {
     "id": "Eng9_W32_Q2",
@@ -6787,17 +6787,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Never _____ seen such a beautiful sunset.",
+    "question": "Seldom _____ such dedication from a group of volunteer students.",
     "options": [
-      "I had",
-      "had I",
-      "have I",
-      "I have"
+      "I have seen",
+      "I saw",
+      "have seen I",
+      "have I seen"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "have I",
-    "hint": "Đảo ngữ với \"Never\".",
-    "explanation": "Khi câu bắt đầu bằng \"Never\" cần đảo ngữ."
+    "correctIndex": 3,
+    "correctAnswer": "have I seen",
+    "hint": "Trạng từ phủ định \"Seldom\" đứng đầu câu gây đảo ngữ.",
+    "explanation": "Đảo ngữ với \"Seldom\": \"Seldom + trợ động từ + S + V\", nên dùng \"have I seen\"."
   },
   {
     "id": "Eng9_W32_Q3",
@@ -6808,17 +6808,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "She enjoys _____ novels in her free time.",
+    "question": "My sister denied _____ my password without asking permission first.",
     "options": [
-      "read",
-      "to read",
-      "reads",
-      "reading"
+      "used",
+      "to use",
+      "using",
+      "use"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "reading",
-    "hint": "\"Enjoy\" theo sau bởi V-ing.",
-    "explanation": "Động từ \"enjoy\" luôn theo sau bởi V-ing."
+    "correctIndex": 2,
+    "correctAnswer": "using",
+    "hint": "Sau động từ \"deny\" luôn là danh động từ (V-ing).",
+    "explanation": "\"deny + V-ing\" nghĩa là phủ nhận đã làm việc gì: \"denied using\"."
   },
   {
     "id": "Eng9_W32_Q4",
@@ -6829,17 +6829,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "If I _____ you, I wouldn't worry so much.",
+    "question": "By the end of next week, our team _____ the final video presentation.",
     "options": [
-      "will be",
-      "were",
-      "was being",
-      "am"
+      "is editing",
+      "edited",
+      "has edited",
+      "will have edited"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "were",
-    "hint": "Câu điều kiện loại 2 dùng \"were\".",
-    "explanation": "Trong điều kiện loại 2, dùng \"were\" cho mọi ngôi."
+    "correctIndex": 3,
+    "correctAnswer": "will have edited",
+    "hint": "\"By the end of next week\" là dấu hiệu thì tương lai hoàn thành.",
+    "explanation": "Dùng tương lai hoàn thành (\"will have + V3/ed\") cho hành động hoàn tất trước một mốc trong tương lai."
   },
   {
     "id": "Eng9_W32_Q5",
@@ -6850,17 +6850,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Direct: \"Did you see the movie?\" he asked me. Reported: He asked me if I _____ the movie.",
+    "question": "No sooner had the bell rung _____ the students rushed out to the playground.",
     "options": [
-      "have seen",
-      "had seen",
-      "saw",
-      "see"
+      "than",
+      "then",
+      "that",
+      "when"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "had seen",
-    "hint": "Quá khứ đơn lùi thành quá khứ hoàn thành.",
-    "explanation": "Quá khứ đơn lùi thành quá khứ hoàn thành trong câu tường thuật."
+    "correctIndex": 0,
+    "correctAnswer": "than",
+    "hint": "Cặp liên từ cố định với \"No sooner ...\".",
+    "explanation": "Cấu trúc đảo ngữ cố định là \"No sooner + had + S + V3/ed + than + S + V2/ed\" (ngay khi... thì...)."
   },
   {
     "id": "Eng9_W32_Q6",
@@ -6871,17 +6871,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence with correct inversion after \"Only after\".",
+    "question": "I regret _____ you that your application for the summer camp was unsuccessful.",
     "options": [
-      "Only after the exam she did feel relaxed.",
-      "Only after the exam did she feel relaxed.",
-      "Only after the exam she felt relaxed.",
-      "Only after the exam did she felt relaxed."
+      "informing",
+      "to inform",
+      "inform",
+      "informed"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Only after the exam did she feel relaxed.",
-    "hint": "Đảo ngữ sau \"Only after\".",
-    "explanation": "Khi \"Only after\" đứng đầu câu, mệnh đề chính đảo ngữ."
+    "correctAnswer": "to inform",
+    "hint": "\"regret + to V\" dùng khi thông báo một tin xấu.",
+    "explanation": "\"regret to V\" (thường đi với tell/inform/say) nghĩa là rất tiếc phải thông báo điều gì đó."
   },
   {
     "id": "Eng9_W32_Q7",
@@ -6892,17 +6892,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence with a verb that can take both gerund and infinitive with different meanings.",
+    "question": "The tourist wondered _____ the night market stayed open until midnight.",
     "options": [
-      "I remember to lock the door before leaving, but I did it.",
-      "I remember lock the door before leaving.",
-      "I remember locking the door before leaving.",
-      "I remembered locking the door means I will lock it later."
+      "what",
+      "which",
+      "whom",
+      "whether"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "I remember locking the door before leaving.",
-    "hint": "\"Remember + V-ing\" khác \"remember + to V\".",
-    "explanation": "\"Remember + V-ing\" nghĩa là nhớ lại việc đã làm."
+    "correctIndex": 3,
+    "correctAnswer": "whether",
+    "hint": "Tường thuật câu hỏi Yes/No với động từ \"wonder\".",
+    "explanation": "Dùng \"whether\" (hoặc \"if\") để tường thuật câu hỏi Yes/No: \"wondered whether ... stayed open\"."
   },
   {
     "id": "Eng9_W32_Q8",
@@ -6913,17 +6913,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct mixed conditional (past condition, present result).",
+    "question": "If he hadn't forgotten his passport at home, he _____ on the flight to Singapore right now.",
     "options": [
-      "If I hadn't missed the flight, I would be at home now.",
-      "If I didn't miss the flight, I would be at home now.",
-      "If I hadn't missed the flight, I would have been at home now.",
-      "If I haven't missed the flight, I would be at home now."
+      "will be",
+      "had been",
+      "would have been",
+      "would be"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "If I hadn't missed the flight, I would be at home now.",
-    "hint": "Điều kiện quá khứ, kết quả hiện tại.",
-    "explanation": "Câu điều kiện hỗn hợp: quá khứ hoàn thành - kết quả hiện tại."
+    "correctIndex": 3,
+    "correctAnswer": "would be",
+    "hint": "Điều kiện hỗn hợp: giả định quá khứ (\"hadn't forgotten\"), kết quả hiện tại (\"right now\").",
+    "explanation": "Mệnh đề kết quả có \"right now\" nên dùng điều kiện loại 2 ở vế chính: \"would be\"."
   },
   {
     "id": "Eng9_W32_Q9",
@@ -6934,17 +6934,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Direct: \"You should have told me earlier,\" she said to him. Reported: She told him that _____ told her earlier.",
+    "question": "Not only _____ solar energy cut electricity bills, but it also lowers carbon emissions.",
     "options": [
-      "he had",
-      "he should",
-      "he would have",
-      "he should have"
+      "has",
+      "is",
+      "did",
+      "does"
     ],
     "correctIndex": 3,
-    "correctAnswer": "he should have",
-    "hint": "\"Should have + V3\" giữ nguyên khi tường thuật.",
-    "explanation": "Động từ khuyết thiếu hoàn thành thường giữ nguyên khi tường thuật."
+    "correctAnswer": "does",
+    "hint": "Đảo ngữ với \"Not only\" ở thì hiện tại đơn, động từ thường \"cut\".",
+    "explanation": "Chủ ngữ số ít không đếm được \"solar energy\" + động từ thường \"cut\" (hiện tại đơn) khi đảo ngữ cần trợ động từ \"does\"."
   },
   {
     "id": "Eng9_W32_Q10",
@@ -6955,17 +6955,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct combination of tenses in a complex narrative.",
+    "question": "Having _____ his English pronunciation for months, Minh spoke confidently at the debate.",
     "options": [
-      "By the time the ambulance arrives, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by."
+      "practised",
+      "practise",
+      "to practise",
+      "practising"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
-    "hint": "Quá khứ hoàn thành bị động cho hành động trước đó.",
-    "explanation": "Câu cần quá khứ hoàn thành bị động vì hành động xảy ra trước mốc quá khứ khác."
+    "correctIndex": 0,
+    "correctAnswer": "practised",
+    "hint": "Phân từ hoàn thành chủ động: \"Having + V3/ed\".",
+    "explanation": "Cấu trúc \"Having + V3/ed\" diễn tả hành động xảy ra trước hành động chính trong câu."
   },
   {
     "id": "Eng9_W33_Q1",
@@ -6976,17 +6976,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A \"hamlet\" is a very small _____.",
+    "question": "Nobody called while I was out shopping, _____?",
     "options": [
-      "country",
-      "continent",
-      "city",
-      "village"
+      "did he",
+      "did they",
+      "wasn't it",
+      "didn't they"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "village",
-    "hint": "\"Hamlet\" nghĩa là xóm/ấp nhỏ.",
-    "explanation": "\"Hamlet\" là một làng, xóm rất nhỏ."
+    "correctIndex": 1,
+    "correctAnswer": "did they",
+    "hint": "Chủ ngữ \"Nobody\" mang nghĩa phủ định; đại từ thay thế trong câu hỏi đuôi là \"they\".",
+    "explanation": "\"Nobody\" mang nghĩa phủ định ở thì quá khứ đơn, nên câu hỏi đuôi ở dạng khẳng định và dùng \"they\": \"did they?\""
   },
   {
     "id": "Eng9_W33_Q2",
@@ -6997,17 +6997,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Urbanization refers to the process of _____.",
+    "question": "When I was tidying the attic, I came _____ an old photo album from 1995.",
     "options": [
-      "building more farms",
-      "people moving away from cities",
-      "reducing city populations",
-      "more people moving to live in cities"
+      "down",
+      "across",
+      "over",
+      "along"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "more people moving to live in cities",
-    "hint": "Đô thị hoá là quá trình dân số thành phố tăng.",
-    "explanation": "\"Urbanization\" là quá trình dân số thành phố tăng."
+    "correctIndex": 1,
+    "correctAnswer": "across",
+    "hint": "Cụm động từ nghĩa là \"tình cờ tìm thấy\".",
+    "explanation": "\"come across something\" nghĩa là tình cờ bắt gặp hoặc tìm thấy thứ gì đó."
   },
   {
     "id": "Eng9_W33_Q3",
@@ -7018,17 +7018,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "ASEAN stands for the Association of _____ Nations.",
+    "question": "Hoi An Ancient Town is famous _____ its colourful lanterns and historic merchant houses.",
     "options": [
-      "Southeast Asian",
-      "Central African",
-      "South American",
-      "Northern European"
+      "with",
+      "for",
+      "at",
+      "about"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Southeast Asian",
-    "hint": "ASEAN là Hiệp hội các quốc gia Đông Nam Á.",
-    "explanation": "ASEAN là Hiệp hội các quốc gia Đông Nam Á."
+    "correctIndex": 1,
+    "correctAnswer": "for",
+    "hint": "Giới từ đi sau tính từ \"famous\".",
+    "explanation": "Cấu trúc \"be famous for something\" nghĩa là nổi tiếng về điều gì."
   },
   {
     "id": "Eng9_W33_Q4",
@@ -7039,17 +7039,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "She enjoys _____ novels in her free time.",
+    "question": "Remember _____ off the air conditioner before leaving the classroom.",
     "options": [
-      "reading",
-      "to read",
-      "read",
-      "reads"
+      "switching",
+      "switched",
+      "switch",
+      "to switch"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "reading",
-    "hint": "\"Enjoy\" theo sau bởi V-ing.",
-    "explanation": "Động từ \"enjoy\" theo sau bởi V-ing."
+    "correctIndex": 3,
+    "correctAnswer": "to switch",
+    "hint": "\"remember + to V\" nghĩa là nhớ phải làm gì (chưa làm).",
+    "explanation": "Nhắc nhở ai nhớ làm một việc cần thiết trong tương lai dùng \"remember + to V\": \"to switch off\"."
   },
   {
     "id": "Eng9_W33_Q5",
@@ -7060,17 +7060,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Direct: \"I will help you,\" he said. Reported: He said (that) he _____ help me.",
+    "question": "Her voice was _____ soft that the students in the back row could barely hear her.",
     "options": [
-      "can",
-      "will",
-      "shall",
-      "would"
+      "too",
+      "such",
+      "so",
+      "very"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "would",
-    "hint": "\"Will\" lùi thành \"would\".",
-    "explanation": "Trong câu tường thuật, \"will\" lùi thành \"would\"."
+    "correctIndex": 2,
+    "correctAnswer": "so",
+    "hint": "Cấu trúc \"_____ + tính từ + that + mệnh đề\".",
+    "explanation": "Trước tính từ đơn \"soft\" theo sau bởi \"that\" luôn dùng \"so\": \"so soft that ...\"."
   },
   {
     "id": "Eng9_W33_Q6",
@@ -7081,17 +7081,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence with a verb that can take both gerund and infinitive with different meanings.",
+    "question": "The new bridge _____ across the river will shorten the commute by twenty minutes.",
     "options": [
-      "I remember locking the door before leaving.",
-      "I remember to lock the door before leaving, but I did it.",
-      "I remember lock the door before leaving.",
-      "I remembered locking the door means I will lock it later."
+      "built",
+      "building",
+      "to build",
+      "builds"
     ],
     "correctIndex": 0,
-    "correctAnswer": "I remember locking the door before leaving.",
-    "hint": "\"Remember + V-ing\" khác \"remember + to V\".",
-    "explanation": "\"Remember + V-ing\" nghĩa là nhớ lại việc đã làm."
+    "correctAnswer": "built",
+    "hint": "Rút gọn mệnh đề quan hệ bị động (\"which was built\").",
+    "explanation": "Cây cầu \"được xây\" bắc qua sông nên rút gọn mệnh đề quan hệ bị động bằng quá khứ phân từ \"built\"."
   },
   {
     "id": "Eng9_W33_Q7",
@@ -7102,17 +7102,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence expressing a wish about someone else's behaviour.",
+    "question": "I wish our school _____ more field trips to heritage sites during the semester.",
     "options": [
-      "I wish you will stop making so much noise.",
-      "I wish you would stop making so much noise.",
-      "I wish you stop making so much noise.",
-      "I wish you stopped making so much noise."
+      "organises",
+      "would organise",
+      "has organised",
+      "is organising"
     ],
     "correctIndex": 1,
-    "correctAnswer": "I wish you would stop making so much noise.",
-    "hint": "\"Wish + would\" cho sự bực bội.",
-    "explanation": "Cấu trúc \"wish + would\" diễn tả bực bội về hành động người khác."
+    "correctAnswer": "would organise",
+    "hint": "Mong muốn sự thay đổi trong tương lai dùng \"wish + S + would + V\".",
+    "explanation": "\"wish + would + V\" thể hiện mong ước ai đó/tổ chức nào đó làm điều gì khác đi trong tương lai."
   },
   {
     "id": "Eng9_W33_Q8",
@@ -7123,17 +7123,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "The woman _____ lives next door is a doctor.",
+    "question": "The workshop was attended by students from ten countries, all of _____ spoke English fluently.",
     "options": [
-      "who",
-      "whose",
+      "whom",
       "which",
-      "whom"
+      "whose",
+      "who"
     ],
     "correctIndex": 0,
-    "correctAnswer": "who",
-    "hint": "\"Who\" thay cho người làm chủ ngữ.",
-    "explanation": "\"Who\" dùng để thay thế cho người làm chủ ngữ."
+    "correctAnswer": "whom",
+    "hint": "Đại từ quan hệ chỉ người đứng sau cụm lượng từ + \"of\".",
+    "explanation": "Sau giới từ \"of\" trong mệnh đề quan hệ thay cho người (\"students\"), bắt buộc dùng \"whom\"."
   },
   {
     "id": "Eng9_W33_Q9",
@@ -7144,17 +7144,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"Although recycling is a valuable practice, experts emphasise that reducing consumption in the first place is even more effective in tackling the waste crisis.\" What is being emphasised?",
+    "question": "Read: \"Digital dictionaries save time, yet teachers note that guessing word meanings from context still builds stronger reading skills.\" What is the teachers' view?",
     "options": [
-      "Recycling is more effective than reducing consumption",
-      "Recycling is not a valuable practice at all",
-      "Consumption should be increased to solve the waste crisis",
-      "Preventing waste through reduced consumption is more effective than recycling alone"
+      "Inferring meanings from context remains valuable.",
+      "Students should never read printed books again.",
+      "Vocabulary can only be learnt by memorising lists.",
+      "Digital dictionaries always give inaccurate definitions."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Preventing waste through reduced consumption is more effective than recycling alone",
-    "hint": "\"Even more effective\" cho thấy thứ tự ưu tiên.",
-    "explanation": "Giảm tiêu thụ ngay từ đầu hiệu quả hơn cả tái chế."
+    "correctIndex": 0,
+    "correctAnswer": "Inferring meanings from context remains valuable.",
+    "hint": "Đọc vế sau \"yet teachers note that ...\".",
+    "explanation": "Giáo viên cho rằng dù từ điển số tiết kiệm thời gian, việc đoán nghĩa từ ngữ cảnh vẫn giúp rèn kỹ năng đọc tốt hơn."
   },
   {
     "id": "Eng9_W33_Q10",
@@ -7165,17 +7165,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct use of the future perfect.",
+    "question": "Were I _____ the local council, I would invest heavily in protected bicycle lanes.",
     "options": [
-      "By 2030, scientists will have send several more missions to Mars.",
-      "By 2030, scientists will send several more missions to Mars.",
-      "By 2030, scientists have sent several more missions to Mars.",
-      "By 2030, scientists will have sent several more missions to Mars."
+      "to lead",
+      "led",
+      "leading",
+      "lead"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "By 2030, scientists will have sent several more missions to Mars.",
-    "hint": "Thì tương lai hoàn thành: will have + V3.",
-    "explanation": "Thì tương lai hoàn thành diễn tả hành động hoàn thành trước một mốc tương lai."
+    "correctIndex": 0,
+    "correctAnswer": "to lead",
+    "hint": "Đảo ngữ câu điều kiện loại 2: \"Were + S + to V, S + would + V\".",
+    "explanation": "Đảo ngữ điều kiện loại 2 với động từ thường dùng cấu trúc \"Were + S + to V\": \"Were I to lead ...\"."
   },
   {
     "id": "Eng9_W34_Q1",
@@ -7186,17 +7186,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Life in the countryside is often _____ than in the city.",
+    "question": "She rarely forgets to bring her reusable water bottle, _____?",
     "options": [
-      "more peaceful",
-      "peaceful than",
-      "most peaceful",
-      "peacefuler"
+      "doesn't she",
+      "does she",
+      "is she",
+      "did she"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "more peaceful",
-    "hint": "So sánh hơn với tính từ dài.",
-    "explanation": "\"Peaceful\" là tính từ dài, so sánh hơn dùng \"more peaceful\"."
+    "correctIndex": 1,
+    "correctAnswer": "does she",
+    "hint": "\"rarely\" mang nghĩa phủ định trong mệnh đề chính ở hiện tại đơn.",
+    "explanation": "Từ \"rarely\" tạo nghĩa phủ định nên câu hỏi đuôi phải khẳng định: \"does she?\""
   },
   {
     "id": "Eng9_W34_Q2",
@@ -7207,17 +7207,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A \"career counsellor\" helps students _____.",
+    "question": "Because of the heavy fog, the morning flight to Da Nang was _____ until noon.",
     "options": [
-      "cook meals",
-      "repair computers",
-      "drive vehicles",
-      "choose a suitable career path"
+      "harvested",
+      "delayed",
+      "recycled",
+      "improved"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "choose a suitable career path",
-    "hint": "Tư vấn hướng nghiệp.",
-    "explanation": "Người tư vấn hướng nghiệp giúp học sinh chọn con đường nghề nghiệp."
+    "correctIndex": 1,
+    "correctAnswer": "delayed",
+    "hint": "Động từ nghĩa là \"bị trì hoãn\" (nói về chuyến bay).",
+    "explanation": "\"be delayed\" nghĩa là bị hoãn lại do điều kiện thời tiết xấu như sương mù dày đặc."
   },
   {
     "id": "Eng9_W34_Q3",
@@ -7228,17 +7228,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A \"volunteer\" is someone who works _____ payment.",
+    "question": "Many teenagers take part _____ charity runs to raise funds for rural schools.",
     "options": [
-      "only for",
-      "against",
-      "without",
-      "to demand"
+      "for",
+      "on",
+      "in",
+      "at"
     ],
     "correctIndex": 2,
-    "correctAnswer": "without",
-    "hint": "Tình nguyện viên làm việc không lương.",
-    "explanation": "Tình nguyện viên làm việc không nhận tiền lương."
+    "correctAnswer": "in",
+    "hint": "Cụm từ cố định \"tham gia vào\": \"take part _____\".",
+    "explanation": "\"take part in\" nghĩa là tham gia vào một hoạt động hoặc sự kiện."
   },
   {
     "id": "Eng9_W34_Q4",
@@ -7249,17 +7249,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "If I _____ you, I wouldn't worry so much.",
+    "question": "He suggested _____ a study group to prepare for the Grade 10 entrance exam.",
     "options": [
-      "am",
-      "will be",
-      "were",
-      "was being"
+      "formed",
+      "form",
+      "to form",
+      "forming"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "were",
-    "hint": "Câu điều kiện loại 2 dùng \"were\".",
-    "explanation": "Trong điều kiện loại 2, dùng \"were\" cho mọi ngôi."
+    "correctIndex": 3,
+    "correctAnswer": "forming",
+    "hint": "Sau \"suggest\" (không có tân ngữ/mệnh đề) dùng V-ing.",
+    "explanation": "Cấu trúc \"suggest + V-ing\" dùng để đề xuất cùng làm việc gì: \"suggested forming\"."
   },
   {
     "id": "Eng9_W34_Q5",
@@ -7270,17 +7270,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the correct sentence about ASEAN cooperation.",
+    "question": "The ASEAN Scholarship enables talented students _____ their studies abroad.",
     "options": [
-      "ASEAN countries have agreed to cooperate on issues such as trade, education, and environmental protection.",
-      "ASEAN countries have agree to cooperate on issues such as trade, education, and environmental protection.",
-      "ASEAN countries has agreed to cooperate on issues such as trade, education, and environmental protection.",
-      "ASEAN countries have agreed cooperating on issues such as trade, education, and environmental protection."
+      "continuing",
+      "continued",
+      "to continue",
+      "continue"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "ASEAN countries have agreed to cooperate on issues such as trade, education, and environmental protection.",
-    "hint": "\"Agree to + V\".",
-    "explanation": "Cấu trúc \"agree to + V nguyên thể\" diễn tả sự đồng ý."
+    "correctIndex": 2,
+    "correctAnswer": "to continue",
+    "hint": "Cấu trúc \"enable sb + to V\".",
+    "explanation": "\"enable somebody to do something\" nghĩa là tạo điều kiện, cho phép ai làm gì."
   },
   {
     "id": "Eng9_W34_Q6",
@@ -7291,17 +7291,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Which sentence correctly uses \"provided that\"?",
+    "question": "You can borrow my laptop _____ you return it before Friday evening.",
     "options": [
-      "Tourists can visit the cave, provided they that wear proper safety equipment.",
-      "Tourists can visit the cave, provide that they wear proper safety equipment.",
-      "Tourists can visit the cave, provided that they wear proper safety equipment.",
-      "Tourists can visit the cave, provided that wear proper safety equipment."
+      "provided that",
+      "in case",
+      "even though",
+      "despite"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tourists can visit the cave, provided that they wear proper safety equipment.",
-    "hint": "\"Provided that\" + mệnh đề.",
-    "explanation": "\"Provided that\" nghĩa là \"miễn là\"."
+    "correctIndex": 0,
+    "correctAnswer": "provided that",
+    "hint": "Liên từ mang nghĩa \"với điều kiện là\" (tương đương \"if\").",
+    "explanation": "\"provided that\" nghĩa là với điều kiện là: \"bạn có thể mượn laptop với điều kiện trả trước tối thứ Sáu\"."
   },
   {
     "id": "Eng9_W34_Q7",
@@ -7312,17 +7312,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence with correct inversion after \"Only after\".",
+    "question": "Only when the final score was announced _____ the team start celebrating.",
     "options": [
-      "Only after the exam she did feel relaxed.",
-      "Only after the exam did she felt relaxed.",
-      "Only after the exam did she feel relaxed.",
-      "Only after the exam she felt relaxed."
+      "did",
+      "was",
+      "has",
+      "does"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Only after the exam did she feel relaxed.",
-    "hint": "Đảo ngữ sau \"Only after\".",
-    "explanation": "Khi \"Only after\" đứng đầu câu, mệnh đề chính đảo ngữ."
+    "correctIndex": 0,
+    "correctAnswer": "did",
+    "hint": "Đảo ngữ sau \"Only when + mệnh đề quá khứ đơn\".",
+    "explanation": "\"Only when\" ở đầu câu gây đảo ngữ ở mệnh đề chính; động từ \"start\" (nguyên thể) ở quá khứ cần trợ động từ \"did\"."
   },
   {
     "id": "Eng9_W34_Q8",
@@ -7333,17 +7333,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct mixed conditional (past condition, present result).",
+    "question": "We had better _____ the train tickets online today before they sell out.",
     "options": [
-      "If I haven't missed the flight, I would be at home now.",
-      "If I hadn't missed the flight, I would have been at home now.",
-      "If I didn't miss the flight, I would be at home now.",
-      "If I hadn't missed the flight, I would be at home now."
+      "book",
+      "to book",
+      "booking",
+      "booked"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "If I hadn't missed the flight, I would be at home now.",
-    "hint": "Điều kiện quá khứ, kết quả hiện tại.",
-    "explanation": "Câu điều kiện hỗn hợp: quá khứ hoàn thành - kết quả hiện tại."
+    "correctIndex": 0,
+    "correctAnswer": "book",
+    "hint": "Cấu trúc khuyên bảo \"had better + V nguyên thể\".",
+    "explanation": "Sau \"had better\" luôn dùng động từ nguyên thể không \"to\": \"had better book\"."
   },
   {
     "id": "Eng9_W34_Q9",
@@ -7354,17 +7354,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"Rather than focusing solely on salary, career experts recommend that students also consider job satisfaction and opportunities for growth when choosing a profession.\" What is being recommended?",
+    "question": "Read: \"While AI tools can generate quick essay outlines, students still need critical thinking to verify facts and express original ideas.\" What can be concluded?",
     "options": [
-      "Students should weigh multiple factors, not just salary, when choosing a career",
-      "Students should only consider salary when choosing a career",
-      "Job satisfaction is not important when choosing a career",
-      "Growth opportunities should be ignored when choosing a job"
+      "Students no longer need to check any information.",
+      "AI cannot fully replace students' independent thinking.",
+      "Critical thinking has become useless in schools.",
+      "AI tools guarantee every fact in an essay is true."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Students should weigh multiple factors, not just salary, when choosing a career",
-    "hint": "\"Rather than... also consider...\" gợi ý cần xem xét nhiều yếu tố.",
-    "explanation": "Nên cân nhắc nhiều yếu tố, không chỉ lương khi chọn nghề."
+    "correctIndex": 1,
+    "correctAnswer": "AI cannot fully replace students' independent thinking.",
+    "hint": "Chú ý vế \"students still need critical thinking to verify facts...\".",
+    "explanation": "Đoạn văn khẳng định công cụ AI chỉ hỗ trợ phác thảo; học sinh vẫn cần tư duy phản biện để kiểm chứng thông tin và thể hiện ý tưởng riêng."
   },
   {
     "id": "Eng9_W34_Q10",
@@ -7375,17 +7375,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct use of \"no matter how\".",
+    "question": "But for her quick thinking during the power cut, the science experiment _____ completely.",
     "options": [
-      "No matter popular a destination becomes, local culture should be respected and preserved.",
-      "No matter how popular a destination becomes, local culture should be respected and preserved.",
-      "No matter how a destination becomes popular, local culture should be respected and preserved.",
-      "No matter how popular a destination become, local culture should be respected and preserved."
+      "would fail",
+      "would have failed",
+      "will fail",
+      "has failed"
     ],
     "correctIndex": 1,
-    "correctAnswer": "No matter how popular a destination becomes, local culture should be respected and preserved.",
-    "hint": "\"No matter how\" + tính từ + mệnh đề.",
-    "explanation": "\"No matter how\" theo sau bởi tính từ rồi tới mệnh đề."
+    "correctAnswer": "would have failed",
+    "hint": "\"But for + cụm danh từ\" tương đương câu điều kiện loại 3 trong ngữ cảnh quá khứ.",
+    "explanation": "\"But for\" nghĩa là \"nếu không có\"; ở tình huống đã xảy ra trong quá khứ dùng \"would have + V3/ed\" (\"would have failed\")."
   },
   {
     "id": "Eng9_W35_Q1",
@@ -7396,17 +7396,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "The air in the countryside is usually _____ than in big cities.",
+    "question": "Bat Trang is widely regarded as the most _____ pottery village near Hanoi.",
     "options": [
-      "fresher",
-      "fresh than",
-      "freshest",
-      "more fresh"
+      "careless",
+      "noisy",
+      "renowned",
+      "expired"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "fresher",
-    "hint": "Tính từ ngắn thêm \"-er\".",
-    "explanation": "\"Fresh\" thêm \"-er\" để so sánh hơn."
+    "correctIndex": 2,
+    "correctAnswer": "renowned",
+    "hint": "Tính từ đồng nghĩa với \"famous\" (nổi tiếng, có tiếng).",
+    "explanation": "\"renowned\" nghĩa là nổi tiếng, lừng danh (thường dùng với di sản, làng nghề truyền thống)."
   },
   {
     "id": "Eng9_W35_Q2",
@@ -7417,17 +7417,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "A _____ is a violent tropical storm with strong winds and heavy rain.",
+    "question": "Always keep an emergency kit ready in case a _____ strikes your area.",
     "options": [
-      "typhoon",
-      "earthquake",
-      "volcano",
-      "drought"
+      "portrait",
+      "festival",
+      "picnic",
+      "cyclone"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "typhoon",
-    "hint": "Bão nhiệt đới mạnh.",
-    "explanation": "\"Typhoon\" là cơn bão nhiệt đới mạnh."
+    "correctIndex": 3,
+    "correctAnswer": "cyclone",
+    "hint": "Danh từ chỉ một loại bão nhiệt đới mạnh.",
+    "explanation": "\"cyclone\" là bão xoáy nhiệt đới (tương tự typhoon/hurricane), cần chuẩn bị bộ dụng cụ khẩn cấp."
   },
   {
     "id": "Eng9_W35_Q3",
@@ -7438,17 +7438,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Recycling helps reduce the amount of _____ sent to landfills.",
+    "question": "Turn _____ the faucet while brushing your teeth to save litres of fresh water.",
     "options": [
-      "electricity",
-      "sunlight",
-      "waste",
-      "water for drinking"
+      "into",
+      "off",
+      "over",
+      "up"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "waste",
-    "hint": "Tái chế giúp giảm rác thải.",
-    "explanation": "Tái chế giúp giảm rác thải đưa tới bãi chôn lấp."
+    "correctIndex": 1,
+    "correctAnswer": "off",
+    "hint": "Cụm động từ nghĩa là \"tắt/khóa (vòi nước)\".",
+    "explanation": "\"turn off the faucet\" nghĩa là khóa vòi nước khi không sử dụng."
   },
   {
     "id": "Eng9_W35_Q4",
@@ -7459,17 +7459,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "She enjoys _____ novels in her free time.",
+    "question": "My teacher advised me _____ every new word in a full example sentence.",
     "options": [
-      "read",
-      "reading",
-      "reads",
-      "to read"
+      "record",
+      "recorded",
+      "to record",
+      "recording"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "reading",
-    "hint": "\"Enjoy\" theo sau bởi V-ing.",
-    "explanation": "Động từ \"enjoy\" theo sau bởi V-ing."
+    "correctIndex": 2,
+    "correctAnswer": "to record",
+    "hint": "Cấu trúc \"advise sb + to V\".",
+    "explanation": "Động từ \"advise\" theo sau bởi tân ngữ luôn dùng \"to V\": \"advised me to record\"."
   },
   {
     "id": "Eng9_W35_Q5",
@@ -7480,17 +7480,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Direct: \"Where do you live?\" the officer asked her. Reported: The officer asked her _____.",
+    "question": "She asked me why I _____ chosen to study tourism at university.",
     "options": [
-      "where she live",
-      "where did she live",
-      "where does she live",
-      "where she lived"
+      "had",
+      "will",
+      "am",
+      "have"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "where she lived",
-    "hint": "Câu hỏi Wh- theo trật tự câu kể, lùi thì.",
-    "explanation": "Câu hỏi Wh- tường thuật giữ từ để hỏi, theo trật tự câu kể."
+    "correctIndex": 0,
+    "correctAnswer": "had",
+    "hint": "Tường thuật câu hỏi Wh- lùi thì từ hiện tại hoàn thành.",
+    "explanation": "Trong câu tường thuật ở quá khứ, \"have chosen\" lùi thành \"had chosen\"."
   },
   {
     "id": "Eng9_W35_Q6",
@@ -7501,17 +7501,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Which sentence correctly uses \"so that\"?",
+    "question": "It is important that local artisans _____ supported with fair wages and training.",
     "options": [
-      "The city built more bus lanes for that traffic could flow more smoothly.",
-      "The city built more bus lanes so that traffic could flowed more smoothly.",
-      "The city built more bus lanes so traffic that could flow more smoothly.",
-      "The city built more bus lanes so that traffic could flow more smoothly."
+      "were",
+      "had been",
+      "be",
+      "are being"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "The city built more bus lanes so that traffic could flow more smoothly.",
-    "hint": "\"So that + S + can/could + V\".",
-    "explanation": "Cấu trúc \"so that\" diễn tả mục đích."
+    "correctIndex": 2,
+    "correctAnswer": "be",
+    "hint": "Thức giả định (subjunctive): \"It is important that + S + (should) + V nguyên thể\".",
+    "explanation": "Sau cấu trúc \"It is important/essential that...\", động từ ở mệnh đề sau dùng dạng nguyên thể \"be\" (thức giả định bị động: \"be supported\")."
   },
   {
     "id": "Eng9_W35_Q7",
@@ -7522,17 +7522,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence with correct subject-verb agreement.",
+    "question": "I'm really looking forward to _____ my pen pal from Singapore next month.",
     "options": [
-      "Neither the teacher nor the students being aware of the new rule.",
-      "Neither the teacher nor the students were aware of the new rule.",
-      "Neither the teacher nor the students is aware of the new rule.",
-      "Neither the teacher nor the students was aware of the new rule."
+      "met",
+      "meeting",
+      "meet",
+      "to meet"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Neither the teacher nor the students were aware of the new rule.",
-    "hint": "\"Neither...nor\" chia theo chủ ngữ gần.",
-    "explanation": "Động từ chia theo chủ ngữ đứng gần nó nhất."
+    "correctAnswer": "meeting",
+    "hint": "Cụm \"look forward to\" theo sau bởi V-ing hay V nguyên thể?",
+    "explanation": "Chữ \"to\" trong \"look forward to\" là giới từ, nên sau đó phải dùng danh động từ V-ing (\"meeting\")."
   },
   {
     "id": "Eng9_W35_Q8",
@@ -7543,17 +7543,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct use of \"would rather\".",
+    "question": "I'm quite confident about passing the entrance exam, _____?",
     "options": [
-      "I would rather working in a creative field than follow a strict routine.",
-      "I would rather work in a creative field than following a strict routine.",
-      "I would rather work in a creative field than follow a strict routine.",
-      "I would rather to work in a creative field than follow a strict routine."
+      "won't I",
+      "aren't I",
+      "amn't I",
+      "don't I"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "I would rather work in a creative field than follow a strict routine.",
-    "hint": "\"Would rather\" + V nguyên thể + \"than\" + V.",
-    "explanation": "\"Would rather + V + than + V\" diễn tả sự ưu tiên."
+    "correctIndex": 1,
+    "correctAnswer": "aren't I",
+    "hint": "Câu hỏi đuôi đặc biệt của \"I am ...\".",
+    "explanation": "Với mệnh đề khẳng định bắt đầu bằng \"I am\", câu hỏi đuôi luôn là \"aren't I?\"."
   },
   {
     "id": "Eng9_W35_Q9",
@@ -7564,17 +7564,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Read: \"While mass tourism can generate significant revenue for local economies, it often places considerable strain on infrastructure and natural resources.\" What contrast is presented?",
+    "question": "Read: \"Learning a foreign language does more than open career doors; it also trains the brain to switch between perspectives more flexibly.\" What is an added benefit?",
     "options": [
-      "The economic benefits of tourism versus its potential negative impact on infrastructure and resources",
-      "The high cost of tourism versus its low cost",
-      "The benefits of tourism for tourists versus local residents",
-      "Two types of infrastructure damage caused by tourism"
+      "It guarantees instant wealth after graduation.",
+      "It replaces the need to speak one's mother tongue.",
+      "It makes international travel completely free.",
+      "It strengthens flexible thinking."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "The economic benefits of tourism versus its potential negative impact on infrastructure and resources",
-    "hint": "\"While... it often...\" báo hiệu hai mặt đối lập.",
-    "explanation": "Đối chiếu lợi ích kinh tế của du lịch với áp lực lên hạ tầng, tài nguyên."
+    "correctIndex": 3,
+    "correctAnswer": "It strengthens flexible thinking.",
+    "hint": "Đọc vế \"trains the brain to switch between perspectives more flexibly\".",
+    "explanation": "Ngoài mở rộng cơ hội nghề nghiệp, học ngoại ngữ còn rèn luyện não bộ chuyển đổi góc nhìn linh hoạt hơn."
   },
   {
     "id": "Eng9_W35_Q10",
@@ -7585,17 +7585,17 @@ export const QUESTION_BANK_ENG9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Choose the sentence with the correct combination of tenses in a complex narrative.",
+    "question": "Scarcely _____ the spacecraft entered orbit when engineers received the first clear signal.",
     "options": [
-      "By the time the ambulance arrives, the injured man had already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man has already been taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already taken to a nearby clinic by some passers-by.",
-      "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by."
+      "had",
+      "has",
+      "was",
+      "did"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "By the time the ambulance arrived, the injured man had already been taken to a nearby clinic by some passers-by.",
-    "hint": "Quá khứ hoàn thành bị động cho hành động trước đó.",
-    "explanation": "Cần quá khứ hoàn thành bị động vì hành động xảy ra trước mốc quá khứ khác."
+    "correctIndex": 0,
+    "correctAnswer": "had",
+    "hint": "Đảo ngữ \"Scarcely + had + S + V3/ed + when + S + V2/ed\".",
+    "explanation": "Tương tự \"Hardly ... when ...\", cấu trúc \"Scarcely ... when ...\" dùng đảo ngữ quá khứ hoàn thành: \"Scarcely had ... entered\"."
   }
 ];
 

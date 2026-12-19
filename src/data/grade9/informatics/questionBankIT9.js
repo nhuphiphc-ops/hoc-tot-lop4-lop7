@@ -1941,17 +1941,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mạng máy tính là gì?",
+    "question": "Loại mạng nào thường kết nối các máy tính trong phạm vi một thành phố hoặc khu đô thị lớn?",
     "options": [
-      "Một phần mềm diệt vi-rút",
-      "Một máy tính duy nhất có cấu hình mạnh",
-      "Một loại bàn phím không dây",
-      "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên và trao đổi thông tin"
+      "Mạng cá nhân (PAN - Personal Area Network)",
+      "Mạng nội bộ chỉ gồm một máy tính duy nhất",
+      "Mạng đô thị (MAN - Metropolitan Area Network)",
+      "Mạng cục bộ trong một phòng máy (LAN)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên và trao đổi thông tin",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Mạng máy tính là tập hợp các máy tính và thiết bị được kết nối với nhau nhằm chia sẻ tài nguyên và trao đổi thông tin."
+    "correctIndex": 2,
+    "correctAnswer": "Mạng đô thị (MAN - Metropolitan Area Network)",
+    "hint": "Đã học ở tuần 1: phạm vi của loại mạng này lớn hơn LAN nhưng nhỏ hơn WAN.",
+    "explanation": "MAN (Metropolitan Area Network) là mạng đô thị, kết nối các máy tính và mạng LAN trong phạm vi một thành phố hoặc khu vực đô thị lớn."
   },
   {
     "id": "IT9_W9_Q2",
@@ -2004,17 +2004,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "World Wide Web (WWW) là gì?",
+    "question": "Giao thức phổ biến dùng để truyền tải các trang web an toàn (có mã hoá dữ liệu) giữa trình duyệt và máy chủ là gì?",
     "options": [
-      "Tên gọi khác của một loại virus máy tính",
-      "Một loại phần cứng máy tính",
-      "Hệ thống các trang web liên kết với nhau, có thể truy cập qua Internet",
-      "Một chương trình diệt vi-rút"
+      "HTTPS",
+      "FTP",
+      "SMTP",
+      "POP3"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Hệ thống các trang web liên kết với nhau, có thể truy cập qua Internet",
-    "hint": "Đã học ở tuần 4.",
-    "explanation": "WWW là hệ thống các trang web được liên kết với nhau bằng siêu liên kết, có thể truy cập qua trình duyệt web."
+    "correctIndex": 0,
+    "correctAnswer": "HTTPS",
+    "hint": "Đã học ở tuần 4 và tuần 8: quan sát phần đầu địa chỉ các trang web có biểu tượng ổ khoá bảo mật.",
+    "explanation": "HTTPS là phiên bản bảo mật của HTTP, sử dụng mã hoá để bảo vệ dữ liệu trao đổi giữa trình duyệt người dùng và máy chủ web khỏi bị nghe lén."
   },
   {
     "id": "IT9_W9_Q5",
@@ -3621,17 +3621,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mạng LAN là viết tắt của cụm từ nào?",
+    "question": "Trong bảng tính, muốn tính tổng các giá trị ở vùng C2:C15 thoả mãn điều kiện giá trị tương ứng ở vùng B2:B15 bằng \"Nam\", ta sử dụng hàm nào?",
     "options": [
-      "Local Access Node",
-      "Line Access Network",
-      "Local Area Network (mạng cục bộ)",
-      "Long Area Network"
+      "AVERAGE",
+      "VLOOKUP",
+      "COUNTIF",
+      "SUMIF"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Local Area Network (mạng cục bộ)",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "LAN (Local Area Network) là mạng cục bộ, kết nối các máy tính trong phạm vi nhỏ như một phòng học, một toà nhà."
+    "correctIndex": 3,
+    "correctAnswer": "SUMIF",
+    "hint": "Đã học ở tuần 11: hàm này kết hợp giữa tính tổng và kiểm tra điều kiện.",
+    "explanation": "Hàm SUMIF có cú pháp SUMIF(range, criteria, [sum_range]), dùng để cộng các ô thoả mãn một điều kiện cho trước."
   },
   {
     "id": "IT9_W17_Q2",
@@ -3663,17 +3663,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm IF trong phần mềm bảng tính dùng để làm gì?",
+    "question": "Trong phần mềm bảng tính, công thức =OR(6>=8, 7>=5) trả về kết quả nào?",
     "options": [
-      "Sắp xếp dữ liệu theo thứ tự tăng dần",
-      "Tính tổng các giá trị trong một vùng dữ liệu",
-      "Kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đúng hay sai",
-      "Đếm số lượng ô có chứa số"
+      "FALSE",
+      "TRUE",
+      "#VALUE!",
+      "13"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Kiểm tra một điều kiện và trả về một trong hai giá trị tuỳ theo điều kiện đúng hay sai",
-    "hint": "Đã học ở tuần 10.",
-    "explanation": "Hàm IF kiểm tra một điều kiện logic và trả về giá trị tương ứng tuỳ theo điều kiện đó đúng hay sai."
+    "correctIndex": 1,
+    "correctAnswer": "TRUE",
+    "hint": "Đã học ở tuần 10: hàm OR trả về đúng khi có ít nhất một điều kiện thoả mãn.",
+    "explanation": "Trong biểu thức OR(6>=8, 7>=5), điều kiện 6>=8 sai nhưng điều kiện 7>=5 đúng; do chỉ cần ít nhất một điều kiện đúng nên hàm OR trả về TRUE."
   },
   {
     "id": "IT9_W17_Q4",
@@ -3684,17 +3684,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm VLOOKUP dùng để làm gì trong phần mềm bảng tính?",
+    "question": "Trong cơ sở dữ liệu dạng bảng, mỗi cột dữ liệu biểu diễn thông tin cùng loại được gọi là gì?",
     "options": [
-      "Đếm số ô trống trong một vùng dữ liệu",
-      "Tính tổng của một cột số liệu",
-      "Tìm kiếm một giá trị trong cột đầu tiên của một bảng dữ liệu và trả về giá trị tương ứng ở cột khác cùng hàng",
-      "Sắp xếp dữ liệu theo thứ tự bảng chữ cái"
+      "Truy vấn (query)",
+      "Bản ghi (record)",
+      "Khoá ngoại (foreign key)",
+      "Trường (field)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tìm kiếm một giá trị trong cột đầu tiên của một bảng dữ liệu và trả về giá trị tương ứng ở cột khác cùng hàng",
-    "hint": "Đã học ở tuần 11.",
-    "explanation": "VLOOKUP là hàm tìm kiếm theo chiều dọc, tìm giá trị ở cột đầu tiên và trả về giá trị tương ứng ở cột khác cùng hàng."
+    "correctIndex": 3,
+    "correctAnswer": "Trường (field)",
+    "hint": "Đã học ở tuần 13: ví dụ các cột HoTen, NgaySinh, Lop trong bảng học sinh.",
+    "explanation": "Mỗi cột trong bảng cơ sở dữ liệu đại diện cho một thuộc tính của đối tượng và được gọi là một trường (field)."
   },
   {
     "id": "IT9_W17_Q5",
@@ -3705,17 +3705,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao các thiết bị trong mạng máy tính cần phải tuân theo cùng một giao thức để giao tiếp được với nhau?",
+    "question": "Vì sao khi sao chép công thức chứa vùng bảng tra cứu trong hàm VLOOKUP xuống các dòng dưới, ta thường cố định vùng bảng tra cứu bằng dấu $?",
     "options": [
-      "Vì giao thức chỉ áp dụng cho duy nhất một loại thiết bị nhất định",
-      "Vì các thiết bị mạng không cần bất kì quy tắc chung nào vẫn có thể giao tiếp bình thường",
-      "Vì nếu không cùng quy tắc trao đổi dữ liệu, các thiết bị sẽ không thể hiểu và xử lí đúng dữ liệu mà thiết bị khác gửi đến",
-      "Vì giao thức chỉ có tác dụng làm đẹp giao diện của thiết bị"
+      "Để làm tròn các số thập phân xuất hiện trong kết quả tra cứu",
+      "Để phần mềm bảng tính tự động đổi hàm VLOOKUP thành hàm HLOOKUP",
+      "Để địa chỉ vùng bảng tra cứu không bị dịch chuyển sai lệch khi sao chép công thức sang ô khác",
+      "Để khoá tệp bảng tính không cho bất kì ai chỉnh sửa văn bản"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Vì nếu không cùng quy tắc trao đổi dữ liệu, các thiết bị sẽ không thể hiểu và xử lí đúng dữ liệu mà thiết bị khác gửi đến",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Các thiết bị mạng cần tuân theo cùng một giao thức chung để đảm bảo dữ liệu được đóng gói, gửi, nhận và diễn giải đúng cách."
+    "correctAnswer": "Để địa chỉ vùng bảng tra cứu không bị dịch chuyển sai lệch khi sao chép công thức sang ô khác",
+    "hint": "Phân biệt địa chỉ tương đối và địa chỉ tuyệt đối trong bảng tính.",
+    "explanation": "Dùng địa chỉ tuyệt đối (ví dụ $E$2:$F$10) giúp giữ cố định vùng dữ liệu nguồn khi sao chép công thức, tránh lỗi tra cứu sai vùng."
   },
   {
     "id": "IT9_W17_Q6",
@@ -3726,17 +3726,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao khi tìm kiếm thông tin trên Internet, việc sử dụng từ khoá cụ thể, chính xác lại giúp kết quả tìm kiếm chính xác hơn?",
+    "question": "Khi tìm kiếm tài liệu học tập trên công cụ tìm kiếm, việc thêm toán tử \"site:edu.vn\" vào sau từ khoá nhằm mục đích gì?",
     "options": [
-      "Vì từ khoá càng chung chung, mơ hồ thì kết quả tìm kiếm sẽ càng chính xác hơn",
-      "Vì công cụ tìm kiếm dựa vào từ khoá để đối chiếu, xếp hạng các trang web liên quan nhất, từ khoá càng cụ thể càng thu hẹp và tăng độ chính xác của kết quả",
-      "Vì công cụ tìm kiếm luôn trả về kết quả giống nhau bất kể từ khoá nhập vào",
-      "Vì từ khoá không có bất kì ảnh hưởng nào đến kết quả tìm kiếm"
+      "Loại bỏ hoàn toàn mọi bài viết có chứa hình ảnh minh hoạ",
+      "Chỉ hiển thị các trang web được đăng tải trong vòng 24 giờ gần nhất",
+      "Giới hạn kết quả tìm kiếm chỉ hiển thị các trang web thuộc tên miền giáo dục tại Việt Nam",
+      "Tự động dịch toàn bộ kết quả tìm kiếm sang tiếng Anh"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì công cụ tìm kiếm dựa vào từ khoá để đối chiếu, xếp hạng các trang web liên quan nhất, từ khoá càng cụ thể càng thu hẹp và tăng độ chính xác của kết quả",
-    "hint": "Đã học ở tuần 4.",
-    "explanation": "Từ khoá cụ thể, chính xác giúp công cụ tìm kiếm thu hẹp và xếp hạng kết quả liên quan sát với nhu cầu người dùng hơn."
+    "correctIndex": 2,
+    "correctAnswer": "Giới hạn kết quả tìm kiếm chỉ hiển thị các trang web thuộc tên miền giáo dục tại Việt Nam",
+    "hint": "Đã học ở tuần 6: toán tử site: dùng để lọc kết quả theo tên miền trang web.",
+    "explanation": "Toán tử site:edu.vn giúp thu hẹp phạm vi tìm kiếm trong các trang web thuộc tên miền giáo dục Việt Nam, thường có độ tin cậy cao cho học tập."
   },
   {
     "id": "IT9_W17_Q7",
@@ -3789,17 +3789,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một bảng điểm có cột Toán (A2), Văn (B2) và Điểm trung bình (C2). Viết công thức xếp loại: \"Giỏi\" nếu điểm trung bình từ 8 trở lên VÀ không có môn nào dưới 6,5; \"Khá\" nếu điểm trung bình từ 6,5 đến dưới 8; còn lại là \"Trung bình\".",
+    "question": "Trong bảng tính có danh sách hàng hoá gồm cột Loại hàng (A2:A50), cột Đơn giá (B2:B50) và cột Số lượng (C2:C50). Công thức nào đúng để đếm số mặt hàng thuộc loại \"Vở\" mà có số lượng lớn hơn 20?",
     "options": [
-      "=IF(OR(C2>=8,A2>=6.5,B2>=6.5),\"Giỏi\",\"Trung bình\")",
-      "=AND(C2>=8,\"Giỏi\",\"Khá\",\"Trung bình\")",
-      "=IF(AND(C2>=8,A2>=6.5,B2>=6.5),\"Giỏi\",IF(C2>=6.5,\"Khá\",\"Trung bình\"))",
-      "=IF(C2>=8,\"Giỏi\",IF(C2>=6.5,\"Khá\",\"Trung bình\"))"
+      "=SUMIF(A2:A50, \"Vở\", C2:C50)",
+      "=COUNT(A2:A50, \"Vở\")",
+      "=COUNTIFS(A2:A50, \"Vở\", C2:C50, \">20\")",
+      "=COUNTIF(A2:A50, \"Vở\", C2:C50, \">20\")"
     ],
     "correctIndex": 2,
-    "correctAnswer": "=IF(AND(C2>=8,A2>=6.5,B2>=6.5),\"Giỏi\",IF(C2>=6.5,\"Khá\",\"Trung bình\"))",
-    "hint": "Đã học ở tuần 10.",
-    "explanation": "Cần lồng nhiều hàm IF kết hợp AND để kiểm tra đồng thời điều kiện điểm trung bình và điều kiện phụ về từng môn cho mức xếp loại Giỏi."
+    "correctAnswer": "=COUNTIFS(A2:A50, \"Vở\", C2:C50, \">20\")",
+    "hint": "Khi cần đếm theo nhiều điều kiện đồng thời, dùng hàm đếm mở rộng từ COUNTIF.",
+    "explanation": "Hàm COUNTIFS cho phép đếm số dòng thoả mãn đồng thời nhiều cặp (vùng điều kiện, điều kiện), phù hợp với bài toán lọc cả loại hàng lẫn số lượng."
   },
   {
     "id": "IT9_W17_Q10",
@@ -3831,17 +3831,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Internet vạn vật (IoT) là khái niệm chỉ điều gì?",
+    "question": "Công nghệ truyền thông không dây nào thường dùng để kết nối tai nghe với điện thoại thông minh trong phạm vi rất gần (vài mét)?",
     "options": [
-      "Một loại virus máy tính nguy hiểm",
-      "Mạng lưới các thiết bị vật lí được kết nối Internet để thu thập và trao đổi dữ liệu",
-      "Một phần mềm diệt vi-rút thế hệ mới",
-      "Chỉ riêng máy tính cá nhân được kết nối Internet"
+      "Cáp quang biển",
+      "Vệ tinh viễn thông",
+      "Bluetooth",
+      "Mạng diện rộng WAN"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Mạng lưới các thiết bị vật lí được kết nối Internet để thu thập và trao đổi dữ liệu",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "IoT là mạng lưới các thiết bị vật lí được trang bị cảm biến, phần mềm và kết nối Internet, có khả năng thu thập, trao đổi dữ liệu."
+    "correctIndex": 2,
+    "correctAnswer": "Bluetooth",
+    "hint": "Đã học ở tuần 3: biểu tượng của công nghệ này có hình chữ rune màu xanh lam trên điện thoại.",
+    "explanation": "Bluetooth là chuẩn kết nối không dây tầm ngắn, tiết kiệm năng lượng, thường dùng trong mạng cá nhân (PAN) để nối điện thoại với tai nghe, loa hoặc bàn phím."
   },
   {
     "id": "IT9_W18_Q2",
@@ -3852,17 +3852,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm COUNTIF dùng để làm gì?",
+    "question": "Tham số cuối cùng mang giá trị FALSE (hoặc 0) trong hàm VLOOKUP có ý nghĩa gì?",
     "options": [
-      "Sắp xếp dữ liệu theo thứ tự tăng dần hoặc giảm dần",
-      "Đếm số lượng ô thoả mãn một điều kiện cho trước trong một vùng dữ liệu",
-      "Tính tổng các giá trị số trong một vùng dữ liệu bất kì",
-      "Tìm kiếm một giá trị cụ thể trong bảng dữ liệu"
+      "Yêu cầu tìm kiếm chính xác giá trị dò tìm",
+      "Yêu cầu cộng dồn tất cả các giá trị tìm thấy",
+      "Yêu cầu sắp xếp bảng dữ liệu theo thứ tự giảm dần",
+      "Yêu cầu bỏ qua toàn bộ các dòng có dữ liệu số"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Đếm số lượng ô thoả mãn một điều kiện cho trước trong một vùng dữ liệu",
-    "hint": "Đã học ở tuần 11.",
-    "explanation": "COUNTIF đếm số lượng ô trong một vùng dữ liệu thoả mãn điều kiện cho trước."
+    "correctIndex": 0,
+    "correctAnswer": "Yêu cầu tìm kiếm chính xác giá trị dò tìm",
+    "hint": "Đã học ở tuần 11: ngược lại với TRUE là tìm kiếm gần đúng.",
+    "explanation": "Trong hàm VLOOKUP(lookup_value, table_array, col_index_num, range_lookup), đặt range_lookup là FALSE (hoặc 0) buộc hàm chỉ khớp chính xác tuyệt đối."
   },
   {
     "id": "IT9_W18_Q3",
@@ -3873,17 +3873,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Định dạng có điều kiện (Conditional Formatting) trong bảng tính có chức năng gì?",
+    "question": "Trong phần mềm trình chiếu, hiệu ứng chuyển trang (Transition) khác với hiệu ứng hoạt hình (Animation) ở điểm nào?",
     "options": [
-      "Chỉ cho phép thay đổi phông chữ của toàn bộ bảng tính",
-      "Tự động thay đổi định dạng hiển thị của ô dựa trên giá trị hoặc điều kiện đặt ra",
-      "Tự động xoá các ô có giá trị trùng lặp",
-      "Tính toán tự động tổng của một vùng dữ liệu"
+      "Transition chỉ chèn được âm thanh, còn Animation chỉ chèn được hình ảnh",
+      "Transition áp dụng khi chuyển từ trang chiếu này sang trang chiếu khác, còn Animation áp dụng cho từng đối tượng trên trang",
+      "Transition chỉ dùng cho trang cuối cùng, còn Animation chỉ dùng cho trang đầu tiên",
+      "Transition giúp lưu tệp trình chiếu dưới dạng PDF, còn Animation giúp in tài liệu"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Tự động thay đổi định dạng hiển thị của ô dựa trên giá trị hoặc điều kiện đặt ra",
-    "hint": "Đã học ở tuần 12.",
-    "explanation": "Định dạng có điều kiện tự động thay đổi định dạng hiển thị của ô dựa trên giá trị hoặc điều kiện đặt ra."
+    "correctAnswer": "Transition áp dụng khi chuyển từ trang chiếu này sang trang chiếu khác, còn Animation áp dụng cho từng đối tượng trên trang",
+    "hint": "Đã học ở tuần 14: một loại dành cho cả trang chiếu, một loại dành cho đối tượng bên trong trang.",
+    "explanation": "Transition tạo hiệu ứng khi chuyển đổi giữa các slide, trong khi Animation điều khiển cách xuất hiện, nhấn mạnh hoặc biến mất của từng đối tượng trên slide."
   },
   {
     "id": "IT9_W18_Q4",
@@ -3894,17 +3894,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Một bản ghi (record) trong bảng dữ liệu tương ứng với điều gì?",
+    "question": "Trong phần mềm biên tập âm thanh, hiệu ứng Fade Out thường được áp dụng ở cuối đoạn nhạc nền nhằm mục đích gì?",
     "options": [
-      "Toàn bộ cơ sở dữ liệu của cả một tổ chức",
-      "Tên gọi của phần mềm quản lí cơ sở dữ liệu",
-      "Toàn bộ thông tin của một đối tượng cụ thể, thể hiện dưới dạng một hàng trong bảng",
-      "Một cột duy nhất trong bảng dữ liệu"
+      "Tăng tốc độ phát video lên gấp đôi",
+      "Chèn thêm chữ phụ đề tự động vào ảnh bìa",
+      "Xoá toàn bộ bản ghi âm khỏi dự án",
+      "Giảm dần âm lượng cho đến khi tắt hẳn để kết thúc êm ái"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Toàn bộ thông tin của một đối tượng cụ thể, thể hiện dưới dạng một hàng trong bảng",
-    "hint": "Đã học ở tuần 13.",
-    "explanation": "Một bản ghi tương ứng với một hàng trong bảng dữ liệu, chứa đầy đủ thông tin của một đối tượng cụ thể."
+    "correctIndex": 3,
+    "correctAnswer": "Giảm dần âm lượng cho đến khi tắt hẳn để kết thúc êm ái",
+    "hint": "Đã học ở tuần 15: cụm từ Fade Out có nghĩa là mờ dần rồi biến mất.",
+    "explanation": "Hiệu ứng Fade Out làm âm lượng nhỏ dần một cách tự nhiên ở cuối bản nhạc hoặc đoạn thu âm, tránh cảm giác bị ngắt đột ngột cho người nghe."
   },
   {
     "id": "IT9_W18_Q5",
@@ -3915,17 +3915,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao học sinh cần thận trọng khi chia sẻ hình ảnh, video của bạn bè lên mạng xã hội mà không có sự đồng ý của người đó?",
+    "question": "Vì sao khi tạo bài trình chiếu cho dự án học tập, học sinh không nên đưa quá nhiều chữ trên cùng một trang chiếu?",
     "options": [
-      "Vì việc này hoàn toàn không có bất kì ảnh hưởng nào đến người trong ảnh, video",
-      "Vì hành vi này có thể xâm phạm quyền riêng tư, quyền hình ảnh cá nhân của người khác, gây tổn hại về tinh thần hoặc uy tín cho họ",
-      "Vì mọi hình ảnh, video một khi đã được chụp đều có thể tự do chia sẻ",
-      "Vì đây là hành vi được pháp luật khuyến khích thực hiện rộng rãi"
+      "Vì máy chiếu chỉ hiển thị được các kí tự viết in hoa",
+      "Vì quá nhiều chữ làm người xem khó theo dõi, phân tán sự chú ý khỏi lời thuyết trình",
+      "Vì trang chiếu nhiều chữ không thể lưu vào ổ đĩa cứng",
+      "Vì phần mềm trình chiếu sẽ tự động xoá trang có hơn 50 từ"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Vì hành vi này có thể xâm phạm quyền riêng tư, quyền hình ảnh cá nhân của người khác, gây tổn hại về tinh thần hoặc uy tín cho họ",
-    "hint": "Đã học ở tuần 7.",
-    "explanation": "Mỗi cá nhân có quyền đối với hình ảnh của mình, việc chia sẻ không xin phép có thể xâm phạm quyền riêng tư, quyền hình ảnh cá nhân."
+    "correctAnswer": "Vì quá nhiều chữ làm người xem khó theo dõi, phân tán sự chú ý khỏi lời thuyết trình",
+    "hint": "Đã học ở tuần 14 và tuần 16: trang chiếu đóng vai trò minh hoạ ý chính khi thuyết trình.",
+    "explanation": "Trang chiếu nên ngắn gọn, dùng từ khoá và hình ảnh minh hoạ để khán giả dễ nắm bắt ý chính và tập trung nghe người trình bày."
   },
   {
     "id": "IT9_W18_Q6",
@@ -3957,17 +3957,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Khi muốn thể hiện sự thay đổi nhiệt độ trung bình của một địa phương qua 12 tháng trong năm, nên chọn loại biểu đồ nào là phù hợp nhất?",
+    "question": "Khi chỉnh sửa một bản thu âm thuyết minh cho video dự án học tập, vì sao nên giảm tạp âm nền và cân bằng âm lượng giữa các đoạn?",
     "options": [
-      "Biểu đồ cột chỉ dùng để so sánh giữa các danh mục không liên quan đến thời gian",
-      "Biểu đồ đường (Line Chart), vì thể hiện rõ xu hướng biến động liên tục theo thời gian",
-      "Không cần sử dụng bất kì loại biểu đồ nào để thể hiện dữ liệu này",
-      "Biểu đồ tròn (Pie Chart), vì thể hiện tỉ lệ phần trăm cơ cấu"
+      "Để giọng nói rõ ràng, âm thanh đồng đều, giúp người nghe dễ chịu và tập trung vào nội dung",
+      "Để bắt buộc người xem phải bật chế độ phụ đề mới nghe được",
+      "Để biến tệp âm thanh thành tệp bảng tính có thể tính toán bằng hàm SUM",
+      "Để rút ngắn số trang của bài trình chiếu đi một nửa"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Biểu đồ đường (Line Chart), vì thể hiện rõ xu hướng biến động liên tục theo thời gian",
-    "hint": "Đã học ở tuần 12.",
-    "explanation": "Dữ liệu theo chuỗi thời gian liên tục phù hợp với biểu đồ đường vì thể hiện rõ xu hướng tăng, giảm."
+    "correctIndex": 0,
+    "correctAnswer": "Để giọng nói rõ ràng, âm thanh đồng đều, giúp người nghe dễ chịu và tập trung vào nội dung",
+    "hint": "Đã học ở tuần 15: nghĩ đến trải nghiệm của người nghe khi âm thanh lúc quá nhỏ lúc quá ồn.",
+    "explanation": "Lọc nhiễu và cân bằng âm lượng giúp chất lượng âm thanh chuyên nghiệp, giọng thuyết minh rõ nét và xuyên suốt toàn bộ sản phẩm số."
   },
   {
     "id": "IT9_W18_Q8",
@@ -5721,17 +5721,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán là gì?",
+    "question": "Trong thuật toán tìm kiếm tuần tự (Linear Search), các phần tử của danh sách được kiểm tra theo cách nào?",
     "options": [
-      "Một loại virus máy tính",
-      "Một loại ngôn ngữ lập trình cụ thể",
-      "Một dãy hữu hạn các bước hướng dẫn rõ ràng để giải quyết một vấn đề cụ thể",
-      "Tên gọi khác của phần cứng máy tính"
+      "Tự động sắp xếp danh sách giảm dần rồi mới chọn phần tử cuối",
+      "Luôn bắt đầu kiểm tra từ phần tử ở chính giữa danh sách",
+      "Duyệt lần lượt từ phần tử đầu tiên cho đến khi tìm thấy giá trị cần tìm hoặc hết danh sách",
+      "Chỉ kiểm tra các phần tử nằm ở vị trí có chỉ số chẵn"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Một dãy hữu hạn các bước hướng dẫn rõ ràng để giải quyết một vấn đề cụ thể",
-    "hint": "Đã học ở tuần 19.",
-    "explanation": "Thuật toán là một dãy hữu hạn các bước hướng dẫn rõ ràng để giải quyết một vấn đề hoặc thực hiện một nhiệm vụ cụ thể."
+    "correctAnswer": "Duyệt lần lượt từ phần tử đầu tiên cho đến khi tìm thấy giá trị cần tìm hoặc hết danh sách",
+    "hint": "Đã học ở tuần 19: tên gọi tuần tự mô tả đúng thứ tự kiểm tra từng phần tử.",
+    "explanation": "Tìm kiếm tuần tự kiểm tra lần lượt từng phần tử từ đầu đến cuối; nó hoạt động được trên cả danh sách chưa sắp xếp."
   },
   {
     "id": "IT9_W27_Q2",
@@ -5763,17 +5763,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiểu dữ liệu \"str\" trong Python dùng để biểu diễn loại giá trị nào?",
+    "question": "Trong Python, biểu thức 17 // 5 cho kết quả là bao nhiêu?",
     "options": [
-      "Chỉ riêng giá trị đúng hoặc sai",
-      "Chỉ riêng các số nguyên dương",
-      "Chỉ riêng các số thực có phần thập phân",
-      "Chuỗi kí tự (văn bản), ví dụ \"Xin chào\""
+      "4",
+      "3.4",
+      "2",
+      "3"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Chuỗi kí tự (văn bản), ví dụ \"Xin chào\"",
-    "hint": "Đã học ở tuần 21.",
-    "explanation": "Kiểu dữ liệu str (string) dùng để biểu diễn chuỗi kí tự, dữ liệu dạng văn bản."
+    "correctAnswer": "3",
+    "hint": "Đã học ở tuần 21: toán tử // thực hiện phép chia lấy phần nguyên.",
+    "explanation": "Toán tử // trong Python là phép chia lấy phần nguyên: 17 chia 5 được thương nguyên là 3 (dư 2)."
   },
   {
     "id": "IT9_W27_Q4",
@@ -5784,17 +5784,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vòng lặp \"for\" trong Python thường được sử dụng khi nào?",
+    "question": "Phương thức nào dùng để thêm một phần tử mới vào cuối danh sách (list) trong Python?",
     "options": [
-      "Chỉ được sử dụng khi chương trình không có bất kì biến nào được khai báo",
-      "Chỉ khi hoàn toàn không biết số lần cần lặp là bao nhiêu",
-      "Chỉ khi chương trình không cần thực hiện bất kì phép lặp nào",
-      "Khi biết trước số lần cần lặp hoặc cần duyệt qua từng phần tử của một dãy (danh sách, chuỗi)"
+      "replace()",
+      "format()",
+      "append()",
+      "split()"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Khi biết trước số lần cần lặp hoặc cần duyệt qua từng phần tử của một dãy (danh sách, chuỗi)",
-    "hint": "Đã học ở tuần 23.",
-    "explanation": "Vòng lặp for thường được dùng khi biết trước số lần cần lặp hoặc cần duyệt qua từng phần tử của một dãy có sẵn."
+    "correctIndex": 2,
+    "correctAnswer": "append()",
+    "hint": "Đã học ở tuần 24: tên phương thức trong tiếng Anh có nghĩa là nối thêm vào cuối.",
+    "explanation": "Trong Python, phương thức list.append(x) thêm phần tử x vào cuối danh sách list hiện tại."
   },
   {
     "id": "IT9_W27_Q5",
@@ -6771,17 +6771,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lập trình viên (Developer/Programmer) là người đảm nhiệm công việc chính nào?",
+    "question": "Chuyên viên quản trị mạng (Network Administrator) chủ yếu phụ trách nhiệm vụ nào trong tổ chức?",
     "options": [
-      "Chỉ chuyên thiết kế logo cho các công ty",
-      "Chỉ chuyên sửa chữa phần cứng máy tính bị hỏng",
-      "Chỉ chuyên bán các thiết bị điện tử tại cửa hàng",
-      "Viết mã nguồn để xây dựng phần mềm, ứng dụng theo yêu cầu"
+      "Biên tập kịch bản phim tài liệu không sử dụng máy tính",
+      "Sửa chữa động cơ ô tô và hệ thống điện dân dụng",
+      "Cài đặt, vận hành, bảo trì và đảm bảo an toàn hoạt động cho hệ thống mạng máy tính",
+      "Thiết kế bìa sách và vẽ minh hoạ truyện tranh in ấn"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Viết mã nguồn để xây dựng phần mềm, ứng dụng theo yêu cầu",
-    "hint": "Đã học ở tuần 28.",
-    "explanation": "Lập trình viên sử dụng các ngôn ngữ lập trình để viết mã nguồn, xây dựng phần mềm, ứng dụng theo yêu cầu."
+    "correctIndex": 2,
+    "correctAnswer": "Cài đặt, vận hành, bảo trì và đảm bảo an toàn hoạt động cho hệ thống mạng máy tính",
+    "hint": "Đã học ở tuần 28: công việc gắn liền với switch, router, đường truyền và quyền truy cập mạng.",
+    "explanation": "Người quản trị mạng chịu trách nhiệm duy trì kết nối ổn định, cấu hình thiết bị mạng và bảo vệ hệ thống mạng nội bộ khỏi sự cố hoặc tấn công."
   },
   {
     "id": "IT9_W32_Q2",
@@ -6792,17 +6792,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đạo văn phần mềm (sao chép mã nguồn của người khác và nhận là sản phẩm của mình) vi phạm nguyên tắc đạo đức nào?",
+    "question": "Nguyên tắc nghề nghiệp nào đòi hỏi người làm công nghệ thông tin phải giữ kín dữ liệu riêng tư của khách hàng khi chưa được phép chia sẻ?",
     "options": [
-      "Nguyên tắc tiết kiệm năng lượng điện",
-      "Tính trung thực và tôn trọng quyền sở hữu trí tuệ",
-      "Nguyên tắc an toàn giao thông",
-      "Nguyên tắc bảo vệ môi trường tự nhiên"
+      "Sao chép toàn bộ cơ sở dữ liệu khách hàng sang thiết bị cá nhân",
+      "Tối ưu hoá tốc độ xử lí bằng mọi giá bất chấp quy định",
+      "Phát tán công khai dữ liệu mẫu để thu hút lượt xem",
+      "Tôn trọng và bảo vệ quyền riêng tư, bảo mật thông tin"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Tính trung thực và tôn trọng quyền sở hữu trí tuệ",
-    "hint": "Đã học ở tuần 29.",
-    "explanation": "Đạo văn phần mềm vi phạm nghiêm trọng nguyên tắc trung thực và tôn trọng quyền sở hữu trí tuệ."
+    "correctIndex": 3,
+    "correctAnswer": "Tôn trọng và bảo vệ quyền riêng tư, bảo mật thông tin",
+    "hint": "Đã học ở tuần 29: liên quan trực tiếp đến thông tin cá nhân và sự tin tưởng của khách hàng.",
+    "explanation": "Bảo mật dữ liệu và tôn trọng quyền riêng tư là chuẩn mực cốt lõi trong đạo đức nghề nghiệp lĩnh vực công nghệ thông tin."
   },
   {
     "id": "IT9_W32_Q3",
@@ -6834,17 +6834,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc kiểm thử (testing) một chương trình sau khi viết xong nhằm mục đích gì?",
+    "question": "Bước đầu tiên quan trọng nhất khi bắt đầu thực hiện một dự án lập trình nhỏ giải quyết vấn đề thực tế là gì?",
     "options": [
-      "Xác minh chương trình chạy đúng, cho ra kết quả chính xác với nhiều bộ dữ liệu đầu vào khác nhau",
-      "Không mang lại bất kì lợi ích nào cho chất lượng của chương trình",
-      "Chỉ cần thực hiện đúng một lần duy nhất với một bộ dữ liệu bất kì",
-      "Chỉ để làm chương trình trông có vẻ phức tạp hơn"
+      "Xác định rõ bài toán, đầu vào, đầu ra và yêu cầu cần giải quyết",
+      "Sao chép ngẫu nhiên một chương trình dài trên Internet để chạy thử",
+      "Đặt màu nền thật đẹp cho giao diện rồi mới nghĩ chức năng",
+      "Công bố rộng rãi sản phẩm lên mạng trước khi viết dòng lệnh nào"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Xác minh chương trình chạy đúng, cho ra kết quả chính xác với nhiều bộ dữ liệu đầu vào khác nhau",
-    "hint": "Đã học ở tuần 30.",
-    "explanation": "Kiểm thử giúp xác minh chương trình hoạt động đúng, phát hiện và sửa lỗi trước khi sử dụng chính thức."
+    "correctAnswer": "Xác định rõ bài toán, đầu vào, đầu ra và yêu cầu cần giải quyết",
+    "hint": "Đã học ở tuần 30: phải hiểu rõ cần làm gì trước khi bắt tay viết mã.",
+    "explanation": "Hiểu rõ mục tiêu, dữ liệu đầu vào (input) và kết quả đầu ra (output) giúp thiết kế thuật toán và phân chia chương trình chính xác, tránh làm sai hướng."
   },
   {
     "id": "IT9_W32_Q5",
@@ -6981,17 +6981,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mạng máy tính là gì?",
+    "question": "Trong bảng tính, biểu đồ nào phù hợp nhất để thể hiện tỉ trọng phần trăm đóng góp của từng loại chi phí trong tổng chi tiêu một tháng?",
     "options": [
-      "Một loại bàn phím không dây",
-      "Một phần mềm diệt vi-rút",
-      "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên và trao đổi thông tin",
-      "Một máy tính duy nhất có cấu hình mạnh"
+      "Biểu đồ hộp (Box Plot)",
+      "Biểu đồ phân tán (Scatter Chart)",
+      "Biểu đồ hình tròn (Pie Chart)",
+      "Biểu đồ đường (Line Chart)"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Tập hợp các máy tính được kết nối với nhau để chia sẻ tài nguyên và trao đổi thông tin",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Mạng máy tính là tập hợp các máy tính được kết nối với nhau nhằm chia sẻ tài nguyên và trao đổi thông tin."
+    "correctAnswer": "Biểu đồ hình tròn (Pie Chart)",
+    "hint": "Đã học ở tuần 12: loại biểu đồ chia một hình tròn 100% thành các phần.",
+    "explanation": "Biểu đồ hình tròn trực quan hoá rất rõ tỉ lệ phần trăm của từng thành phần trong một tổng thể thống nhất."
   },
   {
     "id": "IT9_W33_Q2",
@@ -7002,17 +7002,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm VLOOKUP dùng để làm gì trong phần mềm bảng tính?",
+    "question": "Trong Python, từ khoá nào dùng để trả về giá trị kết quả từ bên trong một hàm về nơi gọi hàm?",
     "options": [
-      "Tìm kiếm một giá trị trong cột đầu tiên của một bảng dữ liệu và trả về giá trị tương ứng ở cột khác cùng hàng",
-      "Đếm số ô trống trong một vùng dữ liệu",
-      "Sắp xếp dữ liệu theo thứ tự bảng chữ cái",
-      "Tính tổng của một cột số liệu"
+      "print",
+      "break",
+      "input",
+      "return"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tìm kiếm một giá trị trong cột đầu tiên của một bảng dữ liệu và trả về giá trị tương ứng ở cột khác cùng hàng",
-    "hint": "Đã học ở tuần 11.",
-    "explanation": "VLOOKUP là hàm tìm kiếm theo chiều dọc, tìm giá trị ở cột đầu tiên và trả về giá trị tương ứng ở cột khác cùng hàng."
+    "correctIndex": 3,
+    "correctAnswer": "return",
+    "hint": "Đã học ở tuần 25: từ khoá tiếng Anh này có nghĩa là trả về.",
+    "explanation": "Câu lệnh return kết thúc việc thực thi hàm và gửi giá trị kết quả trở lại cho biểu thức đã gọi hàm."
   },
   {
     "id": "IT9_W33_Q3",
@@ -7065,17 +7065,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao các thiết bị trong mạng máy tính cần phải tuân theo cùng một giao thức để giao tiếp được với nhau?",
+    "question": "Vì sao trong cơ sở dữ liệu quan hệ, mỗi bảng thường cần có một khoá chính (primary key) như mã học sinh thay vì chỉ dựa vào họ tên?",
     "options": [
-      "Vì nếu không cùng quy tắc trao đổi dữ liệu, các thiết bị sẽ không thể hiểu và xử lí đúng dữ liệu mà thiết bị khác gửi đến",
-      "Vì các thiết bị mạng không cần bất kì quy tắc chung nào",
-      "Vì giao thức chỉ có tác dụng làm đẹp giao diện của thiết bị",
-      "Vì giao thức chỉ áp dụng cho duy nhất một loại thiết bị"
+      "Vì nhiều học sinh có thể trùng họ tên, còn khoá chính luôn duy nhất để phân biệt chính xác từng bản ghi",
+      "Vì khoá chính giúp rút ngắn độ dài của tên cột trong bảng",
+      "Vì phần mềm cơ sở dữ liệu không cho phép lưu chữ tiếng Việt ở cột họ tên",
+      "Vì khoá chính tự động tính điểm trung bình cuối năm cho học sinh"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Vì nếu không cùng quy tắc trao đổi dữ liệu, các thiết bị sẽ không thể hiểu và xử lí đúng dữ liệu mà thiết bị khác gửi đến",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Các thiết bị mạng cần tuân theo cùng một giao thức chung để đảm bảo dữ liệu được đóng gói, gửi, nhận và diễn giải đúng cách."
+    "correctAnswer": "Vì nhiều học sinh có thể trùng họ tên, còn khoá chính luôn duy nhất để phân biệt chính xác từng bản ghi",
+    "hint": "Đã học ở tuần 13: trong một lớp hoặc một trường có thể có nhiều bạn trùng tên nhau.",
+    "explanation": "Khoá chính (primary key) đảm bảo tính duy nhất và không để trống, giúp định danh chính xác mỗi bản ghi và tránh nhầm lẫn khi tìm kiếm hay liên kết bảng."
   },
   {
     "id": "IT9_W33_Q6",
@@ -7170,17 +7170,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Phân tích vì sao sự phát triển nhanh chóng của AI đặt ra yêu cầu cấp thiết về quy định đạo đức và pháp luật liên quan.",
+    "question": "Một dự án Python quản lí thư viện cần lưu danh sách sách mượn theo tên, kiểm tra quá hạn và tính tiền phạt. Cách tổ chức chương trình nào thể hiện tốt nhất tư duy thiết kế theo mô-đun?",
     "options": [
-      "Vì các quy định sẽ luôn kìm hãm hoàn toàn sự phát triển của AI",
-      "Vì AI ngày càng ứng dụng vào các quyết định quan trọng nhưng tiềm ẩn rủi ro như thiên vị thuật toán, xâm phạm quyền riêng tư, khó xác định trách nhiệm khi sai sót",
-      "Vì trí tuệ nhân tạo hoàn toàn không có bất kì rủi ro nào cần quan tâm",
-      "Vì AI chỉ được ứng dụng trong giải trí"
+      "Viết toàn bộ chương trình trong một khối lệnh duy nhất không dùng hàm để tiết kiệm dòng mã",
+      "Gộp chung việc nhập dữ liệu, tính tiền phạt và xoá toàn bộ danh sách vào một câu lệnh điều kiện",
+      "Tách thành các hàm độc lập như them_sach(), kiem_tra_qua_han(), tinh_tien_phat() rồi gọi phối hợp trong chương trình chính",
+      "Đặt tên tất cả các biến giống hệt nhau để giảm dung lượng tệp mã nguồn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì AI ngày càng ứng dụng vào các quyết định quan trọng nhưng tiềm ẩn rủi ro như thiên vị thuật toán, xâm phạm quyền riêng tư, khó xác định trách nhiệm khi sai sót",
-    "hint": "Đã học ở tuần 31.",
-    "explanation": "AI tiềm ẩn rủi ro về thiên vị, quyền riêng tư và trách nhiệm pháp lí, cần khung quy định rõ ràng để quản lí."
+    "correctIndex": 2,
+    "correctAnswer": "Tách thành các hàm độc lập như them_sach(), kiem_tra_qua_han(), tinh_tien_phat() rồi gọi phối hợp trong chương trình chính",
+    "hint": "Đã học ở tuần 26 và tuần 30: mỗi chức năng rõ ràng nên do một chương trình con riêng đảm nhiệm.",
+    "explanation": "Thiết kế theo mô-đun chia bài toán lớn thành các hàm có nhiệm vụ rõ ràng, giúp mã nguồn dễ đọc, dễ kiểm thử, dễ sửa lỗi và tái sử dụng."
   },
   {
     "id": "IT9_W34_Q1",
@@ -7191,17 +7191,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Internet vạn vật (IoT) là khái niệm chỉ điều gì?",
+    "question": "Địa chỉ trang web bắt đầu bằng giao thức nào sau đây cho biết dữ liệu được truyền đi theo dạng không mã hoá?",
     "options": [
-      "Một phần mềm diệt vi-rút thế hệ mới",
-      "Chỉ riêng máy tính cá nhân được kết nối Internet",
-      "Một loại virus máy tính nguy hiểm",
-      "Mạng lưới các thiết bị vật lí được kết nối Internet để thu thập và trao đổi dữ liệu"
+      "HTTPS",
+      "HTTP",
+      "FTPS",
+      "SSH"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Mạng lưới các thiết bị vật lí được kết nối Internet để thu thập và trao đổi dữ liệu",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "IoT là mạng lưới các thiết bị vật lí được trang bị cảm biến, phần mềm và kết nối Internet."
+    "correctIndex": 1,
+    "correctAnswer": "HTTP",
+    "hint": "Đã học ở tuần 8: phiên bản truyền tải web không có chữ S ở cuối.",
+    "explanation": "HTTP (Hypertext Transfer Protocol) truyền tải dữ liệu web dưới dạng văn bản rõ, không mã hoá như HTTPS nên kém an toàn hơn với thông tin nhạy cảm."
   },
   {
     "id": "IT9_W34_Q2",
@@ -7212,17 +7212,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Một bản ghi (record) trong bảng dữ liệu tương ứng với điều gì?",
+    "question": "Trong thuật toán sắp xếp chọn (Selection Sort) tăng dần, mỗi lượt duyệt có nhiệm vụ chính gì?",
     "options": [
-      "Tên gọi của phần mềm quản lí cơ sở dữ liệu",
-      "Toàn bộ thông tin của một đối tượng cụ thể, thể hiện dưới dạng một hàng trong bảng",
-      "Toàn bộ cơ sở dữ liệu của cả một tổ chức",
-      "Một cột duy nhất trong bảng dữ liệu"
+      "Nhân đôi giá trị của phần tử lớn nhất ở cuối danh sách",
+      "Xoá bỏ các phần tử trùng lặp ra khỏi danh sách",
+      "Tìm phần tử nhỏ nhất trong đoạn chưa sắp xếp rồi hoán đổi về đầu đoạn đó",
+      "Chỉ so sánh hai phần tử ở chính giữa rồi dừng lại"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Toàn bộ thông tin của một đối tượng cụ thể, thể hiện dưới dạng một hàng trong bảng",
-    "hint": "Đã học ở tuần 13.",
-    "explanation": "Một bản ghi tương ứng với một hàng trong bảng dữ liệu, chứa đầy đủ thông tin của một đối tượng cụ thể."
+    "correctIndex": 2,
+    "correctAnswer": "Tìm phần tử nhỏ nhất trong đoạn chưa sắp xếp rồi hoán đổi về đầu đoạn đó",
+    "hint": "Đã học ở tuần 20: tên sắp xếp chọn thể hiện việc chọn ra phần tử nhỏ nhất mỗi lượt.",
+    "explanation": "Sắp xếp chọn liên tục chọn ra phần tử nhỏ nhất (khi xếp tăng dần) từ phần chưa sắp xếp và đưa nó về vị trí đúng ở đầu phần đó."
   },
   {
     "id": "IT9_W34_Q3",
@@ -7233,17 +7233,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kiểu dữ liệu \"int\" trong Python dùng để biểu diễn loại giá trị nào?",
+    "question": "Trong Python, giá trị nào sau đây thuộc kiểu dữ liệu logic (bool)?",
     "options": [
-      "Giá trị đúng/sai (True/False)",
-      "Số nguyên (ví dụ: 5, -3, 100)",
-      "Số thực có phần thập phân",
-      "Chuỗi kí tự (văn bản)"
+      "True",
+      "\"True\"",
+      "100",
+      "3.14"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Số nguyên (ví dụ: 5, -3, 100)",
-    "hint": "Đã học ở tuần 21.",
-    "explanation": "int (integer) dùng để biểu diễn các giá trị số nguyên, không có phần thập phân."
+    "correctIndex": 0,
+    "correctAnswer": "True",
+    "hint": "Đã học ở tuần 21: kiểu bool chỉ có hai giá trị viết hoa chữ cái đầu và không nằm trong dấu nháy.",
+    "explanation": "Kiểu bool trong Python biểu diễn giá trị đúng/sai với hai hằng số là True và False (không đặt trong dấu nháy)."
   },
   {
     "id": "IT9_W34_Q4",
@@ -7254,17 +7254,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Danh sách (list) trong Python là gì?",
+    "question": "Hành động nào sau đây là ví dụ điển hình về ứng dụng trí tuệ nhân tạo (AI) trong đời sống hằng ngày?",
     "options": [
-      "Một cấu trúc dữ liệu dùng để lưu trữ một tập hợp nhiều giá trị theo một thứ tự nhất định",
-      "Chỉ có thể lưu trữ duy nhất một giá trị số nguyên",
-      "Một loại virus máy tính chuyên đánh cắp dữ liệu",
-      "Một loại ngôn ngữ lập trình hoàn toàn khác với Python"
+      "Sử dụng máy tính bỏ túi để thực hiện phép cộng hai số nguyên",
+      "Dùng thước kẻ đo chiều dài một cạnh của quyển sách giáo khoa",
+      "Hệ thống nhận diện khuôn mặt để mở khoá điện thoại thông minh",
+      "Ghi danh sách lớp bằng bút mực vào sổ tay giấy"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Một cấu trúc dữ liệu dùng để lưu trữ một tập hợp nhiều giá trị theo một thứ tự nhất định",
-    "hint": "Đã học ở tuần 24.",
-    "explanation": "List là cấu trúc dữ liệu lưu trữ một tập hợp nhiều giá trị theo thứ tự nhất định, đặt trong dấu ngoặc vuông."
+    "correctIndex": 2,
+    "correctAnswer": "Hệ thống nhận diện khuôn mặt để mở khoá điện thoại thông minh",
+    "hint": "Đã học ở tuần 31: ứng dụng này có khả năng học từ dữ liệu hình ảnh để nhận dạng đối tượng.",
+    "explanation": "Nhận diện khuôn mặt sử dụng các mô hình học máy và thị giác máy tính thuộc lĩnh vực AI để phân tích đặc trưng hình ảnh và xác thực người dùng."
   },
   {
     "id": "IT9_W34_Q5",
@@ -7275,17 +7275,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao học sinh cần thận trọng khi chia sẻ hình ảnh, video của bạn bè lên mạng xã hội mà không có sự đồng ý của người đó?",
+    "question": "Vì sao khi sử dụng tài liệu, hình ảnh tìm được trên Internet cho sản phẩm dự án học tập, học sinh cần kiểm tra giấy phép và ghi rõ nguồn trích dẫn?",
     "options": [
-      "Vì đây là hành vi được pháp luật khuyến khích thực hiện rộng rãi",
-      "Vì mọi hình ảnh, video đã chụp đều có thể tự do chia sẻ",
-      "Vì việc này hoàn toàn không có bất kì ảnh hưởng nào đến người trong ảnh, video",
-      "Vì hành vi này có thể xâm phạm quyền riêng tư, quyền hình ảnh cá nhân của người khác, gây tổn hại về tinh thần hoặc uy tín"
+      "Để làm tăng kích thước tệp tài liệu dự án lên gấp nhiều lần",
+      "Để công cụ tìm kiếm tự động xoá bài viết gốc của tác giả",
+      "Để tôn trọng quyền tác giả, tránh vi phạm bản quyền số và tăng độ tin cậy cho sản phẩm",
+      "Để không cần phải chỉnh sửa nội dung bài thuyết trình nữa"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì hành vi này có thể xâm phạm quyền riêng tư, quyền hình ảnh cá nhân của người khác, gây tổn hại về tinh thần hoặc uy tín",
-    "hint": "Đã học ở tuần 7.",
-    "explanation": "Mỗi cá nhân có quyền đối với hình ảnh của mình, việc chia sẻ không xin phép có thể xâm phạm quyền riêng tư, quyền hình ảnh cá nhân."
+    "correctIndex": 2,
+    "correctAnswer": "Để tôn trọng quyền tác giả, tránh vi phạm bản quyền số và tăng độ tin cậy cho sản phẩm",
+    "hint": "Đã học ở tuần 8: liên quan đến kiến thức bản quyền số.",
+    "explanation": "Ghi nguồn và tôn trọng giấy phép sử dụng thể hiện văn hoá số, tuân thủ pháp luật về sở hữu trí tuệ và giúp người xem kiểm chứng thông tin."
   },
   {
     "id": "IT9_W34_Q6",
@@ -7359,17 +7359,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Viết đoạn mã Python sử dụng vòng lặp while để tính tổng các số nguyên từ 1 đến n, giải thích vì sao cần cập nhật biến đếm đúng cách.",
+    "question": "Một danh sách Python là ds = [12, 5, 19, 8, 19, 3]. Sau khi chạy đoạn lệnh: m = ds[0]; for x in ds: if x > m: m = x, biến m nhận giá trị nào và ý nghĩa của đoạn lệnh là gì?",
     "options": [
-      "n = int(input())\\ntong = 0\\ni = 1\\nwhile i <= n:\\n    tong = tong + i\\nprint(tong) (thiếu cập nhật i)",
-      "n = input()\\ntong = 0\\nfor i in range(n):\\n    tong = tong + i\\nprint(tong)",
-      "n = int(input())\\ntong = 0\\nwhile True:\\n    tong = tong + 1\\nprint(tong)",
-      "n = int(input())\\ntong = 0\\ni = 1\\nwhile i <= n:\\n    tong = tong + i\\n    i = i + 1\\nprint(tong). Cần cập nhật i để tránh vòng lặp vô hạn"
+      "m = 12; đoạn lệnh luôn giữ nguyên phần tử đầu tiên của danh sách",
+      "m = 3; đoạn lệnh tìm giá trị nhỏ nhất trong danh sách ds",
+      "m = 19; đoạn lệnh tìm giá trị lớn nhất trong danh sách ds",
+      "m = 66; đoạn lệnh tính tổng toàn bộ phần tử trong danh sách ds"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "n = int(input())\\ntong = 0\\ni = 1\\nwhile i <= n:\\n    tong = tong + i\\n    i = i + 1\\nprint(tong). Cần cập nhật i để tránh vòng lặp vô hạn",
-    "hint": "Đã học ở tuần 23.",
-    "explanation": "Cần khởi tạo, kiểm tra điều kiện và cập nhật biến đếm bên trong thân vòng lặp để tránh vòng lặp vô hạn."
+    "correctIndex": 2,
+    "correctAnswer": "m = 19; đoạn lệnh tìm giá trị lớn nhất trong danh sách ds",
+    "hint": "Theo dõi sự thay đổi của biến m mỗi khi gặp phần tử x lớn hơn m.",
+    "explanation": "Ban đầu m = 12; khi gặp 19 lớn hơn 12 thì m cập nhật thành 19; các phần tử sau không lớn hơn 19 nên kết quả cuối cùng là m = 19 (giá trị lớn nhất)."
   },
   {
     "id": "IT9_W34_Q10",
@@ -7401,17 +7401,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thiết bị nào có chức năng kết nối mạng LAN với mạng Internet bên ngoài?",
+    "question": "Loại phần mềm độc hại nào có khả năng khoá hoặc mã hoá toàn bộ dữ liệu trên máy tính nạn nhân rồi đòi tiền chuộc để mở lại?",
     "options": [
-      "Bàn phím",
-      "Màn hình",
-      "Router (bộ định tuyến)",
-      "Switch (bộ chuyển mạch)"
+      "Phần mềm diệt vi-rút (Antivirus)",
+      "Mã độc tống tiền (Ransomware)",
+      "Phần mềm trình chiếu (Presentation)",
+      "Trình duyệt web (Web Browser)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Router (bộ định tuyến)",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Router có chức năng kết nối mạng LAN nội bộ với mạng Internet bên ngoài, định tuyến dữ liệu giữa các mạng khác nhau."
+    "correctIndex": 1,
+    "correctAnswer": "Mã độc tống tiền (Ransomware)",
+    "hint": "Đã học ở tuần 8: tên tiếng Anh có từ ransom nghĩa là tiền chuộc.",
+    "explanation": "Ransomware là mã độc tống tiền chuyên mã hoá tệp dữ liệu và yêu cầu nạn nhân trả tiền để nhận khoá giải mã."
   },
   {
     "id": "IT9_W35_Q2",
@@ -7422,17 +7422,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Định dạng có điều kiện (Conditional Formatting) trong bảng tính có chức năng gì?",
+    "question": "Trong bảng tính, để tính tổng các ô trong vùng D2:D30 thoả mãn điều kiện vùng C2:C30 có giá trị \"Đạt\", công thức nào viết đúng cú pháp?",
     "options": [
-      "Tính toán tự động tổng của một vùng dữ liệu",
-      "Chỉ cho phép thay đổi phông chữ của toàn bộ bảng tính",
-      "Tự động xoá các ô có giá trị trùng lặp",
-      "Tự động thay đổi định dạng hiển thị của ô dựa trên giá trị hoặc điều kiện đặt ra"
+      "=SUMIF(D2:D30, C2:C30, \"Đạt\")",
+      "=COUNTIF(D2:D30, \"Đạt\", C2:C30)",
+      "=SUMIF(C2:C30, \"Đạt\", D2:D30)",
+      "=IF(C2:C30=\"Đạt\", D2:D30)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tự động thay đổi định dạng hiển thị của ô dựa trên giá trị hoặc điều kiện đặt ra",
-    "hint": "Đã học ở tuần 12.",
-    "explanation": "Định dạng có điều kiện tự động thay đổi định dạng hiển thị của ô dựa trên giá trị hoặc điều kiện đặt ra."
+    "correctIndex": 2,
+    "correctAnswer": "=SUMIF(C2:C30, \"Đạt\", D2:D30)",
+    "hint": "Đã học ở tuần 11: thứ tự tham số của SUMIF là vùng điều kiện, điều kiện, vùng tính tổng.",
+    "explanation": "Cú pháp chuẩn của SUMIF là SUMIF(vùng kiểm tra điều kiện, điều kiện, vùng cần tính tổng)."
   },
   {
     "id": "IT9_W35_Q3",
@@ -7443,17 +7443,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán sắp xếp nổi bọt (Bubble Sort) hoạt động dựa trên nguyên tắc nào?",
+    "question": "Trong Python, chỉ số (index) của phần tử đầu tiên trong một danh sách (list) luôn bắt đầu từ số nào?",
     "options": [
-      "Chọn ngẫu nhiên hai phần tử bất kì để đổi chỗ",
-      "So sánh và đổi chỗ hai phần tử liền kề nếu chúng không đúng thứ tự, lặp lại nhiều lượt",
-      "Không cần thực hiện bất kì phép so sánh nào",
-      "Chỉ so sánh phần tử đầu tiên với phần tử cuối cùng"
+      "-1",
+      "0",
+      "2",
+      "1"
     ],
     "correctIndex": 1,
-    "correctAnswer": "So sánh và đổi chỗ hai phần tử liền kề nếu chúng không đúng thứ tự, lặp lại nhiều lượt",
-    "hint": "Đã học ở tuần 20.",
-    "explanation": "Sắp xếp nổi bọt so sánh từng cặp phần tử liền kề, đổi chỗ nếu sai thứ tự, lặp lại nhiều lượt cho đến khi sắp xếp xong."
+    "correctAnswer": "0",
+    "hint": "Đã học ở tuần 24: khác với cách đếm thông thường, chỉ số trong Python bắt đầu từ số không.",
+    "explanation": "Python đánh chỉ số danh sách từ 0: phần tử đầu tiên là list[0], phần tử thứ hai là list[1]."
   },
   {
     "id": "IT9_W35_Q4",
@@ -7464,17 +7464,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hàm (function) trong lập trình là gì?",
+    "question": "Nhóm nghề nào trong lĩnh vực công nghệ thông tin tập trung thiết kế, kiểm tra và xây dựng các hệ thống có khả năng học từ dữ liệu để dự đoán hoặc ra quyết định?",
     "options": [
-      "Một loại virus máy tính chuyên phá hoại chương trình",
-      "Một khối lệnh được đặt tên, thực hiện một nhiệm vụ cụ thể và có thể được gọi sử dụng lại nhiều lần",
-      "Một loại phần cứng gắn ngoài máy tính",
-      "Một loại biến chỉ có thể lưu trữ đúng một giá trị duy nhất"
+      "Kĩ sư trí tuệ nhân tạo và khoa học dữ liệu",
+      "Nhân viên bảo trì điều hoà nhiệt độ văn phòng",
+      "Nhân viên in ấn và đóng quyển tài liệu giấy",
+      "Kĩ thuật viên lắp ráp bàn phím và chuột máy tính"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Một khối lệnh được đặt tên, thực hiện một nhiệm vụ cụ thể và có thể được gọi sử dụng lại nhiều lần",
-    "hint": "Đã học ở tuần 25.",
-    "explanation": "Hàm là khối lệnh được đặt tên, thực hiện nhiệm vụ cụ thể, có thể gọi và sử dụng lại nhiều lần trong chương trình."
+    "correctIndex": 0,
+    "correctAnswer": "Kĩ sư trí tuệ nhân tạo và khoa học dữ liệu",
+    "hint": "Đã học ở tuần 28 và tuần 31: liên quan đến học máy (Machine Learning) và phân tích dữ liệu lớn.",
+    "explanation": "Kĩ sư trí tuệ nhân tạo và khoa học dữ liệu làm việc với dữ liệu, xây dựng mô hình học máy giúp máy tính tự động phát hiện mẫu và dự đoán."
   },
   {
     "id": "IT9_W35_Q5",
@@ -7569,17 +7569,17 @@ export const QUESTION_BANK_IT9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một chương trình Python tính tổng các số chẵn từ 1 đến 10 dùng \"for i in range(1,10)\" cho kết quả sai vì bỏ sót số 10. Xác định lỗi và cách sửa.",
+    "question": "Cho danh sách a = [4, 7, 2, 9]. Đoạn lệnh Python sau in ra kết quả nào: s = 0; for i in range(len(a)): if a[i] % 2 == 0: s += a[i]; print(s)?",
     "options": [
-      "Lỗi nằm ở việc khởi tạo biến tong, cần khởi tạo bằng 1",
-      "Lỗi nằm ở range(1,10), chỉ tạo dãy từ 1 đến 9 (không bao gồm 10); cần sửa thành range(1,11) để bao gồm đầy đủ số 10",
-      "Lỗi nằm ở điều kiện kiểm tra số chẵn, cần đổi thành kiểm tra số lẻ",
-      "Đoạn mã hoàn toàn không có lỗi, kết quả đã chính xác"
+      "2",
+      "6",
+      "22",
+      "16"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Lỗi nằm ở range(1,10), chỉ tạo dãy từ 1 đến 9 (không bao gồm 10); cần sửa thành range(1,11) để bao gồm đầy đủ số 10",
-    "hint": "Đã học ở tuần 26.",
-    "explanation": "range(1,10) tạo dãy số từ 1 đến 9, không bao gồm 10 - đây là lỗi \"off-by-one\" phổ biến, cần sửa thành range(1,11)."
+    "correctAnswer": "6",
+    "hint": "Điều kiện a[i] % 2 == 0 chọn ra các số chia hết cho 2 (số chẵn) rồi cộng dồn vào biến s.",
+    "explanation": "Trong danh sách [4, 7, 2, 9], các phần tử chẵn là 4 và 2. Biến s cộng dồn: 0 + 4 + 2 = 6."
   },
   {
     "id": "IT9_W35_Q10",

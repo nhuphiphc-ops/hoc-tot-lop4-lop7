@@ -271,7 +271,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Khối lượng và vận tốc của vật",
     "hint": "Công thức Wđ = 1/2 m.v².",
-    "explanation": "Động năng Wđ = 1/2 m.v² phụ thuộc vào khối lượng (m) và vận tốc (v) của vật."
+    "explanation": "Bước 1: Nhớ công thức tính động năng của vật: Wđ = ½·m·v².\nBước 2: Quan sát các đại lượng trong công thức gồm khối lượng m và vận tốc v (không có độ cao h).\nBước 3: Vậy động năng phụ thuộc vào khối lượng và vận tốc của vật."
   },
   {
     "id": "Sci9_W1_Q2",
@@ -292,7 +292,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Khối lượng và độ cao so với mốc thế năng",
     "hint": "Công thức Wt = m.g.h.",
-    "explanation": "Thế năng hấp dẫn Wt = m.g.h phụ thuộc vào khối lượng (m) và độ cao (h) so với mốc chọn."
+    "explanation": "Bước 1: Nhớ công thức tính thế năng hấp dẫn: Wt = m·g·h.\nBước 2: Với gia tốc trọng trường g gần như không đổi tại mặt đất, Wt phụ thuộc vào khối lượng m và độ cao h so với mốc thế năng.\nBước 3: Chọn Khối lượng và độ cao so với mốc thế năng."
   },
   {
     "id": "Sci9_W1_Q3",
@@ -313,7 +313,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Jun (J)",
     "hint": "Đơn vị của năng lượng nói chung.",
-    "explanation": "Động năng và thế năng đều là dạng năng lượng, có đơn vị là Jun (J) trong hệ SI."
+    "explanation": "Bước 1: Động năng và thế năng đều là các dạng năng lượng cơ học.\nBước 2: Trong hệ đo lường quốc tế SI, mọi dạng năng lượng và công đều có cùng một đơn vị là Jun (kí hiệu: J).\nBước 3: Phân biệt: Niu-tơn (N) là lực, Oát (W) là công suất, kg là khối lượng. Chọn Jun (J)."
   },
   {
     "id": "Sci9_W1_Q4",
@@ -326,15 +326,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Khi một vật rơi tự do, thế năng của nó sẽ như thế nào?",
     "options": [
-      "Giảm dần vì độ cao giảm",
+      "Tăng dần",
       "Không đổi",
       "Giảm rồi tăng",
-      "Tăng dần"
+      "Giảm dần vì độ cao giảm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Giảm dần vì độ cao giảm",
     "hint": "Độ cao giảm khi vật rơi xuống.",
-    "explanation": "Khi vật rơi, độ cao (h) giảm dần nên thế năng hấp dẫn (Wt = mgh) cũng giảm dần."
+    "explanation": "Bước 1: Khi vật rơi tự do, khoảng cách từ vật đến mặt đất (độ cao h) giảm dần.\nBước 2: Áp dụng Wt = m·g·h: m và g không đổi, h giảm thì Wt giảm dần.\nBước 3: Chọn Giảm dần vì độ cao giảm (phần thế năng mất đi chuyển hoá thành động năng)."
   },
   {
     "id": "Sci9_W1_Q5",
@@ -355,7 +355,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "9 J",
     "hint": "Áp dụng Wđ = 1/2 m.v² = 1/2 × 2 × 3².",
-    "explanation": "Wđ = 1/2 × m × v² = 1/2 × 2 × 3² = 1/2 × 2 × 9 = 9 J."
+    "explanation": "Bước 1: Ghi dữ kiện: khối lượng m = 2 kg, vận tốc v = 3 m/s.\nBước 2: Áp dụng công thức động năng: Wđ = ½·m·v² = ½ × 2 × 3².\nBước 3: Tính toán: ½ × 2 × 9 = 9 J. Chọn 9 J."
   },
   {
     "id": "Sci9_W1_Q6",
@@ -376,7 +376,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "100 J",
     "hint": "Áp dụng Wt = m.g.h = 5 × 10 × 2.",
-    "explanation": "Wt = m × g × h = 5 × 10 × 2 = 100 J."
+    "explanation": "Bước 1: Ghi dữ kiện: m = 5 kg, h = 2 m, g = 10 m/s².\nBước 2: Áp dụng công thức thế năng hấp dẫn: Wt = m·g·h.\nBước 3: Thay số: Wt = 5 × 10 × 2 = 100 J. Chọn 100 J."
   },
   {
     "id": "Sci9_W1_Q7",
@@ -389,15 +389,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Vì sao khi vận tốc của một vật tăng gấp đôi thì động năng của nó tăng gấp bốn lần?",
     "options": [
-      "Vì động năng tỉ lệ với bình phương vận tốc",
+      "Vì khối lượng cũng tăng theo vận tốc",
       "Vì động năng tỉ lệ thuận trực tiếp với vận tốc",
       "Vì động năng không phụ thuộc vào vận tốc",
-      "Vì khối lượng cũng tăng theo vận tốc"
+      "Vì động năng tỉ lệ với bình phương vận tốc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì động năng tỉ lệ với bình phương vận tốc",
     "hint": "Công thức Wđ = 1/2 m.v² có v bình phương.",
-    "explanation": "Vì công thức Wđ = 1/2 m.v² có vận tốc ở dạng bình phương, nên khi v tăng gấp đôi, v² tăng gấp bốn lần, làm động năng tăng gấp bốn lần."
+    "explanation": "Bước 1: Viết công thức động năng: Wđ = ½·m·v².\nBước 2: Khi khối lượng m giữ nguyên và vận tốc tăng gấp đôi (v' = 2v), ta có Wđ' = ½·m·(2v)² = 4 × (½·m·v²) = 4·Wđ.\nBước 3: Vậy động năng tăng gấp bốn lần vì tỉ lệ thuận với bình phương vận tốc."
   },
   {
     "id": "Sci9_W1_Q8",
@@ -418,7 +418,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "4 lần",
     "hint": "Vận tốc gấp đôi thì bình phương vận tốc gấp bốn.",
-    "explanation": "Vì Wđ tỉ lệ với v², khi vận tốc vật A gấp đôi vật B, động năng vật A sẽ gấp 2² = 4 lần động năng vật B."
+    "explanation": "Bước 1: Gọi khối lượng hai vật là m; vận tốc vật B là v, suy ra vận tốc vật A là vA = 2v.\nBước 2: Lập tỉ số động năng: WđA / WđB = (½·m·(2v)²) / (½·m·v²) = (2v)² / v² = 4.\nBước 3: Vậy động năng của vật A gấp 4 lần động năng của vật B."
   },
   {
     "id": "Sci9_W1_Q9",
@@ -439,7 +439,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Cơ năng (tổng động năng và thế năng) được bảo toàn, không đổi",
     "hint": "Bỏ qua ma sát thì cơ năng được bảo toàn.",
-    "explanation": "Khi bỏ qua sức cản không khí, chỉ có trọng lực tác dụng nên cơ năng (tổng động năng và thế năng) của vật được bảo toàn trong suốt quá trình rơi."
+    "explanation": "Bước 1: Xác định điều kiện bài toán: bỏ qua sức cản không khí, chỉ có trọng lực tác dụng.\nBước 2: Khi chỉ có trọng lực (không ma sát), định luật bảo toàn cơ năng áp dụng: W = Wđ + Wt = hằng số.\nBước 3: Thế năng giảm bao nhiêu thì động năng tăng bấy nhiêu, tổng cơ năng không đổi."
   },
   {
     "id": "Sci9_W1_Q10",
@@ -460,7 +460,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Tăng gấp đôi",
     "hint": "Wđ tỉ lệ thuận (bậc nhất) với khối lượng.",
-    "explanation": "Vì Wđ = 1/2 m.v², động năng tỉ lệ thuận (bậc nhất) với khối lượng, nên khi khối lượng tăng gấp đôi (vận tốc không đổi), động năng cũng tăng gấp đôi."
+    "explanation": "Bước 1: Xét công thức động năng: Wđ = ½·m·v².\nBước 2: Giữ nguyên v và tăng khối lượng lên 2 lần (m' = 2m): Wđ' = ½·(2m)·v² = 2·Wđ.\nBước 3: Do Wđ tỉ lệ thuận bậc nhất với m nên động năng tăng gấp đôi."
   },
   {
     "id": "Sci9_W2_Q1",
@@ -481,7 +481,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Động năng và thế năng",
     "hint": "Cơ năng = Wđ + Wt.",
-    "explanation": "Cơ năng của một vật bằng tổng động năng và thế năng của vật đó: W = Wđ + Wt."
+    "explanation": "Bước 1: Nhớ định nghĩa cơ năng của một vật trong chương trình KHTN 9.\nBước 2: Cơ năng là tổng năng lượng chuyển động (động năng Wđ) và năng lượng vị trí/biến dạng (thế năng Wt): W = Wđ + Wt.\nBước 3: Chọn Động năng và thế năng."
   },
   {
     "id": "Sci9_W2_Q2",
@@ -502,7 +502,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Được bảo toàn (không đổi)",
     "hint": "Định luật bảo toàn cơ năng.",
-    "explanation": "Khi không có ma sát và lực cản, cơ năng của vật được bảo toàn, nghĩa là tổng động năng và thế năng không đổi."
+    "explanation": "Bước 1: Xác định điều kiện: không có ma sát và lực cản.\nBước 2: Theo định luật bảo toàn cơ năng, khi không có lực cản hao phí, tổng động năng và thế năng không thay đổi theo thời gian.\nBước 3: Chọn Được bảo toàn (không đổi)."
   },
   {
     "id": "Sci9_W2_Q3",
@@ -523,7 +523,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Bằng 0 vì vận tốc bằng 0",
     "hint": "Ở điểm cao nhất, vật tạm dừng lại.",
-    "explanation": "Ở vị trí cao nhất, vận tốc của vật bằng 0 (trước khi rơi xuống), nên động năng tại đó bằng 0."
+    "explanation": "Bước 1: Phân tích chuyển động của vật ném thẳng đứng lên cao.\nBước 2: Vật chuyển động chậm dần và tạm dừng lại tại điểm cao nhất trước khi rơi xuống, tức v = 0 m/s.\nBước 3: Thay vào Wđ = ½·m·v² = 0 J. Chọn Bằng 0 vì vận tốc bằng 0."
   },
   {
     "id": "Sci9_W2_Q4",
@@ -544,7 +544,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Động năng",
     "hint": "Vị trí thấp nhất có vận tốc lớn nhất.",
-    "explanation": "Tại vị trí thấp nhất, con lắc có vận tốc lớn nhất nên động năng đạt giá trị lớn nhất, còn thế năng nhỏ nhất."
+    "explanation": "Bước 1: Xét vị trí thấp nhất (vị trí cân bằng) của con lắc đang dao động.\nBước 2: Tại đó độ cao h nhỏ nhất (Wt = 0 nếu chọn mốc tại đây) còn tốc độ v đạt giá trị cực đại.\nBước 3: Vì vậy cơ năng của con lắc tồn tại chủ yếu ở dạng động năng."
   },
   {
     "id": "Sci9_W2_Q5",
@@ -565,7 +565,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Động năng giảm dần, thế năng tăng dần",
     "hint": "Vật đi lên: độ cao tăng, vận tốc giảm.",
-    "explanation": "Khi vật đi lên, vận tốc giảm dần nên động năng giảm; độ cao tăng dần nên thế năng tăng - đây là sự chuyển hoá giữa hai dạng năng lượng."
+    "explanation": "Bước 1: Theo dõi vận tốc và độ cao của vật khi đi lên.\nBước 2: Vật chậm dần nên vận tốc giảm ⇒ động năng Wđ giảm; vật lên cao hơn nên độ cao h tăng ⇒ thế năng Wt tăng.\nBước 3: Động năng chuyển hoá dần thành thế năng. Chọn Động năng giảm dần, thế năng tăng dần."
   },
   {
     "id": "Sci9_W2_Q6",
@@ -586,7 +586,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Bằng nhau (cơ năng được bảo toàn)",
     "hint": "Không ma sát nên cơ năng bảo toàn.",
-    "explanation": "Vì trượt không ma sát, cơ năng được bảo toàn, nên cơ năng tại đỉnh dốc bằng cơ năng tại chân dốc (chỉ có sự chuyển hoá giữa Wđ và Wt)."
+    "explanation": "Bước 1: Xét điều kiện bài toán: vật trượt KHÔNG có ma sát.\nBước 2: Không có hao phí cơ năng nên định luật bảo toàn cơ năng được áp dụng: W_đỉnh = W_chân.\nBước 3: Tại đỉnh chủ yếu là Wt, tại chân chủ yếu là Wđ, nhưng tổng cơ năng bằng nhau."
   },
   {
     "id": "Sci9_W2_Q7",
@@ -607,7 +607,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì có ma sát và lực cản làm một phần cơ năng chuyển hoá thành nhiệt năng",
     "hint": "Ma sát sinh nhiệt làm hao hụt cơ năng.",
-    "explanation": "Trong thực tế luôn có ma sát, lực cản không khí; các lực này sinh công làm một phần cơ năng chuyển hoá thành nhiệt năng, khiến cơ năng của vật giảm dần."
+    "explanation": "Bước 1: Phân biệt điều kiện lí tưởng (không ma sát) và điều kiện thực tế.\nBước 2: Trong thực tế luôn tồn tại lực ma sát và lực cản không khí sinh công cản, chuyển hoá một phần cơ năng thành nhiệt năng.\nBước 3: Vì thế tổng cơ năng của vật giảm dần theo thời gian."
   },
   {
     "id": "Sci9_W2_Q8",
@@ -620,15 +620,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Một vật khối lượng 1 kg được thả rơi tự do từ độ cao 10 m (g = 10 m/s², bỏ qua sức cản không khí). Vận tốc của vật khi chạm đất là bao nhiêu?",
     "options": [
-      "~14,1 m/s",
+      "100 m/s",
       "10 m/s",
       "20 m/s",
-      "100 m/s"
+      "~14,1 m/s"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "~14,1 m/s",
     "hint": "Bảo toàn cơ năng: mgh = 1/2 mv² => v = căn(2gh).",
-    "explanation": "Áp dụng bảo toàn cơ năng: mgh = 1/2 mv², suy ra v = √(2gh) = √(2×10×10) = √200 ≈ 14,1 m/s."
+    "explanation": "Bước 1: Ghi dữ kiện: m = 1 kg, h = 10 m, g = 10 m/s², bỏ qua sức cản.\nBước 2: Áp dụng bảo toàn cơ năng (đỉnh → đất): Wt_đỉnh = Wđ_đất ⇒ m·g·h = ½·m·v².\nBước 3: Rút gọn m và tính: v = √(2·g·h) = √(2 × 10 × 10) = √200 ≈ 14,1 m/s."
   },
   {
     "id": "Sci9_W2_Q9",
@@ -649,7 +649,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Để thế năng ban đầu lớn chuyển hoá dần thành động năng, giúp vật (người trượt) tăng tốc theo quãng đường",
     "hint": "Thế năng lớn ở đầu sẽ chuyển hoá thành động năng khi đi xuống.",
-    "explanation": "Đoạn đầu cao, dốc tạo thế năng lớn; khi trượt xuống, thế năng chuyển hoá dần thành động năng, giúp người trượt tăng tốc dần theo máng trượt."
+    "explanation": "Bước 1: So sánh độ cao đoạn đầu (lớn) và các đoạn sau (thấp dần) của máng trượt.\nBước 2: Đoạn đầu cao tích trữ thế năng hấp dẫn Wt lớn; khi trượt xuống dốc, Wt chuyển hoá thành động năng Wđ.\nBước 3: Nhờ đó người trượt tăng tốc mượt mà và duy trì chuyển động dọc máng."
   },
   {
     "id": "Sci9_W2_Q10",
@@ -670,7 +670,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Động năng bằng 0, thế năng đạt giá trị lớn nhất",
     "hint": "Vị trí biên là nơi con lắc tạm dừng lại.",
-    "explanation": "Ở vị trí biên, con lắc tạm dừng lại (vận tốc bằng 0) trước khi đổi chiều, nên động năng bằng 0, còn thế năng đạt giá trị lớn nhất vì đây là vị trí cao nhất trong quỹ đạo dao động."
+    "explanation": "Bước 1: Xét con lắc đơn ở vị trí biên (cao nhất của quỹ đạo).\nBước 2: Tại biên, con lắc tạm dừng để đổi chiều chuyển động ⇒ v = 0 ⇒ động năng Wđ = 0.\nBước 3: Đồng thời độ cao h cực đại ⇒ thế năng Wt đạt giá trị lớn nhất."
   },
   {
     "id": "Sci9_W3_Q1",
@@ -691,7 +691,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "A = F.s (khi lực cùng hướng chuyển động)",
     "hint": "Công bằng lực nhân quãng đường.",
-    "explanation": "Công cơ học A = F.s, trong đó F là lực tác dụng, s là quãng đường dịch chuyển theo hướng của lực."
+    "explanation": "Bước 1: Nhớ định nghĩa công cơ học khi có lực F tác dụng làm vật dịch chuyển quãng đường s cùng hướng lực.\nBước 2: Công được xác định bằng tích độ lớn lực và quãng đường dịch chuyển: A = F·s.\nBước 3: (Chú ý F·t và F/s sai thứ nguyên). Chọn A = F·s (khi lực cùng hướng chuyển động)."
   },
   {
     "id": "Sci9_W3_Q2",
@@ -704,15 +704,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Đơn vị của công cơ học là gì?",
     "options": [
-      "Jun (J)",
+      "Oát (W)",
       "Niu-tơn (N)",
       "Mét (m)",
-      "Oát (W)"
+      "Jun (J)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Jun (J)",
     "hint": "Đơn vị công trong hệ SI.",
-    "explanation": "Đơn vị của công cơ học trong hệ SI là Jun (J)."
+    "explanation": "Bước 1: Nhớ công thức A = F·s với F đo bằng Niu-tơn (N), s đo bằng mét (m).\nBước 2: Trong hệ SI, 1 N·m được định nghĩa là 1 Jun (J).\nBước 3: Đơn vị của công cơ học là Jun (J)."
   },
   {
     "id": "Sci9_W3_Q3",
@@ -725,15 +725,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Công suất được tính bằng công thức nào?",
     "options": [
-      "P = A/t",
+      "P = A.t",
       "P = F/t",
       "P = F.s",
-      "P = A.t"
+      "P = A/t"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "P = A/t",
     "hint": "Công suất là công thực hiện trong một đơn vị thời gian.",
-    "explanation": "Công suất P = A/t, trong đó A là công thực hiện, t là thời gian thực hiện công đó."
+    "explanation": "Bước 1: Công suất đặc trưng cho tốc độ thực hiện công nhanh hay chậm.\nBước 2: Được tính bằng công thực hiện chia cho thời gian thực hiện công đó: P = A / t.\nBước 3: Chọn P = A/t."
   },
   {
     "id": "Sci9_W3_Q4",
@@ -754,7 +754,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Oát (W)",
     "hint": "Đơn vị công suất trong hệ SI.",
-    "explanation": "Đơn vị của công suất trong hệ SI là Oát (W), 1W = 1J/s."
+    "explanation": "Bước 1: Từ công thức P = A / t, đơn vị công là Jun (J) và thời gian là giây (s).\nBước 2: Trong hệ SI, 1 J/s được đặt tên là 1 Oát (kí hiệu: W).\nBước 3: Chọn Oát (W)."
   },
   {
     "id": "Sci9_W3_Q5",
@@ -775,7 +775,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "200 J",
     "hint": "Áp dụng A = F.s = 50 × 4.",
-    "explanation": "A = F × s = 50 × 4 = 200 J."
+    "explanation": "Bước 1: Ghi dữ kiện: lực F = 50 N, quãng đường s = 4 m (cùng hướng lực).\nBước 2: Áp dụng công thức tính công cơ học: A = F·s = 50 × 4.\nBước 3: Kết quả: A = 200 J. Chọn 200 J."
   },
   {
     "id": "Sci9_W3_Q6",
@@ -788,15 +788,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Một máy thực hiện công 3000 J trong 60 giây. Công suất của máy là bao nhiêu?",
     "options": [
-      "50 W",
+      "3060 W",
       "180000 W",
       "0,02 W",
-      "3060 W"
+      "50 W"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "50 W",
     "hint": "Áp dụng P = A/t = 3000/60.",
-    "explanation": "P = A/t = 3000/60 = 50 W."
+    "explanation": "Bước 1: Ghi dữ kiện: công A = 3000 J, thời gian t = 60 s.\nBước 2: Áp dụng công thức công suất: P = A / t = 3000 / 60.\nBước 3: Tính ra P = 50 W. Chọn 50 W."
   },
   {
     "id": "Sci9_W3_Q7",
@@ -809,15 +809,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Vì sao khi kéo một vật trên mặt phẳng ngang bằng lực có phương thẳng đứng (vuông góc với chuyển động), lực đó không sinh công?",
     "options": [
-      "Vì công cơ học chỉ tính theo thành phần lực cùng phương với chuyển động, lực vuông góc không có tác dụng dịch chuyển vật theo phương đó",
+      "Vì công thức tính công không áp dụng được cho lực thẳng đứng",
       "Vì vật không di chuyển được khi có lực tác dụng",
       "Vì lực thẳng đứng luôn có độ lớn bằng 0",
-      "Vì công thức tính công không áp dụng được cho lực thẳng đứng"
+      "Vì công cơ học chỉ tính theo thành phần lực cùng phương với chuyển động, lực vuông góc không có tác dụng dịch chuyển vật theo phương đó"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì công cơ học chỉ tính theo thành phần lực cùng phương với chuyển động, lực vuông góc không có tác dụng dịch chuyển vật theo phương đó",
     "hint": "Công chỉ được sinh ra khi có thành phần lực cùng hướng chuyển động.",
-    "explanation": "Công cơ học chỉ được sinh ra khi lực có thành phần cùng phương với hướng chuyển động; lực vuông góc với chuyển động không làm dịch chuyển vật theo phương đó nên không sinh công."
+    "explanation": "Bước 1: Xét phương của lực (thẳng đứng) và phương chuyển động (nằm ngang).\nBước 2: Hai phương vuông góc với nhau nên lực không có thành phần chiếu dọc theo hướng dịch chuyển (cos 90° = 0).\nBước 3: Vì vậy lực thẳng đứng không sinh công cơ học lên vật chuyển động ngang."
   },
   {
     "id": "Sci9_W3_Q8",
@@ -830,15 +830,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Hai người cùng nâng một vật lên độ cao 2m, người A mất 4 giây, người B mất 8 giây. So sánh công suất của hai người.",
     "options": [
-      "Người A có công suất gấp đôi người B",
-      "Người B có công suất gấp đôi người A",
       "Không thể so sánh vì thiếu thông tin về khối lượng",
+      "Người B có công suất gấp đôi người A",
+      "Người A có công suất gấp đôi người B",
       "Công suất của hai người bằng nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Người A có công suất gấp đôi người B",
     "hint": "Cùng công nhưng thời gian khác nhau, công suất tỉ lệ nghịch với thời gian.",
-    "explanation": "Vì thực hiện cùng một công (nâng cùng vật lên cùng độ cao) nhưng người A mất ít thời gian hơn (4s so với 8s), theo công thức P = A/t, người A có công suất gấp đôi người B."
+    "explanation": "Bước 1: Hai người cùng nâng cùng một vật lên cùng độ cao 2 m nên công thực hiện A như nhau.\nBước 2: Áp dụng P = A / t: người A mất tA = 4 s, người B mất tB = 8 s (tB = 2·tA).\nBước 3: Suy ra PA / PB = tB / tA = 8 / 4 = 2. Người A có công suất gấp đôi người B."
   },
   {
     "id": "Sci9_W3_Q9",
@@ -859,7 +859,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì công suất (tốc độ thực hiện công) lớn hơn, cơ thể phải sinh năng lượng nhanh hơn trong thời gian ngắn hơn",
     "hint": "Công như nhau nhưng thời gian ngắn hơn thì công suất thế nào?",
-    "explanation": "Dù công thực hiện (nâng cơ thể lên cùng độ cao) là như nhau, đi nhanh hơn đồng nghĩa với thời gian ngắn hơn, nên công suất (P = A/t) lớn hơn, đòi hỏi cơ thể sinh năng lượng nhanh hơn, khiến ta cảm thấy mệt hơn."
+    "explanation": "Bước 1: Leo cùng cầu thang lên cùng độ cao nên công chống trọng lực A = m·g·h không đổi.\nBước 2: Đi nhanh làm thời gian t nhỏ hơn ⇒ công suất P = A / t lớn hơn.\nBước 3: Cơ thể phải chuyển hoá năng lượng sinh học với tốc độ cao hơn nên nhanh mỏi hơn."
   },
   {
     "id": "Sci9_W3_Q10",
@@ -880,7 +880,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "1000 W",
     "hint": "Tính công A = m.g.h rồi chia cho thời gian.",
-    "explanation": "A = m.g.h = 200 × 10 × 5 = 10000 J. Công suất P = A/t = 10000/10 = 1000 W."
+    "explanation": "Bước 1: Tính công nâng vật: A = P_vật·h = m·g·h = 200 × 10 × 5 = 10000 J.\nBước 2: Ghi thời gian t = 10 s và áp dụng công thức công suất: P = A / t.\nBước 3: Tính: P = 10000 / 10 = 1000 W. Chọn 1000 W."
   },
   {
     "id": "Sci9_W4_Q1",
@@ -893,15 +893,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Định luật Ôm được phát biểu như thế nào?",
     "options": [
-      "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
+      "Hiệu điện thế không liên quan tới cường độ dòng điện",
       "Cường độ dòng điện tỉ lệ nghịch với hiệu điện thế",
       "Điện trở tỉ lệ thuận với cường độ dòng điện",
-      "Hiệu điện thế không liên quan tới cường độ dòng điện"
+      "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
     "hint": "Công thức I = U/R.",
-    "explanation": "Định luật Ôm: I = U/R, cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở."
+    "explanation": "Bước 1: Nhớ biểu thức định luật Ohm: I = U / R.\nBước 2: Khi R không đổi, I tỉ lệ thuận với U; khi U không đổi, I tỉ lệ nghịch với R.\nBước 3: Chọn Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở."
   },
   {
     "id": "Sci9_W4_Q2",
@@ -922,7 +922,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Bằng nhau tại mọi điểm",
     "hint": "Mạch nối tiếp có một đường đi duy nhất cho dòng điện.",
-    "explanation": "Trong đoạn mạch nối tiếp, cường độ dòng điện là như nhau tại mọi điểm vì chỉ có một đường đi duy nhất cho dòng điện."
+    "explanation": "Bước 1: Xét cấu trúc đoạn mạch mắc nối tiếp: chỉ có một nhánh duy nhất để dòng điện chạy qua.\nBước 2: Lượng điện tích đi qua mọi tiết diện trong 1 giây là như nhau (bảo toàn điện tích).\nBước 3: Vậy I = I₁ = I₂ = ... bằng nhau tại mọi điểm."
   },
   {
     "id": "Sci9_W4_Q3",
@@ -943,7 +943,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Bằng nhau và bằng hiệu điện thế toàn mạch",
     "hint": "Mạch song song có các nhánh chung hai điểm nối.",
-    "explanation": "Trong đoạn mạch song song, hiệu điện thế giữa hai đầu mỗi điện trở bằng nhau và bằng hiệu điện thế của cả đoạn mạch."
+    "explanation": "Bước 1: Xét cấu trúc đoạn mạch mắc song song: tất cả các nhánh cùng nối chung vào hai điểm đầu và cuối.\nBước 2: Do có chung cặp điểm nối, chênh lệch điện thế (hiệu điện thế) giữa hai đầu mỗi điện trở giống nhau.\nBước 3: Vậy U = U₁ = U₂ = ... bằng nhau và bằng hiệu điện thế toàn mạch."
   },
   {
     "id": "Sci9_W4_Q4",
@@ -964,7 +964,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Rtđ = R1 + R2",
     "hint": "Mạch nối tiếp cộng điện trở.",
-    "explanation": "Trong mạch nối tiếp, điện trở tương đương bằng tổng các điện trở thành phần: Rtđ = R1 + R2."
+    "explanation": "Bước 1: Trong mạch nối tiếp, U = U₁ + U₂ và I = I₁ = I₂.\nBước 2: Áp dụng định luật Ohm: I·Rtđ = I·R₁ + I·R₂.\nBước 3: Chia hai vế cho I thu được Rtđ = R₁ + R₂."
   },
   {
     "id": "Sci9_W4_Q5",
@@ -985,7 +985,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "0,6 A",
     "hint": "Áp dụng I = U/R = 12/20.",
-    "explanation": "I = U/R = 12/20 = 0,6 A."
+    "explanation": "Bước 1: Ghi dữ kiện: R = 20 Ω, U = 12 V.\nBước 2: Áp dụng định luật Ohm: I = U / R = 12 / 20.\nBước 3: Tính toán: 12 / 20 = 0,6 A. Chọn 0,6 A."
   },
   {
     "id": "Sci9_W4_Q6",
@@ -998,15 +998,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Hai điện trở R1 = 5 Ω và R2 = 10 Ω mắc nối tiếp. Điện trở tương đương của đoạn mạch là bao nhiêu?",
     "options": [
-      "15 Ω",
-      "3,33 Ω",
       "50 Ω",
+      "3,33 Ω",
+      "15 Ω",
       "2 Ω"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "15 Ω",
     "hint": "Rtđ = R1 + R2 = 5 + 10.",
-    "explanation": "Rtđ = R1 + R2 = 5 + 10 = 15 Ω."
+    "explanation": "Bước 1: Xác định cách mắc: R₁ = 5 Ω và R₂ = 10 Ω mắc nối tiếp.\nBước 2: Áp dụng công thức mạch nối tiếp: Rtđ = R₁ + R₂ = 5 + 10.\nBước 3: Kết quả: Rtđ = 15 Ω. Chọn 15 Ω."
   },
   {
     "id": "Sci9_W4_Q7",
@@ -1027,7 +1027,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì mắc song song tạo thêm đường dẫn cho dòng điện, làm giảm điện trở tổng thể của đoạn mạch",
     "hint": "Mắc song song tạo thêm đường đi cho dòng điện.",
-    "explanation": "Khi mắc song song, dòng điện có thêm đường đi (nhánh mới) để lưu thông, làm cho điện trở tương đương của cả đoạn mạch giảm so với từng điện trở thành phần riêng lẻ."
+    "explanation": "Bước 1: Xét công thức mạch song song: 1/Rtđ = 1/R₁ + 1/R₂.\nBước 2: Khi mắc thêm nhánh song song, dòng điện có thêm đường đi nên tổng tiết diện hiệu dụng tăng lên, cản trở chung giảm.\nBước 3: Do đó điện trở tương đương luôn giảm đi và nhỏ hơn từng điện trở thành phần."
   },
   {
     "id": "Sci9_W4_Q8",
@@ -1048,7 +1048,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "2 Ω",
     "hint": "1/Rtđ = 1/R1 + 1/R2 = 1/6 + 1/3 = 1/2.",
-    "explanation": "Áp dụng công thức mạch song song: 1/Rtđ = 1/R1 + 1/R2 = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2, suy ra Rtđ = 2 Ω."
+    "explanation": "Bước 1: Xác định cách mắc: R₁ = 6 Ω và R₂ = 3 Ω mắc song song.\nBước 2: Áp dụng công thức: 1/Rtđ = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2.\nBước 3: Nghịch đảo hai vế ⇒ Rtđ = 2 Ω. Chọn 2 Ω."
   },
   {
     "id": "Sci9_W4_Q9",
@@ -1061,15 +1061,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Một đoạn mạch gồm R1 = 4 Ω nối tiếp với cụm (R2 = 6 Ω song song R3 = 3 Ω). Điện trở tương đương của cụm song song và của toàn mạch lần lượt là bao nhiêu?",
     "options": [
-      "2 Ω và 6 Ω",
+      "2 Ω và 4 Ω",
       "18 Ω và 22 Ω",
       "9 Ω và 13 Ω",
-      "2 Ω và 4 Ω"
+      "2 Ω và 6 Ω"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "2 Ω và 6 Ω",
     "hint": "Tính cụm song song trước, rồi cộng nối tiếp với R1.",
-    "explanation": "Cụm song song: 1/R23 = 1/6 + 1/3 = 1/2, nên R23 = 2 Ω. Toàn mạch nối tiếp: Rtđ = R1 + R23 = 4 + 2 = 6 Ω."
+    "explanation": "Bước 1: Tính điện trở cụm song song (R₂ = 6 Ω // R₃ = 3 Ω): 1/R₂₃ = 1/6 + 1/3 = 1/2 ⇒ R₂₃ = 2 Ω.\nBước 2: Cụm R₂₃ mắc nối tiếp với R₁ = 4 Ω nên: Rtđ = R₁ + R₂₃ = 4 + 2 = 6 Ω.\nBước 3: Lần lượt hai giá trị là 2 Ω và 6 Ω."
   },
   {
     "id": "Sci9_W4_Q10",
@@ -1090,7 +1090,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "2 Ω",
     "hint": "Ba điện trở bằng nhau mắc song song: Rtđ = R/n.",
-    "explanation": "Khi n điện trở bằng nhau mắc song song, điện trở tương đương Rtđ = R/n = 6/3 = 2 Ω."
+    "explanation": "Bước 1: Nhận xét 3 điện trở bằng nhau R₁ = R₂ = R₃ = R = 6 Ω mắc song song.\nBước 2: Áp dụng công thức nhanh cho n điện trở giống nhau mắc song song: Rtđ = R / n.\nBước 3: Thay số: Rtđ = 6 / 3 = 2 Ω. Chọn 2 Ω."
   },
   {
     "id": "Sci9_W5_Q1",
@@ -1111,7 +1111,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "P = U.I",
     "hint": "Công suất điện bằng hiệu điện thế nhân cường độ dòng điện.",
-    "explanation": "Công suất điện P = U.I, trong đó U là hiệu điện thế, I là cường độ dòng điện."
+    "explanation": "Bước 1: Nhớ khái niệm công suất điện: đại lượng đặc trưng cho tốc độ tiêu thụ điện năng.\nBước 2: Biểu thức tính công suất điện là tích hiệu điện thế và cường độ dòng điện: P = U·I.\nBước 3: Chọn P = U.I."
   },
   {
     "id": "Sci9_W5_Q2",
@@ -1132,7 +1132,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "A = P.t",
     "hint": "Điện năng bằng công suất nhân thời gian sử dụng.",
-    "explanation": "Điện năng tiêu thụ A = P.t, trong đó P là công suất, t là thời gian sử dụng."
+    "explanation": "Bước 1: Từ công thức công suất P = A / t.\nBước 2: Chuyển vế tìm điện năng tiêu thụ A: A = P·t.\nBước 3: (Trong đó nếu P là W, t là s thì A là J; nếu P là kW, t là h thì A là kWh). Chọn A = P.t."
   },
   {
     "id": "Sci9_W5_Q3",
@@ -1153,7 +1153,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "kWh (kilôoat giờ)",
     "hint": "Đơn vị điện năng thực dụng trong sinh hoạt.",
-    "explanation": "Đơn vị kWh (kilôoat giờ) thường được dùng để tính lượng điện năng tiêu thụ và tiền điện trong gia đình."
+    "explanation": "Bước 1: Trong sinh hoạt, điện năng tiêu thụ rất lớn nên dùng đơn vị Jun (J) sẽ cho con số quá dài.\nBước 2: Ngành điện lực dùng kilôoat giờ (kWh), hay còn gọi là 'số điện' (1 kWh = 3 600 000 J).\nBước 3: Chọn kWh (kilôoat giờ)."
   },
   {
     "id": "Sci9_W5_Q4",
@@ -1166,15 +1166,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Một bóng đèn có ghi \"220V - 60W\" cho biết điều gì?",
     "options": [
-      "Đèn hoạt động bình thường ở hiệu điện thế 220V với công suất 60W",
-      "Đèn có điện trở là 220Ω cố định",
       "Đèn tiêu thụ 60Wh mỗi giây",
+      "Đèn có điện trở là 220Ω cố định",
+      "Đèn hoạt động bình thường ở hiệu điện thế 220V với công suất 60W",
       "Đèn chỉ hoạt động khi có 220A dòng điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đèn hoạt động bình thường ở hiệu điện thế 220V với công suất 60W",
     "hint": "Số ghi trên thiết bị điện là các giá trị định mức.",
-    "explanation": "Số ghi \"220V - 60W\" là các giá trị định mức: đèn hoạt động bình thường (đúng công suất, không hỏng) khi được mắc vào hiệu điện thế 220V."
+    "explanation": "Bước 1: Hai thông số ghi trên thiết bị điện là hiệu điện thế định mức (U_đm = 220 V) và công suất định mức (P_đm = 60 W).\nBước 2: Ý nghĩa: khi mắc đèn đúng vào nguồn 220 V, đèn sáng bình thường và tiêu thụ công suất đúng 60 W.\nBước 3: Chọn Đèn hoạt động bình thường ở hiệu điện thế 220V với công suất 60W."
   },
   {
     "id": "Sci9_W5_Q5",
@@ -1195,7 +1195,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "0,5 kWh",
     "hint": "A = P.t = 100W × 5h = 500Wh = 0,5kWh.",
-    "explanation": "A = P × t = 100W × 5h = 500 Wh = 0,5 kWh."
+    "explanation": "Bước 1: Đổi công suất ra kilôoat: P = 100 W = 0,1 kW; thời gian t = 5 h.\nBước 2: Áp dụng A = P·t = 0,1 × 5 = 0,5 kWh.\nBước 3: (Hoặc 100 W × 5 h = 500 Wh = 0,5 kWh). Chọn 0,5 kWh."
   },
   {
     "id": "Sci9_W5_Q6",
@@ -1216,7 +1216,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "440 W",
     "hint": "P = U.I = 220 × 2.",
-    "explanation": "P = U × I = 220 × 2 = 440 W."
+    "explanation": "Bước 1: Ghi dữ kiện: U = 220 V, I = 2 A.\nBước 2: Áp dụng công thức công suất điện: P = U·I = 220 × 2.\nBước 3: Kết quả: P = 440 W. Chọn 440 W."
   },
   {
     "id": "Sci9_W5_Q7",
@@ -1237,7 +1237,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì tổng điện năng tiêu thụ A = P.t tăng lên do công suất tổng cộng lớn hơn trong cùng thời gian sử dụng",
     "hint": "Nhiều thiết bị công suất lớn cùng hoạt động thì công suất tổng thế nào?",
-    "explanation": "Khi nhiều thiết bị công suất lớn hoạt động cùng lúc, tổng công suất tiêu thụ (P) tăng lên; theo công thức A = P.t, điện năng tiêu thụ trong cùng khoảng thời gian cũng tăng theo, làm hoá đơn tiền điện tăng đáng kể."
+    "explanation": "Bước 1: Khi dùng song song nhiều thiết bị, tổng công suất tiêu thụ P_tổng = P₁ + P₂ + ... tăng mạnh.\nBước 2: Theo công thức A = P_tổng·t, trong cùng thời gian sử dụng t, điện năng tiêu thụ A tăng tỉ lệ thuận.\nBước 3: Tiền điện tính theo số kWh tiêu thụ nên hoá đơn tăng đáng kể."
   },
   {
     "id": "Sci9_W5_Q8",
@@ -1258,7 +1258,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "12 kWh",
     "hint": "A = P.t = 1,5kW × 8h.",
-    "explanation": "Đổi 1500W = 1,5kW. A = P × t = 1,5 × 8 = 12 kWh."
+    "explanation": "Bước 1: Đổi công suất điều hoà sang kW: P = 1500 W = 1,5 kW.\nBước 2: Áp dụng công thức điện năng: A = P·t = 1,5 × 8.\nBước 3: Tính ra A = 12 kWh. Chọn 12 kWh."
   },
   {
     "id": "Sci9_W5_Q9",
@@ -1271,15 +1271,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Vì sao các thiết bị điện có công suất định mức khác nhau (như bóng đèn 60W và máy sưởi 1500W) khi mắc cùng vào nguồn điện 220V lại tiêu thụ dòng điện khác nhau?",
     "options": [
-      "Vì cùng hiệu điện thế nhưng công suất khác nhau nên cường độ dòng điện (I = P/U) khác nhau tương ứng",
+      "Vì các thiết bị điện luôn tiêu thụ cùng một dòng điện bất kể công suất",
       "Vì hiệu điện thế của mỗi thiết bị tự động thay đổi khác nhau",
       "Vì công suất định mức không liên quan gì tới cường độ dòng điện",
-      "Vì các thiết bị điện luôn tiêu thụ cùng một dòng điện bất kể công suất"
+      "Vì cùng hiệu điện thế nhưng công suất khác nhau nên cường độ dòng điện (I = P/U) khác nhau tương ứng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì cùng hiệu điện thế nhưng công suất khác nhau nên cường độ dòng điện (I = P/U) khác nhau tương ứng",
     "hint": "Từ công thức P = U.I, nếu U giống nhau (220V) mà P khác nhau thì I sẽ ra sao?",
-    "explanation": "Với cùng hiệu điện thế U = 220V, theo công thức P = U.I, ta có I = P/U; vì công suất P của mỗi thiết bị khác nhau (60W và 1500W), nên cường độ dòng điện I qua mỗi thiết bị cũng khác nhau tương ứng."
+    "explanation": "Bước 1: Cả hai thiết bị mắc vào mạng điện gia đình nên có cùng hiệu điện thế U = 220 V.\nBước 2: Từ công thức P = U·I, suy ra cường độ dòng điện I = P / U.\nBước 3: Do P khác nhau (60 W ≠ 1500 W) nên dòng điện I qua hai thiết bị khác nhau tương ứng."
   },
   {
     "id": "Sci9_W5_Q10",
@@ -1292,15 +1292,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Hai bóng đèn có cùng hiệu điện thế định mức nhưng công suất khác nhau (60W và 100W) được mắc song song vào cùng nguồn điện. Đèn nào tiêu thụ dòng điện lớn hơn?",
     "options": [
-      "Đèn 100W tiêu thụ dòng điện lớn hơn",
-      "Đèn 60W tiêu thụ dòng điện lớn hơn",
       "Không thể xác định được",
+      "Đèn 60W tiêu thụ dòng điện lớn hơn",
+      "Đèn 100W tiêu thụ dòng điện lớn hơn",
       "Hai đèn tiêu thụ dòng điện bằng nhau"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đèn 100W tiêu thụ dòng điện lớn hơn",
     "hint": "Với cùng U, đèn có P lớn hơn thì I = P/U cũng lớn hơn.",
-    "explanation": "Với cùng hiệu điện thế U, theo công thức I = P/U, đèn có công suất lớn hơn (100W) sẽ có cường độ dòng điện lớn hơn."
+    "explanation": "Bước 1: Hai đèn mắc song song vào cùng nguồn điện nên cùng hiệu điện thế U.\nBước 2: So sánh cường độ dòng điện qua mỗi đèn theo I = P / U: đèn 100 W có P lớn hơn đèn 60 W.\nBước 3: Vậy đèn 100 W tiêu thụ cường độ dòng điện lớn hơn."
   },
   {
     "id": "Sci9_W6_Q1",
@@ -1321,7 +1321,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì có thể bị điện giật, gây nguy hiểm tới tính mạng",
     "hint": "Cơ thể người dẫn điện, chạm vào nguồn điện trần rất nguy hiểm.",
-    "explanation": "Cơ thể người có khả năng dẫn điện; chạm trực tiếp vào dây điện trần đang mang điện có thể gây giật điện, nguy hiểm tới tính mạng."
+    "explanation": "Bước 1: Cơ thể người chứa nhiều nước và muối khoáng nên có khả năng dẫn điện.\nBước 2: Chạm tay vào dây trần đang mang điện tạo thành mạch kín qua cơ thể người xuống đất, gây dòng điện chạy qua người.\nBước 3: Dòng điện lớn gây co cơ, bỏng, rối loạn tim, nguy hiểm tính mạng."
   },
   {
     "id": "Sci9_W6_Q2",
@@ -1342,7 +1342,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Tự động ngắt mạch khi dòng điện quá lớn, bảo vệ thiết bị và an toàn",
     "hint": "Cầu chì là thiết bị bảo vệ mạch điện.",
-    "explanation": "Cầu chì tự động ngắt mạch khi dòng điện vượt quá giá trị cho phép, bảo vệ thiết bị điện và người sử dụng khỏi nguy cơ chập cháy."
+    "explanation": "Bước 1: Dây chảy của cầu chì được làm từ kim loại/hợp kim có nhiệt độ nóng chảy thấp.\nBước 2: Khi dòng điện vượt định mức (quá tải hoặc chập mạch), nhiệt lượng Q = I²·R·t tăng cao làm dây cầu chì nóng chảy và đứt.\nBước 3: Nhờ đó mạch tự động bị ngắt, bảo vệ thiết bị và phòng cháy nổ."
   },
   {
     "id": "Sci9_W6_Q3",
@@ -1363,7 +1363,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Để ngăn không cho người dùng chạm trực tiếp vào phần dẫn điện bên trong",
     "hint": "Lớp vỏ cách điện ngăn nguy cơ giật điện.",
-    "explanation": "Lớp vỏ cách điện bao quanh dây dẫn giúp ngăn người dùng chạm trực tiếp vào phần lõi kim loại dẫn điện, tránh nguy cơ bị giật điện."
+    "explanation": "Bước 1: Lõi dây điện làm bằng kim loại (đồng, nhôm) để dẫn điện tốt.\nBước 2: Bên ngoài bọc lớp nhựa/cao su cách điện (điện trở rất lớn) để ngăn người dùng tiếp xúc trực tiếp với lõi dẫn điện.\nBước 3: Biện pháp này giúp phòng tránh giật điện và chập mạch giữa các dây."
   },
   {
     "id": "Sci9_W6_Q4",
@@ -1376,15 +1376,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Khi thấy người bị điện giật, việc đầu tiên cần làm là gì?",
     "options": [
-      "Ngắt nguồn điện ngay (nếu an toàn) rồi gọi người giúp đỡ",
+      "Đổ nước lên người bị giật điện",
       "Dùng tay trần kéo người đó ra ngay lập tức",
       "Đứng nhìn chờ người đó tự thoát ra",
-      "Đổ nước lên người bị giật điện"
+      "Ngắt nguồn điện ngay (nếu an toàn) rồi gọi người giúp đỡ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Ngắt nguồn điện ngay (nếu an toàn) rồi gọi người giúp đỡ",
     "hint": "Không chạm trực tiếp vào người đang bị điện giật.",
-    "explanation": "Cần ngắt nguồn điện ngay (an toàn) rồi gọi người giúp đỡ; tuyệt đối không dùng tay trần kéo người bị điện giật vì có thể khiến người cứu cũng bị giật."
+    "explanation": "Bước 1: Khi thấy người bị điện giật, ưu tiên số một là không để bản thân trở thành nạn nhân thứ hai.\nBước 2: Phải nhanh chóng ngắt nguồn điện (aptomat, cầu dao) hoặc dùng vật cách điện khô tách nạn nhân ra khỏi nguồn.\nBước 3: Sau đó mới tiến hành sơ cứu và gọi người hỗ trợ/cấp cứu."
   },
   {
     "id": "Sci9_W6_Q5",
@@ -1405,7 +1405,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì dòng điện rò rỉ (nếu có) sẽ được dẫn xuống đất thay vì qua cơ thể người khi chạm vào vỏ thiết bị",
     "hint": "Dòng điện rò rỉ nếu có sẽ đi theo đường nào khi có dây nối đất?",
-    "explanation": "Nếu vỏ thiết bị bị rò điện, dây nối đất sẽ dẫn dòng điện rò rỉ xuống đất một cách an toàn thay vì để dòng điện đi qua cơ thể người chạm vào vỏ thiết bị."
+    "explanation": "Bước 1: Các thiết bị vỏ kim loại (máy giặt, tủ lạnh) có thể bị rò điện ra vỏ khi cách điện hỏng.\nBước 2: Dây nối đất có điện trở rất nhỏ, dẫn thẳng dòng điện rò xuống đất.\nBước 3: Khi người chạm vỏ, hầu hết dòng điện đi qua dây nối đất thay vì đi qua cơ thể người, đảm bảo an toàn."
   },
   {
     "id": "Sci9_W6_Q6",
@@ -1426,7 +1426,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì có thể gây quá tải, làm nóng dây dẫn và dẫn tới chập cháy",
     "hint": "Nhiều thiết bị công suất lớn cùng lúc thì dòng điện qua dây dẫn thế nào?",
-    "explanation": "Nhiều thiết bị công suất lớn cùng hoạt động sẽ làm tổng cường độ dòng điện qua ổ cắm và dây dẫn tăng cao, có thể vượt quá khả năng chịu tải, gây nóng dây và nguy cơ chập cháy."
+    "explanation": "Bước 1: Các thiết bị mắc song song vào cùng ổ cắm làm tổng cường độ dòng điện qua dây nguồn ổ cắm tăng cộng dồn (I = I₁ + I₂ + ...).\nBước 2: Theo định luật Jun–Len-xơ Q = I²·R·t, nhiệt lượng toả ra tăng theo bình phương cường độ dòng điện.\nBước 3: Quá tải làm nóng chảy vỏ cách điện, dẫn tới chập cháy nguy hiểm."
   },
   {
     "id": "Sci9_W6_Q7",
@@ -1439,15 +1439,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Trong một gia đình, cầu chì liên tục bị đứt mỗi khi bật máy sấy tóc cùng lúc với bàn ủi. Nguyên nhân có khả năng là gì?",
     "options": [
-      "Tổng công suất của hai thiết bị vượt quá giới hạn cho phép của mạch điện, làm dòng điện quá lớn khiến cầu chì đứt để bảo vệ mạch",
-      "Nguyên nhân chắc chắn là do cầu chì bị lỗi sản xuất",
       "Nguyên nhân là do máy sấy tóc và bàn ủi không tương thích về màu sắc",
+      "Nguyên nhân chắc chắn là do cầu chì bị lỗi sản xuất",
+      "Tổng công suất của hai thiết bị vượt quá giới hạn cho phép của mạch điện, làm dòng điện quá lớn khiến cầu chì đứt để bảo vệ mạch",
       "Không có nguyên nhân nào liên quan tới công suất thiết bị"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Tổng công suất của hai thiết bị vượt quá giới hạn cho phép của mạch điện, làm dòng điện quá lớn khiến cầu chì đứt để bảo vệ mạch",
     "hint": "Tổng công suất hai thiết bị lớn có thể vượt quá giới hạn của mạch không?",
-    "explanation": "Máy sấy tóc và bàn ủi đều là thiết bị công suất lớn; khi dùng cùng lúc, tổng dòng điện qua mạch tăng cao, vượt quá giới hạn an toàn nên cầu chì tự động đứt để bảo vệ mạch điện khỏi quá tải, chập cháy."
+    "explanation": "Bước 1: Máy sấy tóc và bàn ủi đều là thiết bị sinh nhiệt nên có công suất rất lớn.\nBước 2: Bật đồng thời khiến tổng dòng điện I = P_tổng / U vượt quá giới hạn dòng định mức của cầu chì.\nBước 3: Cầu chì nóng chảy và đứt đúng chức năng bảo vệ để ngăn cháy đường dây."
   },
   {
     "id": "Sci9_W6_Q8",
@@ -1468,7 +1468,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì kiến thức và ý thức giúp phòng tránh nguy hiểm ngay từ đầu, trong khi thiết bị bảo vệ chỉ có tác dụng khi sự cố đã xảy ra",
     "hint": "Thiết bị bảo vệ hoạt động trước hay sau khi sự cố xảy ra, so với việc phòng tránh từ ý thức con người?",
-    "explanation": "Thiết bị bảo vệ (cầu chì, aptomat) chỉ phát huy tác dụng khi sự cố (quá tải, chập điện) đã xảy ra; trong khi đó, kiến thức và ý thức an toàn điện giúp con người chủ động phòng tránh nguy hiểm ngay từ đầu, trước khi sự cố có cơ hội xảy ra, nên có vai trò quan trọng không kém."
+    "explanation": "Bước 1: Cầu chì hay aptomat chỉ tác động khi sự cố (quá tải, ngắn mạch) đã xảy ra (bảo vệ thụ động).\nBước 2: Kiến thức và ý thức an toàn điện giúp con người nhận diện nguy cơ và tránh thao tác sai ngay từ đầu (phòng ngừa chủ động).\nBước 3: Do đó ý thức an toàn có vai trò quan trọng hơn để ngăn tai nạn trước khi xảy ra."
   },
   {
     "id": "Sci9_W6_Q9",
@@ -1481,15 +1481,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Vì sao không nên sử dụng dây điện đã bị sờn, nứt vỏ cách điện dù dây vẫn còn dẫn điện tốt?",
     "options": [
-      "Vì phần dây bị sờn có thể để lộ lõi dẫn điện, tăng nguy cơ giật điện hoặc chập cháy",
+      "Vì dây sờn giúp tiết kiệm điện năng hơn",
       "Vì dây sờn sẽ ngừng dẫn điện hoàn toàn",
       "Vì đây chỉ là vấn đề thẩm mỹ không ảnh hưởng an toàn",
-      "Vì dây sờn giúp tiết kiệm điện năng hơn"
+      "Vì phần dây bị sờn có thể để lộ lõi dẫn điện, tăng nguy cơ giật điện hoặc chập cháy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Vì phần dây bị sờn có thể để lộ lõi dẫn điện, tăng nguy cơ giật điện hoặc chập cháy",
     "hint": "Lớp vỏ cách điện bị hỏng thì phần lõi dẫn điện có bị lộ ra không?",
-    "explanation": "Khi vỏ cách điện bị sờn, nứt, phần lõi kim loại dẫn điện bên trong có thể lộ ra ngoài, làm tăng nguy cơ người dùng vô tình chạm phải gây giật điện, hoặc gây chập cháy nếu tiếp xúc với vật dẫn điện khác."
+    "explanation": "Bước 1: Lớp vỏ cách điện có chức năng che chắn phần lõi kim loại mang điện.\nBước 2: Dù lõi bên trong còn dẫn điện tốt, vỏ bị sờn/nứt làm lộ lõi dẫn điện ra ngoài.\nBước 3: Điều này tăng nguy cơ người chạm phải bị giật hoặc hai dây chạm nhau gây chập cháy."
   },
   {
     "id": "Sci9_W6_Q10",
@@ -1502,15 +1502,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Vì sao trẻ em cần được người lớn giám sát khi ở gần các thiết bị điện trong nhà?",
     "options": [
-      "Vì trẻ em có thể chưa nhận thức đầy đủ về nguy hiểm của điện và dễ có hành vi không an toàn như thọc tay vào ổ điện",
-      "Vì thiết bị điện luôn tự động an toàn tuyệt đối với mọi đối tượng",
       "Vì trẻ em không bao giờ tò mò với các thiết bị điện",
+      "Vì thiết bị điện luôn tự động an toàn tuyệt đối với mọi đối tượng",
+      "Vì trẻ em có thể chưa nhận thức đầy đủ về nguy hiểm của điện và dễ có hành vi không an toàn như thọc tay vào ổ điện",
       "Vì việc giám sát không có tác dụng gì trong việc phòng tránh tai nạn điện"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Vì trẻ em có thể chưa nhận thức đầy đủ về nguy hiểm của điện và dễ có hành vi không an toàn như thọc tay vào ổ điện",
     "hint": "Trẻ nhỏ có hiểu đầy đủ về sự nguy hiểm của điện như người lớn không?",
-    "explanation": "Trẻ em, đặc biệt là trẻ nhỏ, thường chưa nhận thức đầy đủ về mức độ nguy hiểm của điện và có thể tò mò thọc tay, đưa vật vào ổ điện; sự giám sát của người lớn giúp phòng tránh những tai nạn đáng tiếc có thể xảy ra."
+    "explanation": "Bước 1: Trẻ em thường hiếu động, tò mò nhưng chưa có đầy đủ kiến thức để đánh giá nguy hiểm của điện.\nBước 2: Các hành vi như thọc đồ vật vào ổ cắm, kéo dây điện hoặc chạm tay ướt rất dễ gây tai nạn nghiêm trọng.\nBước 3: Vì vậy cần sự giám sát chặt chẽ của người lớn để phòng tránh rủi ro."
   },
   {
     "id": "Sci9_W7_Q1",
@@ -1523,15 +1523,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Nam châm có mấy cực?",
     "options": [
-      "Hai cực: cực Bắc và cực Nam",
+      "Ba cực",
       "Không có cực nào",
       "Một cực duy nhất",
-      "Ba cực"
+      "Hai cực: cực Bắc và cực Nam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "correctAnswer": "Hai cực: cực Bắc và cực Nam",
     "hint": "Mọi nam châm đều có hai cực.",
-    "explanation": "Mỗi nam châm đều có hai cực: cực Bắc (N) và cực Nam (S), không thể tách rời thành từng cực đơn lẻ."
+    "explanation": "Bước 1: Nhớ cấu tạo từ tính cơ bản của mọi thanh nam châm.\nBước 2: Mỗi nam châm luôn có đúng 2 cực không thể tách rời: cực Bắc (N – North) và cực Nam (S – South).\nBước 3: Dù bẻ đôi thanh nam châm, mỗi nửa vẫn có đủ hai cực Bắc và Nam."
   },
   {
     "id": "Sci9_W7_Q2",
@@ -1544,15 +1544,15 @@ export const QUESTION_BANK_SCI9 = [
     "type": "multiple-choice",
     "question": "Hai cực cùng tên của hai nam châm đặt gần nhau sẽ như thế nào?",
     "options": [
-      "Đẩy nhau",
-      "Dính chặt vào nhau",
       "Hút nhau",
+      "Dính chặt vào nhau",
+      "Đẩy nhau",
       "Không tương tác gì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "correctAnswer": "Đẩy nhau",
     "hint": "Cùng cực thì đẩy nhau.",
-    "explanation": "Hai cực cùng tên (cùng là Bắc hoặc cùng là Nam) của hai nam châm đặt gần nhau sẽ đẩy nhau."
+    "explanation": "Bước 1: Nhớ quy tắc tương tác giữa các cực của hai nam châm.\nBước 2: Hai cực cùng tên (Bắc–Bắc hoặc Nam–Nam) đẩy nhau; hai cực khác tên (Bắc–Nam) hút nhau.\nBước 3: Chọn Đẩy nhau."
   },
   {
     "id": "Sci9_W7_Q3",
@@ -1573,7 +1573,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Xung quanh nam châm và dòng điện",
     "hint": "Từ trường là không gian xung quanh nguồn từ.",
-    "explanation": "Từ trường tồn tại trong không gian xung quanh nam châm và xung quanh dòng điện."
+    "explanation": "Bước 1: Nhớ khái niệm từ trường trong vật lí.\nBước 2: Từ trường là dạng vật chất tồn tại trong không gian xung quanh nam châm và xung quanh dòng điện (điện tích chuyển động).\nBước 3: Đặc trưng của từ trường là tác dụng lực từ lên kim nam châm hay vật có từ tính đặt trong đó."
   },
   {
     "id": "Sci9_W7_Q4",
@@ -1594,7 +1594,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Đi ra từ cực Bắc, đi vào cực Nam",
     "hint": "Quy ước chiều đường sức từ.",
-    "explanation": "Theo quy ước, bên ngoài nam châm, đường sức từ đi ra từ cực Bắc và đi vào cực Nam."
+    "explanation": "Bước 1: Nhớ quy ước chiều đường sức từ bên ngoài thanh nam châm.\nBước 2: Chiều đường sức từ là chiều đi từ cực Bắc (N) sang cực Nam (S) ở phía ngoài nam châm.\nBước 3: Chọn Đi ra từ cực Bắc, đi vào cực Nam."
   },
   {
     "id": "Sci9_W7_Q5",
@@ -1608,14 +1608,14 @@ export const QUESTION_BANK_SCI9 = [
     "question": "Vì sao kim la bàn luôn chỉ hướng Bắc - Nam khi đặt tự do?",
     "options": [
       "Vì kim la bàn tự động quay theo ý muốn của người dùng",
-      "Vì Trái Đất có từ trường, tác dụng lực từ làm kim la bàn định hướng theo đường sức từ Trái Đất",
+      "Vì kim la bàn được làm từ vật liệu không dẫn điện",
       "Vì đây chỉ là hiện tượng ngẫu nhiên không có nguyên nhân vật lí",
-      "Vì kim la bàn được làm từ vật liệu không dẫn điện"
+      "Vì Trái Đất có từ trường, tác dụng lực từ làm kim la bàn định hướng theo đường sức từ Trái Đất"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "correctAnswer": "Vì Trái Đất có từ trường, tác dụng lực từ làm kim la bàn định hướng theo đường sức từ Trái Đất",
     "hint": "Trái Đất được coi như một nam châm khổng lồ.",
-    "explanation": "Trái Đất có từ trường riêng (được coi như một nam châm khổng lồ), tác dụng lực từ lên kim la bàn (một nam châm nhỏ), khiến kim luôn định hướng theo đường sức từ Trái Đất - chỉ hướng Bắc - Nam."
+    "explanation": "Bước 1: Trái Đất hoạt động như một thanh nam châm khổng lồ tạo ra từ trường địa từ.\nBước 2: Kim la bàn là một nam châm nhỏ quay tự do trên trục, chịu lực từ của từ trường Trái Đất.\nBước 3: Do đó kim luôn tự xoay để định hướng theo phương đường sức từ (hướng Bắc – Nam)."
   },
   {
     "id": "Sci9_W7_Q6",
@@ -1631,12 +1631,12 @@ export const QUESTION_BANK_SCI9 = [
       "Vì việc gõ nhẹ làm mạt sắt tự bay lên thành hình cong",
       "Vì mạt sắt bị nhiễm từ và sắp xếp theo hướng của đường sức từ do nam châm tạo ra",
       "Vì tấm bìa có hình dạng cong sẵn",
-      "Vì mạt sắt tự动 sắp xếp theo hình dạng ngẫu nhiên không liên quan tới từ trường"
+      "Vì mạt sắt tự động sắp xếp theo hình dạng ngẫu nhiên không liên quan tới từ trường"
     ],
     "correctIndex": 1,
     "correctAnswer": "Vì mạt sắt bị nhiễm từ và sắp xếp theo hướng của đường sức từ do nam châm tạo ra",
     "hint": "Mạt sắt là vật liệu có tính chất từ, có bị ảnh hưởng bởi từ trường không?",
-    "explanation": "Mạt sắt là vật liệu có tính từ, khi đặt trong từ trường của nam châm, chúng bị nhiễm từ và tự sắp xếp theo hướng của các đường sức từ, tạo thành các đường cong - giúp ta hình dung được hình dạng từ trường."
+    "explanation": "Bước 1: Mạt sắt là vật liệu sắt từ (dễ bị nhiễm từ trong từ trường).\nBước 2: Khi đặt lên tấm bìa phủ trên nam châm, mỗi mạt sắt nhỏ trở thành một kim nam châm tí hon.\nBước 3: Gõ nhẹ giúp giảm ma sát để các mạt sắt xoay và nối tiếp nhau theo đúng hình dạng các đường sức từ."
   },
   {
     "id": "Sci9_W7_Q7",
@@ -1657,7 +1657,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì các cực khác tên (Bắc - Nam) hút nhau theo tính chất tương tác từ",
     "hint": "Quy tắc tương tác giữa các cực từ khác tên.",
-    "explanation": "Theo tính chất của nam châm, các cực khác tên (một cực Bắc và một cực Nam) hút nhau; đây là lực từ, không phải lực hấp dẫn hay ma sát."
+    "explanation": "Bước 1: Xác định bản chất tương tác giữa hai thanh nam châm.\nBước 2: Theo quy tắc tương tác từ, hai cực khác tên (một Bắc, một Nam) luôn sinh lực hút nhau.\nBước 3: Đây là lực từ (khác với lực hấp dẫn, lực điện hay lực ma sát)."
   },
   {
     "id": "Sci9_W7_Q8",
@@ -1678,7 +1678,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Thanh sắt có thể bị nhiễm từ, trở thành một nam châm tạm thời hoặc vĩnh cửu tuỳ vật liệu",
     "hint": "Vật liệu sắt có khả năng bị từ hoá khi đặt trong từ trường mạnh không?",
-    "explanation": "Đặt lâu trong từ trường mạnh của nam châm, thanh sắt (vật liệu có tính từ) có thể bị nhiễm từ, tự nó trở thành một nam châm (tạm thời hoặc vĩnh cửu tuỳ loại vật liệu và cách xử lí)."
+    "explanation": "Bước 1: Nhận diện vật liệu: sắt thuộc nhóm vật liệu có từ tính (vật liệu sắt từ).\nBước 2: Khi đặt lâu trong từ trường mạnh, các miền từ nhỏ bên trong thanh sắt sắp xếp định hướng theo từ trường ngoài.\nBước 3: Thanh sắt bị nhiễm từ và có thể trở thành nam châm tạm thời (sắt non) hoặc vĩnh cửu (thép)."
   },
   {
     "id": "Sci9_W7_Q9",
@@ -1699,7 +1699,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì các thiết bị điện tử và khối kim loại lớn có thể tạo ra từ trường riêng, làm nhiễu loạn, tương tác với từ trường Trái Đất tác dụng lên kim la bàn",
     "hint": "Thiết bị điện tử và khối kim loại lớn có thể tạo ra từ trường riêng gây nhiễu không?",
-    "explanation": "Các thiết bị điện tử (có dòng điện chạy qua) và khối kim loại lớn có thể tạo ra từ trường riêng, làm nhiễu loạn từ trường Trái Đất tại vị trí đó, khiến kim la bàn bị lệch hướng, chỉ sai so với hướng Bắc - Nam thực tế."
+    "explanation": "Bước 1: Thiết bị điện tử có dòng điện chạy qua và khối kim loại sắt từ lớn đều có thể sinh ra hoặc làm méo từ trường xung quanh.\nBước 2: Từ trường nhiễu này chồng lấp và lấn át từ trường Trái Đất tại vị trí đặt la bàn.\nBước 3: Do đó kim la bàn bị kéo lệch khỏi hướng Bắc – Nam địa lí thực tế."
   },
   {
     "id": "Sci9_W7_Q10",
@@ -1720,7 +1720,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì từ trường của hai nam châm tương tác với nhau ngay cả khi chưa tiếp xúc trực tiếp",
     "hint": "Từ trường có tác dụng lực ngay cả khi các vật chưa tiếp xúc trực tiếp.",
-    "explanation": "Từ trường của mỗi nam châm lan toả ra không gian xung quanh; khi hai từ trường của hai cực cùng tên gặp nhau, chúng tương tác và tạo ra lực đẩy dù hai nam châm chưa chạm vào nhau trực tiếp."
+    "explanation": "Bước 1: Lực từ là lực tác dụng từ xa, không đòi hỏi hai vật phải chạm vào nhau.\nBước 2: Nam châm truyền tương tác thông qua từ trường bao quanh nó trong không gian.\nBước 3: Khi hai cực cùng tên lại gần, từ trường của chúng tương tác và tạo ra lực đẩy."
   },
   {
     "id": "Sci9_W8_Q1",
@@ -1741,7 +1741,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Sự xuất hiện dòng điện cảm ứng khi từ thông qua một mạch kín biến thiên",
     "hint": "Từ thông biến thiên tạo ra dòng điện cảm ứng.",
-    "explanation": "Cảm ứng điện từ là hiện tượng xuất hiện dòng điện cảm ứng trong một mạch kín khi từ thông qua mạch đó biến thiên (thay đổi)."
+    "explanation": "Bước 1: Nhớ định nghĩa hiện tượng cảm ứng điện từ (Faraday).\nBước 2: Khi số đường sức từ (từ thông) xuyên qua tiết diện của một mạch dẫn kín biến thiên (tăng hoặc giảm), trong mạch xuất hiện dòng điện.\nBước 3: Dòng điện đó gọi là dòng điện cảm ứng. Chọn phương án thứ tư."
   },
   {
     "id": "Sci9_W8_Q2",
@@ -1762,7 +1762,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Hiện tượng cảm ứng điện từ",
     "hint": "Máy phát điện biến cơ năng thành điện năng nhờ cảm ứng từ.",
-    "explanation": "Máy phát điện hoạt động dựa trên hiện tượng cảm ứng điện từ, biến đổi cơ năng thành điện năng."
+    "explanation": "Bước 1: Máy phát điện có nhiệm vụ chuyển hoá cơ năng thành điện năng.\nBước 2: Khi rôto quay, từ thông xuyên qua cuộn dây biến thiên liên tục tạo ra dòng điện cảm ứng.\nBước 3: Vậy nguyên lí hoạt động của máy phát điện là hiện tượng cảm ứng điện từ."
   },
   {
     "id": "Sci9_W8_Q3",
@@ -1783,7 +1783,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Tác dụng từ (lực từ tác dụng lên khung dây có dòng điện trong từ trường)",
     "hint": "Động cơ điện dùng lực từ để tạo chuyển động quay.",
-    "explanation": "Động cơ điện hoạt động dựa trên tác dụng từ của dòng điện: lực từ tác dụng lên khung dây có dòng điện đặt trong từ trường làm khung dây quay."
+    "explanation": "Bước 1: Xét nguyên lí hoạt động của động cơ điện (quạt, máy bơm).\nBước 2: Khi cấp dòng điện vào khung dây đặt trong từ trường nam châm, lực từ tác dụng lên hai cạnh đối diện tạo ngẫu lực làm khung dây quay.\nBước 3: Động cơ điện hoạt động dựa trên tác dụng từ của dòng điện."
   },
   {
     "id": "Sci9_W8_Q4",
@@ -1804,7 +1804,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Cơ năng",
     "hint": "Máy phát điện biến đổi cơ năng (quay) thành điện.",
-    "explanation": "Máy phát điện chuyển hoá cơ năng (năng lượng của chuyển động quay) thành điện năng nhờ hiện tượng cảm ứng điện từ."
+    "explanation": "Bước 1: Xem xét đầu vào và đầu ra năng lượng của máy phát điện.\nBước 2: Tuabin nước, gió hoặc động cơ nhiệt làm quay rôto (cơ năng) để sinh ra dòng điện (điện năng).\nBước 3: Vậy cơ năng đã được chuyển hoá thành điện năng."
   },
   {
     "id": "Sci9_W8_Q5",
@@ -1825,7 +1825,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì rút nhanh làm từ thông biến thiên nhanh hơn, tạo ra dòng điện cảm ứng lớn hơn",
     "hint": "Tốc độ biến thiên từ thông ảnh hưởng thế nào tới cường độ dòng điện cảm ứng?",
-    "explanation": "Tốc độ biến thiên từ thông càng nhanh thì cường độ dòng điện cảm ứng sinh ra càng lớn; rút nam châm nhanh làm từ thông qua cuộn dây thay đổi nhanh hơn, tạo dòng điện cảm ứng mạnh hơn."
+    "explanation": "Bước 1: Kim điện kế lệch nhiều chứng tỏ cường độ dòng điện cảm ứng lớn hơn.\nBước 2: Độ lớn dòng điện cảm ứng tỉ lệ thuận với tốc độ biến thiên từ thông qua cuộn dây.\nBước 3: Rút nam châm càng nhanh thì từ thông giảm càng nhanh ⇒ dòng điện cảm ứng càng mạnh."
   },
   {
     "id": "Sci9_W8_Q6",
@@ -1846,7 +1846,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Bộ góp điện (cổ góp) kết hợp với chổi than để đổi chiều dòng điện qua khung dây",
     "hint": "Cần bộ phận nào để duy trì mô men lực làm khung dây quay đúng chiều?",
-    "explanation": "Bộ góp điện (cổ góp) kết hợp với chổi than có vai trò đổi chiều dòng điện qua khung dây đúng lúc, giúp duy trì mô men lực làm khung dây tiếp tục quay theo một chiều nhất định."
+    "explanation": "Bước 1: Trong động cơ điện một chiều, nếu chiều dòng điện trong khung dây giữ nguyên, lực từ sẽ đổi chiều sau mỗi nửa vòng quay làm khung bị kẹt lại.\nBước 2: Bộ góp điện (cổ góp bán khuyên) kết hợp chổi than tự động đổi chiều dòng điện qua khung sau mỗi nửa vòng.\nBước 3: Nhờ đó mô men lực từ luôn giữ một chiều, giúp khung quay liên tục."
   },
   {
     "id": "Sci9_W8_Q7",
@@ -1867,7 +1867,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì dòng điện xoay chiều dễ dàng truyền tải đi xa và có thể thay đổi hiệu điện thế bằng máy biến áp",
     "hint": "Dòng điện xoay chiều có ưu điểm gì trong việc truyền tải điện đi xa?",
-    "explanation": "Dòng điện xoay chiều có thể dễ dàng thay đổi hiệu điện thế nhờ máy biến áp (tăng áp để truyền tải xa, giảm hao phí, rồi hạ áp khi sử dụng), nên được ưu tiên sử dụng trong hệ thống điện lưới quốc gia."
+    "explanation": "Bước 1: Trong truyền tải điện đi xa, hao phí toả nhiệt tỉ lệ nghịch với bình phương hiệu điện thế (P_hp = R·P² / U²).\nBước 2: Dòng điện xoay chiều dễ dàng thay đổi hiệu điện thế bằng máy biến áp (tăng áp khi truyền xa, hạ áp khi dùng trong nhà).\nBước 3: Đó là lí do các nhà máy điện lớn dùng máy phát điện xoay chiều."
   },
   {
     "id": "Sci9_W8_Q8",
@@ -1888,7 +1888,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì khi nam châm đứng yên, từ thông qua cuộn dây không biến thiên, nên không có dòng điện cảm ứng",
     "hint": "Điều kiện để xuất hiện dòng điện cảm ứng là gì - vị trí của nam châm hay sự thay đổi từ thông?",
-    "explanation": "Dòng điện cảm ứng chỉ xuất hiện khi từ thông qua mạch kín biến thiên (thay đổi theo thời gian); nếu nam châm đứng yên so với cuộn dây, từ thông không đổi, nên không có dòng điện cảm ứng, dù nam châm vẫn ở gần cuộn dây."
+    "explanation": "Bước 1: Kiểm tra điều kiện xuất hiện dòng điện cảm ứng: từ thông phải BIẾN THIÊN (thay đổi theo thời gian).\nBước 2: Khi nam châm đứng yên so với cuộn dây, dù ở rất gần, số đường sức từ xuyên qua cuộn dây vẫn không đổi.\nBước 3: Không có biến thiên từ thông ⇒ không sinh ra dòng điện cảm ứng."
   },
   {
     "id": "Sci9_W8_Q9",
@@ -1909,7 +1909,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì động cơ điện chuyển hoá điện năng thành cơ năng một cách hiệu quả, gọn nhẹ, có thể tích hợp vào vô số thiết bị từ quạt điện tới máy móc công nghiệp",
     "hint": "Động cơ điện chuyển hoá năng lượng gì, và điều đó ứng dụng được vào những loại thiết bị nào?",
-    "explanation": "Động cơ điện chuyển hoá điện năng thành cơ năng một cách hiệu quả và gọn nhẹ, có thể tích hợp vào rất nhiều loại thiết bị khác nhau (quạt điện, máy giặt, máy bơm nước, dây chuyền sản xuất công nghiệp), khiến nó trở thành một trong những phát minh có ảnh hưởng sâu rộng nhất tới đời sống hiện đại."
+    "explanation": "Bước 1: Đánh giá vai trò của động cơ điện trong đời sống và sản xuất.\nBước 2: Động cơ điện biến điện năng thành cơ năng với hiệu suất cao, kích thước gọn nhẹ, dễ điều khiển và không xả khói trực tiếp.\nBước 3: Nhờ vậy nó được tích hợp vào hàng loạt thiết bị gia dụng và dây chuyền công nghiệp."
   },
   {
     "id": "Sci9_W8_Q10",
@@ -1930,7 +1930,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Tăng lên vì từ thông biến thiên nhanh hơn",
     "hint": "Tốc độ biến thiên từ thông càng nhanh thì suất điện động cảm ứng càng lớn.",
-    "explanation": "Quay khung dây nhanh hơn làm từ thông qua khung biến thiên nhanh hơn, theo đó suất điện động (hiệu điện thế) cảm ứng sinh ra cũng lớn hơn."
+    "explanation": "Bước 1: Xét ảnh hưởng của tốc độ quay khung dây trong máy phát điện xoay chiều.\nBước 2: Quay khung càng nhanh thì khoảng thời gian thay đổi từ thông càng ngắn ⇒ tốc độ biến thiên từ thông càng lớn.\nBước 3: Do đó hiệu điện thế cảm ứng sinh ra cũng tăng lên."
   },
   {
     "id": "Sci9_W9_Q1",
@@ -1941,17 +1941,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Động năng của một vật phụ thuộc vào yếu tố nào?",
+    "question": "Đại lượng nào đặc trưng cho khả năng sinh công của vật do chuyển động mà có?",
     "options": [
-      "Khối lượng và độ cao",
-      "Vận tốc và độ cao",
-      "Chỉ phụ thuộc vào khối lượng",
-      "Khối lượng và vận tốc của vật"
+      "Động năng",
+      "Thế năng đàn hồi",
+      "Nhiệt lượng",
+      "Điện trở"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Khối lượng và vận tốc của vật",
-    "hint": "Công thức Wđ = 1/2 m.v².",
-    "explanation": "Động năng phụ thuộc vào khối lượng và vận tốc của vật."
+    "correctIndex": 0,
+    "correctAnswer": "Động năng",
+    "hint": "Vật đang chuyển động có năng lượng gọi là gì?",
+    "explanation": "Bước 1: Nhớ lại khái niệm các dạng năng lượng cơ học.\nBước 2: Năng lượng vật có được do đang chuyển động là động năng (Wđ = ½·m·v²).\nBước 3: Thế năng do vị trí/độ biến dạng, nhiệt lượng và điện trở không phải dạng năng lượng chuyển động. Chọn Động năng."
   },
   {
     "id": "Sci9_W9_Q2",
@@ -1962,17 +1962,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cơ năng của một vật là tổng của những dạng năng lượng nào?",
+    "question": "Khi thả một quả bóng cao su rơi thẳng đứng từ trên cao xuống đất (bỏ qua lực cản), sự chuyển hoá năng lượng diễn ra theo chiều nào?",
     "options": [
-      "Động năng và nhiệt năng",
-      "Nhiệt năng và hoá năng",
-      "Động năng và thế năng",
-      "Thế năng và điện năng"
+      "Nhiệt năng → Động năng",
+      "Thế năng → Động năng",
+      "Động năng → Thế năng",
+      "Hoá năng → Thế năng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Động năng và thế năng",
-    "hint": "Cơ năng = Wđ + Wt.",
-    "explanation": "Cơ năng bằng tổng động năng và thế năng."
+    "correctIndex": 1,
+    "correctAnswer": "Thế năng → Động năng",
+    "hint": "Độ cao giảm dần còn tốc độ tăng dần khi rơi xuống.",
+    "explanation": "Bước 1: Xét độ cao h và tốc độ v của quả bóng khi rơi xuống.\nBước 2: Độ cao h giảm nên thế năng hấp dẫn (Wt = m·g·h) giảm; tốc độ v tăng nên động năng (Wđ = ½·m·v²) tăng.\nBước 3: Vậy thế năng chuyển hoá thành động năng. Chọn Thế năng → Động năng."
   },
   {
     "id": "Sci9_W9_Q3",
@@ -1983,17 +1983,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công suất được tính bằng công thức nào?",
+    "question": "Một lực F = 40 N kéo thùng hàng dịch chuyển thẳng 6 m theo đúng hướng của lực. Công cơ học của lực F là bao nhiêu?",
     "options": [
-      "P = A/t",
-      "P = A.t",
-      "P = F/t",
-      "P = F.s"
+      "240 J",
+      "46 J",
+      "120 J",
+      "6,7 J"
     ],
     "correctIndex": 0,
-    "correctAnswer": "P = A/t",
-    "hint": "Công suất là công trong một đơn vị thời gian.",
-    "explanation": "Công suất P = A/t."
+    "correctAnswer": "240 J",
+    "hint": "Dùng công thức A = F·s.",
+    "explanation": "Bước 1: Xác định đại lượng đã cho: F = 40 N, s = 6 m (lực cùng hướng chuyển động).\nBước 2: Áp dụng công thức tính công cơ học: A = F·s = 40 × 6 = 240 J.\nBước 3: Đối chiếu đáp án, chọn 240 J."
   },
   {
     "id": "Sci9_W9_Q4",
@@ -2004,17 +2004,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Định luật Ôm được phát biểu như thế nào?",
+    "question": "Trong đoạn mạch mắc song song gồm hai bóng đèn Đ₁ và Đ₂, cường độ dòng điện mạch chính I liên hệ với I₁ và I₂ như thế nào?",
     "options": [
-      "Điện trở tỉ lệ thuận với cường độ dòng điện",
-      "Hiệu điện thế không liên quan tới cường độ dòng điện",
-      "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
-      "Cường độ dòng điện tỉ lệ nghịch với hiệu điện thế"
+      "I = I₁ = I₂",
+      "I = I₁ + I₂",
+      "I = I₁ × I₂",
+      "I = I₁ − I₂"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
-    "hint": "Công thức I = U/R.",
-    "explanation": "Định luật Ôm: I = U/R."
+    "correctIndex": 1,
+    "correctAnswer": "I = I₁ + I₂",
+    "hint": "Mạch song song chia nhánh dòng điện tại nút mạch.",
+    "explanation": "Bước 1: Nhớ tính chất dòng điện trong đoạn mạch mắc song song.\nBước 2: Dòng điện từ mạch chính tách ra các nhánh nên cường độ mạch chính bằng tổng cường độ qua các nhánh: I = I₁ + I₂.\nBước 3: (Lưu ý I = I₁ = I₂ chỉ đúng cho mạch nối tiếp). Chọn I = I₁ + I₂."
   },
   {
     "id": "Sci9_W9_Q5",
@@ -2025,17 +2025,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Một vật có khối lượng 2 kg chuyển động với vận tốc 3 m/s. Động năng của vật là bao nhiêu?",
+    "question": "Một ô tô đồ chơi khối lượng 0,5 kg chuyển động với tốc độ 4 m/s. Động năng của ô tô là bao nhiêu?",
     "options": [
-      "9 J",
-      "6 J",
-      "3 J",
-      "18 J"
+      "2 J",
+      "8 J",
+      "4 J",
+      "1 J"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "9 J",
-    "hint": "Áp dụng Wđ = 1/2 m.v².",
-    "explanation": "Wđ = 1/2 × 2 × 3² = 9 J."
+    "correctIndex": 2,
+    "correctAnswer": "4 J",
+    "hint": "Áp dụng Wđ = ½·m·v² = 0,5 × 0,5 × 4².",
+    "explanation": "Bước 1: Ghi lại dữ kiện: m = 0,5 kg; v = 4 m/s.\nBước 2: Áp dụng công thức động năng: Wđ = ½·m·v² = ½ × 0,5 × 4² = 0,25 × 16 = 4 J.\nBước 3: Kết quả là 4 J (chú ý bình phương vận tốc v² = 16)."
   },
   {
     "id": "Sci9_W9_Q6",
@@ -2046,17 +2046,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Một máy thực hiện công 3000 J trong 60 giây. Công suất của máy là bao nhiêu?",
+    "question": "Một máy bơm nước thực hiện công 4800 J trong thời gian 40 giây. Công suất của máy bơm là bao nhiêu?",
     "options": [
-      "3060 W",
-      "0,02 W",
-      "50 W",
-      "180000 W"
+      "120 W",
+      "192 W",
+      "12 W",
+      "240 W"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "50 W",
-    "hint": "Áp dụng P = A/t.",
-    "explanation": "P = 3000/60 = 50 W."
+    "correctIndex": 0,
+    "correctAnswer": "120 W",
+    "hint": "Áp dụng P = A / t.",
+    "explanation": "Bước 1: Ghi lại dữ kiện: công A = 4800 J, thời gian t = 40 s.\nBước 2: Tính công suất theo công thức P = A / t = 4800 / 40 = 120 W.\nBước 3: Đối chiếu các phương án, chọn 120 W."
   },
   {
     "id": "Sci9_W9_Q7",
@@ -2067,17 +2067,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Hai điện trở R1 = 5 Ω và R2 = 10 Ω mắc nối tiếp. Điện trở tương đương của đoạn mạch là bao nhiêu?",
+    "question": "Hai điện trở R₁ = 8 Ω và R₂ = 12 Ω mắc nối tiếp vào nguồn U = 40 V. Cường độ dòng điện chạy qua mạch là bao nhiêu?",
     "options": [
-      "50 Ω",
-      "2 Ω",
-      "3,33 Ω",
-      "15 Ω"
+      "5 A",
+      "3,3 A",
+      "2 A",
+      "0,5 A"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "15 Ω",
-    "hint": "Rtđ = R1 + R2.",
-    "explanation": "Rtđ = 5 + 10 = 15 Ω."
+    "correctIndex": 2,
+    "correctAnswer": "2 A",
+    "hint": "Tính Rtđ = R₁ + R₂ rồi áp dụng I = U / Rtđ.",
+    "explanation": "Bước 1: Tính điện trở tương đương mạch nối tiếp: Rtđ = R₁ + R₂ = 8 + 12 = 20 Ω.\nBước 2: Áp dụng định luật Ohm: I = U / Rtđ = 40 / 20 = 2 A.\nBước 3: Do mạch nối tiếp, dòng điện qua mạch chính và từng điện trở đều bằng 2 A."
   },
   {
     "id": "Sci9_W9_Q8",
@@ -2098,7 +2098,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì dòng điện rò rỉ sẽ được dẫn xuống đất thay vì qua cơ thể người",
     "hint": "Dòng điện rò rỉ đi theo đường nào khi có dây nối đất?",
-    "explanation": "Dây nối đất dẫn dòng điện rò rỉ xuống đất an toàn, tránh qua cơ thể người."
+    "explanation": "Bước 1: Xét tình huống vỏ kim loại của thiết bị bị rò điện.\nBước 2: Dây nối đất tạo ra một đường dẫn điện trở thấp nối trực tiếp từ vỏ thiết bị xuống đất.\nBước 3: Dòng điện rò thoát xuống đất thay vì chạy qua cơ thể người khi chạm tay vào vỏ máy."
   },
   {
     "id": "Sci9_W9_Q9",
@@ -2119,7 +2119,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "~14,1 m/s",
     "hint": "Bảo toàn cơ năng: v = căn(2gh).",
-    "explanation": "v = √(2×10×10) ≈ 14,1 m/s."
+    "explanation": "Bước 1: Ghi dữ kiện: m = 1 kg, h = 10 m, g = 10 m/s², bỏ qua sức cản.\nBước 2: Áp dụng định luật bảo toàn cơ năng: m·g·h = ½·m·v² ⇒ v = √(2·g·h).\nBước 3: Thay số: v = √(2 × 10 × 10) = √200 ≈ 14,1 m/s."
   },
   {
     "id": "Sci9_W9_Q10",
@@ -2140,7 +2140,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì rút nhanh làm từ thông biến thiên nhanh hơn, tạo dòng điện cảm ứng lớn hơn",
     "hint": "Tốc độ biến thiên từ thông ảnh hưởng tới cường độ dòng điện cảm ứng.",
-    "explanation": "Từ thông biến thiên càng nhanh thì dòng điện cảm ứng càng lớn."
+    "explanation": "Bước 1: Nhớ yếu tố quyết định độ lớn dòng điện cảm ứng: tốc độ biến thiên từ thông.\nBước 2: Rút nam châm càng nhanh thì từ thông xuyên qua cuộn dây thay đổi càng đột ngột.\nBước 3: Do đó dòng điện cảm ứng mạnh hơn, làm kim điện kế lệch nhiều hơn."
   },
   {
     "id": "Sci9_W10_Q1",
@@ -2161,7 +2161,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Ánh sáng bị gãy khúc khi truyền qua mặt phân cách hai môi trường trong suốt khác nhau",
     "hint": "Ví dụ: chiếc đũa gãy khi nhìn trong cốc nước.",
-    "explanation": "Khúc xạ ánh sáng là hiện tượng tia sáng bị gãy khúc (đổi hướng) khi truyền xiên góc qua mặt phân cách giữa hai môi trường trong suốt khác nhau."
+    "explanation": "Bước 1: Nhớ định nghĩa hiện tượng khúc xạ ánh sáng.\nBước 2: Khi tia sáng truyền xiên góc qua mặt phân cách giữa hai môi trường trong suốt khác nhau (ví dụ không khí – nước), tia sáng bị đổi hướng (gãy khúc).\nBước 3: Chọn Ánh sáng bị gãy khúc khi truyền qua mặt phân cách hai môi trường trong suốt khác nhau."
   },
   {
     "id": "Sci9_W10_Q2",
@@ -2182,7 +2182,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Gần pháp tuyến hơn (góc khúc xạ nhỏ hơn góc tới)",
     "hint": "Ánh sáng đi từ môi trường kém chiết quang sang chiết quang hơn.",
-    "explanation": "Khi ánh sáng truyền từ không khí (kém chiết quang) vào nước (chiết quang hơn), tia khúc xạ bị lệch gần pháp tuyến hơn, tức góc khúc xạ nhỏ hơn góc tới."
+    "explanation": "Bước 1: So sánh độ chiết quang: không khí kém chiết quang hơn nước.\nBước 2: Khi ánh sáng truyền xiên từ môi trường kém chiết quang sang chiết quang hơn, tia khúc xạ bị bẻ lệch lại gần pháp tuyến hơn.\nBước 3: Điều này tương đương góc khúc xạ nhỏ hơn góc tới (r < i)."
   },
   {
     "id": "Sci9_W10_Q3",
@@ -2203,7 +2203,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Pháp tuyến tại điểm tới",
     "hint": "Định nghĩa góc tới.",
-    "explanation": "Góc tới là góc tạo bởi tia tới và pháp tuyến (đường vuông góc với mặt phân cách) tại điểm tới."
+    "explanation": "Bước 1: Nhớ quy ước các góc trong hiện tượng khúc xạ và phản xạ ánh sáng.\nBước 2: Pháp tuyến là đường thẳng vuông góc với mặt phân cách tại điểm tới I.\nBước 3: Góc tới (i) là góc hợp bởi tia tới và pháp tuyến tại điểm tới."
   },
   {
     "id": "Sci9_W10_Q4",
@@ -2224,7 +2224,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Ánh sáng truyền thẳng, không bị khúc xạ (đổi hướng)",
     "hint": "Góc tới bằng 0 thì không có sự đổi hướng.",
-    "explanation": "Khi tia sáng truyền vuông góc với mặt phân cách (góc tới bằng 0), ánh sáng tiếp tục truyền thẳng không bị đổi hướng."
+    "explanation": "Bước 1: Khi tia sáng chiếu vuông góc với mặt phân cách, tia tới trùng với pháp tuyến ⇒ góc tới i = 0°.\nBước 2: Theo định luật khúc xạ (sin i / sin r = hằng số), khi i = 0° thì r = 0°.\nBước 3: Vậy ánh sáng truyền thẳng, không bị đổi hướng."
   },
   {
     "id": "Sci9_W10_Q5",
@@ -2245,7 +2245,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì ánh sáng phản xạ từ phần đũa trong nước bị khúc xạ khi truyền từ nước ra không khí tới mắt ta",
     "hint": "Ánh sáng từ phần đũa dưới nước phải đi qua mặt phân cách nước - không khí.",
-    "explanation": "Ánh sáng phản xạ từ phần đũa nằm trong nước bị khúc xạ (đổi hướng) khi truyền từ nước ra không khí trước khi tới mắt ta, khiến ta có cảm giác đũa bị gãy khúc tại mặt nước dù đũa vẫn thẳng."
+    "explanation": "Bước 1: Chiếc đũa thực tế vẫn thẳng; ta nhìn thấy phần đũa trong nước nhờ ánh sáng từ nó truyền lên mắt.\nBước 2: Khi đi qua mặt phân cách nước → không khí, tia sáng bị khúc xạ (lệch xa pháp tuyến).\nBước 3: Mắt quen nhìn theo phương tia truyền thẳng nên thấy ảnh phần đũa bị nâng lên, tạo cảm giác đũa gãy khúc."
   },
   {
     "id": "Sci9_W10_Q6",
@@ -2266,7 +2266,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Lớn hơn góc tới",
     "hint": "Đi từ môi trường chiết quang hơn ra môi trường kém chiết quang hơn.",
-    "explanation": "Khi ánh sáng truyền từ nước (chiết quang hơn) ra không khí (kém chiết quang hơn), góc khúc xạ sẽ lớn hơn góc tới."
+    "explanation": "Bước 1: So sánh môi trường: nước chiết quang hơn không khí.\nBước 2: Ánh sáng truyền từ môi trường chiết quang hơn ra kém chiết quang hơn sẽ bị lệch ra xa pháp tuyến.\nBước 3: Do đó góc khúc xạ lớn hơn góc tới (r > i)."
   },
   {
     "id": "Sci9_W10_Q7",
@@ -2287,7 +2287,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì ánh sáng từ đáy hồ bị khúc xạ khi truyền từ nước ra không khí, khiến ta nhìn thấy đáy hồ có vẻ nông hơn thực tế",
     "hint": "Hình ảnh đáy hồ mà ta nhìn thấy có bị lệch vị trí do khúc xạ ánh sáng không?",
-    "explanation": "Do hiện tượng khúc xạ ánh sáng khi truyền từ nước ra không khí, ánh sáng từ đáy hồ bị bẻ cong, tạo ra ảnh của đáy hồ ở vị trí nông hơn vị trí thực, khiến ta ước lượng sai độ sâu."
+    "explanation": "Bước 1: Xét đường đi ánh sáng từ đáy hồ lên mắt người đứng trên bờ (nước → không khí).\nBước 2: Tại mặt nước, tia sáng bị khúc xạ lệch xa pháp tuyến; đường kéo dài ngược của tia ló cắt nhau ở vị trí cao hơn đáy thật.\nBước 3: Mắt nhìn thấy ảnh ảo của đáy hồ nên ước lượng hồ nông hơn thực tế."
   },
   {
     "id": "Sci9_W10_Q8",
@@ -2308,7 +2308,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Ánh sáng truyền vào thuỷ tinh có góc khúc xạ nhỏ hơn",
     "hint": "Môi trường chiết quang hơn thì bẻ ánh sáng lệch nhiều hơn (gần pháp tuyến hơn).",
-    "explanation": "Vì thuỷ tinh chiết quang hơn nước, khi ánh sáng truyền vào thuỷ tinh, tia khúc xạ bị bẻ lệch gần pháp tuyến hơn (góc khúc xạ nhỏ hơn) so với khi truyền vào nước với cùng góc tới."
+    "explanation": "Bước 1: So sánh chiết suất: thuỷ tinh chiết quang hơn nước (n_tt > n_nước > n_kk).\nBước 2: Với cùng góc tới i từ không khí, môi trường có chiết suất càng lớn thì bẻ tia sáng lệch càng gần pháp tuyến.\nBước 3: Vậy góc khúc xạ trong thuỷ tinh nhỏ hơn trong nước."
   },
   {
     "id": "Sci9_W10_Q9",
@@ -2329,7 +2329,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì thấu kính được thiết kế với các mặt cong để lợi dụng sự khúc xạ ánh sáng, hội tụ hoặc phân kì các tia sáng theo ý muốn",
     "hint": "Thấu kính có bề mặt cong, và ánh sáng đi qua bề mặt cong đó có bị đổi hướng theo hiện tượng gì?",
-    "explanation": "Thấu kính có các bề mặt cong (lồi hoặc lõm); khi ánh sáng truyền qua các bề mặt cong này, nó bị khúc xạ theo những hướng khác nhau tại mỗi điểm, giúp hội tụ hoặc phân kì chùm tia sáng theo thiết kế, đây chính là nguyên lí quang học cơ bản của thấu kính."
+    "explanation": "Bước 1: Xét cấu tạo thấu kính: gồm hai mặt cong (lồi hoặc lõm) bằng thuỷ tinh/nhựa trong suốt.\nBước 2: Tại mỗi điểm trên mặt cong, tia sáng bị khúc xạ với hướng lệch khác nhau tuỳ độ nghiêng pháp tuyến.\nBước 3: Thiết kế độ cong phù hợp giúp hội tụ hoặc phân kì chùm tia sáng, tạo nên nguyên lí của kính mắt, máy ảnh."
   },
   {
     "id": "Sci9_W10_Q10",
@@ -2350,7 +2350,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì ánh sáng bị khúc xạ khi truyền từ nước qua lớp không khí trong mặt nạ rồi tới mắt, làm thay đổi vị trí và kích thước biểu kiến của ảnh",
     "hint": "Ánh sáng đi qua nhiều môi trường (nước, không khí trong mặt nạ) có bị khúc xạ nhiều lần không?",
-    "explanation": "Ánh sáng từ vật dưới nước phải khúc xạ qua mặt phân cách nước - không khí (trong mặt nạ) trước khi tới mắt, sự khúc xạ này làm thay đổi vị trí và kích thước biểu kiến của ảnh, khiến vật trông to hơn và gần hơn thực tế."
+    "explanation": "Bước 1: Xác định các môi trường ánh sáng truyền qua: nước → lớp kính mặt nạ → không khí trong mặt nạ → mắt.\nBước 2: Sự khúc xạ tại mặt phân cách nước – không khí làm tia sáng loe ra, dịch chuyển vị trí ảnh ảo gần hơn thực tế.\nBước 3: Góc nhìn tới ảnh lớn hơn nên thợ lặn thấy vật trông to hơn và gần hơn."
   },
   {
     "id": "Sci9_W11_Q1",
@@ -2371,7 +2371,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Phần rìa mỏng hơn phần giữa",
     "hint": "Thấu kính hội tụ (lồi) dày ở giữa.",
-    "explanation": "Thấu kính hội tụ có phần giữa dày hơn phần rìa (dạng thấu kính lồi)."
+    "explanation": "Bước 1: Nhận diện hình dạng đặc trưng của hai loại thấu kính.\nBước 2: Thấu kính hội tụ (dạng lồi) có phần giữa dày hơn phần rìa (hay phần rìa mỏng hơn phần giữa).\nBước 3: Chọn Phần rìa mỏng hơn phần giữa."
   },
   {
     "id": "Sci9_W11_Q2",
@@ -2392,7 +2392,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Phần rìa dày hơn phần giữa",
     "hint": "Thấu kính phân kì (lõm) mỏng ở giữa.",
-    "explanation": "Thấu kính phân kì có phần giữa mỏng hơn phần rìa (dạng thấu kính lõm)."
+    "explanation": "Bước 1: So sánh hình dạng thấu kính phân kì với thấu kính hội tụ.\nBước 2: Thấu kính phân kì (dạng lõm) có phần giữa mỏng hơn phần rìa (phần rìa dày hơn phần giữa).\nBước 3: Chọn Phần rìa dày hơn phần giữa."
   },
   {
     "id": "Sci9_W11_Q3",
@@ -2413,7 +2413,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Hội tụ tại một điểm (tiêu điểm)",
     "hint": "Đặc trưng của thấu kính hội tụ.",
-    "explanation": "Chùm tia sáng song song sau khi qua thấu kính hội tụ sẽ hội tụ tại một điểm gọi là tiêu điểm."
+    "explanation": "Bước 1: Nhớ tính chất đặc trưng của chùm tia song song trục chính qua thấu kính hội tụ.\nBước 2: Sau khi khúc xạ qua thấu kính hội tụ, các tia ló chụm lại tại một điểm trên trục chính.\nBước 3: Điểm đó gọi là tiêu điểm ảnh chính F'. Chọn Hội tụ tại một điểm (tiêu điểm)."
   },
   {
     "id": "Sci9_W11_Q4",
@@ -2434,7 +2434,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Ảnh thật, ngược chiều với vật",
     "hint": "Đặc điểm ảnh của thấu kính hội tụ khi vật ở xa.",
-    "explanation": "Khi vật đặt ngoài khoảng tiêu cự, thấu kính hội tụ cho ảnh thật, ngược chiều so với vật."
+    "explanation": "Bước 1: Xác định vị trí vật so với tiêu cự của thấu kính hội tụ: d > f (ngoài khoảng tiêu cự).\nBước 2: Các tia ló xuất phát từ vật cắt nhau thực sự ở phía bên kia thấu kính.\nBước 3: Vì vậy ảnh thu được là ảnh thật (hứng được trên màn) và ngược chiều với vật."
   },
   {
     "id": "Sci9_W11_Q5",
@@ -2455,7 +2455,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Ảnh ảo, cùng chiều và nhỏ hơn vật",
     "hint": "Đặc trưng riêng của thấu kính phân kì.",
-    "explanation": "Thấu kính phân kì luôn cho ảnh ảo, cùng chiều và nhỏ hơn vật thật, bất kể vật đặt ở vị trí nào."
+    "explanation": "Bước 1: Nhớ tính chất bất biến của ảnh tạo bởi thấu kính phân kì.\nBước 2: Với mọi vị trí của vật thật (dù gần hay xa), chùm tia ló luôn phân kì nên không cắt nhau thực sự mà chỉ có đường kéo dài cắt nhau.\nBước 3: Vì vậy ảnh luôn là ảnh ảo, cùng chiều và nhỏ hơn vật."
   },
   {
     "id": "Sci9_W11_Q6",
@@ -2476,7 +2476,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Ảnh ảo, cùng chiều và lớn hơn vật",
     "hint": "Nguyên lí kính lúp dựa trên tính chất này.",
-    "explanation": "Khi vật đặt trong khoảng tiêu cự (gần thấu kính hơn tiêu điểm), thấu kính hội tụ cho ảnh ảo, cùng chiều và lớn hơn vật - đây là nguyên lí của kính lúp."
+    "explanation": "Bước 1: Xác định vị trí vật trước thấu kính hội tụ: d < f (trong khoảng tiêu cự).\nBước 2: Chùm tia ló phân kì nhưng đường kéo dài cắt nhau ở cùng phía với vật.\nBước 3: Ta thu được ảnh ảo, cùng chiều và lớn hơn vật (nguyên lí của kính lúp)."
   },
   {
     "id": "Sci9_W11_Q7",
@@ -2497,7 +2497,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì có khả năng hội tụ ánh sáng từ vật thật tạo thành ảnh thật, nhỏ hơn trên phim hoặc cảm biến",
     "hint": "Máy ảnh cần loại ảnh gì (thật hay ảo) để hiện lên phim, cảm biến?",
-    "explanation": "Máy ảnh cần tạo ảnh thật (có thể hứng được) trên phim hoặc cảm biến; thấu kính hội tụ có khả năng tạo ảnh thật khi vật đặt ngoài tiêu cự, phù hợp với nguyên lí hoạt động của máy ảnh."
+    "explanation": "Bước 1: Máy ảnh cần hứng được hình ảnh rõ nét của vật trên phim hoặc cảm biến điện tử.\nBước 2: Chỉ ảnh thật mới hứng được trên màn chắn/cảm biến.\nBước 3: Thấu kính hội tụ khi đặt vật ngoài khoảng tiêu cự (thường d > 2f) tạo ảnh thật, ngược chiều, nhỏ hơn vật ngay trên cảm biến."
   },
   {
     "id": "Sci9_W11_Q8",
@@ -2518,7 +2518,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Ảnh thật, ngược chiều, có độ lớn bằng vật, cách thấu kính một khoảng cũng bằng 2f",
     "hint": "Trường hợp đặc biệt d = 2f trong các bài toán về thấu kính hội tụ.",
-    "explanation": "Khi vật đặt tại vị trí cách thấu kính hội tụ đúng bằng 2 lần tiêu cự, ảnh tạo ra là ảnh thật, ngược chiều, có độ lớn bằng vật và cũng nằm cách thấu kính một khoảng bằng 2f (ở phía bên kia)."
+    "explanation": "Bước 1: Xét trường hợp đặc biệt của thấu kính hội tụ khi d = 2f.\nBước 2: Áp dụng công thức thấu kính 1/f = 1/d + 1/d' ⇒ 1/d' = 1/f − 1/(2f) = 1/(2f) ⇒ d' = 2f.\nBước 3: Ảnh là ảnh thật, ngược chiều, cách thấu kính 2f và có độ lớn bằng vật (k = −d'/d = −1)."
   },
   {
     "id": "Sci9_W11_Q9",
@@ -2539,7 +2539,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì hệ nhiều thấu kính có thể phóng đại ảnh qua nhiều giai đoạn, cho độ phóng đại lớn hơn nhiều so với dùng một thấu kính đơn",
     "hint": "Một thấu kính đơn có giới hạn về độ phóng đại tối đa có thể đạt được không?",
-    "explanation": "Một thấu kính đơn có giới hạn về độ phóng đại có thể tạo ra; kết hợp nhiều thấu kính hội tụ (như vật kính và thị kính trong kính hiển vi) cho phép ảnh được phóng đại qua nhiều giai đoạn liên tiếp, đạt được độ phóng đại tổng thể lớn hơn nhiều, giúp quan sát rõ những vật cực nhỏ."
+    "explanation": "Bước 1: Một thấu kính hội tụ đơn (như kính lúp) có độ phóng đại giới hạn vì tiêu cự không thể làm nhỏ vô hạn do méo ảnh.\nBước 2: Kính hiển vi ghép ít nhất 2 thấu kính hội tụ: vật kính tạo ảnh thật phóng to lần 1, thị kính tiếp tục phóng to ảnh đó lần 2.\nBước 3: Độ phóng đại tổng cộng bằng tích hai độ phóng đại nên quan sát được vi khuẩn rất nhỏ."
   },
   {
     "id": "Sci9_W11_Q10",
@@ -2560,7 +2560,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Chùm tia ló song song, không hội tụ tại điểm nào (ảnh ở vô cực)",
     "hint": "Trường hợp đặc biệt d = f trong thấu kính hội tụ.",
-    "explanation": "Khi vật đặt đúng tại tiêu điểm (d = f), các tia ló ra khỏi thấu kính hội tụ sẽ song song với nhau, không hội tụ tại một điểm hữu hạn nào, ảnh được coi là ở vô cực."
+    "explanation": "Bước 1: Vật đặt đúng tại tiêu điểm vật chính của thấu kính hội tụ (d = f).\nBước 2: Theo tính chất tia đặc biệt, mọi tia sáng đi qua tiêu điểm F sau khi qua thấu kính đều ló ra song song với nhau.\nBước 3: Chùm tia ló song song không cắt nhau ở khoảng cách hữu hạn (ảnh ở vô cực)."
   },
   {
     "id": "Sci9_W12_Q1",
@@ -2581,7 +2581,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Thấu kính hội tụ",
     "hint": "Mắt người có cấu tạo tương tự máy ảnh với thấu kính hội tụ.",
-    "explanation": "Thể thuỷ tinh của mắt hoạt động như một thấu kính hội tụ, giúp hội tụ ánh sáng tạo ảnh rõ nét trên màng lưới (võng mạc)."
+    "explanation": "Bước 1: Xét cấu tạo quang học của mắt người.\nBước 2: Thể thuỷ tinh là bộ phận trong suốt hai mặt lồi, có thể thay đổi độ cong để điều tiết tiêu cự.\nBước 3: Nó đóng vai trò như một thấu kính hội tụ giúp tạo ảnh rõ nét trên màng lưới (võng mạc)."
   },
   {
     "id": "Sci9_W12_Q2",
@@ -2602,7 +2602,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Gần, nhưng nhìn không rõ các vật ở xa",
     "hint": "Đặc điểm cơ bản của tật cận thị.",
-    "explanation": "Người bị cận thị nhìn rõ những vật ở gần nhưng không nhìn rõ những vật ở xa."
+    "explanation": "Bước 1: Nhắc lại đặc điểm tật cận thị.\nBước 2: Mắt cận thị có điểm cực viễn (CV) gần hơn vô cực nên không nhìn rõ các vật ở xa.\nBước 3: Ngược lại, mắt cận nhìn rõ các vật ở gần."
   },
   {
     "id": "Sci9_W12_Q3",
@@ -2623,7 +2623,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Xa, nhưng nhìn không rõ các vật ở gần",
     "hint": "Đặc điểm cơ bản của tật viễn thị.",
-    "explanation": "Người bị viễn thị nhìn rõ những vật ở xa nhưng không nhìn rõ những vật ở gần."
+    "explanation": "Bước 1: Nhắc lại đặc điểm tật viễn thị.\nBước 2: Mắt viễn thị có điểm cực cận (CC) xa hơn mắt bình thường nên khó nhìn rõ các vật ở gần.\nBước 3: Người viễn thị nhìn rõ các vật ở xa."
   },
   {
     "id": "Sci9_W12_Q4",
@@ -2644,7 +2644,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Kính phân kì",
     "hint": "Kính phân kì làm giảm độ hội tụ quá mức của mắt cận.",
-    "explanation": "Người cận thị thường đeo kính có thấu kính phân kì để làm giảm bớt độ hội tụ quá mạnh của mắt, giúp ảnh hiện đúng trên màng lưới."
+    "explanation": "Bước 1: Phân tích nguyên nhân cận thị: mắt hội tụ quá mạnh khiến ảnh vật ở xa rơi TRƯỚC màng lưới.\nBước 2: Để đưa ảnh lùi ra sau đúng trên màng lưới, cần làm chùm tia tới bớt hội tụ (phân kì nhẹ).\nBước 3: Do đó người cận thị cần đeo kính phân kì."
   },
   {
     "id": "Sci9_W12_Q5",
@@ -2665,7 +2665,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì kính hội tụ giúp tăng thêm khả năng hội tụ ánh sáng, hỗ trợ mắt tạo ảnh rõ nét của vật ở gần trên màng lưới",
     "hint": "Mắt viễn thị có khả năng hội tụ ánh sáng yếu hơn bình thường với vật ở gần, cần kính gì để hỗ trợ?",
-    "explanation": "Mắt viễn thị có khả năng hội tụ chưa đủ mạnh đối với các vật ở gần; kính hội tụ giúp tăng thêm khả năng hội tụ ánh sáng, hỗ trợ mắt tạo ảnh rõ nét của các vật gần trên màng lưới."
+    "explanation": "Bước 1: Phân tích nguyên nhân viễn thị: mắt hội tụ yếu khiến ảnh vật ở gần rơi SAU màng lưới.\nBước 2: Đeo kính hội tụ giúp tăng thêm độ hội tụ cho hệ quang học của mắt.\nBước 3: Nhờ đó ảnh của vật ở gần được kéo lên trước, rơi đúng vào màng lưới để nhìn rõ."
   },
   {
     "id": "Sci9_W12_Q6",
@@ -2686,7 +2686,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì mắt phải điều tiết (hội tụ mạnh) liên tục ở khoảng cách gần trong thời gian dài, có thể làm thể thuỷ tinh và mắt bị căng thẳng, dẫn tới cận thị",
     "hint": "Nhìn gần liên tục trong thời gian dài có làm mắt phải điều tiết nhiều không?",
-    "explanation": "Nhìn gần đòi hỏi mắt phải điều tiết (tăng độ hội tụ của thể thuỷ tinh) nhiều hơn so với nhìn xa; nếu duy trì trong thời gian dài, liên tục, có thể gây căng thẳng cho mắt và là một trong những yếu tố góp phần gây ra hoặc làm nặng thêm tật cận thị."
+    "explanation": "Bước 1: Khi nhìn màn hình quá gần, cơ vòng phải co bóp mạnh để tăng độ phồng của thể thuỷ tinh (điều tiết tối đa).\nBước 2: Duy trì trạng thái này liên tục khiến cơ mắt mệt mỏi, mất khả năng giãn hoàn toàn khi nhìn xa.\nBước 3: Hệ quả lâu dài là dẫn tới hoặc làm tăng độ cận thị."
   },
   {
     "id": "Sci9_W12_Q7",
@@ -2707,7 +2707,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Để giảm bớt sự căng thẳng do điều tiết liên tục, giúp mắt được thư giãn",
     "hint": "Cơ mắt điều tiết liên tục trong thời gian dài có gây căng thẳng, mỏi mắt không?",
-    "explanation": "Cho mắt nghỉ ngơi bằng cách nhìn xa sau mỗi khoảng thời gian nhìn gần giúp cơ mắt được thư giãn, giảm bớt sự căng thẳng do phải điều tiết liên tục, góp phần bảo vệ sức khoẻ của mắt."
+    "explanation": "Bước 1: Nhìn gần liên tục làm cơ điều tiết mắt luôn ở trạng thái căng thẳng.\nBước 2: Khi tạm dừng và nhìn xa, cơ mắt được giãn ra, thể thuỷ tinh dẹt lại.\nBước 3: Thói quen này giúp mắt thư giãn và phòng ngừa cận thị học đường."
   },
   {
     "id": "Sci9_W12_Q8",
@@ -2728,7 +2728,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Kính phân kì làm ảnh của vật lùi ra xa hơn, rơi đúng vào màng lưới thay vì rơi trước màng lưới như khi không đeo kính",
     "hint": "Ở người cận thị không đeo kính, ảnh của vật ở xa rơi ở đâu so với màng lưới?",
-    "explanation": "Ở người cận thị, do mắt hội tụ quá mạnh, ảnh của vật ở xa thường rơi ở phía trước màng lưới (chưa tới được màng lưới). Kính phân kì làm giảm bớt độ hội tụ, khiến ảnh lùi ra sau, rơi đúng vào màng lưới, giúp nhìn rõ vật."
+    "explanation": "Bước 1: Khi không đeo kính, mắt cận hội tụ quá mạnh nên ảnh của vật ở xa nằm ở phía trước màng lưới.\nBước 2: Kính phân kì làm chùm tia sáng từ vật hơi phân kì trước khi đi vào thể thuỷ tinh.\nBước 3: Nhờ vậy ảnh được đẩy lùi ra sau, rơi đúng vào màng lưới giúp nhìn rõ."
   },
   {
     "id": "Sci9_W12_Q9",
@@ -2749,7 +2749,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì trẻ em thường chưa có kinh nghiệm để nhận biết và so sánh mức độ nhìn rõ của bản thân với người khác, phát hiện muộn có thể ảnh hưởng tới việc học tập và làm tật nặng thêm",
     "hint": "Trẻ em có luôn nhận biết được sự khác biệt giữa mắt mình và mắt của người nhìn rõ bình thường không?",
-    "explanation": "Trẻ em, đặc biệt là những em bị tật khúc xạ từ nhỏ, có thể không nhận ra sự khác biệt vì chưa có kinh nghiệm so sánh, các em nghĩ rằng \"nhìn mờ\" là bình thường; khám mắt định kì giúp phát hiện sớm để can thiệp kịp thời (đeo kính đúng độ), tránh ảnh hưởng tới việc học tập và ngăn tật trở nên nặng hơn."
+    "explanation": "Bước 1: Trẻ em bị tật khúc xạ sớm thường quen với hình ảnh mờ và nghĩ mọi người đều nhìn như vậy.\nBước 2: Không tự phát hiện khiến các em phải nheo mắt, cúi sát vở, ảnh hưởng học tập và làm độ cận/viễn tăng nhanh.\nBước 3: Khám mắt định kì giúp phát hiện sớm và đeo kính đúng độ kịp thời."
   },
   {
     "id": "Sci9_W12_Q10",
@@ -2770,7 +2770,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì kính không đúng độ khiến mắt phải điều tiết bất thường để cố nhìn rõ, gây căng thẳng, mỏi mắt",
     "hint": "Nếu kính không khớp với độ cận/viễn thực tế, mắt có phải điều tiết thêm để bù đắp không?",
-    "explanation": "Kính không đúng độ (quá cao hoặc quá thấp) khiến ảnh không hội tụ đúng vào màng lưới như mong muốn, mắt phải cố gắng điều tiết thêm để bù đắp, gây căng thẳng, mỏi mắt, thậm chí chóng mặt nếu đeo trong thời gian dài."
+    "explanation": "Bước 1: Kính đúng độ đưa ảnh rơi chính xác lên màng lưới khi mắt thư giãn.\nBước 2: Kính quá cao hoặc quá thấp làm ảnh bị lệch khỏi màng lưới, buộc mắt phải liên tục điều tiết bù trừ bất thường.\nBước 3: Sự điều tiết quá sức này gây mỏi mắt, đau đầu và chóng mặt."
   },
   {
     "id": "Sci9_W13_Q1",
@@ -2791,7 +2791,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Có ánh kim, dẫn điện, dẫn nhiệt tốt",
     "hint": "Đặc trưng vật lí cơ bản của kim loại.",
-    "explanation": "Kim loại có tính chất vật lí chung là có ánh kim, dẫn điện và dẫn nhiệt tốt."
+    "explanation": "Bước 1: Nhớ các tính chất vật lí chung của kim loại do các electron tự do trong mạng tinh thể gây ra.\nBước 2: Các tính chất chung gồm: tính dẻo, dẫn điện tốt, dẫn nhiệt tốt và có ánh kim.\nBước 3: Chọn Có ánh kim, dẫn điện, dẫn nhiệt tốt."
   },
   {
     "id": "Sci9_W13_Q2",
@@ -2812,7 +2812,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Kali (K)",
     "hint": "Dãy hoạt động: K, Na, Mg, Al, Zn, Fe... Cu, Ag, Au.",
-    "explanation": "Trong dãy hoạt động hoá học thường gặp, Kali (K) đứng đầu, là kim loại hoạt động mạnh nhất."
+    "explanation": "Bước 1: Nhắc lại dãy hoạt động hoá học của kim loại thường gặp: K, Na, Mg, Al, Zn, Fe, Pb, (H), Cu, Hg, Ag, Pt, Au.\nBước 2: Từ trái sang phải mức độ hoạt động hoá học giảm dần.\nBước 3: Kali (K) đứng đầu dãy nên hoạt động mạnh nhất."
   },
   {
     "id": "Sci9_W13_Q3",
@@ -2833,7 +2833,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Đồng (Cu)",
     "hint": "Đồng đứng sau Hiđro trong dãy hoạt động.",
-    "explanation": "Đồng (Cu) đứng sau Hiđro (H) trong dãy hoạt động hoá học nên không phản ứng được với dung dịch axit HCl loãng."
+    "explanation": "Bước 1: Quy tắc phản ứng kim loại với dung dịch axit loãng (HCl, H₂SO₄ loãng): chỉ kim loại đứng trước H mới phản ứng.\nBước 2: Xét vị trí các chất: Mg, Zn, Fe đứng trước H; riêng Đồng (Cu) đứng sau H.\nBước 3: Do đó Đồng (Cu) không phản ứng với dung dịch HCl loãng."
   },
   {
     "id": "Sci9_W13_Q4",
@@ -2854,7 +2854,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Muối",
     "hint": "Ví dụ: Na + Cl2 tạo muối NaCl.",
-    "explanation": "Kim loại tác dụng với phi kim thường tạo thành muối, ví dụ 2Na + Cl2 → 2NaCl."
+    "explanation": "Bước 1: Xét phản ứng đặc trưng giữa kim loại và phi kim (như Cl₂, S).\nBước 2: Ví dụ: 2Na + Cl₂ → 2NaCl (natri clorua); Fe + S → FeS (sắt(II) sunfua).\nBước 3: Sản phẩm tạo thành thuộc loại hợp chất Muối (riêng với oxi tạo oxit kim loại)."
   },
   {
     "id": "Sci9_W13_Q5",
@@ -2875,7 +2875,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì các kim loại đứng trước H có khả năng đẩy H ra khỏi axit (tính khử mạnh hơn), còn kim loại đứng sau H thì không đủ khả năng này",
     "hint": "Dãy hoạt động hoá học sắp xếp kim loại theo mức độ hoạt động (tính khử) giảm dần.",
-    "explanation": "Kim loại đứng trước Hiđro trong dãy hoạt động có tính khử mạnh hơn, có khả năng đẩy Hiđro ra khỏi dung dịch axit để tạo muối và giải phóng khí H2; kim loại đứng sau H (như Cu, Ag, Au) không đủ khả năng khử để phản ứng với axit loãng thông thường."
+    "explanation": "Bước 1: Dãy hoạt động hoá học sắp xếp kim loại theo tính khử (khả năng nhường electron) giảm dần.\nBước 2: Kim loại đứng trước H có tính khử mạnh hơn H nên đẩy được ion H⁺ ra khỏi dung dịch axit để tạo khí H₂.\nBước 3: Kim loại đứng sau H (Cu, Ag, Au) không có khả năng này nên không phản ứng với axit loãng."
   },
   {
     "id": "Sci9_W13_Q6",
@@ -2896,7 +2896,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì Fe hoạt động hoá học mạnh hơn Cu nên đẩy được Cu ra khỏi dung dịch muối của nó",
     "hint": "Kim loại mạnh hơn đẩy kim loại yếu hơn ra khỏi muối.",
-    "explanation": "Fe đứng trước Cu trong dãy hoạt động hoá học (hoạt động mạnh hơn), nên có thể đẩy Cu ra khỏi dung dịch muối CuSO4, tạo thành FeSO4 và giải phóng Cu."
+    "explanation": "Bước 1: Xác định vị trí hai kim loại trong dãy hoạt động hoá học: Fe đứng trước Cu.\nBước 2: Quy tắc đẩy kim loại: kim loại mạnh hơn (trừ kim loại tan trong nước như K, Na) đẩy được kim loại yếu hơn ra khỏi dung dịch muối.\nBước 3: Do đó Fe đẩy Cu ra khỏi CuSO₄, tạo FeSO₄ và Cu bám ngoài."
   },
   {
     "id": "Sci9_W13_Q7",
@@ -2917,7 +2917,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì nhôm có thể phản ứng với dung dịch kiềm mạnh, làm hỏng vật dụng theo thời gian",
     "hint": "Nhôm là kim loại lưỡng tính, có phản ứng với cả axit và bazơ không?",
-    "explanation": "Nhôm là kim loại có tính lưỡng tính, có thể phản ứng được với cả dung dịch axit và dung dịch kiềm mạnh, nên nếu đựng dung dịch kiềm mạnh trong thời gian dài, nhôm có thể bị ăn mòn, hỏng dần."
+    "explanation": "Bước 1: Xét tính chất hoá học đặc biệt của nhôm (Al) và lớp màng oxit Al₂O₃ bảo vệ.\nBước 2: Al₂O₃ là oxit lưỡng tính và Al phản ứng được với dung dịch kiềm mạnh (NaOH, KOH): 2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑.\nBước 3: Do đó đựng kiềm mạnh lâu ngày sẽ ăn mòn và làm thủng đồ nhôm."
   },
   {
     "id": "Sci9_W13_Q8",
@@ -2938,7 +2938,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Có lớp bạc kim loại bám vào lá sắt, dung dịch chuyển sang màu vàng nhạt của Fe(NO3)2 hoặc Fe(NO3)3",
     "hint": "Fe đứng trước Ag trong dãy hoạt động nên đẩy được Ag ra khỏi muối.",
-    "explanation": "Vì Fe hoạt động mạnh hơn Ag, sắt sẽ đẩy Ag ra khỏi dung dịch AgNO3, tạo thành lớp bạc kim loại bám vào lá sắt, đồng thời dung dịch có sắt (II) hoặc (III) nitrat."
+    "explanation": "Bước 1: So sánh vị trí Fe và Ag trong dãy hoạt động: Fe đứng trước Ag.\nBước 2: Sắt đẩy bạc ra khỏi dung dịch muối: Fe + 2AgNO₃ → Fe(NO₃)₂ + 2Ag↓ (nếu AgNO₃ dư tạo thêm Fe(NO₃)₃).\nBước 3: Hiện tượng: có lớp bạc trắng sáng bám lên lá sắt, dung dịch dần chuyển màu (xanh/vàng nhạt của muối sắt)."
   },
   {
     "id": "Sci9_W13_Q9",
@@ -2959,7 +2959,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì kẽm hoạt động hoá học mạnh hơn sắt, nên ngay cả khi lớp mạ bị trầy xước, kẽm vẫn bị ăn mòn (oxy hoá) trước, bảo vệ sắt bên trong không bị gỉ",
     "hint": "Nếu lớp bảo vệ bị trầy xước, lớp sơn và lớp mạ kẽm có phản ứng khác nhau thế nào để bảo vệ sắt bên trong?",
-    "explanation": "Nếu chỉ sơn phủ mà bị trầy xước, sắt bên trong sẽ tiếp xúc trực tiếp với không khí, nước và bị gỉ. Với lớp mạ kẽm, do kẽm hoạt động mạnh hơn sắt, ngay cả khi lớp mạ bị trầy, kẽm sẽ bị ăn mòn (oxy hoá) trước để bảo vệ sắt bên trong không bị gỉ - đây gọi là bảo vệ điện hoá, hiệu quả hơn nhiều so với sơn phủ thông thường."
+    "explanation": "Bước 1: Sơn phủ chỉ tạo lớp ngăn cách vật lí; khi bị trầy xước, sắt lộ ra và tiếp xúc nước, oxi sẽ gỉ ngay.\nBước 2: Kẽm (Zn) đứng trước sắt (Fe) trong dãy hoạt động hoá học nên hoạt động mạnh hơn.\nBước 3: Khi lớp mạ xước, Zn vẫn bị oxi hoá trước để bảo vệ sắt bên trong (bảo vệ điện hoá / hi sinh)."
   },
   {
     "id": "Sci9_W13_Q10",
@@ -2980,7 +2980,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì đây là những kim loại có hoạt động hoá học rất yếu, đứng cuối dãy hoạt động hoá học",
     "hint": "Vị trí của vàng, bạch kim trong dãy hoạt động hoá học ảnh hưởng gì tới khả năng bị ăn mòn?",
-    "explanation": "Vàng và bạch kim là những kim loại có hoạt động hoá học rất yếu, đứng ở cuối dãy hoạt động hoá học, nên hầu như không phản ứng với oxi, nước hay nhiều hoá chất trong không khí, do đó rất bền, không bị gỉ theo thời gian."
+    "explanation": "Bước 1: Xem vị trí của vàng (Au) và bạch kim (Pt) trong dãy hoạt động hoá học.\nBước 2: Cả hai đều đứng ở cuối dãy, mức độ hoạt động hoá học cực kì yếu.\nBước 3: Chúng hầu như không phản ứng với oxi hay hơi ẩm trong không khí nên giữ nguyên vẻ sáng bóng lâu dài."
   },
   {
     "id": "Sci9_W14_Q1",
@@ -3001,7 +3001,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Oxit kim loại",
     "hint": "Ví dụ: 3Fe + 2O2 → Fe3O4.",
-    "explanation": "Kim loại tác dụng với oxi (thường khi đốt nóng) tạo thành oxit kim loại, ví dụ 3Fe + 2O2 → Fe3O4."
+    "explanation": "Bước 1: Xét phản ứng giữa kim loại với khí oxi (thường cần đun nóng).\nBước 2: Ví dụ: 3Fe + 2O₂ → Fe₃O₄; 2Cu + O₂ → 2CuO; 4Al + 3O₂ → 2Al₂O₃.\nBước 3: Hợp chất gồm kim loại và oxi tạo thành được gọi là Oxit kim loại."
   },
   {
     "id": "Sci9_W14_Q2",
@@ -3022,7 +3022,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vật liệu kim loại được tạo ra bằng cách trộn kim loại với một hay nhiều nguyên tố khác",
     "hint": "Hợp kim là hỗn hợp có tính chất kim loại được cải tiến.",
-    "explanation": "Hợp kim là vật liệu được tạo ra bằng cách trộn một kim loại với một hoặc nhiều nguyên tố khác (kim loại hoặc phi kim) để cải thiện tính chất."
+    "explanation": "Bước 1: Nhớ khái niệm hợp kim trong hoá học lớp 9.\nBước 2: Hợp kim là vật liệu kim loại thu được khi nấu chảy rồi trộn kim loại cơ bản với một hoặc nhiều nguyên tố khác (kim loại hoặc phi kim như C).\nBước 3: Mục đích là cải thiện độ cứng, độ bền, chống ăn mòn so với kim loại nguyên chất."
   },
   {
     "id": "Sci9_W14_Q3",
@@ -3043,7 +3043,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Cacbon",
     "hint": "Thép chứa sắt và một lượng nhỏ cacbon.",
-    "explanation": "Thép là hợp kim của sắt (Fe) với một lượng nhỏ cacbon (C), giúp tăng độ cứng so với sắt nguyên chất."
+    "explanation": "Bước 1: Nhớ hai hợp kim phổ biến nhất của sắt là gang và thép.\nBước 2: Gang chứa 2–5% cacbon; thép chứa dưới 2% cacbon (cùng lượng nhỏ nguyên tố khác).\nBước 3: Chọn Cacbon."
   },
   {
     "id": "Sci9_W14_Q4",
@@ -3064,7 +3064,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì các lớp nguyên tử kim loại có thể trượt lên nhau mà không làm đứt liên kết",
     "hint": "Đặc tính cấu trúc của kim loại.",
-    "explanation": "Kim loại có tính dẻo vì các lớp nguyên tử kim loại có thể trượt lên nhau khi có ngoại lực tác dụng mà không làm đứt gãy liên kết kim loại."
+    "explanation": "Bước 1: Xét cấu trúc mạng tinh thể của kim loại gồm các ion dương nằm trong 'đám mây' electron tự do.\nBước 2: Khi chịu ngoại lực, các lớp nguyên tử kim loại có thể trượt lên nhau mà electron tự do vẫn duy trì lực hút giữ liên kết không bị đứt gãy.\nBước 3: Đó là nguyên nhân giúp kim loại dễ dát mỏng và kéo sợi."
   },
   {
     "id": "Sci9_W14_Q5",
@@ -3085,7 +3085,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì sự có mặt của các nguyên tử khác loại làm cản trở sự trượt của các lớp nguyên tử, tăng độ cứng và độ bền",
     "hint": "Nguyên tử lạ xen vào mạng tinh thể kim loại có cản trở sự trượt của các lớp nguyên tử không?",
-    "explanation": "Khi trộn thêm nguyên tố khác vào kim loại, các nguyên tử lạ này xen vào mạng tinh thể, cản trở sự trượt lên nhau của các lớp nguyên tử kim loại, từ đó làm tăng độ cứng và độ bền cơ học so với kim loại nguyên chất."
+    "explanation": "Bước 1: So sánh cấu trúc tinh thể của kim loại nguyên chất (đồng nhất) và hợp kim (có nguyên tử lạ kích thước khác).\nBước 2: Khi có nguyên tử khác loại xen vào mạng tinh thể, chúng gây xô lệch và cản trở sự trượt của các lớp nguyên tử.\nBước 3: Do đó hợp kim thường cứng và bền cơ học hơn kim loại nguyên chất."
   },
   {
     "id": "Sci9_W14_Q6",
@@ -3106,7 +3106,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì đồng có khả năng dẫn điện tốt hơn sắt đáng kể, giúp truyền tải điện hiệu quả hơn",
     "hint": "Khả năng dẫn điện của đồng so với sắt như thế nào?",
-    "explanation": "Đồng có khả năng dẫn điện tốt hơn sắt đáng kể; dù giá thành cao hơn, đồng vẫn được ưu tiên sử dụng làm dây dẫn điện để đảm bảo hiệu quả truyền tải điện năng, giảm hao phí."
+    "explanation": "Bước 1: Xét yêu cầu vật liệu làm dây dẫn điện: dẫn điện tốt để giảm hao phí nhiệt (Q = I²·R·t).\nBước 2: So sánh độ dẫn điện: đồng (Cu) có điện trở suất nhỏ hơn sắt (Fe) khoảng 6 lần, tức dẫn điện tốt hơn nhiều.\nBước 3: Vì vậy người ta ưu tiên dùng đồng làm dây điện trong nhà dù giá cao hơn sắt."
   },
   {
     "id": "Sci9_W14_Q7",
@@ -3127,7 +3127,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì vàng có ánh kim đẹp, dẻo, dễ tạo hình và đặc biệt rất khó bị oxy hoá, ăn mòn theo thời gian",
     "hint": "Vàng có bền với thời gian, không bị gỉ sét, oxy hoá như nhiều kim loại khác không?",
-    "explanation": "Vàng có ánh kim đẹp, tính dẻo cao nên dễ chế tác thành trang sức tinh xảo, đặc biệt rất bền, khó bị oxy hoá hay ăn mòn theo thời gian, giữ được vẻ đẹp lâu dài - đây là lí do chính khiến vàng được ưa chuộng làm trang sức dù giá thành cao."
+    "explanation": "Bước 1: Xét các tiêu chí vật liệu trang sức: đẹp, dễ gia công và bền với thời gian.\nBước 2: Vàng có ánh kim rực rỡ, rất dẻo dễ chạm khắc thành nhiều hình dáng tinh xảo.\nBước 3: Đặc biệt vàng rất kém hoạt động hoá học, không bị gỉ sét hay xỉn màu trong không khí."
   },
   {
     "id": "Sci9_W14_Q8",
@@ -3148,7 +3148,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì hợp kim nhôm có khối lượng riêng nhỏ hơn thép nhiều nhưng vẫn đảm bảo độ bền cần thiết, giúp giảm trọng lượng máy bay, tiết kiệm nhiên liệu",
     "hint": "Trọng lượng của máy bay có ảnh hưởng gì tới lượng nhiên liệu tiêu thụ không?",
-    "explanation": "Máy bay càng nhẹ thì càng tiết kiệm nhiên liệu và có thể chở được tải trọng hữu ích lớn hơn; hợp kim nhôm có khối lượng riêng nhỏ hơn thép nhiều lần nhưng vẫn đảm bảo độ bền cần thiết nhờ được pha thêm các nguyên tố khác, nên rất phù hợp để chế tạo khung, vỏ máy bay."
+    "explanation": "Bước 1: Ngành hàng không cần vật liệu vừa nhẹ (để giảm lực nâng và nhiên liệu tiêu thụ) vừa bền chắc.\nBước 2: Thép bền nhưng khối lượng riêng lớn (~7,8 g/cm³); hợp kim nhôm có khối lượng riêng chỉ khoảng 2,7 g/cm³ (nhẹ hơn gần 3 lần).\nBước 3: Hợp kim nhôm (như đuy-ra) vẫn đạt độ bền cơ học cao nên được dùng làm vỏ, khung máy bay."
   },
   {
     "id": "Sci9_W14_Q9",
@@ -3169,7 +3169,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì ăn mòn làm hỏng dần các công trình, máy móc, phương tiện làm bằng kim loại, gây tốn kém chi phí sửa chữa, thay thế và có thể gây mất an toàn nếu không được kiểm soát",
     "hint": "Ăn mòn kim loại diễn ra liên tục trên các công trình, máy móc, phương tiện làm từ kim loại có gây hậu quả gì về lâu dài?",
-    "explanation": "Ăn mòn kim loại (gỉ sét) diễn ra liên tục trên cầu, tàu thuyền, máy móc, ống dẫn... làm giảm dần độ bền, gây tốn kém chi phí sửa chữa, thay thế, và trong một số trường hợp có thể gây mất an toàn nghiêm trọng (như sập cầu, vỡ ống dẫn), nên việc nghiên cứu các biện pháp chống ăn mòn (sơn phủ, mạ kẽm, hợp kim chống gỉ) có ý nghĩa kinh tế và an toàn to lớn."
+    "explanation": "Bước 1: Kim loại (đặc biệt sắt thép) là vật liệu trụ cột của cầu đường, tàu biển, nhà xưởng, máy móc.\nBước 2: Hiện tượng ăn mòn (gỉ sét) làm suy yếu liên tục kết cấu kim loại theo thời gian.\nBước 3: Điều này gây thiệt hại kinh tế khổng lồ cho bảo trì, thay thế và tiềm ẩn nguy cơ mất an toàn (sập gãy, rò rỉ)."
   },
   {
     "id": "Sci9_W14_Q10",
@@ -3190,7 +3190,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì inox là hợp kim của sắt với crom (và niken), lớp oxit crom bảo vệ bề mặt khỏi bị gỉ sét, bền hơn sắt thường nhiều",
     "hint": "Thành phần crom trong inox tạo ra lớp bảo vệ nào trên bề mặt?",
-    "explanation": "Inox là hợp kim của sắt với crom (và có thể thêm niken); crom tạo ra một lớp oxit mỏng, bền trên bề mặt, bảo vệ kim loại bên trong khỏi bị oxy hoá, gỉ sét, nên bền hơn nhiều so với sắt thường khi tiếp xúc với nước, thực phẩm hằng ngày."
+    "explanation": "Bước 1: Xem thành phần chính của thép không gỉ (inox): sắt (Fe) pha thêm crom (Cr) và thường có niken (Ni).\nBước 2: Crom tự phản ứng với oxi trong không khí tạo ra một lớp màng oxit crom (Cr₂O₃) rất mỏng, bền chặt phủ kín bề mặt.\nBước 3: Lớp màng này ngăn nước và thức ăn ăn mòn lớp thép bên trong nên inox rất bền, không gỉ."
   },
   {
     "id": "Sci9_W15_Q1",
@@ -3201,17 +3201,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hiện tượng khúc xạ ánh sáng là gì?",
+    "question": "Trong hiện tượng khúc xạ ánh sáng từ không khí vào thuỷ tinh (chiết quang hơn), mối quan hệ giữa góc tới i và góc khúc xạ r là gì?",
     "options": [
-      "Ánh sáng bị gãy khúc khi truyền qua mặt phân cách hai môi trường trong suốt khác nhau",
-      "Ánh sáng bật ngược lại khi gặp gương",
-      "Ánh sáng đi thẳng không đổi hướng",
-      "Ánh sáng bị hấp thụ hoàn toàn"
+      "r > i",
+      "r = i",
+      "r < i",
+      "r = 90°"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Ánh sáng bị gãy khúc khi truyền qua mặt phân cách hai môi trường trong suốt khác nhau",
-    "hint": "Ví dụ chiếc đũa gãy trong cốc nước.",
-    "explanation": "Khúc xạ là hiện tượng ánh sáng bị gãy khúc khi qua mặt phân cách hai môi trường."
+    "correctIndex": 2,
+    "correctAnswer": "r < i",
+    "hint": "Tia sáng lệch lại gần pháp tuyến khi đi vào môi trường chiết quang hơn.",
+    "explanation": "Bước 1: Xác định môi trường tới (không khí, kém chiết quang) và môi trường khúc xạ (thuỷ tinh, chiết quang hơn).\nBước 2: Khi truyền xiên từ môi trường kém chiết quang sang chiết quang hơn, tia khúc xạ lệch gần pháp tuyến hơn.\nBước 3: Do đó góc khúc xạ nhỏ hơn góc tới (r < i)."
   },
   {
     "id": "Sci9_W15_Q2",
@@ -3222,17 +3222,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thấu kính hội tụ có đặc điểm hình dạng như thế nào?",
+    "question": "Tia sáng đi qua quang tâm O của một thấu kính mỏng (hội tụ hoặc phân kì) sẽ truyền như thế nào?",
     "options": [
-      "Có độ dày đều khắp",
-      "Phần rìa mỏng hơn phần giữa",
-      "Luôn có hình vuông",
-      "Phần rìa dày hơn phần giữa"
+      "Truyền thẳng không đổi hướng",
+      "Luôn đi qua tiêu điểm ảnh",
+      "Song song với trục chính",
+      "Bị phản xạ ngược lại"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Phần rìa mỏng hơn phần giữa",
-    "hint": "Thấu kính hội tụ (lồi) dày ở giữa.",
-    "explanation": "Thấu kính hội tụ có phần giữa dày hơn phần rìa."
+    "correctIndex": 0,
+    "correctAnswer": "Truyền thẳng không đổi hướng",
+    "hint": "Đây là một trong các tia sáng đặc biệt qua thấu kính.",
+    "explanation": "Bước 1: Nhớ ba tia sáng đặc biệt qua thấu kính mỏng.\nBước 2: Mọi tia sáng đi qua quang tâm O đều đi qua vùng bề mặt song song cục bộ nên tiếp tục truyền thẳng, không đổi hướng.\nBước 3: Chọn đáp án Truyền thẳng không đổi hướng."
   },
   {
     "id": "Sci9_W15_Q3",
@@ -3243,17 +3243,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Người bị cận thị nhìn rõ những vật ở khoảng cách như thế nào?",
+    "question": "Ở người bình thường không có tật khúc xạ, khi nhìn vật ở xa mà mắt không điều tiết, ảnh của vật rơi vào vị trí nào?",
     "options": [
-      "Xa, nhưng nhìn không rõ các vật ở gần",
-      "Không nhìn rõ ở bất kì khoảng cách nào",
-      "Gần, nhưng nhìn không rõ các vật ở xa",
-      "Nhìn rõ mọi khoảng cách"
+      "Trước màng lưới",
+      "Đúng trên màng lưới (võng mạc)",
+      "Sau màng lưới",
+      "Ngay trên giác mạc"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Gần, nhưng nhìn không rõ các vật ở xa",
-    "hint": "Đặc điểm tật cận thị.",
-    "explanation": "Người cận thị nhìn rõ vật gần, không rõ vật xa."
+    "correctIndex": 1,
+    "correctAnswer": "Đúng trên màng lưới (võng mạc)",
+    "hint": "Vị trí tạo ảnh rõ nét trong mắt là võng mạc.",
+    "explanation": "Bước 1: Nhớ cơ chế tạo ảnh rõ nét của mắt bình thường.\nBước 2: Mắt bình thường có tiêu điểm nằm đúng trên màng lưới (võng mạc) khi không điều tiết.\nBước 3: Vì vậy ảnh của vật ở xa hiện rõ nét ngay trên màng lưới (khác mắt cận ảnh rơi trước, mắt viễn ảnh rơi sau)."
   },
   {
     "id": "Sci9_W15_Q4",
@@ -3274,7 +3274,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Kali (K)",
     "hint": "Dãy hoạt động K, Na, Mg...",
-    "explanation": "Kali đứng đầu dãy hoạt động hoá học thường gặp."
+    "explanation": "Bước 1: Nhớ dãy hoạt động hoá học thường gặp: K, Na, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au.\nBước 2: Kim loại đứng càng về bên trái thì hoạt động hoá học càng mạnh.\nBước 3: Kali (K) đứng đầu dãy. Chọn Kali (K)."
   },
   {
     "id": "Sci9_W15_Q5",
@@ -3295,7 +3295,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì ánh sáng bị khúc xạ khi truyền từ nước ra không khí tới mắt ta",
     "hint": "Ánh sáng từ phần đũa dưới nước phải đi qua mặt phân cách.",
-    "explanation": "Ánh sáng bị khúc xạ khi truyền từ nước ra không khí, khiến đũa có vẻ gãy khúc."
+    "explanation": "Bước 1: Ánh sáng từ phần đũa chìm dưới nước đi qua mặt phân cách nước → không khí trước khi tới mắt.\nBước 2: Do nước chiết quang hơn không khí, tia sáng bị khúc xạ lệch xa pháp tuyến.\nBước 3: Mắt nhìn theo phương tia truyền tới nên thấy phần đũa bị lệch vị trí, trông như gãy khúc."
   },
   {
     "id": "Sci9_W15_Q6",
@@ -3316,7 +3316,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Ảnh ảo, cùng chiều và lớn hơn vật",
     "hint": "Nguyên lí kính lúp.",
-    "explanation": "Vật trong khoảng tiêu cự cho ảnh ảo, cùng chiều, lớn hơn vật."
+    "explanation": "Bước 1: Xác định vị trí vật trước thấu kính hội tụ: d < f (nằm trong khoảng tiêu cự).\nBước 2: Tia ló ra khỏi thấu kính phân kì nhưng đường kéo dài cắt nhau cùng phía với vật.\nBước 3: Ảnh tạo thành là ảnh ảo, cùng chiều và lớn hơn vật (nguyên lí kính lúp)."
   },
   {
     "id": "Sci9_W15_Q7",
@@ -3327,17 +3327,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao người bị viễn thị cần đeo kính có thấu kính hội tụ?",
+    "question": "Đặt một vật thật ngoài khoảng 2f (d > 2f) trước thấu kính hội tụ. Ảnh thu được có đặc điểm gì?",
     "options": [
-      "Vì kính hội tụ làm giảm khả năng hội tụ của mắt",
-      "Vì kính hội tụ giúp mắt nhìn xa tốt hơn",
-      "Vì kính hội tụ giúp tăng khả năng hội tụ ánh sáng, hỗ trợ mắt nhìn rõ vật gần",
-      "Vì kính hội tụ không có tác dụng gì"
+      "Ảnh ảo, cùng chiều, lớn hơn vật",
+      "Ảnh thật, ngược chiều, lớn hơn vật",
+      "Ảnh thật, cùng chiều, bằng vật",
+      "Ảnh thật, ngược chiều, nhỏ hơn vật"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì kính hội tụ giúp tăng khả năng hội tụ ánh sáng, hỗ trợ mắt nhìn rõ vật gần",
-    "hint": "Mắt viễn thị hội tụ yếu với vật gần.",
-    "explanation": "Kính hội tụ hỗ trợ mắt viễn thị hội tụ đủ mạnh để nhìn rõ vật gần."
+    "correctIndex": 3,
+    "correctAnswer": "Ảnh thật, ngược chiều, nhỏ hơn vật",
+    "hint": "Liên hệ với trường hợp chụp ảnh phong cảnh xa bằng máy ảnh.",
+    "explanation": "Bước 1: Xác định vị trí vật so với tiêu cự f của thấu kính hội tụ: d > 2f.\nBước 2: Khi d > 2f, tia ló hội tụ trong khoảng f < d' < 2f, tạo ảnh thật và ngược chiều với vật.\nBước 3: Vì d' < d nên độ lớn ảnh nhỏ hơn vật (giống ảnh trong máy ảnh). Chọn Ảnh thật, ngược chiều, nhỏ hơn vật."
   },
   {
     "id": "Sci9_W15_Q8",
@@ -3358,7 +3358,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì Fe hoạt động hoá học mạnh hơn Cu nên đẩy được Cu ra khỏi dung dịch muối",
     "hint": "Kim loại mạnh hơn đẩy kim loại yếu hơn.",
-    "explanation": "Fe đứng trước Cu trong dãy hoạt động nên đẩy được Cu ra khỏi muối."
+    "explanation": "Bước 1: So sánh vị trí Fe và Cu trong dãy hoạt động hoá học.\nBước 2: Fe đứng trước Cu nên Fe hoạt động mạnh hơn.\nBước 3: Vì vậy Fe đẩy được Cu ra khỏi dung dịch muối CuSO₄ để tạo FeSO₄ và Cu."
   },
   {
     "id": "Sci9_W15_Q9",
@@ -3379,7 +3379,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Ảnh thật, ngược chiều, độ lớn bằng vật, cách thấu kính khoảng 2f",
     "hint": "Trường hợp đặc biệt d = 2f.",
-    "explanation": "Khi d = 2f, ảnh thật, ngược chiều, bằng vật, cách thấu kính 2f."
+    "explanation": "Bước 1: Xét trường hợp đặc biệt của thấu kính hội tụ khi d = 2f.\nBước 2: Áp dụng 1/f = 1/d + 1/d' ⇒ 1/d' = 1/f − 1/(2f) = 1/(2f) ⇒ d' = 2f.\nBước 3: Ảnh là ảnh thật, ngược chiều, bằng vật và cách thấu kính đúng 2f."
   },
   {
     "id": "Sci9_W15_Q10",
@@ -3400,7 +3400,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì kẽm hoạt động mạnh hơn sắt, bị ăn mòn trước để bảo vệ sắt bên trong ngay cả khi lớp mạ bị trầy xước",
     "hint": "Bảo vệ điện hoá nhờ kẽm hoạt động mạnh hơn sắt.",
-    "explanation": "Kẽm bị ăn mòn trước để bảo vệ sắt, ngay cả khi lớp mạ bị trầy xước."
+    "explanation": "Bước 1: So sánh hoạt động hoá học của kẽm (Zn) và sắt (Fe): Zn đứng trước Fe.\nBước 2: Khác với sơn chỉ che phủ cơ học, khi lớp mạ kẽm bị trầy xước, kẽm vẫn bị oxi hoá trước.\nBước 3: Nhờ đó kẽm 'hi sinh' để bảo vệ sắt bên trong không bị gỉ sét (bảo vệ điện hoá)."
   },
   {
     "id": "Sci9_W16_Q1",
@@ -3411,17 +3411,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đơn vị của công cơ học là gì?",
+    "question": "Một vật khối lượng 3 kg đặt ở độ cao 4 m so với mặt đất (lấy g = 10 m/s²). Thế năng hấp dẫn của vật là bao nhiêu?",
     "options": [
-      "Jun (J)",
-      "Niu-tơn (N)",
-      "Mét (m)",
-      "Oát (W)"
+      "120 J",
+      "12 J",
+      "70 J",
+      "60 J"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Jun (J)",
-    "hint": "Đơn vị công trong hệ SI.",
-    "explanation": "Đơn vị của công cơ học là Jun (J)."
+    "correctAnswer": "120 J",
+    "hint": "Áp dụng công thức Wt = m·g·h.",
+    "explanation": "Bước 1: Ghi dữ kiện: m = 3 kg; g = 10 m/s²; h = 4 m.\nBước 2: Tính thế năng hấp dẫn: Wt = m·g·h = 3 × 10 × 4 = 120 J.\nBước 3: Đối chiếu phương án, chọn 120 J."
   },
   {
     "id": "Sci9_W16_Q2",
@@ -3432,17 +3432,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trong đoạn mạch nối tiếp, cường độ dòng điện qua các điện trở như thế nào?",
+    "question": "Một đoạn mạch gồm hai điện trở R₁ = 6 Ω và R₂ = 12 Ω mắc song song. Điện trở tương đương của đoạn mạch là bao nhiêu?",
     "options": [
-      "Bằng 0 tại một số điểm",
-      "Bằng tổng các cường độ",
-      "Bằng nhau tại mọi điểm",
-      "Khác nhau tại mỗi điện trở"
+      "18 Ω",
+      "9 Ω",
+      "4 Ω",
+      "2 Ω"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Bằng nhau tại mọi điểm",
-    "hint": "Mạch nối tiếp có một đường đi duy nhất.",
-    "explanation": "Cường độ dòng điện bằng nhau tại mọi điểm trong mạch nối tiếp."
+    "correctAnswer": "4 Ω",
+    "hint": "Dùng công thức 1/Rtđ = 1/R₁ + 1/R₂.",
+    "explanation": "Bước 1: Áp dụng công thức mạch song song: 1/Rtđ = 1/R₁ + 1/R₂ = 1/6 + 1/12.\nBước 2: Quy đồng mẫu số: 1/Rtđ = 2/12 + 1/12 = 3/12 = 1/4.\nBước 3: Suy ra Rtđ = 4 Ω (kiểm tra: nhỏ hơn R₁ = 6 Ω, hợp lí)."
   },
   {
     "id": "Sci9_W16_Q3",
@@ -3453,17 +3453,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hai cực cùng tên của hai nam châm đặt gần nhau sẽ như thế nào?",
+    "question": "Thiết bị nào sau đây dùng để đóng cắt mạch điện tự động khi xảy ra quá tải hoặc ngắn mạch và có thể bật lại sau khi khắc phục sự cố?",
     "options": [
-      "Đẩy nhau",
-      "Dính chặt vào nhau",
-      "Hút nhau",
-      "Không tương tác gì"
+      "Bóng đèn sợi đốt",
+      "Aptomat (cầu dao tự động)",
+      "Công tơ điện",
+      "Biến trở"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Đẩy nhau",
-    "hint": "Cùng cực thì đẩy nhau.",
-    "explanation": "Hai cực cùng tên đẩy nhau."
+    "correctIndex": 1,
+    "correctAnswer": "Aptomat (cầu dao tự động)",
+    "hint": "Khác với cầu chì phải thay dây mới khi đứt.",
+    "explanation": "Bước 1: Xét chức năng các thiết bị điện trong gia đình.\nBước 2: Aptomat tự động ngắt mạch khi dòng điện vượt ngưỡng (quá tải/ngắn mạch) và có thể đóng lại sau khi xử lí sự cố.\nBước 3: Công tơ đo điện năng, biến trở điều chỉnh dòng điện. Chọn Aptomat (cầu dao tự động)."
   },
   {
     "id": "Sci9_W16_Q4",
@@ -3474,17 +3474,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Máy phát điện hoạt động dựa trên nguyên lí nào?",
+    "question": "Kim loại nào sau đây dẫn điện tốt nhất ở điều kiện thường?",
     "options": [
-      "Hiện tượng khúc xạ ánh sáng",
-      "Định luật bảo toàn khối lượng",
-      "Hiện tượng nhiễm điện do cọ xát",
-      "Hiện tượng cảm ứng điện từ"
+      "Sắt (Fe)",
+      "Nhôm (Al)",
+      "Đồng (Cu)",
+      "Bạc (Ag)"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Hiện tượng cảm ứng điện từ",
-    "hint": "Máy phát điện dùng cảm ứng điện từ.",
-    "explanation": "Máy phát điện hoạt động dựa trên hiện tượng cảm ứng điện từ."
+    "correctAnswer": "Bạc (Ag)",
+    "hint": "Thứ tự dẫn điện: Ag > Cu > Au > Al > Fe.",
+    "explanation": "Bước 1: Nhớ dãy so sánh độ dẫn điện của các kim loại phổ biến.\nBước 2: Thứ tự giảm dần: Bạc (Ag) > Đồng (Cu) > Vàng (Au) > Nhôm (Al) > Sắt (Fe).\nBước 3: Bạc (Ag) dẫn điện tốt nhất (dù thực tế dùng Cu/Al vì rẻ hơn)."
   },
   {
     "id": "Sci9_W16_Q5",
@@ -3495,17 +3495,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Một điện trở R = 20 Ω được mắc vào hiệu điện thế U = 12 V. Cường độ dòng điện qua điện trở là bao nhiêu?",
+    "question": "Một bàn là điện hoạt động bình thường ở hiệu điện thế 220 V với cường độ dòng điện 5 A. Công suất tiêu thụ của bàn là là bao nhiêu?",
     "options": [
-      "240 A",
-      "32 A",
-      "1,67 A",
-      "0,6 A"
+      "44 W",
+      "1100 W",
+      "225 W",
+      "550 W"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "0,6 A",
-    "hint": "Áp dụng I = U/R.",
-    "explanation": "I = 12/20 = 0,6 A."
+    "correctIndex": 1,
+    "correctAnswer": "1100 W",
+    "hint": "Áp dụng P = U·I.",
+    "explanation": "Bước 1: Ghi dữ kiện: U = 220 V; I = 5 A.\nBước 2: Áp dụng công thức công suất điện: P = U·I = 220 × 5 = 1100 W.\nBước 3: Đối chiếu đáp án, chọn 1100 W."
   },
   {
     "id": "Sci9_W16_Q6",
@@ -3516,17 +3516,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Một bóng đèn có công suất 100 W hoạt động trong 5 giờ. Điện năng tiêu thụ là bao nhiêu?",
+    "question": "Một ấm điện công suất 1000 W đun nước trong 15 phút (0,25 giờ). Điện năng ấm tiêu thụ là bao nhiêu?",
     "options": [
-      "0,5 kWh",
-      "500 kWh",
-      "20 kWh",
-      "5 kWh"
+      "15000 J",
+      "250 Wh (0,25 kWh)",
+      "4000 Wh (4 kWh)",
+      "1,5 kWh"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "0,5 kWh",
-    "hint": "A = P.t.",
-    "explanation": "A = 100W × 5h = 500Wh = 0,5kWh."
+    "correctIndex": 1,
+    "correctAnswer": "250 Wh (0,25 kWh)",
+    "hint": "Đổi 15 phút = 0,25 giờ rồi tính A = P·t.",
+    "explanation": "Bước 1: Đổi đơn vị: P = 1000 W = 1 kW; t = 15 phút = 15/60 = 0,25 giờ.\nBước 2: Tính điện năng tiêu thụ: A = P·t = 1 × 0,25 = 0,25 kWh = 250 Wh.\nBước 3: Đối chiếu đáp án, chọn 250 Wh (0,25 kWh)."
   },
   {
     "id": "Sci9_W16_Q7",
@@ -3547,7 +3547,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì đi từ môi trường chiết quang hơn ra môi trường kém chiết quang hơn",
     "hint": "Nước chiết quang hơn không khí.",
-    "explanation": "Đi từ môi trường chiết quang hơn ra kém chiết quang hơn thì góc khúc xạ lớn hơn góc tới."
+    "explanation": "Bước 1: So sánh chiết quang giữa hai môi trường: nước chiết quang hơn không khí.\nBước 2: Theo định luật khúc xạ, ánh sáng đi từ môi trường chiết quang hơn ra kém chiết quang hơn sẽ lệch ra xa pháp tuyến.\nBước 3: Suy ra góc khúc xạ lớn hơn góc tới (r > i)."
   },
   {
     "id": "Sci9_W16_Q8",
@@ -3558,17 +3558,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Hai điện trở R1 = 6 Ω và R2 = 3 Ω mắc song song. Điện trở tương đương của đoạn mạch là bao nhiêu?",
+    "question": "Cho 5,6 g sắt (Fe) phản ứng hoàn toàn với dung dịch HCl dư (biết M(Fe) = 56 g/mol). Thể tích khí H₂ sinh ra ở điều kiện chuẩn (25°C, 1 bar; 1 mol khí = 24,79 L) là bao nhiêu?",
     "options": [
-      "9 Ω",
-      "18 Ω",
-      "4,5 Ω",
-      "2 Ω"
+      "2,479 L",
+      "4,958 L",
+      "1,2395 L",
+      "24,79 L"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "2 Ω",
-    "hint": "1/Rtđ = 1/R1 + 1/R2.",
-    "explanation": "Rtđ = 2 Ω."
+    "correctIndex": 0,
+    "correctAnswer": "2,479 L",
+    "hint": "Viết phương trình Fe + 2HCl → FeCl₂ + H₂ và tính số mol Fe.",
+    "explanation": "Bước 1: Tính số mol sắt: n(Fe) = m / M = 5,6 / 56 = 0,1 mol.\nBước 2: Phương trình hoá học: Fe + 2HCl → FeCl₂ + H₂↑ ⇒ n(H₂) = n(Fe) = 0,1 mol.\nBước 3: Tính thể tích khí H₂ ở đkc: V(H₂) = 0,1 × 24,79 = 2,479 L."
   },
   {
     "id": "Sci9_W16_Q9",
@@ -3579,17 +3579,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Cho một lá sắt vào dung dịch AgNO3. Hiện tượng nào sẽ xảy ra?",
+    "question": "Nhúng một thanh đồng (Cu) vào dung dịch kẽm sunfat (ZnSO₄). Hiện tượng hoá học nào xảy ra?",
     "options": [
-      "Lá sắt sẽ tan hoàn toàn",
-      "Dung dịch chuyển màu xanh lam đậm",
-      "Có lớp bạc kim loại bám vào lá sắt",
-      "Không có hiện tượng gì xảy ra"
+      "Có lớp kẽm màu trắng bám lên thanh đồng",
+      "Thanh đồng tan dần và có sủi bọt khí",
+      "Không có phản ứng hoá học nào xảy ra",
+      "Dung dịch chuyển sang màu xanh lam đậm"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Có lớp bạc kim loại bám vào lá sắt",
-    "hint": "Fe đứng trước Ag trong dãy hoạt động.",
-    "explanation": "Fe đẩy được Ag ra khỏi dung dịch AgNO3."
+    "correctAnswer": "Không có phản ứng hoá học nào xảy ra",
+    "hint": "So sánh vị trí của Cu và Zn trong dãy hoạt động hoá học.",
+    "explanation": "Bước 1: So sánh mức độ hoạt động hoá học giữa Cu và Zn.\nBước 2: Trong dãy hoạt động hoá học (K, Na, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au), Cu đứng sau Zn nên hoạt động yếu hơn.\nBước 3: Vì Cu không thể đẩy Zn ra khỏi dung dịch muối ZnSO₄ nên không có phản ứng xảy ra."
   },
   {
     "id": "Sci9_W16_Q10",
@@ -3610,7 +3610,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì mắc song song tạo thêm đường dẫn dòng điện, làm giảm điện trở tổng thể xuống dưới giá trị nhỏ nhất",
     "hint": "Thêm một đường dẫn song song có làm dòng điện dễ lưu thông hơn không?",
-    "explanation": "Khi mắc song song, dòng điện có thêm đường dẫn để lưu thông, làm điện trở tương đương của mạch nhỏ hơn cả điện trở nhỏ nhất trong số các điện trở thành phần."
+    "explanation": "Bước 1: Xét công thức mạch song song: 1/Rtđ = 1/R₁ + 1/R₂.\nBước 2: Vì 1/R₂ > 0 nên 1/Rtđ > 1/R₁ và 1/Rtđ > 1/R₂ ⇒ Rtđ < R₁ và Rtđ < R₂.\nBước 3: Về bản chất, mắc thêm nhánh song song tạo thêm lối đi cho dòng điện nên cản trở tổng giảm xuống dưới giá trị nhỏ nhất."
   },
   {
     "id": "Sci9_W17_Q1",
@@ -3621,17 +3621,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thế năng hấp dẫn của một vật phụ thuộc vào yếu tố nào?",
+    "question": "Khi nén một lò xo đàn hồi, dạng năng lượng nào được tích luỹ trong lò xo?",
     "options": [
-      "Vận tốc và khối lượng",
-      "Độ cao và vận tốc",
-      "Khối lượng và độ cao so với mốc thế năng",
-      "Khối lượng và nhiệt độ"
+      "Động năng",
+      "Thế năng đàn hồi",
+      "Quang năng",
+      "Hoá năng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Khối lượng và độ cao so với mốc thế năng",
-    "hint": "Công thức Wt = m.g.h.",
-    "explanation": "Thế năng phụ thuộc vào khối lượng và độ cao."
+    "correctIndex": 1,
+    "correctAnswer": "Thế năng đàn hồi",
+    "hint": "Lò xo bị biến dạng có khả năng sinh công khi thả tay.",
+    "explanation": "Bước 1: Quan sát trạng thái của lò xo khi bị nén (biến dạng đàn hồi).\nBước 2: Vật có khả năng sinh công do bị biến dạng đàn hồi tích luỹ thế năng đàn hồi.\nBước 3: Chọn Thế năng đàn hồi."
   },
   {
     "id": "Sci9_W17_Q2",
@@ -3642,17 +3642,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công suất điện được tính bằng công thức nào?",
+    "question": "Điện trở của một dây dẫn hình trụ đồng chất sẽ thay đổi thế nào nếu tăng chiều dài dây lên gấp đôi (giữ nguyên tiết diện và vật liệu)?",
     "options": [
-      "P = U.t",
-      "P = U + I",
-      "P = U.I",
-      "P = U/I"
+      "Tăng gấp đôi",
+      "Giảm một nửa",
+      "Tăng gấp bốn",
+      "Không thay đổi"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "P = U.I",
-    "hint": "Công suất điện bằng U nhân I.",
-    "explanation": "P = U.I."
+    "correctIndex": 0,
+    "correctAnswer": "Tăng gấp đôi",
+    "hint": "Điện trở R = ρ·l/S tỉ lệ thuận với chiều dài l.",
+    "explanation": "Bước 1: Nhớ công thức phụ thuộc của điện trở dây dẫn: R = ρ·l / S.\nBước 2: Với cùng vật liệu (ρ không đổi) và cùng tiết diện S, điện trở R tỉ lệ thuận với chiều dài l.\nBước 3: Khi l tăng gấp đôi thì R cũng tăng gấp đôi."
   },
   {
     "id": "Sci9_W17_Q3",
@@ -3663,17 +3663,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Từ trường tồn tại ở đâu?",
+    "question": "Trong nam châm điện, để tăng lực từ của nam châm ta có thể làm cách nào sau đây?",
     "options": [
-      "Chỉ tồn tại bên trong nam châm",
-      "Không tồn tại trong tự nhiên",
-      "Chỉ tồn tại trong chân không",
-      "Xung quanh nam châm và dòng điện"
+      "Giảm cường độ dòng điện qua ống dây",
+      "Thay lõi sắt non bằng lõi gỗ",
+      "Tăng số vòng dây và tăng cường độ dòng điện",
+      "Ngắt nguồn điện nối với ống dây"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Xung quanh nam châm và dòng điện",
-    "hint": "Từ trường là không gian xung quanh nguồn từ.",
-    "explanation": "Từ trường tồn tại quanh nam châm và dòng điện."
+    "correctIndex": 2,
+    "correctAnswer": "Tăng số vòng dây và tăng cường độ dòng điện",
+    "hint": "Từ trường ống dây phụ thuộc vào dòng điện I và số vòng N.",
+    "explanation": "Bước 1: Nhớ các yếu tố quyết định độ mạnh của nam châm điện.\nBước 2: Lực từ của nam châm điện tăng khi tăng cường độ dòng điện chạy qua cuộn dây hoặc tăng số vòng dây (và dùng lõi sắt non).\nBước 3: Giảm dòng điện, bỏ lõi sắt hay ngắt điện đều làm mất/yếu từ trường. Chọn Tăng số vòng dây và tăng cường độ dòng điện."
   },
   {
     "id": "Sci9_W17_Q4",
@@ -3684,17 +3684,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chùm tia sáng song song sau khi qua thấu kính hội tụ sẽ như thế nào?",
+    "question": "Dụng cụ nào sau đây sử dụng một thấu kính hội tụ có tiêu cự ngắn để quan sát các vật nhỏ ở gần?",
     "options": [
-      "Hội tụ tại một điểm (tiêu điểm)",
-      "Vẫn song song như ban đầu",
-      "Phân kì ra xa nhau",
-      "Bị phản xạ ngược lại"
+      "Kính lúp",
+      "Kính cận thị",
+      "Gương phẳng",
+      "Gương cầu lồi"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Hội tụ tại một điểm (tiêu điểm)",
-    "hint": "Đặc trưng của thấu kính hội tụ.",
-    "explanation": "Chùm tia song song hội tụ tại tiêu điểm."
+    "correctAnswer": "Kính lúp",
+    "hint": "Đặt vật trong khoảng tiêu cự để thấy ảnh ảo phóng to.",
+    "explanation": "Bước 1: Phân tích yêu cầu quan sát vật nhỏ ở gần cần ảnh ảo, cùng chiều, lớn hơn vật.\nBước 2: Kính lúp là thấu kính hội tụ có tiêu cự ngắn (vài cm), tạo ảnh ảo lớn hơn vật khi đặt vật trong khoảng tiêu cự (d < f).\nBước 3: Kính cận là thấu kính phân kì; gương không phải thấu kính. Chọn Kính lúp."
   },
   {
     "id": "Sci9_W17_Q5",
@@ -3715,7 +3715,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì nước dẫn điện, có thể gây giật điện nguy hiểm",
     "hint": "Nước dẫn điện tốt.",
-    "explanation": "Chạm tay ướt vào thiết bị điện gây nguy cơ giật điện."
+    "explanation": "Bước 1: Nước sinh hoạt chứa nhiều ion khoáng chất hoà tan nên dẫn điện tốt.\nBước 2: Tay ướt làm giảm mạnh điện trở tiếp xúc của da người.\nBước 3: Khi chạm vào thiết bị điện rò rỉ, dòng điện qua người tăng lớn, dễ gây điện giật nguy hiểm."
   },
   {
     "id": "Sci9_W17_Q6",
@@ -3726,17 +3726,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao khi rút nam châm ra khỏi cuộn dây thật nhanh, kim điện kế lệch nhiều hơn khi rút chậm?",
+    "question": "Khi dòng điện 2 A chạy qua một điện trở 10 Ω trong 5 giây, nhiệt lượng toả ra trên điện trở theo định luật Jun–Len-xơ là bao nhiêu?",
     "options": [
-      "Vì tốc độ rút không ảnh hưởng gì",
-      "Vì kim điện kế chỉ hoạt động khi rút chậm",
-      "Vì rút nhanh làm nam châm mất từ tính nhanh hơn",
-      "Vì rút nhanh làm từ thông biến thiên nhanh hơn, tạo dòng điện cảm ứng lớn hơn"
+      "100 J",
+      "50 J",
+      "400 J",
+      "200 J"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì rút nhanh làm từ thông biến thiên nhanh hơn, tạo dòng điện cảm ứng lớn hơn",
-    "hint": "Từ thông biến thiên nhanh tạo dòng điện cảm ứng lớn.",
-    "explanation": "Rút nhanh làm từ thông biến thiên nhanh, dòng cảm ứng lớn hơn."
+    "correctAnswer": "200 J",
+    "hint": "Áp dụng Q = I²·R·t.",
+    "explanation": "Bước 1: Ghi dữ kiện: I = 2 A; R = 10 Ω; t = 5 s.\nBước 2: Áp dụng định luật Jun–Len-xơ: Q = I²·R·t = 2² × 10 × 5 = 4 × 50 = 200 J.\nBước 3: Đối chiếu đáp án, chọn 200 J."
   },
   {
     "id": "Sci9_W17_Q7",
@@ -3747,17 +3747,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Thấu kính phân kì luôn cho loại ảnh nào của một vật thật?",
+    "question": "Nhận định nào đúng về đặc điểm của dòng điện xoay chiều (AC) sử dụng trong mạng điện gia đình?",
     "options": [
-      "Ảnh ảo, cùng chiều và nhỏ hơn vật",
-      "Ảnh thật, cùng chiều với vật",
-      "Ảnh ảo, ngược chiều với vật",
-      "Ảnh thật, ngược chiều và lớn hơn vật"
+      "Chiều và cường độ dòng điện thay đổi luân phiên theo thời gian",
+      "Chiều dòng điện luôn cố định một chiều từ dương sang âm",
+      "Không thể truyền tải đi xa qua máy biến áp",
+      "Chỉ sinh ra từ pin hoá học"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Ảnh ảo, cùng chiều và nhỏ hơn vật",
-    "hint": "Đặc trưng của thấu kính phân kì.",
-    "explanation": "Thấu kính phân kì luôn cho ảnh ảo, cùng chiều, nhỏ hơn vật."
+    "correctAnswer": "Chiều và cường độ dòng điện thay đổi luân phiên theo thời gian",
+    "hint": "Khác với dòng điện một chiều (DC) từ pin hay ắc quy.",
+    "explanation": "Bước 1: Phân biệt dòng điện một chiều (DC) và dòng điện xoay chiều (AC).\nBước 2: Dòng điện xoay chiều có chiều và cường độ biến thiên luân phiên theo thời gian (ở Việt Nam tần số là 50 Hz).\nBước 3: AC truyền tải xa tốt nhờ máy biến áp và sinh ra bởi máy phát điện. Chọn phương án đầu tiên."
   },
   {
     "id": "Sci9_W17_Q8",
@@ -3778,7 +3778,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "6 Ω",
     "hint": "Tính cụm song song trước rồi cộng nối tiếp.",
-    "explanation": "R23 = 2Ω, Rtđ = 4 + 2 = 6 Ω."
+    "explanation": "Bước 1: Tính điện trở tương đương cụm song song R₂ // R₃: 1/R₂₃ = 1/6 + 1/3 = 3/6 = 1/2 ⇒ R₂₃ = 2 Ω.\nBước 2: Cụm R₂₃ nối tiếp với R₁ = 4 Ω nên: Rtđ = R₁ + R₂₃ = 4 + 2.\nBước 3: Kết quả: Rtđ = 6 Ω. Chọn 6 Ω."
   },
   {
     "id": "Sci9_W17_Q9",
@@ -3799,7 +3799,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì kẽm hoạt động mạnh hơn sắt, bị ăn mòn trước để bảo vệ sắt bên trong",
     "hint": "Bảo vệ điện hoá.",
-    "explanation": "Kẽm bị ăn mòn trước để bảo vệ sắt bên trong."
+    "explanation": "Bước 1: Xem thứ tự hoạt động hoá học: kẽm (Zn) đứng trước sắt (Fe).\nBước 2: Ngay cả khi bề mặt bị xước lộ sắt, kẽm vẫn ưu tiên bị ăn mòn (oxi hoá) trước.\nBước 3: Cơ chế bảo vệ điện hoá này giúp lớp mạ kẽm bảo vệ sắt tốt hơn sơn phủ thông thường."
   },
   {
     "id": "Sci9_W17_Q10",
@@ -3820,7 +3820,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Ảnh luôn là ảnh ảo, cùng chiều và nhỏ hơn vật",
     "hint": "Đặc trưng bất biến của thấu kính phân kì.",
-    "explanation": "Với thấu kính phân kì, dù vật đặt ở vị trí nào (gần hay xa), ảnh tạo ra luôn là ảnh ảo, cùng chiều và nhỏ hơn vật - đây là tính chất đặc trưng, không đổi của loại thấu kính này."
+    "explanation": "Bước 1: Nhớ tính chất đường truyền tia sáng qua thấu kính phân kì.\nBước 2: Mọi chùm tia sáng từ vật thật sau khi đi qua thấu kính phân kì đều bị loe rộng hơn (phân kì).\nBước 3: Do đó dù đặt vật ở bất kì vị trí nào, ảnh luôn là ảnh ảo, cùng chiều và nhỏ hơn vật."
   },
   {
     "id": "Sci9_W18_Q1",
@@ -3831,17 +3831,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cơ năng của một vật là tổng của những dạng năng lượng nào?",
+    "question": "Một máy biến áp lí tưởng có cuộn sơ cấp 1000 vòng nối vào nguồn xoay chiều 220 V, cuộn thứ cấp có 100 vòng. Hiệu điện thế ở cuộn thứ cấp là bao nhiêu?",
     "options": [
-      "Động năng và nhiệt năng",
-      "Nhiệt năng và hoá năng",
-      "Động năng và thế năng",
-      "Thế năng và điện năng"
+      "2200 V",
+      "110 V",
+      "22 V",
+      "44 V"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Động năng và thế năng",
-    "hint": "Cơ năng = Wđ + Wt.",
-    "explanation": "Cơ năng bằng tổng động năng và thế năng."
+    "correctAnswer": "22 V",
+    "hint": "Áp dụng tỉ số U₁ / U₂ = n₁ / n₂.",
+    "explanation": "Bước 1: Xác định dữ kiện: U₁ = 220 V; n₁ = 1000 vòng; n₂ = 100 vòng.\nBước 2: Áp dụng công thức máy biến áp: U₁ / U₂ = n₁ / n₂ ⇒ U₂ = U₁ × n₂ / n₁.\nBước 3: Thay số: U₂ = 220 × 100 / 1000 = 22 V (máy hạ áp)."
   },
   {
     "id": "Sci9_W18_Q2",
@@ -3852,17 +3852,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đơn vị thường dùng để tính tiền điện trong gia đình là gì?",
+    "question": "Để giảm hao phí do toả nhiệt trên đường dây truyền tải điện năng đi xa, người ta thường dùng biện pháp hiệu quả nào?",
     "options": [
-      "kWh (kilôoat giờ)",
-      "Oát (W)",
-      "Ampe (A)",
-      "Jun (J)"
+      "Tăng hiệu điện thế ở nơi phát trước khi truyền tải",
+      "Giảm tiết diện dây dẫn để dây nhẹ hơn",
+      "Tăng điện trở của dây dẫn",
+      "Dùng dòng điện một chiều hạ áp"
     ],
     "correctIndex": 0,
-    "correctAnswer": "kWh (kilôoat giờ)",
-    "hint": "Đơn vị điện năng thực dụng.",
-    "explanation": "kWh dùng để tính tiền điện."
+    "correctAnswer": "Tăng hiệu điện thế ở nơi phát trước khi truyền tải",
+    "hint": "Công suất hao phí P_hp = R·P² / U² tỉ lệ nghịch với U².",
+    "explanation": "Bước 1: Viết công thức công suất hao phí trên đường dây: P_hp = R·P² / U².\nBước 2: Khi tăng hiệu điện thế U lên n lần, hao phí giảm đi n² lần (rất hiệu quả mà không phải tốn quá nhiều đồng làm dây to).\nBước 3: Chọn Tăng hiệu điện thế ở nơi phát trước khi truyền tải."
   },
   {
     "id": "Sci9_W18_Q3",
@@ -3873,17 +3873,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Động cơ điện hoạt động dựa trên tác dụng nào của dòng điện?",
+    "question": "Hiện tượng phản xạ toàn phần xảy ra khi ánh sáng truyền theo chiều nào và thoả mãn điều kiện gì?",
     "options": [
-      "Tác dụng từ",
-      "Tác dụng nhiệt",
-      "Tác dụng sinh lí",
-      "Tác dụng hoá học"
+      "Từ môi trường kém chiết quang sang chiết quang hơn, góc tới nhỏ",
+      "Từ không khí vào nước theo phương vuông góc",
+      "Từ môi trường chiết quang hơn sang kém chiết quang hơn, với i ≥ i_gh",
+      "Qua tâm của một thấu kính hội tụ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tác dụng từ",
-    "hint": "Động cơ điện dùng lực từ.",
-    "explanation": "Động cơ điện hoạt động dựa trên tác dụng từ của dòng điện."
+    "correctIndex": 2,
+    "correctAnswer": "Từ môi trường chiết quang hơn sang kém chiết quang hơn, với i ≥ i_gh",
+    "hint": "Ánh sáng bị bật ngược toàn bộ tại mặt phân cách khi góc tới đủ lớn.",
+    "explanation": "Bước 1: Nhớ hai điều kiện cần và đủ của phản xạ toàn phần.\nBước 2: Ánh sáng phải truyền từ môi trường chiết quang hơn sang môi trường kém chiết quang hơn (n₁ > n₂) VÀ góc tới i lớn hơn hoặc bằng góc giới hạn (i ≥ i_gh).\nBước 3: Đối chiếu các đáp án, chọn phương án thứ ba."
   },
   {
     "id": "Sci9_W18_Q4",
@@ -3894,17 +3894,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kim loại tác dụng với oxi tạo thành hợp chất nào?",
+    "question": "Khi cho một mẩu natri (Na) vào cốc nước có pha vài giọt phenolphtalein, hiện tượng nào xảy ra?",
     "options": [
-      "Bazơ mạnh",
-      "Oxit kim loại",
-      "Axit",
-      "Muối"
+      "Na chìm xuống đáy và không phản ứng",
+      "Na tan nhanh, sủi bọt khí H₂ và dung dịch chuyển sang màu hồng",
+      "Xuất hiện kết tủa xanh lam đậm",
+      "Dung dịch mất màu hoàn toàn"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Oxit kim loại",
-    "hint": "Ví dụ 3Fe + 2O2 → Fe3O4.",
-    "explanation": "Kim loại tác dụng với oxi tạo oxit kim loại."
+    "correctAnswer": "Na tan nhanh, sủi bọt khí H₂ và dung dịch chuyển sang màu hồng",
+    "hint": "2Na + 2H₂O → 2NaOH + H₂↑ (NaOH là bazơ).",
+    "explanation": "Bước 1: Viết phương trình hoá học: 2Na + 2H₂O → 2NaOH + H₂↑.\nBước 2: Natri nhẹ hơn nước, phản ứng mãnh liệt chạy trên mặt nước, tan dần và giải phóng khí H₂.\nBước 3: Sản phẩm NaOH có tính bazơ nên làm dung dịch phenolphtalein không màu chuyển sang màu hồng."
   },
   {
     "id": "Sci9_W18_Q5",
@@ -3925,7 +3925,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì động năng tỉ lệ với bình phương vận tốc",
     "hint": "Wđ = 1/2 m.v² có v bình phương.",
-    "explanation": "Vận tốc gấp đôi làm v² gấp bốn, động năng gấp bốn."
+    "explanation": "Bước 1: Viết công thức động năng: Wđ = ½·m·v².\nBước 2: Khi v tăng gấp đôi (v' = 2v) và m giữ nguyên: Wđ' = ½·m·(2v)² = 4·(½·m·v²) = 4·Wđ.\nBước 3: Do động năng tỉ lệ với bình phương vận tốc nên tăng gấp 4 lần."
   },
   {
     "id": "Sci9_W18_Q6",
@@ -3946,7 +3946,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì mắc song song tạo thêm đường dẫn cho dòng điện",
     "hint": "Thêm đường đi cho dòng điện.",
-    "explanation": "Mắc song song tạo thêm đường dẫn, giảm điện trở tương đương."
+    "explanation": "Bước 1: Xét đoạn mạch khi mắc thêm một điện trở song song.\nBước 2: Việc mắc thêm nhánh tạo thêm đường dẫn song song cho dòng điện lưu thông dễ hơn.\nBước 3: Vì vậy điện trở tương đương toàn mạch giảm đi (1/Rtđ tăng)."
   },
   {
     "id": "Sci9_W18_Q7",
@@ -3957,17 +3957,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao thấu kính hội tụ được dùng làm vật kính trong máy ảnh?",
+    "question": "Ánh sáng trắng (như ánh sáng Mặt Trời) khi đi qua lăng kính bị tách thành dải màu từ đỏ đến tím gọi là hiện tượng gì?",
     "options": [
-      "Vì không cần điều chỉnh khoảng cách khi chụp",
-      "Vì thấu kính hội tụ chỉ tạo ảnh ảo",
-      "Vì có khả năng hội tụ ánh sáng tạo ảnh thật trên phim/cảm biến",
-      "Vì thấu kính hội tụ luôn cho ảnh lớn hơn vật"
+      "Hiện tượng tán sắc ánh sáng",
+      "Hiện tượng cảm ứng điện từ",
+      "Hiện tượng phản xạ toàn phần",
+      "Hiện tượng nhiễm điện"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì có khả năng hội tụ ánh sáng tạo ảnh thật trên phim/cảm biến",
-    "hint": "Máy ảnh cần ảnh thật để hiện lên phim.",
-    "explanation": "Thấu kính hội tụ tạo ảnh thật trên phim, cảm biến."
+    "correctIndex": 0,
+    "correctAnswer": "Hiện tượng tán sắc ánh sáng",
+    "hint": "Hiện tượng này tạo nên cầu vồng sau cơn mưa.",
+    "explanation": "Bước 1: Quan sát hiện tượng chùm ánh sáng trắng qua lăng kính.\nBước 2: Do chiết suất của lăng kính khác nhau với từng màu ánh sáng đơn sắc, các tia màu bị lệch khác nhau và tách thành dải màu cầu vồng.\nBước 3: Đây là hiện tượng tán sắc ánh sáng."
   },
   {
     "id": "Sci9_W18_Q8",
@@ -3988,7 +3988,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "12 kWh",
     "hint": "A = P.t = 1,5kW × 8h.",
-    "explanation": "A = 1,5 × 8 = 12 kWh."
+    "explanation": "Bước 1: Đổi công suất điều hoà sang kilôoat: P = 1500 W = 1,5 kW.\nBước 2: Thời gian sử dụng t = 8 giờ.\nBước 3: Tính điện năng tiêu thụ: A = P·t = 1,5 × 8 = 12 kWh."
   },
   {
     "id": "Sci9_W18_Q9",
@@ -4009,7 +4009,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì hợp kim nhôm nhẹ hơn thép nhiều nhưng vẫn đảm bảo độ bền, giúp tiết kiệm nhiên liệu",
     "hint": "Trọng lượng máy bay ảnh hưởng tới nhiên liệu tiêu thụ.",
-    "explanation": "Nhôm nhẹ hơn thép, giúp máy bay tiết kiệm nhiên liệu."
+    "explanation": "Bước 1: Máy bay cần giảm tối đa khối lượng để cất cánh dễ dàng và tiết kiệm nhiên liệu bay.\nBước 2: Hợp kim nhôm nhẹ hơn thép gần 3 lần nhưng vẫn giữ được độ bền cơ học cần thiết nhờ các nguyên tố pha thêm.\nBước 3: Vì vậy hợp kim nhôm được ưu tiên làm vỏ và khung máy bay."
   },
   {
     "id": "Sci9_W18_Q10",
@@ -4030,7 +4030,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Để chọn dây dẫn, cầu dao, aptomat có khả năng chịu tải phù hợp, tránh quá tải gây chập cháy",
     "hint": "Dây dẫn và thiết bị bảo vệ có giới hạn về khả năng chịu dòng điện không?",
-    "explanation": "Mỗi loại dây dẫn, cầu dao, aptomat có giới hạn chịu tải (dòng điện) nhất định; tính toán kĩ tổng công suất các thiết bị sẽ sử dụng giúp chọn được dây dẫn và thiết bị bảo vệ phù hợp, tránh tình trạng quá tải gây nóng dây, chập cháy nguy hiểm."
+    "explanation": "Bước 1: Mỗi tiết diện dây dẫn và thiết bị đóng cắt (cầu dao, aptomat) có một dòng điện chịu tải tối đa.\nBước 2: Tính trước tổng công suất P_tổng giúp xác định dòng điện cực đại I_max = P_tổng / U.\nBước 3: Từ đó chọn đúng cỡ dây và aptomat phù hợp, tránh quá tải gây nóng chảy dây và chập cháy."
   },
   {
     "id": "Sci9_W19_Q1",
@@ -4051,7 +4051,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Không dẫn điện, không dẫn nhiệt (trừ một số ngoại lệ như than chì)",
     "hint": "Phi kim khác kim loại về tính dẫn điện, dẫn nhiệt.",
-    "explanation": "Phi kim thường không dẫn điện, không dẫn nhiệt (trừ than chì có thể dẫn điện), khác với tính chất dẫn điện, dẫn nhiệt tốt của kim loại."
+    "explanation": "Bước 1: So sánh đặc tính vật lí giữa kim loại và phi kim.\nBước 2: Phi kim không có nhiều electron tự do nên thường không dẫn điện, không dẫn nhiệt và không có ánh kim (ngoại lệ: than chì dẫn điện được).\nBước 3: Chọn Không dẫn điện, không dẫn nhiệt (trừ một số ngoại lệ như than chì)."
   },
   {
     "id": "Sci9_W19_Q2",
@@ -4072,7 +4072,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Giảm dần, tính phi kim tăng dần",
     "hint": "Quy luật biến đổi tính chất trong chu kì.",
-    "explanation": "Trong một chu kì, từ trái sang phải, tính kim loại giảm dần trong khi tính phi kim tăng dần."
+    "explanation": "Bước 1: Xét sự biến đổi nguyên tử trong một chu kì từ trái sang phải (số lớp e không đổi, điện tích hạt nhân tăng).\nBước 2: Lực hút giữa hạt nhân và electron lớp ngoài mạnh dần ⇒ khó nhường e hơn, dễ nhận e hơn.\nBước 3: Do đó tính kim loại giảm dần, tính phi kim tăng dần."
   },
   {
     "id": "Sci9_W19_Q3",
@@ -4093,7 +4093,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Tăng dần",
     "hint": "Quy luật biến đổi tính chất trong nhóm.",
-    "explanation": "Trong một nhóm, từ trên xuống dưới, tính kim loại tăng dần do bán kính nguyên tử tăng, electron ngoài cùng dễ mất hơn."
+    "explanation": "Bước 1: Xét sự biến đổi trong một nhóm A từ trên xuống dưới (số lớp electron tăng ⇒ bán kính nguyên tử tăng).\nBước 2: Electron lớp ngoài xa hạt nhân hơn nên lực hút yếu dần, nguyên tử dễ nhường electron hơn.\nBước 3: Do đó tính kim loại tăng dần (và tính phi kim giảm dần)."
   },
   {
     "id": "Sci9_W19_Q4",
@@ -4114,7 +4114,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Tính oxi hoá mạnh, có thể dùng để khử trùng nước",
     "hint": "Clo được dùng khử trùng nước sinh hoạt.",
-    "explanation": "Clo có tính oxi hoá mạnh, thường được sử dụng để khử trùng nước sinh hoạt, hồ bơi."
+    "explanation": "Bước 1: Clo (Cl₂) là phi kim mạnh thuộc nhóm halogen (nhóm VIIA).\nBước 2: Clo có tính oxi hoá rất mạnh, dễ phản ứng với nước tạo HClO có khả năng tiêu diệt vi khuẩn.\nBước 3: Vì vậy clo được ứng dụng phổ biến để khử trùng nước sinh hoạt và hồ bơi."
   },
   {
     "id": "Sci9_W19_Q5",
@@ -4135,7 +4135,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì chúng có cùng số electron ở lớp ngoài cùng, quyết định tính chất hoá học chính",
     "hint": "Số electron lớp ngoài cùng quyết định tính chất hoá học.",
-    "explanation": "Các nguyên tố trong cùng một nhóm có cùng số electron ở lớp ngoài cùng, đây là yếu tố quyết định chính tới tính chất hoá học, nên chúng có tính chất hoá học tương tự nhau."
+    "explanation": "Bước 1: Vị trí nhóm A trong bảng tuần hoàn tương ứng với số electron ở lớp ngoài cùng của nguyên tử.\nBước 2: Electron lớp ngoài cùng quyết định khả năng nhường, nhận hay dùng chung electron khi phản ứng.\nBước 3: Do cùng số electron lớp ngoài cùng nên các nguyên tố cùng nhóm có tính chất hoá học tương tự nhau."
   },
   {
     "id": "Sci9_W19_Q6",
@@ -4156,7 +4156,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì Flo có bán kính nguyên tử nhỏ và có ái lực electron rất lớn, dễ dàng nhận thêm electron để đạt cấu hình bền",
     "hint": "Flo nằm ở vị trí đặc biệt trong bảng tuần hoàn.",
-    "explanation": "Flo có bán kính nguyên tử rất nhỏ trong cùng chu kì/nhóm và có xu hướng mạnh mẽ để nhận thêm một electron nhằm đạt cấu hình electron bền vững, khiến nó có tính oxi hoá mạnh nhất trong các nguyên tố."
+    "explanation": "Bước 1: Xác định vị trí của Flo (F): đầu nhóm VIIA, cuối chu kì 2 (không kể khí hiếm).\nBước 2: Flo có bán kính nguyên tử rất nhỏ và độ âm điện lớn nhất bảng tuần hoàn, cực kì dễ hút thêm 1 electron để đạt cấu hình bền.\nBước 3: Vì vậy Flo là phi kim có tính oxi hoá mạnh nhất."
   },
   {
     "id": "Sci9_W19_Q7",
@@ -4177,7 +4177,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì bảng tuần hoàn sắp xếp các nguyên tố theo quy luật biến đổi tính chất tuần hoàn, giúp suy luận tính chất của ô trống dựa vào vị trí",
     "hint": "Men-đê-lê-ép đã dự đoán được tính chất một số nguyên tố chưa tìm ra dựa vào điều gì?",
-    "explanation": "Bảng tuần hoàn sắp xếp nguyên tố theo quy luật biến đổi tính chất tuần hoàn theo chu kì và nhóm; dựa vào vị trí của một ô trống trong bảng, nhà khoa học có thể suy luận và dự đoán khá chính xác tính chất của nguyên tố còn chưa được khám phá tại vị trí đó."
+    "explanation": "Bước 1: Bảng tuần hoàn Mendeleev sắp xếp các nguyên tố theo quy luật biến đổi tuần hoàn theo chu kì và nhóm.\nBước 2: Khi thấy một ô trống, nhà khoa học có thể nội suy tính chất dựa vào các nguyên tố lân cận trên, dưới, trái, phải.\nBước 3: Nhờ đó Mendeleev đã dự đoán chính xác tính chất của gallium, germanium trước khi chúng được tìm thấy."
   },
   {
     "id": "Sci9_W19_Q8",
@@ -4198,7 +4198,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Flo (F), vì đứng trên cùng của nhóm nên có bán kính nguyên tử nhỏ nhất",
     "hint": "Trong cùng một nhóm, tính phi kim biến đổi theo chiều nào từ trên xuống dưới?",
-    "explanation": "Trong cùng nhóm halogen, tính phi kim giảm dần từ trên xuống dưới (do bán kính nguyên tử tăng dần); Flo đứng trên cùng nên có tính phi kim mạnh nhất trong ba nguyên tố này."
+    "explanation": "Bước 1: Cả F, Cl, Br đều thuộc nhóm VIIA (halogen) theo thứ tự từ trên xuống dưới: F → Cl → Br.\nBước 2: Trong cùng nhóm, đi từ trên xuống dưới, bán kính tăng nên khả năng nhận electron (tính phi kim) giảm dần.\nBước 3: Do đó Flo (F) đứng trên cùng có tính phi kim mạnh nhất."
   },
   {
     "id": "Sci9_W19_Q9",
@@ -4219,7 +4219,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì nó giúp hệ thống hoá toàn bộ các nguyên tố đã biết theo một trật tự logic, đồng thời dự đoán được sự tồn tại và tính chất của các nguyên tố chưa được khám phá",
     "hint": "Trước khi có bảng tuần hoàn, việc nghiên cứu các nguyên tố hoá học có hệ thống, dễ dự đoán không?",
-    "explanation": "Trước bảng tuần hoàn, các nguyên tố được biết đến một cách rời rạc, thiếu hệ thống. Việc phát hiện quy luật tuần hoàn giúp sắp xếp toàn bộ nguyên tố theo trật tự logic dựa trên tính chất, đồng thời cho phép dự đoán chính xác sự tồn tại và tính chất của các nguyên tố chưa được khám phá, mở đường cho nhiều phát hiện hoá học quan trọng sau này."
+    "explanation": "Bước 1: Trước bảng tuần hoàn, các nguyên tố hoá học được ghi nhận rời rạc, khó ghi nhớ và nghiên cứu.\nBước 2: Quy luật tuần hoàn đã hệ thống hoá toàn bộ nguyên tố theo trật tự logic dựa trên cấu tạo nguyên tử.\nBước 3: Hơn nữa, nó giúp dự đoán cả các nguyên tố chưa được phát hiện, thúc đẩy hoá học hiện đại phát triển."
   },
   {
     "id": "Sci9_W19_Q10",
@@ -4240,7 +4240,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì trong một chu kì, đi từ trái sang phải tính phi kim tăng dần, khả năng nhận electron mạnh hơn",
     "hint": "Trong một chu kì, tính phi kim biến đổi theo chiều nào?",
-    "explanation": "Trong một chu kì, đi từ trái sang phải, điện tích hạt nhân tăng dần trong khi số lớp electron không đổi, làm lực hút electron lớp ngoài mạnh hơn, khiến tính phi kim (khả năng nhận electron) tăng dần, nên các nguyên tố gần cuối chu kì có tính phi kim mạnh hơn."
+    "explanation": "Bước 1: Xét vị trí của lưu huỳnh (S), photpho (P) trong chu kì 3: nằm ở phía bên phải (gần cuối chu kì).\nBước 2: Theo quy luật chu kì, đi từ trái sang phải tính phi kim tăng dần do điện tích hạt nhân tăng kéo mạnh electron lớp ngoài.\nBước 3: Vì thế các phi kim cuối chu kì có tính oxi hoá mạnh hơn các nguyên tố đầu chu kì."
   },
   {
     "id": "Sci9_W20_Q1",
@@ -4261,7 +4261,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "CH4",
     "hint": "Metan là hidrocacbon đơn giản nhất.",
-    "explanation": "Metan có công thức phân tử CH4, là hidrocacbon no đơn giản nhất."
+    "explanation": "Bước 1: Metan là alkane (hiđrocacbon no) đơn giản nhất chỉ gồm 1 nguyên tử cacbon.\nBước 2: Cacbon có hoá trị IV, liên kết với 4 nguyên tử hiđro bằng 4 liên kết đơn.\nBước 3: Công thức phân tử của metan là CH₄."
   },
   {
     "id": "Sci9_W20_Q2",
@@ -4282,7 +4282,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "C2H4",
     "hint": "Etilen có liên kết đôi.",
-    "explanation": "Etilen có công thức phân tử C2H4, phân tử có một liên kết đôi C=C."
+    "explanation": "Bước 1: Etilen là alkene đơn giản nhất có 2 nguyên tử cacbon và 1 liên kết đôi C=C.\nBước 2: Áp dụng công thức chung alkene CₙH₂ₙ với n = 2.\nBước 3: Thu được công thức phân tử C₂H₄."
   },
   {
     "id": "Sci9_W20_Q3",
@@ -4303,7 +4303,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Khí thiên nhiên (khí đốt)",
     "hint": "Metan là nhiên liệu khí phổ biến.",
-    "explanation": "Metan là thành phần chính (chiếm phần lớn) của khí thiên nhiên, được dùng làm nhiên liệu đốt."
+    "explanation": "Bước 1: Nhớ nguồn gốc tự nhiên và ứng dụng nhiên liệu của metan (CH₄).\nBước 2: Metan là thành phần chính của khí thiên nhiên, khí mỏ dầu và khí bùn ao (biogas).\nBước 3: Khi cháy toả nhiệt lớn nên được dùng làm khí đốt. Chọn Khí thiên nhiên (khí đốt)."
   },
   {
     "id": "Sci9_W20_Q4",
@@ -4324,7 +4324,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Dung dịch brom",
     "hint": "Phản ứng cộng brom vào liên kết đôi.",
-    "explanation": "Etilen có liên kết đôi C=C nên có khả năng phản ứng cộng với brom, làm mất màu dung dịch brom (nước brom)."
+    "explanation": "Bước 1: Xét cấu tạo phân tử etilen (CH₂=CH₂): chứa 1 liên kết đôi C=C kém bền.\nBước 2: Liên kết đôi dễ bị đứt ra để cộng thêm phân tử brom: C₂H₄ + Br₂ → C₂H₄Br₂.\nBước 3: Phản ứng này làm mất màu da cam của dung dịch brom (dùng để nhận biết etilen)."
   },
   {
     "id": "Sci9_W20_Q5",
@@ -4345,7 +4345,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì phân tử metan chỉ có các liên kết đơn C-H và C-C bền vững, không có liên kết đôi hay ba để tham gia phản ứng cộng",
     "hint": "Liên kết trong phân tử metan là liên kết đơn hay liên kết bội (đôi, ba)?",
-    "explanation": "Phân tử metan chỉ chứa các liên kết đơn (C-H), đây là hidrocacbon no; do đó, metan chỉ có thể tham gia phản ứng thế (thay thế nguyên tử H bằng Cl khi có ánh sáng) mà không tham gia được phản ứng cộng như các hidrocacbon không no có liên kết đôi, ba."
+    "explanation": "Bước 1: Xem cấu tạo hoá học của metan (CH₄): chỉ chứa 4 liên kết đơn C–H bền vững.\nBước 2: Phản ứng cộng đòi hỏi liên kết bội (đôi C=C hoặc ba C≡C) bị phá vỡ.\nBước 3: Không có liên kết bội nên metan chỉ tham gia phản ứng thế (CH₄ + Cl₂ → CH₃Cl + HCl khi có ánh sáng)."
   },
   {
     "id": "Sci9_W20_Q6",
@@ -4366,7 +4366,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì liên kết đôi C=C trong etilen có thể bị phá vỡ để các phân tử etilen liên kết với nhau tạo thành mạch dài (polime)",
     "hint": "Liên kết đôi trong etilen có thể \"mở ra\" để các phân tử liên kết với nhau tạo mạch dài không?",
-    "explanation": "Nhờ có liên kết đôi C=C, phân tử etilen có thể tham gia phản ứng trùng hợp: liên kết đôi bị phá vỡ một phần, các phân tử etilen nối tiếp nhau tạo thành mạch polime dài (polietilen - PE), đây là nguyên liệu cơ bản sản xuất túi nhựa, màng bọc."
+    "explanation": "Bước 1: Xét cấu tạo của etilen (CH₂=CH₂) có liên kết đôi C=C.\nBước 2: Ở nhiệt độ, áp suất và xúc tác thích hợp, liên kết đôi mở ra để hàng nghìn phân tử etilen nối tiếp nhau (phản ứng trùng hợp).\nBước 3: Sản phẩm là mạch polymer dài (–CH₂–CH₂–)ₙ, tức nhựa PE dùng làm túi nilon, màng bọc."
   },
   {
     "id": "Sci9_W20_Q7",
@@ -4387,7 +4387,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Khí CO2 và hơi nước (H2O)",
     "hint": "Phản ứng cháy hidrocacbon với oxi.",
-    "explanation": "CH4 + 2O2 → CO2 + 2H2O. Khi metan cháy hoàn toàn trong không khí (đủ oxi), sản phẩm tạo ra là khí cacbonic và hơi nước."
+    "explanation": "Bước 1: Metan chứa hai nguyên tố là cacbon (C) và hiđro (H).\nBước 2: Khi cháy hoàn toàn trong oxi dư: CH₄ + 2O₂ → CO₂ + 2H₂O.\nBước 3: Sản phẩm gồm khí cacbonic (CO₂) và hơi nước (H₂O)."
   },
   {
     "id": "Sci9_W20_Q8",
@@ -4408,7 +4408,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Dung dịch brom bị mất màu do etilen phản ứng cộng với brom",
     "hint": "Etilen có liên kết đôi, phản ứng cộng làm mất màu brom.",
-    "explanation": "Etilen (C2H4) có liên kết đôi C=C, phản ứng cộng với brom (C2H4 + Br2 → C2H4Br2) làm mất màu da cam của dung dịch nước brom - đây là phản ứng đặc trưng để nhận biết hidrocacbon không no."
+    "explanation": "Bước 1: Etilen (C₂H₄) có liên kết đôi C=C nên rất dễ phản ứng cộng với brom (Br₂).\nBước 2: Phương trình hoá học: C₂H₄ + Br₂ (màu da cam) → C₂H₄Br₂ (không màu).\nBước 3: Hiện tượng quan sát được là dung dịch brom bị mất màu."
   },
   {
     "id": "Sci9_W20_Q9",
@@ -4429,7 +4429,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì etilen (có liên kết đôi) làm mất màu dung dịch brom ngay lập tức, còn metan (chỉ có liên kết đơn) không phản ứng nên dung dịch brom vẫn giữ nguyên màu",
     "hint": "Sự khác biệt về cấu tạo (liên kết đơn và liên kết đôi) của metan và etilen dẫn tới phản ứng khác nhau với brom như thế nào?",
-    "explanation": "Do etilen có liên kết đôi C=C có khả năng phản ứng cộng với brom (làm mất màu dung dịch), trong khi metan chỉ có liên kết đơn nên không phản ứng (dung dịch brom giữ nguyên màu), sự khác biệt rõ ràng này giúp phân biệt hai khí một cách đơn giản, nhanh chóng bằng thực nghiệm."
+    "explanation": "Bước 1: Metan (CH₄) chỉ có liên kết đơn bền nên KHÔNG phản ứng với dung dịch brom.\nBước 2: Etilen (C₂H₄) có liên kết đôi C=C nên phản ứng cộng làm mất màu dung dịch brom ngay.\nBước 3: Hiện tượng mất màu rõ rệt bằng mắt thường giúp phân biệt hai khí nhanh chóng, chính xác."
   },
   {
     "id": "Sci9_W20_Q10",
@@ -4450,7 +4450,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì metan cháy toả nhiều nhiệt, có thể dùng làm nhiên liệu đun nấu, phát điện, đồng thời giảm khí nhà kính thải ra khí quyển",
     "hint": "Metan có cháy toả nhiệt không, và nó có phải khí gây hiệu ứng nhà kính không?",
-    "explanation": "Metan là hiđrocacbon cháy toả nhiều nhiệt, có thể thu gom làm nhiên liệu (đun nấu, phát điện); đồng thời bản thân metan là khí gây hiệu ứng nhà kính mạnh, nên thu gom sử dụng vừa tận dụng năng lượng vừa hạn chế phát thải ra khí quyển."
+    "explanation": "Bước 1: Đánh giá hai mặt của metan (CH₄) phát sinh từ hầm biogas và bãi rác.\nBước 2: Một mặt, metan là khí nhà kính mạnh nếu thả tự do; mặt khác, nó cháy toả nhiều nhiệt (CH₄ + 2O₂ → CO₂ + 2H₂O).\nBước 3: Thu gom metan làm nhiên liệu vừa tận dụng năng lượng vừa giảm hiệu ứng nhà kính."
   },
   {
     "id": "Sci9_W21_Q1",
@@ -4471,7 +4471,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "C2H2",
     "hint": "Axetilen có liên kết ba.",
-    "explanation": "Axetilen có công thức phân tử C2H2, phân tử có một liên kết ba C≡C."
+    "explanation": "Bước 1: Axetilen là alkyne đơn giản nhất gồm 2 nguyên tử cacbon và 1 liên kết ba C≡C.\nBước 2: Áp dụng công thức chung alkyne CₙH₂ₙ₋₂ với n = 2.\nBước 3: Thu được công thức phân tử C₂H₂."
   },
   {
     "id": "Sci9_W21_Q2",
@@ -4492,7 +4492,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "C6H6",
     "hint": "Benzen có cấu trúc vòng đặc biệt.",
-    "explanation": "Benzen có công thức phân tử C6H6, có cấu trúc mạch vòng 6 cạnh đặc biệt."
+    "explanation": "Bước 1: Benzen là hiđrocacbon thơm đơn giản nhất có cấu trúc vòng 6 nguyên tử cacbon đều nhau.\nBước 2: Mỗi nguyên tử cacbon trong vòng liên kết với 1 nguyên tử hiđro.\nBước 3: Công thức phân tử của benzen là C₆H₆."
   },
   {
     "id": "Sci9_W21_Q3",
@@ -4513,7 +4513,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Hàn cắt kim loại (đèn xì oxi-axetilen)",
     "hint": "Ngọn lửa oxi-axetilen có nhiệt độ rất cao.",
-    "explanation": "Axetilen khi cháy với oxi tạo ngọn lửa có nhiệt độ rất cao (khoảng 3000°C), được sử dụng phổ biến trong hàn cắt kim loại."
+    "explanation": "Bước 1: Xét phản ứng cháy của axetilen trong oxi tinh khiết: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O.\nBước 2: Ngọn lửa oxi–axetilen đạt nhiệt độ rất cao (khoảng 3000°C), đủ làm nóng chảy nhiều kim loại.\nBước 3: Vì thế axetilen được ứng dụng chính trong đèn xì hàn cắt kim loại."
   },
   {
     "id": "Sci9_W21_Q4",
@@ -4534,7 +4534,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Bột sắt (Fe)",
     "hint": "Phản ứng thế của benzen cần xúc tác Fe.",
-    "explanation": "Benzen phản ứng thế với brom (brom hoá) khi có mặt bột sắt làm xúc tác, tạo thành brombenzen và khí HBr."
+    "explanation": "Bước 1: Benzen (C₆H₆) tham gia phản ứng thế với brom lỏng (không phải dung dịch brom nước).\nBước 2: Phản ứng: C₆H₆ + Br₂ → (bột Fe, t°) C₆H₅Br + HBr↑.\nBước 3: Chất xúc tác cần thiết là bột sắt (Fe)."
   },
   {
     "id": "Sci9_W21_Q5",
@@ -4555,7 +4555,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì axetilen có liên kết ba (kém bền hơn liên kết đôi), dễ bị phá vỡ để tham gia phản ứng cộng nhiều lần hơn",
     "hint": "Liên kết ba (C≡C) so với liên kết đôi (C=C), loại nào có nhiều liên kết kém bền hơn để bị phá vỡ dần?",
-    "explanation": "Liên kết ba trong axetilen gồm nhiều liên kết kém bền hơn so với liên kết đôi trong etilen, nên axetilen có thể tham gia phản ứng cộng qua nhiều giai đoạn liên tiếp (cộng brom hai lần), thể hiện khả năng phản ứng cộng mạnh hơn."
+    "explanation": "Bước 1: So sánh liên kết giữa hai nguyên tử cacbon: etilen có liên kết đôi (C=C), axetilen có liên kết ba (C≡C).\nBước 2: Liên kết ba có 2 liên kết kém bền (liên kết π), còn liên kết đôi chỉ có 1.\nBước 3: Vì vậy axetilen có thể cộng brom qua 2 giai đoạn liên tiếp (tối đa tỉ lệ mol 1 : 2)."
   },
   {
     "id": "Sci9_W21_Q6",
@@ -4576,7 +4576,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì cấu trúc vòng benzen có hệ liên kết đặc biệt (liên kết bền vững phân bố đều trong vòng) khiến benzen có tính chất trung gian, tương đối bền với phản ứng cộng",
     "hint": "Cấu trúc vòng đặc biệt của benzen ảnh hưởng thế nào tới độ bền và khả năng phản ứng của nó?",
-    "explanation": "Cấu trúc vòng của benzen có hệ liên kết đặc biệt (được phân bố đều, bền vững hơn liên kết đôi thông thường), khiến benzen có tính chất trung gian giữa hidrocacbon no và không no, tương đối bền và khó tham gia phản ứng cộng, thường tham gia phản ứng thế là chủ yếu."
+    "explanation": "Bước 1: Nhìn công thức C₆H₆, tỉ lệ H/C thấp giống hợp chất không no.\nBước 2: Tuy nhiên, vòng 6 cạnh của benzen có hệ liên kết π phân bố đều bền vững (cấu trúc thơm đặc biệt).\nBước 3: Do đó benzen khó tham gia phản ứng cộng ở điều kiện thường và ưu tiên phản ứng thế."
   },
   {
     "id": "Sci9_W21_Q7",
@@ -4597,7 +4597,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Tạo khí CO2 và hơi nước, toả nhiệt lượng rất lớn",
     "hint": "Phản ứng cháy axetilen với oxi toả nhiệt lớn, ứng dụng trong hàn cắt.",
-    "explanation": "Axetilen cháy trong oxi tạo khí CO2 và hơi nước, đồng thời toả ra nhiệt lượng rất lớn (ngọn lửa nhiệt độ cao khoảng 3000°C), đây là lí do axetilen được dùng trong đèn xì hàn cắt kim loại."
+    "explanation": "Bước 1: Viết phương trình cháy hoàn toàn của axetilen: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O.\nBước 2: Sản phẩm gồm khí CO₂ và hơi nước.\nBước 3: Phản ứng toả ra nhiệt lượng rất lớn, tạo ngọn lửa nhiệt độ ~3000°C."
   },
   {
     "id": "Sci9_W21_Q8",
@@ -4618,7 +4618,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Dung dịch brom mất màu do axetilen phản ứng cộng brom qua hai giai đoạn liên tiếp (tạo sản phẩm cộng 1 rồi cộng 2)",
     "hint": "Axetilen có liên kết ba, có thể phản ứng cộng brom theo mấy giai đoạn?",
-    "explanation": "Nhờ liên kết ba, axetilen có thể phản ứng cộng với brom dư qua hai giai đoạn liên tiếp, làm mất màu hoàn toàn dung dịch nước brom - đây là phản ứng đặc trưng chứng tỏ sự có mặt của liên kết bội trong phân tử."
+    "explanation": "Bước 1: Axetilen (CH≡CH) có liên kết ba nên tham gia phản ứng cộng với brom dư theo 2 bước.\nBước 2: Bước 1: C₂H₂ + Br₂ → C₂H₂Br₂; Bước 2: C₂H₂Br₂ + Br₂ → C₂H₂Br₄.\nBước 3: Phản ứng làm mất màu da cam của dung dịch nước brom."
   },
   {
     "id": "Sci9_W21_Q9",
@@ -4639,7 +4639,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì nó giúp giải thích được tại sao benzen có tính chất hoá học đặc biệt (vừa bền như hợp chất no, vừa có một số phản ứng như hợp chất không no), mở đường cho việc nghiên cứu nhiều hợp chất thơm khác",
     "hint": "Trước khi hiểu rõ cấu trúc vòng đặc biệt của benzen, các nhà hoá học có giải thích được tính chất \"vừa bền vừa dễ phản ứng thế\" của nó không?",
-    "explanation": "Việc xác định đúng cấu trúc vòng 6 cạnh với hệ liên kết đặc biệt của benzen đã giải thích được tính chất hoá học độc đáo của nó (tương đối bền nhưng vẫn có phản ứng thế đặc trưng), đồng thời đặt nền móng quan trọng cho việc nghiên cứu toàn bộ nhóm hợp chất thơm (có cấu trúc tương tự benzen) trong hoá học hữu cơ sau này."
+    "explanation": "Bước 1: Trước Kekulé, các nhà hoá học lúng túng vì C₆H₆ có tỉ lệ H rất thấp nhưng lại khó mất màu nước brom.\nBước 2: Mô hình vòng 6 cạnh có hệ liên kết đặc biệt giải thích trọn vẹn tính chất vừa bền vừa dễ phản ứng thế của benzen.\nBước 3: Khám phá này đặt nền móng cho cả ngành hoá học các hợp chất thơm."
   },
   {
     "id": "Sci9_W21_Q10",
@@ -4660,7 +4660,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì etilen có liên kết đôi kém bền dễ tham gia phản ứng cộng, còn benzen có cấu trúc vòng bền vững hơn nên khó phản ứng cộng ở điều kiện thường",
     "hint": "So sánh độ bền của liên kết đôi trong etilen với cấu trúc vòng benzen.",
-    "explanation": "Etilen có liên kết đôi C=C kém bền, dễ bị brom cộng vào làm mất màu dung dịch; benzen tuy có 3 liên kết đôi xen kẽ trong vòng nhưng cấu trúc vòng bền đặc biệt khiến benzen khó tham gia phản ứng cộng ở điều kiện thường, nên không làm mất màu dung dịch brom."
+    "explanation": "Bước 1: Etilen (C₂H₄) có liên kết đôi C=C mạch hở kém bền ⇒ phản ứng cộng nhanh, làm mất màu dung dịch brom ngay ở điều kiện thường.\nBước 2: Benzen (C₆H₆) có hệ liên kết vòng bền vững ⇒ không phản ứng với dung dịch nước brom ở điều kiện thường.\nBước 3: Sự khác biệt về độ bền cấu trúc liên kết tạo nên hiện tượng đối lập này."
   },
   {
     "id": "Sci9_W22_Q1",
@@ -4681,7 +4681,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "C2H6O (hay C2H5OH)",
     "hint": "Rượu etylic là thành phần chính của rượu, bia.",
-    "explanation": "Rượu etylic có công thức phân tử C2H6O, thường viết là C2H5OH, là thành phần tạo nên độ cồn trong rượu, bia."
+    "explanation": "Bước 1: Rượu etylic (ethanol) có gốc hiđrocacbon C₂H₅– liên kết với 1 nhóm chức –OH.\nBước 2: Gộp lại ta được công thức phân tử C₂H₆O (thường viết dạng cấu tạo C₂H₅OH).\nBước 3: Chọn C₂H₆O (hay C₂H₅OH)."
   },
   {
     "id": "Sci9_W22_Q2",
@@ -4702,7 +4702,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "C2H4O2 (hay CH3COOH)",
     "hint": "Axit axetic là thành phần chính của giấm ăn.",
-    "explanation": "Axit axetic có công thức phân tử C2H4O2, thường viết CH3COOH, là thành phần chính tạo vị chua của giấm ăn."
+    "explanation": "Bước 1: Axit axetic gồm gốc metyl CH₃– liên kết với nhóm chức axit –COOH.\nBước 2: Gộp các nguyên tử ta có công thức phân tử C₂H₄O₂ (cấu tạo CH₃COOH).\nBước 3: Chọn C₂H₄O₂ (hay CH₃COOH)."
   },
   {
     "id": "Sci9_W22_Q3",
@@ -4723,7 +4723,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Khí Hidro (H2)",
     "hint": "Nhóm -OH trong rượu phản ứng với Na.",
-    "explanation": "2C2H5OH + 2Na → 2C2H5ONa + H2. Rượu etylic phản ứng với Na giải phóng khí Hidro, tương tự phản ứng của nước với Na."
+    "explanation": "Bước 1: Xét nhóm chức –OH linh động trong phân tử rượu etylic (C₂H₅OH).\nBước 2: Khi gặp natri (Na), nguyên tử H trong nhóm –OH bị thay thế bởi Na: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑.\nBước 3: Khí thoát ra là khí Hiđro (H₂)."
   },
   {
     "id": "Sci9_W22_Q4",
@@ -4744,7 +4744,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Đá vôi (CaCO3) giải phóng khí CO2",
     "hint": "Axit axetic có tính axit như các axit thông thường.",
-    "explanation": "Axit axetic phản ứng được với đá vôi (muối cacbonat) giải phóng khí CO2, thể hiện tính chất chung của một axit."
+    "explanation": "Bước 1: Axit axetic (CH₃COOH) có đầy đủ tính chất của một axit yếu (làm quỳ đỏ, tác dụng kim loại, oxit bazơ, bazơ, muối cacbonat).\nBước 2: Phương trình với đá vôi: 2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + H₂O + CO₂↑.\nBước 3: Chọn Đá vôi (CaCO₃) giải phóng khí CO₂."
   },
   {
     "id": "Sci9_W22_Q5",
@@ -4765,7 +4765,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì nhóm -OH trong rượu etylic tạo liên kết hidro giữa các phân tử, làm tăng lực liên kết cần phá vỡ khi sôi",
     "hint": "Nhóm -OH có khả năng tạo liên kết hidro giữa các phân tử rượu với nhau không?",
-    "explanation": "Nhóm -OH trong phân tử rượu etylic có khả năng tạo liên kết hidro giữa các phân tử rượu với nhau, làm tăng lực liên kết giữa các phân tử, do đó cần nhiều năng lượng hơn (nhiệt độ cao hơn) để làm các phân tử tách rời nhau khi sôi."
+    "explanation": "Bước 1: Phân tử rượu etylic có nhóm –OH phân cực mạnh (nguyên tử H liên kết với O có độ âm điện lớn).\nBước 2: Các phân tử rượu tạo được liên kết hiđro liên phân tử bền hơn lực tương tác thông thường.\nBước 3: Cần cung cấp nhiều nhiệt năng hơn để phá vỡ các liên kết đó nên nhiệt độ sôi của rượu cao hơn hẳn (78,3°C)."
   },
   {
     "id": "Sci9_W22_Q6",
@@ -4786,7 +4786,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì axit axetic phản ứng với các amin (chất gây mùi tanh, có tính bazơ nhẹ) tạo thành muối không mùi",
     "hint": "Mùi tanh của cá thường do hợp chất có tính chất gì gây ra, và axit có phản ứng được với nó không?",
-    "explanation": "Mùi tanh của cá chủ yếu do các hợp chất amin (có tính bazơ nhẹ) gây ra; axit axetic trong giấm phản ứng với các amin này tạo thành muối tan trong nước, không còn mùi tanh, giúp khử mùi hiệu quả."
+    "explanation": "Bước 1: Xác định nguyên nhân gây mùi tanh của cá: các hợp chất amin (có tính bazơ yếu).\nBước 2: Giấm ăn chứa axit axetic (CH₃COOH) có tính axit.\nBước 3: Axit axetic phản ứng trung hoà với amin tạo thành muối tan không mùi, giúp khử mùi tanh hiệu quả."
   },
   {
     "id": "Sci9_W22_Q7",
@@ -4807,7 +4807,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Etyl axetat (một este) và nước",
     "hint": "Phản ứng este hoá giữa rượu và axit hữu cơ.",
-    "explanation": "CH3COOH + C2H5OH → CH3COOC2H5 (etyl axetat) + H2O (có xúc tác H2SO4 đặc, đun nóng). Đây là phản ứng este hoá, tạo ra etyl axetat có mùi thơm đặc trưng."
+    "explanation": "Bước 1: Nhận diện phản ứng giữa axit hữu cơ và rượu có xúc tác H₂SO₄ đặc, đun nóng: phản ứng este hoá.\nBước 2: Phương trình: CH₃COOH + C₂H₅OH ⇄ CH₃COOC₂H₅ + H₂O.\nBước 3: Sản phẩm thu được là este etyl axetat (có mùi thơm dễ chịu) và nước."
   },
   {
     "id": "Sci9_W22_Q8",
@@ -4828,7 +4828,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì gan phải hoạt động liên tục để chuyển hoá, phân giải rượu etylic, quá trình này tạo ra chất trung gian độc hại (như andehit axetic) gây tổn thương tế bào gan nếu uống nhiều, thường xuyên",
     "hint": "Cơ quan nào trong cơ thể chịu trách nhiệm chính trong việc chuyển hoá, phân giải rượu, và quá trình đó có tạo ra chất trung gian nào không?",
-    "explanation": "Gan là cơ quan chính chịu trách nhiệm chuyển hoá rượu etylic; quá trình này tạo ra chất trung gian độc hại (andehit axetic), nếu uống rượu nhiều và thường xuyên, gan phải hoạt động liên tục quá tải, dẫn tới tổn thương tế bào gan, có thể gây xơ gan, viêm gan theo thời gian."
+    "explanation": "Bước 1: Sau khi uống, rượu etylic (ethanol) được hấp thụ vào máu và đưa đến gan để chuyển hoá.\nBước 2: Enzim ở gan chuyển ethanol thành chất trung gian độc hại là anđêhit axetic (acetaldehyde).\nBước 3: Uống nhiều, kéo dài làm gan quá tải, gây viêm gan, xơ gan và tổn thương nhiều cơ quan khác."
   },
   {
     "id": "Sci9_W22_Q9",
@@ -4849,7 +4849,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì este tạo thành có thể bị thuỷ phân trở lại thành axit và rượu ban đầu khi có nước và điều kiện thích hợp, nên phản ứng đạt tới trạng thái cân bằng chứ không hoàn toàn một chiều",
     "hint": "Este tạo thành từ phản ứng có thể phản ứng ngược lại với nước (thuỷ phân) để tạo lại axit và rượu ban đầu không?",
-    "explanation": "Este (như etyl axetat) có thể bị thuỷ phân (phản ứng với nước, đặc biệt khi có axit hoặc bazơ xúc tác) để tạo lại axit axetic và rượu etylic ban đầu; vì phản ứng có thể xảy ra theo cả hai chiều, đây được coi là phản ứng thuận nghịch, đạt tới trạng thái cân bằng thay vì chỉ xảy ra hoàn toàn một chiều."
+    "explanation": "Bước 1: Xét phương trình este hoá: CH₃COOH + C₂H₅OH ⇄ CH₃COOC₂H₅ + H₂O.\nBước 2: Trong cùng điều kiện xúc tác và nhiệt độ, sản phẩm este lại phản ứng với nước (thuỷ phân) theo chiều ngược lại.\nBước 3: Hai chiều xảy ra đồng thời và đạt cân bằng động nên phản ứng là thuận nghịch."
   },
   {
     "id": "Sci9_W22_Q10",
@@ -4870,7 +4870,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì axit axetic phản ứng với muối cacbonat (thành phần chính của cặn vôi) tạo thành muối tan, nước và khí CO2, làm cặn bong ra",
     "hint": "Cặn vôi thường có thành phần chính là muối cacbonat; muối cacbonat có phản ứng với axit không?",
-    "explanation": "Cặn vôi (chủ yếu là CaCO3) phản ứng với axit axetic trong giấm theo phản ứng của muối cacbonat với axit, sinh ra muối canxi axetat tan, nước và khí CO2 thoát ra, làm lớp cặn bong tróc và dễ dàng rửa sạch."
+    "explanation": "Bước 1: Xác định thành phần chính của cặn vôi trong ấm đun: muối cacbonat không tan (chủ yếu CaCO₃).\nBước 2: Axit axetic trong giấm phản ứng với CaCO₃: 2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + H₂O + CO₂↑.\nBước 3: Muối canxi axetat tan trong nước và khí CO₂ thoát ra làm lớp cặn bong sạch."
   },
   {
     "id": "Sci9_W23_Q1",
@@ -4891,7 +4891,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Glixerol và các axit béo",
     "hint": "Chất béo là este của glixerol với axit béo.",
-    "explanation": "Chất béo (lipit) là este được tạo thành từ glixerol và các axit béo."
+    "explanation": "Bước 1: Nhớ bản chất hoá học của chất béo (lipid) trong chương trình KHTN 9.\nBước 2: Chất béo là triester (hỗn hợp các este) tạo thành từ một ancol đa chức là glixerol và các axit béo.\nBước 3: Chọn Glixerol và các axit béo."
   },
   {
     "id": "Sci9_W23_Q2",
@@ -4912,7 +4912,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Đường (cacbohidrat)",
     "hint": "Glucose là một loại đường đơn giản.",
-    "explanation": "Glucose (C6H12O6) là một loại đường đơn (monosaccarit), thuộc nhóm cacbohidrat."
+    "explanation": "Bước 1: Nhớ công thức phân tử của glucose: C₆H₁₂O₆.\nBước 2: Glucose là loại đường đơn giản nhất (monosaccharide) có vị ngọt, tan tốt trong nước, có trong quả chín (nhất là nho chín).\nBước 3: Nó thuộc nhóm đường (carbohydrate)."
   },
   {
     "id": "Sci9_W23_Q3",
@@ -4933,7 +4933,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Các amino axit",
     "hint": "Protein là chuỗi các amino axit liên kết với nhau.",
-    "explanation": "Protein được cấu tạo từ nhiều đơn vị amino axit liên kết với nhau tạo thành chuỗi dài."
+    "explanation": "Bước 1: Protein là hợp chất hữu cơ cao phân tử cực kì quan trọng của sự sống.\nBước 2: Đơn vị cấu tạo cơ bản (mắt xích) liên kết tạo thành chuỗi polypeptide/protein là các amino axit.\nBước 3: Chọn Các amino axit."
   },
   {
     "id": "Sci9_W23_Q4",
@@ -4954,7 +4954,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Cung cấp năng lượng cho các hoạt động sống",
     "hint": "Glucose là nguồn năng lượng chính, đặc biệt cho não bộ.",
-    "explanation": "Glucose là nguồn cung cấp năng lượng chính cho các tế bào trong cơ thể, đặc biệt quan trọng đối với hoạt động của não bộ."
+    "explanation": "Bước 1: Nhớ vai trò sinh học của glucose trong tế bào.\nBước 2: Khi oxi hoá trong tế bào (hô hấp tế bào), glucose giải phóng năng lượng trực tiếp cho mọi hoạt động sống (đặc biệt là tế bào não).\nBước 3: Chọn Cung cấp năng lượng cho các hoạt động sống."
   },
   {
     "id": "Sci9_W23_Q5",
@@ -4975,7 +4975,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì dầu thực vật thường chứa nhiều axit béo không no (có liên kết đôi) hơn, làm giảm nhiệt độ nóng chảy so với mỡ động vật chứa nhiều axit béo no",
     "hint": "Axit béo no và axit béo không no khác nhau thế nào về cấu tạo, và điều đó ảnh hưởng gì tới nhiệt độ nóng chảy?",
-    "explanation": "Chất béo chứa nhiều axit béo không no (có liên kết đôi trong mạch cacbon) thường có nhiệt độ nóng chảy thấp hơn, nên ở thể lỏng tại nhiệt độ thường (như dầu thực vật); chất béo chứa nhiều axit béo no (chỉ có liên kết đơn) thường có nhiệt độ nóng chảy cao hơn, ở thể rắn (như mỡ động vật)."
+    "explanation": "Bước 1: So sánh cấu tạo mạch cacbon của axit béo trong dầu thực vật và mỡ động vật.\nBước 2: Dầu thực vật giàu axit béo KHÔNG no (có liên kết đôi C=C làm mạch gập khúc, khó xếp khít) nên nhiệt độ nóng chảy thấp (thể lỏng).\nBước 3: Mỡ động vật giàu axit béo no nên dễ xếp khít, nhiệt độ nóng chảy cao (thể rắn)."
   },
   {
     "id": "Sci9_W23_Q6",
@@ -4996,7 +4996,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì phân tử protein quá lớn để có thể đi qua thành ruột trực tiếp, cần được phân giải thành các đơn vị nhỏ (amino axit) mới hấp thụ được",
     "hint": "Kích thước phân tử protein so với amino axit, cái nào lớn hơn và có dễ hấp thụ qua thành ruột không?",
-    "explanation": "Phân tử protein có kích thước rất lớn (chuỗi dài nhiều amino axit), không thể đi qua thành ruột để hấp thụ trực tiếp; quá trình tiêu hoá phân giải protein thành các amino axit riêng lẻ (kích thước nhỏ hơn nhiều) mới có thể được hấp thụ vào máu và sử dụng để xây dựng protein mới cho cơ thể."
+    "explanation": "Bước 1: So sánh kích thước phân tử protein với lỗ lọc qua màng tế bào thành ruột non.\nBước 2: Protein là đại phân tử rất lớn nên không thể khuếch tán hay hấp thụ trực tiếp vào máu.\nBước 3: Hệ tiêu hoá dùng enzim thuỷ phân protein thành các phân tử nhỏ là amino axit để cơ thể hấp thụ và tái tổng hợp."
   },
   {
     "id": "Sci9_W23_Q7",
@@ -5017,7 +5017,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì nhiệt độ cao làm biến tính protein, thay đổi cấu trúc không gian của phân tử protein",
     "hint": "Nhiệt độ cao có làm thay đổi cấu trúc không gian (hình dạng) của phân tử protein không, dù không phá vỡ liên kết hoá học cơ bản?",
-    "explanation": "Nhiệt độ cao làm biến tính protein - tức là làm thay đổi cấu trúc không gian ba chiều của phân tử protein (dù các liên kết hoá học cơ bản trong chuỗi amino axit không bị phá vỡ), khiến protein đông tụ lại, chuyển từ dạng lỏng trong suốt sang dạng rắn đục màu trắng như khi luộc trứng."
+    "explanation": "Bước 1: Lòng trắng trứng chứa hàm lượng cao protein (albumin) tan trong nước tạo chất lỏng trong suốt.\nBước 2: Dưới tác dụng của nhiệt độ cao, các liên kết yếu giữ hình dạng không gian 3 chiều của protein bị phá vỡ (sự biến tính).\nBước 3: Các chuỗi protein duỗi ra, kết dính và đông tụ thành khối rắn màu trắng đục."
   },
   {
     "id": "Sci9_W23_Q8",
@@ -5038,7 +5038,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì phản ứng thuỷ phân phá vỡ liên kết este trong chất béo, giải phóng glixerol, còn axit béo kết hợp với kiềm (NaOH/KOH) tạo thành muối (xà phòng)",
     "hint": "Chất béo là este của glixerol với axit béo; khi thuỷ phân trong môi trường kiềm, liên kết este bị phá vỡ tạo ra những sản phẩm nào?",
-    "explanation": "Chất béo là este của glixerol với các axit béo; khi thuỷ phân trong môi trường kiềm (NaOH hoặc KOH), liên kết este bị phá vỡ, giải phóng glixerol, đồng thời các axit béo kết hợp ngay với kiềm tạo thành muối của axit béo (chính là xà phòng) - đây là cơ sở hoá học của quá trình sản xuất xà phòng truyền thống."
+    "explanation": "Bước 1: Chất béo là este của glixerol và các axit béo: (RCOO)₃C₃H₅.\nBước 2: Đun nóng với kiềm (NaOH): (RCOO)₃C₃H₅ + 3NaOH → 3RCOONa + C₃H₅(OH)₃.\nBước 3: Sản phẩm là glixerol và muối natri của axit béo (chính là thành phần của xà phòng)."
   },
   {
     "id": "Sci9_W23_Q9",
@@ -5059,7 +5059,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì mỗi nhóm chất đảm nhận vai trò riêng biệt và cần thiết (năng lượng dự trữ, năng lượng tức thời, xây dựng cấu trúc tế bào), thiếu bất kì nhóm nào cũng ảnh hưởng tới sức khoẻ",
     "hint": "Chất béo, đường (glucose) và protein có đảm nhận cùng một vai trò trong cơ thể hay mỗi loại có chức năng riêng?",
-    "explanation": "Chất béo là nguồn năng lượng dự trữ và cấu tạo màng tế bào; đường (glucose) là nguồn năng lượng nhanh, tức thời cho hoạt động tế bào; protein là vật liệu xây dựng, sửa chữa mô, cơ và tham gia nhiều chức năng sinh học quan trọng khác. Vì mỗi nhóm đảm nhận vai trò riêng biệt, không thể thay thế hoàn toàn cho nhau, nên chế độ ăn cần cân đối cả ba nhóm để đảm bảo sức khoẻ toàn diện."
+    "explanation": "Bước 1: Phân tích vai trò riêng của 3 nhóm chất dinh dưỡng chính.\nBước 2: Carbohydrate cung cấp năng lượng nhanh; chất béo dự trữ năng lượng và hoà tan vitamin; protein xây dựng mô, cơ, enzim.\nBước 3: Không nhóm nào thay thế hoàn toàn được nhóm khác nên cần ăn cân đối cả ba."
   },
   {
     "id": "Sci9_W23_Q10",
@@ -5080,7 +5080,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì nhiệt độ cao làm protein bị biến tính, cấu trúc không gian của phân tử protein thay đổi và đông tụ lại",
     "hint": "Nhiệt độ cao ảnh hưởng thế nào đến cấu trúc không gian của phân tử protein?",
-    "explanation": "Khi đun nóng, nhiệt độ cao làm phá vỡ cấu trúc không gian đặc trưng của phân tử protein (hiện tượng biến tính), khiến các phân tử protein đông tụ lại thành khối rắn, đục màu, đó là lí do lòng trắng trứng chuyển từ lỏng trong sang rắn đục khi luộc."
+    "explanation": "Bước 1: Khi đun nóng (luộc trứng), nhiệt năng tác động lên phân tử protein trong lòng trắng trứng.\nBước 2: Cấu trúc không gian ba chiều của protein bị phá vỡ, gây hiện tượng biến tính.\nBước 3: Protein mất khả năng tan và đông tụ lại thành dạng rắn đục màu trắng."
   },
   {
     "id": "Sci9_W24_Q1",
@@ -5101,7 +5101,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Cây đậu Hà Lan",
     "hint": "Đậu Hà Lan có nhiều đặc điểm dễ quan sát, phân biệt rõ ràng.",
-    "explanation": "Menđen đã tiến hành các thí nghiệm lai giống nổi tiếng của mình trên cây đậu Hà Lan, loài cây có nhiều cặp tính trạng tương phản dễ quan sát."
+    "explanation": "Bước 1: Nhớ đối tượng thí nghiệm lịch sử của Gregor Mendel (Menđen).\nBước 2: Ông thực hiện hàng nghìn phép lai trên cây đậu Hà Lan nhờ tính trạng rõ rệt và khả năng tự thụ phấn nghiêm ngặt.\nBước 3: Chọn Cây đậu Hà Lan."
   },
   {
     "id": "Sci9_W24_Q2",
@@ -5122,7 +5122,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Một cặp nhân tố di truyền (gen)",
     "hint": "Menđen gọi là \"nhân tố di truyền\", ngày nay gọi là gen.",
-    "explanation": "Theo Menđen, mỗi tính trạng được quy định bởi một cặp nhân tố di truyền (ngày nay gọi là gen), một từ bố và một từ mẹ."
+    "explanation": "Bước 1: Nhắc lại nội dung giả thuyết của Menđen về quy luật phân li.\nBước 2: Mỗi tính trạng của cơ thể sinh vật do một cặp nhân tố di truyền (nay gọi là cặp alen/gen) quy định — một nhận từ bố, một nhận từ mẹ.\nBước 3: Chọn Một cặp nhân tố di truyền (gen)."
   },
   {
     "id": "Sci9_W24_Q3",
@@ -5143,7 +5143,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Đồng tính, biểu hiện tính trạng trội",
     "hint": "F1 đồng tính về tính trạng trội.",
-    "explanation": "Khi lai hai cơ thể thuần chủng khác nhau về một cặp tính trạng tương phản, thế hệ F1 đồng tính, biểu hiện tính trạng trội."
+    "explanation": "Bước 1: Xét phép lai P thuần chủng tương phản: AA (trội) × aa (lặn).\nBước 2: Giao tử P: AA chỉ cho A, aa chỉ cho a ⇒ 100% con F₁ mang kiểu gen dị hợp Aa.\nBước 3: Do A trội hoàn toàn so với a nên F₁ đồng tính biểu hiện tính trạng trội."
   },
   {
     "id": "Sci9_W24_Q4",
@@ -5164,7 +5164,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "3 trội : 1 lặn",
     "hint": "Tỉ lệ phân li kiểu hình đặc trưng ở F2.",
-    "explanation": "Ở thế hệ F2, tỉ lệ kiểu hình thường là 3 trội : 1 lặn, đây là tỉ lệ phân li đặc trưng theo quy luật phân li của Menđen."
+    "explanation": "Bước 1: Cho F₁ dị hợp tự thụ phấn: Aa × Aa.\nBước 2: Tỉ lệ kiểu gen F₂ là 1 AA : 2 Aa : 1 aa.\nBước 3: Trong đó AA và Aa đều biểu hiện trội (1 + 2 = 3), aa biểu hiện lặn (1) ⇒ tỉ lệ kiểu hình 3 trội : 1 lặn."
   },
   {
     "id": "Sci9_W24_Q5",
@@ -5185,7 +5185,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì đậu Hà Lan có khả năng tự thụ phấn nghiêm ngặt, dễ tạo dòng thuần và có nhiều cặp tính trạng tương phản rõ ràng, dễ quan sát",
     "hint": "Đậu Hà Lan có đặc điểm sinh sản và tính trạng thuận lợi gì cho việc nghiên cứu di truyền?",
-    "explanation": "Đậu Hà Lan có khả năng tự thụ phấn nghiêm ngặt (giúp dễ tạo dòng thuần chủng), thời gian sinh trưởng ngắn, và có nhiều cặp tính trạng tương phản rõ ràng, dễ quan sát và phân biệt (như hạt trơn/nhăn, hoa đỏ/trắng), rất thuận lợi cho việc theo dõi kết quả lai qua nhiều thế hệ."
+    "explanation": "Bước 1: Phân tích ưu điểm sinh học của đậu Hà Lan cho nghiên cứu di truyền.\nBước 2: Hoa tự thụ phấn nghiêm ngặt (dễ giữ dòng thuần), thời gian thế hệ ngắn (nhanh thu kết quả).\nBước 3: Đồng thời có 7 cặp tính trạng tương phản rất rõ ràng (hạt vàng/xanh, trơn/nhăn...) dễ thống kê định lượng."
   },
   {
     "id": "Sci9_W24_Q6",
@@ -5206,7 +5206,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì nhân tố di truyền quy định tính trạng lặn vẫn tồn tại trong cơ thể F1 (ở dạng dị hợp), chỉ không biểu hiện ra kiểu hình do bị lấn át bởi nhân tố trội",
     "hint": "Cơ thể F1 mang cả hai loại nhân tố di truyền (trội và lặn) hay chỉ mang nhân tố trội?",
-    "explanation": "Cơ thể F1 mang cả hai loại nhân tố di truyền (kiểu gen dị hợp: một nhân tố trội, một nhân tố lặn từ bố và mẹ); nhân tố lặn không biểu hiện ra kiểu hình vì bị nhân tố trội lấn át, nhưng vẫn được truyền lại cho thế hệ sau, nên khi F1 tự thụ phấn, tính trạng lặn có thể xuất hiện trở lại ở một số cá thể F2."
+    "explanation": "Bước 1: Xem xét kiểu gen của F₁ khi lai P: AA × aa → Aa.\nBước 2: Alen lặn (a) KHÔNG bị mất hay hoà trộn mà vẫn tồn tại nguyên vẹn cùng alen trội (A) trong tế bào F₁.\nBước 3: F₁ biểu hiện tính trạng trội vì A át a; đến F₂ khi hai giao tử a gặp nhau (aa) thì tính trạng lặn xuất hiện trở lại."
   },
   {
     "id": "Sci9_W24_Q7",
@@ -5227,7 +5227,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "1 AA : 2 Aa : 1 aa",
     "hint": "Sơ đồ lai Aa x Aa cho tỉ lệ kiểu gen 1:2:1.",
-    "explanation": "Phép lai Aa x Aa (mỗi bên cho giao tử A hoặc a với tỉ lệ ngang nhau) cho thế hệ con có tỉ lệ kiểu gen 1 AA : 2 Aa : 1 aa."
+    "explanation": "Bước 1: Xác định giao tử của bố và mẹ: Aa cho ½ A và ½ a.\nBước 2: Lập bảng tổ hợp (Punnett): A×A = AA; A×a = Aa; a×A = Aa; a×a = aa.\nBước 3: Đếm tỉ lệ kiểu gen: 1 AA : 2 Aa : 1 aa."
   },
   {
     "id": "Sci9_W24_Q8",
@@ -5248,7 +5248,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "25%",
     "hint": "Aa x Aa cho tỉ lệ kiểu gen 1AA:2Aa:1aa, chỉ aa mới biểu hiện mắt xanh.",
-    "explanation": "Phép lai Aa x Aa cho tỉ lệ kiểu gen 1 AA : 2 Aa : 1 aa (tổng 4 phần); chỉ có kiểu gen aa (1/4 = 25%) mới biểu hiện tính trạng lặn (mắt xanh)."
+    "explanation": "Bước 1: Viết sơ đồ lai giữa bố và mẹ dị hợp: Aa × Aa.\nBước 2: Đời con có 4 tổ hợp đều nhau: 1 AA (nâu) : 2 Aa (nâu) : 1 aa (xanh).\nBước 3: Xác suất sinh con mắt xanh (kiểu gen aa) là 1/4 = 25%."
   },
   {
     "id": "Sci9_W24_Q9",
@@ -5269,7 +5269,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì quy luật này đã khám phá ra nguyên tắc cơ bản về sự di truyền của các tính trạng qua các thế hệ, là cơ sở để phát triển toàn bộ ngành di truyền học sau này, kể cả ở cấp độ phân tử (ADN, gen)",
     "hint": "Nguyên tắc cơ bản mà Menđen phát hiện (mỗi tính trạng do một cặp nhân tố di truyền, phân li khi tạo giao tử) có áp dụng được cho các sinh vật khác, kể cả con người không?",
-    "explanation": "Nguyên tắc mà Menđen phát hiện (mỗi tính trạng do một cặp nhân tố di truyền quy định, các nhân tố này phân li độc lập khi hình thành giao tử) là quy luật phổ biến, áp dụng được cho hầu hết các sinh vật sinh sản hữu tính, kể cả con người; đây chính là nền tảng để các nhà khoa học sau này phát triển hiểu biết sâu hơn về gen, ADN và các quy luật di truyền phức tạp khác ở cấp độ phân tử."
+    "explanation": "Bước 1: Dù chưa biết tới DNA hay NST, Menđen đã phát hiện bản chất hạt (rời rạc) của thông tin di truyền.\nBước 2: Nguyên lí phân li giao tử đúng cho hầu hết sinh vật sinh sản hữu tính (từ thực vật, động vật đến con người).\nBước 3: Đây là nền móng cho di truyền học NST và sinh học phân tử hiện đại."
   },
   {
     "id": "Sci9_W24_Q10",
@@ -5290,7 +5290,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì đậu Hà Lan có nhiều cặp tính trạng tương phản rõ rệt, dễ tự thụ phấn nghiêm ngặt, thời gian sinh trưởng ngắn, thuận lợi cho việc theo dõi qua nhiều thế hệ",
     "hint": "Đặc điểm sinh sản và tính trạng của đậu Hà Lan có thuận lợi gì cho nghiên cứu di truyền?",
-    "explanation": "Đậu Hà Lan có nhiều cặp tính trạng tương phản dễ quan sát (hạt trơn/nhăn, hoa đỏ/trắng...), khả năng tự thụ phấn nghiêm ngặt giúp tạo dòng thuần chủng dễ dàng, thời gian sinh trưởng ngắn nên thuận lợi để Menđen theo dõi sự di truyền tính trạng qua nhiều thế hệ."
+    "explanation": "Bước 1: Đánh giá các tiêu chí của một đối tượng nghiên cứu di truyền tốt.\nBước 2: Đậu Hà Lan tự thụ phấn nghiêm ngặt giúp dễ tạo dòng thuần, có vòng đời ngắn và sai quả.\nBước 3: Đặc biệt nó sở hữu nhiều cặp tính trạng tương phản rõ rệt giúp dễ theo dõi qua nhiều thế hệ."
   },
   {
     "id": "Sci9_W25_Q1",
@@ -5311,7 +5311,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "ADN",
     "hint": "ADN mang thông tin di truyền, được đóng gói trong NST.",
-    "explanation": "Nhiễm sắc thể chứa ADN (cùng với protein histon), là nơi lưu giữ thông tin di truyền của tế bào."
+    "explanation": "Bước 1: Xét thành phần hoá học chính của nhiễm sắc thể (NST) ở sinh vật nhân thực.\nBước 2: NST được cấu tạo từ phân tử DNA (ADN) quấn quanh các phân tử protein histon.\nBước 3: Vật chất mang thông tin di truyền trong NST chính là ADN."
   },
   {
     "id": "Sci9_W25_Q2",
@@ -5332,7 +5332,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Chuỗi xoắn kép",
     "hint": "Mô hình ADN do Watson và Crick đề xuất.",
-    "explanation": "Phân tử ADN có cấu trúc chuỗi xoắn kép, gồm hai mạch polinucleotit xoắn quanh nhau."
+    "explanation": "Bước 1: Nhớ mô hình cấu trúc không gian của phân tử ADN do Watson và Crick công bố (1953).\nBước 2: ADN gồm 2 mạch polinucleotit song song, xoắn đều quanh một trục tưởng tượng tạo hình chuỗi xoắn kép.\nBước 3: Chọn Chuỗi xoắn kép."
   },
   {
     "id": "Sci9_W25_Q3",
@@ -5353,7 +5353,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Một đoạn của phân tử ADN mang thông tin quy định một tính trạng hoặc một loại protein",
     "hint": "Gen là đơn vị di truyền cơ bản.",
-    "explanation": "Gen là một đoạn của phân tử ADN mang thông tin di truyền quy định một tính trạng hoặc một loại protein cụ thể."
+    "explanation": "Bước 1: Phân biệt các cấp độ vật chất di truyền: NST → ADN → gen.\nBước 2: Gen là một đoạn ngắn xác định trên phân tử ADN mang thông tin mã hoá cho một sản phẩm xác định (chuỗi polypeptide/protein hoặc RNA).\nBước 3: Chọn Một đoạn của phân tử ADN mang thông tin quy định một tính trạng hoặc một loại protein."
   },
   {
     "id": "Sci9_W25_Q4",
@@ -5374,7 +5374,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "46 (23 cặp)",
     "hint": "Bộ NST lưỡng bội của người.",
-    "explanation": "Tế bào sinh dưỡng của người có 46 nhiễm sắc thể, tồn tại thành 23 cặp tương đồng."
+    "explanation": "Bước 1: Nhớ bộ nhiễm sắc thể lưỡng bội (2n) đặc trưng của loài người.\nBước 2: Trong tế bào sinh dưỡng (soma), có 46 NST xếp thành 23 cặp tương đồng (22 cặp thường + 1 cặp giới tính XX hoặc XY).\nBước 3: Chọn 46 (23 cặp)."
   },
   {
     "id": "Sci9_W25_Q5",
@@ -5395,7 +5395,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì kích thước và cấu tạo hoá học của từng cặp bazơ phù hợp để tạo liên kết hidro bền vững, đảm bảo cấu trúc đường kính đều của chuỗi xoắn kép",
     "hint": "Kích thước của A, T (bazơ nhỏ) và G, X (bazơ lớn) có phù hợp để tạo cặp bazơ với kích thước đồng đều không?",
-    "explanation": "Sự bắt cặp bổ sung A-T và G-X (một bazơ nhỏ với một bazơ lớn) đảm bảo mỗi cặp bazơ có kích thước tổng thể tương đương nhau, giữ cho đường kính chuỗi xoắn kép ADN đồng đều dọc theo toàn bộ phân tử, đồng thời tạo được liên kết hidro bền vững, ổn định cấu trúc."
+    "explanation": "Bước 1: Xét kích thước phân tử các loại bazơ nitơ: A và G có kích thước lớn; T và X(C) có kích thước nhỏ.\nBước 2: Theo nguyên tắc bổ sung, 1 bazơ lớn luôn ghép với 1 bazơ nhỏ (A–T bằng 2 liên kết hiđro; G–X bằng 3 liên kết hiđro).\nBước 3: Sự ghép cặp này giúp chuỗi xoắn kép có đường kính đều đặn và cấu trúc rất bền vững."
   },
   {
     "id": "Sci9_W25_Q6",
@@ -5416,7 +5416,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Để mỗi tế bào con nhận được đầy đủ, chính xác bộ thông tin di truyền giống hệt tế bào mẹ",
     "hint": "Mỗi tế bào con cần có bộ thông tin di truyền như thế nào so với tế bào mẹ ban đầu?",
-    "explanation": "Mỗi tế bào con cần nhận được đầy đủ và chính xác bộ thông tin di truyền (ADN) giống hệt tế bào mẹ để hoạt động, phát triển bình thường; vì vậy ADN phải được nhân đôi chính xác trước khi tế bào phân chia, đảm bảo mỗi tế bào con đều có đủ bộ ADN hoàn chỉnh."
+    "explanation": "Bước 1: Mục đích của sự phân chia tế bào là tạo ra các tế bào con thực hiện đúng chức năng giống tế bào mẹ.\nBước 2: Muốn mỗi tế bào con đều nhận đủ 1 bản sao ADN hoàn chỉnh, tế bào mẹ phải nhân đôi ADN chính xác trước khi phân chia.\nBước 3: Quá trình nhân đôi bán bảo toàn đảm bảo tính ổn định di truyền qua các thế hệ tế bào."
   },
   {
     "id": "Sci9_W25_Q7",
@@ -5437,7 +5437,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì trình tự các bazơ trên gen quy định trình tự các amino axit trong protein, thay đổi trình tự bazơ có thể làm thay đổi trình tự amino axit tương ứng",
     "hint": "Trình tự các bazơ trên gen có mã hoá cho trình tự amino axit trong protein không?",
-    "explanation": "Trình tự các cặp bazơ trên một gen mã hoá (quy định) trình tự sắp xếp các amino axit trong chuỗi protein tương ứng; nếu trình tự bazơ trên gen bị thay đổi do đột biến, trình tự amino axit trong protein được tạo ra cũng có thể bị thay đổi theo, ảnh hưởng tới cấu trúc và chức năng của protein đó."
+    "explanation": "Bước 1: Nhớ dòng thông tin di truyền: Gen (ADN) → mRNA → Protein → Tính trạng.\nBước 2: Trình tự các bộ ba nuclêôtit (codon) trên gen quy định chính xác thứ tự các amino axit trong chuỗi protein.\nBước 3: Đột biến làm đổi trình tự bazơ trên gen có thể làm thay đổi amino axit, dẫn đến đổi cấu trúc và chức năng protein."
   },
   {
     "id": "Sci9_W25_Q8",
@@ -5458,7 +5458,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì mỗi người con nhận một tổ hợp ngẫu nhiên khác nhau các nhiễm sắc thể (mang các gen) từ bố và từ mẹ trong quá trình thụ tinh, tạo ra sự đa dạng dù cùng cha mẹ",
     "hint": "Mỗi người con có nhận đúng cùng một tổ hợp nhiễm sắc thể (gen) từ bố mẹ như anh chị em của mình không?",
-    "explanation": "Trong quá trình hình thành giao tử và thụ tinh, mỗi người con nhận một tổ hợp ngẫu nhiên (khác nhau) các nhiễm sắc thể mang gen từ bố và mẹ; vì vậy dù có cùng cha mẹ, mỗi anh chị em ruột vẫn có bộ gen (kiểu gen) khác nhau ở nhiều mức độ, dẫn tới sự giống và khác nhau về ngoại hình, tính cách giữa các anh chị em trong cùng một gia đình."
+    "explanation": "Bước 1: Anh chị em ruột giống nhau vì đều thừa hưởng gen từ cùng một cặp bố mẹ.\nBước 2: Tuy nhiên trong giảm phân và thụ tinh, sự phân li độc lập và tổ hợp ngẫu nhiên của các NST tạo ra hàng triệu tổ hợp giao tử khác nhau.\nBước 3: Do mỗi người con nhận một tổ hợp gen ngẫu nhiên riêng nên có những nét khác biệt rõ rệt."
   },
   {
     "id": "Sci9_W25_Q9",
@@ -5479,7 +5479,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì hiểu rõ trình tự và chức năng của các gen giúp chẩn đoán, điều trị nhiều bệnh di truyền và mở ra hướng nghiên cứu y học cá thể hoá dựa trên đặc điểm di truyền riêng của từng người",
     "hint": "Hiểu rõ trình tự và chức năng các gen của con người có thể giúp ích gì cho việc chẩn đoán, điều trị bệnh?",
-    "explanation": "Việc giải mã bộ gen người giúp các nhà khoa học hiểu rõ hơn về vị trí, chức năng của nhiều gen liên quan tới bệnh tật, từ đó phát triển các phương pháp chẩn đoán sớm bệnh di truyền, thiết kế thuốc điều trị đích và hướng tới y học cá thể hoá (điều trị phù hợp với đặc điểm di truyền riêng của từng bệnh nhân), mang lại lợi ích to lớn cho y học hiện đại."
+    "explanation": "Bước 1: Dự án Bộ gen người đã đọc được trình tự khoảng 3 tỉ cặp bazơ nitơ trong DNA người.\nBước 2: Kết quả giúp xác định vị trí và chức năng của hàng chục nghìn gen liên quan đến bệnh lí di truyền.\nBước 3: Điều này mở đường cho chẩn đoán sớm, thiết kế thuốc đích và y học cá thể hoá."
   },
   {
     "id": "Sci9_W25_Q10",
@@ -5500,7 +5500,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì giao tử được tạo ra qua giảm phân làm số lượng nhiễm sắc thể giảm đi một nửa, để khi thụ tinh hợp tử khôi phục lại bộ nhiễm sắc thể 2n đặc trưng của loài",
     "hint": "Giảm phân tạo giao tử có làm giảm số lượng nhiễm sắc thể xuống còn một nửa so với tế bào sinh dưỡng không?",
-    "explanation": "Giao tử được hình thành qua quá trình giảm phân, trong đó số lượng nhiễm sắc thể giảm đi một nửa (còn n); nhờ vậy khi hai giao tử (trứng và tinh trùng) kết hợp trong thụ tinh, hợp tử tạo thành sẽ khôi phục lại đúng bộ nhiễm sắc thể lưỡng bội 2n đặc trưng của loài."
+    "explanation": "Bước 1: Nếu giao tử vẫn mang bộ NST 2n, sau khi thụ tinh hợp tử sẽ tăng gấp đôi lên 4n, 8n... qua mỗi thế hệ.\nBước 2: Nhờ giảm phân, giao tử (trứng, tinh trùng) giảm bộ NST xuống còn một nửa (đơn bội n).\nBước 3: Khi thụ tinh, n (tinh trùng) + n (trứng) = 2n, giúp khôi phục và duy trì ổn định bộ NST loài."
   },
   {
     "id": "Sci9_W26_Q1",
@@ -5521,7 +5521,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Sự biến đổi trong cấu trúc của gen (thay đổi trình tự các cặp bazơ)",
     "hint": "Đột biến gen liên quan tới cấu trúc ADN.",
-    "explanation": "Đột biến gen là những biến đổi trong cấu trúc của gen, thường là sự thay đổi trình tự các cặp bazơ nitơ trên ADN."
+    "explanation": "Bước 1: Xác định cấp độ xảy ra đột biến gen: cấp độ phân tử (ADN).\nBước 2: Đột biến gen là những biến đổi nhỏ trong cấu trúc của gen (thay thế, thêm hoặc mất một hay vài cặp nuclêôtit).\nBước 3: Chọn Sự biến đổi trong cấu trúc của gen (thay đổi trình tự các cặp bazơ)."
   },
   {
     "id": "Sci9_W26_Q2",
@@ -5542,7 +5542,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Những biến đổi về cấu trúc hoặc số lượng nhiễm sắc thể",
     "hint": "Đột biến NST khác với đột biến gen về quy mô.",
-    "explanation": "Đột biến nhiễm sắc thể là những biến đổi về cấu trúc (mất đoạn, lặp đoạn...) hoặc số lượng nhiễm sắc thể trong tế bào."
+    "explanation": "Bước 1: Xác định cấp độ của đột biến NST: cấp độ tế bào (quan sát được dưới kính hiển vi).\nBước 2: Đột biến NST gồm biến đổi cấu trúc (mất, lặp, đảo, chuyển đoạn) và biến đổi số lượng (lệch bội, đa bội).\nBước 3: Chọn Những biến đổi về cấu trúc hoặc số lượng nhiễm sắc thể."
   },
   {
     "id": "Sci9_W26_Q3",
@@ -5563,7 +5563,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Đột biến số lượng NST (thừa một NST số 21)",
     "hint": "Hội chứng Đao có 3 NST số 21 thay vì 2.",
-    "explanation": "Hội chứng Đao là kết quả của đột biến số lượng nhiễm sắc thể, người mắc có 3 nhiễm sắc thể số 21 (thừa 1 chiếc) thay vì 2 chiếc bình thường."
+    "explanation": "Bước 1: Nhớ nguyên nhân di truyền của hội chứng Đao ở người.\nBước 2: Do rối loạn giảm phân, cặp NST số 21 có 3 chiếc thay vì 2 chiếc bình thường (tổng số NST là 2n + 1 = 47).\nBước 3: Đây là đột biến số lượng NST (thể ba nhiễm). Chọn Đột biến số lượng NST (thừa một NST số 21)."
   },
   {
     "id": "Sci9_W26_Q4",
@@ -5584,7 +5584,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Tia phóng xạ, hoá chất độc hại",
     "hint": "Các tác nhân vật lí, hoá học gây đột biến.",
-    "explanation": "Tia phóng xạ, tia cực tím, các hoá chất độc hại là những tác nhân vật lí, hoá học có thể gây ra đột biến gen."
+    "explanation": "Bước 1: Phân loại các tác nhân gây đột biến từ môi trường ngoài.\nBước 2: Tác nhân vật lí (tia phóng xạ, tia tử ngoại UV) và hoá học (hoá chất độc hại, thuốc trừ sâu) làm tổn thương phân tử ADN.\nBước 3: Chọn Tia phóng xạ, hoá chất độc hại."
   },
   {
     "id": "Sci9_W26_Q5",
@@ -5605,7 +5605,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì một số đột biến không làm thay đổi chức năng protein (đột biến trung tính), thậm chí một số ít có thể có lợi trong điều kiện môi trường nhất định",
     "hint": "Mọi thay đổi trình tự bazơ trên gen có nhất thiết làm thay đổi chức năng của protein tương ứng không?",
-    "explanation": "Không phải mọi thay đổi trình tự bazơ đều làm thay đổi chức năng protein (có đột biến trung tính không ảnh hưởng); thậm chí một số ít đột biến có thể mang lại lợi thế thích nghi trong điều kiện môi trường nhất định, là nguồn nguyên liệu quan trọng cho quá trình tiến hoá, chọn giống."
+    "explanation": "Bước 1: Hầu hết đột biến có hại vì phá vỡ sự hài hoà vốn có của cơ thể.\nBước 2: Tuy nhiên một số đột biến xảy ra ở vùng không mã hoá hoặc mã hoá cùng loại amino axit nên không đổi protein (đột biến trung tính).\nBước 3: Một tỉ lệ nhỏ đột biến còn mang lại khả năng thích nghi tốt hơn trong môi trường mới (có lợi)."
   },
   {
     "id": "Sci9_W26_Q6",
@@ -5626,7 +5626,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì các tác nhân này có thể gây đột biến gen hoặc đột biến nhiễm sắc thể ở tế bào sinh dục hoặc phôi thai, ảnh hưởng tới thế hệ con",
     "hint": "Tác nhân gây đột biến ảnh hưởng tới tế bào sinh dục hoặc phôi thai có thể truyền lại hậu quả cho ai?",
-    "explanation": "Tia phóng xạ và hoá chất độc hại có thể gây đột biến gen hoặc đột biến nhiễm sắc thể ở tế bào sinh dục (tinh trùng, trứng) hoặc trực tiếp ở phôi thai đang phát triển; những đột biến này có thể gây dị tật hoặc ảnh hưởng sức khoẻ nghiêm trọng cho thế hệ con, nên cần đặc biệt hạn chế tiếp xúc, nhất là với phụ nữ mang thai."
+    "explanation": "Bước 1: Xét đối tượng nhạy cảm cao nhất với tác nhân gây đột biến: tế bào đang phân chia nhanh (phôi thai) và tế bào sinh dục.\nBước 2: Tia phóng xạ và hoá chất độc có thể làm đứt gãy ADN/NST trong tế bào sinh dục hoặc phôi thai.\nBước 3: Hậu quả có thể gây dị tật bẩm sinh, sảy thai hoặc bệnh di truyền cho thế hệ con."
   },
   {
     "id": "Sci9_W26_Q7",
@@ -5647,7 +5647,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Thường gây hại nghiêm trọng vì làm mất đi một phần thông tin di truyền quan trọng trên NST",
     "hint": "Mất đoạn làm mất một phần vật chất di truyền quan trọng.",
-    "explanation": "Đột biến mất đoạn làm mất đi một phần thông tin di truyền (chứa nhiều gen) trên nhiễm sắc thể, thường gây hậu quả nghiêm trọng do thiếu hụt các sản phẩm gen cần thiết cho sự phát triển bình thường."
+    "explanation": "Bước 1: Mất đoạn NST là dạng đột biến cấu trúc làm rụng mất một mảnh của nhiễm sắc thể.\nBước 2: Mảnh mất đi mang theo nhiều gen thiết yếu khiến tế bào thiếu hụt protein/enzim quan trọng.\nBước 3: Vì thế đột biến mất đoạn thường gây hại nghiêm trọng (thậm chí chết) cho sinh vật."
   },
   {
     "id": "Sci9_W26_Q8",
@@ -5668,7 +5668,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì đột biến tạo ra sự đa dạng di truyền mới, từ đó có thể chọn lọc được những biến dị có lợi (như năng suất cao, chống chịu sâu bệnh tốt) phục vụ sản xuất nông nghiệp",
     "hint": "Đột biến có thể tạo ra kiểu hình mới, đa dạng hơn giống ban đầu không, và điều đó có ích gì cho việc chọn giống?",
-    "explanation": "Gây đột biến chủ động tạo ra nguồn biến dị di truyền phong phú, đa dạng hơn so với giống ban đầu; từ nguồn biến dị này, các nhà khoa học có thể chọn lọc ra những cá thể mang đặc điểm có lợi (năng suất cao, kháng bệnh tốt, chịu hạn tốt) để nhân giống, tạo ra giống cây trồng mới có giá trị kinh tế cao hơn."
+    "explanation": "Bước 1: Tần số đột biến tự nhiên rất thấp nên khó xuất hiện đặc tính mới mong muốn.\nBước 2: Chủ động xử lí bằng tia phóng xạ hoặc hoá chất giúp tăng tần số đột biến, tạo nguồn biến dị phong phú.\nBước 3: Từ đó chọn lọc ra các cá thể có lợi (năng suất cao, kháng bệnh, chín sớm) để phát triển giống mới."
   },
   {
     "id": "Sci9_W26_Q9",
@@ -5689,7 +5689,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì đột biến tạo ra sự đa dạng di truyền trong quần thể; qua chọn lọc tự nhiên, những đột biến có lợi (dù hiếm) sẽ được giữ lại và nhân rộng, tích luỹ dần theo thời gian, góp phần vào quá trình tiến hoá",
     "hint": "Dù phần lớn đột biến có hại hoặc trung tính, quần thể có tích luỹ được sự đa dạng di truyền theo thời gian nhờ đột biến không?",
-    "explanation": "Dù phần lớn đột biến gây hại hoặc trung tính, đột biến vẫn liên tục tạo ra nguồn biến dị di truyền mới trong quần thể; qua nhiều thế hệ, chọn lọc tự nhiên sẽ loại bỏ dần các đột biến có hại, đồng thời giữ lại và nhân rộng những đột biến hiếm hoi có lợi, giúp quần thể dần thích nghi tốt hơn với môi trường - đây chính là cơ chế cơ bản của quá trình tiến hoá."
+    "explanation": "Bước 1: Xét vai trò kép của đột biến trong quần thể sinh vật.\nBước 2: Dù đa số đột biến có hại hoặc trung tính, chúng liên tục bổ sung các alen mới tạo đa dạng di truyền.\nBước 3: Chọn lọc tự nhiên loại bỏ đột biến hại và giữ lại, nhân rộng đột biến có lợi theo thời gian, thúc đẩy tiến hoá."
   },
   {
     "id": "Sci9_W26_Q10",
@@ -5710,7 +5710,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì đột biến ở tế bào sinh dưỡng chỉ tồn tại trong mô, cơ quan đó của cá thể, không đi vào giao tử để truyền cho đời con qua sinh sản hữu tính",
     "hint": "Chỉ đột biến xảy ra ở loại tế bào nào mới có thể truyền qua giao tử cho thế hệ sau?",
-    "explanation": "Đột biến gen ở tế bào sinh dưỡng chỉ ảnh hưởng đến mô, cơ quan chứa tế bào đó trong cơ thể cá thể mang đột biến, không đi vào quá trình hình thành giao tử, nên không được truyền lại cho thế hệ con cháu qua sinh sản hữu tính; chỉ đột biến ở tế bào sinh dục mới có khả năng di truyền."
+    "explanation": "Bước 1: Phân biệt vị trí xảy ra đột biến: tế bào sinh dưỡng (soma) và tế bào sinh dục.\nBước 2: Trong sinh sản hữu tính, chỉ vật chất di truyền trong giao tử (tinh trùng, trứng) mới truyền cho đời con.\nBước 3: Đột biến soma chỉ biểu hiện ở một phần cơ thể mẹ (thể khảm) và mất đi khi cá thể chết."
   },
   {
     "id": "Sci9_W27_Q1",
@@ -5721,17 +5721,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công thức phân tử của metan là gì?",
+    "question": "Trong nhóm alkane (hiđrocacbon no mạch hở), công thức tổng quát của dãy đồng đẳng này là gì?",
     "options": [
-      "CH4",
-      "C2H4",
-      "C2H2",
-      "C6H6"
+      "CₙH₂ₙ (n ≥ 2)",
+      "CₙH₂ₙ₊₂ (n ≥ 1)",
+      "CₙH₂ₙ₋₂ (n ≥ 2)",
+      "CₙH₂ₙ₋₆ (n ≥ 6)"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "CH4",
-    "hint": "Metan là hidrocacbon đơn giản nhất.",
-    "explanation": "Metan có công thức phân tử CH4."
+    "correctIndex": 1,
+    "correctAnswer": "CₙH₂ₙ₊₂ (n ≥ 1)",
+    "hint": "Thử thay n = 1 sẽ được CH₄ (metan).",
+    "explanation": "Bước 1: Xét hiđrocacbon no đơn giản nhất là metan (CH₄), ứng với n = 1.\nBước 2: Kiểm tra các công thức: chỉ CₙH₂ₙ₊₂ cho n = 1 ⇒ CH₄, n = 2 ⇒ C₂H₆ (etan), n = 3 ⇒ C₃H₈ (propan).\nBước 3: CₙH₂ₙ là alkene, CₙH₂ₙ₋₂ là alkyne. Chọn CₙH₂ₙ₊₂ (n ≥ 1)."
   },
   {
     "id": "Sci9_W27_Q2",
@@ -5742,17 +5742,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công thức phân tử của rượu etylic là gì?",
+    "question": "Nhóm chức nào quyết định tính chất axit đặc trưng của axit axetic (CH₃COOH)?",
     "options": [
-      "C2H2",
-      "C2H4",
-      "CH4",
-      "C2H6O (hay C2H5OH)"
+      "Nhóm –OH (hiđroxyl)",
+      "Nhóm –CH₃ (metyl)",
+      "Nhóm –COOH (cacboxyl)",
+      "Liên kết đôi C=C"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "C2H6O (hay C2H5OH)",
-    "hint": "Rượu etylic là thành phần chính của rượu, bia.",
-    "explanation": "Rượu etylic có công thức phân tử C2H6O."
+    "correctIndex": 2,
+    "correctAnswer": "Nhóm –COOH (cacboxyl)",
+    "hint": "Nhóm nguyên tử này làm quỳ tím hoá đỏ.",
+    "explanation": "Bước 1: Phân tích công thức cấu tạo của axit axetic: CH₃–COOH.\nBước 2: Nhóm cacboxyl (–COOH) phân li ra ion H⁺ trong nước, tạo tính axit yếu (làm quỳ tím hoá đỏ, tác dụng với kim loại trước H, bazơ, muối cacbonat).\nBước 3: Chọn Nhóm –COOH (cacboxyl)."
   },
   {
     "id": "Sci9_W27_Q3",
@@ -5763,17 +5763,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Menđen đã tiến hành thí nghiệm lai giống chủ yếu trên loài cây nào?",
+    "question": "Trong cơ thể sinh vật, quá trình nguyên phân của tế bào sinh dưỡng tạo ra kết quả nào sau đây?",
     "options": [
-      "Cây đậu Hà Lan",
-      "Cây cà chua",
-      "Cây lúa",
-      "Cây ngô"
+      "4 tế bào con có bộ NST đơn bội (n)",
+      "2 tế bào con có bộ NST lưỡng bội (2n) giống tế bào mẹ",
+      "1 giao tử mang bộ NST đơn bội (n)",
+      "2 tế bào con có bộ NST giảm một nửa"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Cây đậu Hà Lan",
-    "hint": "Đậu Hà Lan dễ quan sát, phân biệt.",
-    "explanation": "Menđen thí nghiệm trên cây đậu Hà Lan."
+    "correctIndex": 1,
+    "correctAnswer": "2 tế bào con có bộ NST lưỡng bội (2n) giống tế bào mẹ",
+    "hint": "Nguyên phân giữ nguyên bộ NST lưỡng bội để cơ thể lớn lên và thay thế tế bào.",
+    "explanation": "Bước 1: Phân biệt nguyên phân (tế bào sinh dưỡng) và giảm phân (tế bào sinh dục).\nBước 2: Qua 1 lần nguyên phân, 1 tế bào mẹ (2n) nhân đôi rồi phân chia đều tạo ra 2 tế bào con có bộ NST (2n) giống hệt nhau và giống mẹ.\nBước 3: Chọn 2 tế bào con có bộ NST lưỡng bội (2n) giống tế bào mẹ."
   },
   {
     "id": "Sci9_W27_Q4",
@@ -5784,17 +5784,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đột biến gen là gì?",
+    "question": "Loại bazơ nitơ nào có trong phân tử RNA nhưng KHÔNG có trong phân tử DNA?",
     "options": [
-      "Sự biến đổi màu sắc của nhiễm sắc thể",
-      "Sự biến đổi trong cấu trúc của gen",
-      "Sự thay đổi hình dạng của toàn bộ tế bào",
-      "Sự phân chia bất thường của tế bào chất"
+      "Ađênin (A)",
+      "Guanin (G)",
+      "Xitôzin (C)",
+      "Uraxin (U)"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Sự biến đổi trong cấu trúc của gen",
-    "hint": "Đột biến gen liên quan tới cấu trúc ADN.",
-    "explanation": "Đột biến gen là biến đổi trong cấu trúc của gen."
+    "correctIndex": 3,
+    "correctAnswer": "Uraxin (U)",
+    "hint": "DNA gồm A, T, G, C; còn RNA thay T bằng chữ cái khác.",
+    "explanation": "Bước 1: Liệt kê 4 loại đơn phân (bazơ nitơ) của DNA: A, T, G, C.\nBước 2: Liệt kê 4 loại đơn phân của RNA: A, U, G, C.\nBước 3: Như vậy Uraxin (U) chỉ có ở RNA, thay thế cho Timin (T) ở DNA. Chọn Uraxin (U)."
   },
   {
     "id": "Sci9_W27_Q5",
@@ -5815,7 +5815,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì phân tử metan chỉ có liên kết đơn, không có liên kết đôi hay ba",
     "hint": "Metan là hidrocacbon no, chỉ có liên kết đơn.",
-    "explanation": "Metan chỉ có liên kết đơn nên chỉ tham gia phản ứng thế."
+    "explanation": "Bước 1: Xét cấu tạo phân tử metan (CH₄): chỉ gồm 4 liên kết đơn C–H bền vững.\nBước 2: Phản ứng cộng cần phá vỡ liên kết bội (liên kết đôi hoặc ba kém bền).\nBước 3: Vì không có liên kết bội, metan chỉ tham gia phản ứng thế (với Cl₂ khi có ánh sáng)."
   },
   {
     "id": "Sci9_W27_Q6",
@@ -5836,7 +5836,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì axit axetic phản ứng với amin gây mùi tanh tạo muối không mùi",
     "hint": "Amin có tính bazơ nhẹ, phản ứng với axit.",
-    "explanation": "Axit axetic phản ứng với amin tạo muối tan, không mùi."
+    "explanation": "Bước 1: Xác định chất gây mùi tanh cá: các amin có tính bazơ yếu.\nBước 2: Giấm ăn chứa axit axetic (CH₃COOH) có tính axit.\nBước 3: Axit axetic phản ứng với amin tạo thành muối tan không mùi tanh."
   },
   {
     "id": "Sci9_W27_Q7",
@@ -5857,7 +5857,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "1 AA : 2 Aa : 1 aa",
     "hint": "Sơ đồ lai Aa x Aa.",
-    "explanation": "Tỉ lệ kiểu gen 1 AA : 2 Aa : 1 aa."
+    "explanation": "Bước 1: Xác định giao tử từ P: Aa cho ½ A và ½ a.\nBước 2: Tổ hợp ở đời con: ¼ AA + ¼ Aa + ¼ aA + ¼ aa = ¼ AA + ½ Aa + ¼ aa.\nBước 3: Tỉ lệ kiểu gen thu được là 1 AA : 2 Aa : 1 aa."
   },
   {
     "id": "Sci9_W27_Q8",
@@ -5878,7 +5878,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì có thể gây đột biến ở tế bào sinh dục hoặc phôi thai, ảnh hưởng thế hệ con",
     "hint": "Tác nhân đột biến ảnh hưởng tới phôi thai, tế bào sinh dục.",
-    "explanation": "Có thể gây đột biến ảnh hưởng thế hệ con."
+    "explanation": "Bước 1: Tia phóng xạ và hoá chất độc hại là tác nhân gây đột biến gen và NST.\nBước 2: Tế bào sinh dục và tế bào phôi thai phân chia rất mạnh nên cực kì dễ bị tổn thương di truyền.\nBước 3: Hạn chế tiếp xúc giúp phòng ngừa dị tật bẩm sinh và bảo vệ sức khoẻ thế hệ con."
   },
   {
     "id": "Sci9_W27_Q9",
@@ -5889,17 +5889,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Dẫn khí axetilen qua dung dịch nước brom dư. Hiện tượng và bản chất phản ứng là gì?",
+    "question": "Đốt cháy hoàn toàn 0,1 mol khí etilen (C₂H₄) trong khí oxi dư. Thể tích khí CO₂ thu được ở điều kiện chuẩn (24,79 L/mol) là bao nhiêu?",
     "options": [
-      "Không có hiện tượng gì",
-      "Dung dịch brom mất màu do axetilen phản ứng cộng brom qua hai giai đoạn",
-      "Xuất hiện khí không màu bay ra",
-      "Dung dịch brom chuyển màu đậm hơn"
+      "2,479 L",
+      "4,958 L",
+      "7,437 L",
+      "1,2395 L"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Dung dịch brom mất màu do axetilen phản ứng cộng brom qua hai giai đoạn",
-    "hint": "Axetilen có liên kết ba, phản ứng cộng brom.",
-    "explanation": "Axetilen phản ứng cộng brom qua hai giai đoạn, làm mất màu dung dịch."
+    "correctAnswer": "4,958 L",
+    "hint": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O.",
+    "explanation": "Bước 1: Viết phương trình cháy cân bằng: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O.\nBước 2: Theo tỉ lệ mol phương trình: n(CO₂) = 2 × n(C₂H₄) = 2 × 0,1 = 0,2 mol.\nBước 3: Tính thể tích ở đkc: V(CO₂) = 0,2 × 24,79 = 4,958 L."
   },
   {
     "id": "Sci9_W27_Q10",
@@ -5920,7 +5920,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "25%",
     "hint": "Aa x Aa cho tỉ lệ 1AA:2Aa:1aa.",
-    "explanation": "Chỉ kiểu gen aa (1/4) biểu hiện mắt xanh."
+    "explanation": "Bước 1: Lập sơ đồ lai Aa × Aa → tỉ lệ kiểu gen 1 AA : 2 Aa : 1 aa (tổng 4 phần).\nBước 2: Vì mắt nâu (A) trội hoàn toàn, AA và Aa đều có mắt nâu; chỉ aa có mắt xanh.\nBước 3: Xác suất con mắt xanh là 1/4 = 25%."
   },
   {
     "id": "Sci9_W28_Q1",
@@ -5941,7 +5941,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Kết hợp các đặc điểm tốt của hai giống bố mẹ để tạo ra giống con có nhiều ưu điểm",
     "hint": "Lai giống tận dụng ưu điểm của cả hai dòng bố mẹ.",
-    "explanation": "Lai giống nhằm kết hợp các đặc điểm tốt (năng suất cao, kháng bệnh, chất lượng tốt) của hai hay nhiều giống bố mẹ để tạo ra giống con ưu việt hơn."
+    "explanation": "Bước 1: Mỗi giống bố hoặc mẹ thường chỉ mang một vài đặc tính tốt riêng biệt.\nBước 2: Phương pháp lai giống tạo điều kiện tái tổ hợp các alen quý từ cả hai dòng vào cơ thể con lai.\nBước 3: Nhờ đó tạo được giống mới kết hợp nhiều ưu điểm (năng suất cao, chống chịu tốt)."
   },
   {
     "id": "Sci9_W28_Q2",
@@ -5962,7 +5962,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Con lai có sức sống, năng suất vượt trội hơn hẳn so với bố mẹ thuần chủng",
     "hint": "Ưu thế lai được ứng dụng rộng rãi trong nông nghiệp.",
-    "explanation": "Ưu thế lai là hiện tượng con lai (thường là lai giữa hai dòng thuần khác nhau) có sức sống, khả năng sinh trưởng và năng suất vượt trội hơn hẳn so với bố mẹ thuần chủng ban đầu."
+    "explanation": "Bước 1: Nhớ khái niệm hiện tượng ưu thế lai trong chọn giống.\nBước 2: Khi lai giữa hai dòng thuần khác xa nhau về mặt di truyền, đời con F₁ thường vượt trội bố mẹ về tốc độ lớn, sức sống và năng suất.\nBước 3: Chọn Con lai có sức sống, năng suất vượt trội hơn hẳn so với bố mẹ thuần chủng."
   },
   {
     "id": "Sci9_W28_Q3",
@@ -5983,7 +5983,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Tia phóng xạ hoặc hoá chất gây đột biến",
     "hint": "Tác nhân vật lí, hoá học được dùng để chủ động tạo đột biến.",
-    "explanation": "Trong chọn giống, người ta thường sử dụng tia phóng xạ hoặc hoá chất gây đột biến để chủ động tạo ra nguồn biến dị mới, từ đó chọn lọc giống có lợi."
+    "explanation": "Bước 1: Để chủ động làm tăng tần số đột biến ở giống cây trồng/vi sinh vật, người ta dùng tác nhân gây đột biến.\nBước 2: Hai nhóm tác nhân phổ biến là vật lí (tia phóng xạ gamma, tia X, tia UV) và hoá học (chất EMS, colchicine).\nBước 3: Chọn Tia phóng xạ hoặc hoá chất gây đột biến."
   },
   {
     "id": "Sci9_W28_Q4",
@@ -6004,7 +6004,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Công nghệ gen (chuyển gen)",
     "hint": "Công nghệ gen giúp chuyển gen mong muốn vào sinh vật khác.",
-    "explanation": "Công nghệ gen (chuyển gen) cho phép đưa một gen mong muốn (ví dụ gen kháng sâu bệnh) từ sinh vật này sang sinh vật khác, tạo ra giống cây trồng có đặc tính mới."
+    "explanation": "Bước 1: So sánh phương pháp truyền thống (lai, gây đột biến) với công nghệ hiện đại.\nBước 2: Công nghệ gen (kĩ thuật chuyển gen) cho phép cắt và gắn trực tiếp một gen mong muốn (như gen kháng sâu) vào bộ gen cây trồng.\nBước 3: Chọn Công nghệ gen (chuyển gen)."
   },
   {
     "id": "Sci9_W28_Q5",
@@ -6025,7 +6025,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì hai dòng thuần khác nhau mang các gen trội khác nhau ở nhiều locut, khi kết hợp lại làm tăng tỉ lệ kiểu gen dị hợp, thường biểu hiện ưu thế lai rõ rệt hơn",
     "hint": "Hai dòng thuần khác nhau và hai cá thể có quan hệ họ hàng gần, dòng nào mang sự đa dạng gen lớn hơn khi kết hợp?",
-    "explanation": "Hai dòng thuần chủng khác nhau thường mang các alen trội khác nhau ở nhiều vị trí gen; khi lai với nhau, con lai có tỉ lệ kiểu gen dị hợp cao ở nhiều gen, thường biểu hiện ưu thế lai rõ rệt (sức sống, năng suất cao); trong khi lai cận huyết (giữa các cá thể quan hệ gần) làm tăng tỉ lệ đồng hợp, dễ biểu hiện các gen lặn có hại, giảm sức sống."
+    "explanation": "Bước 1: Hai dòng thuần chủng khác nhau thường mang các alen trội có lợi khác nhau ở nhiều cặp gen (ví dụ AAbb × aaBB → AaBb).\nBước 2: Con lai F₁ có tỉ lệ dị hợp rất cao, các alen trội che lấp hết các alen lặn có hại của từng dòng.\nBước 3: Vì thế ưu thế lai đạt mức cao nhất ở con lai khác dòng (trái ngược với lai cận huyết)."
   },
   {
     "id": "Sci9_W28_Q6",
@@ -6046,7 +6046,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì giao phối gần làm tăng tỉ lệ đồng hợp lặn, dễ biểu hiện các gen lặn có hại, gây suy giảm sức sống, năng suất của đàn vật nuôi (thoái hoá giống)",
     "hint": "Giao phối gần kéo dài làm tăng hay giảm tỉ lệ kiểu gen đồng hợp (bao gồm cả đồng hợp lặn có hại) trong quần thể?",
-    "explanation": "Giao phối gần kéo dài qua nhiều thế hệ làm tăng dần tỉ lệ kiểu gen đồng hợp, bao gồm cả đồng hợp lặn (thường mang các gen có hại vốn bị che lấp khi ở trạng thái dị hợp); điều này dẫn tới hiện tượng thoái hoá giống, biểu hiện qua sức sống, năng suất giảm sút của đàn vật nuôi, giống cây trồng."
+    "explanation": "Bước 1: Giao phối gần (cận huyết) làm gia tăng nhanh chóng tỉ lệ kiểu gen đồng hợp (AA, aa) và giảm dị hợp (Aa).\nBước 2: Khi gặp nhau ở trạng thái đồng hợp lặn (aa), các gen lặn có hại trước đây bị che lấp nay có dịp biểu hiện.\nBước 3: Điều này gây thoái hoá giống (giảm sức sống, sinh sản kém, dị tật)."
   },
   {
     "id": "Sci9_W28_Q7",
@@ -6067,7 +6067,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì công nghệ chuyển gen đưa trực tiếp một gen mong muốn cụ thể vào sinh vật, trong khi lai tạo truyền thống phải trải qua nhiều thế hệ chọn lọc mới cố định được đặc tính mong muốn",
     "hint": "Lai tạo truyền thống cần trải qua nhiều thế hệ chọn lọc để cố định một đặc tính mong muốn, còn chuyển gen thì sao?",
-    "explanation": "Công nghệ chuyển gen cho phép đưa trực tiếp, chính xác một gen mong muốn (ví dụ gen kháng sâu bệnh từ vi khuẩn) vào bộ gen của cây trồng, biểu hiện ngay ở thế hệ đó; trong khi phương pháp lai tạo truyền thống cần lai và chọn lọc qua rất nhiều thế hệ mới có thể cố định được đặc tính mong muốn trong giống mới, nên chuyển gen thường nhanh và chính xác hơn."
+    "explanation": "Bước 1: Lai tạo truyền thống cần qua nhiều thế hệ lai ngược và chọn lọc mới loại được các gen xấu đi kèm.\nBước 2: Công nghệ chuyển gen đưa đích danh một gen đã biết chức năng vào thẳng bộ gen đối tượng nhận.\nBước 3: Vì thế phương pháp này tạo giống mới nhanh và chính xác hơn rất nhiều."
   },
   {
     "id": "Sci9_W28_Q8",
@@ -6088,7 +6088,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì cần đảm bảo gen được chuyển vào không gây ra tác động bất lợi không mong muốn tới sức khoẻ con người hoặc hệ sinh thái xung quanh",
     "hint": "Việc đưa một gen lạ vào sinh vật có đảm bảo chắc chắn 100% không gây ra tác động ngoài ý muốn nào không?",
-    "explanation": "Việc chuyển một gen từ loài này sang loài khác là can thiệp vào bộ gen tự nhiên của sinh vật, có thể tiềm ẩn những tác động chưa lường trước hết được tới sức khoẻ con người khi sử dụng hoặc tới hệ sinh thái nếu phát tán ra môi trường tự nhiên, nên cần được nghiên cứu, đánh giá an toàn nghiêm ngặt qua nhiều bước trước khi được phép sử dụng rộng rãi."
+    "explanation": "Bước 1: Việc chèn gen ngoại lai vào sinh vật (GMO) mang lại năng suất cao nhưng là sự thay đổi di truyền mới.\nBước 2: Cần kiểm chứng xem gen lạ có tạo chất gây dị ứng, độc hại cho người hay phát tán ngoài ý muốn sang loài hoang dã không.\nBước 3: Đánh giá an toàn sinh học nghiêm ngặt giúp đảm bảo lợi ích đi đôi với an toàn lâu dài."
   },
   {
     "id": "Sci9_W28_Q9",
@@ -6109,7 +6109,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì các giống bản địa thường mang nguồn gen quý, có khả năng thích nghi tốt với điều kiện địa phương và là nguồn nguyên liệu di truyền quan trọng cho công tác chọn giống trong tương lai",
     "hint": "Giống bản địa có mang nguồn gen quý (như khả năng chống chịu sâu bệnh, thời tiết khắc nghiệt đặc trưng của địa phương) mà giống lai tạo hiện đại có thể không có không?",
-    "explanation": "Các giống bản địa, qua quá trình chọn lọc tự nhiên và canh tác lâu đời, thường mang những gen quý về khả năng thích nghi với điều kiện khí hậu, thổ nhưỡng, sâu bệnh đặc trưng của địa phương; đây là nguồn nguyên liệu di truyền quý giá mà các nhà khoa học có thể khai thác để lai tạo, cải thiện giống mới trong tương lai, nên việc bảo tồn nguồn gen này có ý nghĩa lâu dài, vượt xa giá trị năng suất trước mắt."
+    "explanation": "Bước 1: Giống lai năng suất cao thường có độ đồng nhất di truyền cao nên dễ tổn thương trước dịch bệnh hay khí hậu cực đoan mới.\nBước 2: Giống bản địa trải qua chọn lọc lâu đời nên tích luỹ nhiều gen quý (chịu hạn, chịu mặn, kháng bệnh địa phương).\nBước 3: Bảo tồn giống bản địa giúp lưu giữ ngân hàng gen quý phục vụ chọn giống bền vững trong tương lai."
   },
   {
     "id": "Sci9_W28_Q10",
@@ -6130,7 +6130,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì gây đột biến nhân tạo làm tăng tần số xuất hiện biến dị có lợi, rút ngắn thời gian tạo ra giống mới mang tính trạng mong muốn so với chờ đợi biến dị tự nhiên",
     "hint": "Biến dị tự nhiên xuất hiện với tần số như thế nào so với đột biến gây ra nhân tạo?",
-    "explanation": "Biến dị có lợi trong tự nhiên xuất hiện với tần số rất thấp và ngẫu nhiên; gây đột biến nhân tạo (bằng tác nhân vật lí, hoá học) làm tăng tần số xuất hiện biến dị, tạo nguồn nguyên liệu phong phú hơn để chọn lọc ra các cá thể mang tính trạng mong muốn, rút ngắn đáng kể thời gian tạo giống mới so với chỉ trông chờ vào biến dị tự nhiên."
+    "explanation": "Bước 1: Biến dị đột biến trong tự nhiên xuất hiện ngẫu nhiên với tần số rất thấp (chỉ khoảng 10⁻⁶ đến 10⁻⁴).\nBước 2: Gây đột biến nhân tạo giúp nâng tần số phát sinh biến dị lên gấp hàng chục, hàng trăm lần.\nBước 3: Nhờ nguồn biến dị phong phú hơn, nhà chọn giống nhanh chóng chọn lọc được cá thể ưu việt."
   },
   {
     "id": "Sci9_W29_Q1",
@@ -6151,7 +6151,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Tập hợp các cá thể cùng loài, cùng sống trong một khu vực nhất định, có khả năng sinh sản tạo ra thế hệ mới",
     "hint": "Quần thể gồm các cá thể CÙNG LOÀI.",
-    "explanation": "Quần thể sinh vật là tập hợp các cá thể cùng loài, cùng sinh sống trong một khu vực nhất định ở một thời điểm nhất định, có khả năng giao phối sinh sản tạo ra thế hệ mới."
+    "explanation": "Bước 1: Nhớ ba dấu hiệu bắt buộc của một quần thể sinh vật.\nBước 2: Các cá thể phải (1) CÙNG LOÀI, (2) cùng sống trong một khu vực nhất định ở một thời điểm nhất định, (3) có khả năng sinh sản tạo thế hệ mới.\nBước 3: Chọn Tập hợp các cá thể cùng loài, cùng sống trong một khu vực nhất định, có khả năng sinh sản tạo ra thế hệ mới."
   },
   {
     "id": "Sci9_W29_Q2",
@@ -6172,7 +6172,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Số lượng cá thể trên một đơn vị diện tích hoặc thể tích",
     "hint": "Mật độ liên quan tới số lượng cá thể trên đơn vị diện tích.",
-    "explanation": "Mật độ quần thể là số lượng cá thể của quần thể đó trên một đơn vị diện tích (hoặc thể tích) nhất định."
+    "explanation": "Bước 1: Mật độ quần thể là một trong những đặc trưng cơ bản nhất của quần thể sinh vật.\nBước 2: Nó được tính bằng số lượng cá thể chia cho diện tích (quần thể trên cạn) hoặc thể tích (quần thể dưới nước).\nBước 3: Chọn Số lượng cá thể trên một đơn vị diện tích hoặc thể tích."
   },
   {
     "id": "Sci9_W29_Q3",
@@ -6193,7 +6193,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Tỉ lệ giữa số lượng cá thể đực và số lượng cá thể cái",
     "hint": "Đặc trưng cơ bản của quần thể.",
-    "explanation": "Tỉ lệ giới tính là tỉ lệ giữa số lượng cá thể đực và số lượng cá thể cái trong quần thể."
+    "explanation": "Bước 1: Xét ý nghĩa của các đặc trưng cơ bản quần thể sinh vật.\nBước 2: Tỉ lệ giới tính được định nghĩa là tỉ số giữa số lượng cá thể đực và số lượng cá thể cái trong quần thể (thường xấp xỉ 1:1).\nBước 3: Chọn Tỉ lệ giữa số lượng cá thể đực và số lượng cá thể cái."
   },
   {
     "id": "Sci9_W29_Q4",
@@ -6214,7 +6214,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Khi tỉ lệ sinh, tỉ lệ tử vong, tỉ lệ nhập cư, xuất cư thay đổi",
     "hint": "Các yếu tố ảnh hưởng tới kích thước quần thể.",
-    "explanation": "Kích thước quần thể thay đổi phụ thuộc vào tỉ lệ sinh, tỉ lệ tử vong, và sự di cư (nhập cư, xuất cư) của các cá thể."
+    "explanation": "Bước 1: Nhớ bốn nhân tố chính chi phối sự tăng giảm kích thước quần thể.\nBước 2: Mức sinh sản (+) và nhập cư (+) làm tăng số lượng; mức tử vong (−) và xuất cư (−) làm giảm số lượng.\nBước 3: Khi các tỉ lệ này thay đổi, kích thước quần thể cũng biến động theo."
   },
   {
     "id": "Sci9_W29_Q5",
@@ -6235,7 +6235,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì cạnh tranh gay gắt về thức ăn, nơi ở làm tăng tỉ lệ tử vong hoặc giảm tỉ lệ sinh sản, giúp quần thể điều chỉnh về mức cân bằng phù hợp với môi trường",
     "hint": "Khi số lượng cá thể quá đông so với nguồn tài nguyên (thức ăn, không gian) sẵn có, các cá thể phải cạnh tranh với nhau như thế nào?",
-    "explanation": "Khi mật độ quá cao, các cá thể phải cạnh tranh gay gắt hơn về thức ăn, không gian sống, nơi sinh sản; sự cạnh tranh này làm tăng tỉ lệ tử vong (do thiếu thức ăn, bệnh tật lây lan) hoặc giảm tỉ lệ sinh sản, khiến quần thể tự điều chỉnh giảm số lượng trở lại mức cân bằng phù hợp hơn với sức chứa của môi trường."
+    "explanation": "Bước 1: Nguồn sống của môi trường (thức ăn, nước, chỗ ở) luôn có giới hạn nhất định (sức chứa).\nBước 2: Khi mật độ quá cao, các cá thể cùng loài cạnh tranh gay gắt hơn, dịch bệnh dễ lây lan ⇒ tăng tử vong, giảm sinh sản.\nBước 3: Đây là cơ chế tự điều chỉnh giúp quần thể trở về mức cân bằng."
   },
   {
     "id": "Sci9_W29_Q6",
@@ -6256,7 +6256,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì mất môi trường sống làm quần thể không còn đủ không gian, thức ăn để duy trì và phát triển, có thể dẫn tới suy giảm số lượng nghiêm trọng dù không bị săn bắt trực tiếp",
     "hint": "Nếu môi trường sống (nơi cư trú, nguồn thức ăn) của một loài bị phá huỷ, quần thể loài đó có thể duy trì và phát triển bình thường không, dù không bị săn bắt?",
-    "explanation": "Ngay cả khi không bị săn bắt trực tiếp, nếu môi trường sống (rừng, đầm lầy, nguồn nước) bị phá huỷ, quần thể sẽ mất đi không gian sống và nguồn thức ăn cần thiết, dẫn tới suy giảm số lượng nghiêm trọng hoặc tuyệt chủng cục bộ; vì vậy bảo vệ môi trường sống có vai trò quan trọng ngang với việc ngăn chặn săn bắt trong công tác bảo tồn loài."
+    "explanation": "Bước 1: Cấm săn bắt chỉ giải quyết trực tiếp mối đe doạ từ con người bắt giữ cá thể.\nBước 2: Nếu nơi ở (rừng, rạn san hô, đầm lầy) bị phá huỷ, quần thể mất chỗ trú ẩn, sinh sản và nguồn thức ăn.\nBước 3: Khi đó loài vẫn suy giảm mạnh hoặc tuyệt chủng dù không ai săn bắt."
   },
   {
     "id": "Sci9_W29_Q7",
@@ -6277,7 +6277,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì tỉ lệ sinh cao và chu kì sinh sản ngắn giúp quần thể nhanh chóng tăng số lượng cá thể mới để bù đắp lại số lượng đã mất",
     "hint": "Chu kì sinh sản ngắn và tỉ lệ sinh cao có giúp quần thể nhanh chóng bù đắp lại số lượng cá thể đã mất không?",
-    "explanation": "Loài có chu kì sinh sản ngắn và tỉ lệ sinh cao (như chuột) có thể nhanh chóng tạo ra nhiều thế hệ mới trong thời gian ngắn để bù đắp số lượng cá thể đã mất, giúp quần thể phục hồi nhanh; trong khi loài sinh sản chậm, ít con mỗi lứa (như voi) cần thời gian rất dài để phục hồi số lượng sau một sự kiện suy giảm đột ngột."
+    "explanation": "Bước 1: So sánh đặc điểm sinh sản của chuột và voi.\nBước 2: Loài tuổi thọ ngắn như chuột đẻ nhiều con mỗi lứa, thời gian giữa các thế hệ ngắn (tỉ lệ sinh rất cao).\nBước 3: Do đó chúng nhanh chóng bù đắp số lượng cá thể đã mất hơn hẳn loài sinh sản chậm như voi."
   },
   {
     "id": "Sci9_W29_Q8",
@@ -6298,7 +6298,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Quần thể đã đạt trạng thái cân bằng với sức chứa của môi trường (nguồn thức ăn, không gian sống đã giới hạn số lượng cá thể tối đa có thể tồn tại)",
     "hint": "Nếu cá vẫn sinh sản đều đặn nhưng số lượng tổng thể không tăng, điều gì đang cân bằng với tỉ lệ sinh?",
-    "explanation": "Số lượng ổn định dù vẫn sinh sản cho thấy tỉ lệ sinh đang được cân bằng bởi tỉ lệ tử vong (do cạnh tranh thức ăn, không gian, hoặc bị ăn thịt); đây là dấu hiệu quần thể đã đạt trạng thái cân bằng với sức chứa giới hạn của môi trường (hồ nước) đó."
+    "explanation": "Bước 1: Theo dõi cân bằng số lượng cá thể khi sinh sản vẫn diễn ra đều đặn.\nBước 2: Số lượng không tăng nữa chứng tỏ số cá thể sinh ra cân bằng với số cá thể tử vong (do cạnh tranh, thiên địch, thiếu thức ăn).\nBước 3: Quần thể đang ở trạng thái ổn định gần với sức chứa tối đa của môi trường hồ."
   },
   {
     "id": "Sci9_W29_Q9",
@@ -6319,7 +6319,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì khai thác vượt quá khả năng tái tạo tự nhiên của quần thể (dựa trên tỉ lệ sinh, cấu trúc tuổi) có thể làm suy giảm nghiêm trọng, thậm chí làm sụp đổ quần thể, ảnh hưởng lâu dài tới nguồn lợi thuỷ sản",
     "hint": "Nếu khai thác vượt quá tốc độ tái tạo (sinh sản) tự nhiên của quần thể, số lượng cá thể trong quần thể sẽ tăng hay giảm về lâu dài?",
-    "explanation": "Nếu khai thác vượt quá khả năng tái tạo tự nhiên (dựa trên tỉ lệ sinh, cấu trúc tuổi của quần thể), số lượng cá thể sẽ giảm dần theo thời gian, có thể dẫn tới sụp đổ quần thể; vì vậy việc quản lí khai thác bền vững cần dựa trên hiểu biết khoa học về các đặc trưng của quần thể để xác định mức khai thác hợp lí, đảm bảo nguồn lợi lâu dài."
+    "explanation": "Bước 1: Nguồn lợi thuỷ sản là tài nguyên sinh học có khả năng tái tạo nhưng KHÔNG vô hạn.\nBước 2: Nếu đánh bắt quá mức (đặc biệt bắt cả cá non chưa kịp sinh sản), tốc độ khai thác vượt xa tốc độ phục hồi tự nhiên.\nBước 3: Dựa vào đặc trưng quần thể giúp quy định mùa vụ, cỡ lưới hợp lí để khai thác bền vững."
   },
   {
     "id": "Sci9_W29_Q10",
@@ -6340,7 +6340,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì mật độ chịu ảnh hưởng của các yếu tố như nguồn thức ăn, thiên địch, khí hậu, dịch bệnh làm tỉ lệ sinh, tử, nhập cư, xuất cư thay đổi",
     "hint": "Những yếu tố môi trường nào có thể làm thay đổi tỉ lệ sinh, tử của quần thể?",
-    "explanation": "Mật độ quần thể chịu tác động của nhiều yếu tố môi trường như nguồn thức ăn, nơi ở, thiên địch, dịch bệnh, khí hậu...; các yếu tố này làm thay đổi tỉ lệ sinh sản, tử vong, nhập cư, xuất cư của quần thể theo thời gian, khiến mật độ cá thể luôn biến động chứ không cố định."
+    "explanation": "Bước 1: Mật độ quần thể gắn trực tiếp với kích thước quần thể trong khu vực sống.\nBước 2: Các yếu tố môi trường (khí hậu theo mùa, dịch bệnh, thức ăn, thiên địch) luôn biến đổi làm thay đổi mức sinh, tử, di cư.\nBước 3: Vì vậy mật độ quần thể không cố định mà luôn biến động theo thời gian."
   },
   {
     "id": "Sci9_W30_Q1",
@@ -6361,7 +6361,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Tập hợp các quần thể của nhiều loài khác nhau, cùng sống trong một khu vực nhất định và có mối quan hệ với nhau",
     "hint": "Quần xã gồm nhiều quần thể của các loài KHÁC NHAU.",
-    "explanation": "Quần xã sinh vật là tập hợp các quần thể của nhiều loài sinh vật khác nhau, cùng sinh sống trong một khu vực nhất định, có mối quan hệ gắn bó với nhau."
+    "explanation": "Bước 1: Phân biệt các cấp độ tổ chức sống: Cá thể → Quần thể → Quần xã → Hệ sinh thái.\nBước 2: Quần xã gồm nhiều quần thể thuộc nhiều LOÀI khác nhau sống chung và tương tác trong một khu vực.\nBước 3: Chọn Tập hợp các quần thể của nhiều loài khác nhau, cùng sống trong một khu vực nhất định và có mối quan hệ với nhau."
   },
   {
     "id": "Sci9_W30_Q2",
@@ -6382,7 +6382,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Quần xã sinh vật và môi trường vô sinh (đất, nước, không khí, ánh sáng)",
     "hint": "Hệ sinh thái = quần xã + môi trường vô sinh.",
-    "explanation": "Hệ sinh thái bao gồm quần xã sinh vật (các quần thể của nhiều loài) và môi trường vô sinh (đất, nước, không khí, ánh sáng) mà chúng cùng tương tác."
+    "explanation": "Bước 1: Nhớ cấu trúc của một hệ sinh thái hoàn chỉnh.\nBước 2: Hệ sinh thái = Thành phần hữu sinh (quần xã sinh vật) + Thành phần vô sinh (sinh cảnh: đất, nước, không khí, ánh sáng, nhiệt độ).\nBước 3: Chọn Quần xã sinh vật và môi trường vô sinh (đất, nước, không khí, ánh sáng)."
   },
   {
     "id": "Sci9_W30_Q3",
@@ -6403,7 +6403,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Quan hệ dinh dưỡng (ai ăn ai) giữa các loài trong quần xã",
     "hint": "Chuỗi thức ăn thể hiện dòng năng lượng qua các loài.",
-    "explanation": "Chuỗi thức ăn thể hiện mối quan hệ dinh dưỡng, thể hiện loài nào ăn loài nào, qua đó dòng năng lượng được truyền qua các mắt xích trong quần xã."
+    "explanation": "Bước 1: Quan sát ví dụ một chuỗi thức ăn: Cỏ → Sâu → Chim → Rắn.\nBước 2: Mũi tên biểu thị sinh vật đứng trước là thức ăn của sinh vật đứng sau.\nBước 3: Do đó chuỗi thức ăn phản ánh mối quan hệ dinh dưỡng (dòng năng lượng) giữa các loài."
   },
   {
     "id": "Sci9_W30_Q4",
@@ -6424,7 +6424,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Cả hai loài đều có lợi khi sống chung với nhau",
     "hint": "Cộng sinh là quan hệ đôi bên cùng có lợi.",
-    "explanation": "Cộng sinh là mối quan hệ giữa hai loài sinh vật mà cả hai bên đều có lợi khi sống chung, gắn bó chặt chẽ với nhau."
+    "explanation": "Bước 1: Phân biệt các mối quan hệ hỗ trợ và đối kháng giữa hai loài khác nhau.\nBước 2: Cộng sinh là sự hợp tác chặt chẽ, bắt buộc hoặc gần như bắt buộc mà cả hai loài đều được hưởng lợi (+/+).\nBước 3: (Kí sinh là +/−, cạnh tranh là −/−). Chọn Cả hai loài đều có lợi khi sống chung với nhau."
   },
   {
     "id": "Sci9_W30_Q5",
@@ -6445,7 +6445,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì khi một loài bị suy giảm hoặc mất đi do biến động môi trường, các loài khác trong quần xã có thể thay thế một phần chức năng sinh thái, giúp hệ sinh thái duy trì được sự ổn định tương đối",
     "hint": "Nếu một quần xã chỉ có một hoặc rất ít loài, khi loài đó bị ảnh hưởng nghiêm trọng bởi biến động môi trường thì điều gì xảy ra với toàn bộ quần xã?",
-    "explanation": "Quần xã có độ đa dạng loài cao có nhiều \"phương án dự phòng\" hơn: khi một loài suy giảm do biến động môi trường (dịch bệnh, biến đổi khí hậu), các loài khác có chức năng sinh thái tương tự có thể phần nào bù đắp, giúp hệ sinh thái duy trì sự ổn định tương đối; ngược lại quần xã ít loài dễ bị sụp đổ hoàn toàn nếu loài chủ chốt bị ảnh hưởng nghiêm trọng."
+    "explanation": "Bước 1: Trong quần xã đa dạng loài, lưới thức ăn phức tạp và nhiều loài có vai trò sinh thái tương đương nhau.\nBước 2: Khi biến động môi trường làm suy giảm một loài, các loài khác có thể bù đắp chức năng đó.\nBước 3: Hệ sinh thái nhờ vậy chống chịu tốt và khó sụp đổ hơn quần xã đơn loài."
   },
   {
     "id": "Sci9_W30_Q6",
@@ -6466,7 +6466,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì loài ngoại lai có thể không có thiên địch tự nhiên trong môi trường mới, phát triển không kiểm soát và cạnh tranh, lấn át các loài bản địa",
     "hint": "Loài ngoại lai xâm nhập môi trường mới có gặp phải những kẻ thù tự nhiên (thiên địch) như ở quê hương gốc của nó không?",
-    "explanation": "Loài ngoại lai khi xâm nhập vào hệ sinh thái mới thường không có thiên địch tự nhiên để kiểm soát số lượng (như ở môi trường gốc), nên có thể phát triển bùng nổ, cạnh tranh gay gắt về thức ăn, không gian với các loài bản địa, thậm chí gây tuyệt chủng một số loài bản địa, làm mất cân bằng nghiêm trọng cho toàn bộ hệ sinh thái."
+    "explanation": "Bước 1: Ở nơi bản địa, mỗi loài đều bị khống chế số lượng bởi thiên địch, bệnh tật và cạnh tranh tự nhiên.\nBước 2: Khi xâm nhập môi trường mới, loài ngoại lai thường thiếu thiên địch kiểm soát nên sinh sôi bùng nổ.\nBước 3: Chúng giành hết thức ăn, nơi ở và lấn át loài bản địa, phá vỡ cân bằng hệ sinh thái."
   },
   {
     "id": "Sci9_W30_Q7",
@@ -6487,7 +6487,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì một phần năng lượng bị mất đi dưới dạng nhiệt qua hô hấp, hoạt động sống của mỗi sinh vật, chỉ một phần nhỏ được chuyển tiếp lên bậc dinh dưỡng kế tiếp",
     "hint": "Sinh vật sử dụng năng lượng như thế nào cho các hoạt động sống (hô hấp, di chuyển, sinh trưởng) trước khi phần còn lại được chuyển lên bậc dinh dưỡng kế tiếp?",
-    "explanation": "Mỗi sinh vật sử dụng phần lớn năng lượng hấp thụ được cho các hoạt động sống của bản thân (hô hấp, vận động, sinh trưởng), một phần năng lượng đó bị thoát ra ngoài dưới dạng nhiệt; chỉ một phần nhỏ năng lượng (thường khoảng 10%) được tích luỹ trong cơ thể và có thể chuyển tiếp lên bậc dinh dưỡng kế tiếp khi bị ăn, dẫn tới sự hao hụt năng lượng dần qua mỗi mắt xích của chuỗi thức ăn."
+    "explanation": "Bước 1: Theo dõi dòng năng lượng truyền từ sinh vật sản xuất lên các bậc tiêu thụ.\nBước 2: Ở mỗi bậc, phần lớn năng lượng (khoảng 70–90%) bị tiêu hao cho hô hấp, vận động, toả nhiệt và chất thải không tiêu hoá được.\nBước 3: Chỉ khoảng 10% năng lượng được tích luỹ và truyền lên bậc dinh dưỡng tiếp theo."
   },
   {
     "id": "Sci9_W30_Q8",
@@ -6508,7 +6508,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Thực vật phù du có thể phát triển bùng nổ do ít bị ăn, có thể gây hiện tượng phú dưỡng, làm giảm oxi hoà tan trong nước",
     "hint": "Nếu số lượng loài ăn thực vật phù du giảm mạnh, quần thể thực vật phù du (bị ăn) có xu hướng tăng hay giảm?",
-    "explanation": "Khi số lượng cá ăn thực vật phù du giảm mạnh do bị đánh bắt quá mức, áp lực kiểm soát lên quần thể thực vật phù du giảm đi, khiến chúng có thể phát triển bùng nổ (nở hoa tảo), gây hiện tượng phú dưỡng, làm giảm lượng oxi hoà tan trong nước khi tảo chết và phân huỷ, ảnh hưởng tiêu cực tới các sinh vật khác trong hệ sinh thái ao hồ."
+    "explanation": "Bước 1: Xét chuỗi thức ăn trong hồ: Thực vật phù du (tảo) → Cá ăn thực vật phù du (cá mè).\nBước 2: Đánh bắt cá mè quá mức làm mất tác nhân kiểm soát thực vật phù du.\nBước 3: Tảo sinh sôi bùng nổ (nở hoa tảo) gây phú dưỡng; khi tảo chết và phân huỷ sẽ tiêu thụ cạn oxi trong nước."
   },
   {
     "id": "Sci9_W30_Q9",
@@ -6529,7 +6529,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì các loài ăn thịt đầu bảng giúp kiểm soát số lượng của các loài con mồi ở bậc dinh dưỡng thấp hơn, ngăn chặn sự phát triển bùng nổ mất kiểm soát có thể phá vỡ cân bằng của cả hệ sinh thái",
     "hint": "Nếu loại bỏ hoàn toàn các loài ăn thịt đầu bảng (như sói, hổ) khỏi một hệ sinh thái, số lượng các loài con mồi (như hươu, nai) sẽ được kiểm soát bởi yếu tố nào khác không?",
-    "explanation": "Các loài ăn thịt đầu bảng đóng vai trò kiểm soát số lượng quần thể con mồi ở các bậc dinh dưỡng thấp hơn; nếu loại bỏ chúng, quần thể con mồi có thể phát triển không kiểm soát, gây cạn kiệt nguồn thức ăn thực vật, phá vỡ toàn bộ cấu trúc và sự cân bằng của hệ sinh thái - đây là lí do việc bảo tồn các loài ăn thịt đầu bảng có ý nghĩa đặc biệt quan trọng."
+    "explanation": "Bước 1: Loài ăn thịt đầu bảng nằm ở đỉnh chuỗi thức ăn (ví dụ hổ, sói, cá mập).\nBước 2: Chúng điều tiết số lượng động vật ăn cỏ/con mồi, ngăn không cho con mồi bùng nổ ăn cạn thực vật.\nBước 3: Duy trì mắt xích này giúp giữ cân bằng cho toàn bộ hệ sinh thái."
   },
   {
     "id": "Sci9_W30_Q10",
@@ -6550,7 +6550,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì các loài trong quần xã có mối quan hệ dinh dưỡng, cạnh tranh chặt chẽ với nhau (chuỗi, lưới thức ăn), nên sự thay đổi số lượng một loài sẽ ảnh hưởng dây chuyền đến các loài liên quan",
     "hint": "Các loài trong quần xã có liên hệ với nhau qua chuỗi, lưới thức ăn không?",
-    "explanation": "Trong quần xã, các loài liên hệ chặt chẽ qua quan hệ dinh dưỡng (chuỗi, lưới thức ăn), cạnh tranh, cộng sinh...; khi một loài (ví dụ con mồi hoặc loài chủ chốt) bị suy giảm mạnh do săn bắt quá mức, những loài phụ thuộc vào nó (làm thức ăn, nơi ở) cũng bị ảnh hưởng, gây biến động dây chuyền số lượng trong toàn hệ sinh thái."
+    "explanation": "Bước 1: Các loài trong quần xã không sống tách biệt mà đan xen trong một lưới thức ăn và quan hệ cạnh tranh chặt chẽ.\nBước 2: Nếu một loài bị săn bắt suy giảm mạnh, loài săn nó bị thiếu thức ăn, còn con mồi của nó lại tăng vọt.\nBước 3: Hiệu ứng lan truyền dây chuyền này làm biến động số lượng của nhiều loài khác."
   },
   {
     "id": "Sci9_W31_Q1",
@@ -6571,7 +6571,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Hai loại: tài nguyên tái sinh và tài nguyên không tái sinh",
     "hint": "Phân loại theo khả năng phục hồi tự nhiên.",
-    "explanation": "Tài nguyên thiên nhiên được chia thành tài nguyên tái sinh (như rừng, nước, có thể phục hồi) và tài nguyên không tái sinh (như than đá, dầu mỏ, không thể phục hồi hoặc phục hồi rất chậm)."
+    "explanation": "Bước 1: Xét tiêu chí phân loại tài nguyên thiên nhiên theo khả năng tự phục hồi.\nBước 2: Gồm 2 nhóm chính: tài nguyên tái sinh (có thể tự phục hồi nếu dùng hợp lí: nước, rừng, gió) và tài nguyên không tái sinh (dùng là hết hoặc mất hàng triệu năm: than, dầu mỏ, khoáng sản).\nBước 3: Chọn Hai loại: tài nguyên tái sinh và tài nguyên không tái sinh."
   },
   {
     "id": "Sci9_W31_Q2",
@@ -6592,7 +6592,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Tài nguyên tái sinh",
     "hint": "Rừng có thể trồng lại, phục hồi theo thời gian.",
-    "explanation": "Rừng là tài nguyên tái sinh vì có thể được trồng mới, phục hồi qua thời gian nếu được khai thác, quản lí hợp lí."
+    "explanation": "Bước 1: Kiểm tra khả năng phục hồi của tài nguyên rừng.\nBước 2: Nếu được khai thác hợp lí và trồng lại, rừng có thể tái sinh và phát triển lại trong vòng vài chục năm.\nBước 3: Vậy rừng là tài nguyên tái sinh."
   },
   {
     "id": "Sci9_W31_Q3",
@@ -6613,7 +6613,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Tài nguyên không tái sinh",
     "hint": "Than đá, dầu mỏ hình thành qua hàng triệu năm, không thể phục hồi nhanh.",
-    "explanation": "Than đá, dầu mỏ là tài nguyên không tái sinh vì chúng hình thành qua hàng triệu năm và con người khai thác nhanh hơn nhiều tốc độ tái tạo tự nhiên."
+    "explanation": "Bước 1: Xét nguồn gốc hình thành than đá và dầu mỏ (nhiên liệu hoá thạch).\nBước 2: Chúng hình thành từ xác sinh vật cổ đại bị vùi lấp qua hàng chục đến hàng trăm triệu năm.\nBước 3: Tốc độ khai thác vượt xa tốc độ tạo mới nên đây là tài nguyên không tái sinh."
   },
   {
     "id": "Sci9_W31_Q4",
@@ -6634,7 +6634,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Bảo vệ đất khỏi xói mòn, điều hoà khí hậu và bảo vệ nguồn nước",
     "hint": "Rừng có nhiều chức năng sinh thái quan trọng.",
-    "explanation": "Trồng rừng, phủ xanh đất trống giúp bảo vệ đất khỏi xói mòn, điều hoà khí hậu, giữ nước và bảo vệ nguồn nước ngầm."
+    "explanation": "Bước 1: Nhớ vai trò sinh thái đa dạng của thảm thực vật rừng.\nBước 2: Hệ rễ giữ chặt đất chống xói mòn/sạt lở; tán lá làm chậm dòng chảy, giữ nước ngầm; quang hợp hấp thụ CO₂ điều hoà khí hậu.\nBước 3: Chọn Bảo vệ đất khỏi xói mòn, điều hoà khí hậu và bảo vệ nguồn nước."
   },
   {
     "id": "Sci9_W31_Q5",
@@ -6655,7 +6655,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì tài nguyên không tái sinh không thể phục hồi hoặc phục hồi cực kì chậm (hàng triệu năm), một khi khai thác cạn kiệt sẽ không còn để sử dụng cho các thế hệ sau",
     "hint": "Tài nguyên tái sinh (như rừng, cá) có thể phục hồi trong thời gian ngắn hơn nhiều so với tài nguyên không tái sinh (như dầu mỏ hình thành qua hàng triệu năm) không?",
-    "explanation": "Tài nguyên tái sinh có thể phục hồi trong khoảng thời gian tương đối ngắn (rừng có thể trồng lại trong vài chục năm); trong khi tài nguyên không tái sinh cần hàng triệu năm để hình thành, tốc độ con người khai thác nhanh hơn rất nhiều tốc độ tái tạo tự nhiên, nên một khi cạn kiệt sẽ không còn để sử dụng, đòi hỏi phải quản lí, sử dụng tiết kiệm và tìm kiếm nguồn thay thế."
+    "explanation": "Bước 1: So sánh tốc độ phục hồi của hai loại tài nguyên.\nBước 2: Tài nguyên không tái sinh (than, dầu mỏ, quặng) mất hàng triệu năm mới hình thành; một khi cạn kiệt sẽ hết vĩnh viễn đối với nhiều thế hệ.\nBước 3: Vì thế cần quản lí nghiêm ngặt, tiết kiệm và chuyển dịch sang năng lượng tái tạo."
   },
   {
     "id": "Sci9_W31_Q6",
@@ -6676,7 +6676,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì đa dạng sinh học cung cấp nguồn gen quý cho y học, nông nghiệp và duy trì sự cân bằng, ổn định của các hệ sinh thái cung cấp dịch vụ thiết yếu (nước sạch, không khí trong lành) cho con người",
     "hint": "Đa dạng sinh học có cung cấp nguồn gen, dược liệu và duy trì các dịch vụ sinh thái quan trọng cho con người không?",
-    "explanation": "Đa dạng sinh học không chỉ mang giá trị thẩm mỹ mà còn cung cấp nguồn gen quý cho nghiên cứu y học (thuốc), chọn giống nông nghiệp, đồng thời các hệ sinh thái đa dạng, cân bằng cung cấp những dịch vụ thiết yếu cho con người như điều hoà khí hậu, cung cấp nước sạch, không khí trong lành, nên bảo vệ đa dạng sinh học gắn liền trực tiếp với sự phát triển bền vững của xã hội loài người."
+    "explanation": "Bước 1: Đánh giá giá trị của đa dạng sinh học ở cả góc độ kinh tế và sinh thái.\nBước 2: Đa dạng sinh học cung cấp nguồn gen quý cho chọn giống, dược liệu (y học) và thực phẩm.\nBước 3: Đồng thời duy trì các dịch vụ sinh thái thiết yếu (lọc nước, thụ phấn, điều hoà khí hậu) cho phát triển bền vững."
   },
   {
     "id": "Sci9_W31_Q7",
@@ -6697,7 +6697,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì phân loại giúp rác tái chế được xử lí đúng cách để tái sử dụng, rác hữu cơ được ủ làm phân bón, còn rác thải nguy hại được xử lí an toàn, tránh gây ô nhiễm đất, nước, không khí",
     "hint": "Rác hữu cơ, rác tái chế và rác thải nguy hại có cần được xử lí theo những cách khác nhau để đạt hiệu quả tốt nhất không?",
-    "explanation": "Mỗi loại rác cần phương pháp xử lí phù hợp riêng: rác hữu cơ có thể ủ làm phân bón, rác tái chế (giấy, nhựa, kim loại) được đưa vào quy trình tái chế để tái sử dụng, còn rác thải nguy hại (pin, hoá chất) cần được xử lí đặc biệt để tránh gây ô nhiễm; phân loại đúng ngay từ đầu giúp mỗi loại rác được xử lí hiệu quả, giảm thiểu tác động xấu tới môi trường so với việc gom chung, chôn lấp toàn bộ."
+    "explanation": "Bước 1: Phân biệt đặc tính xử lí của từng nhóm rác thải sinh hoạt.\nBước 2: Rác hữu cơ ủ phân compost; rác tái chế (nhựa, giấy, kim loại) quay vòng sản xuất; rác nguy hại (pin, bóng đèn) phải xử lí chuyên biệt.\nBước 3: Phân loại tại nguồn tránh chôn lấp lãng phí và ngăn chất độc ngấm vào đất, nước ngầm."
   },
   {
     "id": "Sci9_W31_Q8",
@@ -6718,7 +6718,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì mất rừng đầu nguồn làm giảm khả năng giữ nước, giữ đất, dẫn tới lũ lụt, sạt lở và hạn hán nghiêm trọng hơn ở vùng hạ lưu, gây thiệt hại kinh tế, tính mạng vượt xa lợi ích kinh tế trước mắt từ việc trồng cây ngắn ngày",
     "hint": "Rừng đầu nguồn có vai trò gì đối với nguồn nước và đất ở vùng hạ lưu (phía dưới dòng chảy)?",
-    "explanation": "Rừng đầu nguồn có vai trò giữ đất, giữ nước quan trọng; khi bị phá để trồng cây ngắn ngày (có bộ rễ nông, ít khả năng giữ đất, nước hơn rừng tự nhiên), khả năng điều hoà dòng chảy giảm mạnh, dẫn tới lũ lụt nghiêm trọng hơn vào mùa mưa và hạn hán khắc nghiệt hơn vào mùa khô ở vùng hạ lưu, gây thiệt hại kinh tế và cả tính mạng con người, vượt xa lợi ích kinh tế ngắn hạn từ việc trồng cây công nghiệp."
+    "explanation": "Bước 1: Rừng tự nhiên đầu nguồn có bộ rễ sâu và thảm mục dày giúp giữ đất, giữ nước cực tốt.\nBước 2: Cây công nghiệp ngắn ngày rễ nông làm mất khả năng giữ nước, dẫn đến lũ ống/lũ quét mùa mưa và hạn hán mùa khô ở hạ lưu.\nBước 3: Thiệt hại tài sản, sinh mạng lâu dài vượt xa lợi ích nông sản trước mắt."
   },
   {
     "id": "Sci9_W31_Q9",
@@ -6739,7 +6739,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì nếu chỉ chú trọng khai thác tối đa tài nguyên phục vụ lợi ích trước mắt mà không quan tâm tới khả năng phục hồi, các thế hệ tương lai sẽ phải đối mặt với tình trạng cạn kiệt tài nguyên và môi trường suy thoái nghiêm trọng",
     "hint": "Nếu thế hệ hiện tại khai thác tài nguyên không có kế hoạch, không quan tâm tới khả năng phục hồi, các thế hệ sau có còn đủ tài nguyên để phát triển không?",
-    "explanation": "Nếu chỉ tập trung khai thác tối đa tài nguyên cho lợi ích trước mắt mà không cân nhắc tới khả năng phục hồi và nhu cầu của tương lai, các thế hệ sau sẽ phải đối mặt với tình trạng tài nguyên cạn kiệt (đặc biệt tài nguyên không tái sinh) và môi trường bị suy thoái nghiêm trọng (ô nhiễm, mất rừng, biến đổi khí hậu); phát triển bền vững đặt ra nguyên tắc cân bằng giữa nhu cầu phát triển hiện tại và trách nhiệm gìn giữ tài nguyên, môi trường cho các thế hệ mai sau."
+    "explanation": "Bước 1: Định nghĩa phát triển bền vững là đáp ứng nhu cầu hiện tại mà không làm hại khả năng đáp ứng của thế hệ mai sau.\nBước 2: Nếu chỉ khai thác tối đa cho lợi ích trước mắt, tài nguyên sẽ cạn kiệt và môi trường suy thoái nặng nề.\nBước 3: Do đó phát triển bền vững là mục tiêu bắt buộc để bảo vệ tương lai nhân loại."
   },
   {
     "id": "Sci9_W31_Q10",
@@ -6760,7 +6760,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Vì rễ cây giữ đất, tán lá và thảm mục làm chậm dòng chảy bề mặt, tăng khả năng thấm nước xuống đất, hạn chế nước đổ dồn nhanh xuống hạ lưu gây lũ",
     "hint": "Rễ cây và thảm thực vật có vai trò gì trong việc giữ đất và làm chậm dòng nước mưa?",
-    "explanation": "Rễ cây rừng giữ đất chắc chắn, tán lá và lớp thảm mục làm giảm tốc độ nước mưa chảy tràn trên bề mặt, đồng thời tăng khả năng thấm nước xuống đất; nhờ đó nước không đổ dồn nhanh và ồ ạt xuống vùng hạ lưu, hạn chế được lũ lụt và sạt lở đất, đặc biệt tại rừng đầu nguồn."
+    "explanation": "Bước 1: Theo dõi đường đi của nước mưa khi rơi xuống đồi có rừng.\nBước 2: Tán cây cản bớt sức nước, lớp thảm mục làm chậm dòng chảy tràn và tăng lượng nước ngấm xuống đất; rễ cây chằng chịt giữ chặt đất.\nBước 3: Nhờ vậy nước không dồn ồ ạt xuống sông, giảm hẳn nguy cơ lũ lụt và sạt lở đất."
   },
   {
     "id": "Sci9_W32_Q1",
@@ -6771,17 +6771,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nhiễm sắc thể (NST) chứa vật chất di truyền nào?",
+    "question": "Trong quá trình nhân đôi của DNA, một mạch gốc có trình tự 5'–A–T–G–C–3'. Trình tự của mạch mới được tổng hợp bổ sung là gì?",
     "options": [
-      "Chỉ có đường glucose",
-      "ADN",
-      "Chỉ có protein",
-      "Chỉ có nước"
+      "3'–T–A–C–G–5'",
+      "3'–U–A–C–G–5'",
+      "3'–A–T–G–C–5'",
+      "3'–G–C–A–T–5'"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "ADN",
-    "hint": "ADN mang thông tin di truyền.",
-    "explanation": "Nhiễm sắc thể chứa ADN, nơi lưu giữ thông tin di truyền."
+    "correctIndex": 0,
+    "correctAnswer": "3'–T–A–C–G–5'",
+    "hint": "Áp dụng nguyên tắc bổ sung DNA: A–T và G–C.",
+    "explanation": "Bước 1: Áp dụng nguyên tắc bổ sung trong nhân đôi DNA: A liên kết T, G liên kết C (mạch mới ngược chiều 3'–5').\nBước 2: Ghép từng nuclêôtit từ mạch gốc A–T–G–C: A→T, T→A, G→C, C→G.\nBước 3: Thu được mạch mới 3'–T–A–C–G–5' (không dùng U vì U chỉ có ở RNA)."
   },
   {
     "id": "Sci9_W32_Q2",
@@ -6792,17 +6792,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quần thể sinh vật là gì?",
+    "question": "Trong một hệ sinh thái, sinh vật nào đóng vai trò chuyển đổi năng lượng ánh sáng Mặt Trời thành năng lượng hoá học trong chất hữu cơ?",
     "options": [
-      "Toàn bộ sinh vật trên Trái Đất",
-      "Tập hợp các cá thể cùng loài, cùng sống trong khu vực nhất định",
-      "Một cá thể sinh vật duy nhất",
-      "Tập hợp các cá thể khác loài sống chung"
+      "Sinh vật tiêu thụ bậc 1",
+      "Sinh vật sản xuất (thực vật, tảo)",
+      "Sinh vật phân giải (vi khuẩn, nấm)",
+      "Động vật ăn thịt đầu bảng"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Tập hợp các cá thể cùng loài, cùng sống trong khu vực nhất định",
-    "hint": "Quần thể gồm cá thể CÙNG LOÀI.",
-    "explanation": "Quần thể là tập hợp cá thể cùng loài trong một khu vực."
+    "correctAnswer": "Sinh vật sản xuất (thực vật, tảo)",
+    "hint": "Quá trình quang hợp xảy ra ở nhóm sinh vật nào?",
+    "explanation": "Bước 1: Nhớ ba thành phần sinh vật trong hệ sinh thái: sản xuất, tiêu thụ, phân giải.\nBước 2: Sinh vật sản xuất (cây xanh, tảo) thực hiện quang hợp để tổng hợp chất hữu cơ từ CO₂, H₂O và ánh sáng Mặt Trời.\nBước 3: Chọn Sinh vật sản xuất (thực vật, tảo)."
   },
   {
     "id": "Sci9_W32_Q3",
@@ -6813,17 +6813,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hệ sinh thái bao gồm những thành phần nào?",
+    "question": "Trong chuỗi thức ăn: Cỏ → Sâu ăn lá → Chim sâu → Đại bàng, sinh vật nào là sinh vật tiêu thụ bậc 2?",
     "options": [
-      "Chỉ bao gồm yếu tố vô sinh",
-      "Quần xã sinh vật và môi trường vô sinh",
-      "Chỉ bao gồm thực vật",
-      "Chỉ bao gồm động vật"
+      "Cỏ",
+      "Sâu ăn lá",
+      "Chim sâu",
+      "Đại bàng"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Quần xã sinh vật và môi trường vô sinh",
-    "hint": "Hệ sinh thái = quần xã + môi trường.",
-    "explanation": "Hệ sinh thái gồm quần xã sinh vật và môi trường vô sinh."
+    "correctIndex": 2,
+    "correctAnswer": "Chim sâu",
+    "hint": "Cỏ là sinh vật sản xuất; sâu là tiêu thụ bậc 1.",
+    "explanation": "Bước 1: Xác định vai trò từng mắt xích: Cỏ là sinh vật sản xuất.\nBước 2: Sâu ăn lá ăn cỏ nên là sinh vật tiêu thụ bậc 1; Chim sâu ăn sâu nên là sinh vật tiêu thụ bậc 2.\nBước 3: Đại bàng là tiêu thụ bậc 3. Chọn Chim sâu."
   },
   {
     "id": "Sci9_W32_Q4",
@@ -6834,17 +6834,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Rừng được xếp vào loại tài nguyên nào?",
+    "question": "Hiện tượng nào sau đây là hệ quả chính của sự gia tăng quá mức khí nhà kính (CO₂, CH₄) trong khí quyển?",
     "options": [
-      "Chỉ là tài nguyên năng lượng",
-      "Không phải là tài nguyên",
-      "Tài nguyên không tái sinh",
-      "Tài nguyên tái sinh"
+      "Nhiệt độ trung bình Trái Đất tăng lên (biến đổi khí hậu)",
+      "Lượng oxi trong không khí tăng vọt",
+      "Mực nước biển hạ thấp trên toàn cầu",
+      "Tầng đất nông nghiệp màu mỡ hơn"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tài nguyên tái sinh",
-    "hint": "Rừng có thể phục hồi theo thời gian.",
-    "explanation": "Rừng là tài nguyên tái sinh, có thể trồng lại, phục hồi."
+    "correctIndex": 0,
+    "correctAnswer": "Nhiệt độ trung bình Trái Đất tăng lên (biến đổi khí hậu)",
+    "hint": "Hiệu ứng nhà kính giữ lại nhiệt bức xạ từ bề mặt Trái Đất.",
+    "explanation": "Bước 1: Nhớ cơ chế hiệu ứng nhà kính: CO₂ và CH₄ hấp thụ nhiệt bức xạ hồng ngoại từ mặt đất.\nBước 2: Khi nồng độ khí nhà kính tăng quá mức, Trái Đất nóng lên bất thường, kéo theo băng tan và nước biển dâng.\nBước 3: Chọn Nhiệt độ trung bình Trái Đất tăng lên (biến đổi khí hậu)."
   },
   {
     "id": "Sci9_W32_Q5",
@@ -6865,7 +6865,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì tạo ra sự đa dạng di truyền, qua chọn lọc tự nhiên đột biến có lợi được giữ lại",
     "hint": "Chọn lọc tự nhiên giữ lại đột biến có lợi.",
-    "explanation": "Đột biến tạo đa dạng di truyền, chọn lọc tự nhiên giữ lại đột biến có lợi."
+    "explanation": "Bước 1: Đột biến liên tục tạo ra các biến dị di truyền mới trong quần thể.\nBước 2: Qua nhiều thế hệ, chọn lọc tự nhiên loại bỏ đột biến có hại và giữ lại, nhân rộng đột biến có lợi.\nBước 3: Nhờ vậy đột biến là nguồn nguyên liệu sơ cấp quan trọng cho tiến hoá."
   },
   {
     "id": "Sci9_W32_Q6",
@@ -6886,7 +6886,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì các loài khác có thể thay thế một phần chức năng sinh thái khi một loài bị suy giảm",
     "hint": "Đa dạng loài như \"phương án dự phòng\".",
-    "explanation": "Đa dạng loài cao giúp quần xã duy trì ổn định hơn khi có biến động."
+    "explanation": "Bước 1: Quần xã đa dạng loài có nhiều chuỗi thức ăn đan xen và các loài có chức năng sinh thái tương đồng.\nBước 2: Khi biến động môi trường làm suy giảm một loài, loài khác có thể tạm thời thay thế chức năng đó.\nBước 3: Vì vậy quần xã giữ được sự ổn định tốt hơn."
   },
   {
     "id": "Sci9_W32_Q7",
@@ -6907,7 +6907,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì tài nguyên không tái sinh không thể phục hồi hoặc phục hồi cực chậm",
     "hint": "Than đá, dầu mỏ hình thành qua hàng triệu năm.",
-    "explanation": "Tài nguyên không tái sinh cạn kiệt sẽ không còn để sử dụng."
+    "explanation": "Bước 1: Tài nguyên không tái sinh (than, dầu mỏ, khoáng sản) cần hàng triệu năm để hình thành.\nBước 2: Tốc độ khai thác hiện nay nhanh gấp bội khả năng tái tạo tự nhiên.\nBước 3: Vì cạn kiệt sẽ hết hẳn nên cần quản lí tiết kiệm và tìm nguồn thay thế."
   },
   {
     "id": "Sci9_W32_Q8",
@@ -6928,7 +6928,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì giúp chẩn đoán, điều trị bệnh di truyền và mở ra y học cá thể hoá",
     "hint": "Hiểu chức năng gen giúp chẩn đoán, điều trị bệnh.",
-    "explanation": "Giải mã bộ gen mở ra hướng điều trị bệnh cá thể hoá."
+    "explanation": "Bước 1: Dự án Bộ gen người xác định trình tự toàn bộ ADN trong tế bào người.\nBước 2: Thông tin này giúp phát hiện sớm các gen lỗi gây bệnh di truyền và thiết kế thuốc điều trị phù hợp từng bệnh nhân.\nBước 3: Nó mở ra kỉ nguyên y học cá thể hoá hiện đại."
   },
   {
     "id": "Sci9_W32_Q9",
@@ -6949,7 +6949,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì không có thiên địch tự nhiên, phát triển không kiểm soát, lấn át loài bản địa",
     "hint": "Không có thiên địch kiểm soát số lượng.",
-    "explanation": "Loài ngoại lai phát triển bùng nổ, lấn át loài bản địa."
+    "explanation": "Bước 1: Khi vào môi trường mới, loài ngoại lai thường không gặp thiên địch tự nhiên kiểm soát.\nBước 2: Chúng sinh sản bùng nổ, tranh giành thức ăn và nơi ở với các loài bản địa.\nBước 3: Hệ quả là loài bản địa suy giảm và hệ sinh thái mất cân bằng nghiêm trọng."
   },
   {
     "id": "Sci9_W32_Q10",
@@ -6970,7 +6970,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì mất khả năng giữ nước, giữ đất dẫn tới lũ lụt, sạt lở, hạn hán nghiêm trọng hơn ở hạ lưu",
     "hint": "Rừng đầu nguồn giữ đất, giữ nước cho hạ lưu.",
-    "explanation": "Mất rừng đầu nguồn gây lũ lụt, hạn hán nghiêm trọng hơn ở hạ lưu."
+    "explanation": "Bước 1: Rừng đầu nguồn giữ đất nhờ rễ sâu và giữ nước nhờ tán lá, thảm mục.\nBước 2: Khi bị phá, dòng chảy mưa đổ dồn gây lũ quét, sạt lở vào mùa mưa và khô hạn mùa khô.\nBước 3: Thiệt hại cho vùng hạ lưu lớn hơn rất nhiều so với lợi ích kinh tế ngắn hạn."
   },
   {
     "id": "Sci9_W33_Q1",
@@ -6981,17 +6981,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Động năng của một vật phụ thuộc vào yếu tố nào?",
+    "question": "Một vật có khối lượng 4 kg đang đứng yên trên mặt bàn nằm ngang (chọn mốc thế năng tại mặt đất). Động năng của vật bằng bao nhiêu?",
     "options": [
-      "Chỉ phụ thuộc vào khối lượng",
-      "Vận tốc và độ cao",
-      "Khối lượng và độ cao",
-      "Khối lượng và vận tốc của vật"
+      "0 J",
+      "4 J",
+      "40 J",
+      "16 J"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Khối lượng và vận tốc của vật",
-    "hint": "Công thức Wđ = 1/2 m.v².",
-    "explanation": "Động năng phụ thuộc vào khối lượng và vận tốc."
+    "correctIndex": 0,
+    "correctAnswer": "0 J",
+    "hint": "Khi vật đứng yên thì vận tốc v = 0.",
+    "explanation": "Bước 1: Đọc kỹ trạng thái chuyển động: vật đứng yên ⇒ v = 0 m/s.\nBước 2: Thay vào công thức động năng: Wđ = ½·m·v² = ½ × 4 × 0² = 0 J.\nBước 3: Chọn 0 J."
   },
   {
     "id": "Sci9_W33_Q2",
@@ -7002,17 +7002,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Định luật Ôm được phát biểu như thế nào?",
+    "question": "Một bóng đèn có điện trở 40 Ω nối vào hiệu điện thế 12 V. Cường độ dòng điện chạy qua đèn là bao nhiêu?",
     "options": [
-      "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
-      "Điện trở tỉ lệ thuận với cường độ dòng điện",
-      "Cường độ dòng điện tỉ lệ nghịch với hiệu điện thế",
-      "Hiệu điện thế không liên quan tới cường độ dòng điện"
+      "3,3 A",
+      "0,3 A",
+      "480 A",
+      "52 A"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở",
-    "hint": "Công thức I = U/R.",
-    "explanation": "Định luật Ôm: I = U/R."
+    "correctIndex": 1,
+    "correctAnswer": "0,3 A",
+    "hint": "Áp dụng định luật Ohm: I = U / R.",
+    "explanation": "Bước 1: Ghi dữ kiện: R = 40 Ω; U = 12 V.\nBước 2: Áp dụng định luật Ohm: I = U / R = 12 / 40 = 0,3 A.\nBước 3: Chọn 0,3 A."
   },
   {
     "id": "Sci9_W33_Q3",
@@ -7023,17 +7023,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kim loại nào đứng đầu dãy hoạt động hoá học?",
+    "question": "Trong dãy hoạt động hoá học, kim loại nào sau đây phản ứng được với nước ở nhiệt độ thường tạo dung dịch kiềm và khí H₂?",
     "options": [
+      "Sắt (Fe)",
       "Đồng (Cu)",
-      "Vàng (Au)",
-      "Kali (K)",
-      "Bạc (Ag)"
+      "Natri (Na)",
+      "Kẽm (Zn)"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Kali (K)",
-    "hint": "Dãy hoạt động K, Na, Mg...",
-    "explanation": "Kali đứng đầu dãy hoạt động hoá học."
+    "correctAnswer": "Natri (Na)",
+    "hint": "Chỉ các kim loại mạnh đầu dãy (K, Na, Ca, Ba) phản ứng với nước ở nhiệt độ thường.",
+    "explanation": "Bước 1: Nhớ các kim loại tác dụng với nước ở điều kiện thường: K, Na, Ba, Ca.\nBước 2: Natri (Na) phản ứng theo phương trình: 2Na + 2H₂O → 2NaOH + H₂↑.\nBước 3: Fe, Zn, Cu không phản ứng với nước lạnh. Chọn Natri (Na)."
   },
   {
     "id": "Sci9_W33_Q4",
@@ -7044,17 +7044,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công thức phân tử của etilen là gì?",
+    "question": "Phản ứng trùng hợp etilen tạo ra loại polymer nào rất phổ biến trong sản xuất túi nilon và màng bọc?",
     "options": [
-      "C2H2",
-      "CH4",
-      "C2H4",
-      "C6H6"
+      "Tinh bột",
+      "Cellulose",
+      "Protein",
+      "Polyethylene (nhựa PE)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "C2H4",
-    "hint": "Etilen có liên kết đôi.",
-    "explanation": "Etilen có công thức phân tử C2H4."
+    "correctIndex": 3,
+    "correctAnswer": "Polyethylene (nhựa PE)",
+    "hint": "Từ etilen (ethylene) trùng hợp tạo poly-ethylene.",
+    "explanation": "Bước 1: Xét phản ứng trùng hợp của etilen: n CH₂=CH₂ → (–CH₂–CH₂–)ₙ (nhiệt độ, áp suất, xúc tác).\nBước 2: Sản phẩm polymer tổng hợp tạo thành là polyethylene, viết tắt là nhựa PE.\nBước 3: Tinh bột, cellulose, protein là polymer thiên nhiên. Chọn Polyethylene (nhựa PE)."
   },
   {
     "id": "Sci9_W33_Q5",
@@ -7065,17 +7065,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Một vật có khối lượng 2 kg chuyển động với vận tốc 3 m/s. Động năng của vật là bao nhiêu?",
+    "question": "Tinh bột và cellulose thuộc nhóm hợp chất hữu cơ nào sau đây?",
     "options": [
-      "6 J",
-      "9 J",
-      "18 J",
-      "3 J"
+      "Carbohydrate (gluxit)",
+      "Lipid (chất béo)",
+      "Protein (chất đạm)",
+      "Alkane"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "9 J",
-    "hint": "Áp dụng Wđ = 1/2 m.v².",
-    "explanation": "Wđ = 1/2 × 2 × 3² = 9 J."
+    "correctIndex": 0,
+    "correctAnswer": "Carbohydrate (gluxit)",
+    "hint": "Cả hai đều có công thức chung (C₆H₁₀O₅)ₙ.",
+    "explanation": "Bước 1: Nhớ phân loại các chất hữu cơ sinh học lớp 9.\nBước 2: Tinh bột và cellulose đều là polysaccharide cấu tạo từ nhiều mắt xích glucose, có công thức (C₆H₁₀O₅)ₙ, thuộc nhóm carbohydrate.\nBước 3: Chọn Carbohydrate (gluxit)."
   },
   {
     "id": "Sci9_W33_Q6",
@@ -7096,7 +7096,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "15 Ω",
     "hint": "Rtđ = R1 + R2.",
-    "explanation": "Rtđ = 5 + 10 = 15 Ω."
+    "explanation": "Bước 1: Xác định cách mắc: hai điện trở R₁ = 5 Ω và R₂ = 10 Ω mắc nối tiếp.\nBước 2: Áp dụng công thức nối tiếp: Rtđ = R₁ + R₂ = 5 + 10.\nBước 3: Kết quả: Rtđ = 15 Ω. Chọn 15 Ω."
   },
   {
     "id": "Sci9_W33_Q7",
@@ -7107,17 +7107,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao metan chỉ tham gia phản ứng thế mà không tham gia phản ứng cộng?",
+    "question": "Để phân biệt hai lọ dung dịch mất nhãn là rượu etylic (C₂H₅OH) và axit axetic (CH₃COOH), cách đơn giản nhất là dùng chất nào?",
     "options": [
-      "Vì metan luôn ở thể rắn",
-      "Vì clo không phản ứng với hidrocacbon nào",
-      "Vì metan không chứa nguyên tử hidro nào",
-      "Vì phân tử metan chỉ có liên kết đơn, không có liên kết đôi hay ba"
+      "Nước cất",
+      "Quỳ tím",
+      "Khí nitơ",
+      "Muối ăn (NaCl)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì phân tử metan chỉ có liên kết đơn, không có liên kết đôi hay ba",
-    "hint": "Metan là hidrocacbon no.",
-    "explanation": "Metan chỉ có liên kết đơn nên chỉ tham gia phản ứng thế."
+    "correctIndex": 1,
+    "correctAnswer": "Quỳ tím",
+    "hint": "Axit làm đổi màu giấy chỉ thị màu tím.",
+    "explanation": "Bước 1: So sánh tính chất hoá học đặc trưng của rượu etylic và axit axetic.\nBước 2: Nhúng quỳ tím vào hai lọ: axit axetic có tính axit nên làm quỳ tím hoá đỏ; rượu etylic trung tính nên quỳ tím không đổi màu.\nBước 3: Chọn Quỳ tím."
   },
   {
     "id": "Sci9_W33_Q8",
@@ -7128,17 +7128,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Trong phép lai Aa x Aa, tỉ lệ kiểu gen ở thế hệ con là bao nhiêu?",
+    "question": "Trong phép lai phân tích giữa cá thể mang tính trạng trội dị hợp (Aa) với cá thể lặn (aa), tỉ lệ kiểu hình ở đời con là bao nhiêu?",
     "options": [
-      "1 AA : 2 Aa : 1 aa",
-      "Toàn bộ là Aa",
-      "3 AA : 1 aa",
-      "1 AA : 1 aa"
+      "100% trội",
+      "3 trội : 1 lặn",
+      "1 trội : 1 lặn",
+      "1 trội : 3 lặn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "1 AA : 2 Aa : 1 aa",
-    "hint": "Sơ đồ lai Aa x Aa.",
-    "explanation": "Tỉ lệ kiểu gen 1 AA : 2 Aa : 1 aa."
+    "correctIndex": 2,
+    "correctAnswer": "1 trội : 1 lặn",
+    "hint": "Aa cho giao tử A, a; aa chỉ cho giao tử a.",
+    "explanation": "Bước 1: Xác định giao tử: cá thể Aa tạo 2 loại giao tử (½ A : ½ a); cá thể aa tạo 1 loại giao tử (1 a).\nBước 2: Tổ hợp ở đời con: ½ Aa : ½ aa (tỉ lệ kiểu gen 1 Aa : 1 aa).\nBước 3: Do A trội hoàn toàn, kiểu hình thu được là 1 trội : 1 lặn."
   },
   {
     "id": "Sci9_W33_Q9",
@@ -7149,17 +7149,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một vật khối lượng 1 kg được thả rơi tự do từ độ cao 10 m (g=10, bỏ qua sức cản). Vận tốc khi chạm đất là bao nhiêu?",
+    "question": "Một vật có khối lượng 2 kg được ném thẳng đứng lên cao với vận tốc đầu 10 m/s (g = 10 m/s², bỏ qua sức cản). Độ cao cực đại vật đạt được là bao nhiêu?",
     "options": [
-      "100 m/s",
-      "20 m/s",
-      "~14,1 m/s",
-      "10 m/s"
+      "10 m",
+      "20 m",
+      "2,5 m",
+      "5 m"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "~14,1 m/s",
-    "hint": "Bảo toàn cơ năng: v = căn(2gh).",
-    "explanation": "v = √(2×10×10) ≈ 14,1 m/s."
+    "correctIndex": 3,
+    "correctAnswer": "5 m",
+    "hint": "Bảo toàn cơ năng: ½·m·v² = m·g·h_max.",
+    "explanation": "Bước 1: Áp dụng định luật bảo toàn cơ năng giữa vị trí ném (chỉ có Wđ) và đỉnh cao nhất (chỉ có Wt): ½·m·v² = m·g·h_max.\nBước 2: Rút gọn m hai vế: h_max = v² / (2g).\nBước 3: Thay số: h_max = 10² / (2 × 10) = 100 / 20 = 5 m."
   },
   {
     "id": "Sci9_W33_Q10",
@@ -7170,17 +7170,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao mạ kẽm lên sắt giúp bảo vệ sắt khỏi gỉ sét hiệu quả hơn sơn phủ thông thường?",
+    "question": "Nguyên liệu nào sau đây được dùng trực tiếp để lên men sản xuất rượu etylic (ethanol) theo phương pháp sinh hoá truyền thống?",
     "options": [
-      "Vì mạ kẽm không có tác dụng bảo vệ nào",
-      "Vì kẽm hoàn toàn không phản ứng với oxy và nước",
-      "Vì lớp sơn luôn bền hơn lớp mạ kẽm",
-      "Vì kẽm hoạt động mạnh hơn sắt, bị ăn mòn trước để bảo vệ sắt bên trong"
+      "Tinh bột (gạo, sắn, ngô) hoặc đường glucose",
+      "Đá vôi (CaCO₃)",
+      "Khí metan (CH₄)",
+      "Sắt và đồng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì kẽm hoạt động mạnh hơn sắt, bị ăn mòn trước để bảo vệ sắt bên trong",
-    "hint": "Bảo vệ điện hoá.",
-    "explanation": "Kẽm bị ăn mòn trước để bảo vệ sắt bên trong."
+    "correctIndex": 0,
+    "correctAnswer": "Tinh bột (gạo, sắn, ngô) hoặc đường glucose",
+    "hint": "Rượu gạo được nấu từ nông sản giàu chất gì?",
+    "explanation": "Bước 1: Nhớ phương trình lên men rượu: C₆H₁₂O₆ → (men rượu) 2C₂H₅OH + 2CO₂↑.\nBước 2: Nguồn glucose có sẵn hoặc thuỷ phân từ tinh bột (gạo, ngô, khoai, sắn) nhờ vi sinh vật lên men.\nBước 3: Chọn Tinh bột (gạo, sắn, ngô) hoặc đường glucose."
   },
   {
     "id": "Sci9_W34_Q1",
@@ -7191,17 +7191,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cơ năng của một vật là tổng của những dạng năng lượng nào?",
+    "question": "Lực nào tác dụng lên vật rơi tự do khi bỏ qua sức cản không khí, giúp cơ năng được bảo toàn?",
     "options": [
-      "Động năng và thế năng",
-      "Nhiệt năng và hoá năng",
-      "Động năng và nhiệt năng",
-      "Thế năng và điện năng"
+      "Trọng lực",
+      "Lực ma sát trượt",
+      "Lực đẩy Ác-si-mét",
+      "Lực điện từ"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Động năng và thế năng",
-    "hint": "Cơ năng = Wđ + Wt.",
-    "explanation": "Cơ năng bằng tổng động năng và thế năng."
+    "correctAnswer": "Trọng lực",
+    "hint": "Vật rơi tự do chỉ chịu tác dụng của lực hút Trái Đất.",
+    "explanation": "Bước 1: Phân tích các lực tác dụng lên vật khi rơi tự do trong chân không (hoặc bỏ qua lực cản).\nBước 2: Vật chỉ chịu duy nhất trọng lực (lực thế), không có lực cản hay ma sát sinh công hao phí.\nBước 3: Nhờ đó cơ năng bảo toàn. Chọn Trọng lực."
   },
   {
     "id": "Sci9_W34_Q2",
@@ -7212,17 +7212,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chùm tia sáng song song sau khi qua thấu kính hội tụ sẽ như thế nào?",
+    "question": "Thấu kính phân kì được dùng phổ biến để chế tạo kính mắt khắc phục tật khúc xạ nào?",
     "options": [
-      "Bị phản xạ ngược lại",
-      "Vẫn song song như ban đầu",
-      "Phân kì ra xa nhau",
-      "Hội tụ tại một điểm (tiêu điểm)"
+      "Tật viễn thị",
+      "Tật cận thị",
+      "Bệnh đục thuỷ tinh thể",
+      "Tật mù màu"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Hội tụ tại một điểm (tiêu điểm)",
-    "hint": "Đặc trưng của thấu kính hội tụ.",
-    "explanation": "Chùm tia song song hội tụ tại tiêu điểm."
+    "correctIndex": 1,
+    "correctAnswer": "Tật cận thị",
+    "hint": "Mắt cận nhìn xa ảnh rơi trước màng lưới nên cần làm chùm tia phân kì bớt.",
+    "explanation": "Bước 1: Nhắc lại nguyên nhân tật cận thị: mắt hội tụ quá mạnh nên ảnh vật ở xa rơi trước màng lưới.\nBước 2: Đeo kính là thấu kính phân kì giúp tia sáng phân kì nhẹ trước khi vào mắt, đẩy ảnh lùi đúng về màng lưới.\nBước 3: Chọn Tật cận thị (tật viễn thị dùng thấu kính hội tụ)."
   },
   {
     "id": "Sci9_W34_Q3",
@@ -7233,17 +7233,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Menđen đã tiến hành thí nghiệm lai giống chủ yếu trên loài cây nào?",
+    "question": "Bệnh di truyền nào ở người có cơ chế di truyền liên kết với nhiễm sắc thể giới tính X (thường gặp ở nam giới nhiều hơn nữ giới)?",
     "options": [
-      "Cây ngô",
-      "Cây cà chua",
-      "Cây lúa",
-      "Cây đậu Hà Lan"
+      "Hội chứng Đao",
+      "Bệnh cảm cúm",
+      "Bệnh mù màu đỏ–lục (hoặc máu khó đông)",
+      "Bệnh cận thị do nhìn gần"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Cây đậu Hà Lan",
-    "hint": "Đậu Hà Lan dễ quan sát, phân biệt.",
-    "explanation": "Menđen thí nghiệm trên cây đậu Hà Lan."
+    "correctIndex": 2,
+    "correctAnswer": "Bệnh mù màu đỏ–lục (hoặc máu khó đông)",
+    "hint": "Nam giới có cặp NST giới tính XY nên chỉ cần 1 alen lặn trên X là biểu hiện bệnh.",
+    "explanation": "Bước 1: Nhớ các bệnh di truyền phổ biến ở người liên kết NST giới tính X.\nBước 2: Gen lặn gây bệnh mù màu đỏ–lục và máu khó đông nằm trên NST X; nam (XY) chỉ có 1 NST X nên dễ biểu hiện bệnh hơn nữ (XX).\nBước 3: Hội chứng Đao do thừa NST thường số 21. Chọn Bệnh mù màu đỏ–lục (hoặc máu khó đông)."
   },
   {
     "id": "Sci9_W34_Q4",
@@ -7254,17 +7254,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quần xã sinh vật là gì?",
+    "question": "Dấu hiệu nào sau đây giúp nhận biết một tập hợp sinh vật là quần thể (chứ không phải quần xã)?",
     "options": [
-      "Toàn bộ sinh vật và môi trường Trái Đất",
-      "Tập hợp các cá thể cùng loài",
-      "Tập hợp các quần thể của nhiều loài khác nhau trong một khu vực",
-      "Một loài sinh vật duy nhất"
+      "Gồm nhiều loài động vật và thực vật sống chung",
+      "Gồm các cá thể cùng loài sống trong khu vực nhất định",
+      "Bao gồm cả yếu tố đất, nước và khí hậu",
+      "Các cá thể không thể sinh sản tạo thế hệ mới"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tập hợp các quần thể của nhiều loài khác nhau trong một khu vực",
-    "hint": "Quần xã gồm nhiều quần thể của các loài khác nhau.",
-    "explanation": "Quần xã là tập hợp quần thể của nhiều loài khác nhau."
+    "correctIndex": 1,
+    "correctAnswer": "Gồm các cá thể cùng loài sống trong khu vực nhất định",
+    "hint": "Quần thể chỉ xét một loài duy nhất.",
+    "explanation": "Bước 1: So sánh định nghĩa quần thể, quần xã và hệ sinh thái.\nBước 2: Quần thể = các cá thể CÙNG LOÀI, cùng sống trong không gian–thời gian nhất định và có khả năng sinh sản.\nBước 3: Nhiều loài là quần xã; cộng thêm vô sinh là hệ sinh thái. Chọn phương án thứ hai."
   },
   {
     "id": "Sci9_W34_Q5",
@@ -7275,17 +7275,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao người bị viễn thị cần đeo kính có thấu kính hội tụ?",
+    "question": "Một vật thật đặt trước thấu kính hội tụ tiêu cự f = 10 cm, cách thấu kính d = 15 cm. Ảnh tạo ra là loại ảnh gì?",
     "options": [
-      "Vì kính hội tụ làm giảm khả năng hội tụ của mắt",
-      "Vì kính hội tụ không có tác dụng gì",
-      "Vì kính hội tụ giúp mắt nhìn xa tốt hơn",
-      "Vì kính hội tụ giúp tăng khả năng hội tụ ánh sáng, hỗ trợ mắt nhìn rõ vật gần"
+      "Ảnh ảo, cùng chiều, lớn hơn vật",
+      "Ảnh thật, ngược chiều, lớn hơn vật",
+      "Ảnh thật, ngược chiều, nhỏ hơn vật",
+      "Ảnh ảo, ngược chiều, nhỏ hơn vật"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì kính hội tụ giúp tăng khả năng hội tụ ánh sáng, hỗ trợ mắt nhìn rõ vật gần",
-    "hint": "Mắt viễn thị hội tụ yếu với vật gần.",
-    "explanation": "Kính hội tụ hỗ trợ mắt viễn thị nhìn rõ vật gần."
+    "correctIndex": 1,
+    "correctAnswer": "Ảnh thật, ngược chiều, lớn hơn vật",
+    "hint": "So sánh d = 15 cm với f = 10 cm và 2f = 20 cm.",
+    "explanation": "Bước 1: So sánh khoảng cách vật d với tiêu cự f: ta có f = 10 cm < d = 15 cm < 2f = 20 cm.\nBước 2: Khi vật nằm trong khoảng từ f đến 2f trước thấu kính hội tụ, thấu kính tạo ảnh thật và ngược chiều với vật.\nBước 3: Kiểm tra công thức thấu kính: 1/d' = 1/10 − 1/15 = 1/30 ⇒ d' = 30 cm > d nên ảnh lớn hơn vật."
   },
   {
     "id": "Sci9_W34_Q6",
@@ -7306,7 +7306,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì axit axetic phản ứng với amin gây mùi tanh tạo muối không mùi",
     "hint": "Amin có tính bazơ nhẹ, phản ứng với axit.",
-    "explanation": "Axit axetic phản ứng với amin tạo muối tan, không mùi."
+    "explanation": "Bước 1: Mùi tanh của cá chủ yếu do các hợp chất amin (tính bazơ yếu) gây ra.\nBước 2: Axit axetic trong giấm có tính axit, phản ứng trung hoà với amin.\nBước 3: Phản ứng tạo muối tan không mùi tanh, giúp khử mùi hiệu quả."
   },
   {
     "id": "Sci9_W34_Q7",
@@ -7317,17 +7317,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Ở người, mắt nâu (A) trội so với mắt xanh (a). Bố mẹ đều dị hợp Aa x Aa. Xác suất con mắt xanh là bao nhiêu?",
+    "question": "Ở đậu Hà Lan, hạt vàng (A) trội hoàn toàn so với hạt xanh (a). Khi lai cây hạt vàng dị hợp (Aa) với cây hạt vàng thuần chủng (AA), tỉ lệ kiểu hình đời con là gì?",
     "options": [
-      "25%",
-      "75%",
-      "50%",
-      "100%"
+      "100% hạt vàng",
+      "75% hạt vàng : 25% hạt xanh",
+      "50% hạt vàng : 50% hạt xanh",
+      "100% hạt xanh"
     ],
     "correctIndex": 0,
-    "correctAnswer": "25%",
-    "hint": "Aa x Aa cho tỉ lệ 1AA:2Aa:1aa.",
-    "explanation": "Chỉ kiểu gen aa (1/4) biểu hiện mắt xanh."
+    "correctAnswer": "100% hạt vàng",
+    "hint": "Cây AA chỉ cho giao tử A.",
+    "explanation": "Bước 1: Viết giao tử của P: Aa tạo (½ A : ½ a); AA chỉ tạo giao tử (1 A).\nBước 2: Tổ hợp đời con F₁: ½ AA : ½ Aa.\nBước 3: Vì cả AA và Aa đều có alen trội A nên 100% cá thể đời con đều có kiểu hình hạt vàng."
   },
   {
     "id": "Sci9_W34_Q8",
@@ -7348,7 +7348,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 3,
     "correctAnswer": "Vì cung cấp nguồn gen quý cho y học, nông nghiệp và duy trì cân bằng hệ sinh thái",
     "hint": "Nguồn gen quý và dịch vụ sinh thái.",
-    "explanation": "Đa dạng sinh học cung cấp nguồn gen và duy trì dịch vụ sinh thái quan trọng."
+    "explanation": "Bước 1: Xem xét lợi ích kép của đa dạng sinh học đối với con người.\nBước 2: Nó cung cấp nguồn gen quý cho y học, nông nghiệp và duy trì các dịch vụ sinh thái (nước sạch, không khí trong lành, khí hậu ổn định).\nBước 3: Đó là nền tảng cho phát triển bền vững."
   },
   {
     "id": "Sci9_W34_Q9",
@@ -7359,17 +7359,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một đoạn mạch gồm R1 = 4 Ω nối tiếp với cụm (R2 = 6 Ω song song R3 = 3 Ω). Điện trở tương đương của toàn mạch là bao nhiêu?",
+    "question": "Một ấm điện 220 V – 1100 W mắc vào đúng hiệu điện thế 220 V. Điện trở của dây đốt nóng trong ấm là bao nhiêu?",
     "options": [
       "22 Ω",
-      "13 Ω",
-      "6 Ω",
-      "4 Ω"
+      "44 Ω",
+      "11 Ω",
+      "5 Ω"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "6 Ω",
-    "hint": "Tính cụm song song trước rồi cộng nối tiếp.",
-    "explanation": "R23 = 2Ω, Rtđ = 4 + 2 = 6 Ω."
+    "correctIndex": 1,
+    "correctAnswer": "44 Ω",
+    "hint": "Áp dụng công thức R = U² / P.",
+    "explanation": "Bước 1: Ghi dữ kiện định mức: U = 220 V; P = 1100 W.\nBước 2: Từ P = U² / R, suy ra R = U² / P = 220² / 1100.\nBước 3: Tính toán: 48400 / 1100 = 44 Ω (cách khác: I = P/U = 5 A ⇒ R = U/I = 220/5 = 44 Ω)."
   },
   {
     "id": "Sci9_W34_Q10",
@@ -7390,7 +7390,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì mang nguồn gen quý, thích nghi tốt với địa phương, là nguyên liệu cho chọn giống tương lai",
     "hint": "Nguồn gen quý về khả năng thích nghi.",
-    "explanation": "Giống bản địa mang gen quý cho công tác chọn giống tương lai."
+    "explanation": "Bước 1: Giống bản địa trải qua quá trình thích nghi tự nhiên lâu đời với khí hậu, đất đai và sâu bệnh địa phương.\nBước 2: Chúng lưu giữ nhiều gen quý hiếm mà giống lai đồng nhất năng suất cao có thể thiếu.\nBước 3: Bảo tồn chúng giúp dự trữ nguyên liệu di truyền quý cho chọn giống tương lai."
   },
   {
     "id": "Sci9_W35_Q1",
@@ -7401,17 +7401,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đơn vị của công suất là gì?",
+    "question": "Đơn vị đo điện trở trong hệ đo lường quốc tế SI là gì?",
     "options": [
-      "Niu-tơn (N)",
-      "Giây (s)",
-      "Oát (W)",
-      "Jun (J)"
+      "Vôn (V)",
+      "Ampe (A)",
+      "Ôm (Ω)",
+      "Oát (W)"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Oát (W)",
-    "hint": "Đơn vị công suất trong hệ SI.",
-    "explanation": "Đơn vị của công suất là Oát (W)."
+    "correctAnswer": "Ôm (Ω)",
+    "hint": "Kí hiệu đơn vị là chữ cái Hy Lạp Ω.",
+    "explanation": "Bước 1: Đối chiếu đại lượng và đơn vị chuẩn trong hệ SI.\nBước 2: Vôn (V) đo hiệu điện thế; Ampe (A) đo cường độ dòng điện; Oát (W) đo công suất; Ôm (Ω) đo điện trở.\nBước 3: Chọn Ôm (Ω)."
   },
   {
     "id": "Sci9_W35_Q2",
@@ -7422,17 +7422,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Máy phát điện hoạt động dựa trên nguyên lí nào?",
+    "question": "Để tạo ra dòng điện cảm ứng trong một cuộn dây dẫn kín bằng thanh nam châm, ta cần thực hiện thao tác nào?",
     "options": [
-      "Định luật bảo toàn khối lượng",
-      "Hiện tượng cảm ứng điện từ",
-      "Hiện tượng nhiễm điện do cọ xát",
-      "Hiện tượng khúc xạ ánh sáng"
+      "Đưa nam châm ra vào cuộn dây liên tục",
+      "Đặt nam châm nằm yên bên trong cuộn dây",
+      "Gắn nam châm cố định sát mặt ngoài cuộn dây",
+      "Cắt hở một đầu của cuộn dây dẫn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Hiện tượng cảm ứng điện từ",
-    "hint": "Máy phát điện dùng cảm ứng điện từ.",
-    "explanation": "Máy phát điện hoạt động dựa trên cảm ứng điện từ."
+    "correctIndex": 0,
+    "correctAnswer": "Đưa nam châm ra vào cuộn dây liên tục",
+    "hint": "Từ thông qua mạch kín phải biến thiên theo thời gian.",
+    "explanation": "Bước 1: Nhớ điều kiện xuất hiện dòng điện cảm ứng: mạch phải kín và số đường sức từ (từ thông) xuyên qua mạch phải biến thiên.\nBước 2: Đưa nam châm ra vào cuộn dây liên tục làm từ thông tăng giảm liên tục ⇒ xuất hiện dòng điện cảm ứng.\nBước 3: Đặt yên hoặc để hở mạch đều không có dòng điện cảm ứng. Chọn phương án đầu tiên."
   },
   {
     "id": "Sci9_W35_Q3",
@@ -7443,17 +7443,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hợp kim là gì?",
+    "question": "Chất nào sau đây có khả năng tham gia phản ứng thuỷ phân trong môi trường kiềm (NaOH) đun nóng để sản xuất xà phòng?",
     "options": [
-      "Một nguyên tố kim loại tinh khiết duy nhất",
-      "Một hợp chất hữu cơ chứa cacbon",
-      "Vật liệu kim loại tạo ra bằng cách trộn kim loại với nguyên tố khác",
-      "Một loại phi kim đặc biệt"
+      "Metan (CH₄)",
+      "Chất béo (triglyceride)",
+      "Rượu etylic (C₂H₅OH)",
+      "Khí clo (Cl₂)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vật liệu kim loại tạo ra bằng cách trộn kim loại với nguyên tố khác",
-    "hint": "Hợp kim cải thiện tính chất kim loại.",
-    "explanation": "Hợp kim là vật liệu trộn kim loại với nguyên tố khác."
+    "correctIndex": 1,
+    "correctAnswer": "Chất béo (triglyceride)",
+    "hint": "Phản ứng xà phòng hoá là phản ứng đặc trưng của chất béo.",
+    "explanation": "Bước 1: Nhớ định nghĩa phản ứng xà phòng hoá.\nBước 2: Chất béo (este của glixerol và axit béo) khi đun nóng với dung dịch NaOH/KOH sẽ bị thuỷ phân tạo glixerol và muối natri/kali của axit béo (xà phòng).\nBước 3: Chọn Chất béo (triglyceride)."
   },
   {
     "id": "Sci9_W35_Q4",
@@ -7464,17 +7464,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Gen là gì?",
+    "question": "Trong quá trình phát sinh giao tử của tế bào sinh dục (2n), cơ chế nào giúp giảm bộ NST từ lưỡng bội (2n) xuống đơn bội (n)?",
     "options": [
-      "Một loại protein không liên quan tới di truyền",
-      "Một đoạn ADN mang thông tin quy định một tính trạng hoặc protein",
-      "Một loại tế bào đặc biệt",
-      "Toàn bộ nhiễm sắc thể của một loài"
+      "Nguyên phân",
+      "Thụ tinh",
+      "Giảm phân",
+      "Tự nhân đôi DNA"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Một đoạn ADN mang thông tin quy định một tính trạng hoặc protein",
-    "hint": "Gen là đơn vị di truyền cơ bản.",
-    "explanation": "Gen là đoạn ADN mang thông tin di truyền."
+    "correctIndex": 2,
+    "correctAnswer": "Giảm phân",
+    "hint": "Quá trình này tạo ra trứng hoặc tinh trùng mang n NST.",
+    "explanation": "Bước 1: Phân biệt các cơ chế duy trì bộ NST qua các thế hệ.\nBước 2: Giảm phân gồm 2 lần phân bào liên tiếp (chỉ 1 lần nhân đôi NST), giảm bộ NST từ 2n xuống n trong giao tử.\nBước 3: Thụ tinh khôi phục 2n; nguyên phân giữ nguyên 2n. Chọn Giảm phân."
   },
   {
     "id": "Sci9_W35_Q5",
@@ -7485,17 +7485,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Một máy thực hiện công 3000 J trong 60 giây. Công suất của máy là bao nhiêu?",
+    "question": "Một máy nâng hàng dùng lực 600 N kéo kiện hàng lên cao 5 m trong 15 giây. Công suất có ích của máy là bao nhiêu?",
     "options": [
-      "180000 W",
-      "50 W",
-      "3060 W",
-      "0,02 W"
+      "200 W",
+      "3000 W",
+      "180 W",
+      "900 W"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "50 W",
-    "hint": "Áp dụng P = A/t.",
-    "explanation": "P = 3000/60 = 50 W."
+    "correctIndex": 0,
+    "correctAnswer": "200 W",
+    "hint": "Tính công A = F·h trước, sau đó chia cho thời gian t = 15 s.",
+    "explanation": "Bước 1: Tính công có ích thực hiện: A = F·h = 600 × 5 = 3000 J.\nBước 2: Tính công suất có ích: P = A / t = 3000 / 15 = 200 W.\nBước 3: Đối chiếu các đáp án, chọn 200 W."
   },
   {
     "id": "Sci9_W35_Q6",
@@ -7516,7 +7516,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 2,
     "correctAnswer": "Đây là nguyên lí của kính lúp",
     "hint": "Nguyên lí kính lúp.",
-    "explanation": "Vật trong khoảng tiêu cự cho ảnh ảo, cùng chiều, lớn hơn - nguyên lí kính lúp."
+    "explanation": "Bước 1: Khi vật đặt trong khoảng tiêu cự (d < f) của thấu kính hội tụ, chùm tia ló phân kì nhưng đường kéo dài cắt nhau cùng phía với vật.\nBước 2: Ảnh thu được là ảnh ảo, cùng chiều và lớn hơn vật, giúp quan sát rõ chi tiết vật nhỏ.\nBước 3: Đây chính là nguyên lí hoạt động của kính lúp. Chọn Đây là nguyên lí của kính lúp."
   },
   {
     "id": "Sci9_W35_Q7",
@@ -7537,7 +7537,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 1,
     "correctAnswer": "Vì nguyên tử khác loại cản trở sự trượt của các lớp nguyên tử, tăng độ cứng, bền",
     "hint": "Nguyên tử lạ cản trở sự trượt của lớp nguyên tử.",
-    "explanation": "Hợp kim có độ cứng, bền tốt hơn nhờ cản trở sự trượt của các lớp nguyên tử."
+    "explanation": "Bước 1: Trong hợp kim, các nguyên tử nguyên tố khác loại xen vào mạng tinh thể của kim loại chính.\nBước 2: Sự khác biệt về kích thước nguyên tử làm cản trở các lớp nguyên tử trượt lên nhau khi chịu lực.\nBước 3: Nhờ đó hợp kim thường cứng và bền cơ học hơn kim loại nguyên chất."
   },
   {
     "id": "Sci9_W35_Q8",
@@ -7558,7 +7558,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì khai thác vượt tốc độ tái tạo có thể làm sụp đổ quần thể, ảnh hưởng nguồn lợi lâu dài",
     "hint": "Khai thác vượt tốc độ tái tạo tự nhiên.",
-    "explanation": "Cần quản lí dựa trên khả năng tái tạo để tránh sụp đổ quần thể."
+    "explanation": "Bước 1: Các đặc trưng quần thể (tỉ lệ sinh, mật độ, cấu trúc tuổi) cho biết khả năng tái tạo tự nhiên của đàn thuỷ sản.\nBước 2: Nếu khai thác vượt quá tốc độ tái tạo tự nhiên, số lượng cá thể sẽ giảm mạnh và quần thể có nguy cơ sụp đổ.\nBước 3: Quản lí theo cơ sở khoa học giúp bảo vệ nguồn lợi thuỷ sản lâu dài."
   },
   {
     "id": "Sci9_W35_Q9",
@@ -7569,17 +7569,17 @@ export const QUESTION_BANK_SCI9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Hai điện trở R1 = 6 Ω và R2 = 3 Ω mắc song song. Điện trở tương đương của đoạn mạch là bao nhiêu?",
+    "question": "Một đoạn mạch gồm R₁ = 10 Ω mắc song song với R₂ = 15 Ω, đặt vào hiệu điện thế U = 12 V. Cường độ dòng điện chạy qua mạch chính là bao nhiêu?",
     "options": [
-      "18 Ω",
-      "2 Ω",
-      "4,5 Ω",
-      "9 Ω"
+      "0,48 A",
+      "1,2 A",
+      "2 A",
+      "3 A"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "2 Ω",
-    "hint": "1/Rtđ = 1/R1 + 1/R2.",
-    "explanation": "Rtđ = 2 Ω."
+    "correctIndex": 2,
+    "correctAnswer": "2 A",
+    "hint": "Tính Rtđ = (R₁·R₂)/(R₁+R₂) rồi tính I = U / Rtđ.",
+    "explanation": "Bước 1: Tính điện trở tương đương mạch song song: Rtđ = (R₁ × R₂) / (R₁ + R₂) = (10 × 15) / (10 + 15) = 150 / 25 = 6 Ω.\nBước 2: Áp dụng định luật Ohm cho toàn mạch: I = U / Rtđ = 12 / 6 = 2 A.\nBước 3: Kiểm tra lại bằng tổng các nhánh: I₁ = 12/10 = 1,2 A; I₂ = 12/15 = 0,8 A ⇒ I = 1,2 + 0,8 = 2 A."
   },
   {
     "id": "Sci9_W35_Q10",
@@ -7600,7 +7600,7 @@ export const QUESTION_BANK_SCI9 = [
     "correctIndex": 0,
     "correctAnswer": "Vì tạo đa dạng di truyền, qua chọn lọc tự nhiên đột biến có lợi được giữ lại và nhân rộng",
     "hint": "Chọn lọc tự nhiên giữ lại đột biến có lợi qua thời gian.",
-    "explanation": "Đột biến tạo đa dạng di truyền, là nguyên liệu cho tiến hoá."
+    "explanation": "Bước 1: Dù đa số đột biến là trung tính hoặc có hại, chúng vẫn tạo ra nguồn biến dị di truyền mới cho quần thể.\nBước 2: Chọn lọc tự nhiên loại bỏ các đột biến có hại và giữ lại, nhân rộng các đột biến có lợi qua nhiều thế hệ.\nBước 3: Vì thế đột biến là nguồn nguyên liệu quan trọng của tiến hoá."
   }
 ];
 

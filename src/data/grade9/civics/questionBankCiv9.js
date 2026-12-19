@@ -1936,17 +1936,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lí tưởng sống là gì?",
+    "question": "Biểu hiện cụ thể nào dưới đây phản ánh đúng việc học sinh lớp 9 biết sống có lí tưởng?",
     "options": [
-      "Mục đích cao đẹp mà mỗi người mong muốn đạt được, có ý nghĩa với bản thân và xã hội",
-      "Chỉ là mục tiêu về vật chất, tiền bạc",
-      "Chỉ là ước mơ viển vông, không cần thực hiện",
-      "Không có bất kì ý nghĩa nào đối với cuộc sống"
+      "Sống thụ động, chờ cha mẹ và thầy cô quyết định toàn bộ con đường tương lai của bản thân",
+      "Chỉ tập trung làm giàu nhanh chóng bằng mọi cách mà không quan tâm đến lợi ích chung",
+      "Đặt ra những ước mơ thật lớn lao nhưng thường xuyên bỏ dở việc học và sinh hoạt thiếu kỉ luật",
+      "Chủ động đặt mục tiêu học tập rõ ràng, rèn luyện đạo đức và tích cực đóng góp cho tập thể"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Mục đích cao đẹp mà mỗi người mong muốn đạt được, có ý nghĩa với bản thân và xã hội",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Lí tưởng sống là mục đích cao đẹp, cách sống và mục tiêu mà mỗi người khát khao muốn đạt tới, có ý nghĩa với bản thân và cộng đồng."
+    "correctIndex": 3,
+    "correctAnswer": "Chủ động đặt mục tiêu học tập rõ ràng, rèn luyện đạo đức và tích cực đóng góp cho tập thể",
+    "hint": "Nhớ lại biểu hiện của người sống có lí tưởng ở tuần 1 và tuần 2.",
+    "explanation": "Học sinh lớp 9 sống có lí tưởng cần biến mục tiêu tốt đẹp thành hành động cụ thể: học tập có kế hoạch, rèn luyện đạo đức và sẵn sàng đóng góp cho tập thể, cộng đồng."
   },
   {
     "id": "Civ9_W9_Q2",
@@ -1957,17 +1957,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khoan dung là gì?",
+    "question": "Khi bạn cùng lớp mắc lỗi nhưng đã thành thật nhận lỗi và sửa chữa, cách ứng xử nào thể hiện lòng khoan dung?",
     "options": [
-      "Rộng lòng tha thứ, tôn trọng và thông cảm với người khác, không định kiến, hẹp hòi",
-      "Hoàn toàn không quan tâm đến cảm xúc, suy nghĩ của người khác",
-      "Luôn tìm cách trừng phạt nghiêm khắc mọi lỗi lầm của người khác",
-      "Chỉ bao che, dung túng cho mọi hành vi sai trái của người khác"
+      "Nhắc lại lỗi lầm cũ trước cả lớp mỗi khi thảo luận để bạn luôn cảm thấy xấu hổ",
+      "Bỏ qua hoàn toàn mọi sai phạm dù nghiêm trọng và khuyến khích bạn tiếp tục che giấu lỗi",
+      "Lắng nghe lời giải thích, chấp nhận lời xin lỗi và tạo cơ hội để bạn khắc phục khuyết điểm",
+      "Cắt đứt quan hệ và kêu gọi các bạn khác trong lớp không nói chuyện với người mắc lỗi"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Rộng lòng tha thứ, tôn trọng và thông cảm với người khác, không định kiến, hẹp hòi",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "Khoan dung là rộng lòng tha thứ, tôn trọng và thông cảm với người khác, không định kiến, hẹp hòi."
+    "correctIndex": 2,
+    "correctAnswer": "Lắng nghe lời giải thích, chấp nhận lời xin lỗi và tạo cơ hội để bạn khắc phục khuyết điểm",
+    "hint": "Ôn lại biểu hiện đúng đắn của khoan dung ở tuần 3 và tuần 4.",
+    "explanation": "Khoan dung là rộng lòng tha thứ cho người khác khi họ biết hối cải và sửa chữa lỗi lầm, đồng thời khích lệ họ tiến bộ hơn chứ không định kiến hay bao che sai phạm."
   },
   {
     "id": "Civ9_W9_Q3",
@@ -1978,17 +1978,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hoạt động cộng đồng là gì?",
+    "question": "Hành động nào sau đây của học sinh là đóng góp thiết thực cho hoạt động cộng đồng ở địa phương?",
     "options": [
-      "Chỉ là hoạt động vui chơi, giải trí cá nhân đơn thuần",
-      "Chỉ dành riêng cho người lớn, không liên quan đến học sinh",
-      "Chỉ có ý nghĩa đối với một cá nhân duy nhất tham gia",
-      "Những hoạt động được tổ chức nhằm mang lại lợi ích chung cho một nhóm người, khu dân cư hoặc xã hội"
+      "Nhờ người thân làm thay toàn bộ phần việc được phân công khi lớp tổ chức chiến dịch tình nguyện",
+      "Tham gia dọn dẹp vệ sinh khu dân cư, tuyên truyền phân loại rác và giúp đỡ gia đình khó khăn",
+      "Đăng tải hình ảnh hoạt động thiện nguyện cũ lên mạng xã hội chỉ để nhận lời khen ngợi",
+      "Chỉ tham gia sinh hoạt cộng đồng khi có phần thưởng vật chất hoặc được cộng điểm thi đua"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Những hoạt động được tổ chức nhằm mang lại lợi ích chung cho một nhóm người, khu dân cư hoặc xã hội",
-    "hint": "Đã học ở tuần 5.",
-    "explanation": "Hoạt động cộng đồng nhằm mang lại lợi ích chung cho một nhóm người, khu dân cư hoặc toàn xã hội."
+    "correctIndex": 1,
+    "correctAnswer": "Tham gia dọn dẹp vệ sinh khu dân cư, tuyên truyền phân loại rác và giúp đỡ gia đình khó khăn",
+    "hint": "Xem lại các hình thức tham gia hoạt động cộng đồng tự nguyện ở tuần 5.",
+    "explanation": "Hoạt động cộng đồng thiết thực phải xuất phát từ tinh thần tự nguyện, trách nhiệm và mang lại lợi ích cụ thể cho môi trường sống cũng như những người xung quanh."
   },
   {
     "id": "Civ9_W9_Q4",
@@ -1999,17 +1999,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khách quan là gì?",
+    "question": "Điểm khác biệt cơ bản giữa nhận xét khách quan và nhận xét chủ quan là gì?",
     "options": [
-      "Nhìn nhận, đánh giá sự việc đúng như bản chất vốn có của nó, không để tình cảm, định kiến cá nhân chi phối",
-      "Chỉ nhìn nhận sự việc theo cảm tính, thiên vị cá nhân",
-      "Luôn thay đổi quan điểm tuỳ theo lợi ích riêng của bản thân",
-      "Chỉ tin vào những gì mình muốn tin mà không cần xem xét thực tế"
+      "Nhận xét khách quan không bao giờ cần kiểm chứng thông tin, còn chủ quan luôn dựa vào số liệu thực tế",
+      "Nhận xét khách quan dựa trên sự thật và bằng chứng rõ ràng, còn chủ quan bị chi phối bởi cảm tính cá nhân",
+      "Nhận xét khách quan do người đứng đầu tập thể quyết định, còn chủ quan là ý kiến của số đông",
+      "Nhận xét khách quan chỉ tập trung nêu khuyết điểm, còn nhận xét chủ quan chỉ đưa ra lời khen ngợi"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nhìn nhận, đánh giá sự việc đúng như bản chất vốn có của nó, không để tình cảm, định kiến cá nhân chi phối",
-    "hint": "Đã học ở tuần 7.",
-    "explanation": "Khách quan là nhìn nhận, đánh giá sự việc đúng như bản chất vốn có, không để tình cảm, định kiến chi phối."
+    "correctIndex": 1,
+    "correctAnswer": "Nhận xét khách quan dựa trên sự thật và bằng chứng rõ ràng, còn chủ quan bị chi phối bởi cảm tính cá nhân",
+    "hint": "Ôn lại khái niệm khách quan đã học ở tuần 7.",
+    "explanation": "Khách quan là nhìn nhận sự vật, hiện tượng đúng như thực tế vốn có, dựa trên bằng chứng và tiêu chí rõ ràng, không thiên vị hay áp đặt cảm xúc cá nhân."
   },
   {
     "id": "Civ9_W9_Q5",
@@ -2083,17 +2083,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Phân tích mối quan hệ giữa việc thực hiện tốt trách nhiệm học tập, rèn luyện ở lứa tuổi học sinh với khả năng hiện thực hoá lí tưởng sống trong tương lai.",
+    "question": "Trong một dự án nhóm cuối kì, hai thành viên có hoàn cảnh khó khăn phải nghỉ học vài buổi để phụ giúp gia đình, còn một thành viên khác lại tự ý bỏ họp nhóm đi chơi dù có đủ điều kiện. Nhóm trưởng cần đánh giá mức độ đóng góp như thế nào để vừa bảo đảm tính khách quan, vừa thể hiện sự công bằng?",
     "options": [
-      "Việc học tập, rèn luyện ở hiện tại sẽ luôn cản trở khả năng thực hiện lí tưởng sống trong tương lai",
-      "Chỉ cần có lí tưởng sống cao đẹp là đã đủ để thành công, không cần phải học tập hay rèn luyện gì",
-      "Việc học tập, rèn luyện ở hiện tại hoàn toàn không có mối liên hệ nào với khả năng thực hiện lí tưởng sống trong tương lai",
-      "Việc thực hiện tốt trách nhiệm học tập, rèn luyện đạo đức ở hiện tại là bước chuẩn bị nền tảng quan trọng về tri thức, kĩ năng và phẩm chất đạo đức, tạo tiền đề vững chắc để thực hiện thành công lí tưởng sống trong tương lai"
+      "Cho điểm cao cho bạn thân dù bạn đó bỏ họp, còn hai bạn hoàn cảnh khó khăn phải tự bù toàn bộ phần việc còn lại",
+      "Căn cứ vào kết quả công việc thực tế và xét đến lí do, thái độ trách nhiệm khác nhau của từng thành viên để ghi nhận và nhắc nhở hợp lí",
+      "Trừ điểm nặng cả hai bạn có hoàn cảnh khó khăn giống hệt người tự ý bỏ họp vì chỉ đếm số buổi vắng mặt",
+      "Chấm điểm bằng nhau cho cả ba người để tránh gây tranh cãi và giữ không khí hoà thuận tạm thời trong nhóm"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Việc thực hiện tốt trách nhiệm học tập, rèn luyện đạo đức ở hiện tại là bước chuẩn bị nền tảng quan trọng về tri thức, kĩ năng và phẩm chất đạo đức, tạo tiền đề vững chắc để thực hiện thành công lí tưởng sống trong tương lai",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Quá trình học tập, rèn luyện hiện tại là sự chuẩn bị, tích luỹ nền tảng cần thiết cho việc hiện thực hoá lí tưởng sống về sau."
+    "correctIndex": 1,
+    "correctAnswer": "Căn cứ vào kết quả công việc thực tế và xét đến lí do, thái độ trách nhiệm khác nhau của từng thành viên để ghi nhận và nhắc nhở hợp lí",
+    "hint": "Kết hợp kiến thức về khách quan, công bằng và xem xét hoàn cảnh cụ thể ở tuần 7–8.",
+    "explanation": "Đánh giá khách quan, công bằng không phải là cào bằng hay cứng nhắc. Nhóm trưởng cần dựa vào dữ liệu thực tế về đóng góp công việc, phân biệt giữa lí do chính đáng (hoàn cảnh khó khăn nhưng vẫn có trách nhiệm) với hành vi thiếu kỉ luật (tự ý bỏ họp đi chơi) để đưa ra nhận xét và phương án hỗ trợ phù hợp."
   },
   {
     "id": "Civ9_W9_Q9",
@@ -3616,17 +3616,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lí tưởng sống là gì?",
+    "question": "Trong học tập và rèn luyện hằng ngày, học sinh cần tránh quan niệm sai lầm nào khi xác định lí tưởng sống?",
     "options": [
-      "Chỉ là ước mơ viển vông, không cần thực hiện",
-      "Mục đích cao đẹp mà mỗi người mong muốn đạt được, có ý nghĩa với bản thân và xã hội",
-      "Không có bất kì ý nghĩa nào đối với cuộc sống",
-      "Chỉ là mục tiêu về vật chất, tiền bạc"
+      "Gắn mục tiêu nghề nghiệp tương lai với niềm đam mê lành mạnh và nhu cầu của đất nước",
+      "Cho rằng chỉ cần hưởng thụ cá nhân, không cần cống hiến hay quan tâm đến lợi ích của xã hội",
+      "Rèn luyện đồng thời cả tri thức văn hoá, kĩ năng thực hành lẫn phẩm chất đạo đức",
+      "Điều chỉnh kế hoạch hành động cho phù hợp với khả năng và điều kiện thực tế của bản thân"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Mục đích cao đẹp mà mỗi người mong muốn đạt được, có ý nghĩa với bản thân và xã hội",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Lí tưởng sống là mục đích cao đẹp mà mỗi người khát khao muốn đạt tới, có ý nghĩa với bản thân và cộng đồng."
+    "correctAnswer": "Cho rằng chỉ cần hưởng thụ cá nhân, không cần cống hiến hay quan tâm đến lợi ích của xã hội",
+    "hint": "Nhớ lại mối quan hệ giữa lợi ích cá nhân và cộng đồng trong lí tưởng sống ở tuần 1.",
+    "explanation": "Quan niệm sống thực dụng, ích kỉ, chỉ nghĩ đến hưởng thụ cá nhân là lệch lạc vì đi ngược lại bản chất cao đẹp của lí tưởng sống là gắn kết lợi ích cá nhân với lợi ích cộng đồng và xã hội."
   },
   {
     "id": "Civ9_W17_Q2",
@@ -3637,17 +3637,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hoà bình là gì?",
+    "question": "Ngày Quốc tế Hoà bình do Liên hợp quốc chọn hằng năm là ngày nào?",
     "options": [
-      "Tình trạng không có chiến tranh, xung đột vũ trang, con người được sống, học tập, lao động trong an toàn, ổn định",
-      "Chỉ là sự vắng mặt tạm thời của xung đột trong thời gian ngắn",
-      "Tình trạng luôn có chiến tranh liên miên giữa các quốc gia",
-      "Không có bất kì ý nghĩa gì đối với đời sống con người"
+      "Ngày 21 tháng 9",
+      "Ngày 1 tháng 6",
+      "Ngày 10 tháng 12",
+      "Ngày 5 tháng 6"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Tình trạng không có chiến tranh, xung đột vũ trang, con người được sống, học tập, lao động trong an toàn, ổn định",
-    "hint": "Đã học ở tuần 10.",
-    "explanation": "Hoà bình là tình trạng không có chiến tranh, xung đột, con người được sống trong an toàn, ổn định."
+    "correctAnswer": "Ngày 21 tháng 9",
+    "hint": "Đây là ngày lễ quốc tế gắn với chủ đề Bảo vệ hoà bình ở tuần 10.",
+    "explanation": "Liên hợp quốc chọn ngày 21 tháng 9 hằng năm làm Ngày Quốc tế Hoà bình nhằm thúc đẩy tinh thần đoàn kết, ngừng chiến tranh và xây dựng hoà bình bền vững trên toàn thế giới (ngày 10/12 là Ngày Nhân quyền Quốc tế, 1/6 là Ngày Quốc tế Thiếu nhi, 5/6 là Ngày Môi trường Thế giới)."
   },
   {
     "id": "Civ9_W17_Q3",
@@ -3658,17 +3658,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quản lí thời gian là gì?",
+    "question": "Trong ma trận quản lí thời gian theo mức độ ưu tiên, nhóm công việc nào cần được thực hiện ngay trước tiên?",
     "options": [
-      "Khả năng sắp xếp, sử dụng thời gian một cách hợp lí, khoa học để hoàn thành các mục tiêu, công việc đề ra",
-      "Là việc để cho thời gian trôi qua một cách tự nhiên, không cần sắp xếp gì",
-      "Chỉ là việc xem đồng hồ thường xuyên trong ngày",
-      "Chỉ dành cho người lớn, không cần thiết đối với học sinh"
+      "Công việc không quan trọng và không khẩn cấp",
+      "Công việc có thể uỷ thác hoặc trì hoãn sang tuần sau",
+      "Công việc không quan trọng nhưng mang tính giải trí cao",
+      "Công việc vừa quan trọng vừa khẩn cấp"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Khả năng sắp xếp, sử dụng thời gian một cách hợp lí, khoa học để hoàn thành các mục tiêu, công việc đề ra",
-    "hint": "Đã học ở tuần 12.",
-    "explanation": "Quản lí thời gian là khả năng sắp xếp, sử dụng thời gian hợp lí để hoàn thành mục tiêu đề ra."
+    "correctIndex": 3,
+    "correctAnswer": "Công việc vừa quan trọng vừa khẩn cấp",
+    "hint": "Ôn lại nguyên tắc xác định thứ tự ưu tiên khi quản lí thời gian ở tuần 12.",
+    "explanation": "Để sử dụng thời gian hiệu quả và tránh rơi vào khủng hoảng hạn chót, chúng ta cần giải quyết trước nhóm công việc vừa quan trọng vừa khẩn cấp, sau đó chủ động lên lịch cho nhóm công việc quan trọng nhưng chưa khẩn cấp."
   },
   {
     "id": "Civ9_W17_Q4",
@@ -3679,17 +3679,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thích ứng với thay đổi là gì?",
+    "question": "Yếu tố tâm lí nào giúp học sinh chủ động thích ứng với môi trường học tập mới khi chuyển từ cấp THCS lên THPT?",
     "options": [
-      "Là việc luôn từ chối, chống đối lại mọi sự thay đổi xảy ra trong cuộc sống",
-      "Chỉ là một khái niệm lí thuyết, không có ứng dụng thực tế nào",
-      "Là việc giữ nguyên cách suy nghĩ, hành động cũ dù hoàn cảnh đã thay đổi",
-      "Khả năng điều chỉnh suy nghĩ, hành vi để phù hợp với những hoàn cảnh, điều kiện mới phát sinh trong cuộc sống"
+      "Khăng khăng giữ nguyên thói quen cũ và từ chối hợp tác với những người bạn mới quen",
+      "Trông chờ hoàn toàn vào việc thầy cô mới phải điều chỉnh cách dạy theo ý muốn của từng cá nhân",
+      "Tự so sánh tiêu cực bản thân với người khác rồi thu mình lại trước mọi hoạt động của lớp",
+      "Giữ tinh thần cởi mở, sẵn sàng học hỏi phương pháp mới và tự tin tìm kiếm sự hỗ trợ khi cần"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Khả năng điều chỉnh suy nghĩ, hành vi để phù hợp với những hoàn cảnh, điều kiện mới phát sinh trong cuộc sống",
-    "hint": "Đã học ở tuần 14.",
-    "explanation": "Thích ứng với thay đổi là khả năng điều chỉnh linh hoạt suy nghĩ, hành vi phù hợp với hoàn cảnh mới."
+    "correctAnswer": "Giữ tinh thần cởi mở, sẵn sàng học hỏi phương pháp mới và tự tin tìm kiếm sự hỗ trợ khi cần",
+    "hint": "Liên hệ bài học về thích ứng với thay đổi ở tuần 14–15.",
+    "explanation": "Thái độ cởi mở, tích cực học hỏi và chủ động kết nối với thầy cô, bạn bè là chìa khoá giúp học sinh nhanh chóng hoà nhập và phát huy năng lực trong môi trường mới."
   },
   {
     "id": "Civ9_W17_Q5",
@@ -3700,17 +3700,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao khoan dung không đồng nghĩa với việc nhượng bộ, im lặng trước mọi hành vi vi phạm nghiêm trọng đạo đức, pháp luật?",
+    "question": "Vì sao khi tham gia các hoạt động thiện nguyện, học sinh cần chú ý lựa chọn hình thức phù hợp với lứa tuổi và khả năng của bản thân thay vì chạy theo phong trào?",
     "options": [
-      "Vì khoan dung và việc ngăn chặn hành vi sai trái hoàn toàn không có mối liên hệ nào",
-      "Vì khoan dung luôn đồng nghĩa với việc phải im lặng, chấp nhận mọi hành vi sai trái",
-      "Vì khoan dung là tha thứ cho những sai lầm có thể sửa chữa, chứ không phải dung túng, im lặng trước hành vi vi phạm nghiêm trọng cần được ngăn chặn, xử lí",
-      "Vì khoan dung chỉ áp dụng được đối với những hành vi vi phạm pháp luật nghiêm trọng"
+      "Vì học sinh trung học cơ sở không có khả năng đóng góp bất kì giá trị tích cực nào cho cộng đồng địa phương",
+      "Vì các hoạt động thiện nguyện chỉ có ý nghĩa khi người tham gia chi trả số tiền đóng góp thật lớn",
+      "Vì điều đó giúp hoạt động diễn ra an toàn, bền vững, mang lại giá trị thực chất và không làm ảnh hưởng xấu đến việc học tập",
+      "Vì việc lựa chọn hình thức hoạt động cộng đồng hoàn toàn không liên quan đến trách nhiệm và nhận thức cá nhân"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Vì khoan dung là tha thứ cho những sai lầm có thể sửa chữa, chứ không phải dung túng, im lặng trước hành vi vi phạm nghiêm trọng cần được ngăn chặn, xử lí",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "Khoan dung có giới hạn, không đồng nghĩa với việc bỏ qua các hành vi vi phạm nghiêm trọng cần được ngăn chặn, xử lí."
+    "correctAnswer": "Vì điều đó giúp hoạt động diễn ra an toàn, bền vững, mang lại giá trị thực chất và không làm ảnh hưởng xấu đến việc học tập",
+    "hint": "Kết nối kiến thức về trách nhiệm khi tham gia hoạt động cộng đồng ở tuần 5–6.",
+    "explanation": "Tham gia cộng đồng đúng cách cần phù hợp với sức khoẻ, thời gian và khả năng của học sinh. Lựa chọn thiết thực giúp đảm bảo an toàn, duy trì hiệu quả lâu dài và cân bằng tốt với nhiệm vụ học tập chính."
   },
   {
     "id": "Civ9_W17_Q6",
@@ -3763,17 +3763,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một tổ trưởng tổ học tập phải đánh giá thi đua giữa các thành viên, trong đó có một người bạn thân có kết quả không tốt bằng người khác. Phân tích cách ứng xử thể hiện tính khách quan, công bằng phù hợp.",
+    "question": "Lan vừa muốn đạt học sinh giỏi môn Toán, vừa tham gia đội văn nghệ chào mừng ngày Nhà giáo Việt Nam, nhưng lại dành phần lớn thời gian buổi tối để lướt mạng xã hội khiến bài vở dồn ứ sát ngày thi. Phân tích nguyên nhân và đề xuất giải pháp quản lí thời gian hiệu quả cho Lan.",
     "options": [
-      "Tổ trưởng cần đánh giá, xếp loại hoàn toàn dựa trên kết quả thực tế theo đúng tiêu chí đã thống nhất, không để mối quan hệ bạn bè ảnh hưởng đến kết quả đánh giá, đảm bảo công bằng cho tất cả thành viên",
-      "Tổ trưởng nên ưu tiên xếp loại tốt hơn cho bạn thân của mình bất kể kết quả thực tế",
-      "Tổ trưởng nên từ chối hoàn toàn việc đánh giá chỉ vì có bạn thân trong tổ",
-      "Tổ trưởng nên xếp loại ngẫu nhiên mà không cần dựa trên tiêu chí nào"
+      "Nguyên nhân là Lan chưa may mắn trong thi cử nên không cần thay đổi thói quen buổi tối mà chỉ cần chờ đến tuần cuối cùng trước kì thi mới bắt đầu ôn tập",
+      "Nguyên nhân là thiếu kiểm soát yếu tố gây xao nhãng và chưa phân bổ thời gian hợp lí; Lan cần lập thời gian biểu rõ ràng, đặt giới hạn dùng mạng xã hội và ưu tiên ôn tập trọng tâm",
+      "Nguyên nhân là Lan không có năng khiếu học tập nên cần từ bỏ hoàn toàn đội văn nghệ và dừng giao tiếp với bạn bè để chỉ làm bài tập suốt đêm",
+      "Nguyên nhân là nhà trường tổ chức quá nhiều hoạt động ngoại khoá nên Lan chỉ cần thức khuya hơn nữa để bù lại thời gian đã lướt mạng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tổ trưởng cần đánh giá, xếp loại hoàn toàn dựa trên kết quả thực tế theo đúng tiêu chí đã thống nhất, không để mối quan hệ bạn bè ảnh hưởng đến kết quả đánh giá, đảm bảo công bằng cho tất cả thành viên",
-    "hint": "Đã học ở tuần 7.",
-    "explanation": "Đây là bài kiểm tra điển hình về khả năng giữ vững tính khách quan, công bằng khi có yếu tố tình cảm cá nhân xen vào công việc đánh giá."
+    "correctIndex": 1,
+    "correctAnswer": "Nguyên nhân là thiếu kiểm soát yếu tố gây xao nhãng và chưa phân bổ thời gian hợp lí; Lan cần lập thời gian biểu rõ ràng, đặt giới hạn dùng mạng xã hội và ưu tiên ôn tập trọng tâm",
+    "hint": "Áp dụng kiến thức loại bỏ xao nhãng và lập kế hoạch thời gian ở tuần 12–13.",
+    "explanation": "Vấn đề cốt lõi của Lan là để mạng xã hội chiếm mất khung giờ học tập hiệu quả và chưa biết cân bằng giữa học tập với hoạt động ngoại khoá. Lập thời gian biểu thực tế, chia nhỏ mục tiêu ôn Toán, giới hạn thời gian dùng điện thoại sẽ giúp Lan hoàn thành tốt cả hai mục tiêu."
   },
   {
     "id": "Civ9_W17_Q9",
@@ -3826,17 +3826,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khoan dung là gì?",
+    "question": "Câu tục ngữ nào của Việt Nam phản ánh rõ nhất tinh thần khoan dung, độ lượng giữa con người với con người?",
     "options": [
-      "Chỉ bao che, dung túng cho mọi hành vi sai trái của người khác",
-      "Rộng lòng tha thứ, tôn trọng và thông cảm với người khác, không định kiến, hẹp hòi",
-      "Luôn tìm cách trừng phạt nghiêm khắc mọi lỗi lầm của người khác",
-      "Hoàn toàn không quan tâm đến cảm xúc, suy nghĩ của người khác"
+      "Có công mài sắt, có ngày nên kim",
+      "Tiên học lễ, hậu học văn",
+      "Gần mực thì đen, gần đèn thì sáng",
+      "Đánh kẻ chạy đi, không ai đánh người chạy lại"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Rộng lòng tha thứ, tôn trọng và thông cảm với người khác, không định kiến, hẹp hòi",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "Khoan dung là rộng lòng tha thứ, tôn trọng và thông cảm với người khác, không định kiến, hẹp hòi."
+    "correctIndex": 3,
+    "correctAnswer": "Đánh kẻ chạy đi, không ai đánh người chạy lại",
+    "hint": "Xem lại các truyền thống và biểu hiện của khoan dung ở tuần 3.",
+    "explanation": "Câu \"Đánh kẻ chạy đi, không ai đánh người chạy lại\" khuyên con người biết rộng lượng tha thứ cho những ai đã nhận ra lỗi lầm và quay đầu sửa chữa. Các câu còn lại lần lượt nói về sự kiên trì, đạo đức học trò và ảnh hưởng của môi trường sống."
   },
   {
     "id": "Civ9_W18_Q2",
@@ -3847,17 +3847,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khách quan là gì?",
+    "question": "Hành vi nào sau đây thể hiện sự thiên vị, trái với tính công bằng trong nhà trường?",
     "options": [
-      "Nhìn nhận, đánh giá sự việc đúng như bản chất vốn có của nó, không để tình cảm, định kiến cá nhân chi phối",
-      "Chỉ nhìn nhận sự việc theo cảm tính, thiên vị cá nhân",
-      "Luôn thay đổi quan điểm tuỳ theo lợi ích riêng của bản thân",
-      "Chỉ tin vào những gì mình muốn tin mà không cần xem xét thực tế"
+      "Chỉ chọn học sinh có quen biết với ban cán sự lớp đại diện tham gia cuộc thi dù năng lực kém hơn bạn khác",
+      "Cho phép các bạn có hoàn cảnh khó khăn được mượn sách giáo khoa miễn phí từ thư viện trường",
+      "Công bố công khai tiêu chí chấm điểm thi đua ngay từ đầu học kì để mọi tổ đều nắm rõ",
+      "Phân công trực nhật luân phiên đều đặn giữa các tổ theo lịch cố định của lớp"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Nhìn nhận, đánh giá sự việc đúng như bản chất vốn có của nó, không để tình cảm, định kiến cá nhân chi phối",
-    "hint": "Đã học ở tuần 7.",
-    "explanation": "Khách quan là nhìn nhận, đánh giá sự việc đúng như bản chất vốn có, không để tình cảm, định kiến chi phối."
+    "correctAnswer": "Chỉ chọn học sinh có quen biết với ban cán sự lớp đại diện tham gia cuộc thi dù năng lực kém hơn bạn khác",
+    "hint": "Nhớ lại biểu hiện của công bằng và khách quan ở tuần 7–8.",
+    "explanation": "Đánh giá và lựa chọn đại diện dựa trên sự quen biết thay vì năng lực, tiêu chí chung là hành vi thiên vị, vi phạm tính khách quan và công bằng, gây mất niềm tin trong tập thể."
   },
   {
     "id": "Civ9_W18_Q3",
@@ -3868,17 +3868,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bạo lực học đường là gì?",
+    "question": "Hành vi cố ý lan truyền tin đồn thất thiệt, chế giễu bạn học trên mạng xã hội thuộc dạng bạo lực học đường nào?",
     "options": [
-      "Là hình thức thi đua học tập tích cực giữa các bạn học sinh",
-      "Hành vi ngược đãi, đánh đập, xúc phạm về thể chất hoặc tinh thần giữa các học sinh trong môi trường học đường",
-      "Là hoạt động vui chơi, giải trí lành mạnh trong giờ ra chơi",
-      "Là hành động thể hiện tinh thần đoàn kết, giúp đỡ lẫn nhau giữa các học sinh"
+      "Bạo lực thể chất trong khuôn viên trường học",
+      "Bạo lực tinh thần trên không gian mạng",
+      "Trách nhiệm dân sự phát sinh từ hợp đồng mua bán",
+      "Mâu thuẫn học tập bình thường trong trao đổi nhóm"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Hành vi ngược đãi, đánh đập, xúc phạm về thể chất hoặc tinh thần giữa các học sinh trong môi trường học đường",
-    "hint": "Đã học ở tuần 11.",
-    "explanation": "Bạo lực học đường là hành vi ngược đãi, đánh đập, xúc phạm về thể chất hoặc tinh thần giữa các học sinh."
+    "correctAnswer": "Bạo lực tinh thần trên không gian mạng",
+    "hint": "Nhớ lại các hình thức biểu hiện của bạo lực học đường ở tuần 11.",
+    "explanation": "Bạo lực học đường không chỉ là đánh đập thể xác mà còn bao gồm xúc phạm danh dự, cô lập, lan truyền tin đồn và bắt nạt trên không gian mạng — gây tổn thương nghiêm trọng về mặt tâm lí cho nạn nhân."
   },
   {
     "id": "Civ9_W18_Q4",
@@ -3889,17 +3889,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Truyền thống tốt đẹp của dân tộc là gì?",
+    "question": "Hoạt động nào sau đây thể hiện việc phát huy truyền thống \"uống nước nhớ nguồn\" của dân tộc Việt Nam?",
     "options": [
-      "Không có bất kì giá trị nào đối với sự phát triển của đất nước",
-      "Những giá trị văn hoá, đạo đức, tinh thần được hình thành qua lịch sử, được các thế hệ giữ gìn và truyền lại",
-      "Chỉ là những phong tục lạc hậu cần phải xoá bỏ hoàn toàn",
-      "Chỉ có ý nghĩa trong quá khứ, không còn liên quan đến hiện tại"
+      "Duy trì các hủ tục lạc hậu, tốn kém trong lễ hội vì cho rằng đó là nét văn hoá xưa",
+      "Chăm sóc nghĩa trang liệt sĩ và thăm hỏi, giúp đỡ các gia đình thương binh, người có công tại địa phương",
+      "Tranh giành vị trí khi tham quan các di tích lịch sử để quay video đăng lên mạng xã hội",
+      "Chỉ mặc trang phục hiện đại ngoại nhập và từ chối tìm hiểu lịch sử địa phương"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Những giá trị văn hoá, đạo đức, tinh thần được hình thành qua lịch sử, được các thế hệ giữ gìn và truyền lại",
-    "hint": "Đã học ở tuần 16.",
-    "explanation": "Truyền thống tốt đẹp là những giá trị văn hoá, đạo đức được hình thành qua lịch sử, cần được giữ gìn, phát huy."
+    "correctAnswer": "Chăm sóc nghĩa trang liệt sĩ và thăm hỏi, giúp đỡ các gia đình thương binh, người có công tại địa phương",
+    "hint": "Ôn lại cách kế thừa và phát huy truyền thống tốt đẹp ở tuần 16.",
+    "explanation": "Truyền thống \"uống nước nhớ nguồn\" thể hiện lòng biết ơn đối với thế hệ đi trước, được biểu hiện thiết thực qua các hoạt động tri ân, chăm sóc người có công và bảo vệ di tích lịch sử."
   },
   {
     "id": "Civ9_W18_Q5",
@@ -3910,17 +3910,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc chỉ \"nói\" về lí tưởng sống mà không có hành động cụ thể lại không có nhiều ý nghĩa?",
+    "question": "Vì sao trong quá trình thích ứng với sự phát triển nhanh chóng của công nghệ số, học sinh vẫn cần chủ động giữ gìn bản sắc và các giá trị đạo đức tốt đẹp của dân tộc?",
     "options": [
-      "Vì hành động thực hiện lí tưởng sống không có mối liên hệ nào với suy nghĩ, lời nói",
-      "Vì việc nói về lí tưởng sống sẽ luôn tự động biến thành hiện thực mà không cần bất kì hành động nào khác",
-      "Vì lí tưởng sống chỉ thực sự có giá trị khi được hiện thực hoá thông qua những hành động, nỗ lực cụ thể trong học tập, rèn luyện và đóng góp cho cộng đồng",
-      "Vì lí tưởng sống chỉ tồn tại trong lời nói, hoàn toàn không cần phải có hành động thực tế"
+      "Vì xã hội hiện đại không còn coi trọng những giá trị đạo đức như lòng nhân ái, hiếu thảo và tôn sư trọng đạo",
+      "Vì công nghệ số luôn đối lập hoàn toàn với mọi truyền thống đạo đức và không thể ứng dụng vào bảo tồn văn hoá",
+      "Vì việc giữ gìn bản sắc dân tộc đòi hỏi học sinh phải ngừng sử dụng máy tính và từ bỏ mọi giao lưu quốc tế",
+      "Vì điều đó giúp học sinh hội nhập chủ động, tiếp thu cái mới có chọn lọc mà không bị hoà tan hay đánh mất cội nguồn văn hoá"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì lí tưởng sống chỉ thực sự có giá trị khi được hiện thực hoá thông qua những hành động, nỗ lực cụ thể trong học tập, rèn luyện và đóng góp cho cộng đồng",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Lí tưởng sống chỉ có giá trị khi được chuyển hoá thành hành động cụ thể trong học tập, rèn luyện và đóng góp cho cộng đồng."
+    "correctIndex": 3,
+    "correctAnswer": "Vì điều đó giúp học sinh hội nhập chủ động, tiếp thu cái mới có chọn lọc mà không bị hoà tan hay đánh mất cội nguồn văn hoá",
+    "hint": "Liên kết bài học về thích ứng với thay đổi (tuần 14–15) và truyền thống dân tộc (tuần 16).",
+    "explanation": "Thích ứng tích cực là \"hoà nhập nhưng không hoà tan\". Công nghệ số giúp lan toả giá trị văn hoá nhanh hơn, nhưng học sinh cần nền tảng đạo đức và bản sắc dân tộc để tiếp thu tri thức hiện đại một cách lành mạnh, bền vững."
   },
   {
     "id": "Civ9_W18_Q6",
@@ -5716,17 +5716,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vi phạm pháp luật là gì?",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật, chứ không chỉ là vi phạm chuẩn mực đạo đức thông thường?",
     "options": [
-      "Chỉ những hành vi gây thiệt hại về vật chất mới được coi là vi phạm pháp luật",
-      "Mọi hành vi sai lầm trong cuộc sống hằng ngày",
-      "Bất kì hành vi nào không phù hợp với đạo đức xã hội",
-      "Hành vi trái pháp luật, có lỗi, do người có năng lực trách nhiệm pháp lí thực hiện, xâm hại các quan hệ xã hội được pháp luật bảo vệ"
+      "Không chào hỏi người lớn tuổi khi tình cờ gặp trên hành lang khu chung cư",
+      "Quên mang quà sinh nhật khi đã hứa trước với một người bạn thân",
+      "Nói chuyện riêng nhỏ tiếng khiến bạn ngồi cạnh khó tập trung trong giờ sinh hoạt lớp",
+      "Điều khiển xe máy không đội mũ bảo hiểm và vượt đèn đỏ tại ngã tư đường phố"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Hành vi trái pháp luật, có lỗi, do người có năng lực trách nhiệm pháp lí thực hiện, xâm hại các quan hệ xã hội được pháp luật bảo vệ",
-    "hint": "Đã học ở tuần 19.",
-    "explanation": "Vi phạm pháp luật cần đủ bốn dấu hiệu: trái pháp luật, có lỗi, năng lực trách nhiệm pháp lí, xâm hại quan hệ xã hội được bảo vệ."
+    "correctAnswer": "Điều khiển xe máy không đội mũ bảo hiểm và vượt đèn đỏ tại ngã tư đường phố",
+    "hint": "Phân biệt hành vi trái quy định pháp luật với hành vi trái chuẩn mực đạo đức ở tuần 19.",
+    "explanation": "Hành vi điều khiển phương tiện giao thông không đội mũ bảo hiểm, vượt đèn đỏ trực tiếp xâm phạm quy định của pháp luật về trật tự an toàn giao thông và phải chịu xử phạt hành chính. Các hành vi còn lại chủ yếu liên quan đến đạo đức hoặc phép ứng xử."
   },
   {
     "id": "Civ9_W27_Q2",
@@ -5737,17 +5737,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trách nhiệm hình sự được áp dụng đối với loại vi phạm pháp luật nào?",
+    "question": "Theo Bộ luật Hình sự Việt Nam hiện hành, người từ đủ bao nhiêu tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm?",
     "options": [
-      "Tội phạm - hành vi vi phạm pháp luật nguy hiểm nhất, xâm hại nghiêm trọng đến các quan hệ xã hội",
-      "Chỉ áp dụng đối với các tranh chấp dân sự thông thường",
-      "Chỉ áp dụng đối với vi phạm kỉ luật trong công việc",
-      "Chỉ áp dụng đối với những vi phạm hành chính nhỏ, không nghiêm trọng"
+      "Từ đủ 20 tuổi trở lên",
+      "Từ đủ 18 tuổi trở lên",
+      "Từ đủ 14 tuổi trở lên",
+      "Từ đủ 16 tuổi trở lên"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tội phạm - hành vi vi phạm pháp luật nguy hiểm nhất, xâm hại nghiêm trọng đến các quan hệ xã hội",
-    "hint": "Đã học ở tuần 20.",
-    "explanation": "Trách nhiệm hình sự áp dụng cho loại vi phạm pháp luật nghiêm trọng nhất - tội phạm."
+    "correctIndex": 3,
+    "correctAnswer": "Từ đủ 16 tuổi trở lên",
+    "hint": "Nhớ lại quy định về độ tuổi chịu trách nhiệm hình sự (Điều 12 BLHS 2015, sửa đổi 2017) ở tuần 21.",
+    "explanation": "Theo Điều 12 Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017), người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật có quy định khác. Người từ đủ 14 đến dưới 16 tuổi chỉ chịu trách nhiệm hình sự về một số tội rất nghiêm trọng và đặc biệt nghiêm trọng."
   },
   {
     "id": "Civ9_W27_Q3",
@@ -5758,17 +5758,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền tự do kinh doanh là gì?",
+    "question": "Theo quy định của Hiến pháp năm 2013, công dân có quyền tự do kinh doanh trong những ngành nghề như thế nào?",
     "options": [
-      "Quyền được kinh doanh bất kì ngành nghề nào mà không cần tuân theo bất kì quy định pháp luật nào",
-      "Chỉ áp dụng đối với các doanh nghiệp có vốn đầu tư nước ngoài",
-      "Quyền của công dân được lựa chọn hình thức, ngành nghề, quy mô kinh doanh theo quy định của pháp luật",
-      "Chỉ dành riêng cho những người có bằng cấp chuyên môn cao trong lĩnh vực kinh tế"
+      "Trong mọi ngành nghề do cá nhân tự đặt ra kể cả ngành nghề bị cấm",
+      "Chỉ khi được toàn bộ cư dân trong khu phố đồng thuận bằng văn bản",
+      "Chỉ trong các lĩnh vực sản xuất nông nghiệp và thủ công nghiệp",
+      "Trong những ngành nghề mà pháp luật không cấm"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Quyền của công dân được lựa chọn hình thức, ngành nghề, quy mô kinh doanh theo quy định của pháp luật",
-    "hint": "Đã học ở tuần 25.",
-    "explanation": "Quyền tự do kinh doanh là quyền lựa chọn hình thức, ngành nghề kinh doanh nhưng vẫn phải tuân theo quy định pháp luật."
+    "correctIndex": 3,
+    "correctAnswer": "Trong những ngành nghề mà pháp luật không cấm",
+    "hint": "Nhớ lại nội dung Điều 33 Hiến pháp 2013 trong bài Quyền tự do kinh doanh ở tuần 25.",
+    "explanation": "Điều 33 Hiến pháp 2013 quy định: \"Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm\". Đối với ngành nghề kinh doanh có điều kiện, người kinh doanh phải đáp ứng đầy đủ điều kiện theo luật định."
   },
   {
     "id": "Civ9_W27_Q4",
@@ -5779,17 +5779,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuế là gì?",
+    "question": "Loại thuế nào được tính gián tiếp vào giá bán của hàng hoá, dịch vụ và do người tiêu dùng cuối cùng chi trả?",
     "options": [
-      "Khoản đóng góp bắt buộc theo quy định của pháp luật mà công dân, tổ chức phải nộp cho nhà nước",
-      "Khoản tiền phạt áp dụng khi vi phạm pháp luật",
-      "Khoản tiền vay mượn giữa nhà nước và người dân",
-      "Khoản tiền tự nguyện mà người dân có thể đóng góp hoặc không tuỳ ý muốn"
+      "Tiền phạt vi phạm hành chính về giao thông",
+      "Thuế giá trị gia tăng (VAT)",
+      "Lệ phí xét xử tại toà án nhân dân",
+      "Thuế thu nhập cá nhân từ tiền lương"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Khoản đóng góp bắt buộc theo quy định của pháp luật mà công dân, tổ chức phải nộp cho nhà nước",
-    "hint": "Đã học ở tuần 26.",
-    "explanation": "Thuế mang tính bắt buộc theo quy định pháp luật, là nguồn thu chủ yếu cho ngân sách nhà nước."
+    "correctIndex": 1,
+    "correctAnswer": "Thuế giá trị gia tăng (VAT)",
+    "hint": "Ôn lại kiến thức cơ bản về các loại thuế phổ biến ở tuần 26.",
+    "explanation": "Thuế giá trị gia tăng (VAT) là loại thuế gián thu tính trên giá trị tăng thêm của hàng hoá, dịch vụ từ sản xuất, lưu thông đến tiêu dùng. Tiền phạt giao thông và lệ phí xét xử không phải là thuế."
   },
   {
     "id": "Civ9_W27_Q5",
@@ -5863,17 +5863,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một học sinh 16 tuổi tham gia vào một nhóm trộm cắp tài sản có tổ chức. Phân tích những yếu tố cần xem xét khi xác định trách nhiệm hình sự đối với trường hợp này.",
+    "question": "Ông K mở quán ăn gần cổng trường nhưng không đăng kí kinh doanh, sử dụng nguyên liệu không rõ nguồn gốc khiến nhiều học sinh bị ngộ độc thực phẩm phải nhập viện. Phân tích các loại trách nhiệm pháp lí mà ông K có thể phải chịu.",
     "options": [
-      "Không cần xem xét bất kì yếu tố nào khác ngoài việc học sinh này đã tham gia vào hành vi trộm cắp tài sản",
-      "Nên áp dụng hình phạt giống hệt như đối với người trưởng thành mà không cần xem xét đến độ tuổi hay các yếu tố khác",
-      "Cần xem xét độ tuổi cụ thể theo quy định về độ tuổi chịu trách nhiệm hình sự, mức độ tham gia và vai trò trong nhóm tội phạm, giá trị tài sản bị chiếm đoạt, cùng các tình tiết tăng nặng hoặc giảm nhẹ khác, đồng thời áp dụng nguyên tắc khoan hồng dành cho người chưa thành niên",
-      "Học sinh 16 tuổi hoàn toàn không phải chịu bất kì trách nhiệm pháp lí nào vì còn là người chưa thành niên"
+      "Chỉ cần xin lỗi công khai trước cổng trường và đóng cửa quán vài ngày là đã hoàn tất mọi nghĩa vụ pháp lí",
+      "Hoàn toàn không phải chịu trách nhiệm gì vì ông K không có ý định gây ngộ độc cho khách hàng",
+      "Chỉ phải chịu trách nhiệm kỉ luật do ban giám hiệu nhà trường áp dụng vì quán ăn nằm gần cổng trường",
+      "Chịu trách nhiệm hành chính (hoặc hình sự nếu hậu quả nghiêm trọng), đồng thời có trách nhiệm dân sự bồi thường thiệt hại sức khoẻ cho các học sinh bị ngộ độc"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Cần xem xét độ tuổi cụ thể theo quy định về độ tuổi chịu trách nhiệm hình sự, mức độ tham gia và vai trò trong nhóm tội phạm, giá trị tài sản bị chiếm đoạt, cùng các tình tiết tăng nặng hoặc giảm nhẹ khác, đồng thời áp dụng nguyên tắc khoan hồng dành cho người chưa thành niên",
-    "hint": "Đã học ở tuần 21.",
-    "explanation": "Cần xem xét tổng hợp nhiều yếu tố: độ tuổi theo quy định pháp luật, vai trò tham gia, mức độ nghiêm trọng, và áp dụng nguyên tắc khoan hồng dành cho người chưa thành niên."
+    "correctIndex": 3,
+    "correctAnswer": "Chịu trách nhiệm hành chính (hoặc hình sự nếu hậu quả nghiêm trọng), đồng thời có trách nhiệm dân sự bồi thường thiệt hại sức khoẻ cho các học sinh bị ngộ độc",
+    "hint": "Kết hợp kiến thức về tự do kinh doanh (tuần 25) và các loại trách nhiệm pháp lí (tuần 20–23).",
+    "explanation": "Hành vi kinh doanh không đăng kí và vi phạm an toàn thực phẩm gây ngộ độc có thể bị xử phạt hành chính (hoặc truy cứu trách nhiệm hình sự nếu đủ yếu tố cấu thành tội phạm về an toàn thực phẩm). Bên cạnh đó, ông K phải chịu trách nhiệm dân sự bồi thường chi phí khám chữa bệnh và thiệt hại cho nạn nhân."
   },
   {
     "id": "Civ9_W27_Q9",
@@ -6766,17 +6766,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vi phạm hành chính là gì?",
+    "question": "Theo quy định của pháp luật Việt Nam về xử lí vi phạm hành chính, biện pháp nào sau đây là một hình thức xử phạt chính thức?",
     "options": [
-      "Chỉ áp dụng đối với những vi phạm nghiêm trọng nhất trong xã hội",
-      "Chỉ áp dụng đối với các tranh chấp về hợp đồng dân sự",
-      "Chỉ áp dụng đối với vi phạm nội quy của một cơ quan cụ thể",
-      "Hành vi vi phạm quy định quản lí nhà nước nhưng chưa đến mức phải truy cứu trách nhiệm hình sự"
+      "Phạt tù chung thân tại trại giam",
+      "Hạ bậc hạnh kiểm trong học bạ học sinh",
+      "Buộc bồi thường thiệt hại tinh thần theo thoả thuận",
+      "Cảnh cáo hoặc phạt tiền"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Hành vi vi phạm quy định quản lí nhà nước nhưng chưa đến mức phải truy cứu trách nhiệm hình sự",
-    "hint": "Đã học ở tuần 22.",
-    "explanation": "Vi phạm hành chính áp dụng cho vi phạm quy định quản lí nhà nước ở mức độ chưa đến mức tội phạm."
+    "correctAnswer": "Cảnh cáo hoặc phạt tiền",
+    "hint": "Phân biệt hình thức xử phạt hành chính với trách nhiệm hình sự, dân sự và kỉ luật ở tuần 22.",
+    "explanation": "Theo Luật Xử lí vi phạm hành chính, các hình thức xử phạt chính bao gồm cảnh cáo, phạt tiền, tước quyền sử dụng giấy phép có thời hạn, tịch thu tang vật/phương tiện và trục xuất. Hạ hạnh kiểm là kỉ luật nhà trường; phạt tù là hình phạt hình sự."
   },
   {
     "id": "Civ9_W32_Q2",
@@ -6787,17 +6787,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trách nhiệm dân sự thường liên quan đến việc gì?",
+    "question": "Hành vi tự ý phá vỡ cam kết thuê nhà đã thoả thuận hợp pháp gây thiệt hại cho chủ nhà làm phát sinh loại trách nhiệm pháp lí nào?",
     "options": [
-      "Không liên quan đến bất kì hình thức bồi thường nào",
-      "Chỉ liên quan đến việc bị tước quyền tự do trong một khoảng thời gian nhất định",
-      "Chỉ liên quan đến việc bị khiển trách trong nội bộ cơ quan",
-      "Bồi thường thiệt hại về vật chất hoặc tinh thần đã gây ra cho người khác"
+      "Trách nhiệm hành chính về thuế",
+      "Trách nhiệm hình sự",
+      "Trách nhiệm dân sự",
+      "Trách nhiệm kỉ luật"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Bồi thường thiệt hại về vật chất hoặc tinh thần đã gây ra cho người khác",
-    "hint": "Đã học ở tuần 23.",
-    "explanation": "Trách nhiệm dân sự gắn với nghĩa vụ bồi thường thiệt hại đã gây ra."
+    "correctIndex": 2,
+    "correctAnswer": "Trách nhiệm dân sự",
+    "hint": "Ôn lại phạm vi điều chỉnh của pháp luật dân sự (quan hệ tài sản, hợp đồng) ở tuần 23.",
+    "explanation": "Tranh chấp phát sinh từ việc vi phạm nghĩa vụ trong hợp đồng thuê nhà là quan hệ tài sản giữa các cá nhân, tổ chức bình đẳng nên thuộc phạm vi điều chỉnh của trách nhiệm dân sự (buộc thực hiện đúng nghĩa vụ hoặc bồi thường thiệt hại)."
   },
   {
     "id": "Civ9_W32_Q3",
@@ -6808,17 +6808,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hợp đồng lao động là gì?",
+    "question": "Theo Bộ luật Lao động năm 2019, loại hợp đồng nào sau đây là một trong hai loại hợp đồng lao động hợp pháp hiện nay?",
     "options": [
-      "Là quyết định hành chính do cơ quan nhà nước ban hành",
-      "Sự thoả thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, điều kiện lao động, quyền và nghĩa vụ của mỗi bên",
-      "Chỉ áp dụng đối với những công việc có mức lương đặc biệt cao",
-      "Chỉ là văn bản do người sử dụng lao động tự lập ra mà không cần sự đồng ý của người lao động"
+      "Hợp đồng lao động xác định thời hạn (thời hạn tối đa 36 tháng)",
+      "Hợp đồng lao động trọn đời không cho phép người lao động nghỉ việc",
+      "Hợp đồng thoả thuận không trả lương dù làm việc toàn thời gian",
+      "Hợp đồng lao động bằng lời nói bắt buộc áp dụng cho mọi công việc"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Sự thoả thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, điều kiện lao động, quyền và nghĩa vụ của mỗi bên",
-    "hint": "Đã học ở tuần 29.",
-    "explanation": "Hợp đồng lao động dựa trên sự thoả thuận tự nguyện giữa hai bên trong quan hệ lao động."
+    "correctIndex": 0,
+    "correctAnswer": "Hợp đồng lao động xác định thời hạn (thời hạn tối đa 36 tháng)",
+    "hint": "Xem lại nội dung về hợp đồng lao động theo Bộ luật Lao động 2019 ở tuần 29.",
+    "explanation": "Bộ luật Lao động năm 2019 (Điều 20) quy định hai loại hợp đồng lao động hợp pháp: hợp đồng lao động không xác định thời hạn và hợp đồng lao động xác định thời hạn (trong đó hai bên xác định thời điểm chấm dứt hiệu lực không quá 36 tháng)."
   },
   {
     "id": "Civ9_W32_Q4",
@@ -6829,17 +6829,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nguyên tắc \"hôn nhân tự nguyện\" nghĩa là gì?",
+    "question": "Theo Luật Hôn nhân và Gia đình năm 2014, hành vi nào sau đây bị pháp luật nghiêm cấm trong quan hệ hôn nhân?",
     "options": [
-      "Việc kết hôn phải dựa trên sự đồng ý hoàn toàn tự nguyện của cả hai bên nam, nữ, không bị ép buộc",
-      "Cha mẹ có quyền quyết định hôn nhân của con cái mà không cần hỏi ý kiến của con",
-      "Chỉ cần một bên đồng ý là đã đủ điều kiện để tiến hành kết hôn hợp pháp",
-      "Việc kết hôn có thể được quyết định hoàn toàn bởi bên thứ ba"
+      "Vợ và chồng cùng chia sẻ công việc gia đình và chăm sóc con cái",
+      "Lập thoả thuận bình đẳng về việc tôn trọng quyền tự do nghề nghiệp của nhau",
+      "Cưỡng ép kết hôn, tảo hôn và kết hôn giả tạo",
+      "Nam từ đủ 20 tuổi và nữ từ đủ 18 tuổi tự nguyện đăng kí kết hôn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Việc kết hôn phải dựa trên sự đồng ý hoàn toàn tự nguyện của cả hai bên nam, nữ, không bị ép buộc",
-    "hint": "Đã học ở tuần 30.",
-    "explanation": "Tự nguyện là nguyên tắc cơ bản, quan trọng nhất của hôn nhân theo pháp luật Việt Nam."
+    "correctIndex": 2,
+    "correctAnswer": "Cưỡng ép kết hôn, tảo hôn và kết hôn giả tạo",
+    "hint": "Ôn lại các hành vi bị cấm trong Luật Hôn nhân và Gia đình 2014 ở tuần 30.",
+    "explanation": "Pháp luật hôn nhân Việt Nam nghiêm cấm tảo hôn, cưỡng ép kết hôn, lừa dối kết hôn, cản trở kết hôn và kết hôn giả tạo nhằm bảo vệ quyền tự do, tiến bộ và hạnh phúc bền vững của gia đình."
   },
   {
     "id": "Civ9_W32_Q5",
@@ -6976,17 +6976,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lí tưởng sống là gì?",
+    "question": "Một học sinh đặt mục tiêu học giỏi để sau này làm bác sĩ về công tác tại vùng sâu, vùng xa chăm sóc sức khoẻ nhân dân. Mục tiêu đó thể hiện đặc điểm nào của lí tưởng sống cao đẹp?",
     "options": [
-      "Mục đích cao đẹp mà mỗi người mong muốn đạt được, có ý nghĩa với bản thân và xã hội",
-      "Chỉ là mục tiêu về vật chất, tiền bạc",
-      "Không có bất kì ý nghĩa nào đối với cuộc sống",
-      "Chỉ là ước mơ viển vông, không cần thực hiện"
+      "Đặt ra mục tiêu quá dễ dàng để không phải nỗ lực vượt qua thử thách trong học tập",
+      "Gắn kết hài hoà ước mơ nghề nghiệp cá nhân với nhu cầu và lợi ích của cộng đồng, xã hội",
+      "Sao chép hoàn toàn nguyện vọng của người khác dù bản thân không có định hướng rõ ràng",
+      "Chỉ hướng tới lợi ích vật chất trước mắt mà không cần kế hoạch học tập dài hạn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Mục đích cao đẹp mà mỗi người mong muốn đạt được, có ý nghĩa với bản thân và xã hội",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Lí tưởng sống là mục đích cao đẹp mà mỗi người khát khao muốn đạt tới, có ý nghĩa với bản thân và cộng đồng."
+    "correctIndex": 1,
+    "correctAnswer": "Gắn kết hài hoà ước mơ nghề nghiệp cá nhân với nhu cầu và lợi ích của cộng đồng, xã hội",
+    "hint": "Nhớ lại tiêu chí của lí tưởng sống đúng đắn ở tuần 1.",
+    "explanation": "Lí tưởng sống cao đẹp luôn hướng tới sự phát triển của bản thân gắn liền với sự cống hiến cho cộng đồng, xã hội. Mục tiêu làm bác sĩ giúp đỡ người dân vùng khó khăn là một ví dụ tiêu biểu."
   },
   {
     "id": "Civ9_W33_Q2",
@@ -6997,17 +6997,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vi phạm pháp luật là gì?",
+    "question": "Nội dung nào sau đây KHÔNG phải là một trong ba dấu hiệu bắt buộc để xác định một hành vi là vi phạm pháp luật?",
     "options": [
-      "Chỉ những hành vi gây thiệt hại về vật chất mới được coi là vi phạm pháp luật",
-      "Bất kì hành vi nào không phù hợp với đạo đức xã hội",
-      "Hành vi trái pháp luật, có lỗi, do người có năng lực trách nhiệm pháp lí thực hiện, xâm hại các quan hệ xã hội được pháp luật bảo vệ",
-      "Mọi hành vi sai lầm trong cuộc sống hằng ngày"
+      "Bắt buộc phải gây ra thiệt hại lớn về tài sản vật chất trong mọi trường hợp",
+      "Là hành vi trái pháp luật (có thể là hành động hoặc không hành động)",
+      "Do người có năng lực trách nhiệm pháp lí thực hiện",
+      "Chứa yếu tố lỗi của người thực hiện (lỗi cố ý hoặc lỗi vô ý)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Hành vi trái pháp luật, có lỗi, do người có năng lực trách nhiệm pháp lí thực hiện, xâm hại các quan hệ xã hội được pháp luật bảo vệ",
-    "hint": "Đã học ở tuần 19.",
-    "explanation": "Vi phạm pháp luật cần đủ bốn dấu hiệu: trái pháp luật, có lỗi, năng lực trách nhiệm pháp lí, xâm hại quan hệ xã hội được bảo vệ."
+    "correctIndex": 0,
+    "correctAnswer": "Bắt buộc phải gây ra thiệt hại lớn về tài sản vật chất trong mọi trường hợp",
+    "hint": "Nhắc lại chính xác 3 dấu hiệu cấu thành vi phạm pháp luật ở tuần 19.",
+    "explanation": "Một hành vi là vi phạm pháp luật khi có đủ 3 dấu hiệu: trái pháp luật, có lỗi và do người có năng lực trách nhiệm pháp lí thực hiện. Nhiều hành vi (như vượt đèn đỏ, lái xe khi say xỉn) vẫn là vi phạm pháp luật dù chưa gây thiệt hại vật chất thực tế."
   },
   {
     "id": "Civ9_W33_Q3",
@@ -7018,17 +7018,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Quyền tự do kinh doanh là gì?",
+    "question": "Khi phát hiện một cơ sở sản xuất có dấu hiệu chế biến thực phẩm bẩn gây hại cho sức khoẻ cộng đồng, công dân nên thực hiện hành động đúng pháp luật nào?",
     "options": [
-      "Quyền của công dân được lựa chọn hình thức, ngành nghề, quy mô kinh doanh theo quy định của pháp luật",
-      "Quyền được kinh doanh bất kì ngành nghề nào mà không cần tuân theo bất kì quy định pháp luật nào",
-      "Chỉ áp dụng đối với các doanh nghiệp có vốn đầu tư nước ngoài",
-      "Chỉ dành riêng cho những người có bằng cấp chuyên môn cao"
+      "Thu thập thông tin ban đầu an toàn và kịp thời phản ánh, tố giác tới cơ quan chức năng có thẩm quyền",
+      "Nhận tiền của chủ cơ sở để che giấu sự việc và không trình báo với chính quyền địa phương",
+      "Tự ý kéo người thân đến đập phá tài sản của cơ sở sản xuất để ngăn chặn hành vi sai trái",
+      "Giữ im lặng hoàn toàn và không thông báo cho ai vì cho rằng không liên quan đến gia đình mình"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Quyền của công dân được lựa chọn hình thức, ngành nghề, quy mô kinh doanh theo quy định của pháp luật",
-    "hint": "Đã học ở tuần 25.",
-    "explanation": "Quyền tự do kinh doanh là quyền lựa chọn hình thức, ngành nghề kinh doanh nhưng vẫn phải tuân theo quy định pháp luật."
+    "correctAnswer": "Thu thập thông tin ban đầu an toàn và kịp thời phản ánh, tố giác tới cơ quan chức năng có thẩm quyền",
+    "hint": "Liên hệ trách nhiệm công dân bảo vệ quyền lợi người tiêu dùng và trật tự kinh doanh ở tuần 25.",
+    "explanation": "Công dân có quyền và trách nhiệm tố giác hành vi kinh doanh vi phạm pháp luật đến cơ quan nhà nước có thẩm quyền (như quản lí thị trường, công an, UBND), tuyệt đối không tự ý dùng bạo lực hay bao che cho sai phạm."
   },
   {
     "id": "Civ9_W33_Q4",
@@ -7039,17 +7039,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bảo hiểm xã hội có vai trò gì đối với người lao động?",
+    "question": "Theo Bộ luật Lao động năm 2019, thời giờ làm việc bình thường của người lao động không quá bao nhiêu giờ trong một ngày?",
     "options": [
-      "Đảm bảo thu nhập, hỗ trợ người lao động khi gặp rủi ro như ốm đau, tai nạn lao động, hoặc khi về hưu",
-      "Không có bất kì vai trò thực tế nào đối với đời sống của người lao động",
-      "Chỉ có lợi cho người sử dụng lao động, không mang lại lợi ích cho người lao động",
-      "Chỉ áp dụng đối với những người lao động có thu nhập đặc biệt cao"
+      "Không quá 10 giờ trong một ngày và không quá 60 giờ trong một tuần",
+      "Không quá 12 giờ trong một ngày và không quá 72 giờ trong một tuần",
+      "Không quá 8 giờ trong một ngày và không quá 48 giờ trong một tuần",
+      "Không giới hạn số giờ mỗi ngày miễn là người lao động đã kí hợp đồng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Đảm bảo thu nhập, hỗ trợ người lao động khi gặp rủi ro như ốm đau, tai nạn lao động, hoặc khi về hưu",
-    "hint": "Đã học ở tuần 29.",
-    "explanation": "Bảo hiểm xã hội là chính sách an sinh quan trọng bảo vệ người lao động trước các rủi ro."
+    "correctIndex": 2,
+    "correctAnswer": "Không quá 8 giờ trong một ngày và không quá 48 giờ trong một tuần",
+    "hint": "Nhớ lại quy định về thời giờ làm việc trong Bộ luật Lao động 2019 ở tuần 28–29.",
+    "explanation": "Điều 105 Bộ luật Lao động 2019 quy định thời giờ làm việc bình thường không quá 8 giờ trong 1 ngày và không quá 48 giờ trong 1 tuần nhằm bảo vệ sức khoẻ và thời gian nghỉ ngơi cho người lao động."
   },
   {
     "id": "Civ9_W33_Q5",
@@ -7060,17 +7060,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao khoan dung không đồng nghĩa với việc nhượng bộ, im lặng trước mọi hành vi vi phạm nghiêm trọng đạo đức, pháp luật?",
+    "question": "Vì sao khi nhận xét một sự việc gây tranh cãi trong lớp học, việc kết hợp cả thái độ khách quan lẫn lòng khoan dung lại giúp giải quyết mâu thuẫn hiệu quả và nhân văn hơn?",
     "options": [
-      "Vì khoan dung là tha thứ cho những sai lầm có thể sửa chữa, chứ không phải dung túng, im lặng trước hành vi vi phạm nghiêm trọng cần được ngăn chặn, xử lí",
-      "Vì khoan dung và việc ngăn chặn hành vi sai trái hoàn toàn không có mối liên hệ nào",
-      "Vì khoan dung luôn đồng nghĩa với việc phải im lặng, chấp nhận mọi hành vi sai trái",
-      "Vì khoan dung chỉ áp dụng được đối với những hành vi vi phạm pháp luật nghiêm trọng"
+      "Vì khách quan chỉ dùng cho người lớn, còn học sinh trong lớp học chỉ cần tha thứ mà không cần phân biệt đúng sai",
+      "Vì khách quan giúp xác định đúng sự thật và lỗi của mỗi bên, còn khoan dung giúp các bên bớt căng thẳng, sẵn sàng lắng nghe và sửa sai",
+      "Vì lòng khoan dung cho phép bỏ qua toàn bộ sự thật nên người nhận xét không cần tìm hiểu nguyên nhân mâu thuẫn",
+      "Vì sự kết hợp này giúp che giấu hoàn toàn lỗi lầm của các bạn có thành tích học tập cao hơn trong lớp"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì khoan dung là tha thứ cho những sai lầm có thể sửa chữa, chứ không phải dung túng, im lặng trước hành vi vi phạm nghiêm trọng cần được ngăn chặn, xử lí",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "Khoan dung có giới hạn, không đồng nghĩa với việc bỏ qua các hành vi vi phạm nghiêm trọng cần được ngăn chặn, xử lí."
+    "correctIndex": 1,
+    "correctAnswer": "Vì khách quan giúp xác định đúng sự thật và lỗi của mỗi bên, còn khoan dung giúp các bên bớt căng thẳng, sẵn sàng lắng nghe và sửa sai",
+    "hint": "Tổng hợp bài học về khoan dung (tuần 3–4) và khách quan, công bằng (tuần 7–8).",
+    "explanation": "Khách quan đảm bảo tính công bằng, minh bạch khi đánh giá sự việc; còn khoan dung tạo cơ hội để người mắc lỗi không bị cô lập, từ đó dễ tiếp thu góp ý và giữ vững tinh thần đoàn kết trong lớp."
   },
   {
     "id": "Civ9_W33_Q6",
@@ -7081,17 +7081,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao trách nhiệm hình sự được xem là loại trách nhiệm pháp lí nghiêm khắc nhất trong hệ thống pháp luật?",
+    "question": "Vì sao người có năng lực trách nhiệm pháp lí dù phạm lỗi \"vô ý\" vẫn phải chịu trách nhiệm pháp lí khi gây ra hậu quả nghiêm trọng theo quy định của pháp luật?",
     "options": [
-      "Vì trách nhiệm hình sự áp dụng cho những hành vi phạm tội - loại vi phạm pháp luật nguy hiểm nhất, nên các chế tài đi kèm mang tính cưỡng chế cao nhất so với các loại trách nhiệm pháp lí khác",
-      "Vì trách nhiệm hình sự có mức độ nghiêm khắc hoàn toàn giống với trách nhiệm hành chính",
-      "Vì trách nhiệm hình sự được áp dụng ngẫu nhiên, không dựa trên mức độ nguy hiểm cụ thể",
-      "Vì trách nhiệm hình sự chỉ áp dụng cho những vi phạm nhỏ, không đáng kể"
+      "Vì mục đích duy nhất của pháp luật là thu thật nhiều tiền phạt từ những người bất cẩn trong sinh hoạt",
+      "Vì dù không mong muốn hậu quả xảy ra, họ vẫn có thể và có nghĩa vụ phải thấy trước rủi ro hoặc cẩn trọng hơn để tránh gây hại cho xã hội",
+      "Vì pháp luật Việt Nam không phân biệt giữa hành vi cố ý phá hoại và tai nạn vô ý trong mọi tình huống xử phạt",
+      "Vì lỗi vô ý luôn được coi là nguy hiểm hơn nhiều so với lỗi cố ý có chuẩn bị kế hoạch từ trước"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì trách nhiệm hình sự áp dụng cho những hành vi phạm tội - loại vi phạm pháp luật nguy hiểm nhất, nên các chế tài đi kèm mang tính cưỡng chế cao nhất so với các loại trách nhiệm pháp lí khác",
-    "hint": "Đã học ở tuần 20.",
-    "explanation": "Trách nhiệm hình sự tương xứng với tính chất đặc biệt nguy hiểm của tội phạm, nên chế tài đi kèm cũng nghiêm khắc nhất."
+    "correctIndex": 1,
+    "correctAnswer": "Vì dù không mong muốn hậu quả xảy ra, họ vẫn có thể và có nghĩa vụ phải thấy trước rủi ro hoặc cẩn trọng hơn để tránh gây hại cho xã hội",
+    "hint": "Ôn lại khái niệm \"lỗi\" (cố ý và vô ý) trong bài Vi phạm pháp luật ở tuần 19.",
+    "explanation": "Lỗi vô ý thể hiện sự thiếu cẩn trọng khi chủ thể đáng lẽ phải thấy trước và phòng tránh được nguy hại. Do đó, pháp luật vẫn quy định trách nhiệm pháp lí (thường nhẹ hơn lỗi cố ý) để nâng cao ý thức trách nhiệm của mỗi người."
   },
   {
     "id": "Civ9_W33_Q7",
@@ -7165,17 +7165,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc hiểu rõ các dấu hiệu của vi phạm pháp luật lại quan trọng đối với mỗi công dân, kể cả học sinh, trong đời sống hằng ngày?",
+    "question": "Vì sao việc tuân thủ đúng thời gian nghỉ ngơi, ăn trưa và chế độ an toàn vệ sinh lao động không chỉ bảo vệ người lao động mà còn mang lại lợi ích lâu dài cho doanh nghiệp?",
     "options": [
-      "Vì việc hiểu rõ các dấu hiệu vi phạm pháp luật không có bất kì ý nghĩa thực tế nào đối với đời sống hằng ngày",
-      "Vì chỉ có những người làm trong ngành pháp luật mới cần hiểu về các dấu hiệu vi phạm pháp luật",
-      "Vì giúp mỗi người nhận thức đúng đắn ranh giới giữa hành vi được phép và hành vi bị pháp luật nghiêm cấm, từ đó chủ động điều chỉnh hành vi của bản thân để tránh vi phạm pháp luật một cách không cố ý do thiếu hiểu biết",
-      "Vì việc hiểu biết pháp luật sẽ luôn khiến con người trở nên e ngại, không dám thực hiện bất kì hành động nào trong cuộc sống"
+      "Vì người lao động khoẻ mạnh, an tâm làm việc sẽ giảm tai nạn lao động, tăng năng suất và gắn bó bền vững với doanh nghiệp",
+      "Vì các quy định an toàn lao động giúp doanh nghiệp không cần phải đóng bảo hiểm xã hội bắt buộc cho công nhân",
+      "Vì doanh nghiệp có thể trừ toàn bộ tiền lương của nhân viên nếu họ sử dụng thời gian nghỉ ngơi theo đúng luật",
+      "Vì việc nghỉ ngơi và an toàn lao động chỉ mang tính hình thức để đối phó với các đợt kiểm tra định kì"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì giúp mỗi người nhận thức đúng đắn ranh giới giữa hành vi được phép và hành vi bị pháp luật nghiêm cấm, từ đó chủ động điều chỉnh hành vi của bản thân để tránh vi phạm pháp luật một cách không cố ý do thiếu hiểu biết",
-    "hint": "Đã học ở tuần 19.",
-    "explanation": "Hiểu biết pháp luật giúp công dân chủ động, có ý thức tự điều chỉnh hành vi, tránh vi phạm do thiếu hiểu biết."
+    "correctIndex": 0,
+    "correctAnswer": "Vì người lao động khoẻ mạnh, an tâm làm việc sẽ giảm tai nạn lao động, tăng năng suất và gắn bó bền vững với doanh nghiệp",
+    "hint": "Kết nối quyền và nghĩa vụ của hai bên trong quan hệ lao động ở tuần 28–29.",
+    "explanation": "Chăm lo điều kiện làm việc an toàn và thời gian nghỉ ngơi giúp tái tạo sức lao động, hạn chế rủi ro pháp lí và tổn thất do tai nạn, từ đó nâng cao uy tín, chất lượng sản phẩm và hiệu quả phát triển lâu dài cho doanh nghiệp."
   },
   {
     "id": "Civ9_W34_Q1",
@@ -7186,17 +7186,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Hoà bình là gì?",
+    "question": "Phương châm \"giải quyết bất đồng bằng đối thoại, thương lượng, tôn trọng độc lập chủ quyền\" phản ánh nguyên tắc nào trong quan hệ quốc tế?",
     "options": [
-      "Tình trạng luôn có chiến tranh liên miên giữa các quốc gia",
-      "Tình trạng không có chiến tranh, xung đột vũ trang, con người được sống, học tập, lao động trong an toàn, ổn định",
-      "Chỉ là sự vắng mặt tạm thời của xung đột trong thời gian ngắn",
-      "Không có bất kì ý nghĩa gì đối với đời sống con người"
+      "Can thiệp trực tiếp vào công việc nội bộ của nước khác",
+      "Áp đặt ý chí bằng sức mạnh quân sự giữa các nước lớn",
+      "Bảo vệ hoà bình và tôn trọng lẫn nhau giữa các quốc gia",
+      "Phân biệt đối xử theo trình độ phát triển kinh tế"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Tình trạng không có chiến tranh, xung đột vũ trang, con người được sống, học tập, lao động trong an toàn, ổn định",
-    "hint": "Đã học ở tuần 10.",
-    "explanation": "Hoà bình là tình trạng không có chiến tranh, con người được sống trong an toàn, ổn định."
+    "correctIndex": 2,
+    "correctAnswer": "Bảo vệ hoà bình và tôn trọng lẫn nhau giữa các quốc gia",
+    "hint": "Nhớ lại bài học về Bảo vệ hoà bình ở tuần 10.",
+    "explanation": "Đối thoại, thương lượng hoà bình trên cơ sở bình đẳng, tôn trọng độc lập, chủ quyền là nguyên tắc cốt lõi của luật pháp quốc tế và cũng là chính sách nhất quán của Việt Nam trong bảo vệ hoà bình."
   },
   {
     "id": "Civ9_W34_Q2",
@@ -7207,17 +7207,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trách nhiệm hành chính được áp dụng khi nào?",
+    "question": "Hành vi vượt đèn đỏ khi đi xe đạp điện trên đường phố là loại vi phạm pháp luật nào?",
     "options": [
-      "Khi cá nhân, tổ chức vi phạm các quy định về quản lí nhà nước nhưng chưa đến mức phải chịu trách nhiệm hình sự",
-      "Chỉ khi vi phạm nội quy, kỉ luật của một cơ quan, tổ chức cụ thể",
-      "Chỉ khi xảy ra tranh chấp về hợp đồng dân sự",
-      "Chỉ khi có hành vi phạm tội đặc biệt nghiêm trọng"
+      "Vi phạm hành chính",
+      "Vi phạm hình sự",
+      "Vi phạm kỉ luật lao động",
+      "Vi phạm dân sự về hợp đồng"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Khi cá nhân, tổ chức vi phạm các quy định về quản lí nhà nước nhưng chưa đến mức phải chịu trách nhiệm hình sự",
-    "hint": "Đã học ở tuần 20.",
-    "explanation": "Trách nhiệm hành chính áp dụng cho vi phạm quy định quản lí nhà nước ở mức độ chưa đến mức tội phạm."
+    "correctAnswer": "Vi phạm hành chính",
+    "hint": "Nhớ lại ví dụ về vi phạm hành chính trong lĩnh vực giao thông đường bộ ở tuần 22.",
+    "explanation": "Vượt đèn đỏ xâm phạm quy tắc quản lí nhà nước về trật tự, an toàn giao thông đường bộ nhưng chưa đến mức nguy hiểm là tội phạm nên thuộc loại vi phạm hành chính."
   },
   {
     "id": "Civ9_W34_Q3",
@@ -7228,17 +7228,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuế là gì?",
+    "question": "Loại thuế nào đánh trực tiếp vào phần thu nhập từ tiền lương, tiền công của cá nhân vượt quá mức giảm trừ gia cảnh theo quy định?",
     "options": [
-      "Khoản tiền phạt áp dụng khi vi phạm pháp luật",
-      "Khoản tiền vay mượn giữa nhà nước và người dân",
-      "Khoản tiền tự nguyện mà người dân có thể đóng góp hoặc không tuỳ ý muốn",
-      "Khoản đóng góp bắt buộc theo quy định của pháp luật mà công dân, tổ chức phải nộp cho nhà nước"
+      "Thuế xuất nhập khẩu",
+      "Thuế thu nhập cá nhân",
+      "Thuế giá trị gia tăng (VAT)",
+      "Thuế bảo vệ môi trường"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Khoản đóng góp bắt buộc theo quy định của pháp luật mà công dân, tổ chức phải nộp cho nhà nước",
-    "hint": "Đã học ở tuần 26.",
-    "explanation": "Thuế mang tính bắt buộc theo quy định pháp luật, là nguồn thu chủ yếu cho ngân sách nhà nước."
+    "correctIndex": 1,
+    "correctAnswer": "Thuế thu nhập cá nhân",
+    "hint": "Phân biệt các loại thuế cơ bản trong bài Nghĩa vụ nộp thuế ở tuần 26.",
+    "explanation": "Thuế thu nhập cá nhân là loại thuế trực thu đánh vào thu nhập hợp pháp của cá nhân (sau khi đã trừ các khoản giảm trừ gia cảnh và bảo hiểm bắt buộc), góp phần thực hiện công bằng xã hội và tái phân phối thu nhập."
   },
   {
     "id": "Civ9_W34_Q4",
@@ -7249,17 +7249,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Độ tuổi kết hôn tối thiểu theo quy định pháp luật Việt Nam hiện hành là bao nhiêu?",
+    "question": "Theo Luật Hôn nhân và Gia đình năm 2014, việc kết hôn giữa công dân Việt Nam trong nước phải được đăng kí tại cơ quan nào mới có giá trị pháp lí?",
     "options": [
-      "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên",
-      "Nam và nữ đều phải đủ 25 tuổi trở lên mới được phép kết hôn",
-      "Không có bất kì quy định nào về độ tuổi kết hôn tối thiểu",
-      "Nam và nữ đều chỉ cần đủ 16 tuổi là được phép kết hôn hợp pháp"
+      "Cơ quan nơi hai người đang làm việc hoặc học tập",
+      "Hội đồng gia tộc của hai bên gia đình",
+      "Uỷ ban nhân dân cấp xã có thẩm quyền theo quy định",
+      "Ban quản lí khu dân cư hoặc tổ trưởng tổ dân phố"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên",
-    "hint": "Đã học ở tuần 30.",
-    "explanation": "Pháp luật quy định độ tuổi kết hôn khác nhau giữa nam và nữ để đảm bảo sự trưởng thành cần thiết."
+    "correctIndex": 2,
+    "correctAnswer": "Uỷ ban nhân dân cấp xã có thẩm quyền theo quy định",
+    "hint": "Xem lại điều kiện và thủ tục đăng kí kết hôn hợp pháp ở tuần 30.",
+    "explanation": "Theo Điều 9 Luật Hôn nhân và Gia đình 2014, việc kết hôn phải được đăng kí tại cơ quan nhà nước có thẩm quyền (UBND cấp xã đối với công dân Việt Nam trong nước). Mọi hình thức tổ chức lễ cưới nhưng không đăng kí đều không có giá trị pháp lí."
   },
   {
     "id": "Civ9_W34_Q5",
@@ -7270,17 +7270,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc thờ ơ, im lặng khi chứng kiến bạo lực học đường lại được xem là hình thức \"tiếp tay\" gián tiếp cho hành vi bạo lực đó tiếp diễn?",
+    "question": "Vì sao việc thường xuyên cập nhật kiến thức pháp luật về an toàn giao thông và phòng chống bạo lực mạng lại giúp học sinh lớp 9 chủ động bảo vệ bản thân và người xung quanh?",
     "options": [
-      "Vì sự im lặng khiến người thực hiện hành vi bạo lực không bị ngăn chặn, cảm thấy hành động của mình không bị lên án, từ đó có thể tiếp tục hành vi bạo lực",
-      "Vì việc im lặng không có bất kì mối liên hệ nào với việc hành vi bạo lực có tiếp diễn hay không",
-      "Vì sự im lặng, thờ ơ của người chứng kiến sẽ luôn giúp ngăn chặn hoàn toàn hành vi bạo lực học đường",
-      "Vì chỉ có nạn nhân trực tiếp mới có trách nhiệm ngăn chặn hành vi bạo lực"
+      "Vì việc tìm hiểu pháp luật chỉ nhằm mục đích đạt điểm cao trong bài kiểm tra trên lớp chứ ít liên quan đến đời sống thực tế",
+      "Vì biết luật giao thông và an toàn mạng sẽ giúp học sinh tự do làm bất kì điều gì trên Internet mà không bị ai quản lí",
+      "Vì học sinh lớp 9 khi nắm rõ kiến thức pháp luật sẽ có quyền tự mình xét xử các hành vi vi phạm của bạn bè trong trường",
+      "Vì hiểu đúng quy định giúp học sinh nhận diện sớm hành vi vi phạm, tránh bị lôi kéo và biết tìm kiếm sự trợ giúp hợp pháp khi gặp nguy hiểm"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì sự im lặng khiến người thực hiện hành vi bạo lực không bị ngăn chặn, cảm thấy hành động của mình không bị lên án, từ đó có thể tiếp tục hành vi bạo lực",
-    "hint": "Đã học ở tuần 11.",
-    "explanation": "Sự im lặng của người chứng kiến, dù không trực tiếp gây ra bạo lực, vẫn tạo điều kiện cho hành vi bạo lực tiếp diễn."
+    "correctIndex": 3,
+    "correctAnswer": "Vì hiểu đúng quy định giúp học sinh nhận diện sớm hành vi vi phạm, tránh bị lôi kéo và biết tìm kiếm sự trợ giúp hợp pháp khi gặp nguy hiểm",
+    "hint": "Kết hợp kiến thức về phòng chống bạo lực học đường (tuần 11) và vi phạm pháp luật (tuần 19, 22).",
+    "explanation": "Trang bị kiến thức pháp luật giúp học sinh hình thành ý thức tự bảo vệ, tuân thủ đúng quy tắc an toàn khi tham gia giao thông cũng như ứng xử văn minh trên không gian mạng, đồng thời biết báo cho người lớn hoặc cơ quan chức năng khi bị xâm hại."
   },
   {
     "id": "Civ9_W34_Q6",
@@ -7312,17 +7312,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một cuộc thi văn nghệ của trường có ban giám khảo gồm các giáo viên, một học sinh phát hiện một thành viên ban giám khảo là người thân của một thí sinh dự thi. Phân tích vấn đề và đề xuất giải pháp phù hợp.",
+    "question": "Hai học sinh lớp 9 xảy ra xích mích trên mạng xã hội vì một bình luận hiểu lầm; một bên định rủ nhóm bạn bên ngoài đến cổng trường giải quyết bằng xô xát. Dưới góc độ bài học về bảo vệ hoà bình, khoan dung và pháp luật, hãy chọn hướng xử lí phù hợp nhất.",
     "options": [
-      "Nên giữ nguyên tình huống này mà không cần có bất kì biện pháp xử lí nào",
-      "Vấn đề tiềm ẩn là nguy cơ xung đột lợi ích; giải pháp là công khai mối quan hệ liên quan trước khi chấm thi, và giám khảo có người thân dự thi nên chủ động rút khỏi việc chấm điểm phần thi liên quan",
-      "Đây không phải là vấn đề đáng quan tâm vì giám khảo là giáo viên nên chắc chắn sẽ luôn công bằng",
-      "Nên loại bỏ hoàn toàn thí sinh có người thân trong ban giám khảo ra khỏi cuộc thi"
+      "Ủng hộ hai bên hẹn nhau gặp riêng ở nơi vắng vẻ để giải quyết nhanh bằng nắm đấm mà không để nhà trường phát hiện",
+      "Quay lại toàn bộ diễn biến cuộc xô xát rồi chia sẻ lên mạng xã hội để cộng đồng mạng bình luận và phân xử hộ",
+      "Dừng ngay ý định dùng vũ lực, nhờ giáo viên chủ nhiệm hoặc phụ huynh làm trung gian lắng nghe, đối thoại thẳng thắn để tháo gỡ hiểu lầm và giữ đúng kỉ luật, pháp luật",
+      "Tiếp tục viết thêm các bình luận xúc phạm gia đình đối phương để bảo vệ danh dự cá nhân và kéo thêm nhiều người tham gia tranh cãi"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vấn đề tiềm ẩn là nguy cơ xung đột lợi ích; giải pháp là công khai mối quan hệ liên quan trước khi chấm thi, và giám khảo có người thân dự thi nên chủ động rút khỏi việc chấm điểm phần thi liên quan",
-    "hint": "Đã học ở tuần 8.",
-    "explanation": "Đây là tình huống điển hình về \"xung đột lợi ích\" - cần công khai và giám khảo liên quan nên chủ động rút khỏi việc chấm điểm phần thi có liên quan."
+    "correctIndex": 2,
+    "correctAnswer": "Dừng ngay ý định dùng vũ lực, nhờ giáo viên chủ nhiệm hoặc phụ huynh làm trung gian lắng nghe, đối thoại thẳng thắn để tháo gỡ hiểu lầm và giữ đúng kỉ luật, pháp luật",
+    "hint": "Vận dụng tổng hợp bài học về khoan dung (tuần 3), phòng ngừa bạo lực học đường (tuần 11) và trách nhiệm pháp lí (tuần 20–24).",
+    "explanation": "Dùng vũ lực giải quyết mâu thuẫn không những không tháo gỡ được hiểu lầm mà còn có thể dẫn tới vi phạm kỉ luật, hành chính hoặc hình sự. Đối thoại ôn hoà dưới sự hỗ trợ của thầy cô, cha mẹ là cách ứng xử văn minh, khoan dung và đúng pháp luật."
   },
   {
     "id": "Civ9_W34_Q8",
@@ -7375,17 +7375,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc thiếu công bằng trong cách đối xử của một người có vị trí lãnh đạo có thể gây ra hậu quả tiêu cực cho cả tập thể?",
+    "question": "Vì sao việc công khai tiêu chí tuyển dụng và đánh giá hoàn thành công việc lại giúp hạn chế tình trạng thiên vị, mất đoàn kết trong môi trường lao động?",
     "options": [
-      "Vì cách đối xử của người lãnh đạo không có bất kì ảnh hưởng nào đến tâm lí các thành viên khác",
-      "Vì sự thiên vị, thiếu công bằng dễ gây ra tâm lí bất mãn, mất niềm tin của các thành viên khác, làm suy giảm tinh thần đoàn kết và động lực cố gắng của mọi người",
-      "Vì sự thiếu công bằng của người lãnh đạo sẽ luôn giúp tập thể trở nên đoàn kết, gắn bó hơn",
-      "Vì tính công bằng chỉ quan trọng đối với những người không giữ vị trí lãnh đạo"
+      "Vì các tiêu chí công khai luôn đảm bảo tất cả mọi nhân viên đều nhận cùng một mức thu nhập giống hệt nhau dù hiệu quả khác nhau",
+      "Vì điều đó giúp người lao động có thể tự ý thay đổi nội quy công ty mà không cần thông qua thoả thuận chung",
+      "Vì mọi người lao động đều nắm rõ chuẩn mực chung để phấn đấu, kết quả đánh giá dễ kiểm chứng và giảm nghi kị trong tập thể",
+      "Vì công khai tiêu chí khiến người sử dụng lao động không cần trả lương đúng hạn theo hợp đồng đã kí kết"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì sự thiên vị, thiếu công bằng dễ gây ra tâm lí bất mãn, mất niềm tin của các thành viên khác, làm suy giảm tinh thần đoàn kết và động lực cố gắng của mọi người",
-    "hint": "Đã học ở tuần 7.",
-    "explanation": "Sự công bằng của người lãnh đạo là yếu tố then chốt để duy trì niềm tin và sự đoàn kết của cả tập thể."
+    "correctIndex": 2,
+    "correctAnswer": "Vì mọi người lao động đều nắm rõ chuẩn mực chung để phấn đấu, kết quả đánh giá dễ kiểm chứng và giảm nghi kị trong tập thể",
+    "hint": "Kết nối kiến thức về công bằng, minh bạch (tuần 7–8) với quan hệ lao động (tuần 28–29).",
+    "explanation": "Tính công khai, minh bạch trong tiêu chí tuyển dụng và đánh giá tạo điều kiện cạnh tranh lành mạnh, củng cố niềm tin giữa người lao động và người sử dụng lao động, đồng thời hạn chế tranh chấp phát sinh."
   },
   {
     "id": "Civ9_W35_Q1",
@@ -7396,17 +7396,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Truyền thống tốt đẹp của dân tộc là gì?",
+    "question": "Truyền thống nào sau đây của dân tộc Việt Nam thể hiện tinh thần sẵn sàng cưu mang, đùm bọc những người gặp khó khăn, hoạn nạn?",
     "options": [
-      "Chỉ có ý nghĩa trong quá khứ, không còn liên quan đến hiện tại",
-      "Chỉ là những phong tục lạc hậu cần phải xoá bỏ hoàn toàn",
-      "Những giá trị văn hoá, đạo đức, tinh thần được hình thành qua lịch sử, được các thế hệ giữ gìn và truyền lại",
-      "Không có bất kì giá trị nào đối với sự phát triển của đất nước"
+      "Tương thân tương ái (\"lá lành đùm lá rách\")",
+      "Cần cù, tiết kiệm trong chi tiêu hằng ngày",
+      "Yêu chuộng nghệ thuật âm nhạc dân gian",
+      "Hiếu học và sáng tạo trong nghiên cứu khoa học"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Những giá trị văn hoá, đạo đức, tinh thần được hình thành qua lịch sử, được các thế hệ giữ gìn và truyền lại",
-    "hint": "Đã học ở tuần 16.",
-    "explanation": "Truyền thống tốt đẹp là những giá trị văn hoá, đạo đức được hình thành qua lịch sử, cần được giữ gìn, phát huy."
+    "correctIndex": 0,
+    "correctAnswer": "Tương thân tương ái (\"lá lành đùm lá rách\")",
+    "hint": "Ôn lại các truyền thống tốt đẹp tiêu biểu của dân tộc ở tuần 16.",
+    "explanation": "Truyền thống tương thân tương ái, \"lá lành đùm lá rách\" biểu hiện qua sự sẻ chia, giúp đỡ lẫn nhau lúc khó khăn, thiên tai, hoạn nạn — một nét đẹp bền vững của văn hoá Việt Nam."
   },
   {
     "id": "Civ9_W35_Q2",
@@ -7417,17 +7417,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vi phạm kỉ luật là gì?",
+    "question": "Việc một công chức nhà nước thường xuyên tự ý bỏ vị trí làm việc trong giờ hành chính mà không có lí do chính đáng sẽ phải chịu loại trách nhiệm pháp lí nào đầu tiên?",
     "options": [
-      "Chỉ là hành vi vi phạm các quy định quản lí chung của nhà nước",
-      "Chỉ áp dụng đối với các hành vi phạm tội nghiêm trọng",
-      "Chỉ liên quan đến các giao dịch tài sản giữa cá nhân với nhau",
-      "Hành vi vi phạm các quy định, nội quy của một cơ quan, tổ chức, đơn vị cụ thể"
+      "Trách nhiệm dân sự về tài sản",
+      "Trách nhiệm hình sự",
+      "Trách nhiệm bồi thường thuế",
+      "Trách nhiệm kỉ luật"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Hành vi vi phạm các quy định, nội quy của một cơ quan, tổ chức, đơn vị cụ thể",
-    "hint": "Đã học ở tuần 24.",
-    "explanation": "Vi phạm kỉ luật gắn liền với việc không tuân thủ nội quy nội bộ của một tổ chức cụ thể."
+    "correctAnswer": "Trách nhiệm kỉ luật",
+    "hint": "Nhớ lại khái niệm và phạm vi áp dụng của trách nhiệm kỉ luật ở tuần 24.",
+    "explanation": "Tự ý bỏ vị trí làm việc trong giờ hành chính là hành vi vi phạm nội quy, quy chế làm việc của cơ quan, tổ chức nên sẽ bị xem xét xử lí bằng các hình thức kỉ luật (khiển trách, cảnh cáo, hạ bậc lương...)."
   },
   {
     "id": "Civ9_W35_Q3",
@@ -7438,17 +7438,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vi phạm dân sự là gì?",
+    "question": "Khi vay tiền hợp pháp của người khác theo đúng giấy biên nhận nhưng đến hạn cố tình không hoàn trả, người vay đã vi phạm quan hệ pháp luật nào?",
     "options": [
-      "Chỉ là những hành vi vi phạm nội quy của một cơ quan cụ thể",
-      "Hành vi trái pháp luật, xâm hại đến các quan hệ tài sản, quan hệ nhân thân trong lĩnh vực dân sự",
-      "Chỉ là những hành vi vi phạm liên quan đến an ninh quốc gia",
-      "Chỉ áp dụng đối với các vụ án hình sự nghiêm trọng"
+      "Quan hệ pháp luật dân sự",
+      "Quan hệ kỉ luật nhà trường",
+      "Quan hệ pháp luật hôn nhân",
+      "Quan hệ pháp luật lao động"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Hành vi trái pháp luật, xâm hại đến các quan hệ tài sản, quan hệ nhân thân trong lĩnh vực dân sự",
-    "hint": "Đã học ở tuần 23.",
-    "explanation": "Vi phạm dân sự liên quan đến quan hệ tài sản, nhân thân giữa các cá nhân, tổ chức."
+    "correctIndex": 0,
+    "correctAnswer": "Quan hệ pháp luật dân sự",
+    "hint": "Ôn lại kiến thức về hợp đồng và nghĩa vụ tài sản trong pháp luật dân sự ở tuần 23.",
+    "explanation": "Hợp đồng vay tài sản là một giao dịch dân sự hợp pháp. Khi đến hạn không trả nợ đúng cam kết, bên vay vi phạm nghĩa vụ dân sự và có thể bị khởi kiện để buộc thực hiện nghĩa vụ hoàn trả theo pháp luật dân sự (nếu có dấu hiệu gian dối, bỏ trốn chiếm đoạt còn có thể bị xem xét trách nhiệm hình sự)."
   },
   {
     "id": "Civ9_W35_Q4",
@@ -7564,17 +7564,17 @@ export const QUESTION_BANK_CIV9 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Đánh giá vai trò của việc áp dụng đúng, phù hợp các loại trách nhiệm pháp lí đối với việc xây dựng một xã hội thượng tôn pháp luật, công bằng.",
+    "question": "Anh M làm việc cho một xưởng may, khi thấy chủ xưởng sử dụng lao động 14 tuổi làm ca đêm và không đóng bảo hiểm xã hội theo quy định, anh M băn khoăn có nên im lặng để giữ việc làm hay phản ánh sự việc. Đánh giá lựa chọn đúng đắn theo tinh thần công dân tuân thủ pháp luật và bảo vệ quyền lợi người lao động.",
     "options": [
-      "Việc áp dụng đúng loại trách nhiệm tương xứng với mức độ vi phạm đảm bảo tính công bằng, nghiêm minh của pháp luật, vừa răn đe hiệu quả vừa bảo vệ quyền lợi người bị thiệt hại và tránh oan sai, từ đó củng cố niềm tin của người dân vào pháp luật",
-      "Việc áp dụng các loại trách nhiệm pháp lí không có bất kì vai trò nào đối với việc xây dựng xã hội thượng tôn pháp luật",
-      "Chỉ cần áp dụng một loại trách nhiệm pháp lí duy nhất cho tất cả mọi hành vi vi phạm là đã đủ",
-      "Việc áp dụng đúng, phù hợp trách nhiệm pháp lí sẽ luôn làm giảm tính nghiêm minh của pháp luật"
+      "Anh M nên tự ý rủ các công nhân khác đập phá máy móc trong xưởng may nhằm gây sức ép buộc chủ xưởng phải trả thêm tiền",
+      "Anh M nên bỏ qua việc sử dụng lao động trẻ em vì cho rằng miễn là có trả tiền công thì chủ xưởng không vi phạm pháp luật nào cả",
+      "Anh M nên lưu giữ thông tin cần thiết và phản ánh với tổ chức công đoàn hoặc cơ quan thanh tra lao động để kịp thời bảo vệ trẻ em và quyền lợi chính đáng của người lao động",
+      "Anh M nên im lặng tuyệt đối và khuyên người lao động 14 tuổi cố gắng chịu đựng làm thêm giờ để kiếm thêm thu nhập cho gia đình"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Việc áp dụng đúng loại trách nhiệm tương xứng với mức độ vi phạm đảm bảo tính công bằng, nghiêm minh của pháp luật, vừa răn đe hiệu quả vừa bảo vệ quyền lợi người bị thiệt hại và tránh oan sai, từ đó củng cố niềm tin của người dân vào pháp luật",
-    "hint": "Đã học ở tuần 20.",
-    "explanation": "Áp dụng đúng loại trách nhiệm pháp lí tương xứng là nền tảng đảm bảo cả tính công bằng, nghiêm minh của pháp luật và niềm tin của xã hội vào hệ thống pháp luật."
+    "correctIndex": 2,
+    "correctAnswer": "Anh M nên lưu giữ thông tin cần thiết và phản ánh với tổ chức công đoàn hoặc cơ quan thanh tra lao động để kịp thời bảo vệ trẻ em và quyền lợi chính đáng của người lao động",
+    "hint": "Tổng hợp kiến thức về lao động chưa thành niên, bảo hiểm xã hội và vai trò của công đoàn ở tuần 28–29.",
+    "explanation": "Sử dụng trẻ em 14 tuổi làm ca đêm và trốn đóng bảo hiểm xã hội là các hành vi vi phạm nghiêm trọng pháp luật lao động. Thông qua công đoàn hoặc cơ quan thanh tra lao động có thẩm quyền, người lao động vừa bảo vệ được trẻ em khỏi bóc lột, vừa bảo vệ quyền lợi hợp pháp của tập thể đúng trình tự pháp luật."
   },
   {
     "id": "Civ9_W35_Q10",

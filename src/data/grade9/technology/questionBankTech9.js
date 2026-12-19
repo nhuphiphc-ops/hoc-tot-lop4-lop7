@@ -1942,7 +1942,7 @@ export const QUESTION_BANK_TECH9 = [
     "hint": "Cách mắc song song đảm bảo tính độc lập, tin cậy cho từng bóng đèn (một bóng hỏng không ảnh hưởng các bóng khác), trong khi mắc nối tiếp có nhược điểm ngược lại - đây là yếu tố quan trọng cần xác định rõ trong sơ đồ.",
     "explanation": "Trong mạch điện chiếu sáng gia đình, các bóng đèn thường được mắc song song với nhau, vì cách mắc này cho phép mỗi bóng đèn nhận đủ điện áp định mức để hoạt động độc lập, hiệu quả, đồng thời quan trọng hơn, nếu một bóng đèn bị hỏng (đứt dây tóc hoặc hư hỏng), mạch điện của các bóng đèn khác vẫn được duy trì nguyên vẹn, không bị ảnh hưởng, cho phép chúng tiếp tục hoạt động bình thường; ngược lại, nếu mắc nối tiếp các bóng đèn với nhau, khi một bóng đèn bị hỏng, hở mạch tại điểm đó, toàn bộ dòng điện trong mạch sẽ bị gián đoạn, khiến tất cả các bóng đèn còn lại trong chuỗi nối tiếp đó cũng ngừng hoạt động theo, đây là nhược điểm nghiêm trọng ảnh hưởng đến độ tin cậy chung của hệ thống; vì vậy, việc xác định, thể hiện rõ ràng cách mắc phù hợp (thường là song song) ngay trong sơ đồ thiết kế có ý nghĩa quan trọng đối với hiệu quả, độ tin cậy thực tế của toàn bộ hệ thống chiếu sáng khi đưa vào sử dụng."
   },
-  {
+    {
     "id": "Tech9_W9_Q1",
     "week": 9,
     "semester": 1,
@@ -1951,19 +1951,19 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nghề điện dân dụng chủ yếu thực hiện công việc gì?",
+    "question": "Vật liệu nào sau đây được xếp vào nhóm vật liệu cách điện thường dùng trong lắp đặt mạng điện trong nhà?",
     "options": [
-      "Lắp đặt, sửa chữa mạng điện và các thiết bị điện phục vụ sinh hoạt trong gia đình, cơ quan",
-      "Chỉ chuyên xây dựng các công trình cầu đường",
-      "Chỉ chuyên thiết kế phần mềm máy tính",
-      "Chỉ chuyên trồng trọt, chăn nuôi trong nông nghiệp"
+      "Đồng, nhôm và sắt mạ kẽm",
+      "Sứ, nhựa PVC và cao su lưu hóa",
+      "Chì, thiếc hàn và dây vonfram",
+      "Thép không gỉ và hợp kim đồng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Lắp đặt, sửa chữa mạng điện và các thiết bị điện phục vụ sinh hoạt trong gia đình, cơ quan",
-    "hint": "Đã học ở tuần 1.",
-    "explanation": "Nghề điện dân dụng chuyên thực hiện lắp đặt, sửa chữa mạng điện và thiết bị điện phục vụ sinh hoạt."
+    "correctIndex": 1,
+    "correctAnswer": "Sứ, nhựa PVC và cao su lưu hóa",
+    "hint": "Vật liệu cách điện không cho dòng điện chạy qua và thường dùng làm vỏ bọc dây dẫn, đế lắp thiết bị điện.",
+    "explanation": "Sứ, nhựa PVC và cao su lưu hóa có điện trở suất rất lớn, không dẫn điện nên thường được dùng làm vỏ bọc dây dẫn, đế cầu dao, ổ cắm và băng keo cách điện để bảo vệ an toàn. Đồng, nhôm, thép, chì và thiếc là kim loại dẫn điện, không dùng để cách điện."
   },
-  {
+    {
     "id": "Tech9_W9_Q2",
     "week": 9,
     "semester": 1,
@@ -1972,19 +1972,19 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lõi dây dẫn điện thường được làm bằng vật liệu nào để dẫn điện tốt?",
+    "question": "Trong lắp đặt mạng điện trong nhà, dụng cụ nào chuyên dùng để bóc lớp vỏ cách điện ở đầu dây dẫn mà hạn chế làm đứt sợi lõi bên trong?",
     "options": [
-      "Nhựa PVC",
-      "Đồng hoặc nhôm",
-      "Cao su tự nhiên",
-      "Gỗ ép công nghiệp"
+      "Thước cặp cơ khí",
+      "Kìm tuốt dây điện",
+      "Búa gõ xỉ hàn",
+      "Cờ lê vòng miệng"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Đồng hoặc nhôm",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Đồng và nhôm là hai kim loại có khả năng dẫn điện tốt, phổ biến làm lõi dây dẫn."
+    "correctAnswer": "Kìm tuốt dây điện",
+    "hint": "Loại kìm này có các rãnh cắt được định cỡ tương ứng với từng tiết diện lõi dây dẫn.",
+    "explanation": "Kìm tuốt dây điện được thiết kế với các lưỡi rãnh theo cỡ dây giúp cắt đúng lớp vỏ nhựa cách điện mà không làm xước hay đứt lõi đồng bên trong, đảm bảo tiết diện dẫn điện và độ bền của mối nối."
   },
-  {
+    {
     "id": "Tech9_W9_Q3",
     "week": 9,
     "semester": 1,
@@ -1993,19 +1993,19 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Dụng cụ nào dùng để đo cường độ dòng điện chạy qua một mạch điện?",
+    "question": "Đơn vị đo điện năng tiêu thụ thường được hiển thị trên mặt số của công tơ điện gia đình là gì?",
     "options": [
-      "Ampe kế",
-      "Thước dây",
-      "Vôn kế",
-      "Nhiệt kế"
+      "Vôn (V)",
+      "Ampe (A)",
+      "Kilôoát giờ (kWh)",
+      "Ôm (Ω)"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Ampe kế",
-    "hint": "Đã học ở tuần 3.",
-    "explanation": "Ampe kế là dụng cụ đo chuyên dụng cho cường độ dòng điện."
+    "correctIndex": 2,
+    "correctAnswer": "Kilôoát giờ (kWh)",
+    "hint": "Đây là đơn vị dùng để tính số điện hằng tháng trên hoá đơn tiền điện gia đình.",
+    "explanation": "Công tơ điện đo lượng điện năng tiêu thụ theo đơn vị kilôoát giờ (kWh), thường gọi là 1 \"số điện\" (1 kWh = 1000 Wh). Ampe là đơn vị cường độ dòng điện, vôn là đơn vị điện áp và ôm là đơn vị điện trở."
   },
-  {
+    {
     "id": "Tech9_W9_Q4",
     "week": 9,
     "semester": 1,
@@ -2014,19 +2014,19 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cầu chì có công dụng chính là gì trong mạng điện?",
+    "question": "Khi lắp đặt mạch điện chiếu sáng trong nhà, công tắc điều khiển đèn và cầu chì phải được mắc nối tiếp trên dây nào để đảm bảo an toàn khi sửa chữa?",
     "options": [
-      "Bảo vệ mạch điện khỏi hiện tượng quá tải, ngắn mạch bằng cách tự động đứt khi dòng điện vượt quá mức cho phép",
-      "Chỉ dùng để tăng cường độ sáng cho bóng đèn",
-      "Chỉ dùng để trang trí cho bảng điện thêm đẹp mắt",
-      "Chỉ dùng để tiết kiệm điện năng tiêu thụ"
+      "Dây tiếp đất (dây bảo vệ)",
+      "Dây pha (dây nóng)",
+      "Vỏ kim loại của máng đèn",
+      "Dây trung tính (dây nguội)"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Bảo vệ mạch điện khỏi hiện tượng quá tải, ngắn mạch bằng cách tự động đứt khi dòng điện vượt quá mức cho phép",
-    "hint": "Đã học ở tuần 5.",
-    "explanation": "Cầu chì bảo vệ mạch điện khỏi quá tải, ngắn mạch bằng cách tự động đứt khi dòng điện vượt quá mức cho phép."
+    "correctIndex": 1,
+    "correctAnswer": "Dây pha (dây nóng)",
+    "hint": "Cần ngắt nguồn mang điện áp nguy hiểm trước khi dòng điện đi vào thiết bị tiêu thụ.",
+    "explanation": "Công tắc và cầu chì luôn phải mắc trên dây pha (dây nóng) để khi ngắt công tắc hoặc khi cầu chì đứt, thiết bị điện và đui đèn được tách hoàn toàn khỏi điện áp nguy hiểm, giúp việc thay bóng hoặc sửa chữa an toàn hơn."
   },
-  {
+    {
     "id": "Tech9_W9_Q5",
     "week": 9,
     "semester": 1,
@@ -2035,19 +2035,19 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao dây dẫn điện trần (không có lớp vỏ bọc cách điện) không được phép sử dụng trong mạng điện lắp đặt trong nhà?",
+    "question": "Khi đo điện áp xoay chiều trong mạng điện sinh hoạt 220V bằng đồng hồ vạn năng, vì sao không nên để núm chuyển mạch ở thang đo điện trở (Ω)?",
     "options": [
-      "Vì việc sử dụng dây trần sẽ luôn giúp tiết kiệm điện năng hơn so với dây có vỏ bọc",
-      "Vì dây dẫn điện trần hoàn toàn không có khả năng dẫn điện",
-      "Vì dây trần không có lớp cách điện bảo vệ nên rất dễ gây ra tai nạn điện giật nếu người dùng vô tình chạm phải, đặc biệt nguy hiểm trong không gian sinh hoạt gia đình",
-      "Vì dây dẫn điện trần có giá thành cao hơn nhiều so với dây có vỏ bọc cách điện"
+      "Vì thang đo điện trở chỉ làm sai lệch nhẹ kết quả đo điện áp khoảng vài vôn chứ không ảnh hưởng đến linh kiện bên trong",
+      "Vì nguồn điện áp 220V bên ngoài sẽ làm quá tải mạch đo dùng pin của đồng hồ, gây cháy hỏng thiết bị và mất an toàn",
+      "Vì thang đo điện trở chỉ đọc được giá trị điện áp nhỏ hơn gấp đôi so với giá trị thực tế trong mạng điện",
+      "Vì khi để thang đo điện trở, dòng điện sinh hoạt sẽ tự động chuyển từ dòng xoay chiều sang dòng điện một chiều"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì dây trần không có lớp cách điện bảo vệ nên rất dễ gây ra tai nạn điện giật nếu người dùng vô tình chạm phải, đặc biệt nguy hiểm trong không gian sinh hoạt gia đình",
-    "hint": "Đã học ở tuần 2.",
-    "explanation": "Thiếu lớp cách điện bảo vệ khiến dây trần tiềm ẩn nguy cơ tai nạn điện giật cao, không phù hợp với không gian sinh hoạt gia đình."
+    "correctIndex": 1,
+    "correctAnswer": "Vì nguồn điện áp 220V bên ngoài sẽ làm quá tải mạch đo dùng pin của đồng hồ, gây cháy hỏng thiết bị và mất an toàn",
+    "hint": "Mạch đo điện trở bên trong đồng hồ sử dụng nguồn pin điện áp thấp và chỉ dành cho vật dẫn không mang điện.",
+    "explanation": "Thang đo điện trở (Ω) sử dụng nguồn pin điện áp thấp bên trong đồng hồ để xác định trị số điện trở của vật dẫn khi đã ngắt nguồn. Nếu đặt nhầm vào nguồn điện lưới 220V, dòng điện lớn chạy qua sẽ gây cháy hỏng mạch đo của đồng hồ và tiềm ẩn nguy cơ tia lửa điện hoặc điện giật."
   },
-  {
+    {
     "id": "Tech9_W9_Q6",
     "week": 9,
     "semester": 1,
@@ -2056,17 +2056,17 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao aptomat được ưa chuộng sử dụng trong các mạng điện gia đình hiện đại hơn so với cầu dao kết hợp cầu chì truyền thống?",
+    "question": "Trong một bảng điện gia đình gồm 1 aptomat, 2 công tắc hai cực và 1 ổ cắm điện, vì sao nguồn điện cấp cho ổ cắm không được đấu qua công tắc điều khiển đèn?",
     "options": [
-      "Vì aptomat tích hợp đồng thời cả chức năng đóng, cắt mạch điện và chức năng tự động bảo vệ khi có sự cố quá tải, ngắn mạch, đồng thời có thể tái sử dụng nhiều lần mà không cần thay thế linh kiện",
-      "Vì aptomat và cầu dao kết hợp cầu chì có chức năng hoàn toàn giống hệt nhau",
-      "Vì aptomat có giá thành rẻ hơn nhiều so với việc lắp đặt riêng lẻ cầu dao và cầu chì",
-      "Vì cầu dao kết hợp cầu chì truyền thống có khả năng bảo vệ tốt hơn nhiều so với aptomat"
+      "Vì công tắc hai cực chỉ dùng cho mạch điện áp thấp dưới 24V và không dẫn được điện áp lưới 220V",
+      "Vì ổ cắm gia đình chỉ cấp dòng điện một chiều nên không thể lấy chung nguồn xoay chiều với mạch chiếu sáng",
+      "Vì ổ cắm cần cấp điện độc lập kể cả khi tắt đèn, đồng thời tránh gây quá tải và cháy tiếp điểm của công tắc đèn",
+      "Vì đấu ổ cắm trực tiếp sau aptomat sẽ giúp công tơ điện ngừng tính lượng điện năng tiêu thụ qua ổ cắm"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì aptomat tích hợp đồng thời cả chức năng đóng, cắt mạch điện và chức năng tự động bảo vệ khi có sự cố quá tải, ngắn mạch, đồng thời có thể tái sử dụng nhiều lần mà không cần thay thế linh kiện",
-    "hint": "Đã học ở tuần 5.",
-    "explanation": "Aptomat tích hợp cả hai chức năng đóng cắt và bảo vệ tự động trong một thiết bị, đồng thời có thể tái sử dụng nhiều lần."
+    "correctIndex": 2,
+    "correctAnswer": "Vì ổ cắm cần cấp điện độc lập kể cả khi tắt đèn, đồng thời tránh gây quá tải và cháy tiếp điểm của công tắc đèn",
+    "hint": "Hãy xét đến sự tiện lợi khi sử dụng thiết bị cắm điện và khả năng chịu dòng của tiếp điểm công tắc đèn.",
+    "explanation": "Ổ cắm điện cần được cấp nguồn trực tiếp sau thiết bị bảo vệ (cầu chì hoặc aptomat) để hoạt động độc lập với mạch chiếu sáng. Nếu đấu qua công tắc đèn, thiết bị cắm vào sẽ mất điện mỗi khi tắt đèn, và các thiết bị công suất lớn dễ làm cháy tiếp điểm công tắc vốn chỉ thiết kế cho dòng nhỏ của đèn."
   },
   {
     "id": "Tech9_W9_Q7",
@@ -6982,7 +6982,7 @@ export const QUESTION_BANK_TECH9 = [
     "hint": "Mỗi người có thói quen sinh hoạt, nhu cầu sử dụng điện khác nhau tuỳ sở thích, công việc cá nhân, tham khảo ý kiến người sử dụng giúp thiết kế phù hợp chính xác hơn so với áp dụng mẫu chung.",
     "explanation": "Mỗi cá nhân có thói quen sinh hoạt, cách sắp xếp không gian, nhu cầu sử dụng thiết bị điện khác nhau tuỳ sở thích, công việc riêng; việc tham khảo ý kiến, tìm hiểu thói quen cụ thể của người sử dụng trước khi thiết kế giúp tạo ra thiết kế phù hợp chính xác hơn, mang lại sự tiện lợi, hiệu quả cao hơn so với chỉ áp dụng máy móc một mẫu chung có sẵn."
   },
-  {
+    {
     "id": "Tech9_W33_Q1",
     "week": 33,
     "semester": 2,
@@ -6991,17 +6991,17 @@ export const QUESTION_BANK_TECH9 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nghề điện dân dụng chủ yếu thực hiện công việc gì?",
+    "question": "Trong xu hướng phát triển nhà thông minh (Smart Home) hiện đại, thiết bị nào cho phép tự động bật đèn khi phát hiện có người di chuyển và tắt đèn khi không còn người?",
     "options": [
-      "Chỉ làm việc tại nhà máy sản xuất thiết bị điện",
-      "Chỉ bán hàng thiết bị điện mà không lắp đặt, sửa chữa",
-      "Lắp đặt, sửa chữa, bảo trì mạng điện và thiết bị điện trong nhà ở, công trình dân dụng",
-      "Chỉ nghiên cứu lí thuyết về điện mà không thực hành"
+      "Cầu dao đảo chiều lắp đặt thủ công trên bảng điện",
+      "Công tơ điện cơ khí quay đĩa kiểu truyền thống",
+      "Cảm biến chuyển động kết hợp công tắc thông minh",
+      "Biến áp cách li giảm áp dùng cho mạch điều khiển"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Lắp đặt, sửa chữa, bảo trì mạng điện và thiết bị điện trong nhà ở, công trình dân dụng",
-    "hint": "Nghề điện dân dụng đảm nhiệm công việc thực hành cụ thể: lắp đặt, sửa chữa, bảo trì mạng điện tại các công trình dân dụng.",
-    "explanation": "Nghề điện dân dụng là công việc trực tiếp thực hiện lắp đặt mới, sửa chữa khi có sự cố, và bảo trì định kì cho mạng điện, thiết bị điện trong nhà ở, các công trình dân dụng khác."
+    "correctAnswer": "Cảm biến chuyển động kết hợp công tắc thông minh",
+    "hint": "Thiết bị này nhận biết sự có mặt hoặc chuyển động của con người trong không gian để điều khiển chiếu sáng tự động.",
+    "explanation": "Cảm biến chuyển động (như cảm biến hồng ngoại PIR) khi kết hợp với công tắc hoặc đèn thông minh sẽ tự động bật sáng lúc có người đi vào và ngắt sau một khoảng thời gian không có chuyển động, giúp tăng tiện nghi và tiết kiệm điện năng hiệu quả."
   },
   {
     "id": "Tech9_W33_Q2",
