@@ -3277,16 +3277,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Đề thi thử Học kỳ 1 (Tổng hợp)",
     "category": "food",
     "difficulty": "easy",
-    "question": "Thực phẩm nào giàu chất đạm?",
+    "question": "Nhóm thực phẩm nào giàu vitamin và chất khoáng?",
     "options": [
-      "Dầu ăn",
-      "Gạo",
-      "Thịt, cá, trứng, sữa",
-      "Đường"
+      "Dầu ăn, mỡ động vật",
+      "Rau, củ, quả tươi",
+      "Gạo, ngô, khoai",
+      "Đường, mật ong"
     ],
-    "correctIndex": 2,
-    "hint": "Nguồn đạm.",
-    "explanation": "Thịt, cá, trứng, sữa là thực phẩm giàu chất đạm."
+    "correctIndex": 1,
+    "hint": "Hãy nghĩ đến các loại rau xanh và trái cây.",
+    "explanation": "Rau, củ, quả cung cấp nhiều vitamin, chất khoáng và chất xơ cho cơ thể."
   },
   {
     "id": "TECH6_18_04",
@@ -3296,16 +3296,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Đề thi thử Học kỳ 1 (Tổng hợp)",
     "category": "food",
     "difficulty": "easy",
-    "question": "Nguyên tắc \"ăn chín, uống sôi\" nhằm mục đích gì?",
+    "question": "Vì sao cần rửa sạch rau, quả trước khi ăn?",
     "options": [
-      "Tiêu diệt vi sinh vật gây bệnh",
-      "Làm thức ăn mềm hơn",
-      "Làm thức ăn ngon hơn",
-      "Tiết kiệm thời gian"
+      "Để rau quả nhiều vitamin hơn",
+      "Để rau quả có màu đẹp hơn",
+      "Để rau quả ngọt hơn",
+      "Loại bỏ bụi bẩn, vi khuẩn và dư lượng hóa chất"
     ],
-    "correctIndex": 0,
-    "hint": "Diệt vi sinh vật gây bệnh.",
-    "explanation": "\"Ăn chín, uống sôi\" giúp tiêu diệt vi sinh vật gây bệnh, phòng ngừa bệnh đường tiêu hoá."
+    "correctIndex": 3,
+    "hint": "Rửa sạch giúp đảm bảo vệ sinh an toàn thực phẩm.",
+    "explanation": "Rửa rau quả giúp loại bỏ đất cát, vi khuẩn, hóa chất bám bên ngoài, tránh ngộ độc thực phẩm."
   },
   {
     "id": "TECH6_18_05",
@@ -4626,16 +4626,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Ôn tập chương Trang phục và thời trang",
     "category": "clothing",
     "difficulty": "easy",
-    "question": "Thời trang là gì?",
+    "question": "Trang phục đi học nên có đặc điểm nào?",
     "options": [
-      "Quần áo mới mua",
-      "Quần áo đắt tiền",
-      "Kiểu trang phục phổ biến được nhiều người ưa thích trong một thời gian",
-      "Quần áo của người nổi tiếng"
+      "Gọn gàng, sạch sẽ, phù hợp với lứa tuổi",
+      "Quá chật, bó sát cơ thể",
+      "Cầu kì, nhiều phụ kiện lòe loẹt",
+      "Rách, bẩn, nhăn nhúm"
     ],
-    "correctIndex": 2,
-    "hint": "Kiểu phổ biến trong một thời gian.",
-    "explanation": "Thời trang là kiểu trang phục, cách phối hợp phổ biến được nhiều người ưa thích trong một thời gian nhất định."
+    "correctIndex": 0,
+    "hint": "Trang phục học sinh cần lịch sự, thoải mái khi vận động.",
+    "explanation": "Trang phục đi học cần gọn gàng, sạch sẽ, phù hợp với lứa tuổi và hoạt động ở trường."
   },
   {
     "id": "TECH6_25_05",
@@ -6298,16 +6298,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Ôn tập cuối Học kỳ 2",
     "category": "electric",
     "difficulty": "easy",
-    "question": "Loại đèn nào tiết kiệm điện nhất?",
+    "question": "Biện pháp nào giúp tiết kiệm điện trong gia đình?",
     "options": [
-      "Đèn halogen",
-      "Đèn LED",
-      "Đèn sợi đốt",
-      "Đèn nung sáng"
+      "Tắt đèn, quạt khi ra khỏi phòng",
+      "Để tivi chạy cả ngày",
+      "Mở cửa tủ lạnh liên tục",
+      "Bật đèn sáng suốt ban ngày"
     ],
-    "correctIndex": 1,
-    "hint": "Hiệu suất cao nhất.",
-    "explanation": "Đèn LED có hiệu suất phát sáng cao nhất nên tiết kiệm điện nhất."
+    "correctIndex": 0,
+    "hint": "Tiết kiệm điện là không dùng điện lãng phí.",
+    "explanation": "Tắt các thiết bị khi không sử dụng giúp tránh lãng phí điện năng."
   },
   {
     "id": "TECH6_34_03",
@@ -6374,16 +6374,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Ôn tập cuối Học kỳ 2",
     "category": "safety",
     "difficulty": "medium",
-    "question": "Khi phát hiện người bị điện giật, việc đầu tiên phải làm là gì?",
+    "question": "Khi thấy dây điện bị đứt rơi xuống đất, em nên làm gì?",
     "options": [
-      "Ngắt ngay nguồn điện hoặc dùng vật cách điện khô tách nạn nhân khỏi nguồn",
-      "Chạy đi tìm người trước",
-      "Đổ nước lên nạn nhân",
-      "Dùng tay kéo nạn nhân ra"
+      "Dùng tay nhặt lên",
+      "Dùng que sắt hất ra chỗ khác",
+      "Tránh xa và báo người lớn hoặc cơ quan điện lực",
+      "Lại gần xem cho rõ"
     ],
-    "correctIndex": 0,
-    "hint": "Ngắt nguồn điện trước.",
-    "explanation": "Việc đầu tiên là ngắt ngay nguồn điện hoặc dùng vật cách điện khô tách nạn nhân khỏi nguồn điện, rồi gọi cấp cứu 115."
+    "correctIndex": 2,
+    "hint": "Dây điện đứt có thể gây điện giật nguy hiểm.",
+    "explanation": "Cần tránh xa, cảnh báo người khác và báo người lớn hoặc cơ quan điện lực để xử lí an toàn."
   },
   {
     "id": "TECH6_34_07",
@@ -6488,16 +6488,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Công nghệ 6)",
     "category": "food",
     "difficulty": "easy",
-    "question": "Nhóm chất nào cung cấp năng lượng chính cho cơ thể?",
+    "question": "Nhóm chất nào giúp cơ thể xây dựng và phát triển cơ bắp?",
     "options": [
+      "Chất đạm",
+      "Chất xơ",
       "Nước",
-      "Vitamin",
-      "Chất bột đường",
-      "Chất khoáng"
+      "Chất đường bột"
     ],
-    "correctIndex": 2,
-    "hint": "Cơm, khoai, bánh mì.",
-    "explanation": "Chất bột đường (carbohydrate) là nguồn cung cấp năng lượng chính cho cơ thể."
+    "correctIndex": 0,
+    "hint": "Thịt, cá, trứng, đậu là nguồn thực phẩm của nhóm chất này.",
+    "explanation": "Chất đạm giúp tạo tế bào, xây dựng và phát triển cơ bắp."
   },
   {
     "id": "TECH6_35_03",
@@ -6507,16 +6507,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Công nghệ 6)",
     "category": "clothing",
     "difficulty": "easy",
-    "question": "Trang phục mùa hè nên chọn chất liệu nào?",
+    "question": "Trang phục mùa đông nên chọn vải có đặc điểm nào?",
     "options": [
-      "Nỉ dày",
-      "Thấm hút, thoáng mát như cotton",
-      "Da tổng hợp dày",
-      "Len dày"
+      "Mỏng, thấm mồ hôi",
+      "Dày, giữ ấm tốt",
+      "Rất thoáng mát",
+      "Mỏng, trong suốt"
     ],
     "correctIndex": 1,
-    "hint": "Thấm hút, thoáng mát.",
-    "explanation": "Trang phục mùa hè nên chọn chất liệu thấm hút, thoáng mát như cotton."
+    "hint": "Mùa đông trời lạnh nên cần giữ nhiệt cho cơ thể.",
+    "explanation": "Vải dày, len, dạ giúp giữ ấm cơ thể nên phù hợp với mùa đông."
   },
   {
     "id": "TECH6_35_04",
@@ -6583,16 +6583,16 @@ export const QUESTION_BANK_TECH6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Công nghệ 6)",
     "category": "housing",
     "difficulty": "medium",
-    "question": "Đặc điểm nào là của ngôi nhà thông minh?",
+    "question": "Thiết bị nào giúp ngôi nhà thông minh tự bật đèn khi có người đi vào?",
     "options": [
-      "Tiện ích, an ninh - an toàn và tiết kiệm năng lượng",
-      "Chỉ cần rộng",
-      "Chỉ cần đẹp",
-      "Không cần điện"
+      "Ổ cắm điện thường",
+      "Công tắc cơ truyền thống",
+      "Cảm biến chuyển động",
+      "Cầu chì"
     ],
-    "correctIndex": 0,
-    "hint": "Ba đặc điểm chính.",
-    "explanation": "Ngôi nhà thông minh có ba đặc điểm: tiện ích, an ninh - an toàn và tiết kiệm năng lượng."
+    "correctIndex": 2,
+    "hint": "Thiết bị này phát hiện sự di chuyển của con người.",
+    "explanation": "Cảm biến chuyển động phát hiện người và tự động bật đèn, là thành phần của ngôi nhà thông minh."
   },
   {
     "id": "TECH6_35_08",

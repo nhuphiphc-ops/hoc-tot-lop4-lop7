@@ -555,17 +555,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is a nationality?",
     "options": [
-      "Australia",
-      "America",
-      "Vietnamese",
-      "Japan"
+      "Malaysia",
+      "Thailand",
+      "Singapore",
+      "Vietnamese"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "correctAnswer": "Vietnamese",
-    "hint": "Ba từ kia là tên nước.",
-    "explanation": "\"Japan\", \"America\", \"Australia\" là tên nước; \"Vietnamese\" là quốc tịch hoặc ngôn ngữ."
+    "hint": "Tìm từ chỉ quốc tịch, không phải tên nước.",
+    "explanation": "\"Vietnamese\" nghĩa là người/thuộc về Việt Nam (quốc tịch). Ba từ còn lại đều là tên quốc gia."
   },
   {
     "id": "Eng4_W2_Q6",
@@ -765,17 +765,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word does NOT describe appearance?",
     "options": [
-      "slim",
-      "short",
-      "friendly",
-      "tall"
+      "curly",
+      "tall",
+      "clever",
+      "slim"
     ],
     "correctIndex": 2,
-    "correctAnswer": "friendly",
-    "hint": "Ba từ kia nói về hình dáng bên ngoài.",
-    "explanation": "\"Tall\", \"short\", \"slim\" miêu tả ngoại hình; còn \"friendly\" (thân thiện) miêu tả tính cách."
+    "correctAnswer": "clever",
+    "hint": "Tìm từ miêu tả tính cách thay vì ngoại hình.",
+    "explanation": "\"clever\" (thông minh) chỉ tính cách; còn \"tall\", \"slim\", \"curly\" đều miêu tả ngoại hình."
   },
   {
     "id": "Eng4_W3_Q6",
@@ -1248,17 +1248,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which activity do you usually do in the evening?",
     "options": [
-      "get up",
-      "school",
-      "have dinner",
-      "go to bed"
+      "go to bed",
+      "have breakfast",
+      "go to school",
+      "wake up"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "school",
-    "hint": "Ba cụm kia là hành động.",
-    "explanation": "\"Get up\", \"have dinner\", \"go to bed\" là các hoạt động hằng ngày (cụm động từ); còn \"school\" là danh từ chỉ nơi chốn."
+    "correctIndex": 0,
+    "correctAnswer": "go to bed",
+    "hint": "Em làm hoạt động nào trước khi ngủ vào buổi tối?",
+    "explanation": "\"go to bed\" (đi ngủ) diễn ra vào buổi tối; ba hoạt động kia thường làm vào buổi sáng."
   },
   {
     "id": "Eng4_W5_Q9",
@@ -1878,17 +1878,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "communication",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which item belongs to a birthday party?",
     "options": [
-      "present",
-      "cake",
-      "candle",
-      "birthday"
+      "ruler",
+      "birthday cake",
+      "blackboard",
+      "textbook"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "birthday",
-    "hint": "Ba từ kia là ĐỒ VẬT.",
-    "explanation": "\"Cake\" (bánh), \"candle\" (nến), \"present\" (quà) đều là đồ vật; còn \"birthday\" là ngày, một dịp lễ."
+    "correctIndex": 1,
+    "correctAnswer": "birthday cake",
+    "hint": "Đồ vật nào thường có trong tiệc sinh nhật?",
+    "explanation": "\"birthday cake\" (bánh sinh nhật) là vật không thể thiếu trong tiệc sinh nhật; các từ kia là đồ dùng học tập."
   },
   {
     "id": "Eng4_W8_Q9",
@@ -2088,17 +2088,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "What time is \"a quarter to eight\"?",
     "options": [
-      "Monday",
-      "Tuesday",
-      "January",
-      "Sunday"
+      "8:45",
+      "7:15",
+      "8:15",
+      "7:45"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "January",
-    "hint": "Ba từ kia là THỨ.",
-    "explanation": "\"Monday\", \"Tuesday\", \"Sunday\" là các ngày trong tuần; còn \"January\" là tên tháng."
+    "correctIndex": 3,
+    "correctAnswer": "7:45",
+    "hint": "\"a quarter to\" nghĩa là kém 15 phút.",
+    "explanation": "\"a quarter to eight\" là tám giờ kém mười lăm phút, tức là 7:45."
   },
   {
     "id": "Eng4_W9_Q9",
@@ -2109,17 +2109,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG hoàn toàn:",
+    "question": "Choose the correct sentence about nationalities:",
     "options": [
-      "She having long black hair and she is very kind.",
-      "She has long black hair and she are very kind.",
-      "She has long black hair and she is very kind.",
-      "She have long black hair and she is very kind."
+      "He from America, so he is American.",
+      "He is from America, so he is America.",
+      "He is from America, so he is American.",
+      "He are from America, so he is American."
     ],
     "correctIndex": 2,
-    "correctAnswer": "She has long black hair and she is very kind.",
-    "hint": "Kiểm tra \"has/have\" và \"is/are\".",
-    "explanation": "Chủ ngữ \"She\" đi với \"has\" (không phải \"have\") và \"is\" (không phải \"are\"). Vậy câu đầu tiên đúng."
+    "correctAnswer": "He is from America, so he is American.",
+    "hint": "Chủ ngữ \"He\" đi với \"is\" và cần phân biệt tên nước với quốc tịch.",
+    "explanation": "\"America\" là tên nước, \"American\" là quốc tịch, và chủ ngữ \"He\" đi với động từ to be \"is\"."
   },
   {
     "id": "Eng4_W9_Q10",
@@ -2277,17 +2277,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is NOT a hobby verb?",
     "options": [
-      "teacher",
+      "painting",
+      "ruler",
       "dancing",
-      "riding",
       "cooking"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "teacher",
-    "hint": "Ba từ kia là hoạt động sở thích.",
-    "explanation": "\"Cooking\", \"dancing\", \"riding\" là các hoạt động (sở thích); còn \"teacher\" là danh từ chỉ nghề nghiệp."
+    "correctIndex": 1,
+    "correctAnswer": "ruler",
+    "hint": "Tìm danh từ chỉ đồ dùng học tập thay vì hoạt động sở thích.",
+    "explanation": "\"ruler\" (thước kẻ) là đồ dùng học tập; ba từ còn lại đều chỉ sở thích."
   },
   {
     "id": "Eng4_W10_Q8",
@@ -2319,17 +2319,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Complete the sentence: \"My sister _____ collecting stamps.\"",
     "options": [
-      "Nam like riding a bike, but he doesn’t likes swimming.",
-      "Nam likes ride a bike, but he doesn’t like swim.",
-      "Nam likes riding a bike, but he don’t like swimming.",
-      "Nam likes riding a bike, but he doesn’t like swimming."
+      "to like",
+      "liking",
+      "likes",
+      "like"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Nam likes riding a bike, but he doesn’t like swimming.",
-    "hint": "Kiểm tra \"likes\", \"doesn’t like\" và V-ing.",
-    "explanation": "Chủ ngữ \"Nam\" số ít nên dùng \"likes\" và \"doesn’t like\"; sau \"like\" dùng V-ing. Câu đầu tiên đúng cả ba điểm."
+    "correctIndex": 2,
+    "correctAnswer": "likes",
+    "hint": "Chủ ngữ số ít \"My sister\" ở thì hiện tại đơn.",
+    "explanation": "Với chủ ngữ ngôi thứ ba số ít \"My sister\", động từ \"like\" thêm \"s\" thành \"likes\"."
   },
   {
     "id": "Eng4_W10_Q10",
@@ -2487,17 +2487,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which animal has a very long neck?",
     "options": [
-      "monkey",
-      "zoo",
-      "lion",
-      "bear"
+      "penguin",
+      "giraffe",
+      "rabbit",
+      "monkey"
     ],
     "correctIndex": 1,
-    "correctAnswer": "zoo",
-    "hint": "Ba từ kia là con vật.",
-    "explanation": "\"Lion\", \"bear\", \"monkey\" là các con vật; còn \"zoo\" là nơi chốn."
+    "correctAnswer": "giraffe",
+    "hint": "Con vật nào cao nhất trên cạn nhờ chiếc cổ rất dài?",
+    "explanation": "\"giraffe\" là hươu cao cổ, nổi bật với chiếc cổ dài để ăn lá trên cành cao."
   },
   {
     "id": "Eng4_W11_Q8",
@@ -2529,17 +2529,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Read: \"Lions are big and strong. They eat meat.\" Which statement is TRUE?",
     "options": [
-      "Monkey can climb trees, and it eat bananas.",
-      "Monkeys can to climb trees, and they eat bananas.",
-      "Monkeys can climbs trees, and they eats bananas.",
-      "Monkeys can climb trees, and they eat bananas."
+      "Lions do not eat plants.",
+      "Lions are very small animals.",
+      "Lions eat only grass.",
+      "Lions are weak animals."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Monkeys can climb trees, and they eat bananas.",
-    "hint": "Sau \"can\" dùng nguyên thể; \"they\" không thêm -s.",
-    "explanation": "Sau \"can\" động từ giữ nguyên thể (climb) và chủ ngữ số nhiều \"they\" thì động từ không thêm \"-s\" (eat)."
+    "correctIndex": 0,
+    "correctAnswer": "Lions do not eat plants.",
+    "hint": "Câu \"They eat meat\" cho biết sư tử ăn gì?",
+    "explanation": "Đoạn văn nói sư tử to lớn, khoẻ mạnh và ăn thịt (eat meat), nên câu đúng là chúng không ăn thực vật."
   },
   {
     "id": "Eng4_W11_Q10",
@@ -2739,17 +2739,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "grammar",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct present continuous sentence:",
     "options": [
-      "Look! The children are singing and dancing.",
-      "Look! The children singing and dancing.",
-      "Look! The children is singing and dancing.",
-      "Look! The children are sing and dance."
+      "The boys playing chess right now.",
+      "The boys are playing chess right now.",
+      "The boys is playing chess right now.",
+      "The boys are play chess right now."
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Look! The children are singing and dancing.",
-    "hint": "\"Children\" là số nhiều.",
-    "explanation": "\"Children\" là số nhiều nên dùng \"are\", và sau \"are\" phải là V-ing (singing, dancing)."
+    "correctIndex": 1,
+    "correctAnswer": "The boys are playing chess right now.",
+    "hint": "Cấu trúc hiện tại tiếp diễn với chủ ngữ số nhiều: S + are + V-ing.",
+    "explanation": "\"The boys\" là số nhiều nên đi với \"are\" và động từ chính thêm \"-ing\": \"are playing\"."
   },
   {
     "id": "Eng4_W12_Q10",
@@ -2928,17 +2928,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which object do you use to erase pencil marks?",
     "options": [
-      "pencil",
-      "ruler",
-      "pen",
-      "desk"
+      "compass",
+      "rubber",
+      "glue stick",
+      "pencil case"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "desk",
-    "hint": "Ba từ kia bỏ vừa cặp sách.",
-    "explanation": "\"Pencil\", \"pen\", \"ruler\" là đồ dùng học tập nhỏ trong cặp; còn \"desk\" (bàn học) là đồ nội thất trong lớp."
+    "correctIndex": 1,
+    "correctAnswer": "rubber",
+    "hint": "Vật dùng để tẩy nét bút chì sai.",
+    "explanation": "\"rubber\" (hoặc eraser) là cục tẩy dùng để xoá nét bút chì."
   },
   {
     "id": "Eng4_W13_Q9",
@@ -2949,17 +2949,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct question asking about classroom items:",
     "options": [
-      "There is three books and one pen on the table.",
-      "There is three book and one pen on the table.",
-      "There are three book and one pens on the table.",
-      "There are three books and one pen on the table."
+      "Are there a map on the wall?",
+      "Are there any maps on the wall?",
+      "Is there any maps on the wall?",
+      "There are any maps on the wall?"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "There are three books and one pen on the table.",
-    "hint": "Danh từ đầu tiên quyết định \"is\" hay \"are\".",
-    "explanation": "Sau \"There\" ta chia theo danh từ đứng ngay sau: \"three books\" là số nhiều nên dùng \"There are\", và danh từ số nhiều phải có \"-s\"."
+    "correctIndex": 1,
+    "correctAnswer": "Are there any maps on the wall?",
+    "hint": "Danh từ số nhiều \"maps\" đi với \"Are there\".",
+    "explanation": "Trong câu hỏi với danh từ đếm được số nhiều \"maps\", ta dùng \"Are there any maps...?\"."
   },
   {
     "id": "Eng4_W13_Q10",
@@ -3138,17 +3138,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "In which subject do students learn to sing and play instruments?",
     "options": [
-      "Science",
       "History",
       "Music",
-      "notebook"
+      "Science",
+      "Art"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "notebook",
-    "hint": "Ba từ kia là môn học.",
-    "explanation": "\"Science\", \"History\", \"Music\" là tên các môn học; còn \"notebook\" là quyển vở – một đồ dùng học tập."
+    "correctIndex": 1,
+    "correctAnswer": "Music",
+    "hint": "Môn học liên quan tới ca hát và nhạc cụ.",
+    "explanation": "\"Music\" là môn Âm nhạc, nơi học sinh học hát và làm quen với các nhạc cụ."
   },
   {
     "id": "Eng4_W14_Q9",
@@ -3159,17 +3159,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Which sentence correctly states a timetable?",
     "options": [
-      "My favourite subject is Science because it are interesting.",
-      "My favourite subject are Science because it is interesting.",
-      "My favourite subject is Science because it is interesting.",
-      "My favourite subjects is Science because it is interesting."
+      "We have Vietnamese and Art in Tuesdays.",
+      "We have Vietnamese and Art at Tuesdays.",
+      "We have Vietnamese and Art on Tuesdays.",
+      "We has Vietnamese and Art on Tuesdays."
     ],
     "correctIndex": 2,
-    "correctAnswer": "My favourite subject is Science because it is interesting.",
-    "hint": "Chủ ngữ số ít đi với \"is\".",
-    "explanation": "\"My favourite subject\" là số ít nên dùng \"is\"; \"it\" cũng là số ít nên dùng \"is\". Câu đầu tiên đúng cả hai chỗ."
+    "correctAnswer": "We have Vietnamese and Art on Tuesdays.",
+    "hint": "Trước thứ trong tuần dùng giới từ \"on\", chủ ngữ \"We\" đi với \"have\".",
+    "explanation": "Ta dùng \"We have\" và giới từ \"on\" trước ngày trong tuần (\"on Tuesdays\")."
   },
   {
     "id": "Eng4_W14_Q10",
@@ -3264,17 +3264,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "\"Maths\" là môn gì?",
+    "question": "In which subject do you draw and paint pictures?",
     "options": [
-      "Vẽ",
-      "Nhạc",
-      "Toán",
-      "Thể dục"
+      "PE",
+      "Maths",
+      "Art",
+      "English"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Toán",
-    "hint": "Môn học về số.",
-    "explanation": "\"Maths\" là môn Toán."
+    "correctAnswer": "Art",
+    "hint": "Môn học liên quan tới vẽ tranh và tô màu.",
+    "explanation": "\"Art\" nghĩa là môn Mĩ thuật, nơi học sinh tập vẽ và sáng tạo màu sắc."
   },
   {
     "id": "Eng4_W15_Q5",
@@ -3348,17 +3348,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is a day of the week?",
     "options": [
-      "elephant",
-      "English",
-      "monkey",
-      "tiger"
+      "Summer",
+      "Thursday",
+      "October",
+      "February"
     ],
     "correctIndex": 1,
-    "correctAnswer": "English",
-    "hint": "Ba từ kia là con vật.",
-    "explanation": "\"Monkey\", \"tiger\", \"elephant\" là các con vật; còn \"English\" là tên môn học."
+    "correctAnswer": "Thursday",
+    "hint": "Tìm tên một thứ trong tuần, không phải tháng hay mùa.",
+    "explanation": "\"Thursday\" là Thứ Năm; October và February là tên tháng; Summer là mùa hè."
   },
   {
     "id": "Eng4_W15_Q9",
@@ -3369,17 +3369,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Complete correctly: \"What _____ your mother doing? – She is cooking.\"",
     "options": [
-      "Nam does his homework now, but he usually is playing football.",
-      "Nam is doing his homework now, but he usually plays football.",
-      "Nam is do his homework now, but he usually play football.",
-      "Nam are doing his homework now, but he usually plays football."
+      "is",
+      "are",
+      "do",
+      "am"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Nam is doing his homework now, but he usually plays football.",
-    "hint": "\"Now\" dùng tiếp diễn, \"usually\" dùng hiện tại đơn.",
-    "explanation": "\"Now\" đi với hiện tại tiếp diễn (\"is doing\"), còn \"usually\" đi với hiện tại đơn và chủ ngữ số ít nên thêm \"-s\" (\"plays\")."
+    "correctIndex": 0,
+    "correctAnswer": "is",
+    "hint": "Câu trả lời có \"She is cooking\" nên câu hỏi dùng thì hiện tại tiếp diễn.",
+    "explanation": "Chủ ngữ số ít \"your mother\" đi với \"is\" trong câu hỏi hiện tại tiếp diễn."
   },
   {
     "id": "Eng4_W15_Q10",
@@ -3558,17 +3558,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is an ordinal number?",
     "options": [
-      "one",
-      "two",
-      "first",
-      "three"
+      "second",
+      "twenty",
+      "twelve",
+      "eight"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "first",
-    "hint": "Ba từ kia là số đếm.",
-    "explanation": "\"One\", \"two\", \"three\" là số đếm; còn \"first\" là số thứ tự."
+    "correctIndex": 0,
+    "correctAnswer": "second",
+    "hint": "Số thứ tự dùng để nói thứ hạng hoặc ngày trong tháng.",
+    "explanation": "\"second\" nghĩa là thứ hai (số thứ tự); các từ còn lại là số đếm."
   },
   {
     "id": "Eng4_W16_Q9",
@@ -3579,17 +3579,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct negative sentence in present continuous:",
     "options": [
-      "There be five students in the classroom.",
-      "There is five students in the classroom.",
-      "There are five student in the classroom.",
-      "There are five students in the classroom."
+      "Tom are not watching TV now.",
+      "Tom is not watch TV now.",
+      "Tom is not watching TV now.",
+      "Tom not is watching TV now."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "There are five students in the classroom.",
-    "hint": "Số nhiều dùng \"There are\" và danh từ có -s.",
-    "explanation": "\"Five students\" là số nhiều nên dùng \"There are\" và danh từ phải có \"-s\"."
+    "correctIndex": 2,
+    "correctAnswer": "Tom is not watching TV now.",
+    "hint": "Đặt \"not\" ngay sau động từ to be \"is\".",
+    "explanation": "Phủ định hiện tại tiếp diễn với chủ ngữ số ít: S + is not + V-ing."
   },
   {
     "id": "Eng4_W16_Q10",
@@ -3621,17 +3621,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nice to meet you. – _____",
+    "question": "How do you politely reply to \"Thank you very much!\"?",
     "options": [
-      "It’s Monday.",
-      "I’m fine.",
-      "Yes, I do.",
-      "Nice to meet you, too."
+      "Goodbye!",
+      "Happy birthday!",
+      "You’re welcome!",
+      "I’m ten years old."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Nice to meet you, too.",
-    "hint": "Đáp lại lời làm quen.",
-    "explanation": "Ta đáp lại \"Nice to meet you\" bằng \"Nice to meet you, too\"."
+    "correctIndex": 2,
+    "correctAnswer": "You’re welcome!",
+    "hint": "Cách đáp lịch sự khi ai đó nói lời cảm ơn.",
+    "explanation": "\"You’re welcome!\" nghĩa là \"Không có gì đâu!\", là cách đáp lại lời cảm ơn phổ biến."
   },
   {
     "id": "Eng4_W17_Q2",
@@ -3789,17 +3789,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the sentence with the correct word order:",
     "options": [
-      "She doesn’t likes swimming, but she likes riding a bike.",
-      "She don’t like swimming, but she like riding a bike.",
-      "She doesn’t like swim, but she likes ride a bike.",
-      "She doesn’t like swimming, but she likes riding a bike."
+      "When you do have English lessons?",
+      "Do when you have English lessons?",
+      "When have you do English lessons?",
+      "When do you have English lessons?"
     ],
     "correctIndex": 3,
-    "correctAnswer": "She doesn’t like swimming, but she likes riding a bike.",
-    "hint": "Sau \"doesn’t\" dùng nguyên thể; sau \"like\" dùng V-ing.",
-    "explanation": "Sau \"doesn’t\" động từ giữ nguyên thể (\"like\"), và sau \"like\" dùng V-ing (\"swimming\", \"riding\")."
+    "correctAnswer": "When do you have English lessons?",
+    "hint": "Trật tự câu hỏi có từ để hỏi: Wh-word + do/does + S + V?",
+    "explanation": "Câu hỏi hiện tại đơn đúng trật tự là: \"When do you have English lessons?\"."
   },
   {
     "id": "Eng4_W17_Q10",
@@ -3957,17 +3957,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which pair matches country and nationality correctly?",
     "options": [
-      "Music",
-      "English",
-      "zoo",
-      "Maths"
+      "China – England",
+      "Japan – Japanese",
+      "Australia – French",
+      "Vietnam – Korean"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "zoo",
-    "hint": "Ba từ kia là môn học.",
-    "explanation": "\"Maths\", \"English\", \"Music\" là tên môn học; còn \"zoo\" là sở thú – một nơi chốn."
+    "correctIndex": 1,
+    "correctAnswer": "Japan – Japanese",
+    "hint": "Tìm cặp tên quốc gia và quốc tịch tương ứng.",
+    "explanation": "Japan (Nhật Bản) có quốc tịch là Japanese (người Nhật). Ba cặp còn lại bị ghép sai."
   },
   {
     "id": "Eng4_W18_Q8",
@@ -3999,17 +3999,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG hoàn toàn:",
+    "question": "Choose the correct sentence about daily routine:",
     "options": [
-      "My friend is tall and he have short hair.",
-      "My friend is tall and he has short hair.",
-      "My friend are tall and he has short hair.",
-      "My friend is tall and he is short hair."
+      "Lan brushing her teeth before going to school.",
+      "Lan brush her teeth before going to school.",
+      "Lan is brush her teeth before going to school.",
+      "Lan brushes her teeth before going to school."
     ],
-    "correctIndex": 1,
-    "correctAnswer": "My friend is tall and he has short hair.",
-    "hint": "Kiểm tra \"is/are\" và \"has/have\".",
-    "explanation": "Chủ ngữ \"My friend\" số ít nên dùng \"is\"; \"he\" cũng số ít nên dùng \"has\" (không dùng \"have\" hay \"is\" trước danh từ \"short hair\")."
+    "correctIndex": 3,
+    "correctAnswer": "Lan brushes her teeth before going to school.",
+    "hint": "Động từ tận cùng \"-sh\" thêm \"-es\" với chủ ngữ \"Lan\".",
+    "explanation": "Ở thì hiện tại đơn, chủ ngữ số ít \"Lan\" đi với \"brushes\"."
   },
   {
     "id": "Eng4_W18_Q10",
@@ -4188,17 +4188,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Who works in a restaurant and cooks delicious food?",
     "options": [
-      "farmer",
-      "teacher",
-      "doctor",
-      "hospital"
+      "a pilot",
+      "a postman",
+      "a nurse",
+      "a chef"
     ],
     "correctIndex": 3,
-    "correctAnswer": "hospital",
-    "hint": "Ba từ kia chỉ NGƯỜI.",
-    "explanation": "\"Teacher\", \"doctor\", \"farmer\" là các nghề (chỉ người); còn \"hospital\" là nơi chốn."
+    "correctAnswer": "a chef",
+    "hint": "Người nấu ăn chuyên nghiệp trong nhà hàng.",
+    "explanation": "\"a chef\" là đầu bếp; pilot (phi công), nurse (y tá), postman (người đưa thư)."
   },
   {
     "id": "Eng4_W19_Q9",
@@ -4209,17 +4209,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct sentence describing a job:",
     "options": [
-      "My mother is nurse. She works in a hospital.",
-      "My mother are a nurse. She works in a hospital.",
-      "My mother is a nurse. She works in a hospital.",
-      "My mother is a nurse. She work in a hospital."
+      "A pilot flies a plane across the sky.",
+      "A pilot fly a plane across the sky.",
+      "A pilot are flying a plane across the sky.",
+      "A pilot flying a plane across the sky."
     ],
-    "correctIndex": 2,
-    "correctAnswer": "My mother is a nurse. She works in a hospital.",
-    "hint": "Cần mạo từ \"a\" và động từ thêm -s.",
-    "explanation": "Nghề nghiệp số ít cần mạo từ \"a\" (\"a nurse\"), và chủ ngữ \"She\" ở hiện tại đơn thì động từ thêm \"-s\" (\"works\")."
+    "correctIndex": 0,
+    "correctAnswer": "A pilot flies a plane across the sky.",
+    "hint": "Động từ \"fly\" đổi thành \"flies\" với chủ ngữ số ít \"A pilot\".",
+    "explanation": "Với chủ ngữ ngôi thứ ba số ít \"A pilot\", động từ tận cùng phụ âm + \"y\" đổi thành \"-ies\": \"flies\"."
   },
   {
     "id": "Eng4_W19_Q10",
@@ -4356,17 +4356,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Where do you go to buy fresh bread and cakes?",
     "options": [
-      "market",
+      "cinema",
+      "post office",
       "hospital",
-      "park",
-      "doctor"
+      "bakery"
     ],
     "correctIndex": 3,
-    "correctAnswer": "doctor",
-    "hint": "Ba từ kia là nơi chốn.",
-    "explanation": "\"Park\", \"market\", \"hospital\" là các địa điểm; còn \"doctor\" là nghề nghiệp."
+    "correctAnswer": "bakery",
+    "hint": "Cửa hàng bán bánh mì và bánh ngọt.",
+    "explanation": "\"bakery\" nghĩa là tiệm bánh; hospital (bệnh viện), post office (bưu điện), cinema (rạp chiếu phim)."
   },
   {
     "id": "Eng4_W20_Q7",
@@ -4419,17 +4419,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct direction sentence:",
     "options": [
-      "There are two schools and one hospital in my town.",
-      "There are two school and one hospitals in my town.",
-      "There is two schools and one hospital in my town.",
-      "There is two school and one hospital in my town."
+      "Turn left at the corner and the park is on your right.",
+      "Turning left at the corner and the park is on your right.",
+      "Turn left at corner and park on your right.",
+      "Turn left in the corner and the park are on your right."
     ],
     "correctIndex": 0,
-    "correctAnswer": "There are two schools and one hospital in my town.",
-    "hint": "Danh từ ngay sau \"There\" quyết định is/are.",
-    "explanation": "\"Two schools\" là số nhiều nên dùng \"There are\", và danh từ số nhiều phải thêm \"-s\"."
+    "correctAnswer": "Turn left at the corner and the park is on your right.",
+    "hint": "Câu chỉ đường dùng động từ nguyên mẫu \"Turn\" và cụm \"at the corner\".",
+    "explanation": "Câu mệnh lệnh chỉ đường đúng là: \"Turn left at the corner and the park is on your right.\""
   },
   {
     "id": "Eng4_W20_Q10",
@@ -4755,17 +4755,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which item is a drink?",
     "options": [
-      "bread",
-      "water",
-      "rice",
-      "fish"
+      "noodles",
+      "sandwich",
+      "fried rice",
+      "orange juice"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "water",
-    "hint": "Ba từ kia là thức ĂN.",
-    "explanation": "\"Rice\", \"bread\", \"fish\" là thức ăn; còn \"water\" (nước) là đồ uống."
+    "correctIndex": 3,
+    "correctAnswer": "orange juice",
+    "hint": "Tìm món dùng để uống, không phải đồ ăn.",
+    "explanation": "\"orange juice\" (nước cam) là thức uống; ba từ còn lại đều là món ăn."
   },
   {
     "id": "Eng4_W22_Q6",
@@ -4839,17 +4839,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the polite way to order food:",
     "options": [
-      "I’d like some rice and a egg for lunch.",
-      "I’d like some rice and an egg for lunch.",
-      "I’d like an rice and a egg for lunch.",
-      "I’d like a rice and an egg for lunch."
+      "I would likes some chicken and rice, please.",
+      "Give me chicken and rice quickly.",
+      "I would like some chicken and rice, please.",
+      "I want to eating chicken and rice."
     ],
-    "correctIndex": 1,
-    "correctAnswer": "I’d like some rice and an egg for lunch.",
-    "hint": "\"Rice\" không đếm được; \"egg\" bắt đầu bằng nguyên âm.",
-    "explanation": "\"Rice\" là danh từ không đếm được nên dùng \"some\"; \"egg\" bắt đầu bằng nguyên âm nên dùng \"an\"."
+    "correctIndex": 2,
+    "correctAnswer": "I would like some chicken and rice, please.",
+    "hint": "Dùng \"would like\" + danh từ và thêm \"please\" để lịch sự.",
+    "explanation": "Sau \"would\" ta dùng động từ nguyên mẫu \"like\"; cấu trúc \"I would like ..., please.\" rất lịch sự."
   },
   {
     "id": "Eng4_W22_Q10",
@@ -5028,17 +5028,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "communication",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which question asks about the price of two T-shirts?",
     "options": [
-      "pen",
-      "cheap",
-      "bag",
-      "book"
+      "How much are these T-shirts?",
+      "How many are these T-shirts?",
+      "What time are these T-shirts?",
+      "How much is these T-shirts?"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "cheap",
-    "hint": "Ba từ kia là đồ vật.",
-    "explanation": "\"Book\", \"pen\", \"bag\" là các đồ vật; còn \"cheap\" là tính từ chỉ giá rẻ."
+    "correctIndex": 0,
+    "correctAnswer": "How much are these T-shirts?",
+    "hint": "Hỏi giá số nhiều ta dùng \"How much are...?\".",
+    "explanation": "\"these T-shirts\" là số nhiều nên dùng động từ \"are\" sau cụm hỏi giá \"How much\"."
   },
   {
     "id": "Eng4_W23_Q9",
@@ -5238,17 +5238,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which item do you wear on your feet?",
     "options": [
-      "shoes",
-      "blue",
-      "skirt",
-      "shirt"
+      "blouse",
+      "jacket",
+      "trainers",
+      "scarf"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "blue",
-    "hint": "Ba từ kia là quần áo.",
-    "explanation": "\"Shirt\", \"skirt\", \"shoes\" là quần áo; còn \"blue\" là màu sắc."
+    "correctIndex": 2,
+    "correctAnswer": "trainers",
+    "hint": "Món đồ dùng để mang vào chân khi chạy nhảy.",
+    "explanation": "\"trainers\" là giày thể thao; scarf (khăn quàng), jacket (áo khoác), blouse (áo sơ mi nữ)."
   },
   {
     "id": "Eng4_W24_Q9",
@@ -5259,17 +5259,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct sentence describing clothes:",
     "options": [
-      "She wearing a white shirt and black shoes.",
-      "She is wear a white shirt and black shoes.",
-      "She is wearing a white shirt and black shoes.",
-      "She is wearing a white shirt and a black shoes."
+      "She is wear a yellow dress and white shoes.",
+      "She are wearing a yellow dress and white shoes.",
+      "She is wearing a yellow dress and white shoes.",
+      "She wearing a dress yellow and shoes white."
     ],
     "correctIndex": 2,
-    "correctAnswer": "She is wearing a white shirt and black shoes.",
-    "hint": "\"Shoes\" số nhiều không dùng \"a\".",
-    "explanation": "\"Shoes\" là số nhiều nên không dùng mạo từ \"a\", và sau \"is\" phải là V-ing (\"wearing\")."
+    "correctAnswer": "She is wearing a yellow dress and white shoes.",
+    "hint": "Tính từ màu sắc đứng TRƯỚC danh từ và dùng \"is wearing\".",
+    "explanation": "Cấu trúc miêu tả trang phục đang mặc là: \"She is wearing + màu sắc + tên quần áo\"."
   },
   {
     "id": "Eng4_W24_Q10",
@@ -5406,17 +5406,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which season comes right after winter?",
     "options": [
-      "sunny",
+      "autumn",
       "spring",
-      "cloudy",
-      "windy"
+      "rainy",
+      "summer"
     ],
     "correctIndex": 1,
     "correctAnswer": "spring",
-    "hint": "Ba từ kia miêu tả thời tiết.",
-    "explanation": "\"Sunny\", \"windy\", \"cloudy\" là tính từ chỉ thời tiết; còn \"spring\" là tên một mùa."
+    "hint": "Mùa nào hoa nở rộ sau mùa đông lạnh giá?",
+    "explanation": "Thứ tự bốn mùa là winter (đông) -> spring (xuân) -> summer (hè) -> autumn (thu)."
   },
   {
     "id": "Eng4_W25_Q7",
@@ -5469,17 +5469,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct weather question and answer:",
     "options": [
-      "It is cold in winter, so we wear warm clothes.",
-      "It is cold in winter, so we wearing warm clothes.",
-      "It are cold in winter, so we wear warm clothes.",
-      "It is cold in winter, so we wears warm clothes."
+      "What’s the weather like today? – It’s windy and cool.",
+      "How’s the weather like today? – It’s windy and cool.",
+      "What the weather like today? – It windy and cool.",
+      "What’s the weather today? – I’m windy and cool."
     ],
     "correctIndex": 0,
-    "correctAnswer": "It is cold in winter, so we wear warm clothes.",
-    "hint": "Kiểm tra \"is/are\" và động từ với \"we\".",
-    "explanation": "Chủ ngữ \"It\" dùng \"is\"; chủ ngữ \"we\" ở hiện tại đơn dùng động từ nguyên thể \"wear\" (không thêm \"-s\")."
+    "correctAnswer": "What’s the weather like today? – It’s windy and cool.",
+    "hint": "Câu hỏi thời tiết: \"What’s the weather like...?\" hoặc \"How’s the weather...?\".",
+    "explanation": "Dùng \"What’s the weather like today?\" (không dùng \"How ... like\") và trả lời với \"It’s ...\"."
   },
   {
     "id": "Eng4_W25_Q10",
@@ -5532,17 +5532,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "\"Library\" nghĩa là gì?",
+    "question": "Where can you watch a new film on a big screen?",
     "options": [
-      "Bệnh viện",
-      "Chợ",
-      "Công viên",
-      "Thư viện"
+      "cinema",
+      "museum",
+      "supermarket",
+      "zoo"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Thư viện",
-    "hint": "Nơi có nhiều sách.",
-    "explanation": "\"Library\" nghĩa là thư viện."
+    "correctIndex": 0,
+    "correctAnswer": "cinema",
+    "hint": "Nơi chiếu phim trên màn ảnh rộng.",
+    "explanation": "\"cinema\" nghĩa là rạp chiếu phim; museum (bảo tàng), supermarket (siêu thị), zoo (sở thú)."
   },
   {
     "id": "Eng4_W26_Q3",
@@ -5658,17 +5658,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is a piece of clothing for cold weather?",
     "options": [
-      "winter",
-      "rice",
-      "bread",
-      "fish"
+      "noodle",
+      "sweater",
+      "airport",
+      "milkshake"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "winter",
-    "hint": "Ba từ kia là thức ăn.",
-    "explanation": "\"Rice\", \"bread\", \"fish\" là thức ăn; còn \"winter\" là tên một mùa."
+    "correctIndex": 1,
+    "correctAnswer": "sweater",
+    "hint": "Chiếc áo ấm mặc vào mùa đông.",
+    "explanation": "\"sweater\" là áo len dài tay giúp giữ ấm khi trời lạnh."
   },
   {
     "id": "Eng4_W26_Q9",
@@ -5679,17 +5679,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Complete the dialogue: \"Excuse me, where is the bakery? – It’s _____ the bank and the café.\"",
     "options": [
-      "There is two parks and a market near my house.",
-      "There are two park and a markets near my house.",
-      "There are two parks and a market near my house.",
-      "There be two parks and a market near my house."
+      "under",
+      "above",
+      "inside",
+      "between"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "There are two parks and a market near my house.",
-    "hint": "Danh từ ngay sau \"There\" là số nhiều.",
-    "explanation": "\"Two parks\" là số nhiều nên dùng \"There are\", và danh từ số nhiều phải có \"-s\"."
+    "correctIndex": 3,
+    "correctAnswer": "between",
+    "hint": "Giới từ chỉ vị trí ở GIỮA hai địa điểm.",
+    "explanation": "Cụm \"between A and B\" nghĩa là ở giữa A và B."
   },
   {
     "id": "Eng4_W26_Q10",
@@ -5889,17 +5889,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "grammar",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct question with \"was / were\":",
     "options": [
-      "My friends were at the zoo, but I was at home.",
-      "My friends were at the zoo, but I were at home.",
-      "My friends was at the zoo, but I was at home.",
-      "My friends was at the zoo, but I were at home."
+      "Was your parents at home yesterday?",
+      "Are your parents at home yesterday?",
+      "Did your parents at home yesterday?",
+      "Were your parents at home yesterday?"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "My friends were at the zoo, but I was at home.",
-    "hint": "\"My friends\" số nhiều, \"I\" số ít.",
-    "explanation": "\"My friends\" là số nhiều nên dùng \"were\"; \"I\" dùng \"was\". Chỉ câu đầu tiên đúng cả hai."
+    "correctIndex": 3,
+    "correctAnswer": "Were your parents at home yesterday?",
+    "hint": "\"your parents\" là số nhiều và có \"yesterday\".",
+    "explanation": "Trong quá khứ đơn, chủ ngữ số nhiều \"your parents\" đi với \"Were\" ở đầu câu hỏi."
   },
   {
     "id": "Eng4_W27_Q10",
@@ -6099,17 +6099,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "grammar",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct past simple sentence:",
     "options": [
-      "Last Sunday, Nam visit his grandparents and helped them in the garden.",
-      "Last Sunday, Nam visited his grandparents and helped them in the garden.",
-      "Last Sunday, Nam visited his grandparents and help them in the garden.",
-      "Last Sunday, Nam did visited his grandparents and helped them."
+      "Did you visited Ha Long Bay last summer?",
+      "Did you visit Ha Long Bay last summer?",
+      "Do you visited Ha Long Bay last summer?",
+      "Were you visit Ha Long Bay last summer?"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Last Sunday, Nam visited his grandparents and helped them in the garden.",
-    "hint": "Cả hai động từ đều phải ở quá khứ.",
-    "explanation": "\"Last Sunday\" báo hiệu quá khứ nên cả hai động từ đều phải thêm \"-ed\": \"visited\" và \"helped\"."
+    "correctAnswer": "Did you visit Ha Long Bay last summer?",
+    "hint": "Sau trợ động từ \"Did\", động từ chính giữ nguyên mẫu.",
+    "explanation": "Câu hỏi quá khứ đơn với động từ thường có dạng: \"Did + S + V(nguyên mẫu)?\"."
   },
   {
     "id": "Eng4_W28_Q10",
@@ -6267,17 +6267,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "communication",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which phrase relates to Mid-Autumn Festival?",
     "options": [
-      "banh chung",
-      "lucky money",
-      "peach blossom",
-      "Tet"
+      "swimming pool",
+      "Christmas tree",
+      "moon cake",
+      "snowball"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tet",
-    "hint": "Ba từ kia là ĐỒ VẬT ngày Tết.",
-    "explanation": "\"Banh chung\", \"lucky money\", \"peach blossom\" (hoa đào) là những thứ có trong dịp Tết; còn \"Tet\" là tên ngày lễ."
+    "correctIndex": 2,
+    "correctAnswer": "moon cake",
+    "hint": "Món bánh truyền thống đặc trưng dịp Tết Trung thu.",
+    "explanation": "\"moon cake\" là bánh Trung thu, gắn liền với lễ hội rằm tháng Tám."
   },
   {
     "id": "Eng4_W29_Q8",
@@ -6309,17 +6309,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "communication",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct sentence about last Tet:",
     "options": [
-      "Last Tet, I visit my grandparents and got lucky money.",
-      "Last Tet, I did visited my grandparents and got lucky money.",
-      "Last Tet, I visited my grandparents and get lucky money.",
-      "Last Tet, I visited my grandparents and got lucky money."
+      "We wore new clothes and visited our grandparents.",
+      "We did wore new clothes and visit our grandparents.",
+      "We worn new clothes and visit our grandparents.",
+      "We wear new clothes and visited our grandparents yesterday."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Last Tet, I visited my grandparents and got lucky money.",
-    "hint": "Cả hai động từ phải ở quá khứ.",
-    "explanation": "\"Last Tet\" báo hiệu quá khứ nên cả \"visited\" và \"got\" (quá khứ của \"get\") đều ở dạng quá khứ."
+    "correctIndex": 0,
+    "correctAnswer": "We wore new clothes and visited our grandparents.",
+    "hint": "Cả hai động từ cùng chia ở quá khứ đơn: wore / visited.",
+    "explanation": "\"wore\" là quá khứ của \"wear\", đi song song với \"visited\" để kể chuyện Tết năm ngoái."
   },
   {
     "id": "Eng4_W29_Q10",
@@ -6477,17 +6477,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which sport uses a racket and a shuttlecock?",
     "options": [
-      "football",
-      "tennis",
+      "swimming",
       "badminton",
-      "ball"
+      "football",
+      "running"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "ball",
-    "hint": "Ba từ kia là môn thể thao.",
-    "explanation": "\"Football\", \"badminton\", \"tennis\" là các môn thể thao; còn \"ball\" là quả bóng – một đồ vật."
+    "correctIndex": 1,
+    "correctAnswer": "badminton",
+    "hint": "Môn thể thao dùng vợt và quả cầu lông.",
+    "explanation": "\"badminton\" là môn cầu lông, sử dụng vợt (racket) và quả cầu (shuttlecock)."
   },
   {
     "id": "Eng4_W30_Q8",
@@ -6519,17 +6519,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct verb collocation for sports:",
     "options": [
-      "My brother play badminton and go swimming every week.",
-      "My brother goes badminton and plays swimming every week.",
-      "My brother plays badminton and goes swimming every week.",
-      "My brother plays badminton and plays swimming every week."
+      "My father goes cycling every Sunday morning.",
+      "My father plays cycling every Sunday morning.",
+      "My father go cycling every Sunday morning.",
+      "My father does cycling every Sunday morning."
     ],
-    "correctIndex": 2,
-    "correctAnswer": "My brother plays badminton and goes swimming every week.",
-    "hint": "Nhớ quy tắc play + bóng, go + V-ing.",
-    "explanation": "Badminton dùng \"play\", còn swimming dùng \"go\"; chủ ngữ \"My brother\" số ít nên cả hai động từ đều thêm \"-s\"."
+    "correctIndex": 0,
+    "correctAnswer": "My father goes cycling every Sunday morning.",
+    "hint": "Hoạt động tận cùng \"-ing\" như cycling, swimming đi với \"go\".",
+    "explanation": "Với môn thể thao dạng V-ing ta dùng \"go\" (\"goes cycling\" với chủ ngữ số ít \"My father\")."
   },
   {
     "id": "Eng4_W30_Q10",
@@ -6708,17 +6708,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which advice is best for someone with a toothache?",
     "options": [
-      "nose",
-      "ear",
-      "headache",
-      "eye"
+      "You should eat more candies.",
+      "You should drink very cold soda.",
+      "You should play football in the rain.",
+      "You should see a dentist."
     ],
-    "correctIndex": 2,
-    "correctAnswer": "headache",
-    "hint": "Ba từ kia là bộ phận cơ thể.",
-    "explanation": "\"Eye\" (mắt), \"nose\" (mũi), \"ear\" (tai) là bộ phận cơ thể; còn \"headache\" là tên một chứng bệnh."
+    "correctIndex": 3,
+    "correctAnswer": "You should see a dentist.",
+    "hint": "Khi bị đau răng ta nên gặp bác sĩ nào?",
+    "explanation": "\"dentist\" là nha sĩ; bị đau răng cần đi khám nha sĩ thay vì ăn thêm kẹo ngọt."
   },
   {
     "id": "Eng4_W31_Q9",
@@ -6729,17 +6729,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "vocabulary",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct sentence giving health advice:",
     "options": [
-      "I have a toothache, so I should to go to the dentist.",
-      "I have a toothache, so I should going to the dentist.",
-      "I have a toothache, so I should go to the dentist.",
-      "I has a toothache, so I should go to the dentist."
+      "She shouldn’t carry heavy bags because she has a backache.",
+      "She shouldn’t carries heavy bags because she has a backache.",
+      "She doesn’t should carry heavy bags because she has a backache.",
+      "She should not carrying heavy bags because she have a backache."
     ],
-    "correctIndex": 2,
-    "correctAnswer": "I have a toothache, so I should go to the dentist.",
-    "hint": "Sau \"should\" là nguyên thể, không có \"to\".",
-    "explanation": "Sau \"should\" dùng động từ nguyên thể không \"to\" (\"go\"), và chủ ngữ \"I\" dùng \"have\"."
+    "correctIndex": 0,
+    "correctAnswer": "She shouldn’t carry heavy bags because she has a backache.",
+    "hint": "Sau \"shouldn’t\" luôn dùng động từ nguyên mẫu.",
+    "explanation": "Cấu trúc khuyên không nên làm gì: S + shouldn’t + V(nguyên mẫu)."
   },
   {
     "id": "Eng4_W31_Q10",
@@ -6939,17 +6939,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "grammar",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct sentence expressing ability:",
     "options": [
-      "My sister cans draw well, but she can’t sings.",
-      "My sister can draws well, but she can’t sing.",
-      "My sister can to draw well, but she can’t to sing.",
-      "My sister can draw well, but she can’t sing."
+      "Does your brother can ride a horse? – No, he can’t.",
+      "Can your brother rides a horse? – No, he doesn’t.",
+      "Can your brother ride a horse? – No, he can’t.",
+      "Can your brother riding a horse? – No, he can’t."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "My sister can draw well, but she can’t sing.",
-    "hint": "\"Can\" không thêm \"-s\", sau nó là nguyên thể trần.",
-    "explanation": "\"Can\" và \"can’t\" không bao giờ thêm \"-s\", và động từ đi sau luôn ở dạng nguyên thể không \"to\"."
+    "correctIndex": 2,
+    "correctAnswer": "Can your brother ride a horse? – No, he can’t.",
+    "hint": "Sau động từ khuyết thiếu \"can\" là động từ nguyên mẫu, trả lời dùng \"can/can’t\".",
+    "explanation": "Câu hỏi khả năng đúng ngữ pháp là: \"Can + S + V(nguyên mẫu)? – No, S + can’t.\""
   },
   {
     "id": "Eng4_W32_Q10",
@@ -7065,17 +7065,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Last week we _____ to the zoo.",
+    "question": "Yesterday afternoon, Minh _____ badminton with his cousin.",
     "options": [
-      "going",
-      "went",
-      "go",
-      "goes"
+      "played",
+      "plays",
+      "playing",
+      "play"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "went",
-    "hint": "\"Last week\" báo hiệu quá khứ.",
-    "explanation": "\"Last week\" là dấu hiệu quá khứ, và quá khứ của \"go\" là \"went\"."
+    "correctIndex": 0,
+    "correctAnswer": "played",
+    "hint": "Có dấu hiệu quá khứ \"Yesterday afternoon\".",
+    "explanation": "Ở thì quá khứ đơn, động từ có quy tắc \"play\" thêm \"-ed\" thành \"played\"."
   },
   {
     "id": "Eng4_W33_Q6",
@@ -7107,17 +7107,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn cụm ĐÚNG:",
+    "question": "Which phrase means \"bị sốt\"?",
     "options": [
-      "play fishing",
-      "go fishing",
-      "make fishing",
-      "do fishing"
+      "have a lesson",
+      "have a fever",
+      "have a picnic",
+      "have a rest"
     ],
     "correctIndex": 1,
-    "correctAnswer": "go fishing",
-    "hint": "Hoạt động tận cùng \"-ing\" đi với \"go\".",
-    "explanation": "Các hoạt động tận cùng bằng \"-ing\" như fishing, swimming, cycling đi với động từ \"go\"."
+    "correctAnswer": "have a fever",
+    "hint": "Tìm cụm từ chỉ tình trạng sức khoẻ.",
+    "explanation": "\"have a fever\" nghĩa là bị sốt; ba cụm kia nghĩa là đi dã ngoại, nghỉ ngơi, có tiết học."
   },
   {
     "id": "Eng4_W33_Q8",
@@ -7128,17 +7128,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is a holiday or festival?",
     "options": [
-      "doctor",
-      "eye",
-      "nose",
-      "hand"
+      "Monday",
+      "Teachers’ Day",
+      "September",
+      "Stormy"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "doctor",
-    "hint": "Ba từ kia là bộ phận cơ thể.",
-    "explanation": "\"Hand\", \"eye\", \"nose\" là bộ phận cơ thể; còn \"doctor\" là nghề nghiệp."
+    "correctIndex": 1,
+    "correctAnswer": "Teachers’ Day",
+    "hint": "Tìm tên một ngày lễ trong năm.",
+    "explanation": "\"Teachers’ Day\" là Ngày Nhà giáo; Monday là thứ, September là tháng, Stormy là thời tiết."
   },
   {
     "id": "Eng4_W33_Q9",
@@ -7149,17 +7149,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Choose the correct sentence combining past tense and weather:",
     "options": [
-      "Last Sunday, Nam played football and watch TV.",
-      "Last Sunday, Nam play football and watched TV.",
-      "Last Sunday, Nam did played football and watched TV.",
-      "Last Sunday, Nam played football and watched TV."
+      "It were rainy yesterday, so we stay at home.",
+      "It was rainy yesterday, so we stayed at home.",
+      "It was rainy yesterday, so we staying at home.",
+      "It is rainy yesterday, so we stayed at home."
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Last Sunday, Nam played football and watched TV.",
-    "hint": "Cả hai động từ đều ở quá khứ.",
-    "explanation": "\"Last Sunday\" báo hiệu quá khứ nên cả hai động từ đều thêm \"-ed\": \"played\" và \"watched\"."
+    "correctIndex": 1,
+    "correctAnswer": "It was rainy yesterday, so we stayed at home.",
+    "hint": "Hai mệnh đề cùng kể lại chuyện ngày hôm qua (quá khứ đơn).",
+    "explanation": "\"It\" đi với \"was\" và động từ \"stay\" chia quá khứ là \"stayed\"."
   },
   {
     "id": "Eng4_W33_Q10",
@@ -7191,17 +7191,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Where are you from? – _____",
+    "question": "What is the opposite of \"tall\"?",
     "options": [
-      "I’m fine.",
-      "It’s Monday.",
-      "I’m ten.",
-      "I’m from Viet Nam."
+      "happy",
+      "strong",
+      "big",
+      "short"
     ],
     "correctIndex": 3,
-    "correctAnswer": "I’m from Viet Nam.",
-    "hint": "Hỏi quê quán.",
-    "explanation": "\"Where are you from?\" hỏi bạn đến từ đâu, trả lời \"I’m from + tên nước\"."
+    "correctAnswer": "short",
+    "hint": "Từ trái nghĩa với \"cao\".",
+    "explanation": "\"short\" nghĩa là thấp (trái nghĩa với \"tall\" – cao)."
   },
   {
     "id": "Eng4_W34_Q2",
@@ -7212,17 +7212,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "\"Doctor\" nghĩa là gì?",
+    "question": "Who teaches students in a classroom?",
     "options": [
-      "Giáo viên",
-      "Bác sĩ",
-      "Kĩ sư",
-      "Nông dân"
+      "a teacher",
+      "a worker",
+      "a driver",
+      "a farmer"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Bác sĩ",
-    "hint": "Người chữa bệnh.",
-    "explanation": "\"Doctor\" nghĩa là bác sĩ."
+    "correctIndex": 0,
+    "correctAnswer": "a teacher",
+    "hint": "Người đứng lớp giảng bài cho học sinh.",
+    "explanation": "\"a teacher\" là giáo viên; driver (tài xế), farmer (nông dân), worker (công nhân)."
   },
   {
     "id": "Eng4_W34_Q3",
@@ -7275,17 +7275,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "She _____ her homework last night.",
+    "question": "We _____ a lot of photos at the beach last weekend.",
     "options": [
-      "does",
-      "do",
-      "doing",
-      "did"
+      "taking",
+      "take",
+      "took",
+      "takes"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "did",
-    "hint": "\"Last night\" báo hiệu quá khứ.",
-    "explanation": "\"Last night\" là dấu hiệu quá khứ, và quá khứ của \"do\" là \"did\"."
+    "correctIndex": 2,
+    "correctAnswer": "took",
+    "hint": "Dạng quá khứ bất quy tắc của động từ \"take\".",
+    "explanation": "\"last weekend\" là dấu hiệu quá khứ đơn, và quá khứ của \"take\" là \"took\"."
   },
   {
     "id": "Eng4_W34_Q6",
@@ -7338,17 +7338,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Chọn từ khác loại:",
+    "question": "Which word is a wild animal?",
     "options": [
-      "skirt",
-      "shoes",
-      "shirt",
-      "library"
+      "library",
+      "carrot",
+      "shorts",
+      "elephant"
     ],
     "correctIndex": 3,
-    "correctAnswer": "library",
-    "hint": "Ba từ kia là quần áo.",
-    "explanation": "\"Shirt\", \"skirt\", \"shoes\" là quần áo; còn \"library\" là thư viện – một nơi chốn."
+    "correctAnswer": "elephant",
+    "hint": "Tìm tên loài động vật hoang dã.",
+    "explanation": "\"elephant\" là con voi; carrot là rau củ, shorts là quần đùi, library là thư viện."
   },
   {
     "id": "Eng4_W34_Q9",
@@ -7359,17 +7359,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG hoàn toàn:",
+    "question": "Choose the correct sentence using \"can\" and \"but\":",
     "options": [
-      "I didn’t go to school yesterday because I had a fever.",
-      "I didn’t went to school yesterday because I had a fever.",
-      "I don’t go to school yesterday because I had a fever.",
-      "I didn’t go to school yesterday because I have a fever."
+      "A parrot can fly, but it cannot swim.",
+      "A parrot can flies, but it cannot swim.",
+      "A parrot can flying, but it cannot swimming.",
+      "A parrot can fly, and it cannot swim."
     ],
     "correctIndex": 0,
-    "correctAnswer": "I didn’t go to school yesterday because I had a fever.",
-    "hint": "Sau \"didn’t\" dùng nguyên thể; mệnh đề sau cũng ở quá khứ.",
-    "explanation": "Sau \"didn’t\" động từ giữ nguyên thể (\"go\"), và vì cả câu nói về hôm qua nên \"have\" phải chuyển thành \"had\"."
+    "correctAnswer": "A parrot can fly, but it cannot swim.",
+    "hint": "Hai ý trái ngược nối bằng \"but\", sau \"can/cannot\" là V nguyên mẫu.",
+    "explanation": "\"can fly\" và \"cannot swim\" là hai khả năng trái ngược nên dùng liên từ \"but\" và động từ nguyên mẫu."
   },
   {
     "id": "Eng4_W34_Q10",
@@ -7401,17 +7401,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "What’s your name? – _____",
+    "question": "How do you ask someone’s age in English?",
     "options": [
-      "My name’s Lan.",
-      "I’m from Hue.",
-      "I’m fine.",
-      "It’s Monday."
+      "How much is it?",
+      "What day is it?",
+      "How tall are you?",
+      "How old are you?"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "My name’s Lan.",
-    "hint": "Hỏi tên.",
-    "explanation": "\"What’s your name?\" hỏi tên, trả lời \"My name’s + tên\"."
+    "correctIndex": 3,
+    "correctAnswer": "How old are you?",
+    "hint": "Câu hỏi tuổi rất quen thuộc khi làm quen.",
+    "explanation": "\"How old are you?\" nghĩa là \"Bạn bao nhiêu tuổi?\"."
   },
   {
     "id": "Eng4_W35_Q2",
@@ -7422,17 +7422,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "\"Teacher\" nghĩa là gì?",
+    "question": "Which month comes right after November?",
     "options": [
-      "Giáo viên",
-      "Học sinh",
-      "Bác sĩ",
-      "Y tá"
+      "December",
+      "September",
+      "October",
+      "January"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Giáo viên",
-    "hint": "Người dạy học.",
-    "explanation": "\"Teacher\" nghĩa là giáo viên."
+    "correctAnswer": "December",
+    "hint": "Tháng cuối cùng trong năm.",
+    "explanation": "Sau tháng Mười Một (November) là tháng Mười Hai (December)."
   },
   {
     "id": "Eng4_W35_Q3",
@@ -7506,17 +7506,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "She is from England. She is _____.",
+    "question": "My aunt is from Singapore. She is _____.",
     "options": [
-      "Englandese",
-      "English",
-      "Englander",
-      "England"
+      "Thailand",
+      "Singaporean",
+      "Australia",
+      "Japan"
     ],
     "correctIndex": 1,
-    "correctAnswer": "English",
-    "hint": "Quốc tịch của England.",
-    "explanation": "Quốc tịch của nước England là \"English\"."
+    "correctAnswer": "Singaporean",
+    "hint": "Cần từ chỉ quốc tịch của người nước Singapore.",
+    "explanation": "Quốc tịch của người đến từ Singapore là \"Singaporean\"."
   },
   {
     "id": "Eng4_W35_Q7",
@@ -7569,17 +7569,17 @@ export const QUESTION_BANK_ENG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Chọn câu ĐÚNG hoàn toàn:",
+    "question": "Choose the correct summary sentence in simple past:",
     "options": [
-      "My mother is a nurse and she work in a hospital.",
-      "My mother is a nurse and she works in a hospital.",
-      "My mother is nurse and she works in a hospital.",
-      "My mother are a nurse and she works in a hospital."
+      "Last Sunday, my family visiting the museum and having lunch together.",
+      "Last Sunday, my family visits the museum and have lunch together.",
+      "Last Sunday, my family visit the museum and had lunch together.",
+      "Last Sunday, my family visited the museum and had lunch together."
     ],
-    "correctIndex": 1,
-    "correctAnswer": "My mother is a nurse and she works in a hospital.",
-    "hint": "Kiểm tra \"is/are\", mạo từ \"a\" và đuôi \"-s\".",
-    "explanation": "Chủ ngữ số ít dùng \"is\"; nghề nghiệp số ít cần mạo từ \"a\"; chủ ngữ \"she\" ở hiện tại đơn thì động từ thêm \"-s\"."
+    "correctIndex": 3,
+    "correctAnswer": "Last Sunday, my family visited the museum and had lunch together.",
+    "hint": "Cả hai động từ đều chia quá khứ đơn (visited / had).",
+    "explanation": "Với \"Last Sunday\", động từ \"visit\" đổi thành \"visited\" và \"have\" đổi thành \"had\"."
   },
   {
     "id": "Eng4_W35_Q10",

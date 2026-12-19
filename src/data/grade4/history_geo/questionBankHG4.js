@@ -2130,17 +2130,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao chiến thắng Điện Biên Phủ được ví là \"lừng lẫy năm châu, chấn động địa cầu\"?",
+    "question": "Vì sao việc mở các tuyến đường giao thông miền núi ở Trung du và miền núi Bắc Bộ gặp nhiều khó khăn?",
     "options": [
-      "Vì đây là trận nhỏ nhất",
-      "Vì trận đánh diễn ra ở khắp năm châu",
-      "Vì là thắng lợi vang dội của một nước thuộc địa nhỏ trước cường quốc thực dân",
-      "Vì có quân đội năm châu tham chiến"
+      "Vì địa hình nhiều núi cao, vực sâu và dốc đứng, dễ sạt lở vào mùa mưa",
+      "Vì vùng này toàn là đồng bằng phẳng lì và cát biển",
+      "Vì nơi đây không có bất kì con sông hay ngọn núi nào",
+      "Vì người dân ở đây không có nhu cầu đi lại và vận chuyển hàng hoá"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì là thắng lợi vang dội của một nước thuộc địa nhỏ trước cường quốc thực dân",
-    "hint": "Ý nghĩa quốc tế.",
-    "explanation": "Chiến thắng gây tiếng vang lớn trên thế giới, cổ vũ phong trào giải phóng dân tộc ở nhiều nước thuộc địa khác."
+    "correctIndex": 0,
+    "correctAnswer": "Vì địa hình nhiều núi cao, vực sâu và dốc đứng, dễ sạt lở vào mùa mưa",
+    "hint": "Nghĩ về địa hình vùng núi cao khi trời mưa bão.",
+    "explanation": "Địa hình hiểm trở, nhiều núi cao và đèo dốc khiến việc thi công đường sá tốn kém và dễ bị sạt lở khi mưa lũ xảy ra."
   },
   {
     "id": "HG4_W10_Q1",
@@ -3453,17 +3453,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đồng bằng Bắc Bộ được bồi đắp bởi sông nào?",
+    "question": "Biểu tượng nổi tiếng gắn liền với khu di tích Văn Miếu ở Hà Nội là gì?",
     "options": [
-      "Sông Cửu Long",
-      "Sông Mã",
-      "Sông Hồng và sông Thái Bình",
-      "Sông Đồng Nai"
+      "Khuê Văn Các",
+      "Chùa Một Cột trên hồ Tây",
+      "Ngọ Môn",
+      "Chợ Bến Thành"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Sông Hồng và sông Thái Bình",
-    "hint": "Hai con sông lớn miền Bắc.",
-    "explanation": "Đồng bằng Bắc Bộ do phù sa sông Hồng và sông Thái Bình bồi đắp."
+    "correctIndex": 0,
+    "correctAnswer": "Khuê Văn Các",
+    "hint": "Đây là lầu gác có ô cửa sổ hình mặt trời toả tia sáng.",
+    "explanation": "Khuê Văn Các nằm trong Văn Miếu – Quốc Tử Giám và được chọn làm biểu tượng của Thủ đô Hà Nội."
   },
   {
     "id": "HG4_W16_Q4",
@@ -3474,17 +3474,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đền Hùng thờ ai?",
+    "question": "Ngày Giỗ Tổ Hùng Vương được tổ chức hằng năm vào ngày nào âm lịch?",
     "options": [
-      "Các Vua Hùng",
-      "Vua Quang Trung",
-      "Trần Hưng Đạo",
-      "Hai Bà Trưng"
+      "Mùng 5 tháng 5 âm lịch",
+      "Mùng 1 tháng 1 âm lịch",
+      "Mùng 10 tháng 3 âm lịch",
+      "Rằm tháng 8 âm lịch"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Các Vua Hùng",
-    "hint": "Người có công dựng nước.",
-    "explanation": "Đền Hùng thờ các Vua Hùng, người có công dựng nước Văn Lang."
+    "correctIndex": 2,
+    "correctAnswer": "Mùng 10 tháng 3 âm lịch",
+    "hint": "Câu ca dao nhắc nhớ: \"Dù ai đi ngược về xuôi...\"",
+    "explanation": "Lễ Giỗ Tổ Hùng Vương diễn ra vào ngày mùng 10 tháng 3 âm lịch hằng năm để tưởng nhớ công lao dựng nước của các Vua Hùng."
   },
   {
     "id": "HG4_W16_Q5",
@@ -3516,17 +3516,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đồng bằng Bắc Bộ trở thành vựa lúa của miền Bắc?",
+    "question": "Nhờ đâu mà người dân Đồng bằng Bắc Bộ đắp được hệ thống đê sông Hồng bền vững qua nhiều đời?",
     "options": [
-      "Vì đất phù sa màu mỡ, nước dồi dào và thuỷ lợi phát triển",
-      "Vì đất toàn cát",
-      "Vì không có sông ngòi",
-      "Vì khí hậu nóng quanh năm"
+      "Nhờ thời tiết miền Bắc quanh năm khô hạn không có mưa",
+      "Nhờ sông Hồng không bao giờ có nước lũ vào mùa mưa",
+      "Nhờ đồng bằng này nằm hoàn toàn trên núi đá cao",
+      "Nhờ tinh thần đoàn kết, kiên trì lao động và kinh nghiệm trị thuỷ lâu đời"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì đất phù sa màu mỡ, nước dồi dào và thuỷ lợi phát triển",
-    "hint": "Ba yếu tố thuận lợi.",
-    "explanation": "Đất phù sa màu mỡ, nguồn nước dồi dào và thuỷ lợi phát triển giúp vùng trở thành vựa lúa."
+    "correctIndex": 3,
+    "correctAnswer": "Nhờ tinh thần đoàn kết, kiên trì lao động và kinh nghiệm trị thuỷ lâu đời",
+    "hint": "Phòng chống lũ lụt cần sức mạnh của cả cộng đồng.",
+    "explanation": "Từ bao đời nay, nhân dân Đồng bằng Bắc Bộ luôn chung sức đắp và giữ đê để bảo vệ làng xóm, mùa màng khỏi lũ lụt."
   },
   {
     "id": "HG4_W16_Q7",
@@ -3621,17 +3621,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đỉnh núi cao nhất Việt Nam là gì?",
+    "question": "Quốc hiệu Đại Việt bắt đầu xuất hiện từ triều đại nào sau khi dời đô về Thăng Long?",
     "options": [
-      "Phan-xi-păng",
-      "Bà Đen",
-      "Bạch Mã",
-      "Ngọc Linh"
+      "Thời Hùng Vương",
+      "Triều Nguyễn",
+      "Thời Pháp thuộc",
+      "Triều Lý"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Phan-xi-păng",
-    "hint": "Nóc nhà Đông Dương.",
-    "explanation": "Phan-xi-păng ở Lào Cai là đỉnh núi cao nhất Việt Nam."
+    "correctIndex": 3,
+    "correctAnswer": "Triều Lý",
+    "hint": "Triều đại xây dựng Văn Miếu và mở rộng kinh đô Thăng Long.",
+    "explanation": "Năm 1054, vua Lý Thánh Tông đổi quốc hiệu nước ta thành Đại Việt, mở ra thời kì phát triển rực rỡ."
   },
   {
     "id": "HG4_W17_Q2",
@@ -3663,17 +3663,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chiến thắng Điện Biên Phủ do ai chỉ huy?",
+    "question": "Làng nghề truyền thống nào nổi tiếng ở Hà Nội với các sản phẩm ấm chén, bình hoa bằng sứ?",
     "options": [
-      "Quang Trung",
-      "Lý Thường Kiệt",
-      "Đại tướng Võ Nguyên Giáp",
-      "Trần Hưng Đạo"
+      "Làng lụa Tân Châu",
+      "Làng gốm Bát Tràng",
+      "Làng đèn lồng Hội An",
+      "Làng tranh Đông Hồ"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Đại tướng Võ Nguyên Giáp",
-    "hint": "Vị tướng tài ba.",
-    "explanation": "Đại tướng Võ Nguyên Giáp chỉ huy chiến dịch Điện Biên Phủ năm 1954."
+    "correctIndex": 1,
+    "correctAnswer": "Làng gốm Bát Tràng",
+    "hint": "Làng nghề này nằm bên bờ sông Hồng thuộc huyện Gia Lâm.",
+    "explanation": "Bát Tràng (Hà Nội) là làng nghề làm gốm sứ lâu đời, nổi tiếng khắp cả nước và xuất khẩu ra nước ngoài."
   },
   {
     "id": "HG4_W17_Q4",
@@ -3831,17 +3831,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trên bản đồ, phía trên thường là hướng nào?",
+    "question": "Trên bản đồ, màu xanh nước biển thường dùng để biểu thị đối tượng nào?",
     "options": [
-      "Hướng Đông",
-      "Hướng Tây",
-      "Hướng Bắc",
-      "Hướng Nam"
+      "Đồng bằng rộng lớn",
+      "Núi cao và cao nguyên",
+      "Đường sắt và đường bộ",
+      "Biển, đại dương, sông và hồ"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Hướng Bắc",
-    "hint": "Quy ước chung.",
-    "explanation": "Theo quy ước, phía trên bản đồ là hướng Bắc."
+    "correctIndex": 3,
+    "correctAnswer": "Biển, đại dương, sông và hồ",
+    "hint": "Hãy liên tưởng đến màu sắc của nước trong tự nhiên.",
+    "explanation": "Theo quy ước bản đồ thông thường, màu xanh dương biểu thị vùng nước như sông, hồ, biển và đại dương."
   },
   {
     "id": "HG4_W18_Q2",
@@ -6771,17 +6771,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nam Bộ gồm hai tiểu vùng chính nào?",
+    "question": "Con sông lớn nào chảy qua vùng Nam Bộ và đổ ra biển bằng nhiều nhánh?",
     "options": [
-      "Bắc Bộ và Trung Bộ",
-      "Tây Bắc và Đông Bắc",
-      "Đông Nam Bộ và Đồng bằng sông Cửu Long",
-      "Duyên hải và Tây Nguyên"
+      "Sông Đà",
+      "Sông Lam",
+      "Sông Hồng",
+      "Sông Cửu Long (sông Mê Kông)"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Đông Nam Bộ và Đồng bằng sông Cửu Long",
-    "hint": "Hai vùng lớn phía Nam.",
-    "explanation": "Nam Bộ gồm Đông Nam Bộ và Đồng bằng sông Cửu Long."
+    "correctIndex": 3,
+    "correctAnswer": "Sông Cửu Long (sông Mê Kông)",
+    "hint": "Tên con sông có nghĩa là \"chín con rồng\".",
+    "explanation": "Sông Mê Kông khi chảy vào Đồng bằng sông Cửu Long chia thành sông Tiền, sông Hậu và đổ ra biển theo nhiều cửa."
   },
   {
     "id": "HG4_W32_Q2",
@@ -6792,17 +6792,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cây trồng chính ở Đồng bằng sông Cửu Long là gì?",
+    "question": "Hoạt động buôn bán ngay trên sông bằng xuồng, ghe ở miền Tây Nam Bộ được gọi là gì?",
     "options": [
-      "Chè",
-      "Lúa nước",
-      "Cà phê",
-      "Cao su"
+      "Chợ phiên vùng cao",
+      "Phố đi bộ",
+      "Chợ nổi",
+      "Siêu thị trên núi"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Lúa nước",
-    "hint": "Vựa lúa lớn nhất cả nước.",
-    "explanation": "Lúa nước là cây trồng chính của Đồng bằng sông Cửu Long."
+    "correctIndex": 2,
+    "correctAnswer": "Chợ nổi",
+    "hint": "Người bán thường treo món hàng lên cây bẹo trước mũi ghe.",
+    "explanation": "Chợ nổi là nét văn hoá sông nước độc đáo ở Đồng bằng sông Cửu Long, nơi tàu ghe tấp nập mua bán nông sản."
   },
   {
     "id": "HG4_W32_Q3",
@@ -6834,17 +6834,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Địa đạo Củ Chi thuộc thành phố nào?",
+    "question": "Rừng ngập mặn ở vùng ven biển Nam Bộ có vai trò quan trọng nào sau đây?",
     "options": [
-      "Hà Nội",
-      "Thành phố Hồ Chí Minh",
-      "Huế",
-      "Đà Nẵng"
+      "Tạo ra các ngọn núi lửa lớn ở ven biển",
+      "Chống xói lở bờ biển và làm nơi trú ngụ cho nhiều loài thuỷ sản",
+      "Ngăn không cho mưa rơi xuống đất liền",
+      "Biến nước biển thành nước ngọt uống được ngay"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Thành phố Hồ Chí Minh",
-    "hint": "Vùng ngoại thành.",
-    "explanation": "Địa đạo Củ Chi thuộc Thành phố Hồ Chí Minh."
+    "correctAnswer": "Chống xói lở bờ biển và làm nơi trú ngụ cho nhiều loài thuỷ sản",
+    "hint": "Bộ rễ chằng chịt của cây đước, cây mắm giữ đất như thế nào?",
+    "explanation": "Rừng ngập mặn giúp chắn sóng, giữ phù sa bảo vệ bờ biển và là môi trường sinh sống phong phú của tôm, cá, cua."
   },
   {
     "id": "HG4_W32_Q5",
@@ -6981,17 +6981,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đền Hùng thuộc tỉnh nào?",
+    "question": "Dãy núi cao và đồ sộ nhất ở vùng Trung du và miền núi Bắc Bộ là dãy nào?",
     "options": [
-      "Hà Nội",
-      "Phú Thọ",
-      "Ninh Bình",
-      "Thanh Hoá"
+      "Dãy Hoàng Liên Sơn",
+      "Núi Bà Đen",
+      "Dãy Trường Sơn Nam",
+      "Dãy Bạch Mã"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Phú Thọ",
-    "hint": "Đất Tổ.",
-    "explanation": "Đền Hùng thuộc tỉnh Phú Thọ, nơi thờ các Vua Hùng."
+    "correctIndex": 0,
+    "correctAnswer": "Dãy Hoàng Liên Sơn",
+    "hint": "Đỉnh Phan-xi-păng nằm trên dãy núi này.",
+    "explanation": "Hoàng Liên Sơn là dãy núi cao nhất nước ta với nhiều đỉnh nhọn, sườn dốc và có đỉnh Phan-xi-păng."
   },
   {
     "id": "HG4_W33_Q2",
@@ -7023,17 +7023,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Huế từng là kinh đô của triều đại nào?",
+    "question": "Phố cổ Hội An thuộc tỉnh hoặc thành phố nào của vùng Duyên hải miền Trung?",
     "options": [
-      "Triều Nguyễn",
-      "Triều Trần",
-      "Triều Lê",
-      "Triều Lý"
+      "Tỉnh Cà Mau",
+      "Tỉnh Quảng Nam",
+      "Tỉnh Nghệ An",
+      "Tỉnh Lào Cai"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Triều Nguyễn",
-    "hint": "Triều đại phong kiến cuối cùng.",
-    "explanation": "Huế là kinh đô của triều Nguyễn."
+    "correctIndex": 1,
+    "correctAnswer": "Tỉnh Quảng Nam",
+    "hint": "Phố cổ nằm bên dòng sông Thu Bồn, gần Đà Nẵng.",
+    "explanation": "Phố cổ Hội An nằm ở tỉnh Quảng Nam, nổi tiếng với kiến trúc cổ kính, chùa Cầu và những chiếc đèn lồng rực rỡ."
   },
   {
     "id": "HG4_W33_Q4",
@@ -7044,17 +7044,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cây công nghiệp chủ lực của Tây Nguyên là gì?",
+    "question": "Không gian văn hoá nổi tiếng ở Tây Nguyên đã được UNESCO ghi danh là di sản văn hoá phi vật thể là gì?",
     "options": [
-      "Mía",
-      "Dừa",
-      "Cà phê",
-      "Lúa nước"
+      "Dân ca Quan họ Bắc Ninh",
+      "Không gian văn hoá Cồng chiêng Tây Nguyên",
+      "Đờn ca tài tử Nam Bộ",
+      "Nhã nhạc cung đình Huế"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Cà phê",
-    "hint": "Việt Nam xuất khẩu lớn loại cây này.",
-    "explanation": "Cà phê là cây công nghiệp chủ lực của Tây Nguyên."
+    "correctIndex": 1,
+    "correctAnswer": "Không gian văn hoá Cồng chiêng Tây Nguyên",
+    "hint": "Nhạc cụ bằng đồng thường vang lên bên bếp lửa nhà rông.",
+    "explanation": "Cồng chiêng gắn bó mật thiết với đời sống tinh thần và lễ hội của các dân tộc ở Tây Nguyên."
   },
   {
     "id": "HG4_W33_Q5",
@@ -7065,17 +7065,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đồng bằng Bắc Bộ trở thành vựa lúa của miền Bắc?",
+    "question": "Điều gì giúp nghề trồng cây chè phát triển mạnh ở vùng Trung du và miền núi Bắc Bộ?",
     "options": [
-      "Vì không có sông ngòi",
-      "Vì đất toàn cát",
-      "Vì khí hậu nóng quanh năm",
-      "Vì đất phù sa màu mỡ, nước dồi dào và thuỷ lợi phát triển"
+      "Địa hình bằng phẳng chỉ toàn đầm lầy và kênh rạch",
+      "Đất cát trắng ven biển ngập mặn quanh năm",
+      "Khí hậu nóng bức suốt 12 tháng và không có mùa đông",
+      "Khí hậu mát mẻ, nhiều sương mù và đất phù hợp trên các sườn đồi"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì đất phù sa màu mỡ, nước dồi dào và thuỷ lợi phát triển",
-    "hint": "Ba yếu tố thuận lợi.",
-    "explanation": "Đất phù sa màu mỡ, nước dồi dào và thuỷ lợi phát triển giúp vùng trở thành vựa lúa."
+    "correctAnswer": "Khí hậu mát mẻ, nhiều sương mù và đất phù hợp trên các sườn đồi",
+    "hint": "Chè Thái Nguyên hay chè Mộc Châu mọc tốt trên sườn đồi nào?",
+    "explanation": "Các đồi thấp ở trung du và vùng núi phía Bắc có khí hậu mát, độ ẩm cao, rất thuận lợi để cây chè phát triển."
   },
   {
     "id": "HG4_W33_Q6",
@@ -7086,17 +7086,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Ngô Quyền chọn sông Bạch Đằng quyết chiến với quân Nam Hán?",
+    "question": "Đặc điểm nổi bật nào của chùa Cầu khiến công trình này trở thành biểu tượng của Hội An?",
     "options": [
-      "Vì sông có thuỷ triều lên xuống mạnh, thuận lợi kế đóng cọc",
-      "Vì quân Nam Hán tự chọn nơi này",
-      "Vì đây là sông duy nhất nước ta",
-      "Vì sông gần kinh đô nhất"
+      "Là cây cầu sắt hiện đại bắc qua biển lớn",
+      "Là bức tường thành bằng đất bao quanh ruộng lúa",
+      "Là cây cầu cổ có mái che mang nét giao thoa kiến trúc Việt – Nhật – Hoa",
+      "Là toà tháp cao bằng kính mới xây gần đây"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì sông có thuỷ triều lên xuống mạnh, thuận lợi kế đóng cọc",
-    "hint": "Yếu tố tự nhiên được tận dụng.",
-    "explanation": "Thuỷ triều lên xuống rõ rệt của sông Bạch Đằng thuận lợi cho kế đóng cọc nhử địch."
+    "correctIndex": 2,
+    "correctAnswer": "Là cây cầu cổ có mái che mang nét giao thoa kiến trúc Việt – Nhật – Hoa",
+    "hint": "Hội An xưa là thương cảng có nhiều thương nhân nước ngoài giao thương.",
+    "explanation": "Chùa Cầu có kiến trúc gỗ độc đáo, mái lợp ngói âm dương, ghi dấu lịch sử giao lưu văn hoá sôi nổi ở thương cảng Hội An."
   },
   {
     "id": "HG4_W33_Q7",
@@ -7107,17 +7107,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Hội An từng là thương cảng quốc tế sầm uất?",
+    "question": "Vì sao vùng Duyên hải miền Trung phát triển mạnh nghề đánh bắt hải sản và làm muối?",
     "options": [
-      "Vì Hội An nằm trên núi cao",
-      "Vì Hội An là kinh đô cả nước",
-      "Vì Hội An không có sông ngòi",
-      "Vì vị trí thuận lợi ở cửa sông Thu Bồn, dễ cho tàu thuyền ra vào"
+      "Vì có đường bờ biển dài, nhiều nắng gió và nguồn hải sản phong phú",
+      "Vì đất đai ở đây toàn là đất đỏ ba-dan trên cao nguyên",
+      "Vì quanh năm có tuyết rơi phủ kín mặt đất",
+      "Vì vùng này hoàn toàn không giáp biển"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì vị trí thuận lợi ở cửa sông Thu Bồn, dễ cho tàu thuyền ra vào",
-    "hint": "Vị trí địa lí thuận lợi cho giao thương.",
-    "explanation": "Vị trí cửa sông Thu Bồn, gần biển giúp tàu thuyền các nước dễ ra vào buôn bán."
+    "correctIndex": 0,
+    "correctAnswer": "Vì có đường bờ biển dài, nhiều nắng gió và nguồn hải sản phong phú",
+    "hint": "Nắng nhiều giúp nước biển bay hơi nhanh khi làm muối.",
+    "explanation": "Bờ biển dài, vùng biển giàu tôm cá cùng thời tiết nhiều nắng gió tạo điều kiện thuận lợi cho nghề cá và sản xuất muối."
   },
   {
     "id": "HG4_W33_Q8",
@@ -7128,17 +7128,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Đồng bằng sông Cửu Long là vựa lúa lớn nhất cả nước?",
+    "question": "Vì sao người dân vùng Duyên hải miền Trung thường xuyên phải gia cố nhà cửa trước mùa mưa bão?",
     "options": [
-      "Vì khí hậu ở đây rất lạnh",
-      "Vì vùng này không có sông ngòi",
-      "Vì đất phù sa màu mỡ, diện tích rộng và nguồn nước dồi dào",
-      "Vì đất ở đây toàn đá"
+      "Vì nơi đây hay chịu ảnh hưởng của bão lớn, gió mạnh và lũ lụt",
+      "Vì nơi đây quanh năm không bao giờ có gió hay mưa",
+      "Vì nhà cửa ở đây đều xây trên băng tuyết",
+      "Vì mùa đông ở đây thường xuyên có động đất dưới lòng biển đóng băng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì đất phù sa màu mỡ, diện tích rộng và nguồn nước dồi dào",
-    "hint": "Điều kiện tự nhiên thuận lợi.",
-    "explanation": "Đất phù sa màu mỡ, diện tích rộng và nguồn nước dồi dào giúp vùng trở thành vựa lúa lớn nhất cả nước."
+    "correctIndex": 0,
+    "correctAnswer": "Vì nơi đây hay chịu ảnh hưởng của bão lớn, gió mạnh và lũ lụt",
+    "hint": "Hãy nghĩ tới thiên tai thường gặp ở miền Trung vào cuối năm.",
+    "explanation": "Duyên hải miền Trung nằm đón gió bão từ Biển Đông, địa hình hẹp dốc nên mưa lớn dễ gây lũ quét, ngập lụt."
   },
   {
     "id": "HG4_W33_Q9",
@@ -7149,17 +7149,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao Lý Thái Tổ chọn Thăng Long thay vì Hoa Lư làm kinh đô?",
+    "question": "Kinh nghiệm xây dựng nhà sàn bằng gỗ ở vùng núi phía Bắc giúp ích gì cho đời sống người dân?",
     "options": [
-      "Vì gần biển hơn",
-      "Vì Thăng Long ở vị trí trung tâm, đất rộng bằng phẳng, thuận lợi phát triển lâu dài",
-      "Vì Hoa Lư bị chiếm đóng",
-      "Vì Thăng Long nhỏ hơn"
+      "Giúp người dân không cần phải dọn dẹp hay sửa chữa nhà bao giờ",
+      "Giúp nhà tránh hoàn toàn ánh nắng mặt trời vào ban ngày",
+      "Tránh ẩm ướt, phòng chống thú dữ và tận dụng gầm sàn để cất nông cụ hoặc nuôi gia súc",
+      "Giúp ngôi nhà có thể tự nổi lên giữa đại dương khi có sóng thần"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì Thăng Long ở vị trí trung tâm, đất rộng bằng phẳng, thuận lợi phát triển lâu dài",
-    "hint": "Đọc lại Chiếu dời đô.",
-    "explanation": "Chiếu dời đô nêu Thăng Long ở vị trí trung tâm, đất rộng bằng phẳng, thuận lợi xây dựng kinh đô muôn đời."
+    "correctIndex": 2,
+    "correctAnswer": "Tránh ẩm ướt, phòng chống thú dữ và tận dụng gầm sàn để cất nông cụ hoặc nuôi gia súc",
+    "hint": "Mặt đất vùng núi ẩm thấp và trước đây có nhiều thú rừng.",
+    "explanation": "Nhà sàn dựng trên cột cao giúp sàn nhà khô ráo, thông thoáng, an toàn hơn và phù hợp với địa hình sườn dốc."
   },
   {
     "id": "HG4_W33_Q10",
@@ -7170,17 +7170,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao phá rừng mở rộng cây công nghiệp ở Tây Nguyên gây hậu quả nghiêm trọng?",
+    "question": "Vì sao Thành phố Hồ Chí Minh trở thành trung tâm kinh tế lớn nhất cả nước?",
     "options": [
-      "Vì phá rừng giúp đất màu mỡ mãi mãi",
-      "Vì cây công nghiệp không cần đất tốt",
-      "Vì Tây Nguyên không có rừng để phá",
-      "Vì mất rừng giảm khả năng giữ nước, gây xói mòn và mùa khô khắc nghiệt hơn"
+      "Vì nơi đây nằm tách biệt hoàn toàn với các tuyến đường giao thông cả nước",
+      "Vì có vị trí giao thông thuận lợi, dân cư đông đúc và công nghiệp – thương mại – dịch vụ phát triển mạnh",
+      "Vì thành phố này chỉ sản xuất duy nhất một mặt hàng thủ công",
+      "Vì đây là vùng núi cao hiểm trở ít người sinh sống nhất"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì mất rừng giảm khả năng giữ nước, gây xói mòn và mùa khô khắc nghiệt hơn",
-    "hint": "Rừng có vai trò gì với nước và đất?",
-    "explanation": "Rừng giữ nước, giữ đất; mất rừng làm mùa khô khắc nghiệt hơn, ảnh hưởng lâu dài tới canh tác."
+    "correctIndex": 1,
+    "correctAnswer": "Vì có vị trí giao thông thuận lợi, dân cư đông đúc và công nghiệp – thương mại – dịch vụ phát triển mạnh",
+    "hint": "Xét vị trí sân bay, cảng biển và nguồn lao động năng động.",
+    "explanation": "Vị trí đầu mối giao thông ở Nam Bộ, cảng biển lớn cùng lực lượng lao động đông đảo giúp kinh tế Thành phố Hồ Chí Minh phát triển vượt bậc."
   },
   {
     "id": "HG4_W34_Q1",
@@ -7191,17 +7191,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Sông Hồng bắt nguồn từ đâu?",
+    "question": "Vùng Tây Nguyên có loại đất màu mỡ nào rất thuận lợi cho cây công nghiệp lâu năm?",
     "options": [
-      "Trung Quốc",
-      "Biển Đông",
-      "Cam-pu-chia",
-      "Lào"
+      "Đất đỏ ba-dan",
+      "Đất nhiễm mặn cửa sông",
+      "Đất cát pha ven biển",
+      "Đất đá vôi khô cằn"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Trung Quốc",
-    "hint": "Con sông chảy qua biên giới phía Bắc.",
-    "explanation": "Sông Hồng bắt nguồn từ Trung Quốc, chảy qua Việt Nam."
+    "correctAnswer": "Đất đỏ ba-dan",
+    "hint": "Loại đất này được hình thành từ dung nham núi lửa phong hoá.",
+    "explanation": "Đất đỏ ba-dan giàu dinh dưỡng, tơi xốp, phân bố thành các cao nguyên rộng lớn, thích hợp trồng cà phê, hồ tiêu, cao su."
   },
   {
     "id": "HG4_W34_Q2",
@@ -7254,17 +7254,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Địa đạo Củ Chi thuộc thành phố nào?",
+    "question": "Bến cảng Nhà Rồng ở Thành phố Hồ Chí Minh gắn với sự kiện lịch sử nào năm 1911?",
     "options": [
-      "Thành phố Hồ Chí Minh",
-      "Huế",
-      "Đà Nẵng",
-      "Hà Nội"
+      "Người thanh niên Nguyễn Tất Thành ra đi tìm đường cứu nước",
+      "Vua Lý Thái Tổ ban Chiếu dời đô",
+      "Ngô Quyền đánh thắng quân Nam Hán",
+      "Các Vua Hùng xây dựng Đền Hùng"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Thành phố Hồ Chí Minh",
-    "hint": "Vùng ngoại thành.",
-    "explanation": "Địa đạo Củ Chi thuộc Thành phố Hồ Chí Minh."
+    "correctAnswer": "Người thanh niên Nguyễn Tất Thành ra đi tìm đường cứu nước",
+    "hint": "Từ bến cảng này, Bác Hồ lên tàu rời Tổ quốc tìm đường cứu nước.",
+    "explanation": "Ngày 5/6/1911, tại bến Nhà Rồng, Nguyễn Tất Thành (Chủ tịch Hồ Chí Minh) đã lên tàu ra đi tìm đường cứu nước."
   },
   {
     "id": "HG4_W34_Q5",
@@ -7296,17 +7296,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao bia Tiến sĩ ở Văn Miếu được UNESCO công nhận?",
+    "question": "Vì sao nhà rông được xem là công trình chung quan trọng nhất ở buôn làng Tây Nguyên?",
     "options": [
-      "Vì bia mới được dựng gần đây",
-      "Vì bia lớn nhất thế giới",
-      "Vì bia làm bằng vàng",
-      "Vì lưu giữ thông tin quý giá về khoa cử Việt Nam qua nhiều thế kỉ"
+      "Vì đây là nơi họp bàn việc làng, tiếp khách quý và tổ chức các lễ hội cộng đồng",
+      "Vì đây là kho chứa than đá và dầu mỏ của vùng",
+      "Vì đây là nơi ở riêng của một gia đình giàu nhất làng",
+      "Vì đây là bến tàu thuỷ để chở hàng ra biển"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì lưu giữ thông tin quý giá về khoa cử Việt Nam qua nhiều thế kỉ",
-    "hint": "Giá trị tư liệu của bia đá.",
-    "explanation": "Bia Tiến sĩ ghi chép thông tin quý giá về khoa cử, giáo dục Nho học qua nhiều thế kỉ."
+    "correctIndex": 0,
+    "correctAnswer": "Vì đây là nơi họp bàn việc làng, tiếp khách quý và tổ chức các lễ hội cộng đồng",
+    "hint": "Mái nhà rông cao vút thường nằm ở trung tâm buôn làng.",
+    "explanation": "Nhà rông là trung tâm sinh hoạt văn hoá cộng đồng, thể hiện tinh thần đoàn kết và bản sắc của các dân tộc Tây Nguyên."
   },
   {
     "id": "HG4_W34_Q7",
@@ -7317,17 +7317,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Tây Nguyên phù hợp trồng cà phê?",
+    "question": "Ruộng bậc thang ở vùng núi phía Bắc thể hiện sự sáng tạo nào của người dân nơi đây?",
     "options": [
-      "Vì Tây Nguyên có nhiều sông lớn nhất",
-      "Vì có đất ba-dan màu mỡ và khí hậu phù hợp",
-      "Vì Tây Nguyên gần biển nhất",
-      "Vì cà phê chỉ trồng được ở núi cao nhất"
+      "Xoá bỏ hoàn toàn đất trồng để xây dựng khu công nghiệp nặng",
+      "Dẫn nước biển mặn lên đỉnh núi để nuôi cá voi",
+      "Tận dụng sườn núi dốc làm mặt phẳng giữ nước và đất màu để trồng lúa",
+      "Trồng lúa dưới lòng hang sâu không có ánh sáng mặt trời"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì có đất ba-dan màu mỡ và khí hậu phù hợp",
-    "hint": "Điều kiện tự nhiên phù hợp với cà phê.",
-    "explanation": "Đất ba-dan màu mỡ kết hợp khí hậu cao nguyên mát mẻ phù hợp với cây cà phê."
+    "correctIndex": 2,
+    "correctAnswer": "Tận dụng sườn núi dốc làm mặt phẳng giữ nước và đất màu để trồng lúa",
+    "hint": "Các bậc ruộng xếp tầng giống như bậc thang trên sườn đồi.",
+    "explanation": "Ruộng bậc thang giúp chống xói mòn đất, giữ nước tưới hiệu quả trên địa hình dốc, mang lại nguồn lương thực cho vùng cao."
   },
   {
     "id": "HG4_W34_Q8",
@@ -7359,17 +7359,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao chiến thắng Bạch Đằng 938 được coi là bước ngoặt lịch sử dân tộc?",
+    "question": "Vì sao việc bảo tồn các di sản văn hoá như Cố đô Huế hay Phố cổ Hội An lại cần thiết cho hiện tại và tương lai?",
     "options": [
-      "Vì đánh dấu bước chuyển từ Bắc thuộc sang độc lập tự chủ lâu dài",
-      "Vì chỉ là trận nhỏ ở địa phương",
-      "Vì không ảnh hưởng gì lớn",
-      "Vì là trận đánh duy nhất trong lịch sử"
+      "Vì người dân địa phương không cần tham gia vào việc gìn giữ di sản",
+      "Vì chỉ cần bảo tồn công trình mới xây còn công trình cổ không còn giá trị",
+      "Vì di sản giúp thay đổi hướng gió và mùa mưa trong tự nhiên",
+      "Vì di sản giữ gìn kí ức lịch sử, bồi đắp lòng tự hào dân tộc và góp phần phát triển du lịch bền vững"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì đánh dấu bước chuyển từ Bắc thuộc sang độc lập tự chủ lâu dài",
-    "hint": "Trước và sau trận đánh khác nhau thế nào?",
-    "explanation": "Trước đó nước ta bị đô hộ hơn một nghìn năm; sau trận đánh, dân tộc bước vào kỉ nguyên độc lập tự chủ lâu dài."
+    "correctIndex": 3,
+    "correctAnswer": "Vì di sản giữ gìn kí ức lịch sử, bồi đắp lòng tự hào dân tộc và góp phần phát triển du lịch bền vững",
+    "hint": "Mất đi di tích lịch sử, thế hệ sau sẽ mất đi điều gì?",
+    "explanation": "Bảo tồn di sản giúp thế hệ trẻ hiểu rõ cội nguồn văn hoá, lịch sử đất nước đồng thời tạo nguồn lực phát triển kinh tế – du lịch lâu dài."
   },
   {
     "id": "HG4_W34_Q10",
@@ -7401,17 +7401,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đỉnh núi cao nhất Việt Nam là gì?",
+    "question": "Sông Hương chảy qua giữa lòng thành phố nào của miền Trung?",
     "options": [
-      "Ngọc Linh",
-      "Phan-xi-păng",
-      "Bạch Mã",
-      "Bà Đen"
+      "Thành phố Hải Phòng",
+      "Thành phố Cần Thơ",
+      "Thành phố Hà Nội",
+      "Thành phố Huế"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Phan-xi-păng",
-    "hint": "Nóc nhà Đông Dương.",
-    "explanation": "Phan-xi-păng ở Lào Cai là đỉnh núi cao nhất Việt Nam."
+    "correctIndex": 3,
+    "correctAnswer": "Thành phố Huế",
+    "hint": "Thành phố này nổi tiếng với Kinh thành triều Nguyễn và cầu Trường Tiền.",
+    "explanation": "Sông Hương êm đềm chảy qua trung tâm thành phố Huế, tạo nên cảnh quan thơ mộng đặc trưng của vùng Cố đô."
   },
   {
     "id": "HG4_W35_Q2",
@@ -7422,17 +7422,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vua Lý Thái Tổ dời đô về Thăng Long năm nào?",
+    "question": "Loại hình nghệ thuật dân ca truyền thống của vùng Nam Bộ được UNESCO ghi danh là gì?",
     "options": [
-      "Năm 1802",
-      "Năm 938",
-      "Năm 1954",
-      "Năm 1010"
+      "Ca trù miền Bắc",
+      "Hát xoan Phú Thọ",
+      "Hát then vùng cao",
+      "Đờn ca tài tử Nam Bộ"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Năm 1010",
-    "hint": "Sự kiện gắn với Chiếu dời đô.",
-    "explanation": "Vua Lý Thái Tổ dời đô về Thăng Long năm 1010."
+    "correctAnswer": "Đờn ca tài tử Nam Bộ",
+    "hint": "Nghệ thuật này thường gắn với cây đàn kìm, đàn bầu, đàn tranh bên sông nước miền Nam.",
+    "explanation": "Đờn ca tài tử là nét văn hoá đặc sắc, gần gũi trong đời sống sinh hoạt và lễ hội của người dân Nam Bộ."
   },
   {
     "id": "HG4_W35_Q3",
@@ -7443,17 +7443,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Duyên hải miền Trung có địa hình như thế nào?",
+    "question": "Địa danh nào nằm ở cực Nam trên đất liền của Tổ quốc ta?",
     "options": [
-      "Toàn là đồng bằng rộng lớn",
-      "Không có núi, không có biển",
-      "Dải đất hẹp, có núi phía Tây và biển phía Đông",
-      "Toàn là cao nguyên"
+      "Mũi Cà Mau",
+      "Cột cờ Lũng Cú",
+      "Móng Cái",
+      "Sa Pa"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Dải đất hẹp, có núi phía Tây và biển phía Đông",
-    "hint": "Vùng nằm giữa núi và biển.",
-    "explanation": "Duyên hải miền Trung là dải đất hẹp, kéo dài theo hướng Bắc – Nam."
+    "correctIndex": 0,
+    "correctAnswer": "Mũi Cà Mau",
+    "hint": "Đây là vùng đất ngập mặn nổi tiếng với rừng đước ở cuối bản đồ Việt Nam.",
+    "explanation": "Mũi Cà Mau nằm ở cực Nam trên đất liền nước ta, còn Lũng Cú ở phía Bắc đất liền."
   },
   {
     "id": "HG4_W35_Q4",
@@ -7506,17 +7506,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Điện Biên Phủ là chiến thắng \"lừng lẫy năm châu\"?",
+    "question": "Vì sao các tỉnh vùng Đồng bằng sông Cửu Long cần chú trọng phòng chống hạn hán và xâm nhập mặn?",
     "options": [
-      "Vì đây là trận nhỏ nhất",
-      "Vì trận đánh diễn ra khắp năm châu",
-      "Vì là thắng lợi của một nước thuộc địa nhỏ trước cường quốc thực dân",
-      "Vì có quân đội năm châu tham chiến"
+      "Vì người dân không còn sử dụng nước ngọt để tưới ruộng",
+      "Vì vùng này nằm trên cao nguyên đá cao hơn 2000 mét",
+      "Vì vào mùa khô, vùng này thường bị băng tuyết phủ kín mặt đất",
+      "Vì vào mùa khô, mực nước sông giảm làm nước mặn từ biển lấn sâu vào nội đồng gây hại cho cây trồng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì là thắng lợi của một nước thuộc địa nhỏ trước cường quốc thực dân",
-    "hint": "Ý nghĩa quốc tế.",
-    "explanation": "Chiến thắng gây tiếng vang lớn, cổ vũ phong trào giải phóng dân tộc ở nhiều nước thuộc địa."
+    "correctIndex": 3,
+    "correctAnswer": "Vì vào mùa khô, mực nước sông giảm làm nước mặn từ biển lấn sâu vào nội đồng gây hại cho cây trồng",
+    "hint": "Chuyện gì xảy ra khi nước ngọt trên sông ít đi vào mùa khô?",
+    "explanation": "Mùa khô nước sông ít, triều cường đẩy nước biển mặn vào sâu ảnh hưởng đến đất trồng lúa, vườn cây ăn trái và nước sinh hoạt."
   },
   {
     "id": "HG4_W35_Q7",
@@ -7527,17 +7527,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao Tây Nguyên phù hợp trồng cà phê?",
+    "question": "Vì sao nước ta có nguồn năng lượng thuỷ điện phát triển mạnh ở Tây Nguyên và miền núi phía Bắc?",
     "options": [
-      "Vì có đất ba-dan màu mỡ và khí hậu phù hợp",
-      "Vì Tây Nguyên có nhiều sông lớn nhất",
-      "Vì cà phê chỉ trồng được ở núi cao nhất",
-      "Vì Tây Nguyên gần biển nhất"
+      "Vì các con sông ở đó hoàn toàn phẳng lặng và không có dòng chảy",
+      "Vì thuỷ điện không cần dùng đến sức nước từ sông suối",
+      "Vì vùng này toàn là sa mạc cát khô cằn quanh năm",
+      "Vì các con sông chảy qua địa hình dốc, có nhiều thác ghềnh và lượng nước lớn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì có đất ba-dan màu mỡ và khí hậu phù hợp",
-    "hint": "Điều kiện tự nhiên phù hợp với cà phê.",
-    "explanation": "Đất ba-dan màu mỡ kết hợp khí hậu cao nguyên mát mẻ phù hợp với cây cà phê."
+    "correctIndex": 3,
+    "correctAnswer": "Vì các con sông chảy qua địa hình dốc, có nhiều thác ghềnh và lượng nước lớn",
+    "hint": "Dòng nước chảy xiết từ trên cao xuống tạo ra năng lượng gì?",
+    "explanation": "Địa hình dốc nhiều bậc khiến sông suối chảy mạnh, tạo điều kiện xây dựng các nhà máy thuỷ điện như Hoà Bình, Sơn La, Ialy."
   },
   {
     "id": "HG4_W35_Q8",
@@ -7548,17 +7548,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao chợ nổi hình thành ở Đồng bằng sông Cửu Long?",
+    "question": "Ý nghĩa của việc các triều đại phong kiến Việt Nam ghi tên những người đỗ đạt trên bia Tiến sĩ tại Văn Miếu là gì?",
     "options": [
-      "Vì người dân không thích buôn bán trên bờ",
-      "Vì vùng này không có đường bộ nào",
-      "Vì kênh rạch chằng chịt khiến giao thông đường thuỷ thuận tiện hơn đường bộ trước đây",
-      "Vì chợ nổi do triều đình xây dựng"
+      "Khuyến khích tinh thần hiếu học và tôn trọng nhân tài cho đất nước",
+      "Để ghi danh những thương nhân bán lụa giỏi nhất kinh thành",
+      "Để chỉ đường cho tàu thuyền đi qua sông Hồng",
+      "Để thống kê số lượng nông cụ trong năm"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì kênh rạch chằng chịt khiến giao thông đường thuỷ thuận tiện hơn đường bộ trước đây",
-    "hint": "Giao thông trước đây chủ yếu là gì?",
-    "explanation": "Kênh rạch chằng chịt khiến đi lại, buôn bán bằng ghe thuyền thuận tiện hơn, hình thành nét văn hoá chợ nổi."
+    "correctIndex": 0,
+    "correctAnswer": "Khuyến khích tinh thần hiếu học và tôn trọng nhân tài cho đất nước",
+    "hint": "Câu nổi tiếng ở Văn Miếu nói: \"Hiền tài là nguyên khí của quốc gia\".",
+    "explanation": "Bia Tiến sĩ nhằm vinh danh người tài đức, nhắc nhở các thế hệ học trò chăm chỉ học tập để góp sức xây dựng đất nước."
   },
   {
     "id": "HG4_W35_Q9",
@@ -7569,17 +7569,17 @@ export const QUESTION_BANK_HG4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao chiến thắng Bạch Đằng 938 được coi là bước ngoặt lịch sử dân tộc?",
+    "question": "Khi tìm hiểu về ba miền Bắc – Trung – Nam, bài học nào giúp em hiểu đúng về đất nước Việt Nam?",
     "options": [
-      "Vì chỉ là trận nhỏ ở địa phương",
-      "Vì là trận đánh duy nhất trong lịch sử",
-      "Vì không ảnh hưởng gì lớn",
-      "Vì đánh dấu bước chuyển từ Bắc thuộc sang độc lập tự chủ lâu dài"
+      "Các vùng miền có khí hậu, địa hình và phong tục giống hệt nhau hoàn toàn",
+      "Mỗi vùng miền nên tách biệt hoàn toàn, không giao lưu hàng hoá hay văn hoá với nhau",
+      "Mỗi vùng miền có thiên nhiên và văn hoá riêng, nhưng đều thống nhất, gắn bó và bổ trợ nhau trong một đất nước chung",
+      "Chỉ có đồng bằng mới quan trọng còn miền núi và hải đảo không cần phát triển"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì đánh dấu bước chuyển từ Bắc thuộc sang độc lập tự chủ lâu dài",
-    "hint": "Trước và sau trận đánh khác nhau thế nào?",
-    "explanation": "Trước đó nước ta bị đô hộ hơn một nghìn năm; sau trận đánh, dân tộc bước vào kỉ nguyên độc lập tự chủ lâu dài."
+    "correctIndex": 2,
+    "correctAnswer": "Mỗi vùng miền có thiên nhiên và văn hoá riêng, nhưng đều thống nhất, gắn bó và bổ trợ nhau trong một đất nước chung",
+    "hint": "Nghĩ tới sự đa dạng và tình đoàn kết giữa các vùng miền nước ta.",
+    "explanation": "Sự đa dạng về địa lí, sản vật và bản sắc văn hoá giúp các vùng miền hỗ trợ nhau, cùng tạo nên một Việt Nam giàu đẹp, thống nhất."
   },
   {
     "id": "HG4_W35_Q10",

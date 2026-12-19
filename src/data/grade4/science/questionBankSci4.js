@@ -1778,17 +1778,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Gió là gì?",
+    "question": "Nước biển có vị mặn chủ yếu là do đâu?",
     "options": [
-      "Ánh sáng mặt trời",
-      "Bụi bay lên",
-      "Không khí chuyển động",
-      "Hơi nước ngưng tụ"
+      "Do rong rêu và cá biển tiết ra vị mặn",
+      "Do chứa nhiều muối khoáng hoà tan từ sông suối và đáy biển",
+      "Do sóng biển vỗ liên tục vào bờ cát trắng",
+      "Do ánh nắng Mặt Trời chiếu trực tiếp xuống mặt biển"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Không khí chuyển động",
-    "hint": "Ta cảm nhận được khi nào?",
-    "explanation": "Gió là không khí chuyển động từ nơi này sang nơi khác."
+    "correctIndex": 1,
+    "correctAnswer": "Do chứa nhiều muối khoáng hoà tan từ sông suối và đáy biển",
+    "hint": "Trong nước biển có hoà tan chất gì tạo vị mặn?",
+    "explanation": "Nước biển có vị mặn vì chứa một lượng lớn muối khoáng hoà tan, được sông suối cuốn từ đất liền ra và hoà tan từ lớp đá dưới đáy biển."
   },
   {
     "id": "Sci4_W8_Q4",
@@ -3416,17 +3416,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nước chảy theo hướng nào?",
+    "question": "Khi đổ nước từ chai vào cốc thuỷ tinh, nước chuyển sang hình dạng của vật nào?",
     "options": [
-      "Chỉ chảy ngang",
-      "Từ thấp lên cao",
-      "Không chảy được",
-      "Từ cao xuống thấp"
+      "Hình khối lập phương cố định",
+      "Hình dạng giống như đám mây",
+      "Hình dạng của cái cốc",
+      "Hình dạng của cái chai cũ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Từ cao xuống thấp",
-    "hint": "Quan sát nước mưa.",
-    "explanation": "Nước luôn chảy từ nơi cao xuống nơi thấp."
+    "correctIndex": 2,
+    "correctAnswer": "Hình dạng của cái cốc",
+    "hint": "Nước ở thể lỏng có hình dạng nhất định không?",
+    "explanation": "Nước ở thể lỏng không có hình dạng nhất định mà luôn mang hình dạng của phần bình chứa nó."
   },
   {
     "id": "Sci4_W16_Q2",
@@ -3647,17 +3647,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Không khí có ở đâu?",
+    "question": "Khi thổi vào một chiếc cối xay gió bằng giấy, cánh cối xay quay được là nhờ yếu tố nào?",
     "options": [
-      "Chỉ ngoài đồng",
-      "Ở khắp mọi nơi quanh ta",
-      "Chỉ ở trên trời",
-      "Chỉ trong nhà"
+      "Ánh sáng chiếu thẳng vào giấy",
+      "Tiếng nói phát ra từ miệng",
+      "Không khí chuyển động tạo thành gió",
+      "Hơi nước bám vào mặt giấy"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Ở khắp mọi nơi quanh ta",
-    "hint": "Em đang thở bằng gì?",
-    "explanation": "Không khí có ở khắp mọi nơi xung quanh chúng ta."
+    "correctIndex": 2,
+    "correctAnswer": "Không khí chuyển động tạo thành gió",
+    "hint": "Hơi thổi từ miệng em làm không khí di chuyển thế nào?",
+    "explanation": "Không khí chuyển động tạo thành gió, và luồng gió này tác dụng lực đẩy làm cánh cối xay giấy quay."
   },
   {
     "id": "Sci4_W17_Q3",
@@ -3731,17 +3731,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao trồng cây xanh giúp giảm ô nhiễm không khí?",
+    "question": "Vì sao khi bơm căng một quả bóng đá, bóng lại trở nên nặng hơn một chút so với lúc xẹp?",
     "options": [
-      "Vì cây hút khói lên ngọn",
-      "Vì lá giữ bụi, cây hút khí các-bô-níc và nhả khí ô-xi",
-      "Vì cây tạo nhiều hơi nước",
-      "Vì cây làm gió ngừng thổi"
+      "Vì lớp vỏ cao su tự hút thêm nước từ ngoài",
+      "Vì không khí biến thành chất rắn bên trong bóng",
+      "Vì nhiệt độ bên trong bóng tự tăng lên rất cao",
+      "Vì không khí cũng có khối lượng dù rất nhẹ"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì lá giữ bụi, cây hút khí các-bô-níc và nhả khí ô-xi",
-    "hint": "Quang hợp lấy và thải khí gì?",
-    "explanation": "Lá cây giữ bụi; khi quang hợp cây hút khí các-bô-níc và nhả khí ô-xi, giúp không khí trong lành hơn."
+    "correctIndex": 3,
+    "correctAnswer": "Vì không khí cũng có khối lượng dù rất nhẹ",
+    "hint": "Không khí tuy không nhìn thấy nhưng có nặng không?",
+    "explanation": "Không khí tuy vô hình và rất nhẹ nhưng vẫn là vật chất nên có khối lượng. Bơm thêm không khí vào bóng làm tổng khối lượng của bóng tăng lên đôi chút."
   },
   {
     "id": "Sci4_W17_Q7",
@@ -3836,17 +3836,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nước tồn tại ở mấy thể?",
+    "question": "Khi bỏ cục nước đá ra ngoài nhiệt độ phòng, cục đá dần chảy thành nước. Quá trình đó gọi là gì?",
     "options": [
-      "Bốn thể",
-      "Hai thể",
-      "Ba thể: rắn, lỏng, khí",
-      "Một thể"
+      "Sự bay hơi",
+      "Sự nóng chảy",
+      "Sự đông đặc",
+      "Sự ngưng tụ"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Ba thể: rắn, lỏng, khí",
-    "hint": "Nước đá, nước, hơi nước.",
-    "explanation": "Nước tồn tại ở ba thể: rắn (nước đá), lỏng (nước) và khí (hơi nước)."
+    "correctIndex": 1,
+    "correctAnswer": "Sự nóng chảy",
+    "hint": "Từ thể rắn chuyển sang thể lỏng gọi là gì?",
+    "explanation": "Quá trình nước đá (thể rắn) hấp thụ nhiệt và chuyển thành nước lỏng được gọi là sự nóng chảy."
   },
   {
     "id": "Sci4_W18_Q2",
@@ -5768,17 +5768,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ phận nào của cây hút nước và chất khoáng?",
+    "question": "Trong chu trình sống của cây xanh, bộ phận nào thường dẫn nước và chất khoáng từ rễ lên lá?",
     "options": [
-      "Lá",
-      "Quả",
-      "Rễ",
-      "Hoa"
+      "Thân cây",
+      "Vỏ quả",
+      "Hạt giống",
+      "Cánh hoa"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Rễ",
-    "hint": "Bộ phận dưới đất.",
-    "explanation": "Rễ cây hút nước và chất khoáng hoà tan trong đất."
+    "correctIndex": 0,
+    "correctAnswer": "Thân cây",
+    "hint": "Bộ phận nào nối liền rễ ở dưới đất với lá ở trên cao?",
+    "explanation": "Thân cây có các mạch dẫn bên trong, giúp vận chuyển nước và chất khoáng từ rễ lên lá và đưa chất dinh dưỡng đi nuôi toàn cây."
   },
   {
     "id": "Sci4_W27_Q4",
@@ -7217,17 +7217,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ phận nào của cây thực hiện quang hợp?",
+    "question": "Bầu không khí quanh Trái Đất giúp ích gì cho sự sống của sinh vật?",
     "options": [
-      "Lá",
-      "Rễ",
-      "Thân",
-      "Hoa"
+      "Giữ cho mọi con sông không bao giờ chảy ra biển",
+      "Cung cấp khí ô-xi cho hô hấp và khí các-bô-níc cho cây quang hợp",
+      "Làm cho đất luôn khô ráo quanh năm suốt tháng",
+      "Ngăn không cho ánh sáng Mặt Trời chiếu tới mặt đất"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Lá",
-    "hint": "Bộ phận màu xanh.",
-    "explanation": "Lá cây chứa chất diệp lục là nơi diễn ra quá trình quang hợp."
+    "correctIndex": 1,
+    "correctAnswer": "Cung cấp khí ô-xi cho hô hấp và khí các-bô-níc cho cây quang hợp",
+    "hint": "Sinh vật hít thở và cây xanh quang hợp nhờ những khí nào trong không khí?",
+    "explanation": "Không khí cung cấp khí ô-xi cần cho sự hô hấp của người và động thực vật, đồng thời cung cấp khí các-bô-níc cho thực vật quang hợp."
   },
   {
     "id": "Sci4_W34_Q3",
@@ -7280,17 +7280,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Hiện tượng nào là sự ngưng tụ?",
+    "question": "Vì sao mặt đường nhựa sau cơn mưa mùa hè thường khô rất nhanh khi nắng lên?",
     "options": [
-      "Quần áo phơi nắng khô",
-      "Sương đọng trên lá buổi sáng",
-      "Nước đá tan",
-      "Nước sôi bốc hơi"
+      "Vì nước mưa tự biến thành đất cát trên mặt đường",
+      "Vì mặt đường nhựa hút sạch nước vào bên trong",
+      "Vì nước nóng lên và bay hơi nhanh vào không khí",
+      "Vì gió thổi nước mưa bay ngược lên mây mà không bay hơi"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Sương đọng trên lá buổi sáng",
-    "hint": "Hơi nước thành nước.",
-    "explanation": "Ban đêm nhiệt độ hạ, hơi nước trong không khí ngưng tụ thành sương đọng trên lá."
+    "correctIndex": 2,
+    "correctAnswer": "Vì nước nóng lên và bay hơi nhanh vào không khí",
+    "hint": "Nắng nóng làm nước ở thể lỏng chuyển sang thể nào?",
+    "explanation": "Khi nắng lên, nhiệt độ mặt đường tăng cao khiến nước lỏng nhanh chóng bay hơi vào không khí nên mặt đường mau khô."
   },
   {
     "id": "Sci4_W34_Q6",
@@ -7343,17 +7343,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Thức ăn nào giàu chất đạm?",
+    "question": "Vì sao khi gõ vào thành cốc thuỷ tinh chứa ít nước và cốc chứa nhiều nước, âm thanh nghe được lại khác nhau?",
     "options": [
-      "Thịt, cá, trứng, đậu",
-      "Cơm, bánh mì",
-      "Dầu ăn",
-      "Đường trắng"
+      "Vì ánh sáng đi qua cốc nước làm thay đổi hướng âm thanh",
+      "Vì lượng nước khác nhau làm độ rung động của cốc và nước thay đổi",
+      "Vì nước ngọt và nước máy tự phát ra hai bản nhạc khác nhau",
+      "Vì chiếc thìa gõ vào cốc tự thay đổi khối lượng của nó"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Thịt, cá, trứng, đậu",
-    "hint": "Chất giúp cơ thể lớn lên.",
-    "explanation": "Thịt, cá, trứng, sữa và các loại đậu là nguồn giàu chất đạm."
+    "correctIndex": 1,
+    "correctAnswer": "Vì lượng nước khác nhau làm độ rung động của cốc và nước thay đổi",
+    "hint": "Âm cao hay trầm phụ thuộc vào độ nhanh hay chậm của sự rung động.",
+    "explanation": "Khi lượng nước trong cốc khác nhau, phần cốc và nước rung động với tốc độ khác nhau nên phát ra âm thanh có độ cao (cao – trầm) khác nhau."
   },
   {
     "id": "Sci4_W34_Q9",
@@ -7406,17 +7406,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nước tinh khiết có đặc điểm gì?",
+    "question": "Đơn vị thường dùng ở Việt Nam để đo nhiệt độ của cơ thể và thời tiết là gì?",
     "options": [
-      "Màu trắng, có mùi",
-      "Không màu, không mùi, không vị",
-      "Màu xanh, vị ngọt",
-      "Không màu, vị mặn"
+      "Lít (l)",
+      "Xăng-ti-mét (cm)",
+      "Ki-lô-gam (kg)",
+      "Độ C (°C)"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Không màu, không mùi, không vị",
-    "hint": "Quan sát cốc nước sạch.",
-    "explanation": "Nước tinh khiết không màu, không mùi, không vị."
+    "correctIndex": 3,
+    "correctAnswer": "Độ C (°C)",
+    "hint": "Bác sĩ hay nói nhiệt độ bình thường của cơ thể khoảng 37 đơn vị gì?",
+    "explanation": "Ở Việt Nam, độ C (kí hiệu °C) là đơn vị phổ biến dùng để đo nhiệt độ trong đời sống hằng ngày."
   },
   {
     "id": "Sci4_W35_Q2",
@@ -7427,17 +7427,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Âm thanh phát ra khi nào?",
+    "question": "Nhóm thức ăn nào dưới đây giúp cơ thể tăng cường sức đề kháng và phòng tránh nhiều bệnh?",
     "options": [
-      "Khi vật phát sáng",
-      "Khi vật đứng yên",
-      "Khi vật rung động",
-      "Khi vật nóng lên"
+      "Rau xanh và trái cây tươi",
+      "Đồ ăn nhanh chiên ngập dầu",
+      "Nước ngọt có ga đóng chai",
+      "Kẹo dẻo nhiều đường tinh luyện"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Khi vật rung động",
-    "hint": "Sờ mặt trống khi gõ.",
-    "explanation": "Âm thanh do vật rung động phát ra."
+    "correctIndex": 0,
+    "correctAnswer": "Rau xanh và trái cây tươi",
+    "hint": "Loại thực phẩm nào chứa nhiều vi-ta-min và chất khoáng?",
+    "explanation": "Rau xanh và trái cây tươi giàu vi-ta-min, chất khoáng và chất xơ, giúp cơ thể khoẻ mạnh và tăng sức đề kháng."
   },
   {
     "id": "Sci4_W35_Q3",
@@ -7511,17 +7511,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cá lên cạn một lúc thì chết?",
+    "question": "Vì sao khi rót nước nóng vào phích (bình giữ nhiệt) rồi đậy kín nắp, nước có thể nóng suốt nhiều giờ?",
     "options": [
-      "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
-      "Vì cá sợ ánh sáng",
-      "Vì cá bị lạnh",
-      "Vì cá cần nước để ăn"
+      "Vì nước nóng bên trong tự sinh thêm nhiệt lượng mới",
+      "Vì thành bình cách nhiệt tốt, hạn chế truyền nhiệt ra môi trường",
+      "Vì nắp bình làm bằng kim loại dẫn nhiệt thật nhanh",
+      "Vì không khí bên ngoài tự làm nước nóng dần lên"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì mang cá chỉ lấy được ô-xi hoà tan trong nước",
-    "hint": "Cá thở bằng gì?",
-    "explanation": "Mang cá chỉ lấy được khí ô-xi hoà tan trong nước; lên cạn mang khô và xẹp lại nên cá không thở được."
+    "correctIndex": 1,
+    "correctAnswer": "Vì thành bình cách nhiệt tốt, hạn chế truyền nhiệt ra môi trường",
+    "hint": "Ruột phích có lớp chân không và vỏ cách nhiệt giúp ngăn điều gì?",
+    "explanation": "Bình giữ nhiệt được thiết kế với các lớp cách nhiệt tốt giúp giảm tối đa sự truyền nhiệt từ nước nóng ra bên ngoài."
   },
   {
     "id": "Sci4_W35_Q7",
@@ -7574,17 +7574,17 @@ export const QUESTION_BANK_SCI4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Thấy bạn bị đuối nước, em nên làm gì?",
+    "question": "Trong một khu vườn, người ta phun thuốc diệt hết sâu ăn lá và châu chấu. Điều gì có khả năng xảy ra với đàn chim sâu và ếch sống ở đó?",
     "options": [
-      "Hô to gọi người lớn và ném vật nổi cho bạn bám",
-      "Nhảy ngay xuống cứu bạn",
-      "Bỏ chạy về nhà",
-      "Đứng nhìn chờ bạn tự bơi vào"
+      "Chúng chuyển sang chỉ ăn đất đá để thay thế cho côn trùng",
+      "Chúng bị thiếu thức ăn nên số lượng giảm dần hoặc phải di cư đi nơi khác",
+      "Chúng phát triển nhanh hơn vì không khí có thêm nhiều mùi thuốc",
+      "Số lượng của chúng không hề bị ảnh hưởng bởi nguồn thức ăn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Hô to gọi người lớn và ném vật nổi cho bạn bám",
-    "hint": "Trẻ em tự cứu có an toàn không?",
-    "explanation": "Trẻ em không đủ sức cứu người đuối nước và rất dễ bị bám ghì kéo chìm theo. Việc đúng là hô to gọi người lớn và ném phao, can nhựa hoặc đưa gậy cho bạn bám."
+    "correctIndex": 1,
+    "correctAnswer": "Chúng bị thiếu thức ăn nên số lượng giảm dần hoặc phải di cư đi nơi khác",
+    "hint": "Sâu và châu chấu là mắt xích gì đối với chim sâu và ếch?",
+    "explanation": "Trong chuỗi thức ăn, nếu mắt xích con mồi (sâu, châu chấu) bị tiêu diệt hết, động vật ăn chúng (chim sâu, ếch) sẽ thiếu thức ăn, giảm số lượng hoặc phải rời đi."
   },
   {
     "id": "Sci4_W35_Q10",

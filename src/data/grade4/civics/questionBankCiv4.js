@@ -1956,17 +1956,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ngày 27 tháng 7 hằng năm là ngày gì?",
+    "question": "Học sinh có thể làm gì trong dịp lễ kỉ niệm để tri ân các bác cựu chiến binh ở địa phương?",
     "options": [
-      "Ngày Giải phóng miền Nam",
-      "Ngày Nhà giáo Việt Nam",
-      "Ngày Thương binh - Liệt sĩ",
-      "Ngày Quốc tế Thiếu nhi"
+      "Trêu chọc các vết thương của các bác",
+      "Thăm hỏi, tặng hoa và lắng nghe các bác kể chuyện lịch sử",
+      "Ngồi chơi điện tử ở nhà và không quan tâm",
+      "Cười đùa lớn tiếng khi các bác đang phát biểu"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Ngày Thương binh - Liệt sĩ",
-    "hint": "Ngày tri ân người có công.",
-    "explanation": "Ngày 27 tháng 7 là Ngày Thương binh - Liệt sĩ."
+    "correctIndex": 1,
+    "correctAnswer": "Thăm hỏi, tặng hoa và lắng nghe các bác kể chuyện lịch sử",
+    "hint": "Nghĩ về hành động nhỏ mà ấm áp với người lớn tuổi.",
+    "explanation": "Thăm hỏi, tặng hoa và trân trọng lắng nghe câu chuyện quá khứ là cách thiết thực thể hiện lòng biết ơn người có công."
   },
   {
     "id": "Civ4_W9_Q2",
@@ -1977,17 +1977,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ngày 20 tháng 11 hằng năm là ngày gì?",
+    "question": "Khi thấy cô giáo đang xách chồng vở nặng vào lớp, em nên cư xử như thế nào?",
     "options": [
-      "Ngày Thương binh - Liệt sĩ",
-      "Ngày Nhà giáo Việt Nam",
-      "Ngày Giải phóng miền Nam",
-      "Ngày Quốc tế Thiếu nhi"
+      "Cười đùa với bạn bên cạnh để không bị gọi giúp",
+      "Đóng cửa lớp lại cho khỏi vướng",
+      "Chủ động chạy tới lễ phép xin phép phụ cô mang vở vào bàn",
+      "Đứng nhìn cô xách rồi quay đi nói chuyện tiếp"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Ngày Nhà giáo Việt Nam",
-    "hint": "Ngày tri ân thầy cô.",
-    "explanation": "Ngày 20 tháng 11 là Ngày Nhà giáo Việt Nam."
+    "correctIndex": 2,
+    "correctAnswer": "Chủ động chạy tới lễ phép xin phép phụ cô mang vở vào bàn",
+    "hint": "Giúp đỡ thầy cô bằng việc làm nhỏ vừa sức.",
+    "explanation": "Chủ động phụ thầy cô việc nhẹ thể hiện lòng kính trọng, sự quan tâm và tinh thần sẵn sàng giúp đỡ."
   },
   {
     "id": "Civ4_W9_Q3",
@@ -2019,17 +2019,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc nhà nào phù hợp với học sinh lớp 4?",
+    "question": "Sau khi ăn cơm tối xong cùng gia đình, hành động nào thể hiện em biết chia sẻ việc nhà với cha mẹ?",
     "options": [
-      "Quét nhà, gấp quần áo, rửa bát",
-      "Lái xe máy đi mua đồ",
-      "Sửa chữa điện trong nhà",
-      "Nấu ăn bằng bếp ga một mình"
+      "Đứng dậy bỏ đi xem ti vi ngay để bố mẹ tự dọn",
+      "Đợi đến khi bố mẹ nhắc nhiều lần mới chịu đứng dậy",
+      "Phụ dọn bát đũa gọn gàng vào bồn rửa và lau sạch bàn ăn",
+      "Vứt giấy ăn và xương cá xuống sàn nhà"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Quét nhà, gấp quần áo, rửa bát",
-    "hint": "Việc nào an toàn và vừa sức?",
-    "explanation": "Quét nhà, gấp quần áo, rửa bát là việc nhà phù hợp với học sinh lớp 4."
+    "correctIndex": 2,
+    "correctAnswer": "Phụ dọn bát đũa gọn gàng vào bồn rửa và lau sạch bàn ăn",
+    "hint": "Em có thể phụ dọn bàn ăn không?",
+    "explanation": "Dọn bát đũa, lau bàn là việc nhà vừa sức giúp giảm bớt vất vả cho cha mẹ và rèn nếp sống gọn gàng."
   },
   {
     "id": "Civ4_W9_Q5",
@@ -2040,17 +2040,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao mọi nghề nghiệp lao động chân chính đều đáng được tôn trọng?",
+    "question": "Nếu không có những người công nhân quét dọn đường phố mỗi đêm thì cuộc sống xung quanh ta sẽ ra sao?",
     "options": [
-      "Vì mỗi nghề đều đóng góp giá trị riêng cho xã hội",
-      "Vì chỉ nghề kiếm nhiều tiền mới đáng tôn trọng",
-      "Vì lao động chân tay không có giá trị",
-      "Vì chỉ có nghề văn phòng mới đáng tôn trọng"
+      "Đường phố vẫn tự nhiên sạch bóng như chưa có gì xảy ra",
+      "Cây cối sẽ mọc nhanh hơn nhờ đống rác trên vỉa hè",
+      "Mọi người không cần giữ vệ sinh nữa vì rác tự biến mất",
+      "Rác thải ứ đọng gây ô nhiễm, mất mĩ quan và ảnh hưởng sức khoẻ cộng đồng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì mỗi nghề đều đóng góp giá trị riêng cho xã hội",
-    "hint": "Mỗi nghề đóng góp gì cho xã hội?",
-    "explanation": "Mỗi nghề nghiệp lao động chân chính đều đóng góp giá trị riêng cho xã hội, đều đáng được tôn trọng."
+    "correctIndex": 3,
+    "correctAnswer": "Rác thải ứ đọng gây ô nhiễm, mất mĩ quan và ảnh hưởng sức khoẻ cộng đồng",
+    "hint": "Tưởng tượng sau một tuần không ai thu gom rác.",
+    "explanation": "Người công nhân vệ sinh giữ cho phố phường sạch đẹp, bảo vệ sức khoẻ mọi người nên rất đáng được kính trọng."
   },
   {
     "id": "Civ4_W9_Q6",
@@ -2103,17 +2103,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên coi nghề nào là \"sang\" và nghề nào là \"hèn\"?",
+    "question": "Khi bạn An khoe \"Bố tớ làm nghề thợ điện nên rất bận\", em nên đáp lại thế nào cho lịch sự và tôn trọng?",
     "options": [
-      "Vì chỉ nghề \"sang\" mới đóng góp cho xã hội",
-      "Vì mọi nghề mang lại thu nhập như nhau",
-      "Vì mỗi nghề nghiệp chân chính đều đóng góp giá trị riêng cho xã hội",
-      "Vì phân biệt nghề nghiệp là bình thường"
+      "Chỉ có làm giám đốc ngồi máy lạnh mới đáng tự hào",
+      "Bố cậu giỏi quá, nhờ có thợ điện mà nhà nào cũng có điện thắp sáng và học bài",
+      "Nghề đó vất vả lắm, sau này đừng ai làm nữa",
+      "Bố cậu bận thì liên quan gì đến việc học của lớp mình"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì mỗi nghề nghiệp chân chính đều đóng góp giá trị riêng cho xã hội",
-    "hint": "Sự phân biệt sang hèn có phản ánh đúng giá trị đóng góp không?",
-    "explanation": "Mỗi nghề nghiệp chân chính đều đóng góp giá trị riêng, không có sự phân biệt cao thấp thực sự."
+    "correctIndex": 1,
+    "correctAnswer": "Bố cậu giỏi quá, nhờ có thợ điện mà nhà nào cũng có điện thắp sáng và học bài",
+    "hint": "Công việc của người thợ điện mang lại lợi ích gì cho mọi nhà?",
+    "explanation": "Khen ngợi công việc chân chính giúp bạn thêm tự hào về gia đình và lan toả thái độ tôn trọng mọi nghề nghiệp."
   },
   {
     "id": "Civ4_W9_Q9",
@@ -3216,17 +3216,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thời gian đã trôi qua có thể lấy lại được không?",
+    "question": "Việc nào sau đây cho thấy em đang sử dụng thời gian buổi tối hợp lí?",
     "options": [
-      "Có, chỉ cần chờ đợi",
-      "Không, thời gian trôi qua sẽ không bao giờ quay trở lại",
-      "Có, nếu xin phép người khác",
-      "Có, thời gian có thể mua lại được"
+      "Làm xong bài tập, soạn sẵn sách vở cho ngày mai rồi đi ngủ đúng giờ",
+      "Vừa làm toán vừa nhắn tin tán gẫu hàng giờ với bạn",
+      "Ngồi thẫn thờ cả buổi tối không hoàn thành việc gì",
+      "Xem hoạt hình liên tục tới khuya mới mở cặp ra làm bài"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Không, thời gian trôi qua sẽ không bao giờ quay trở lại",
-    "hint": "Thời gian khác gì với tiền bạc?",
-    "explanation": "Thời gian đã trôi qua sẽ không bao giờ quay trở lại."
+    "correctIndex": 0,
+    "correctAnswer": "Làm xong bài tập, soạn sẵn sách vở cho ngày mai rồi đi ngủ đúng giờ",
+    "hint": "Sắp xếp việc cần làm trước, việc giải trí sau.",
+    "explanation": "Ưu tiên học tập, chuẩn bị đồ dùng và ngủ đúng giờ giúp giữ sức khoẻ và đạt kết quả học tập tốt hơn."
   },
   {
     "id": "Civ4_W15_Q2",
@@ -3237,17 +3237,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thời gian biểu là gì?",
+    "question": "Nếu một bạn đã lập thời gian biểu đẹp nhưng lại bỏ quên không thực hiện, kết quả sẽ ra sao?",
     "options": [
-      "Một cuốn sách giáo khoa",
-      "Bảng ghi các công việc cần làm theo từng khoảng thời gian",
-      "Một loại đồng hồ đặc biệt",
-      "Một loại lịch treo tường"
+      "Bạn ấy vẫn tự động hoàn thành mọi bài tập đúng hạn",
+      "Thời gian biểu không phát huy tác dụng và việc học vẫn dễ bị dồn ứ",
+      "Thầy cô sẽ tự cộng điểm thưởng vì có tờ giấy đẹp",
+      "Mỗi ngày bạn ấy sẽ có thêm vài tiếng đồng hồ dư thừa"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Bảng ghi các công việc cần làm theo từng khoảng thời gian",
-    "hint": "Công cụ giúp sắp xếp việc làm theo giờ giấc.",
-    "explanation": "Thời gian biểu là bảng ghi các công việc cần làm theo khoảng thời gian cụ thể."
+    "correctAnswer": "Thời gian biểu không phát huy tác dụng và việc học vẫn dễ bị dồn ứ",
+    "hint": "Kế hoạch chỉ có ý nghĩa khi ta kiên trì làm theo.",
+    "explanation": "Thời gian biểu giúp rèn kỉ luật chỉ khi ta nghiêm túc thực hiện hằng ngày và điều chỉnh kịp thời khi cần."
   },
   {
     "id": "Civ4_W15_Q3",
@@ -3258,17 +3258,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "\"Của công\" là gì?",
+    "question": "Trong các đồ vật dưới đây, vật nào thuộc về tài sản chung của trường học?",
     "options": [
-      "Tài sản không thuộc về ai nên tự do sử dụng",
-      "Tài sản của một gia đình cụ thể",
-      "Tài sản riêng của một cá nhân",
-      "Tài sản chung thuộc về nhà nước, tập thể"
+      "Đôi giày thể thao bố mẹ tặng em dịp sinh nhật",
+      "Chiếc bút chì màu em tự mua bằng tiền tiết kiệm",
+      "Ghế đá trên sân trường và giá sách ở thư viện",
+      "Chiếc hộp bút mẹ mua cho em đầu năm học"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tài sản chung thuộc về nhà nước, tập thể",
-    "hint": "Của công phục vụ cho ai?",
-    "explanation": "\"Của công\" là tài sản chung, phục vụ lợi ích chung của cộng đồng."
+    "correctIndex": 2,
+    "correctAnswer": "Ghế đá trên sân trường và giá sách ở thư viện",
+    "hint": "Đồ dùng nào mọi học sinh trong trường đều dùng chung?",
+    "explanation": "Ghế đá, thư viện, bàn ghế lớp học, bảng xanh là của công vì phục vụ chung cho nhiều học sinh."
   },
   {
     "id": "Civ4_W15_Q4",
@@ -3426,17 +3426,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc làm nào thể hiện lòng biết ơn với người có công với đất nước?",
+    "question": "Hành động nào phù hợp nhất khi lớp em tới dâng hương tại đài tưởng niệm liệt sĩ?",
     "options": [
-      "Chê bai công lao của họ",
-      "Thăm hỏi, tặng quà các gia đình thương binh, liệt sĩ",
-      "Không quan tâm tới ngày lễ kỉ niệm",
-      "Quên hết những gì họ đã làm"
+      "Ngắt hoa trang trí mang về lớp chơi",
+      "Ăn mặc chỉnh tề, xếp hàng ngay ngắn và giữ yên lặng trang nghiêm",
+      "Chạy nhảy đuổi bắt quanh khuôn viên đài tưởng niệm",
+      "Nói chuyện ồn ào và ăn quà vặt ngay cạnh bia tưởng niệm"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Thăm hỏi, tặng quà các gia đình thương binh, liệt sĩ",
-    "hint": "Hành động nào thể hiện sự trân trọng?",
-    "explanation": "Thăm hỏi, tặng quà các gia đình thương binh, liệt sĩ thể hiện lòng biết ơn."
+    "correctAnswer": "Ăn mặc chỉnh tề, xếp hàng ngay ngắn và giữ yên lặng trang nghiêm",
+    "hint": "Thái độ trang nghiêm thể hiện lòng kính trọng.",
+    "explanation": "Giữ trật tự, ăn mặc lịch sự và nghiêm trang cúi đầu tưởng niệm là biểu hiện biết ơn sâu sắc với các anh hùng liệt sĩ."
   },
   {
     "id": "Civ4_W16_Q2",
@@ -3447,17 +3447,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc làm nào thể hiện sự biết ơn thầy cô giáo?",
+    "question": "Thay vì chỉ tặng quà đắt tiền vào ngày 20/11, món quà tinh thần nào ý nghĩa nhất với thầy cô giáo?",
     "options": [
-      "Nói chuyện riêng trong giờ học",
-      "Không làm bài tập về nhà",
-      "Cãi lại thầy cô khi bị nhắc nhở",
-      "Chăm ngoan, học giỏi và lễ phép với thầy cô"
+      "Nhờ người lớn viết hộ một bức thư thật dài",
+      "Nói chuyện riêng trong giờ để thầy cô vui vẻ",
+      "Lười làm bài tập nhưng mua thật nhiều kẹo ngọt",
+      "Chăm ngoan, tiến bộ trong học tập và tự tay viết lời chúc chân thành"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Chăm ngoan, học giỏi và lễ phép với thầy cô",
-    "hint": "Học tốt là món quà ý nghĩa nhất.",
-    "explanation": "Chăm ngoan, học giỏi và lễ phép là cách thể hiện lòng biết ơn với thầy cô."
+    "correctAnswer": "Chăm ngoan, tiến bộ trong học tập và tự tay viết lời chúc chân thành",
+    "hint": "Điều gì khiến thầy cô tự hào nhất về học trò?",
+    "explanation": "Sự tiến bộ, ngoan ngoãn và tình cảm chân thành của học sinh luôn là món quà quý giá nhất đối với thầy cô."
   },
   {
     "id": "Civ4_W16_Q3",
@@ -3468,17 +3468,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc làm nào thể hiện lòng hiếu thảo với cha mẹ?",
+    "question": "Khi ông bà đang ốm mệt ở nhà, việc làm nào của em thể hiện lòng hiếu thảo?",
     "options": [
-      "Cãi lại cha mẹ khi bị nhắc nhở",
-      "Không quan tâm tới cảm xúc của cha mẹ",
-      "Đòi hỏi cha mẹ mua đồ đắt tiền",
-      "Vâng lời và giúp đỡ việc nhà phù hợp với sức mình"
+      "Hỏi thăm ân cần, lấy nước ấm cho ông bà uống và giữ nhà cửa yên tĩnh",
+      "Đòi ông bà chở đi công viên chơi ngay lập tức",
+      "Bật nhạc thật to để ông bà đỡ buồn chán",
+      "Rủ bạn vào phòng ông bà đá bóng cho vui"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vâng lời và giúp đỡ việc nhà phù hợp với sức mình",
-    "hint": "Hành động nào thể hiện tình cảm với cha mẹ?",
-    "explanation": "Vâng lời và giúp đỡ việc nhà thể hiện lòng hiếu thảo."
+    "correctIndex": 0,
+    "correctAnswer": "Hỏi thăm ân cần, lấy nước ấm cho ông bà uống và giữ nhà cửa yên tĩnh",
+    "hint": "Người ốm cần sự nghỉ ngơi và quan tâm nhẹ nhàng.",
+    "explanation": "Chăm sóc vừa sức và giữ không gian yên tĩnh giúp ông bà mau khoẻ và cảm nhận được tình yêu thương của cháu."
   },
   {
     "id": "Civ4_W16_Q4",
@@ -3489,17 +3489,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lao động mang lại lợi ích gì cho con người?",
+    "question": "Câu tục ngữ nào sau đây khuyên chúng ta phải siêng năng, cần cù lao động?",
     "options": [
-      "Chỉ dành cho người lớn",
-      "Tạo ra của cải, sản phẩm và giúp con người trưởng thành",
-      "Chỉ gây mệt mỏi, không có lợi ích gì",
-      "Không có ý nghĩa gì trong cuộc sống"
+      "Lời nói chẳng mất tiền mua",
+      "Có công mài sắt, có ngày nên kim",
+      "Gần mực thì đen, gần đèn thì sáng",
+      "Đi một ngày đàng, học một sàng khôn"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Tạo ra của cải, sản phẩm và giúp con người trưởng thành",
-    "hint": "Nhờ lao động, con người có được điều gì?",
-    "explanation": "Lao động tạo ra của cải và giúp con người trưởng thành hơn."
+    "correctAnswer": "Có công mài sắt, có ngày nên kim",
+    "hint": "Hình ảnh mài thanh sắt cứng thành cây kim nhỏ nói về sự kiên trì.",
+    "explanation": "\"Có công mài sắt, có ngày nên kim\" dạy rằng chăm chỉ, kiên trì lao động và học tập sẽ đạt được thành công."
   },
   {
     "id": "Civ4_W16_Q5",
@@ -3510,17 +3510,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao học sinh cần tìm hiểu về lịch sử đấu tranh của dân tộc?",
+    "question": "Vì sao chúng ta nên trân trọng cả những người đã âm thầm lao động giúp giữ gìn truyền thống quê hương?",
     "options": [
-      "Vì đây chỉ là môn học bắt buộc",
-      "Để hiểu và trân trọng hơn công lao của các thế hệ đi trước",
-      "Vì lịch sử không liên quan gì tới cuộc sống hiện tại",
-      "Vì giúp được điểm cao hơn"
+      "Vì truyền thống quê hương sẽ tự tồn tại dù không ai giữ gìn",
+      "Vì nhờ họ mà văn hoá, làng nghề và kí ức đẹp của quê hương được lưu truyền cho thế hệ sau",
+      "Vì chỉ có họ mới biết làm các công việc hằng ngày",
+      "Vì việc đó giúp ta không phải học môn Đạo đức nữa"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Để hiểu và trân trọng hơn công lao của các thế hệ đi trước",
-    "hint": "Hiểu quá khứ giúp trân trọng điều gì ở hiện tại?",
-    "explanation": "Tìm hiểu lịch sử giúp trân trọng hơn công lao, hi sinh của thế hệ đi trước."
+    "correctAnswer": "Vì nhờ họ mà văn hoá, làng nghề và kí ức đẹp của quê hương được lưu truyền cho thế hệ sau",
+    "hint": "Những người nghệ nhân, người giữ di tích đóng góp gì?",
+    "explanation": "Những người gìn giữ làng nghề, di tích và phong tục đẹp góp phần bảo tồn bản sắc và niềm tự hào của quê hương."
   },
   {
     "id": "Civ4_W16_Q6",
@@ -3531,17 +3531,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao mọi nghề nghiệp lao động chân chính đều đáng được tôn trọng?",
+    "question": "Khi cả lớp phân công trực nhật, một bạn né việc nặng và chỉ chịu đứng xem. Em nên góp ý thế nào?",
     "options": [
-      "Vì chỉ nghề văn phòng mới đáng tôn trọng",
-      "Vì mỗi nghề đều đóng góp giá trị riêng cho xã hội",
-      "Vì lao động chân tay không có giá trị",
-      "Vì chỉ nghề kiếm nhiều tiền mới đáng tôn trọng"
+      "Bỏ về nhà luôn, không thèm trực nhật nữa",
+      "Âm thầm nói xấu bạn với cả khối sau giờ học",
+      "Khuyên bạn cùng chia sẻ công việc để lớp mau sạch và công bằng với mọi người",
+      "Cãi nhau to tiếng và đuổi bạn ra khỏi lớp"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì mỗi nghề đều đóng góp giá trị riêng cho xã hội",
-    "hint": "Mỗi nghề đóng góp gì cho xã hội?",
-    "explanation": "Mỗi nghề nghiệp chân chính đều đóng góp giá trị riêng, đều đáng được tôn trọng."
+    "correctIndex": 2,
+    "correctAnswer": "Khuyên bạn cùng chia sẻ công việc để lớp mau sạch và công bằng với mọi người",
+    "hint": "Góp ý nhẹ nhàng, hướng tới tinh thần hợp tác.",
+    "explanation": "Nhắc nhở khéo léo, công bằng giúp bạn hiểu trách nhiệm chung và xây dựng tập thể lớp đoàn kết."
   },
   {
     "id": "Civ4_W16_Q7",
@@ -3552,17 +3552,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao nói \"một giờ học nghiêm túc\" có giá trị hơn \"cả ngày học không tập trung\"?",
+    "question": "Bạn Minh hay hứa \"Chút nữa tớ làm\" rồi cứ lướt xem video mãi. Lời khuyên nào hữu ích nhất cho Minh?",
     "options": [
-      "Vì thời lượng không quan trọng bằng việc ngồi vào bàn",
-      "Vì học không tập trung cũng hiệu quả tương đương",
-      "Vì học nghiêm túc luôn tốn ít thời gian hơn",
-      "Vì chất lượng sử dụng thời gian quan trọng hơn thời lượng"
+      "Nên nhờ anh chị làm hộ bài tập cho nhanh khỏi trễ",
+      "Nên đặt giờ cụ thể để bắt đầu làm ngay việc chính trước rồi mới giải trí ngắn sau đó",
+      "Nên xem video thêm vài tiếng cho thật chán rồi mới mở sách",
+      "Nên xoá hết kế hoạch trong ngày để không phải lo lắng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì chất lượng sử dụng thời gian quan trọng hơn thời lượng",
-    "hint": "Chất lượng hay số lượng thời gian quan trọng hơn?",
-    "explanation": "Chất lượng sử dụng thời gian (tập trung, nghiêm túc) quan trọng hơn số lượng thời gian bỏ ra."
+    "correctIndex": 1,
+    "correctAnswer": "Nên đặt giờ cụ thể để bắt đầu làm ngay việc chính trước rồi mới giải trí ngắn sau đó",
+    "hint": "Làm sao để thoát khỏi thói quen trì hoãn?",
+    "explanation": "Bắt tay làm ngay việc quan trọng theo mốc giờ rõ ràng giúp hình thành thói quen tự giác và tiết kiệm thời gian."
   },
   {
     "id": "Civ4_W16_Q8",
@@ -3573,17 +3573,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao phá hoại của công gây thiệt hại lớn hơn phá hoại tài sản cá nhân?",
+    "question": "Khi rời phòng học cuối buổi mà thấy quạt trần và đèn vẫn đang bật, em nên làm gì?",
     "options": [
-      "Vì của công phục vụ nhiều người, phá hoại ảnh hưởng tới cả cộng đồng",
-      "Vì của công luôn có giá trị thấp hơn",
-      "Vì phá hoại của công không bị coi là vi phạm",
-      "Vì của công dễ sửa chữa hơn"
+      "Bật thêm hết các đèn khác cho phòng sáng hơn",
+      "Tắt hết đèn và quạt để tiết kiệm điện và phòng tránh nguy cơ chập cháy",
+      "Đóng cửa bỏ chạy vì không phải tổ trực của mình",
+      "Cứ để nguyên vì tiền điện nhà trường tự trả"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì của công phục vụ nhiều người, phá hoại ảnh hưởng tới cả cộng đồng",
-    "hint": "Của công phục vụ một người hay nhiều người?",
-    "explanation": "Của công phục vụ nhiều người, phá hoại ảnh hưởng tới cả cộng đồng."
+    "correctIndex": 1,
+    "correctAnswer": "Tắt hết đèn và quạt để tiết kiệm điện và phòng tránh nguy cơ chập cháy",
+    "hint": "Tiết kiệm điện ở trường cũng là bảo vệ tài sản chung.",
+    "explanation": "Tắt thiết bị điện khi không sử dụng giúp tránh lãng phí năng lượng, tiết kiệm chi phí và đảm bảo an toàn."
   },
   {
     "id": "Civ4_W16_Q9",
@@ -3636,17 +3636,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ngày 27 tháng 7 hằng năm là ngày gì?",
+    "question": "Tên gọi \"Ngày Gia đình Việt Nam\" là ngày nào hằng năm?",
     "options": [
-      "Ngày Giải phóng miền Nam",
-      "Ngày Quốc tế Thiếu nhi",
-      "Ngày Thương binh - Liệt sĩ",
-      "Ngày Nhà giáo Việt Nam"
+      "Ngày 28 tháng 6",
+      "Ngày 2 tháng 9",
+      "Ngày 1 tháng 6",
+      "Ngày 8 tháng 3"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Ngày Thương binh - Liệt sĩ",
-    "hint": "Ngày tri ân người có công.",
-    "explanation": "Ngày 27 tháng 7 là Ngày Thương binh - Liệt sĩ."
+    "correctIndex": 0,
+    "correctAnswer": "Ngày 28 tháng 6",
+    "hint": "Ngày này nằm vào cuối tháng 6.",
+    "explanation": "Ngày 28/6 hằng năm là Ngày Gia đình Việt Nam nhằm tôn vinh tình cảm, giá trị gắn kết trong mỗi mái ấm."
   },
   {
     "id": "Civ4_W17_Q2",
@@ -3657,17 +3657,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Câu tục ngữ \"Công cha như núi Thái Sơn\" nói về điều gì?",
+    "question": "Biểu hiện nào sau đây cho thấy em biết ơn công lao nuôi dưỡng của cha mẹ?",
     "options": [
-      "Công lao to lớn của cha mẹ đối với con cái",
-      "Địa lí của một ngọn núi",
-      "Núi Thái Sơn ở Việt Nam",
-      "Cách trèo núi an toàn"
+      "Nói trống không với cha mẹ khi đang khó chịu",
+      "Thường xuyên bỏ thừa đồ ăn mẹ nấu vì không thích món đó",
+      "Đòi mua thật nhiều đồ chơi mới mỗi khi đi siêu thị",
+      "Biết tiết kiệm đồ dùng học tập, ăn hết suất và lễ phép vâng lời"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Công lao to lớn của cha mẹ đối với con cái",
-    "hint": "Núi Thái Sơn tượng trưng cho điều gì lớn lao?",
-    "explanation": "Câu tục ngữ ví công lao cha mẹ to lớn như núi Thái Sơn."
+    "correctIndex": 3,
+    "correctAnswer": "Biết tiết kiệm đồ dùng học tập, ăn hết suất và lễ phép vâng lời",
+    "hint": "Tiết kiệm và lễ phép giảm bớt gánh lo cho cha mẹ.",
+    "explanation": "Trân trọng công sức lao động của cha mẹ qua việc tiết kiệm, chăm ngoan và lễ phép là nét đẹp hiếu thảo."
   },
   {
     "id": "Civ4_W17_Q3",
@@ -3678,17 +3678,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Câu tục ngữ \"Tay làm hàm nhai\" khuyên chúng ta điều gì?",
+    "question": "Học sinh lớp 4 rèn luyện tính yêu lao động bằng cách nào hằng ngày?",
     "options": [
-      "Chỉ cần ăn uống mà không cần làm việc",
-      "Phải lao động chăm chỉ mới có cái ăn, cái mặc",
-      "Lao động không mang lại lợi ích gì",
-      "Chỉ người giàu mới cần lao động"
+      "Từ chối tham gia lao động vệ sinh lớp học",
+      "Chờ bố mẹ xếp sẵn sách vở vào cặp mỗi sáng",
+      "Tự gấp chăn màn, dọn góc học tập và hoàn thành bài tập đúng hạn",
+      "Chỉ muốn chơi đùa suốt ngày mà không làm việc gì"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Phải lao động chăm chỉ mới có cái ăn, cái mặc",
-    "hint": "\"Tay làm\" và \"hàm nhai\" có liên quan gì?",
-    "explanation": "Câu tục ngữ khuyên phải chăm chỉ lao động mới có cái ăn, cái mặc."
+    "correctIndex": 2,
+    "correctAnswer": "Tự gấp chăn màn, dọn góc học tập và hoàn thành bài tập đúng hạn",
+    "hint": "Bắt đầu từ những việc tự phục vụ bản thân.",
+    "explanation": "Tự phục vụ bản thân và giúp việc vừa sức giúp em trở nên tự lập, chăm chỉ và yêu lao động hơn."
   },
   {
     "id": "Civ4_W17_Q4",
@@ -3699,17 +3699,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc chọn nghề nghiệp trong tương lai nên dựa vào điều gì?",
+    "question": "Nhờ đâu mà xã hội có đủ cơm gạo, nhà cửa, sách vở và điện nước để sử dụng?",
     "options": [
-      "Chỉ dựa vào ý kiến của người khác",
-      "Sở thích, năng lực bản thân và mong muốn đóng góp cho xã hội",
-      "Chỉ chọn nghề mà bạn bè đang chọn",
-      "Chọn ngẫu nhiên không cần suy nghĩ"
+      "Nhờ tự nhiên sinh ra sẵn mà không cần bàn tay con người",
+      "Nhờ sự lao động và đóng góp của rất nhiều ngành nghề khác nhau",
+      "Nhờ chỉ một nghề duy nhất làm ra hết mọi thứ",
+      "Nhờ mọi người chỉ ngồi nghỉ ngơi chờ đợi"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Sở thích, năng lực bản thân và mong muốn đóng góp cho xã hội",
-    "hint": "Nghề nghiệp phù hợp với ai nhất?",
-    "explanation": "Chọn nghề nên dựa vào sở thích, năng lực và mong muốn đóng góp cho xã hội."
+    "correctAnswer": "Nhờ sự lao động và đóng góp của rất nhiều ngành nghề khác nhau",
+    "hint": "Một quyển sách cần có thợ làm giấy, người viết, thợ in, người bán...",
+    "explanation": "Mỗi nghề nghiệp đều tạo ra một phần sản phẩm thiết yếu, phối hợp với nhau nuôi sống cả xã hội."
   },
   {
     "id": "Civ4_W17_Q5",
@@ -3720,17 +3720,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc lắng nghe và làm theo lời dạy bảo đúng đắn của thầy cô là cách thể hiện lòng biết ơn?",
+    "question": "Khi lỡ mắc lỗi nói chuyện trong giờ làm thầy cô buồn, em nên làm gì để sửa sai?",
     "options": [
-      "Vì làm theo lời thầy cô giúp không bị phạt",
-      "Vì thầy cô luôn đúng trong mọi trường hợp",
-      "Vì đây là quy định bắt buộc",
-      "Vì thể hiện sự trân trọng công sức, tâm huyết mà thầy cô dành cho việc dạy dỗ"
+      "Giận dỗi không thèm chào thầy cô nữa",
+      "Giấu nhẹm đi và hôm sau tiếp tục nói chuyện riêng",
+      "Đổ lỗi tại bạn ngồi bên cạnh bắt chuyện trước",
+      "Chân thành xin lỗi thầy cô và cố gắng giữ trật tự, chú ý nghe giảng hơn"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì thể hiện sự trân trọng công sức, tâm huyết mà thầy cô dành cho việc dạy dỗ",
-    "hint": "Lắng nghe và tiếp thu thể hiện thái độ gì với người dạy?",
-    "explanation": "Lắng nghe, tiếp thu lời dạy bảo thể hiện sự trân trọng công sức của thầy cô."
+    "correctAnswer": "Chân thành xin lỗi thầy cô và cố gắng giữ trật tự, chú ý nghe giảng hơn",
+    "hint": "Dũng cảm nhận lỗi là cách trưởng thành tốt nhất.",
+    "explanation": "Biết xin lỗi chân thành và thay đổi hành vi giúp giữ mối quan hệ tốt đẹp và thể hiện lòng kính trọng thầy cô."
   },
   {
     "id": "Civ4_W17_Q6",
@@ -3762,17 +3762,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao chăm chỉ học tập từ nhỏ quan trọng đối với tương lai?",
+    "question": "Lợi ích lớn nhất của việc biết sắp xếp thời gian hợp lí giữa học tập, nghỉ ngơi và vui chơi là gì?",
     "options": [
-      "Vì học tập chỉ có giá trị khi còn đi học",
-      "Vì chỉ cần chăm chỉ khi lớn lên",
-      "Vì kiến thức tích luỹ được là nền tảng cho sự phát triển sau này",
-      "Vì không ảnh hưởng gì tới tương lai"
+      "Giúp em có thể thức suốt đêm mà không thấy mệt mỏi",
+      "Giúp em không bao giờ cần phải đi học ở trường nữa",
+      "Vừa đạt kết quả học tập tốt, vừa giữ được sức khoẻ và tinh thần vui vẻ",
+      "Giúp người khác làm hết bài tập giúp mình"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Vì kiến thức tích luỹ được là nền tảng cho sự phát triển sau này",
-    "hint": "Kiến thức từ nhỏ có được dùng khi lớn lên không?",
-    "explanation": "Kiến thức tích luỹ từ nhỏ là nền tảng cho sự phát triển sau này."
+    "correctAnswer": "Vừa đạt kết quả học tập tốt, vừa giữ được sức khoẻ và tinh thần vui vẻ",
+    "hint": "Cân bằng giúp cả trí óc lẫn cơ thể đều khoẻ mạnh.",
+    "explanation": "Cân đối học – nghỉ – chơi giúp đầu óc minh mẫn, tiếp thu bài nhanh hơn và phát triển toàn diện."
   },
   {
     "id": "Civ4_W17_Q8",
@@ -3783,17 +3783,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao học sinh cần có trách nhiệm với tài sản lớp học dù không phải của riêng mình?",
+    "question": "Khi thấy bạn lấy bút dạ vẽ bậy lên tường hành lang trường, em nên ứng xử ra sao?",
     "options": [
-      "Vì chỉ thầy cô mới cần chịu trách nhiệm",
-      "Vì đó là nơi học tập hằng ngày, giữ gìn tốt mang lại lợi ích cho chính mình",
-      "Vì tài sản lớp học không có giá trị gì",
-      "Vì học sinh không có nghĩa vụ gì với tài sản chung"
+      "Cười thích thú và cổ vũ bạn vẽ tiếp lên cửa lớp",
+      "Im lặng bỏ đi coi như không thấy gì xảy ra",
+      "Nhẹ nhàng khuyên bạn dừng lại và cùng lau sạch vết bẩn nếu có thể",
+      "Lấy bút ra vẽ thêm cho bức tường trông sặc sỡ hơn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì đó là nơi học tập hằng ngày, giữ gìn tốt mang lại lợi ích cho chính mình",
-    "hint": "Ai sử dụng và hưởng lợi từ tài sản lớp học?",
-    "explanation": "Học sinh là người sử dụng tài sản lớp học hằng ngày nên cần giữ gìn."
+    "correctIndex": 2,
+    "correctAnswer": "Nhẹ nhàng khuyên bạn dừng lại và cùng lau sạch vết bẩn nếu có thể",
+    "hint": "Bức tường lớp học là tài sản chung của tất cả học sinh.",
+    "explanation": "Ngăn chặn hành vi làm bẩn tường và giữ gìn vệ sinh góp phần bảo vệ cảnh quan đẹp của ngôi trường."
   },
   {
     "id": "Civ4_W17_Q9",
@@ -3846,17 +3846,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nghĩa trang liệt sĩ là nơi để làm gì?",
+    "question": "Để bày tỏ lòng biết ơn những anh hùng bảo vệ biển đảo quê hương, em có thể làm gì phù hợp với lứa tuổi?",
     "options": [
-      "Tưởng niệm và tri ân các liệt sĩ đã hi sinh",
-      "Tổ chức tiệc sinh nhật",
-      "Buôn bán hàng hoá",
-      "Vui chơi giải trí"
+      "Chỉ trích công việc của người lớn trên mạng xã hội",
+      "Phớt lờ các câu chuyện về biển đảo quê hương",
+      "Tự ý đi tàu ra tận đảo xa một mình không báo gia đình",
+      "Viết thư thăm hỏi, vẽ tranh gửi tặng các chú bộ đội hải quân"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tưởng niệm và tri ân các liệt sĩ đã hi sinh",
-    "hint": "Nơi trang nghiêm để tưởng nhớ.",
-    "explanation": "Nghĩa trang liệt sĩ là nơi tưởng niệm, tri ân các liệt sĩ."
+    "correctIndex": 3,
+    "correctAnswer": "Viết thư thăm hỏi, vẽ tranh gửi tặng các chú bộ đội hải quân",
+    "hint": "Lời chúc, tấm thiệp nhỏ gửi ra đảo rất ấm lòng các chú lính.",
+    "explanation": "Viết thư, gửi tranh vẽ hoặc tham gia quyên góp do trường phát động là việc làm ý nghĩa của học sinh lớp 4."
   },
   {
     "id": "Civ4_W18_Q2",
@@ -3867,17 +3867,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khi gặp thầy cô giáo ở trường, em nên làm gì?",
+    "question": "Khi trả lời câu hỏi của thầy cô giáo trong lớp, em nên thể hiện thái độ như thế nào?",
     "options": [
-      "Chạy trốn thầy cô",
-      "Nói chuyện thiếu lễ phép",
-      "Lờ đi, không chào",
-      "Chào hỏi lễ phép"
+      "Đứng dậy ngay ngắn, nói năng rõ ràng, lễ phép và có thưa gửi",
+      "Khoanh tay quay mặt ra cửa sổ không nhìn thầy cô",
+      "Vừa gặm bánh mì vừa lầm bầm trả lời cho xong",
+      "Ngồi lì trên ghế nói cộc lốc vài tiếng rồi cười lớn"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Chào hỏi lễ phép",
-    "hint": "Chào hỏi là phép lịch sự cơ bản.",
-    "explanation": "Khi gặp thầy cô nên chào hỏi lễ phép."
+    "correctIndex": 0,
+    "correctAnswer": "Đứng dậy ngay ngắn, nói năng rõ ràng, lễ phép và có thưa gửi",
+    "hint": "Thưa gửi lễ phép thể hiện nếp sống văn minh học đường.",
+    "explanation": "Thái độ lễ phép khi giao tiếp giúp không khí lớp học trang trọng, thân thiện và thể hiện sự tôn trọng thầy cô."
   },
   {
     "id": "Civ4_W18_Q3",
@@ -3888,17 +3888,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Người nông dân làm ra sản phẩm gì cho xã hội?",
+    "question": "Người bác sĩ và điều dưỡng mang lại điều gì quan trọng cho cộng đồng?",
     "options": [
-      "Lúa gạo, rau củ và các nông sản khác",
-      "Chỉ tạo ra tiền bạc",
-      "Không tạo ra sản phẩm gì",
-      "Chỉ làm việc cho riêng gia đình mình"
+      "Xây dựng cầu đường và lái tàu thuỷ vượt biển",
+      "Gieo trồng lúa gạo và thu hoạch cà phê",
+      "Sản xuất bàn ghế gỗ và tủ quần áo",
+      "Khám chữa bệnh, chăm sóc và bảo vệ sức khoẻ cho mọi người"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Lúa gạo, rau củ và các nông sản khác",
-    "hint": "Ai làm ra hạt gạo em ăn hằng ngày?",
-    "explanation": "Người nông dân làm ra lúa gạo, rau củ phục vụ xã hội."
+    "correctIndex": 3,
+    "correctAnswer": "Khám chữa bệnh, chăm sóc và bảo vệ sức khoẻ cho mọi người",
+    "hint": "Khi bị ốm đau ta tìm đến ai?",
+    "explanation": "Đội ngũ y bác sĩ giữ gìn sức khoẻ, cứu chữa bệnh nhân, giúp cuộc sống cộng đồng khoẻ mạnh và an toàn."
   },
   {
     "id": "Civ4_W18_Q4",
@@ -3909,17 +3909,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc lập thời gian biểu học tập, sinh hoạt hằng ngày có lợi ích gì?",
+    "question": "Thói quen nào sau đây giúp em KHÔNG làm lãng phí thời gian vào buổi sáng trước khi đi học?",
     "options": [
-      "Chỉ làm mất thời gian không cần thiết",
-      "Làm học sinh căng thẳng hơn",
-      "Giúp sắp xếp thời gian học tập hợp lí, không bị dồn việc",
-      "Không có lợi ích gì đặc biệt"
+      "Đến sát giờ vào lớp mới bắt đầu mở cặp kiểm tra vở",
+      "Soạn sẵn quần áo, sách vở từ tối hôm trước và dậy đúng giờ chuông báo",
+      "Tắt báo thức ngủ nướng thêm nửa tiếng rồi cuống cuồng tìm tất",
+      "Bật ti vi xem phim hoạt hình giữa lúc đang đánh răng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Giúp sắp xếp thời gian học tập hợp lí, không bị dồn việc",
-    "hint": "Có kế hoạch thì việc học có ngăn nắp hơn không?",
-    "explanation": "Thời gian biểu giúp sắp xếp việc học tập hợp lí, khoa học."
+    "correctIndex": 1,
+    "correctAnswer": "Soạn sẵn quần áo, sách vở từ tối hôm trước và dậy đúng giờ chuông báo",
+    "hint": "Chuẩn bị từ tối hôm trước giúp buổi sáng nhẹ nhàng.",
+    "explanation": "Chuẩn bị gọn gàng từ tối trước và dậy đúng giờ giúp em đi học thong thả, đầy đủ và đúng giờ."
   },
   {
     "id": "Civ4_W18_Q5",
@@ -3951,17 +3951,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên coi thường những công việc lao động chân tay như quét dọn, thu gom rác?",
+    "question": "Khi thấy cô bán hàng ở cổng trường tất bật phục vụ nhiều khách, hành động nào thể hiện em biết tôn trọng người lao động?",
     "options": [
-      "Vì đây là công việc vất vả nhưng cần thiết để giữ gìn môi trường sống sạch đẹp",
-      "Vì chỉ công việc trí óc mới quan trọng",
-      "Vì công việc chân tay không có ý nghĩa gì",
-      "Vì công việc chân tay chỉ dành cho người không có học thức"
+      "Xếp hàng chờ tới lượt, nói lời cảm ơn lịch sự và không xả rác trước quầy",
+      "Chen lấn xô đẩy đòi mua trước cho kịp giờ chơi",
+      "Chê bai hàng hoá ồn ào để mọi người không mua nữa",
+      "Vứt vỏ hộp sữa ngay dưới chân cô bán hàng"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Vì đây là công việc vất vả nhưng cần thiết để giữ gìn môi trường sống sạch đẹp",
-    "hint": "Nếu không ai làm những công việc này thì môi trường sẽ ra sao?",
-    "explanation": "Công việc quét dọn, thu gom rác rất cần thiết để giữ môi trường sống sạch đẹp."
+    "correctAnswer": "Xếp hàng chờ tới lượt, nói lời cảm ơn lịch sự và không xả rác trước quầy",
+    "hint": "Sự lịch sự và xếp hàng giúp công việc của người bán nhẹ nhàng hơn.",
+    "explanation": "Xếp hàng văn minh, nói cảm ơn và giữ sạch sẽ quanh hàng quán thể hiện sự tôn trọng sức lao động của người khác."
   },
   {
     "id": "Civ4_W18_Q7",
@@ -3972,17 +3972,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên trì hoãn công việc tới phút cuối cùng mới làm?",
+    "question": "Nếu có hai việc: (1) Ôn bài cho tiết kiểm tra ngày mai và (2) Đọc truyện tranh mới mua, em nên sắp xếp thế nào?",
     "options": [
-      "Vì trì hoãn giúp công việc hoàn thành nhanh hơn",
-      "Vì đây là thói quen tốt cần duy trì",
-      "Vì dễ gây áp lực, làm việc vội vàng và có thể không hoàn thành tốt",
-      "Vì làm việc vào phút cuối luôn hiệu quả hơn"
+      "Vừa liếc sách kiểm tra vừa đọc truyện để tiết kiệm thời gian",
+      "Hoàn thành việc ôn bài kiểm tra trước, nếu còn thời gian mới đọc truyện tranh",
+      "Đọc hết cuốn truyện trước rồi bỏ qua việc ôn bài",
+      "Cất cả hai đi ngủ cho khỏi phải chọn lựa"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì dễ gây áp lực, làm việc vội vàng và có thể không hoàn thành tốt",
-    "hint": "Làm việc gấp gáp có ảnh hưởng tới chất lượng không?",
-    "explanation": "Trì hoãn dễ gây áp lực, khiến công việc phải làm vội vàng, thiếu chu đáo."
+    "correctIndex": 1,
+    "correctAnswer": "Hoàn thành việc ôn bài kiểm tra trước, nếu còn thời gian mới đọc truyện tranh",
+    "hint": "Việc nào quan trọng và gấp hơn thì làm trước.",
+    "explanation": "Ưu tiên việc quan trọng, cấp bách (ôn kiểm tra) giúp em làm chủ thời gian và đạt kết quả học tập tốt."
   },
   {
     "id": "Civ4_W18_Q8",
@@ -3993,17 +3993,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc giữ gìn của công cũng chính là bảo vệ lợi ích của chính bản thân mình?",
+    "question": "Trong công viên công cộng, hành động nào góp phần bảo vệ tài sản chung?",
     "options": [
-      "Vì chỉ người khác mới hưởng lợi từ của công",
-      "Vì bản thân mỗi người cũng là thành viên cộng đồng, được hưởng lợi từ của công đó",
-      "Vì của công không liên quan gì tới lợi ích cá nhân",
-      "Vì giữ gìn của công chỉ mang lại lợi ích cho nhà nước"
+      "Ngắt hoa tươi ở bồn công viên đem về nhà cắm",
+      "Trèo lên tượng đá chụp ảnh và viết tên mình lên đó",
+      "Đá đổ thùng rác công cộng để thử độ chắc chắn",
+      "Giữ gìn ghế đá sạch sẽ, bỏ rác đúng thùng và không bẻ cành cây hoa"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì bản thân mỗi người cũng là thành viên cộng đồng, được hưởng lợi từ của công đó",
-    "hint": "Bản thân có phải một phần của cộng đồng sử dụng của công không?",
-    "explanation": "Mỗi người là thành viên cộng đồng, được hưởng lợi từ của công nên cần giữ gìn."
+    "correctIndex": 3,
+    "correctAnswer": "Giữ gìn ghế đá sạch sẽ, bỏ rác đúng thùng và không bẻ cành cây hoa",
+    "hint": "Cảnh đẹp công viên dành cho tất cả mọi người cùng vui chơi.",
+    "explanation": "Bảo vệ cây xanh, ghế đá và giữ vệ sinh giúp công viên luôn xanh – sạch – đẹp cho cộng đồng."
   },
   {
     "id": "Civ4_W18_Q9",
@@ -5736,17 +5736,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Muốn mượn đồ dùng của bạn, em cần làm gì trước?",
+    "question": "Nếu lỡ tay làm hỏng quyển truyện em mượn của bạn, cách ứng xử đúng đắn nhất là gì?",
     "options": [
-      "Hỏi và xin phép bạn trước khi mượn",
-      "Tự ý lấy mà không cần hỏi",
-      "Nhờ người khác lấy hộ mà không nói với bạn",
-      "Chỉ cần lấy rồi trả lại sau"
+      "Thành thật xin lỗi bạn, báo người lớn hỗ trợ sửa lại hoặc đền quyển mới",
+      "Đổ lỗi cho em nhỏ ở nhà xé chứ không phải mình",
+      "Giấu quyển truyện hỏng đi và nói là chưa hề mượn",
+      "Lén trả vào cặp bạn rồi im lặng bỏ đi thật nhanh"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Hỏi và xin phép bạn trước khi mượn",
-    "hint": "Phép lịch sự cơ bản khi mượn đồ.",
-    "explanation": "Cần hỏi và xin phép trước khi mượn đồ của bạn để thể hiện sự tôn trọng."
+    "correctAnswer": "Thành thật xin lỗi bạn, báo người lớn hỗ trợ sửa lại hoặc đền quyển mới",
+    "hint": "Tôn trọng tài sản người khác đi kèm với tính trung thực.",
+    "explanation": "Thành thật nhận lỗi và có trách nhiệm khắc phục khi làm hỏng đồ mượn giúp giữ gìn tình bạn bền lâu."
   },
   {
     "id": "Civ4_W27_Q2",
@@ -5757,17 +5757,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khi nhặt được của rơi, em nên làm gì?",
+    "question": "Khi trả lại chiếc đồng hồ nhặt được ở sân trường cho người đánh rơi, em sẽ nhận được điều gì đáng quý nhất?",
     "options": [
-      "Tìm cách trả lại cho người đánh mất hoặc nộp cho người có trách nhiệm",
-      "Vứt đi không quan tâm",
-      "Giữ lại làm của riêng",
-      "Bán lại cho người khác"
+      "Quyền không phải làm bài kiểm tra cuối tuần",
+      "Phần thưởng thật nhiều tiền mặt từ nhà trường",
+      "Sự nể sợ từ mọi bạn trong trường",
+      "Lòng thanh thản, sự tin yêu của mọi người và rèn luyện tính trung thực"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tìm cách trả lại cho người đánh mất hoặc nộp cho người có trách nhiệm",
-    "hint": "Của rơi vẫn thuộc quyền sở hữu của người đánh mất.",
-    "explanation": "Nên tìm cách trả lại của rơi cho người đánh mất hoặc nộp cho thầy cô, công an."
+    "correctIndex": 3,
+    "correctAnswer": "Lòng thanh thản, sự tin yêu của mọi người và rèn luyện tính trung thực",
+    "hint": "Làm việc tốt mang lại niềm vui từ chính lương tâm mình.",
+    "explanation": "Trả lại của rơi là hành động đẹp, thể hiện đức tính thật thà và giúp em nhận được sự tin tưởng của mọi người."
   },
   {
     "id": "Civ4_W27_Q3",
@@ -5778,17 +5778,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trẻ em có quyền gì liên quan tới việc bày tỏ suy nghĩ của mình?",
+    "question": "Khi muốn góp ý với cha mẹ về lịch học thêm của mình, em nên bày tỏ ý kiến như thế nào?",
     "options": [
-      "Chỉ được bày tỏ trong gia đình",
-      "Chỉ được bày tỏ khi người lớn cho phép",
-      "Quyền được bày tỏ ý kiến về những vấn đề liên quan tới mình",
-      "Không có quyền bày tỏ ý kiến gì"
+      "Tự ý nghỉ học không báo cho cha mẹ biết",
+      "Nói chuyện bình tĩnh, lễ phép và nêu rõ lí do, mong muốn của bản thân",
+      "Khóc lóc ăn vạ giữa nhà không chịu giải thích gì",
+      "La hét, giậm chân và bỏ bữa để ép bố mẹ đồng ý"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Quyền được bày tỏ ý kiến về những vấn đề liên quan tới mình",
-    "hint": "Trẻ em có được nói lên suy nghĩ của mình không?",
-    "explanation": "Trẻ em có quyền được bày tỏ ý kiến về những vấn đề liên quan tới bản thân."
+    "correctIndex": 1,
+    "correctAnswer": "Nói chuyện bình tĩnh, lễ phép và nêu rõ lí do, mong muốn của bản thân",
+    "hint": "Quyền bày tỏ ý kiến cần đi cùng thái độ tôn trọng.",
+    "explanation": "Trình bày nhẹ nhàng, rõ ràng giúp cha mẹ lắng nghe, thấu hiểu và cùng em tìm phương án phù hợp."
   },
   {
     "id": "Civ4_W27_Q4",
@@ -5799,17 +5799,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trẻ em có quyền được bảo vệ khỏi điều gì?",
+    "question": "Nếu gặp một người lạ rủ em đi theo tới chỗ vắng để nhận quà miễn phí, em cần làm gì để tự bảo vệ mình?",
     "options": [
-      "Không có quyền được bảo vệ gì đặc biệt",
-      "Chỉ được bảo vệ khi đã trưởng thành",
-      "Bạo hành, xâm hại và bị bóc lột sức lao động",
-      "Chỉ được bảo vệ trong trường học"
+      "Đi theo ngay vì nghĩ sẽ được tặng đồ chơi đẹp",
+      "Đứng lại nói chuyện thật lâu để hỏi thêm về món quà",
+      "Giữ bí mật tuyệt đối và không kể cho bố mẹ nghe",
+      "Kiên quyết từ chối, nhanh chóng rời tới chỗ đông người và báo ngay cho người lớn tin cậy"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Bạo hành, xâm hại và bị bóc lột sức lao động",
-    "hint": "Trẻ em cần được bảo vệ khỏi những nguy cơ nào?",
-    "explanation": "Trẻ em có quyền được bảo vệ khỏi bạo hành, xâm hại và bị bóc lột sức lao động."
+    "correctIndex": 3,
+    "correctAnswer": "Kiên quyết từ chối, nhanh chóng rời tới chỗ đông người và báo ngay cho người lớn tin cậy",
+    "hint": "An toàn của bản thân luôn là ưu tiên hàng đầu.",
+    "explanation": "Trẻ em cần biết cảnh giác với người lạ, tránh xa nguy hiểm và tìm sự trợ giúp từ thầy cô, bố mẹ, bảo vệ hoặc công an."
   },
   {
     "id": "Civ4_W27_Q5",
@@ -6786,17 +6786,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cảm thông với người khác nghĩa là gì?",
+    "question": "Khi bạn thân vừa đạt điểm thấp và ngồi buồn ở góc lớp, em nên làm gì để chia sẻ cùng bạn?",
     "options": [
-      "Coi thường hoàn cảnh khó khăn của người khác",
-      "Chỉ quan tâm tới cảm xúc của riêng mình",
-      "Đặt mình vào hoàn cảnh của người khác để hiểu và chia sẻ cảm xúc với họ",
-      "Không cần quan tâm tới cảm xúc của ai cả"
+      "Kể chuyện điểm thấp của bạn cho cả lớp cùng biết",
+      "Bỏ mặc bạn một mình vì sợ ảnh hưởng tâm trạng của mình",
+      "Ngồi cạnh động viên bạn đừng nản và rủ bạn cùng ôn lại phần chưa hiểu",
+      "Cười lớn và khoe điểm cao của mình trước mặt bạn"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Đặt mình vào hoàn cảnh của người khác để hiểu và chia sẻ cảm xúc với họ",
-    "hint": "Hiểu và chia sẻ cảm xúc với người khác.",
-    "explanation": "Cảm thông là đặt mình vào hoàn cảnh của người khác để hiểu và chia sẻ."
+    "correctAnswer": "Ngồi cạnh động viên bạn đừng nản và rủ bạn cùng ôn lại phần chưa hiểu",
+    "hint": "Lời an ủi chân thành giúp bạn vượt qua nỗi buồn.",
+    "explanation": "Động viên và sẵn sàng giúp đỡ bạn học lại thể hiện sự cảm thông, sẻ chia và tình bạn chân thành."
   },
   {
     "id": "Civ4_W32_Q2",
@@ -6807,17 +6807,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Người khuyết tật cần được đối xử như thế nào?",
+    "question": "Khi cùng chơi trò chơi với một bạn bị khiếm thính hoặc khó đi lại, lớp em nên làm thế nào?",
     "options": [
-      "Tôn trọng, bình đẳng như mọi người khác trong xã hội",
-      "Coi thường vì khác biệt về khả năng",
-      "Thương hại một cách thái quá",
-      "Xa lánh, không tiếp xúc"
+      "Nói nhỏ với nhau tránh xa bạn đó ra",
+      "Để bạn ngồi ngoài nhìn vì sợ bạn làm chậm đội của mình",
+      "Nhại lại dáng đi hoặc giọng nói của bạn để chọc cười",
+      "Chọn trò chơi phù hợp và kiên nhẫn hỗ trợ để bạn cùng tham gia vui vẻ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tôn trọng, bình đẳng như mọi người khác trong xã hội",
-    "hint": "Thái độ đúng đắn với người khuyết tật.",
-    "explanation": "Người khuyết tật cần được tôn trọng, bình đẳng như mọi người."
+    "correctIndex": 3,
+    "correctAnswer": "Chọn trò chơi phù hợp và kiên nhẫn hỗ trợ để bạn cùng tham gia vui vẻ",
+    "hint": "Mọi trẻ em đều xứng đáng được vui chơi hoà nhập.",
+    "explanation": "Lựa chọn trò chơi hoà nhập và tôn trọng giúp bạn khuyết tật cảm thấy được yêu thương, tự tin hơn trong tập thể."
   },
   {
     "id": "Civ4_W32_Q3",
@@ -6828,17 +6828,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việt Nam có bao nhiêu dân tộc anh em cùng sinh sống?",
+    "question": "Khi trường có bạn mới chuyển từ vùng cao về với giọng nói và trang phục khác lạ, em nên cư xử ra sao?",
     "options": [
-      "100 dân tộc",
-      "Chỉ có 1 dân tộc",
-      "10 dân tộc",
-      "54 dân tộc"
+      "Cười nhạo giọng nói của bạn mỗi khi bạn phát biểu",
+      "Chủ động làm quen, lắng nghe và tôn trọng nét văn hoá quê hương của bạn",
+      "Yêu cầu bạn không được kể chuyện về nơi ở cũ nữa",
+      "Không chơi chung vì bạn khác với cả lớp"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "54 dân tộc",
-    "hint": "Đất nước có sự đa dạng về dân tộc.",
-    "explanation": "Việt Nam có 54 dân tộc anh em cùng sinh sống."
+    "correctIndex": 1,
+    "correctAnswer": "Chủ động làm quen, lắng nghe và tôn trọng nét văn hoá quê hương của bạn",
+    "hint": "Sự khác biệt làm cuộc sống thêm phong phú và thú vị.",
+    "explanation": "Tôn trọng sự khác biệt về vùng miền, văn hoá giúp lớp học đoàn kết, thân thiện và học hỏi thêm nhiều điều hay."
   },
   {
     "id": "Civ4_W32_Q4",
@@ -6849,17 +6849,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kế hoạch rèn luyện bản thân nên bao gồm những nội dung gì?",
+    "question": "Sau khi lập kế hoạch rèn luyện thói quen đọc sách 15 phút mỗi ngày, điều gì giúp em giữ vững mục tiêu đó?",
     "options": [
-      "Mục tiêu cụ thể và các việc làm để đạt được mục tiêu đó",
-      "Chỉ cần copy kế hoạch của bạn khác",
-      "Không cần nội dung gì cụ thể",
-      "Chỉ cần ghi tên và ngày tháng"
+      "Chỉ đọc một ngày rồi đợi tới năm sau mới đọc tiếp",
+      "Đặt mục tiêu quá khó như đọc hết mười quyển sách trong một buổi tối",
+      "Mua thật nhiều sách về xếp kín kệ nhưng không mở ra đọc",
+      "Chọn khung giờ cố định, đánh dấu tiến độ mỗi ngày và tự động viên bản thân"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Mục tiêu cụ thể và các việc làm để đạt được mục tiêu đó",
-    "hint": "Kế hoạch cần có gì để thực hiện được?",
-    "explanation": "Kế hoạch cần có mục tiêu cụ thể và các việc làm để đạt được mục tiêu."
+    "correctIndex": 3,
+    "correctAnswer": "Chọn khung giờ cố định, đánh dấu tiến độ mỗi ngày và tự động viên bản thân",
+    "hint": "Mục tiêu vừa sức và theo dõi hằng ngày giúp tạo thói quen.",
+    "explanation": "Sự kiên trì theo dõi tiến độ từng ngày giúp biến mục tiêu nhỏ thành thói quen tốt bền vững."
   },
   {
     "id": "Civ4_W32_Q5",
@@ -6996,17 +6996,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ngày 27 tháng 7 hằng năm là ngày gì?",
+    "question": "Hành động nào dưới đây KHÔNG thể hiện lòng biết ơn với những người có công?",
     "options": [
-      "Ngày Nhà giáo Việt Nam",
-      "Ngày Quốc tế Thiếu nhi",
-      "Ngày Thương binh - Liệt sĩ",
-      "Ngày Giải phóng miền Nam"
+      "Viết vẽ bậy lên bia tưởng niệm anh hùng liệt sĩ",
+      "Thắp hương tưởng nhớ công lao của các thế hệ đi trước",
+      "Lắng nghe cựu chiến binh kể chuyện truyền thống",
+      "Chăm sóc, quét dọn nghĩa trang liệt sĩ vào dịp lễ"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Ngày Thương binh - Liệt sĩ",
-    "hint": "Ngày tri ân người có công.",
-    "explanation": "Ngày 27 tháng 7 là Ngày Thương binh - Liệt sĩ."
+    "correctIndex": 0,
+    "correctAnswer": "Viết vẽ bậy lên bia tưởng niệm anh hùng liệt sĩ",
+    "hint": "Tìm việc làm thiếu tôn trọng di tích tưởng niệm.",
+    "explanation": "Viết vẽ bậy lên di tích là hành vi phá hoại tài sản chung và thiếu tôn trọng đối với người đã hi sinh vì Tổ quốc."
   },
   {
     "id": "Civ4_W33_Q2",
@@ -7017,17 +7017,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thời gian đã trôi qua có thể lấy lại được không?",
+    "question": "Câu thành ngữ nào nhắc nhở chúng ta phải biết quý trọng thời gian?",
     "options": [
-      "Không, thời gian trôi qua sẽ không bao giờ quay trở lại",
-      "Có, chỉ cần chờ đợi",
-      "Có, nếu xin phép người khác",
-      "Có, thời gian có thể mua lại được"
+      "Tốt gỗ hơn tốt nước sơn",
+      "Nước chảy đá mòn",
+      "Lá lành đùm lá rách",
+      "Thời giờ là vàng bạc"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Không, thời gian trôi qua sẽ không bao giờ quay trở lại",
-    "hint": "Thời gian khác gì với tiền bạc?",
-    "explanation": "Thời gian trôi qua sẽ không bao giờ quay trở lại."
+    "correctIndex": 3,
+    "correctAnswer": "Thời giờ là vàng bạc",
+    "hint": "Thời gian được ví quý giá như hai kim loại quý nào?",
+    "explanation": "\"Thời giờ là vàng bạc\" nhấn mạnh giá trị vô cùng quý báu của thời gian, khuyên ta không nên lãng phí."
   },
   {
     "id": "Civ4_W33_Q3",
@@ -7038,17 +7038,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "\"Của công\" là gì?",
+    "question": "Em làm mất quyển sách mượn từ thư viện trường học. Cách giải quyết đúng trách nhiệm là gì?",
     "options": [
-      "Tài sản không thuộc về ai nên tự do sử dụng",
-      "Tài sản riêng của một cá nhân",
-      "Tài sản chung thuộc về nhà nước, tập thể",
-      "Tài sản của một gia đình cụ thể"
+      "Lẳng lặng không tới thư viện nữa để không ai hỏi",
+      "Lấy sách của bạn khác đem nộp thay mà không xin phép",
+      "Xoá tên mình trong sổ mượn sách khi không ai để ý",
+      "Báo ngay với cô thủ thư để được hướng dẫn bồi thường hoặc mua quyển khác trả lại"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tài sản chung thuộc về nhà nước, tập thể",
-    "hint": "Của công phục vụ cho ai?",
-    "explanation": "\"Của công\" là tài sản chung, phục vụ lợi ích chung của cộng đồng."
+    "correctIndex": 3,
+    "correctAnswer": "Báo ngay với cô thủ thư để được hướng dẫn bồi thường hoặc mua quyển khác trả lại",
+    "hint": "Sách thư viện là tài sản chung phục vụ nhiều bạn đọc.",
+    "explanation": "Trung thực báo lỗi và khắc phục trách nhiệm giúp thư viện giữ đủ sách cho tất cả học sinh cùng mượn đọc."
   },
   {
     "id": "Civ4_W33_Q4",
@@ -7059,17 +7059,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trẻ em có quyền được bảo vệ khỏi điều gì?",
+    "question": "Số tổng đài quốc gia bảo vệ trẻ em miễn phí ở Việt Nam là số nào?",
     "options": [
-      "Không có quyền được bảo vệ gì đặc biệt",
-      "Chỉ được bảo vệ trong trường học",
-      "Bạo hành, xâm hại và bị bóc lột sức lao động",
-      "Chỉ được bảo vệ khi đã trưởng thành"
+      "115",
+      "111",
+      "1080",
+      "114"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Bạo hành, xâm hại và bị bóc lột sức lao động",
-    "hint": "Trẻ em cần được bảo vệ khỏi những nguy cơ nào?",
-    "explanation": "Trẻ em có quyền được bảo vệ khỏi bạo hành, xâm hại và bị bóc lột."
+    "correctIndex": 1,
+    "correctAnswer": "111",
+    "hint": "Ba chữ số giống hệt nhau rất dễ nhớ.",
+    "explanation": "Tổng đài 111 hoạt động 24/7 và miễn phí để lắng nghe, tư vấn và bảo vệ trẻ em khi gặp nguy hiểm hay bị xâm hại."
   },
   {
     "id": "Civ4_W33_Q5",
@@ -7080,17 +7080,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao mọi nghề nghiệp lao động chân chính đều đáng được tôn trọng?",
+    "question": "Khi biết một bạn cùng lớp thường xuyên bị bạn lớn hơn bắt nạt, em nên làm gì?",
     "options": [
-      "Vì lao động chân tay không có giá trị",
-      "Vì chỉ nghề kiếm nhiều tiền mới đáng tôn trọng",
-      "Vì mỗi nghề đều đóng góp giá trị riêng cho xã hội",
-      "Vì chỉ nghề văn phòng mới đáng tôn trọng"
+      "Bỏ qua vì sợ nói ra sẽ bị bắt nạt giống bạn",
+      "An ủi bạn và báo ngay cho thầy cô giáo hoặc người lớn tin cậy để được giúp đỡ",
+      "Xúi bạn đánh trả thật mạnh để giải quyết mâu thuẫn",
+      "Đứng quay video lại cho vui mà không can ngăn"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì mỗi nghề đều đóng góp giá trị riêng cho xã hội",
-    "hint": "Mỗi nghề đóng góp gì cho xã hội?",
-    "explanation": "Mỗi nghề nghiệp chân chính đều đóng góp giá trị riêng, đều đáng được tôn trọng."
+    "correctIndex": 1,
+    "correctAnswer": "An ủi bạn và báo ngay cho thầy cô giáo hoặc người lớn tin cậy để được giúp đỡ",
+    "hint": "Bảo vệ bản thân và bạn bè cần nhờ sự hỗ trợ của người lớn.",
+    "explanation": "Tìm sự can thiệp kịp thời của thầy cô, nhà trường giúp ngăn chặn bạo lực học đường an toàn và hiệu quả."
   },
   {
     "id": "Civ4_W33_Q6",
@@ -7101,17 +7101,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao phá hoại của công gây thiệt hại lớn hơn phá hoại tài sản cá nhân?",
+    "question": "Vì sao học sinh cần tắt vòi nước ngay sau khi rửa tay xong ở bồn nước trường học?",
     "options": [
-      "Vì của công phục vụ nhiều người, phá hoại ảnh hưởng tới cả cộng đồng",
-      "Vì của công luôn có giá trị thấp hơn",
-      "Vì phá hoại của công không bị coi là vi phạm",
-      "Vì của công dễ sửa chữa hơn"
+      "Để tránh lãng phí nước sạch, tiết kiệm tài nguyên chung và không làm sàn trơn trượt",
+      "Vì nước chảy ra ngoài sàn sẽ giúp sân trường sạch hơn",
+      "Vì chỉ khi đóng vòi nước mới làm sạch được xà phòng trên tay",
+      "Để khiến bồn nước khô cạn không ai dùng tiếp được"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Vì của công phục vụ nhiều người, phá hoại ảnh hưởng tới cả cộng đồng",
-    "hint": "Của công phục vụ một người hay nhiều người?",
-    "explanation": "Của công phục vụ nhiều người, phá hoại ảnh hưởng tới cả cộng đồng."
+    "correctAnswer": "Để tránh lãng phí nước sạch, tiết kiệm tài nguyên chung và không làm sàn trơn trượt",
+    "hint": "Nước sạch là nguồn tài nguyên quý cần tiết kiệm.",
+    "explanation": "Khoá chặt vòi nước giúp tiết kiệm tài nguyên nước sạch chung và giữ khu vực rửa tay khô ráo, an toàn."
   },
   {
     "id": "Civ4_W33_Q7",
@@ -7122,17 +7122,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao tính tham lam, muốn chiếm đoạt đồ của người khác cần tránh từ nhỏ?",
+    "question": "Sự khác nhau giữa \"giúp đỡ chân thành\" và \"tự tiện lấy dùng đồ của bạn\" là gì?",
     "options": [
-      "Vì tham lam chỉ ảnh hưởng tới bản thân",
-      "Vì trẻ em không cần quan tâm vấn đề này",
-      "Vì nếu không uốn nắn kịp thời, thói quen xấu có thể phát triển thành hành vi trộm cắp nghiêm trọng hơn",
-      "Vì tham lam chỉ là tính cách bình thường"
+      "Hai việc này hoàn toàn giống nhau và đều đáng khen",
+      "Giúp đỡ luôn có sự tôn trọng và xin phép, còn tự tiện lấy đồ là xâm phạm tài sản người khác",
+      "Giúp đỡ chỉ dành cho người lớn, học sinh không cần quan tâm",
+      "Tự tiện lấy đồ giúp tiết kiệm thời gian hỏi han bạn bè"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì nếu không uốn nắn kịp thời, thói quen xấu có thể phát triển thành hành vi trộm cắp nghiêm trọng hơn",
-    "hint": "Thói quen nhỏ không sửa có thể phát triển thành gì?",
-    "explanation": "Thói quen tham lam không được uốn nắn có nguy cơ phát triển thành hành vi trộm cắp."
+    "correctIndex": 1,
+    "correctAnswer": "Giúp đỡ luôn có sự tôn trọng và xin phép, còn tự tiện lấy đồ là xâm phạm tài sản người khác",
+    "hint": "Quy tắc vàng trước khi chạm vào đồ dùng của người khác là gì?",
+    "explanation": "Mọi hành động mượn hay sử dụng đồ của người khác đều cần xin phép trước để giữ gìn sự tôn trọng và tin cậy."
   },
   {
     "id": "Civ4_W33_Q8",
@@ -7164,17 +7164,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một bạn nhặt được ví có nhiều tiền, nghĩ \"không ai biết nên giữ luôn\". Em khuyên bạn thế nào?",
+    "question": "Một bạn nói: \"Tớ còn nhỏ nên chỉ cần hưởng quyền trẻ em, chưa cần làm bổn phận gì\". Em nên giải thích thế nào?",
     "options": [
-      "Khuyên bạn chia đôi số tiền",
-      "Khuyên bạn tìm cách trả lại vì đây là hành động đúng đắn dù có ai biết hay không",
-      "Khuyên bạn giữ lại vì không ai biết",
-      "Không cần quan tâm vì là quyết định cá nhân"
+      "Trẻ em chỉ nên làm bổn phận chứ không có quyền nào cả",
+      "Chỉ khi vào lớp 5 học sinh mới cần bắt đầu làm bổn phận với gia đình",
+      "Quyền luôn đi đôi với bổn phận: bên cạnh được yêu thương, học tập, trẻ em cũng cần lễ phép, chăm học và giữ vệ sinh chung",
+      "Bạn nói đúng hoàn toàn, bổn phận chỉ dành cho người lớn từ 18 tuổi trở lên"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Khuyên bạn tìm cách trả lại vì đây là hành động đúng đắn dù có ai biết hay không",
-    "hint": "Tính trung thực có phụ thuộc vào việc có ai biết hay không?",
-    "explanation": "Hành động trung thực cần xuất phát từ ý thức đạo đức bên trong."
+    "correctIndex": 2,
+    "correctAnswer": "Quyền luôn đi đôi với bổn phận: bên cạnh được yêu thương, học tập, trẻ em cũng cần lễ phép, chăm học và giữ vệ sinh chung",
+    "hint": "Nghĩ về trách nhiệm nhỏ của em với gia đình, trường lớp.",
+    "explanation": "Trẻ em có quyền được chăm sóc, bảo vệ nhưng đồng thời có bổn phận kính trọng người lớn, học tốt và tuân thủ nội quy."
   },
   {
     "id": "Civ4_W33_Q10",
@@ -7206,17 +7206,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc làm nào thể hiện sự biết ơn thầy cô giáo?",
+    "question": "Khi thấy thầy cô giáo cũ của năm lớp trước đi ngang sân trường, em nên làm gì?",
     "options": [
-      "Nói chuyện riêng trong giờ học",
-      "Chăm ngoan, học giỏi và lễ phép với thầy cô",
-      "Cãi lại thầy cô khi bị nhắc nhở",
-      "Không làm bài tập về nhà"
+      "Chủ động khoanh tay chào lễ phép và hỏi thăm sức khoẻ thầy cô",
+      "Quay mặt đi chỗ khác vì năm nay thầy cô không còn dạy mình",
+      "Đi thật nhanh qua như chưa từng quen biết",
+      "Đứng trốn sau cột chờ thầy cô đi qua mới bước ra"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Chăm ngoan, học giỏi và lễ phép với thầy cô",
-    "hint": "Học tốt là món quà ý nghĩa nhất.",
-    "explanation": "Chăm ngoan, học giỏi và lễ phép thể hiện lòng biết ơn với thầy cô."
+    "correctIndex": 0,
+    "correctAnswer": "Chủ động khoanh tay chào lễ phép và hỏi thăm sức khoẻ thầy cô",
+    "hint": "Tình thầy trò không chỉ trong một năm học.",
+    "explanation": "Lễ phép chào hỏi thầy cô cũ thể hiện lòng biết ơn sâu sắc và truyền thống tôn sư trọng đạo tốt đẹp."
   },
   {
     "id": "Civ4_W34_Q2",
@@ -7227,17 +7227,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thời gian biểu là gì?",
+    "question": "Hành động nào sau đây thể hiện em biết sử dụng thời gian nghỉ hè có ích?",
     "options": [
-      "Một loại đồng hồ đặc biệt",
-      "Một loại lịch treo tường",
-      "Một cuốn sách giáo khoa",
-      "Bảng ghi các công việc cần làm theo từng khoảng thời gian"
+      "Cất hết sách vở vào kho không đụng tới suốt ba tháng liền",
+      "Ngồi trong nhà buồn chán không vận động hay giao lưu với ai",
+      "Ngủ tới trưa mỗi ngày rồi chơi điện tử tới tối muộn",
+      "Vừa vui chơi, ôn tập nhẹ nhàng, vừa phụ việc nhà và học thêm kĩ năng sống như bơi lội"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Bảng ghi các công việc cần làm theo từng khoảng thời gian",
-    "hint": "Công cụ giúp sắp xếp việc làm theo giờ giấc.",
-    "explanation": "Thời gian biểu là bảng ghi các công việc theo khoảng thời gian cụ thể."
+    "correctAnswer": "Vừa vui chơi, ôn tập nhẹ nhàng, vừa phụ việc nhà và học thêm kĩ năng sống như bơi lội",
+    "hint": "Mùa hè vui khoẻ kết hợp học hỏi kĩ năng mới.",
+    "explanation": "Sắp xếp nghỉ hè khoa học giúp em thư giãn, nâng cao sức khoẻ và phát triển thêm nhiều kĩ năng bổ ích."
   },
   {
     "id": "Civ4_W34_Q3",
@@ -7248,17 +7248,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khi nhặt được của rơi, em nên làm gì?",
+    "question": "Nếu nhìn thấy chiếc ví của ai đó rơi dưới gầm bàn trong lớp khi không còn ai ở lại, em nên làm gì?",
     "options": [
-      "Tìm cách trả lại cho người đánh mất hoặc nộp cho người có trách nhiệm",
-      "Bán lại cho người khác",
-      "Giữ lại làm của riêng",
-      "Vứt đi không quan tâm"
+      "Nhặt lên giữ nguyên đồ bên trong và giao lại cho thầy cô hoặc ban giám hiệu để tìm người trả",
+      "Ném chiếc ví ra ngoài hành lang cho đỡ vướng chân",
+      "Mở ra đếm xem có gì đẹp thì lấy giữ riêng cho mình",
+      "Rủ bạn cùng mở ra chia nhau đồ bên trong"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Tìm cách trả lại cho người đánh mất hoặc nộp cho người có trách nhiệm",
-    "hint": "Của rơi vẫn thuộc quyền sở hữu của người đánh mất.",
-    "explanation": "Nên tìm cách trả lại của rơi cho người đánh mất."
+    "correctAnswer": "Nhặt lên giữ nguyên đồ bên trong và giao lại cho thầy cô hoặc ban giám hiệu để tìm người trả",
+    "hint": "Thầy cô có thể thông báo tìm chủ nhân chiếc ví nhanh nhất.",
+    "explanation": "Giữ nguyên trạng và nhờ thầy cô xác minh người đánh mất thể hiện sự trung thực, đáng tin cậy."
   },
   {
     "id": "Civ4_W34_Q4",
@@ -7269,17 +7269,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Người khuyết tật có khả năng đóng góp cho xã hội không?",
+    "question": "Khi thấy một người lớn tuổi đi xe buýt không còn chỗ trống, em nên làm gì?",
     "options": [
-      "Chỉ có thể sống phụ thuộc vào người khác",
-      "Không nên để người khuyết tật tham gia hoạt động xã hội",
-      "Không, người khuyết tật không có khả năng đóng góp gì",
-      "Có, nhiều người khuyết tật vẫn có thể học tập, làm việc và đóng góp giá trị"
+      "Nhanh chóng chạy ra ngồi sâu vào góc bên trong",
+      "Lễ phép nhường ghế ngồi của mình cho người lớn tuổi",
+      "Nhắm mắt giả vờ ngủ say để không phải đứng dậy",
+      "Ngồi nguyên trên ghế và nhìn ra cửa sổ suốt chặng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Có, nhiều người khuyết tật vẫn có thể học tập, làm việc và đóng góp giá trị",
-    "hint": "Khuyết tật có đồng nghĩa với không có khả năng đóng góp không?",
-    "explanation": "Nhiều người khuyết tật vẫn có khả năng đóng góp giá trị cho xã hội."
+    "correctIndex": 1,
+    "correctAnswer": "Lễ phép nhường ghế ngồi của mình cho người lớn tuổi",
+    "hint": "Nghĩ về sự cảm thông và kính trọng người già.",
+    "explanation": "Nhường ghế cho người lớn tuổi, phụ nữ mang thai và người khuyết tật là nét đẹp văn minh và lòng nhân ái."
   },
   {
     "id": "Civ4_W34_Q5",
@@ -7290,17 +7290,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc học tập tốt cũng là cách thể hiện lòng hiếu thảo với cha mẹ?",
+    "question": "Vì sao khi bố mẹ bận đi làm về muộn, việc em tự giác học bài và chuẩn bị đồ đạc gọn gàng lại rất đáng quý?",
     "options": [
-      "Vì học tập tốt không liên quan gì tới cha mẹ",
-      "Vì đó là niềm vui, niềm tự hào và không phụ công sức nuôi dạy của cha mẹ",
-      "Vì học giỏi giúp không cần vâng lời cha mẹ",
-      "Vì cha mẹ chỉ quan tâm điểm số"
+      "Vì làm vậy bố mẹ sẽ không bao giờ cần phải đi làm nữa",
+      "Vì điều đó giúp bố mẹ yên tâm, bớt mệt mỏi và thể hiện em biết yêu thương, chia sẻ với gia đình",
+      "Vì làm vậy em sẽ được nghỉ học ở trường vào hôm sau",
+      "Vì việc đó chỉ để lấy lời khen từ hàng xóm xung quanh"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Vì đó là niềm vui, niềm tự hào và không phụ công sức nuôi dạy của cha mẹ",
-    "hint": "Cha mẹ mong muốn điều gì ở con cái?",
-    "explanation": "Học tập tốt là niềm vui, tự hào và không phụ công sức nuôi dạy của cha mẹ."
+    "correctAnswer": "Vì điều đó giúp bố mẹ yên tâm, bớt mệt mỏi và thể hiện em biết yêu thương, chia sẻ với gia đình",
+    "hint": "Bố mẹ sẽ cảm thấy thế nào khi về nhà thấy con tự giác?",
+    "explanation": "Tự giác học tập và sinh hoạt giúp cha mẹ vơi bớt lo âu sau giờ làm việc, nuôi dưỡng lòng hiếu thảo và tự lập."
   },
   {
     "id": "Civ4_W34_Q6",
@@ -7416,17 +7416,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc làm nào thể hiện lòng biết ơn với người có công với đất nước?",
+    "question": "Trong gia đình, ai là người sinh thành, nuôi dưỡng và luôn yêu thương em vô điều kiện?",
     "options": [
-      "Chê bai công lao của họ",
-      "Thăm hỏi, tặng quà các gia đình thương binh, liệt sĩ",
-      "Không quan tâm tới ngày lễ kỉ niệm",
-      "Quên hết những gì họ đã làm"
+      "Cha mẹ và ông bà trong gia đình",
+      "Nhân vật hoạt hình trên ti vi",
+      "Những người bán hàng ngoài chợ",
+      "Những người lạ tình cờ gặp trên đường"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Thăm hỏi, tặng quà các gia đình thương binh, liệt sĩ",
-    "hint": "Hành động nào thể hiện sự trân trọng?",
-    "explanation": "Thăm hỏi, tặng quà các gia đình thương binh, liệt sĩ thể hiện lòng biết ơn."
+    "correctIndex": 0,
+    "correctAnswer": "Cha mẹ và ông bà trong gia đình",
+    "hint": "Những người thân gần gũi nhất luôn chăm sóc em mỗi ngày.",
+    "explanation": "Cha mẹ và ông bà đã vất vả sinh thành, chăm sóc và dạy dỗ em nên em cần luôn yêu thương và hiếu thảo."
   },
   {
     "id": "Civ4_W35_Q2",
@@ -7437,17 +7437,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc nhà nào phù hợp với học sinh lớp 4?",
+    "question": "Khi muốn rèn tính chăm chỉ mỗi ngày, em nên bắt đầu từ thói quen nhỏ nào?",
     "options": [
-      "Sửa chữa điện trong nhà",
-      "Nấu ăn bằng bếp ga một mình",
-      "Lái xe máy đi mua đồ",
-      "Quét nhà, gấp quần áo, rửa bát"
+      "Nhờ bạn chép bài hộ cho đỡ mỏi tay",
+      "Mỗi ngày đều tự giác dọn bàn học và ôn lại bài mới trước khi đi ngủ",
+      "Chỉ học những môn mình thích, bỏ qua môn khác",
+      "Đợi đến gần ngày thi mới thức đêm học dồn một lượt"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Quét nhà, gấp quần áo, rửa bát",
-    "hint": "Việc nào an toàn và vừa sức?",
-    "explanation": "Quét nhà, gấp quần áo, rửa bát phù hợp với học sinh lớp 4."
+    "correctIndex": 1,
+    "correctAnswer": "Mỗi ngày đều tự giác dọn bàn học và ôn lại bài mới trước khi đi ngủ",
+    "hint": "Tích luỹ từng chút một mỗi ngày giúp kiến thức vững chắc.",
+    "explanation": "Duy trì thói quen học và dọn dẹp đều đặn hằng ngày giúp rèn tính kiên trì và làm việc hiệu quả hơn."
   },
   {
     "id": "Civ4_W35_Q3",
@@ -7458,17 +7458,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Muốn mượn đồ dùng của bạn, em cần làm gì trước?",
+    "question": "Tình huống nào dưới đây thể hiện việc tôn trọng quyền riêng tư của bạn bè?",
     "options": [
-      "Hỏi và xin phép bạn trước khi mượn",
-      "Chỉ cần lấy rồi trả lại sau",
-      "Nhờ người khác lấy hộ mà không nói với bạn",
-      "Tự ý lấy mà không cần hỏi"
+      "Không tự ý mở cặp sách hay đọc trộm nhật kí của bạn khi chưa được phép",
+      "Lén lục hộp bút của bạn xem bên trong có gì",
+      "Tự ý xem tin nhắn trong điện thoại bố mẹ bạn để lại bàn",
+      "Mượn nhật kí của bạn rồi chụp ảnh gửi vào nhóm lớp"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Hỏi và xin phép bạn trước khi mượn",
-    "hint": "Phép lịch sự cơ bản khi mượn đồ.",
-    "explanation": "Cần hỏi và xin phép trước khi mượn đồ của bạn."
+    "correctAnswer": "Không tự ý mở cặp sách hay đọc trộm nhật kí của bạn khi chưa được phép",
+    "hint": "Đồ dùng và thông tin cá nhân của mỗi người đều cần được tôn trọng.",
+    "explanation": "Không đọc trộm nhật kí, không tự ý lục cặp là cách cơ bản thể hiện sự tôn trọng bạn bè và quyền riêng tư."
   },
   {
     "id": "Civ4_W35_Q4",
@@ -7479,17 +7479,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Cảm thông với người khác nghĩa là gì?",
+    "question": "Câu ca dao \"Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn\" dạy chúng ta điều gì?",
     "options": [
-      "Không cần quan tâm tới cảm xúc của ai cả",
-      "Chỉ quan tâm tới cảm xúc của riêng mình",
-      "Coi thường hoàn cảnh khó khăn của người khác",
-      "Đặt mình vào hoàn cảnh của người khác để hiểu và chia sẻ cảm xúc với họ"
+      "Sống đoàn kết, yêu thương và sẻ chia với đồng bào, mọi người xung quanh",
+      "Chỉ nên trồng chung hai loại cây bầu và bí trên cùng một mảnh vườn",
+      "Chỉ quan tâm giúp đỡ người giống hệt mình",
+      "Không cần giao lưu với các bạn ở vùng miền khác"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Đặt mình vào hoàn cảnh của người khác để hiểu và chia sẻ cảm xúc với họ",
-    "hint": "Hiểu và chia sẻ cảm xúc với người khác.",
-    "explanation": "Cảm thông là đặt mình vào hoàn cảnh của người khác để hiểu và chia sẻ."
+    "correctIndex": 0,
+    "correctAnswer": "Sống đoàn kết, yêu thương và sẻ chia với đồng bào, mọi người xung quanh",
+    "hint": "Bầu và bí tượng trưng cho các dân tộc, con người trong cộng đồng.",
+    "explanation": "Câu ca dao nhắc nhở truyền thống tương thân tương ái, đoàn kết giúp đỡ lẫn nhau của dân tộc Việt Nam."
   },
   {
     "id": "Civ4_W35_Q5",
@@ -7500,17 +7500,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao học tập cũng được coi là một hình thức lao động của học sinh?",
+    "question": "Vì sao việc giúp đỡ người gặp hoàn cảnh khó khăn cần đi cùng thái độ chân thành, tôn trọng?",
     "options": [
-      "Vì học tập không liên quan gì tới khái niệm lao động",
-      "Vì học tập đòi hỏi sự nỗ lực của trí óc để tích luỹ kiến thức",
-      "Vì học tập không cần cố gắng gì",
-      "Vì học tập chỉ là hình thức giải trí"
+      "Vì thái độ tôn trọng giúp người nhận cảm thấy ấm lòng, không bị tự ti hay tủi thân",
+      "Vì giúp đỡ chỉ có giá trị khi có máy ảnh quay lại đăng lên mạng",
+      "Vì người gặp khó khăn không cần ai quan tâm tới cảm xúc của họ",
+      "Vì giúp đỡ kèm lời chê bai sẽ giúp người khác tiến bộ nhanh hơn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì học tập đòi hỏi sự nỗ lực của trí óc để tích luỹ kiến thức",
-    "hint": "Học tập có cần sự nỗ lực không?",
-    "explanation": "Học tập đòi hỏi sự nỗ lực của trí óc, giống như lao động tạo ra sản phẩm."
+    "correctIndex": 0,
+    "correctAnswer": "Vì thái độ tôn trọng giúp người nhận cảm thấy ấm lòng, không bị tự ti hay tủi thân",
+    "hint": "Cách cho quan trọng chẳng kém gì món quà mình trao.",
+    "explanation": "Giúp đỡ với sự khiêm tốn và tôn trọng mới thực sự mang lại niềm vui, giữ trọn phẩm giá cho người được giúp."
   },
   {
     "id": "Civ4_W35_Q6",
@@ -7542,17 +7542,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao việc giữ gìn của công cũng chính là bảo vệ lợi ích của chính bản thân mình?",
+    "question": "Khi thấy cả nhóm bạn định trèo rào hái trộm trái cây trong vườn nhà người khác, em nên làm gì?",
     "options": [
-      "Vì bản thân mỗi người cũng là thành viên cộng đồng, được hưởng lợi từ của công đó",
-      "Vì chỉ người khác mới hưởng lợi từ của công",
-      "Vì của công không liên quan gì tới lợi ích cá nhân",
-      "Vì giữ gìn của công chỉ mang lại lợi ích cho nhà nước"
+      "Từ chối tham gia và khuyên các bạn không nên lấy đồ không phải của mình",
+      "Leo vào trước để chọn quả chín ngon nhất",
+      "Cười lớn và hứa sẽ giữ bí mật nếu các bạn chia phần",
+      "Đứng ngoài canh chừng giúp nhóm bạn hái nhanh hơn"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Vì bản thân mỗi người cũng là thành viên cộng đồng, được hưởng lợi từ của công đó",
-    "hint": "Bản thân có phải một phần của cộng đồng sử dụng của công không?",
-    "explanation": "Mỗi người là thành viên cộng đồng, được hưởng lợi từ của công nên cần giữ gìn."
+    "correctAnswer": "Từ chối tham gia và khuyên các bạn không nên lấy đồ không phải của mình",
+    "hint": "Cây trái trong vườn là tài sản của gia chủ.",
+    "explanation": "Biết từ chối hành vi sai trái và khuyên bạn dừng lại giúp bảo vệ tài sản người khác và giữ gìn nhân cách trung thực."
   },
   {
     "id": "Civ4_W35_Q8",
@@ -7563,17 +7563,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao quyền được bày tỏ ý kiến không có nghĩa là trẻ em được làm theo ý mình mọi lúc?",
+    "question": "Quyền được học tập và vui chơi của trẻ em giúp ích gì cho sự phát triển của mỗi bạn nhỏ?",
     "options": [
-      "Vì trẻ em có quyền quyết định mọi việc theo ý mình",
-      "Vì ý kiến trẻ em luôn đúng trong mọi trường hợp",
-      "Vì quyền bày tỏ ý kiến không có giá trị thực tế",
-      "Vì ý kiến trẻ cần được lắng nghe, nhưng quyết định cuối cùng cần cân nhắc của người lớn với vấn đề an toàn"
+      "Giúp trẻ trở nên khác biệt và tách rời khỏi bạn bè",
+      "Giúp trẻ không cần phải lắng nghe lời dạy của cha mẹ nữa",
+      "Giúp trẻ mở mang tri thức, rèn luyện thể chất và phát triển nhân cách toàn diện",
+      "Chỉ giúp trẻ chơi đùa suốt ngày mà không cần học chữ"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì ý kiến trẻ cần được lắng nghe, nhưng quyết định cuối cùng cần cân nhắc của người lớn với vấn đề an toàn",
-    "hint": "Bày tỏ ý kiến và quyết định cuối cùng có giống nhau không?",
-    "explanation": "Ý kiến cần được lắng nghe nhưng quyết định cuối cùng cần sự cân nhắc của người lớn."
+    "correctIndex": 2,
+    "correctAnswer": "Giúp trẻ mở mang tri thức, rèn luyện thể chất và phát triển nhân cách toàn diện",
+    "hint": "Học đi đôi với chơi giúp trẻ lớn khôn khoẻ mạnh và hiểu biết.",
+    "explanation": "Học tập bồi dưỡng kiến thức, kĩ năng còn vui chơi lành mạnh nuôi dưỡng tinh thần và sức khoẻ cho trẻ em."
   },
   {
     "id": "Civ4_W35_Q9",
@@ -7584,17 +7584,17 @@ export const QUESTION_BANK_CIV4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Một bạn chê bai bạn khác vì cha mẹ làm nghề lao công. Hành vi này cần được nhìn nhận thế nào?",
+    "question": "Sau một năm học môn Đạo đức lớp 4, thái độ nào cho thấy em đã biết vận dụng bài học vào cuộc sống hằng ngày?",
     "options": [
-      "Đây là hành vi bình thường",
-      "Đây không phải vấn đề đáng quan tâm",
-      "Đây là hành vi thiếu tôn trọng, cần nhắc nhở vì mọi nghề lao động chân chính đều đáng được tôn trọng như nhau",
-      "Đây là hành vi đúng đắn cần khuyến khích"
+      "Chỉ tỏ ra lễ phép khi có thầy cô đứng ngay bên cạnh quan sát",
+      "Chỉ học thuộc lòng định nghĩa để thi xong rồi quên hết cách cư xử tốt",
+      "Cho rằng việc tốt chỉ cần làm một lần duy nhất trong cả năm học",
+      "Sống biết ơn, tự giác lao động, trung thực với tài sản chung – riêng và biết cảm thông, tôn trọng mọi người"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Đây là hành vi thiếu tôn trọng, cần nhắc nhở vì mọi nghề lao động chân chính đều đáng được tôn trọng như nhau",
-    "hint": "Nghề nghiệp của cha mẹ có quyết định giá trị một người không?",
-    "explanation": "Chê bai vì nghề nghiệp của cha mẹ là hành vi thiếu tôn trọng, cần được nhắc nhở."
+    "correctIndex": 3,
+    "correctAnswer": "Sống biết ơn, tự giác lao động, trung thực với tài sản chung – riêng và biết cảm thông, tôn trọng mọi người",
+    "hint": "Bài học đạo đức có giá trị nhất khi trở thành thói quen hằng ngày.",
+    "explanation": "Vận dụng đều đặn lòng biết ơn, chăm chỉ, trung thực và yêu thương giúp em trở thành người con ngoan, trò giỏi, công dân tốt."
   },
   {
     "id": "Civ4_W35_Q10",

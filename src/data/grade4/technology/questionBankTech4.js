@@ -1941,17 +1941,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công nghệ là gì?",
+    "question": "Vật dụng nào sau đây KHÔNG sử dụng điện năng để hoạt động?",
     "options": [
-      "Chỉ là các loại máy tính, điện thoại",
-      "Những giải pháp, sản phẩm do con người tạo ra để phục vụ nhu cầu cuộc sống",
-      "Chỉ là những gì có trong phim khoa học viễn tưởng",
-      "Chỉ tồn tại trong nhà máy"
+      "Quạt nan cầm tay làm bằng tre",
+      "Quạt điện đứng có điều khiển",
+      "Đèn học để bàn dùng bóng LED",
+      "Nồi cơm điện tự động"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Những giải pháp, sản phẩm do con người tạo ra để phục vụ nhu cầu cuộc sống",
-    "hint": "Công nghệ giúp giải quyết vấn đề gì trong cuộc sống?",
-    "explanation": "Công nghệ là những giải pháp, sản phẩm do con người sáng tạo ra để phục vụ nhu cầu cuộc sống."
+    "correctIndex": 0,
+    "correctAnswer": "Quạt nan cầm tay làm bằng tre",
+    "hint": "Thiết bị nào dùng sức tay của người thay vì cắm ổ điện?",
+    "explanation": "Quạt nan cầm tay hoạt động nhờ sức tay quạt của con người, không cần nguồn điện như quạt điện, đèn học hay nồi cơm điện."
   },
   {
     "id": "Tech4_W9_Q2",
@@ -1962,17 +1962,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tủ lạnh dùng để làm gì?",
+    "question": "Bộ phận nào của quạt điện quay tròn để tạo ra luồng gió mát?",
     "options": [
-      "Làm nóng thức ăn",
-      "Giặt quần áo",
-      "Chiếu sáng phòng",
-      "Bảo quản thực phẩm tươi lâu"
+      "Cánh quạt",
+      "Đế quạt",
+      "Dây nguồn",
+      "Công tắc bật tắt"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Bảo quản thực phẩm tươi lâu",
-    "hint": "Chức năng chính của tủ lạnh.",
-    "explanation": "Tủ lạnh dùng để bảo quản thực phẩm tươi lâu nhờ duy trì nhiệt độ thấp."
+    "correctIndex": 0,
+    "correctAnswer": "Cánh quạt",
+    "hint": "Bộ phận nằm bên trong lồng bảo vệ là gì?",
+    "explanation": "Khi động cơ chạy, cánh quạt quay nhanh đẩy không khí chuyển động tạo thành gió mát."
   },
   {
     "id": "Tech4_W9_Q3",
@@ -2004,17 +2004,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Việc làm nào giúp tiết kiệm điện trong gia đình?",
+    "question": "Khi muốn ngắt phích cắm điện ra khỏi ổ cắm, em nên cầm vào đâu cho an toàn?",
     "options": [
-      "Tắt đèn, quạt khi ra khỏi phòng",
-      "Để tất cả đèn sáng cả ngày",
-      "Mở ti vi liên tục dù không xem",
-      "Để tủ lạnh mở cửa lâu"
+      "Cầm sát hai chân kim loại đang có điện",
+      "Cầm bằng hai tay đang còn ướt nước",
+      "Cầm chắc vào phần vỏ nhựa của phích cắm",
+      "Cầm vào giữa đoạn dây điện rồi giật mạnh"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tắt đèn, quạt khi ra khỏi phòng",
-    "hint": "Tắt thiết bị khi không dùng giúp tiết kiệm điện.",
-    "explanation": "Tắt đèn, quạt khi ra khỏi phòng là cách đơn giản để tiết kiệm điện."
+    "correctIndex": 2,
+    "correctAnswer": "Cầm chắc vào phần vỏ nhựa của phích cắm",
+    "hint": "Phần nào cách điện và chắc chắn nhất để rút phích cắm?",
+    "explanation": "Cầm chắc phần vỏ nhựa cách điện của phích cắm để rút nhẹ nhàng giúp tránh điện giật và không làm đứt ngầm dây dẫn."
   },
   {
     "id": "Tech4_W9_Q5",
@@ -2025,17 +2025,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên chạm tay ướt vào các thiết bị điện?",
+    "question": "Vì sao khi sử dụng đèn học vào buổi tối, nên đặt đèn hơi chếch sang phía đối diện với tay cầm bút?",
     "options": [
-      "Vì tay ướt sẽ làm hỏng thiết bị điện",
-      "Vì đây chỉ là quy định không có lí do",
-      "Vì thiết bị điện sẽ tự động tắt",
-      "Vì nước dẫn điện, có thể gây giật điện nguy hiểm"
+      "Để mặt bàn trở nên mát mẻ hơn khi học lâu",
+      "Để ánh sáng chiếu thẳng vào mắt cho em tỉnh táo hơn",
+      "Để đèn tiêu thụ ít điện năng hơn so với đặt bên phải",
+      "Để bàn tay không đổ bóng che khuất chỗ em đang viết chữ"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì nước dẫn điện, có thể gây giật điện nguy hiểm",
-    "hint": "Nước có dẫn điện không?",
-    "explanation": "Nước là chất dẫn điện tốt, chạm tay ướt vào thiết bị điện có thể gây giật điện nguy hiểm."
+    "correctAnswer": "Để bàn tay không đổ bóng che khuất chỗ em đang viết chữ",
+    "hint": "Nếu viết tay phải mà đèn đặt bên phải thì tay sẽ che cái gì?",
+    "explanation": "Đặt đèn ngược phía với tay cầm bút (ví dụ viết tay phải thì đặt đèn phía trái) giúp tránh bóng tay che tối trang vở khi viết."
   },
   {
     "id": "Tech4_W9_Q6",
@@ -2046,17 +2046,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên học bài dưới ánh đèn quá yếu trong thời gian dài?",
+    "question": "Vì sao khi mở cửa tủ lạnh để lấy đồ, em nên lấy nhanh rồi đóng chặt cửa tủ lại ngay?",
     "options": [
-      "Vì ánh đèn yếu luôn tốt vì tiết kiệm điện",
-      "Vì ánh đèn yếu không ảnh hưởng gì",
-      "Vì đây chỉ là vấn đề thẩm mỹ",
-      "Vì mắt phải điều tiết nhiều, lâu ngày dễ gây mỏi mắt và cận thị"
+      "Để cửa tủ lạnh tự động đổi màu sang màu xanh lá",
+      "Để bên trong tủ lạnh không bị ánh sáng đèn học chiếu vào",
+      "Để thực phẩm trong tủ tự động chín nhanh hơn",
+      "Để hơi lạnh không thoát ra ngoài nhiều, giúp tiết kiệm điện và giữ thực phẩm tươi"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Vì mắt phải điều tiết nhiều, lâu ngày dễ gây mỏi mắt và cận thị",
-    "hint": "Mắt phải làm việc thế nào khi ánh sáng không đủ?",
-    "explanation": "Ánh sáng quá yếu khiến mắt điều tiết liên tục, dễ gây mỏi mắt và tăng nguy cơ cận thị."
+    "correctAnswer": "Để hơi lạnh không thoát ra ngoài nhiều, giúp tiết kiệm điện và giữ thực phẩm tươi",
+    "hint": "Mở tủ lạnh lâu làm máy nén bên trong phải làm việc thế nào?",
+    "explanation": "Mở tủ lâu khiến hơi lạnh thất thoát, tủ phải tiêu tốn nhiều điện hơn để làm lạnh lại và thực phẩm dễ nhanh hỏng."
   },
   {
     "id": "Tech4_W9_Q7",
@@ -3411,17 +3411,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Máy giặt dùng để làm gì?",
+    "question": "Dụng cụ nào thường dùng để siết chặt hoặc nới lỏng đai ốc trong bộ lắp ráp mô hình kĩ thuật?",
     "options": [
-      "Nấu chín thức ăn",
-      "Sưởi ấm phòng",
-      "Bảo quản thực phẩm",
-      "Giặt sạch quần áo tự động"
+      "Bay làm vườn",
+      "Cờ-lê",
+      "Kéo cắt hoa",
+      "Bình tưới nước"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Giặt sạch quần áo tự động",
-    "hint": "Chức năng chính của máy giặt.",
-    "explanation": "Máy giặt dùng để giặt sạch quần áo tự động, tiết kiệm công sức."
+    "correctIndex": 1,
+    "correctAnswer": "Cờ-lê",
+    "hint": "Dụng cụ kim loại có đầu ngàm mở hình chữ U hoặc vòng tròn nhỏ.",
+    "explanation": "Cờ-lê dùng để giữ và vặn chặt hoặc tháo rời đai ốc (con tán) khi lắp ráp mô hình kĩ thuật."
   },
   {
     "id": "Tech4_W16_Q2",
@@ -3432,17 +3432,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ lắp ráp mô hình kĩ thuật thường gồm những gì?",
+    "question": "Trong bộ lắp ráp mô hình kĩ thuật, chi tiết thanh thẳng có nhiều lỗ dùng chủ yếu để làm gì?",
     "options": [
-      "Chỉ có giấy và kéo",
-      "Các chi tiết như thanh, tấm, bánh xe, ốc vít và dụng cụ lắp ráp",
-      "Chỉ có đất nặn",
-      "Chỉ có màu vẽ và cọ"
+      "Đựng nước tưới cho cây cảnh trong lớp học",
+      "Trang trí màu sắc cho đẹp mà không chịu lực",
+      "Thay thế hoàn toàn cho bánh xe khi di chuyển",
+      "Nối ghép và tạo khung chắc chắn cho mô hình"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Các chi tiết như thanh, tấm, bánh xe, ốc vít và dụng cụ lắp ráp",
-    "hint": "Bộ lắp ráp khác với bộ đồ dùng vẽ, nặn.",
-    "explanation": "Bộ lắp ráp mô hình kĩ thuật gồm các chi tiết như thanh, tấm, bánh xe, ốc vít cùng dụng cụ hỗ trợ."
+    "correctIndex": 3,
+    "correctAnswer": "Nối ghép và tạo khung chắc chắn cho mô hình",
+    "hint": "Các lỗ đều nhau trên thanh thẳng dùng để bắt ốc vít tạo thành gì?",
+    "explanation": "Các thanh thẳng đục lỗ là chi tiết chịu lực cơ bản, dùng để ghép nối bằng ốc vít tạo thành khung, thân của mô hình."
   },
   {
     "id": "Tech4_W16_Q3",
@@ -3453,17 +3453,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Xe cần cẩu dùng để làm gì trong thực tế?",
+    "question": "Bộ phận bánh xe trong mô hình xe đẩy hàng giúp xe làm được việc gì dễ dàng hơn?",
     "options": [
-      "Nâng, hạ và di chuyển các vật nặng ở công trường xây dựng",
-      "Dùng để nấu chín thực phẩm",
-      "Chỉ dùng để chở người đi lại",
-      "Dùng để tưới nước cho cây trồng"
+      "Giữ cho sàn xe đứng im một chỗ không nhúc nhích",
+      "Tự quay tròn trên không trung như cánh quạt",
+      "Tự động phát sáng khi trời tối như đèn học",
+      "Lăn nhẹ nhàng trên mặt sàn để chở đồ đỡ tốn sức"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Nâng, hạ và di chuyển các vật nặng ở công trường xây dựng",
-    "hint": "Cần cẩu là thiết bị xây dựng quen thuộc.",
-    "explanation": "Xe cần cẩu dùng để nâng, hạ và di chuyển vật nặng ở công trường xây dựng."
+    "correctIndex": 3,
+    "correctAnswer": "Lăn nhẹ nhàng trên mặt sàn để chở đồ đỡ tốn sức",
+    "hint": "Di chuyển hàng hoá có bánh xe khác với kéo lê trực tiếp thế nào?",
+    "explanation": "Bánh xe lăn giúp giảm ma sát với mặt sàn, làm xe đẩy chở đồ di chuyển nhẹ nhàng và ít tốn sức hơn."
   },
   {
     "id": "Tech4_W16_Q4",
@@ -3474,17 +3474,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Đu quay (vòng quay) thường thấy ở đâu trong đời sống?",
+    "question": "Trong mô hình băng chuyền, chi tiết nào chuyển động chạy vòng quanh hai trục để chở hàng hoá nhỏ?",
     "options": [
-      "Công viên giải trí, khu vui chơi",
-      "Thư viện",
-      "Bệnh viện",
-      "Nhà máy sản xuất"
+      "Chân đế sắt",
+      "Ốc vít cố định",
+      "Dây đai (dây băng tải)",
+      "Lồng quạt bảo vệ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Công viên giải trí, khu vui chơi",
-    "hint": "Đu quay là trò chơi giải trí quen thuộc.",
-    "explanation": "Đu quay là trò chơi giải trí thường thấy ở công viên, khu vui chơi."
+    "correctIndex": 2,
+    "correctAnswer": "Dây đai (dây băng tải)",
+    "hint": "Hàng hoá ở siêu thị hay sân bay nằm trên dải băng chuyển động gọi là gì?",
+    "explanation": "Dây đai băng chuyền chạy vòng quanh các con lăn/trục quay giúp vận chuyển vật nhỏ từ đầu này sang đầu kia."
   },
   {
     "id": "Tech4_W16_Q5",
@@ -3495,17 +3495,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên chạm tay ướt vào các thiết bị điện?",
+    "question": "Vì sao khi tháo dỡ mô hình kĩ thuật, ta không nên dùng lực quá mạnh bẻ cong các thanh kim loại hoặc nhựa?",
     "options": [
-      "Vì thiết bị điện sẽ tự động tắt",
-      "Vì đây chỉ là quy định không có lí do",
-      "Vì tay ướt sẽ làm hỏng thiết bị điện",
-      "Vì nước dẫn điện, có thể gây giật điện nguy hiểm"
+      "Vì ốc vít sẽ tự bay ra khỏi hộp đựng đồ nghề",
+      "Vì dễ làm biến dạng hoặc gãy chi tiết, khiến lần lắp sau không còn khớp nữa",
+      "Vì thanh kim loại sẽ tự phát ra dòng điện rất mạnh",
+      "Vì màu sơn của tay quay sẽ đổi sang màu trắng ngay"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì nước dẫn điện, có thể gây giật điện nguy hiểm",
-    "hint": "Nước có dẫn điện không?",
-    "explanation": "Nước là chất dẫn điện tốt, chạm tay ướt vào thiết bị điện có thể gây giật điện nguy hiểm."
+    "correctIndex": 1,
+    "correctAnswer": "Vì dễ làm biến dạng hoặc gãy chi tiết, khiến lần lắp sau không còn khớp nữa",
+    "hint": "Chi tiết bị cong vênh sẽ ảnh hưởng thế nào khi dùng lại?",
+    "explanation": "Giữ gìn, tháo nhẹ bằng đúng dụng cụ giúp các chi tiết không bị cong vênh, nứt gãy và có thể tái sử dụng bền lâu."
   },
   {
     "id": "Tech4_W16_Q6",
@@ -3621,17 +3621,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nồi cơm điện dùng để làm gì?",
+    "question": "Đèn vàng ở cột đèn tín hiệu giao thông báo hiệu điều gì cho người đi đường?",
     "options": [
-      "Chiếu sáng phòng",
-      "Giặt quần áo",
-      "Bảo quản thực phẩm",
-      "Nấu chín cơm"
+      "Giảm tốc độ và chuẩn bị dừng lại trước vạch",
+      "Đỗ xe ngay giữa lòng đường để nghỉ ngơi",
+      "Tắt máy xe và dắt bộ qua đường sắt",
+      "Tăng ga thật nhanh để vượt qua ngã tư ngay"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Nấu chín cơm",
-    "hint": "Chức năng chính của nồi cơm điện.",
-    "explanation": "Nồi cơm điện dùng để nấu chín cơm tự động, tiện lợi."
+    "correctIndex": 0,
+    "correctAnswer": "Giảm tốc độ và chuẩn bị dừng lại trước vạch",
+    "hint": "Đèn vàng nằm giữa đèn xanh và đèn đỏ có ý nghĩa gì?",
+    "explanation": "Đèn vàng là tín hiệu chuyển tiếp nhắc người tham gia giao thông giảm tốc độ, chú ý quan sát và dừng trước vạch."
   },
   {
     "id": "Tech4_W17_Q2",
@@ -3642,17 +3642,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ốc vít trong bộ lắp ráp dùng để làm gì?",
+    "question": "Chi tiết ròng rọc trong mô hình xe cần cẩu có công dụng gì?",
     "options": [
-      "Ốc vít dùng để cố định, liên kết các chi tiết với nhau",
-      "Ốc vít dùng để tô màu mô hình",
-      "Ốc vít không có tác dụng gì",
-      "Ốc vít dùng để đo chiều dài"
+      "Khoá chặt trục quay để dây tời không thể chuyển động",
+      "Dẫn hướng dây tời và giúp việc nâng vật trở nên nhẹ nhàng, trơn tru hơn",
+      "Giữ cho thùng xe đẩy không bao giờ bị nghiêng sang trái",
+      "Tạo ra luồng gió thổi mát người điều khiển cần cẩu"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Ốc vít dùng để cố định, liên kết các chi tiết với nhau",
-    "hint": "Ốc vít giữ các bộ phận không bị rời ra.",
-    "explanation": "Ốc vít dùng để cố định, liên kết các chi tiết của mô hình chắc chắn."
+    "correctIndex": 1,
+    "correctAnswer": "Dẫn hướng dây tời và giúp việc nâng vật trở nên nhẹ nhàng, trơn tru hơn",
+    "hint": "Sợi dây kéo vật ở đầu cần cẩu luồn qua bánh xe nhỏ có rãnh nào?",
+    "explanation": "Ròng rọc có rãnh giúp dây tời trượt đều, đổi hướng kéo thuận lợi và giảm ma sát khi nâng hoặc hạ vật."
   },
   {
     "id": "Tech4_W17_Q3",
@@ -3663,17 +3663,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Máy cày dùng để làm gì trong nông nghiệp?",
+    "question": "Khi lắp mô hình xe đẩy hàng, mối ghép bằng ốc vít có ưu điểm gì so với dán keo cố định?",
     "options": [
-      "Thu hoạch lúa",
-      "Làm đất tơi xốp trước khi gieo trồng",
-      "Phun thuốc trừ sâu",
-      "Tưới nước cho ruộng"
+      "Làm cho các chi tiết không thể giữ chắc với nhau được",
+      "Có thể dễ dàng tháo rời để điều chỉnh, sửa chữa và lắp mô hình khác",
+      "Không cần kiểm tra lại sau khi hoàn thành sản phẩm",
+      "Chỉ dùng được đúng một lần rồi phải vứt bỏ toàn bộ"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Làm đất tơi xốp trước khi gieo trồng",
-    "hint": "Máy móc thay thế công việc cày ruộng bằng trâu bò.",
-    "explanation": "Máy cày dùng để làm đất tơi xốp trước khi gieo trồng."
+    "correctAnswer": "Có thể dễ dàng tháo rời để điều chỉnh, sửa chữa và lắp mô hình khác",
+    "hint": "Khi lắp nhầm một thanh, dùng ốc vít hay keo dán dễ sửa hơn?",
+    "explanation": "Mối ghép tháo được bằng ốc vít giúp người lắp dễ điều chỉnh khi sai sót, đồng thời tháo ra tái sử dụng cho nhiều mô hình khác."
   },
   {
     "id": "Tech4_W17_Q4",
@@ -3705,17 +3705,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cần đọc kĩ sơ đồ, hướng dẫn lắp ráp trước khi bắt đầu ghép các chi tiết?",
+    "question": "Vì sao khi sử dụng dây cẩu nâng vật ở công trường thực tế, không ai được phép đứng ngay bên dưới vật đang treo?",
     "options": [
-      "Để biết đúng thứ tự, vị trí lắp ráp, tránh phải tháo ra lắp lại nhiều lần",
-      "Vì có thể lắp theo bất kì thứ tự nào cũng được",
-      "Vì đọc hướng dẫn sẽ làm mất thời gian",
-      "Vì hướng dẫn lắp ráp không có nội dung gì quan trọng"
+      "Vì tiếng gió thổi qua dây cẩu sẽ làm hỏng mũ bảo hiểm",
+      "Vì bóng của vật treo sẽ làm bẩn quần áo của người đứng dưới",
+      "Vì cần cẩu sẽ tự động dừng quay nếu có người nhìn lên cao",
+      "Để đảm bảo an toàn tính mạng phòng trường hợp dây đứt hoặc vật rơi xuống"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Để biết đúng thứ tự, vị trí lắp ráp, tránh phải tháo ra lắp lại nhiều lần",
-    "hint": "Lắp sai thứ tự có phải tháo ra lắp lại không?",
-    "explanation": "Đọc kĩ hướng dẫn giúp biết đúng thứ tự lắp ráp, tránh phải làm lại từ đầu."
+    "correctIndex": 3,
+    "correctAnswer": "Để đảm bảo an toàn tính mạng phòng trường hợp dây đứt hoặc vật rơi xuống",
+    "hint": "Quy tắc an toàn quanh khu vực cần cẩu đang hoạt động là gì?",
+    "explanation": "Đứng dưới tải trọng đang nâng rất nguy hiểm vì có thể xảy ra sự cố đứt cáp, trượt móc hoặc rơi vật liệu."
   },
   {
     "id": "Tech4_W17_Q6",
@@ -3831,17 +3831,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công nghệ mang lại lợi ích gì cho con người?",
+    "question": "Chi tiết nào giúp khoá chặt một mối ghép ốc vít khi lắp ráp mô hình kĩ thuật?",
     "options": [
-      "Chỉ dành cho người giàu sử dụng",
-      "Chỉ gây tốn kém, không có lợi ích gì",
-      "Giúp cuộc sống thuận tiện, tiết kiệm thời gian và công sức hơn",
-      "Không có ảnh hưởng gì tới đời sống"
+      "Tay quay",
+      "Bánh răng lớn",
+      "Đai ốc (con tán)",
+      "Móc cẩu"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Giúp cuộc sống thuận tiện, tiết kiệm thời gian và công sức hơn",
-    "hint": "Công nghệ giúp công việc hằng ngày trở nên thế nào?",
-    "explanation": "Công nghệ giúp cuộc sống thuận tiện hơn, tiết kiệm thời gian và công sức."
+    "correctAnswer": "Đai ốc (con tán)",
+    "hint": "Chi tiết nhỏ hình lục giác có ren trong vặn vào đầu bu-lông là gì?",
+    "explanation": "Đai ốc (con tán) vặn khớp vào ren của bu-lông/vít giúp kẹp chặt hai hay nhiều chi tiết lại với nhau."
   },
   {
     "id": "Tech4_W18_Q2",
@@ -3852,17 +3852,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trước khi lắp ráp mô hình, em cần làm gì đầu tiên?",
+    "question": "Thiết bị nào trong nông nghiệp giúp làm tơi đất tự động trên cánh đồng rộng lớn nhanh hơn sức trâu bò?",
     "options": [
-      "Kiểm tra và sắp xếp đầy đủ các chi tiết, dụng cụ cần thiết",
-      "Chỉ cần dùng một chi tiết duy nhất",
-      "Bắt đầu lắp ráp ngay mà không cần chuẩn bị gì",
-      "Vứt bỏ hướng dẫn lắp ráp đi"
+      "Máy làm đất (máy cày, máy xới)",
+      "Bình nước nóng năng lượng mặt trời",
+      "Nồi cơm điện tự động",
+      "Quạt điện để bàn gia đình"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Kiểm tra và sắp xếp đầy đủ các chi tiết, dụng cụ cần thiết",
-    "hint": "Chuẩn bị đầy đủ trước khi bắt tay vào lắp ráp.",
-    "explanation": "Cần kiểm tra và sắp xếp đầy đủ chi tiết, dụng cụ theo hướng dẫn."
+    "correctAnswer": "Máy làm đất (máy cày, máy xới)",
+    "hint": "Chiếc máy nào thay cho cái cày truyền thống ngoài ruộng?",
+    "explanation": "Máy cày, máy xới đất giúp nông dân cày bừa nhanh chóng, sâu đều và giảm nhiều công sức trên diện tích lớn."
   },
   {
     "id": "Tech4_W18_Q3",
@@ -3873,17 +3873,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khung xe đẩy hàng có vai trò gì trong mô hình?",
+    "question": "Trong mô hình đu quay, bộ phận nào giúp cả vòng quay đứng vững trên mặt bàn khi quay?",
     "options": [
-      "Chỉ dùng để tạo màu sắc cho mô hình",
-      "Chỉ để trang trí cho đẹp mắt",
-      "Không có vai trò gì quan trọng",
-      "Là bộ phận chịu lực chính, giữ các bộ phận khác gắn kết với nhau"
+      "Giá đỡ và chân đế chắc chắn",
+      "Tay cầm quay bằng nhựa nhỏ",
+      "Tấm bìa giấy mỏng trang trí",
+      "Các ghế ngồi treo lơ lửng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Là bộ phận chịu lực chính, giữ các bộ phận khác gắn kết với nhau",
-    "hint": "Khung xe là \"xương sống\" của mô hình.",
-    "explanation": "Khung xe là bộ phận chịu lực chính, giữ các bộ phận khác gắn kết chắc chắn."
+    "correctIndex": 0,
+    "correctAnswer": "Giá đỡ và chân đế chắc chắn",
+    "hint": "Phần tiếp xúc với mặt bàn đỡ toàn bộ trọng lượng đu quay là gì?",
+    "explanation": "Chân đế và khung giá đỡ tạo nền tảng vững vàng, chịu lực để vòng đu quay không bị rung lắc hay ngã đổ khi hoạt động."
   },
   {
     "id": "Tech4_W18_Q4",
@@ -3894,17 +3894,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ phận nào của mô hình xe cần cẩu dùng để nâng vật lên?",
+    "question": "Khi lắp mô hình xe đẩy hàng, em cần lắp bao nhiêu bánh xe giống nhau để xe đứng thăng bằng và lăn đều?",
     "options": [
-      "Cần cẩu (tay cẩu) và dây tời (dây kéo)",
-      "Bánh xe",
-      "Đèn chiếu sáng",
-      "Còi xe"
+      "Bốn bánh xe có bốn đường kính hoàn toàn khác nhau",
+      "Chỉ lắp một bánh xe duy nhất ở chính giữa sàn xe",
+      "Các bánh xe cùng kích thước, lắp đối xứng hai bên",
+      "Hai bánh thật to bên trái và hai bánh thật nhỏ bên phải"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Cần cẩu (tay cẩu) và dây tời (dây kéo)",
-    "hint": "Bộ phận chính thực hiện chức năng nâng hạ.",
-    "explanation": "Cần cẩu kết hợp dây tời là bộ phận chính giúp nâng, hạ vật."
+    "correctIndex": 2,
+    "correctAnswer": "Các bánh xe cùng kích thước, lắp đối xứng hai bên",
+    "hint": "Làm sao để mặt sàn xe luôn phẳng ngang khi đặt trên đường?",
+    "explanation": "Sử dụng các bánh xe đồng đều về kích thước và lắp cân đối hai bên giúp sàn xe cân bằng và lăn thẳng mượt."
   },
   {
     "id": "Tech4_W18_Q5",
@@ -5721,17 +5721,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chậu trồng cây cần có đặc điểm gì quan trọng?",
+    "question": "Khi muốn trồng một chậu hoa mười giờ hoặc hoa cúc ở ban công nhiều nắng, em nên đặt chậu ở vị trí nào?",
     "options": [
-      "Có lỗ thoát nước ở đáy để tránh úng rễ",
-      "Càng kín càng tốt để giữ nước lâu",
-      "Chỉ cần đẹp mắt, không cần chức năng gì",
-      "Không cần lỗ thoát nước nào"
+      "Bên trong nhà kho ẩm thấp không có gió",
+      "Nơi có nhiều ánh sáng mặt trời và thông thoáng",
+      "Ngay dưới gầm bàn học tối tăm quanh năm",
+      "Trong góc tủ kín hoàn toàn không có ánh sáng"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Có lỗ thoát nước ở đáy để tránh úng rễ",
-    "hint": "Nước thừa cần thoát đi đâu để tránh úng rễ cây?",
-    "explanation": "Chậu cần có lỗ thoát nước để tránh úng rễ."
+    "correctIndex": 1,
+    "correctAnswer": "Nơi có nhiều ánh sáng mặt trời và thông thoáng",
+    "hint": "Hoa mười giờ và hoa cúc là nhóm cây ưa sáng hay ưa tối?",
+    "explanation": "Đa số các loài hoa cảnh như mười giờ, cúc cần đủ ánh sáng mặt trời và không khí thoáng để quang hợp và ra hoa đẹp."
   },
   {
     "id": "Tech4_W27_Q2",
@@ -5742,17 +5742,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Sau khi gieo hạt, cần tưới nước như thế nào?",
+    "question": "Bình tưới có vòi hoa sen (lỗ nhỏ) mang lại lợi ích gì khi tưới cho chậu mới gieo hạt?",
     "options": [
-      "Tưới bằng nước nóng để hạt nảy mầm nhanh hơn",
-      "Tưới thật nhiều nước ngập cả chậu",
-      "Tưới nhẹ nhàng, vừa đủ ẩm, tránh tưới quá mạnh làm trôi hạt",
-      "Không cần tưới nước sau khi gieo hạt"
+      "Tạo tia nước nhỏ, nhẹ nhàng giúp không làm trôi hạt giống hay xói đất",
+      "Làm hạt giống tự trồi lên khỏi mặt đất để nhanh thấy nắng",
+      "Đổ ập thật mạnh một lượng nước lớn để nén chặt mặt đất",
+      "Thay thế hoàn toàn cho việc bón phân hữu cơ sau này"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Tưới nhẹ nhàng, vừa đủ ẩm, tránh tưới quá mạnh làm trôi hạt",
-    "hint": "Tưới quá mạnh có thể làm hạt bị trôi đi không?",
-    "explanation": "Cần tưới nhẹ nhàng, vừa đủ ẩm, tránh làm trôi hạt."
+    "correctIndex": 0,
+    "correctAnswer": "Tạo tia nước nhỏ, nhẹ nhàng giúp không làm trôi hạt giống hay xói đất",
+    "hint": "Hạt mới gieo rất nhẹ, nếu xối nước mạnh thì sẽ ra sao?",
+    "explanation": "Vòi hoa sen phun nước đều và dịu nhẹ, giữ đất ẩm mượt mà không làm hạt giống bị dạt hoặc vùi quá sâu."
   },
   {
     "id": "Tech4_W27_Q3",
@@ -5763,17 +5763,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Dấu hiệu nào cho thấy cây đang thiếu nước?",
+    "question": "Dụng cụ nào sau đây thích hợp nhất để cắt tỉa lá vàng, cành héo nhỏ trên chậu hoa cảnh?",
     "options": [
-      "Cây ra nhiều hoa hơn bình thường",
-      "Đất trong chậu ẩm ướt vừa phải",
-      "Lá cây xanh tốt, tươi mới",
-      "Lá cây héo rũ, đất trong chậu khô nứt"
+      "Kéo cắt cành (kéo làm vườn)",
+      "Bình xịt phun sương",
+      "Cờ-lê vặn ốc vít",
+      "Bay xới đất loại lớn"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Lá cây héo rũ, đất trong chậu khô nứt",
-    "hint": "Cây thiếu nước thì lá và đất có dấu hiệu gì?",
-    "explanation": "Lá héo rũ và đất khô nứt là dấu hiệu cây thiếu nước."
+    "correctIndex": 0,
+    "correctAnswer": "Kéo cắt cành (kéo làm vườn)",
+    "hint": "Muốn vết cắt gọn gàng để không dập cành cây, em dùng gì?",
+    "explanation": "Kéo làm vườn sắc bén giúp cắt gọn lá úa, hoa tàn mà không làm dập thân cành của cây cảnh."
   },
   {
     "id": "Tech4_W27_Q4",
@@ -5784,17 +5784,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Dấu hiệu nào cho thấy cây có thể đang bị sâu bệnh tấn công?",
+    "question": "Xơ dừa hoặc tro trấu thường được trộn thêm vào đất trồng chậu nhằm mục đích gì?",
     "options": [
-      "Lá xanh tốt, tươi mới bình thường",
-      "Đất trong chậu ẩm ướt vừa phải",
-      "Lá bị đục lỗ, có đốm lạ hoặc bị héo úa bất thường",
-      "Cây ra nhiều hoa hơn bình thường"
+      "Giúp đất tơi xốp, thoáng khí và giữ ẩm hợp lí cho rễ cây",
+      "Tiêu diệt toàn bộ vi sinh vật có lợi trong đất trồng",
+      "Làm đất cứng chắc như bê tông để giữ cây khỏi ngã",
+      "Ngăn không cho rễ cây hút nước và chất dinh dưỡng"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Lá bị đục lỗ, có đốm lạ hoặc bị héo úa bất thường",
-    "hint": "Sâu bệnh gây ra dấu hiệu bất thường gì trên lá?",
-    "explanation": "Lá bị đục lỗ, có đốm lạ là dấu hiệu sâu bệnh."
+    "correctIndex": 0,
+    "correctAnswer": "Giúp đất tơi xốp, thoáng khí và giữ ẩm hợp lí cho rễ cây",
+    "hint": "Vật liệu tự nhiên tơi nhẹ trộn vào đất sẽ giúp rễ cây hô hấp ra sao?",
+    "explanation": "Trộn xơ dừa, tro trấu giúp giá thể nhẹ, thoát nước thừa tốt nhưng vẫn giữ độ ẩm cần thiết và thông thoáng cho bộ rễ."
   },
   {
     "id": "Tech4_W27_Q5",
@@ -6771,17 +6771,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Sáng tạo kĩ thuật nghĩa là gì?",
+    "question": "Trước khi vứt bỏ một món đồ dùng nhỏ trong nhà bị lỏng ốc vít, hành động nào vừa tiết kiệm vừa sáng tạo?",
     "options": [
-      "Chỉ dành cho các nhà khoa học chuyên nghiệp",
-      "Không cần thay đổi gì so với sản phẩm cũ",
-      "Nghĩ ra ý tưởng mới hoặc cải tiến sản phẩm đã có để tốt hơn, tiện lợi hơn",
-      "Chỉ sao chép y hệt sản phẩm có sẵn"
+      "Để nguyên chỗ hỏng rồi tiếp tục dùng thật mạnh cho gãy hẳn",
+      "Vứt ngay vào thùng rác rồi mua một món mới đắt tiền hơn",
+      "Kiểm tra, dùng dụng cụ vặn lại ốc vít hoặc sửa chữa để dùng tiếp",
+      "Lấy băng dính quấn kín rồi giấu vào góc nhà không ai thấy"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Nghĩ ra ý tưởng mới hoặc cải tiến sản phẩm đã có để tốt hơn, tiện lợi hơn",
-    "hint": "Sáng tạo liên quan tới việc tạo ra điều gì mới hoặc tốt hơn?",
-    "explanation": "Sáng tạo kĩ thuật là nghĩ ra ý tưởng mới hoặc cải tiến sản phẩm để tốt hơn."
+    "correctAnswer": "Kiểm tra, dùng dụng cụ vặn lại ốc vít hoặc sửa chữa để dùng tiếp",
+    "hint": "Nếu hỏng nhẹ do lỏng ốc, ta nên làm gì thay vì vứt đi?",
+    "explanation": "Kiểm tra và khắc phục lỗi nhỏ giúp kéo dài tuổi thọ đồ dùng, tiết kiệm tiền bạc và giảm lượng rác thải ra môi trường."
   },
   {
     "id": "Tech4_W32_Q2",
@@ -6813,17 +6813,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Kĩ sư là người làm công việc gì?",
+    "question": "Khi thiết kế một hộp đựng bút tái chế từ chai nhựa đã dùng, bước nào giúp sản phẩm an toàn cho học sinh?",
     "options": [
-      "Chỉ dạy học ở trường",
-      "Thiết kế, chế tạo và vận hành các sản phẩm, hệ thống kĩ thuật",
-      "Chỉ trồng trọt trên đồng ruộng",
-      "Chỉ nấu ăn trong nhà hàng"
+      "Rửa chai nhựa bằng dầu máy cho thật bóng loáng",
+      "Dùng dao rọc giấy chơi đùa ngay khi đang đo kích thước",
+      "Để nguyên mép nhựa sắc nhọn hướng thẳng lên phía trên",
+      "Cắt gọn và dán viền mép cắt bằng băng dính dày để không bị sắc tay"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Thiết kế, chế tạo và vận hành các sản phẩm, hệ thống kĩ thuật",
-    "hint": "Nghề nghiệp liên quan tới thiết kế, chế tạo máy móc.",
-    "explanation": "Kĩ sư thiết kế, chế tạo và vận hành các sản phẩm, hệ thống kĩ thuật."
+    "correctIndex": 3,
+    "correctAnswer": "Cắt gọn và dán viền mép cắt bằng băng dính dày để không bị sắc tay",
+    "hint": "Miệng chai nhựa sau khi cắt thường có nguy cơ gì?",
+    "explanation": "Dán bọc hoặc bo tròn các mép cắt sắc giúp hộp bút tái chế an toàn khi thò tay lấy đồ dùng học tập."
   },
   {
     "id": "Tech4_W32_Q4",
@@ -6981,17 +6981,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Công nghệ là gì?",
+    "question": "Dấu hiệu nào cho thấy một thiết bị điện gia dụng đang gặp sự cố và cần ngừng dùng ngay?",
     "options": [
-      "Chỉ tồn tại trong nhà máy",
-      "Những giải pháp, sản phẩm do con người tạo ra để phục vụ nhu cầu cuộc sống",
-      "Chỉ là những gì có trong phim khoa học viễn tưởng",
-      "Chỉ là các loại máy tính, điện thoại"
+      "Thiết bị hoạt động êm ái theo đúng hướng dẫn sử dụng",
+      "Đèn báo nguồn nhỏ sáng bình thường khi bật công tắc",
+      "Vỏ ngoài thiết bị có màu trắng sạch sẽ như lúc mới mua",
+      "Có mùi khét, tiếng kêu lạ hoặc phát tia lửa ở ổ cắm"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Những giải pháp, sản phẩm do con người tạo ra để phục vụ nhu cầu cuộc sống",
-    "hint": "Công nghệ giúp giải quyết vấn đề gì trong cuộc sống?",
-    "explanation": "Công nghệ là giải pháp, sản phẩm phục vụ nhu cầu cuộc sống."
+    "correctIndex": 3,
+    "correctAnswer": "Có mùi khét, tiếng kêu lạ hoặc phát tia lửa ở ổ cắm",
+    "hint": "Khi nào cần báo người lớn ngắt nguồn điện để kiểm tra?",
+    "explanation": "Mùi khét, khói, tiếng rè bất thường hoặc tia lửa điện là dấu hiệu nguy hiểm, cần ngừng dùng và báo người lớn kiểm tra ngay."
   },
   {
     "id": "Tech4_W33_Q2",
@@ -7002,17 +7002,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ lắp ráp mô hình kĩ thuật thường gồm những gì?",
+    "question": "Trong bộ lắp ráp mô hình, chi tiết nào thường dùng để đổi hướng lắp ghép tạo thành góc vuông 90 độ?",
     "options": [
-      "Chỉ có giấy và kéo",
-      "Chỉ có màu vẽ và cọ",
-      "Chỉ có đất nặn",
-      "Các chi tiết như thanh, tấm, bánh xe, ốc vít và dụng cụ lắp ráp"
+      "Bánh xe có lốp nhựa",
+      "Dây đai cao su tròn",
+      "Móc treo nhỏ bằng dây",
+      "Thanh chữ L (hoặc thanh góc vuông)"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Các chi tiết như thanh, tấm, bánh xe, ốc vít và dụng cụ lắp ráp",
-    "hint": "Bộ lắp ráp khác với bộ đồ dùng vẽ, nặn.",
-    "explanation": "Bộ lắp ráp gồm các chi tiết như thanh, tấm, bánh xe, ốc vít."
+    "correctAnswer": "Thanh chữ L (hoặc thanh góc vuông)",
+    "hint": "Hình dáng thanh nối hai cạnh vuông góc giống chữ cái nào?",
+    "explanation": "Thanh chữ L (ke góc) giúp liên kết hai thanh thẳng vuông góc 90 độ vững chắc khi dựng khung mô hình."
   },
   {
     "id": "Tech4_W33_Q3",
@@ -7023,17 +7023,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Chậu trồng cây cần có đặc điểm gì quan trọng?",
+    "question": "Loại chậu nào dưới đây thường nhẹ, khó vỡ và rất tiện cho học sinh tập trồng hoa nhỏ trên bệ cửa sổ?",
     "options": [
-      "Chỉ cần đẹp mắt, không cần chức năng gì",
-      "Không cần lỗ thoát nước nào",
-      "Càng kín càng tốt để giữ nước lâu",
-      "Có lỗ thoát nước ở đáy để tránh úng rễ"
+      "Chậu nhựa có lỗ thoát nước ở đáy",
+      "Chậu đá tảng nguyên khối rất nặng",
+      "Chậu thuỷ tinh kín bít không lỗ thoát nước",
+      "Chậu bê tông cỡ lớn ngoài công viên"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Có lỗ thoát nước ở đáy để tránh úng rễ",
-    "hint": "Nước thừa cần thoát đi đâu?",
-    "explanation": "Chậu cần có lỗ thoát nước để tránh úng rễ."
+    "correctIndex": 0,
+    "correctAnswer": "Chậu nhựa có lỗ thoát nước ở đáy",
+    "hint": "Học sinh cần loại chậu nào vừa an toàn vừa dễ bê vác?",
+    "explanation": "Chậu nhựa nhẹ, bền, ít vỡ khi chẳng may rơi và có lỗ thoát nước dưới đáy phù hợp cho học sinh thực hành trồng cây."
   },
   {
     "id": "Tech4_W33_Q4",
@@ -7044,17 +7044,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Giâm cành là phương pháp nhân giống cây bằng cách nào?",
+    "question": "Động tác nào giúp giữ cho đất trong chậu hoa không bị vương vãi ra sàn khi mới đặt cây con vào?",
     "options": [
-      "Gieo hạt giống xuống đất",
-      "Chỉ cần tưới nước cho cây mẹ nhiều hơn",
-      "Ghép hai loại cây khác nhau lại với nhau",
-      "Cắt một đoạn cành khoẻ mạnh rồi cắm xuống đất ẩm để ra rễ mới"
+      "Lắc mạnh chậu cây sang hai bên thật nhanh liên tục",
+      "Dùng vòi nước xịt thật mạnh ngay khi đất chưa nén gọn",
+      "Đổ cả bao đất nặng từ trên cao rơi mạnh xuống miệng chậu",
+      "Dùng bay xúc từng lượng đất vừa phải và ấn nhẹ xung quanh gốc"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Cắt một đoạn cành khoẻ mạnh rồi cắm xuống đất ẩm để ra rễ mới",
-    "hint": "Phương pháp nhân giống không cần dùng hạt.",
-    "explanation": "Giâm cành là cắt cành cắm xuống đất ẩm để ra rễ mới."
+    "correctAnswer": "Dùng bay xúc từng lượng đất vừa phải và ấn nhẹ xung quanh gốc",
+    "hint": "Thao tác làm vườn gọn gàng nên nhanh ẩu hay nhẹ nhàng?",
+    "explanation": "Xúc đất từ từ bằng bay nhỏ và nén nhẹ quanh bầu rễ giúp cây đứng vững, không đổ đất ra ngoài và giữ sạch khu vực làm việc."
   },
   {
     "id": "Tech4_W33_Q5",
@@ -7065,17 +7065,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên chạm tay ướt vào các thiết bị điện?",
+    "question": "Vì sao khi không dùng máy tính hay ti-vi nữa, ta nên tắt hẳn nguồn điện thay vì chỉ để chế độ chờ quá lâu?",
     "options": [
-      "Vì đây chỉ là quy định không có lí do",
-      "Vì thiết bị điện sẽ tự động tắt",
-      "Vì nước dẫn điện, có thể gây giật điện nguy hiểm",
-      "Vì tay ướt sẽ làm hỏng thiết bị điện"
+      "Vì để chế độ chờ sẽ làm màn hình tự phóng to gấp đôi kích thước",
+      "Vì ổ cắm điện không chịu được khi không có thiết bị chạy",
+      "Vì máy tính ở chế độ chờ sẽ tự xoá toàn bộ hình nền",
+      "Vì chế độ chờ vẫn tiêu hao một phần điện năng và dễ ảnh hưởng tuổi thọ máy"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì nước dẫn điện, có thể gây giật điện nguy hiểm",
-    "hint": "Nước có dẫn điện không?",
-    "explanation": "Nước dẫn điện tốt, chạm tay ướt vào thiết bị điện nguy hiểm."
+    "correctIndex": 3,
+    "correctAnswer": "Vì chế độ chờ vẫn tiêu hao một phần điện năng và dễ ảnh hưởng tuổi thọ máy",
+    "hint": "Đèn nhỏ trên ti-vi vẫn sáng khi tắt bằng điều khiển nghĩa là gì?",
+    "explanation": "Ở chế độ chờ (standby), thiết bị vẫn âm thầm tiêu thụ điện; tắt hẳn nguồn khi lâu không dùng giúp tiết kiệm điện và an toàn hơn."
   },
   {
     "id": "Tech4_W33_Q6",
@@ -7107,17 +7107,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao đất trồng trong chậu cần tơi xốp?",
+    "question": "Vì sao nên đặt bảng tên hoặc nhãn ghi ngày gieo hạt ngay bên cạnh chậu cây trong dự án học tập?",
     "options": [
-      "Vì đất chặt, sét luôn tốt hơn cho mọi loại cây",
-      "Vì độ tơi xốp không ảnh hưởng gì tới cây",
-      "Vì đất sét giúp giữ nước tốt nhất",
-      "Vì đất tơi xốp giúp rễ cây dễ phát triển và nước, không khí lưu thông tốt hơn"
+      "Để theo dõi chính xác loại cây, ngày bắt đầu và so sánh tốc độ phát triển",
+      "Để hạt giống tự đọc được tên và mọc nhanh hơn hai ngày",
+      "Để che hết ánh sáng Mặt Trời chiếu vào mặt đất trồng",
+      "Để không cần phải tưới nước cho chậu cây đó nữa"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì đất tơi xốp giúp rễ cây dễ phát triển và nước, không khí lưu thông tốt hơn",
-    "hint": "Rễ cây có dễ phát triển trong đất chặt cứng không?",
-    "explanation": "Đất tơi xốp giúp rễ phát triển tốt hơn."
+    "correctIndex": 0,
+    "correctAnswer": "Để theo dõi chính xác loại cây, ngày bắt đầu và so sánh tốc độ phát triển",
+    "hint": "Nhật kí theo dõi gắn ở chậu giúp em nhớ rõ điều gì?",
+    "explanation": "Nhãn ghi chú giúp nhận diện từng chậu cây và dễ dàng ghi chép, theo dõi thời gian nảy mầm cũng như quá trình lớn lên của cây."
   },
   {
     "id": "Tech4_W33_Q8",
@@ -7128,17 +7128,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Xe đẩy thử bị lệch sang một bên thay vì đi thẳng. Nguyên nhân có khả năng là gì?",
+    "question": "Một bạn làm sản phẩm tái chế giá đựng đồ dùng học tập bằng hộp giấy nhưng khi đặt 5 quyển sách lên thì hộp bị sập. Cách cải tiến hợp lí nhất là gì?",
     "options": [
-      "Nguyên nhân chắc chắn là do người đẩy không đúng cách",
-      "Nguyên nhân là do xe quá nhẹ",
-      "Không cần tìm nguyên nhân vì bình thường",
-      "Hai bánh xe có thể không được lắp cân đối hoặc có kích thước khác nhau giữa hai bên"
+      "Dán thêm thật nhiều hình dán nhỏ màu sắc lên mặt ngoài hộp",
+      "Cắt bỏ bớt hai mặt bên của hộp để hộp nhẹ hơn nữa",
+      "Gia cố thêm các lớp bìa cứng hoặc thanh đỡ ở khung và đáy hộp",
+      "Sơn lại hộp giấy bằng màu tối để nhìn cho nặng hơn"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Hai bánh xe có thể không được lắp cân đối hoặc có kích thước khác nhau giữa hai bên",
-    "hint": "Xe lệch hướng có liên quan tới sự cân đối của bánh xe không?",
-    "explanation": "Xe lệch hướng thường do bánh xe không cân đối, cần điều chỉnh lại."
+    "correctIndex": 2,
+    "correctAnswer": "Gia cố thêm các lớp bìa cứng hoặc thanh đỡ ở khung và đáy hộp",
+    "hint": "Hộp yếu không chịu nổi trọng lượng thì cần cải thiện yếu tố nào?",
+    "explanation": "Muốn sản phẩm chịu lực tốt hơn phải tăng độ cứng vững ở kết cấu khung và đáy (lót thêm bìa dày, làm thanh giằng) chứ không phải trang trí."
   },
   {
     "id": "Tech4_W33_Q9",
@@ -7191,17 +7191,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tủ lạnh dùng để làm gì?",
+    "question": "Nghề nào dưới đây chuyên thiết kế bản vẽ và xây dựng các công trình nhà ở, cầu đường?",
     "options": [
-      "Giặt quần áo",
-      "Bảo quản thực phẩm tươi lâu",
-      "Chiếu sáng phòng",
-      "Làm nóng thức ăn"
+      "Người dẫn chương trình",
+      "Nhạc sĩ sáng tác",
+      "Kĩ sư xây dựng",
+      "Thợ may quần áo"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Bảo quản thực phẩm tươi lâu",
-    "hint": "Chức năng chính của tủ lạnh.",
-    "explanation": "Tủ lạnh bảo quản thực phẩm tươi lâu nhờ duy trì nhiệt độ thấp."
+    "correctIndex": 2,
+    "correctAnswer": "Kĩ sư xây dựng",
+    "hint": "Khi xây một cây cầu mới, ai là người tính toán độ bền vững?",
+    "explanation": "Kĩ sư xây dựng đảm nhận việc thiết kế kết cấu, tính toán vật liệu và giám sát thi công các công trình nhà cửa, cầu đường."
   },
   {
     "id": "Tech4_W34_Q2",
@@ -7212,17 +7212,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ phận nào của mô hình xe cần cẩu dùng để nâng vật lên?",
+    "question": "Khi kiểm tra mô hình băng chuyền sau khi lắp xong, dấu hiệu nào cho thấy mô hình hoạt động đạt yêu cầu?",
     "options": [
-      "Còi xe",
-      "Bánh xe",
-      "Đèn chiếu sáng",
-      "Cần cẩu (tay cẩu) và dây tời (dây kéo)"
+      "Khung băng chuyền rung lắc mạnh rồi nghiêng đổ sang một bên",
+      "Dây đai chùng hẳn xuống và rơi tuột khỏi hai con lăn",
+      "Quay tay quay nhẹ nhàng, dây đai chạy đều và chở vật ổn định không bị trượt",
+      "Tay quay bị kẹt cứng, dùng hết sức mới nhích được một chút"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Cần cẩu (tay cẩu) và dây tời (dây kéo)",
-    "hint": "Bộ phận chính thực hiện chức năng nâng hạ.",
-    "explanation": "Cần cẩu và dây tời giúp nâng, hạ vật."
+    "correctIndex": 2,
+    "correctAnswer": "Quay tay quay nhẹ nhàng, dây đai chạy đều và chở vật ổn định không bị trượt",
+    "hint": "Một sản phẩm lắp ráp tốt khi vận hành thử sẽ như thế nào?",
+    "explanation": "Mô hình đạt yêu cầu phải chắc chắn, quay êm nhẹ, dây đai bám tốt và đưa vật di chuyển đều đặn đúng hướng."
   },
   {
     "id": "Tech4_W34_Q3",
@@ -7233,17 +7233,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Dấu hiệu nào cho thấy cây bị tưới quá nhiều nước (úng nước)?",
+    "question": "Khi thấy lá cây cảnh bám nhiều bụi bẩn ở đô thị, em nên chăm sóc lá như thế nào?",
     "options": [
-      "Đất trong chậu khô ráo",
-      "Cây phát triển nhanh và khoẻ mạnh hơn",
-      "Lá cây xanh tươi bình thường",
-      "Lá cây vàng úa, gốc cây có mùi hôi, đất luôn sũng nước"
+      "Lau nhẹ mặt lá bằng khăn ẩm mềm hoặc phun sương sạch",
+      "Quét một lớp sơn bóng lên lá để bụi không bám vào nữa",
+      "Cắt bỏ toàn bộ lá xanh trên cây chỉ để lại thân cành",
+      "Dùng bàn chải sắt chà thật mạnh lên cả hai mặt lá"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Lá cây vàng úa, gốc cây có mùi hôi, đất luôn sũng nước",
-    "hint": "Úng nước gây dấu hiệu gì khác thiếu nước?",
-    "explanation": "Lá vàng úa, mùi hôi, đất sũng nước là dấu hiệu úng nước."
+    "correctIndex": 0,
+    "correctAnswer": "Lau nhẹ mặt lá bằng khăn ẩm mềm hoặc phun sương sạch",
+    "hint": "Lá sạch bụi giúp cây dễ đón ánh sáng và trao đổi khí hơn.",
+    "explanation": "Dùng khăn mềm ẩm lau nhẹ hoặc phun sương giúp làm sạch bụi mà không làm rách lá, hỗ trợ cây quang hợp tốt hơn."
   },
   {
     "id": "Tech4_W34_Q4",
@@ -7254,17 +7254,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Lập trình viên là người làm công việc gì?",
+    "question": "Tại sao khi tưới cây bằng nước vo gạo, nên tưới với lượng vừa phải vào gốc chứ không đổ dồn lên lá?",
     "options": [
-      "Chỉ trồng trọt trên cánh đồng",
-      "Chỉ vận chuyển hàng hoá bằng xe tải",
-      "Viết chương trình, phần mềm cho máy tính và các thiết bị công nghệ",
-      "Chỉ sửa chữa đồ điện gia dụng"
+      "Để thu hút thật nhiều kiến và sâu bọ bò lên ngọn cây",
+      "Để rễ hấp thụ dinh dưỡng tự nhiên và tránh đọng cặn gây nấm bệnh trên lá",
+      "Để làm hoa đổi màu ngay lập tức trong một buổi sáng",
+      "Để nước vo gạo biến thành đất cát phủ đầy mặt chậu"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Viết chương trình, phần mềm cho máy tính và các thiết bị công nghệ",
-    "hint": "Nghề nghiệp gắn với việc viết mã lệnh.",
-    "explanation": "Lập trình viên viết chương trình cho máy tính, thiết bị công nghệ."
+    "correctIndex": 1,
+    "correctAnswer": "Để rễ hấp thụ dinh dưỡng tự nhiên và tránh đọng cặn gây nấm bệnh trên lá",
+    "hint": "Bộ phận nào của cây hút nước và chất dinh dưỡng chính?",
+    "explanation": "Tưới vừa phải vào gốc giúp đất giữ ẩm và bổ sung chất hữu cơ nhẹ cho rễ, đồng thời giữ lá sạch thoáng, hạn chế nấm mốc."
   },
   {
     "id": "Tech4_W34_Q5",
@@ -7275,17 +7275,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao mỗi gia đình nên trang bị cầu dao tự động ngắt điện?",
+    "question": "Vì sao khi dùng kéo cắt giấy hoặc cắt cành chuyền tay cho bạn, ta nên cầm phần lưỡi khép kín và hướng phần cán về phía bạn?",
     "options": [
-      "Vì cầu dao tự động chỉ để trang trí",
-      "Vì đây không phải thiết bị cần thiết",
-      "Vì giúp tự động ngắt điện khi có sự cố quá tải hoặc chập điện",
-      "Vì cầu dao làm tốn điện hơn"
+      "Để đảm bảo an toàn, không làm bạn vô tình bị mũi kéo đâm phải tay",
+      "Để người nhận không thể biết kéo màu gì trước khi cầm",
+      "Để lưỡi kéo trở nên sắc bén hơn khi bạn cầm lấy",
+      "Để chiếc kéo nhẹ hơn so với cách đưa ngược lại"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì giúp tự động ngắt điện khi có sự cố quá tải hoặc chập điện",
-    "hint": "Cầu dao tự động có vai trò gì khi có sự cố?",
-    "explanation": "Cầu dao tự động ngắt điện khi có sự cố, hạn chế cháy nổ."
+    "correctIndex": 0,
+    "correctAnswer": "Để đảm bảo an toàn, không làm bạn vô tình bị mũi kéo đâm phải tay",
+    "hint": "Cách đưa vật sắc nhọn an toàn cho người nhận là đưa phần nào trước?",
+    "explanation": "Khép kín lưỡi kéo và hướng phần tay cầm (cán) về phía người nhận là quy tắc an toàn cơ bản tránh tai nạn đứt tay."
   },
   {
     "id": "Tech4_W34_Q6",
@@ -7338,17 +7338,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Khi quay tay quay mô hình đu quay, các ghế quay không đều. Nguyên nhân có khả năng là gì?",
+    "question": "Một gia đình mua chiếc quạt điện mới nhưng mới dùng vài tuần đã bị kêu to ở trục quay. Khi kiểm tra an toàn trước khi sửa chữa, việc đầu tiên bắt buộc phải làm là gì?",
     "options": [
-      "Các ghế có thể chưa được gắn cân đối, đều nhau xung quanh trục quay",
-      "Nguyên nhân chắc chắn là do tay quay bị hỏng",
-      "Nguyên nhân là do mô hình quá nhẹ",
-      "Không cần tìm nguyên nhân vì bình thường"
+      "Rút phích cắm điện ra khỏi ổ cắm hoàn toàn",
+      "Xịt nước xà phòng vào bên trong động cơ đang cắm điện",
+      "Đưa tay sờ trực tiếp vào cánh quạt đang quay nhanh",
+      "Bật số quạt lớn nhất để nghe rõ tiếng kêu ở đâu"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Các ghế có thể chưa được gắn cân đối, đều nhau xung quanh trục quay",
-    "hint": "Ghế lắp không cân đối có ảnh hưởng gì tới cách chúng quay không?",
-    "explanation": "Ghế chưa cân đối khiến lực quay phân bố không đều."
+    "correctAnswer": "Rút phích cắm điện ra khỏi ổ cắm hoàn toàn",
+    "hint": "Nguyên tắc vàng trước khi kiểm tra hay lau chùi bất kì thiết bị điện nào là gì?",
+    "explanation": "Trước khi vệ sinh, kiểm tra hoặc sửa chữa thiết bị điện, bắt buộc phải ngắt nguồn điện (rút phích cắm) để phòng tránh điện giật."
   },
   {
     "id": "Tech4_W34_Q9",
@@ -7401,17 +7401,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Máy giặt dùng để làm gì?",
+    "question": "Vật liệu nào thường dùng để lót đáy chậu cây giúp nước thừa thoát dễ dàng mà đất không bị trôi ra ngoài?",
     "options": [
-      "Giặt sạch quần áo tự động",
-      "Nấu chín thức ăn",
-      "Sưởi ấm phòng",
-      "Bảo quản thực phẩm"
+      "Túi ni-lông bịt kín đáy chậu",
+      "Sỏi nhỏ hoặc mảnh gốm, mảnh sành vụn",
+      "Bột mì nhào ướt ép chặt",
+      "Khăn giấy mỏng ngâm trong nước"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Giặt sạch quần áo tự động",
-    "hint": "Chức năng chính của máy giặt.",
-    "explanation": "Máy giặt giặt sạch quần áo tự động, tiết kiệm công sức."
+    "correctIndex": 1,
+    "correctAnswer": "Sỏi nhỏ hoặc mảnh gốm, mảnh sành vụn",
+    "hint": "Lớp vật liệu nào có nhiều khe hở nhỏ cho nước đi qua nhưng giữ lại đất?",
+    "explanation": "Sỏi nhỏ hoặc mảnh sành đặt ở đáy chậu tạo khe thoát nước thông thoáng, ngăn đất mịn lấp kín lỗ thoát nước."
   },
   {
     "id": "Tech4_W35_Q2",
@@ -7422,17 +7422,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Khung xe đẩy hàng có vai trò gì trong mô hình?",
+    "question": "Khi muốn giữ cho chiếc tay quay của mô hình đu quay quay mượt mà hơn, điều nào sau đây cần được đảm bảo?",
     "options": [
-      "Là bộ phận chịu lực chính, giữ các bộ phận khác gắn kết với nhau",
-      "Chỉ để trang trí cho đẹp mắt",
-      "Không có vai trò gì quan trọng",
-      "Chỉ dùng để tạo màu sắc cho mô hình"
+      "Vặn thật chặt tất cả các ốc ở trục khiến vòng quay không thể nhúc nhích",
+      "Bẻ cong trục quay thành hình chữ Z trước khi lắp vào khung",
+      "Lắp tất cả ghế ngồi dồn hết sang một phía của vòng quay",
+      "Trục quay thẳng, các mối ghép ở tay quay cân đối và không cọ sát mạnh vào giá đỡ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Là bộ phận chịu lực chính, giữ các bộ phận khác gắn kết với nhau",
-    "hint": "Khung xe là \"xương sống\" của mô hình.",
-    "explanation": "Khung xe là bộ phận chịu lực chính, giữ các bộ phận gắn kết."
+    "correctIndex": 3,
+    "correctAnswer": "Trục quay thẳng, các mối ghép ở tay quay cân đối và không cọ sát mạnh vào giá đỡ",
+    "hint": "Chuyển động quay đều cần trục thẳng và ma sát vừa phải.",
+    "explanation": "Trục thẳng, lắp đều ghế và khe hở vừa phải không bị kẹt giúp vòng quay êm nhẹ, trơn tru và cân bằng."
   },
   {
     "id": "Tech4_W35_Q3",
@@ -7443,17 +7443,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Nên thu hoạch hoa vào thời điểm nào để hoa được tươi lâu nhất?",
+    "question": "Sản phẩm công nghệ nào dưới đây giúp người nông dân theo dõi nhiệt độ và độ ẩm không khí bên trong nhà kính tự động?",
     "options": [
-      "Thời điểm nào cũng như nhau",
-      "Vào giữa trưa nắng gắt nhất",
-      "Vào sáng sớm hoặc chiều mát, khi hoa vừa nở",
-      "Khi hoa đã bắt đầu héo tàn"
+      "Mũ bảo hiểm đi xe máy",
+      "Bàn ủi (bàn là) điện gia đình",
+      "Đèn tín hiệu giao thông ngã tư",
+      "Thiết bị cảm biến nhiệt độ, độ ẩm"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vào sáng sớm hoặc chiều mát, khi hoa vừa nở",
-    "hint": "Thời điểm nào giúp hoa tươi lâu hơn?",
-    "explanation": "Nên thu hoạch hoa vào sáng sớm hoặc chiều mát."
+    "correctIndex": 3,
+    "correctAnswer": "Thiết bị cảm biến nhiệt độ, độ ẩm",
+    "hint": "Thiết bị nào đo được thông số môi trường và gửi tín hiệu tự động?",
+    "explanation": "Cảm biến nhiệt độ, độ ẩm giúp đo chính xác điều kiện trong nhà kính để người trồng kịp thời điều chỉnh tưới nước hoặc thông gió."
   },
   {
     "id": "Tech4_W35_Q4",
@@ -7464,17 +7464,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Sáng tạo kĩ thuật nghĩa là gì?",
+    "question": "Việc thường xuyên dọn dẹp gọn gàng bàn học và cất dụng cụ lắp ráp vào đúng hộp sau khi thực hành rèn luyện phẩm chất gì?",
     "options": [
-      "Không cần thay đổi gì so với sản phẩm cũ",
-      "Chỉ dành cho các nhà khoa học chuyên nghiệp",
-      "Chỉ sao chép y hệt sản phẩm có sẵn",
-      "Nghĩ ra ý tưởng mới hoặc cải tiến sản phẩm đã có để tốt hơn, tiện lợi hơn"
+      "Thói quen giữ nguyên đồ đạc bừa bãi để hôm sau dễ thấy",
+      "Tính ngăn nắp, cẩn thận và tinh thần trách nhiệm với đồ dùng chung",
+      "Sự ỷ lại hoàn toàn vào thầy cô và bạn bè thu dọn giúp",
+      "Thói quen làm việc vội vàng không cần kiểm tra lại chi tiết"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Nghĩ ra ý tưởng mới hoặc cải tiến sản phẩm đã có để tốt hơn, tiện lợi hơn",
-    "hint": "Sáng tạo liên quan tới việc tạo ra điều gì mới hoặc tốt hơn?",
-    "explanation": "Sáng tạo kĩ thuật là nghĩ ra ý tưởng mới hoặc cải tiến sản phẩm."
+    "correctIndex": 1,
+    "correctAnswer": "Tính ngăn nắp, cẩn thận và tinh thần trách nhiệm với đồ dùng chung",
+    "hint": "Thu dọn dụng cụ sau khi làm xong là biểu hiện tốt nào?",
+    "explanation": "Vệ sinh và cất đồ đúng nơi quy định giúp rèn tính kỉ luật, ngăn nắp, tránh thất lạc chi tiết và an toàn cho mọi người."
   },
   {
     "id": "Tech4_W35_Q5",
@@ -7485,17 +7485,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cần vặn ốc vít vừa đủ chặt, không quá lỏng cũng không quá chặt?",
+    "question": "Vì sao khi dùng ấm siêu tốc để đun nước, chỉ nên đổ lượng nước nằm giữa vạch tối thiểu (MIN) và tối đa (MAX)?",
     "options": [
-      "Vì luôn nên vặn ốc thật chặt càng nhiều lực càng tốt",
-      "Vì quá lỏng khiến mô hình lung lay, quá chặt có thể làm hỏng ren ốc",
-      "Vì luôn nên để ốc thật lỏng để dễ tháo lắp",
-      "Vì mức độ chặt lỏng không ảnh hưởng gì tới mô hình"
+      "Để tránh nước sôi trào ra gây chập điện khi quá đầy hoặc cháy khô mâm nhiệt khi quá ít",
+      "Để phích cắm điện tự động rời khỏi ổ khi nước đạt 50 độ C",
+      "Để nước đun lên có vị ngọt hơn so với nước lọc thông thường",
+      "Để chiếc ấm tự động biến thành bình giữ nhiệt trong suốt cả ngày"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì quá lỏng khiến mô hình lung lay, quá chặt có thể làm hỏng ren ốc",
-    "hint": "Ốc vít vặn quá lỏng hoặc quá chặt gây ra vấn đề gì?",
-    "explanation": "Vặn ốc vừa đủ giúp mô hình chắc chắn mà không hư hại."
+    "correctIndex": 0,
+    "correctAnswer": "Để tránh nước sôi trào ra gây chập điện khi quá đầy hoặc cháy khô mâm nhiệt khi quá ít",
+    "hint": "Quá đầy thì nước sôi ra sao, quá ít thì đáy ấm có sao không?",
+    "explanation": "Đổ nước đúng mức từ MIN đến MAX đảm bảo an toàn: quá vạch MAX dễ trào nước khi sôi gây chập bỏng, còn dưới MIN dễ làm cháy khô ấm."
   },
   {
     "id": "Tech4_W35_Q6",
@@ -7506,17 +7506,17 @@ export const QUESTION_BANK_TECH4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao lượng nước tưới cần điều chỉnh tuỳ theo loại cây, thời tiết và mùa trong năm?",
+    "question": "Vì sao trong một dự án làm mô hình kĩ thuật nhỏ, việc lập bảng liệt kê đủ vật liệu trước khi bắt đầu giúp tiết kiệm thời gian hơn?",
     "options": [
-      "Vì mỗi loại cây, mỗi điều kiện thời tiết có nhu cầu nước khác nhau",
-      "Vì chỉ cần tưới thật nhiều nước là luôn tốt",
-      "Vì mọi loại cây và mọi thời điểm đều cần lượng nước giống hệt nhau",
-      "Vì việc điều chỉnh lượng nước không có ảnh hưởng gì"
+      "Vì không cần kiểm tra chất lượng của mô hình sau khi hoàn thành",
+      "Vì có bảng liệt kê thì không cần phải đọc hướng dẫn lắp ráp nữa",
+      "Vì các thanh mô hình sẽ tự động ghép lại với nhau đúng vị trí",
+      "Vì tránh phải dừng giữa chừng nhiều lần để đi tìm các chi tiết còn thiếu"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì mỗi loại cây, mỗi điều kiện thời tiết có nhu cầu nước khác nhau",
-    "hint": "Cây trong mùa hè nóng và mùa đông lạnh có cùng nhu cầu nước không?",
-    "explanation": "Nhu cầu nước thay đổi theo loại cây, thời tiết và mùa."
+    "correctIndex": 3,
+    "correctAnswer": "Vì tránh phải dừng giữa chừng nhiều lần để đi tìm các chi tiết còn thiếu",
+    "hint": "Chuẩn bị sẵn mọi thứ ngay từ đầu giúp quá trình làm việc diễn ra thế nào?",
+    "explanation": "Liệt kê và chuẩn bị đủ chi tiết, dụng cụ trước giúp quá trình lắp ráp liền mạch, gọn gàng và giảm sai sót do thiếu đồ."
   },
   {
     "id": "Tech4_W35_Q7",

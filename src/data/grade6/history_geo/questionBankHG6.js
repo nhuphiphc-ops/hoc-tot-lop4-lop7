@@ -6469,16 +6469,16 @@ export const QUESTION_BANK_HG6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn LS - ĐL 6)",
     "category": "geo_earth",
     "difficulty": "easy",
-    "question": "Trái Đất tự quay quanh trục theo hướng nào?",
+    "question": "Trái Đất tự quay một vòng quanh trục hết khoảng bao lâu?",
     "options": [
-      "Từ tây sang đông",
-      "Từ nam lên bắc",
-      "Từ bắc xuống nam",
-      "Từ đông sang tây"
+      "12 giờ",
+      "30 ngày",
+      "365 ngày",
+      "24 giờ (một ngày đêm)"
     ],
-    "correctIndex": 0,
-    "hint": "Vì thế Mặt Trời mọc ở đông.",
-    "explanation": "Trái Đất tự quay quanh trục theo hướng từ tây sang đông."
+    "correctIndex": 3,
+    "hint": "Thời gian này tạo nên hiện tượng ngày và đêm.",
+    "explanation": "Trái Đất tự quay quanh trục một vòng hết khoảng 24 giờ, tạo ra ngày và đêm kế tiếp nhau."
   },
   {
     "id": "HG6_35_02",
@@ -6507,16 +6507,16 @@ export const QUESTION_BANK_HG6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn LS - ĐL 6)",
     "category": "geo_nature",
     "difficulty": "easy",
-    "question": "Việt Nam thuộc đới khí hậu nào?",
+    "question": "Lớp khí quyển nằm sát mặt đất nhất là tầng nào?",
     "options": [
-      "Ôn đới",
-      "Hàn đới",
-      "Nhiệt đới gió mùa",
-      "Cận cực"
+      "Tầng bình lưu",
+      "Tầng giữa",
+      "Tầng ion",
+      "Tầng đối lưu"
     ],
-    "correctIndex": 2,
-    "hint": "Nóng ẩm, mưa nhiều.",
-    "explanation": "Việt Nam thuộc đới khí hậu nhiệt đới gió mùa."
+    "correctIndex": 3,
+    "hint": "Tầng này chứa phần lớn hơi nước và có các hiện tượng mây, mưa.",
+    "explanation": "Tầng đối lưu nằm sát mặt đất, tập trung phần lớn không khí và hơi nước, nơi xảy ra mây, mưa, gió."
   },
   {
     "id": "HG6_35_04",

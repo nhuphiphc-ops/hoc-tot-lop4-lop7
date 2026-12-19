@@ -1529,16 +1529,16 @@ export const QUESTION_BANK_CIV6 = [
     "topic": "Ôn tập giữa Học kỳ 1",
     "category": "family_tradition",
     "difficulty": "easy",
-    "question": "Truyền thống gia đình, dòng họ là gì?",
+    "question": "Hành động nào thể hiện việc giữ gìn truyền thống gia đình?",
     "options": [
-      "Số tiền gia đình có",
-      "Ngôi nhà của gia đình",
-      "Số người trong gia đình",
-      "Những giá trị tốt đẹp được gia đình, dòng họ giữ gìn và tiếp nối qua nhiều thế hệ"
+      "Cùng gia đình thắp hương tưởng nhớ ông bà tổ tiên vào ngày giỗ",
+      "Cho rằng truyền thống gia đình đã lỗi thời nên bỏ qua",
+      "Xấu hổ khi kể về dòng họ của mình",
+      "Không quan tâm ông bà, tổ tiên là ai"
     ],
-    "correctIndex": 3,
-    "hint": "Giá trị truyền qua nhiều đời.",
-    "explanation": "Truyền thống gia đình, dòng họ là những giá trị tốt đẹp được giữ gìn và tiếp nối qua nhiều thế hệ."
+    "correctIndex": 0,
+    "hint": "Giữ gìn truyền thống là biết ơn và tiếp nối những nét đẹp của gia đình.",
+    "explanation": "Thắp hương tưởng nhớ tổ tiên là việc làm thể hiện sự biết ơn và giữ gìn truyền thống gia đình, dòng họ."
   },
   {
     "id": "CIV6_09_02",
@@ -1586,16 +1586,16 @@ export const QUESTION_BANK_CIV6 = [
     "topic": "Ôn tập giữa Học kỳ 1",
     "category": "moral_values",
     "difficulty": "easy",
-    "question": "Tôn trọng sự thật là gì?",
+    "question": "Hành vi nào thể hiện sự tôn trọng sự thật?",
     "options": [
-      "Công nhận, nói và làm theo đúng sự thật, bảo vệ sự thật",
-      "Che giấu sự thật",
-      "Nói theo ý người khác",
-      "Không quan tâm sự thật"
+      "Nói dối để tránh bị phạt",
+      "Dũng cảm nhận lỗi khi làm hỏng đồ của bạn",
+      "Che giấu lỗi của bạn để được bạn quý",
+      "Bịa chuyện để khoe với bạn bè"
     ],
-    "correctIndex": 0,
-    "hint": "Nói và làm theo sự thật.",
-    "explanation": "Tôn trọng sự thật là công nhận, nói và làm theo đúng sự thật, biết bảo vệ sự thật."
+    "correctIndex": 1,
+    "hint": "Tôn trọng sự thật là nói thật, nhận lỗi và bảo vệ lẽ phải.",
+    "explanation": "Dũng cảm nhận lỗi là biểu hiện của việc tôn trọng sự thật; các hành vi còn lại đều là sai sự thật."
   },
   {
     "id": "CIV6_09_05",
@@ -3049,16 +3049,16 @@ export const QUESTION_BANK_CIV6 = [
     "topic": "Ôn tập cuối Học kỳ 1: Tự lập & Tự nhận thức bản thân",
     "category": "self_skills",
     "difficulty": "easy",
-    "question": "Tự lập là gì?",
+    "question": "Biểu hiện nào cho thấy em là người tự lập?",
     "options": [
-      "Tự làm lấy, tự giải quyết công việc của mình, không dựa dẫm vào người khác",
-      "Không cần ai trong cuộc sống",
-      "Làm gì cũng nhờ người khác",
-      "Từ chối mọi hợp tác"
+      "Tự giặt quần áo và sắp xếp góc học tập của mình",
+      "Nhờ bố mẹ làm hộ mọi việc, kể cả bài tập",
+      "Chờ người khác nhắc mới chịu làm",
+      "Luôn dựa dẫm vào anh chị khi gặp khó khăn nhỏ"
     ],
     "correctIndex": 0,
-    "hint": "Tự làm việc của mình.",
-    "explanation": "Tự lập là tự làm lấy, tự giải quyết công việc của mình, không trông chờ, dựa dẫm vào người khác."
+    "hint": "Người tự lập tự làm việc của mình, không ỷ lại người khác.",
+    "explanation": "Tự giặt đồ, sắp xếp góc học tập là việc tự làm, thể hiện tính tự lập."
   },
   {
     "id": "CIV6_17_02",
@@ -3068,16 +3068,16 @@ export const QUESTION_BANK_CIV6 = [
     "topic": "Ôn tập cuối Học kỳ 1: Tự lập & Tự nhận thức bản thân",
     "category": "self_skills",
     "difficulty": "easy",
-    "question": "Tự nhận thức bản thân là gì?",
+    "question": "Việc làm nào giúp em tự nhận thức bản thân tốt hơn?",
     "options": [
-      "Biết nhìn nhận, đánh giá đúng về điểm mạnh, điểm yếu của chính mình",
-      "Chỉ nhìn thấy điểm yếu",
-      "Không nghĩ về bản thân",
-      "Chỉ nhìn thấy điểm mạnh"
+      "Tự đánh giá điểm mạnh, điểm yếu của mình và lắng nghe góp ý",
+      "Chỉ nghe lời khen, bỏ qua mọi lời góp ý",
+      "So sánh mình với bạn rồi tự ti",
+      "Không bao giờ suy nghĩ về bản thân"
     ],
     "correctIndex": 0,
-    "hint": "Đánh giá đúng về mình.",
-    "explanation": "Tự nhận thức bản thân là biết nhìn nhận, đánh giá đúng về đặc điểm, điểm mạnh, điểm yếu của chính mình."
+    "hint": "Tự nhận thức là hiểu rõ điểm mạnh, điểm yếu của mình.",
+    "explanation": "Biết đánh giá mình và lắng nghe góp ý giúp em hiểu rõ bản thân và tiến bộ hơn."
   },
   {
     "id": "CIV6_17_03",
@@ -6507,16 +6507,16 @@ export const QUESTION_BANK_CIV6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn GDCD 6)",
     "category": "self_skills",
     "difficulty": "easy",
-    "question": "Tự lập là gì?",
+    "question": "Tính tự lập giúp ích gì cho con người?",
     "options": [
-      "Làm gì cũng nhờ người khác",
-      "Sống một mình",
-      "Tự làm lấy, tự giải quyết công việc của mình, không dựa dẫm vào người khác",
-      "Từ chối mọi hợp tác"
+      "Giúp không cần phải học tập",
+      "Giúp tự tin, chủ động giải quyết công việc của bản thân",
+      "Giúp luôn được người khác làm hộ",
+      "Giúp tránh mọi trách nhiệm"
     ],
-    "correctIndex": 2,
-    "hint": "Tự làm việc của mình.",
-    "explanation": "Tự lập là tự làm lấy, tự giải quyết công việc của mình, không trông chờ, dựa dẫm vào người khác."
+    "correctIndex": 1,
+    "hint": "Hãy nghĩ xem người tự lập có phụ thuộc vào người khác không.",
+    "explanation": "Tự lập giúp con người tự tin, chủ động và dễ thành công trong học tập, cuộc sống."
   },
   {
     "id": "CIV6_35_04",

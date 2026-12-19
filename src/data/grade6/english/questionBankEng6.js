@@ -12,11 +12,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Nam _____ to school by bike every morning.",
     "options": [
       "go",
-      "goes",
       "going",
+      "goes",
       "is go"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Chủ ngữ \"Nam\" là ngôi thứ ba số ít.",
     "explanation": "Hiện tại đơn với ngôi thứ ba số ít: động từ thêm -es → \"goes\"."
   },
@@ -88,11 +88,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My sister and I _____ our homework in the evening.",
     "options": [
       "does",
-      "do",
       "is doing",
+      "do",
       "done"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"My sister and I\" tương đương \"We\".",
     "explanation": "\"My sister and I\" = We → dùng \"do\" trong hiện tại đơn."
   },
@@ -106,12 +106,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "Chọn từ có phần gạch chân phát âm KHÁC ba từ còn lại (/iː/):",
     "options": [
-      "school",
+      "key",
       "even",
       "eat",
-      "key"
+      "school"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "\"school\" có âm /uː/.",
     "explanation": "\"school\" phát âm /skuːl/ với âm /uː/; even, eat, key đều có âm /iː/."
   },
@@ -126,11 +126,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "She _____ her uniform every day because her school requires it.",
     "options": [
       "wear",
-      "wears",
+      "wearing",
       "is wear",
-      "wearing"
+      "wears"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Thói quen hằng ngày + ngôi thứ ba số ít.",
     "explanation": "Hiện tại đơn diễn tả thói quen; \"She\" → \"wears\"."
   },
@@ -335,11 +335,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "There _____ twenty-five students in my class.",
     "options": [
       "is",
-      "are",
+      "has",
       "be",
-      "has"
+      "are"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"twenty-five students\" là số nhiều.",
     "explanation": "\"There are\" dùng với danh từ số nhiều."
   },
@@ -410,12 +410,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "The cat is sleeping _____ the sofa.",
     "options": [
-      "on",
+      "between",
       "in",
       "of",
-      "between"
+      "on"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Con mèo nằm trên bề mặt ghế.",
     "explanation": "\"On\" chỉ vị trí trên bề mặt: \"on the sofa\"."
   },
@@ -430,11 +430,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "We cook meals in the _____.",
     "options": [
       "bathroom",
-      "kitchen",
       "bedroom",
+      "kitchen",
       "hall"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nơi nấu ăn.",
     "explanation": "\"Kitchen\" là nhà bếp - nơi nấu ăn."
   },
@@ -658,11 +658,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "There _____ not any pictures on the wall.",
     "options": [
       "is",
-      "are",
+      "does",
       "do",
-      "does"
+      "are"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"any pictures\" số nhiều.",
     "explanation": "Phủ định với danh từ số nhiều: \"There are not any pictures\"."
   },
@@ -677,11 +677,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Đồ dùng nào thuộc nhà bếp?",
     "options": [
       "Wardrobe",
-      "Fridge",
+      "Pillow",
       "Chest of drawers",
-      "Pillow"
+      "Fridge"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Đồ giữ lạnh thức ăn.",
     "explanation": "\"Fridge\" (tủ lạnh) là đồ dùng trong nhà bếp."
   },
@@ -695,12 +695,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "How many rooms _____ there in your house?",
     "options": [
-      "is",
       "are",
+      "is",
       "do",
       "have"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "\"How many rooms\" số nhiều.",
     "explanation": "\"How many + N số nhiều + are there?\" là cấu trúc hỏi số lượng."
   },
@@ -829,11 +829,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "What _____ you doing now?",
     "options": [
       "is",
-      "are",
+      "does",
       "do",
-      "does"
+      "are"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chủ ngữ \"you\".",
     "explanation": "\"You\" đi với \"are\" trong hiện tại tiếp diễn."
   },
@@ -848,11 +848,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Chọn câu dùng SAI thì hiện tại tiếp diễn:",
     "options": [
       "She is having lunch now.",
-      "I am knowing the answer.",
       "They are running fast.",
+      "I am knowing the answer.",
       "He is writing a letter."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"know\" là động từ chỉ trạng thái.",
     "explanation": "Động từ chỉ trạng thái như \"know\" không dùng ở tiếp diễn; phải là \"I know the answer.\""
   },
@@ -867,11 +867,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Nam usually goes swimming, but today he _____ badminton.",
     "options": [
       "plays",
-      "is playing",
       "play",
+      "is playing",
       "played"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"today\" đối lập với \"usually\".",
     "explanation": "\"Usually\" → hiện tại đơn; \"today\" chỉ hành động khác thường lệ đang diễn ra → hiện tại tiếp diễn."
   },
@@ -943,11 +943,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Sắp xếp: now / is / a / She / picture / drawing",
     "options": [
       "She drawing is a picture now.",
-      "She is drawing a picture now.",
+      "She is draw a picture now.",
       "Now she drawing a picture is.",
-      "She is draw a picture now."
+      "She is drawing a picture now."
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "S + be + V-ing + O + trạng ngữ.",
     "explanation": "Trật tự đúng: \"She is drawing a picture now.\""
   },
@@ -962,11 +962,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My best friend is very _____; she always helps other people.",
     "options": [
       "lazy",
-      "kind",
+      "selfish",
       "shy",
-      "selfish"
+      "kind"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Người luôn giúp người khác.",
     "explanation": "\"Kind\" nghĩa là tốt bụng."
   },
@@ -980,12 +980,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "He has _____ hair, not straight hair.",
     "options": [
-      "curly",
+      "round",
       "tall",
       "thin",
-      "round"
+      "curly"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Đối lập với \"straight\".",
     "explanation": "\"Curly\" (xoăn) đối lập với \"straight\" (thẳng)."
   },
@@ -1000,11 +1000,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "She doesn’t like talking to strangers. She is quite _____.",
     "options": [
       "confident",
-      "shy",
+      "generous",
       "funny",
-      "generous"
+      "shy"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Không thích nói với người lạ.",
     "explanation": "\"Shy\" nghĩa là nhút nhát, rụt rè."
   },
@@ -1019,11 +1019,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Nam is tall _____ his brother is short.",
     "options": [
       "so",
-      "but",
       "because",
+      "but",
       "and"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Hai ý trái ngược nhau.",
     "explanation": "\"But\" nối hai ý đối lập: cao - thấp."
   },
@@ -1076,11 +1076,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My friend has _____ eyes.",
     "options": [
       "a big blue",
-      "big blue",
       "blue big",
+      "big blue",
       "big and blue"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Trật tự tính từ: cỡ - màu; danh từ số nhiều không dùng \"a\".",
     "explanation": "Trật tự tính từ là kích cỡ trước màu sắc: \"big blue eyes\"."
   },
@@ -1094,12 +1094,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "Chọn từ TRÁI NGHĨA với \"hard-working\":",
     "options": [
-      "lazy",
+      "helpful",
       "clever",
       "active",
-      "helpful"
+      "lazy"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Trái nghĩa của \"chăm chỉ\".",
     "explanation": "\"Lazy\" (lười) là trái nghĩa của \"hard-working\" (chăm chỉ)."
   },
@@ -1132,12 +1132,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Viết lại: \"Her hair is long and black.\"",
     "options": [
-      "She has long black hair.",
+      "She has a long black hair.",
       "She has black long hair.",
       "She is long black hair.",
-      "She has a long black hair."
+      "She has long black hair."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Trật tự: chiều dài trước màu sắc.",
     "explanation": "\"has + tính từ (dài) + tính từ (màu) + hair\" → \"She has long black hair.\""
   },
@@ -1171,11 +1171,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "There _____ four people in my family.",
     "options": [
       "is",
-      "are",
       "has",
+      "are",
       "have"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"four people\" số nhiều.",
     "explanation": "\"There are\" đi với danh từ số nhiều."
   },
@@ -1189,12 +1189,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "We have PE lessons in the _____.",
     "options": [
-      "gym",
+      "kitchen",
       "library",
       "laboratory",
-      "kitchen"
+      "gym"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nơi học thể dục.",
     "explanation": "\"Gym\" là nhà thể chất - nơi học môn PE."
   },
@@ -1247,11 +1247,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Right now my brother _____ his bike in the yard.",
     "options": [
       "rides",
-      "is riding",
       "ride",
+      "is riding",
       "rode"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"Right now\" → tiếp diễn.",
     "explanation": "\"Right now\" báo hiệu hiện tại tiếp diễn: \"is riding\"."
   },
@@ -1322,12 +1322,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Viết lại: \"There are three bedrooms in my house.\"",
     "options": [
-      "My house has three bedrooms.",
+      "Three bedrooms has my house.",
       "My house have three bedrooms.",
       "My house is three bedrooms.",
-      "Three bedrooms has my house."
+      "My house has three bedrooms."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Chuyển There are → have/has.",
     "explanation": "\"My house\" số ít → \"has three bedrooms\"."
   },
@@ -1342,11 +1342,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My new house is _____ than my old one.",
     "options": [
       "big",
-      "bigger",
+      "more big",
       "biggest",
-      "more big"
+      "bigger"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "So sánh hơn của tính từ ngắn: thêm -er.",
     "explanation": "Tính từ ngắn \"big\" → \"bigger than\"."
   },
@@ -1361,11 +1361,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "The countryside is _____ than the city.",
     "options": [
       "quiet",
-      "quieter",
       "quietest",
+      "quieter",
       "more quiet"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"quiet\" là tính từ ngắn.",
     "explanation": "So sánh hơn: \"quieter than\"."
   },
@@ -1456,11 +1456,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "The traffic here is _____ than in my hometown.",
     "options": [
       "bader",
-      "worse",
+      "worst",
       "more bad",
-      "worst"
+      "worse"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"bad\" là tính từ bất quy tắc.",
     "explanation": "So sánh hơn bất quy tắc: bad → worse."
   },
@@ -1491,16 +1491,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 4: My Neighbourhood - Comparative Adjectives",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Traveling by high-speed train is much _____ than going by bicycle.",
     "options": [
-      "My village is more beautiful than yours.",
-      "My village is beautifuler than yours.",
-      "My village is more beautifuler than yours.",
-      "My village is beautiful than yours."
+      "more fast",
+      "faster",
+      "fastest",
+      "the faster"
     ],
-    "correctIndex": 0,
-    "hint": "\"beautiful\" là tính từ dài.",
-    "explanation": "Tính từ dài dùng \"more + adj + than\"."
+    "correctIndex": 1,
+    "hint": "Dùng so sánh hơn với tính từ ngắn \"fast\" sau trạng từ nhấn mạnh \"much\".",
+    "explanation": "\"Fast\" là tính từ ngắn nên dạng so sánh hơn là \"faster\" (có thể dùng \"much\" để nhấn mạnh: much faster than)."
   },
   {
     "id": "ENG6_08_10",
@@ -1551,11 +1551,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "We buy medicine at the _____.",
     "options": [
       "bakery",
-      "chemist’s",
       "butcher’s",
+      "chemist’s",
       "post office"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nơi bán thuốc.",
     "explanation": "\"Chemist’s\" là hiệu thuốc."
   },
@@ -1627,11 +1627,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Take the _____ turning on the right.",
     "options": [
       "one",
-      "first",
+      "firstly",
       "once",
-      "firstly"
+      "first"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Số thứ tự.",
     "explanation": "Chỉ đường dùng số thứ tự: \"the first turning\"."
   },
@@ -1703,11 +1703,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Sắp xếp thành câu chỉ đường: at / Turn / the / left / crossroads",
     "options": [
       "Turn the crossroads at left.",
-      "Turn left at the crossroads.",
+      "Left turn at crossroads the.",
       "At the crossroads turn the left.",
-      "Left turn at crossroads the."
+      "Turn left at the crossroads."
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Turn + hướng + at + địa điểm.",
     "explanation": "Trật tự đúng: \"Turn left at the crossroads.\""
   },
@@ -1855,11 +1855,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "There isn’t _____ milk in the fridge.",
     "options": [
       "some",
-      "any",
+      "a",
       "many",
-      "a"
+      "any"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Phủ định + danh từ không đếm được.",
     "explanation": "Phủ định dùng \"any\": \"isn’t any milk\"."
   },
@@ -1871,16 +1871,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 5: Natural Wonders - Countable / Uncountable & Some, Any",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "There isn't _____ milk in the fridge.",
     "options": [
-      "I need some informations about the trip.",
-      "I need some information about the trip.",
-      "I need any information about the trip.",
-      "I need an information about the trip."
+      "some",
+      "any",
+      "many",
+      "a"
     ],
     "correctIndex": 1,
-    "hint": "\"information\" không đếm được.",
-    "explanation": "\"Information\" là danh từ không đếm được nên không có -s và không dùng \"an\"."
+    "hint": "Câu phủ định với danh từ không đếm được thường dùng \"any\".",
+    "explanation": "Milk là danh từ không đếm được; trong câu phủ định ta dùng \"any\"."
   },
   {
     "id": "ENG6_10_10",
@@ -2007,11 +2007,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "It was the _____ day of my trip.",
     "options": [
       "goodest",
-      "best",
+      "most good",
       "better",
-      "most good"
+      "best"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"good\" bất quy tắc.",
     "explanation": "So sánh nhất bất quy tắc: good → the best."
   },
@@ -2045,11 +2045,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "We _____ bring a lot of water because the desert is very hot.",
     "options": [
       "mustn’t",
-      "must",
+      "needn’t",
       "can’t",
-      "needn’t"
+      "must"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Điều cần thiết phải làm.",
     "explanation": "\"Must\" chỉ điều bắt buộc, cần thiết."
   },
@@ -2061,16 +2061,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 5: Superlative Adjectives & Must / Mustn’t",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Mount Everest is _____ mountain in the world.",
     "options": [
-      "This is the worst weather of the year.",
-      "This is the baddest weather of the year.",
-      "This is the most bad weather of the year.",
-      "This is the worse weather of the year."
+      "the highest",
+      "higher",
+      "the higher",
+      "highest"
     ],
     "correctIndex": 0,
-    "hint": "bad → worse → worst.",
-    "explanation": "So sánh nhất của \"bad\" là \"the worst\"."
+    "hint": "So sánh nhất của tính từ ngắn: the + adj-est.",
+    "explanation": "High → the highest. Cần có \"the\" trước tính từ so sánh nhất."
   },
   {
     "id": "ENG6_11_10",
@@ -2216,11 +2216,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Chọn lời khuyên hợp lý nhất cho ngày Tết:",
     "options": [
       "You should break a plate for good luck.",
-      "You should say good things to everyone.",
+      "You shouldn’t visit relatives.",
       "You shouldn’t wear new clothes.",
-      "You shouldn’t visit relatives."
+      "You should say good things to everyone."
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Điều gì mang lại may mắn theo truyền thống?",
     "explanation": "Theo truyền thống, nói những điều tốt lành đầu năm mang lại may mắn."
   },
@@ -2272,12 +2272,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Viết lại dùng \"should\": \"It is a good idea to wish your teachers a happy new year.\"",
     "options": [
-      "You should wish your teachers a happy new year.",
-      "You shouldn’t wish your teachers a happy new year.",
       "You must wish your teachers a happy new year.",
+      "You shouldn’t wish your teachers a happy new year.",
+      "You should wish your teachers a happy new year.",
       "You can wish your teachers a happy new year."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "\"It is a good idea to\" = lời khuyên nên làm.",
     "explanation": "\"It is a good idea to V\" chuyển thành \"You should + V\"."
   },
@@ -2330,11 +2330,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Tet is the Vietnamese _____ New Year.",
     "options": [
       "Solar",
-      "Lunar",
       "Western",
+      "Lunar",
       "School"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Tết theo lịch âm.",
     "explanation": "Tết là \"Lunar New Year\" - năm mới âm lịch."
   },
@@ -2405,12 +2405,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "We _____ our ancestors at Tet to show respect.",
     "options": [
-      "worship",
-      "watch",
       "wash",
+      "watch",
+      "worship",
       "want"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Thờ cúng tổ tiên.",
     "explanation": "\"Worship\" nghĩa là thờ cúng."
   },
@@ -2443,12 +2443,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Điền từ: \"At Tet, people give each other their best _____ for the new year.\"",
     "options": [
-      "wishes",
+      "wished",
       "wish",
       "wishing",
-      "wished"
+      "wishes"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Danh từ số nhiều sau \"best\".",
     "explanation": "\"Best wishes\" là cụm cố định ở dạng số nhiều."
   },
@@ -2482,11 +2482,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Sa Pa is _____ than Ha Noi in winter.",
     "options": [
       "cold",
-      "colder",
+      "more cold",
       "coldest",
-      "more cold"
+      "colder"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "So sánh hơn tính từ ngắn.",
     "explanation": "\"Cold\" → \"colder than\"."
   },
@@ -2538,12 +2538,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "We can watch films at the _____.",
     "options": [
-      "cinema",
+      "market",
       "museum",
       "stadium",
-      "market"
+      "cinema"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nơi xem phim.",
     "explanation": "\"Cinema\" là rạp chiếu phim."
   },
@@ -2577,11 +2577,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "How much _____ do we need for the cake?",
     "options": [
       "eggs",
-      "flour",
       "apples",
+      "flour",
       "candles"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"How much\" đi với danh từ không đếm được.",
     "explanation": "\"Flour\" (bột) là danh từ không đếm được, phù hợp với \"How much\"."
   },
@@ -2612,16 +2612,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Review 2: Units 4-6 (Consolidation)",
     "category": "vocabulary",
     "difficulty": "medium",
-    "question": "Chọn từ KHÔNG cùng nhóm:",
+    "question": "Which of the following is NOT a natural wonder?",
     "options": [
+      "cinema",
+      "waterfall",
       "cave",
-      "island",
-      "bay",
-      "helmet"
+      "desert"
     ],
-    "correctIndex": 3,
-    "hint": "Ba từ đầu là địa hình tự nhiên.",
-    "explanation": "\"Helmet\" (mũ bảo hiểm) là vật dụng, ba từ còn lại là địa hình tự nhiên."
+    "correctIndex": 0,
+    "hint": "Kỳ quan thiên nhiên là những thứ do tự nhiên tạo ra.",
+    "explanation": "Cinema (rạp chiếu phim) do con người xây dựng; waterfall, cave, desert là cảnh quan thiên nhiên."
   },
   {
     "id": "ENG6_14_09",
@@ -2672,11 +2672,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My mother _____ dinner in the kitchen at the moment.",
     "options": [
       "cooks",
-      "is cooking",
+      "cooked",
       "cook",
-      "cooked"
+      "is cooking"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"at the moment\" → tiếp diễn.",
     "explanation": "\"At the moment\" báo hiệu hiện tại tiếp diễn."
   },
@@ -2691,11 +2691,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "They _____ TV every evening after dinner.",
     "options": [
       "watches",
-      "watch",
+      "watched",
       "are watching",
-      "watched"
+      "watch"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"every evening\" → hiện tại đơn, chủ ngữ \"They\".",
     "explanation": "Thói quen hằng ngày, chủ ngữ số nhiều → \"watch\"."
   },
@@ -2729,11 +2729,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "This exercise is _____ than the last one.",
     "options": [
       "easy",
-      "easier",
+      "more easy",
       "easiest",
-      "more easy"
+      "easier"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tính từ kết thúc -y đổi y thành i + er.",
     "explanation": "\"Easy\" → \"easier than\"."
   },
@@ -2748,11 +2748,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Nam _____ football now, but he usually _____ badminton.",
     "options": [
       "plays / is playing",
-      "is playing / plays",
+      "is playing / is playing",
       "plays / plays",
-      "is playing / is playing"
+      "is playing / plays"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"now\" → tiếp diễn; \"usually\" → hiện tại đơn.",
     "explanation": "Hành động đang diễn ra dùng tiếp diễn, thói quen dùng hiện tại đơn."
   },
@@ -2805,11 +2805,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Whose bag is this? - It is _____.",
     "options": [
       "Mai",
-      "Mai’s",
+      "of Mai",
       "Mais",
-      "of Mai"
+      "Mai’s"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Sở hữu cách.",
     "explanation": "Trả lời \"Whose\" dùng sở hữu cách: \"It is Mai’s.\""
   },
@@ -2842,12 +2842,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Sắp xếp: my / than / is / brother / taller / I / am",
     "options": [
-      "My brother is taller than I am.",
+      "My brother is than taller I am.",
       "My brother taller is than I am.",
       "Taller my brother is than I am.",
-      "My brother is than taller I am."
+      "My brother is taller than I am."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "S + be + adj-er + than + S + be.",
     "explanation": "Trật tự đúng: \"My brother is taller than I am.\""
   },
@@ -2862,11 +2862,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "\"My school day starts at 7 a.m. and finishes at 11.30 a.m.\" Buổi học kéo dài bao lâu?",
     "options": [
       "Three hours",
-      "Four and a half hours",
       "Four hours",
+      "Four and a half hours",
       "Five hours"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Từ 7:00 đến 11:30.",
     "explanation": "Từ 7 a.m. đến 11.30 a.m. là 4 tiếng 30 phút."
   },
@@ -2881,11 +2881,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "\"My favourite room is the living room because my family watches TV together there.\" Vì sao bạn ấy thích phòng khách?",
     "options": [
       "It is the biggest room.",
-      "The family watches TV together there.",
       "It has a big window.",
+      "The family watches TV together there.",
       "It is very quiet."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Chú ý từ \"because\".",
     "explanation": "Lý do được nêu sau \"because\": cả nhà cùng xem TV ở đó."
   },
@@ -2900,11 +2900,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Điền từ thích hợp: \"My best friend _____ funny and kind.\"",
     "options": [
       "are",
-      "is",
+      "am",
       "be",
-      "am"
+      "is"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chủ ngữ số ít.",
     "explanation": "\"My best friend\" số ít → \"is\"."
   },
@@ -2919,11 +2919,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Nối câu: \"I like my neighbourhood _____ it is peaceful.\"",
     "options": [
       "but",
-      "because",
       "so",
+      "because",
       "or"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Nêu lý do.",
     "explanation": "\"Because\" nối câu chỉ nguyên nhân."
   },
@@ -3071,11 +3071,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Chọn từ có trọng âm ở âm tiết thứ NHẤT:",
     "options": [
       "between",
-      "bedroom",
       "about",
+      "bedroom",
       "behind"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Danh từ ghép nhấn âm đầu.",
     "explanation": "\"Bedroom\" là danh từ ghép nên nhấn âm thứ nhất."
   },
@@ -3089,12 +3089,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "Chọn từ có đuôi -ed phát âm /t/:",
     "options": [
-      "looked",
+      "opened",
       "played",
       "visited",
-      "opened"
+      "looked"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Sau âm vô thanh /k/.",
     "explanation": "\"looked\" phát âm /lʊkt/ vì đứng sau âm vô thanh /k/."
   },
@@ -3109,11 +3109,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "\"My grandmother is very _____; she gives us presents all the time.\"",
     "options": [
       "mean",
-      "generous",
+      "shy",
       "lazy",
-      "shy"
+      "generous"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Người hay tặng quà.",
     "explanation": "\"Generous\" nghĩa là rộng lượng, hào phóng."
   },
@@ -3146,12 +3146,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "Từ nào có nghĩa \"toà nhà rất cao\"?",
     "options": [
-      "skyscraper",
+      "hut",
       "stilt house",
       "cottage",
-      "hut"
+      "skyscraper"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Toà nhà rất cao.",
     "explanation": "\"Skyscraper\" là toà nhà cao tầng chọc trời."
   },
@@ -3163,16 +3163,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Ôn tập HK1: Phonetics & Vocabulary Revision",
     "category": "phonetics",
     "difficulty": "medium",
-    "question": "Chọn từ có trọng âm KHÁC ba từ còn lại:",
+    "question": "Which word has the stress on the FIRST syllable?",
     "options": [
-      "computer",
-      "library",
-      "history",
-      "subject"
+      "polite",
+      "decide",
+      "enjoy",
+      "careful"
     ],
-    "correctIndex": 0,
-    "hint": "\"computer\" nhấn âm thứ hai.",
-    "explanation": "\"Computer\" /kəmˈpjuːtə/ nhấn âm 2; ba từ còn lại nhấn âm 1."
+    "correctIndex": 3,
+    "hint": "Động từ hai âm tiết thường nhấn âm thứ hai, tính từ đuôi -ful nhấn âm đầu.",
+    "explanation": "Careful /ˈkeəfl/ nhấn âm tiết thứ nhất; polite, enjoy, decide nhấn âm thứ hai."
   },
   {
     "id": "ENG6_17_08",
@@ -3223,11 +3223,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "\"Please _____ the light when you leave the room.\"",
     "options": [
       "turn on",
-      "turn off",
+      "turn into",
       "turn up",
-      "turn into"
+      "turn off"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Rời khỏi phòng thì làm gì với đèn?",
     "explanation": "\"Turn off\" nghĩa là tắt - hợp lý khi rời khỏi phòng."
   },
@@ -3242,11 +3242,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My brother _____ up at 6 o’clock every day.",
     "options": [
       "get",
-      "gets",
+      "got",
       "is getting",
-      "got"
+      "gets"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Ngôi thứ ba số ít, hiện tại đơn.",
     "explanation": "\"My brother\" → \"gets up\"."
   },
@@ -3261,11 +3261,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "There _____ two bathrooms in my house.",
     "options": [
       "is",
-      "are",
+      "have",
       "has",
-      "have"
+      "are"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"two bathrooms\" số nhiều.",
     "explanation": "\"There are\" đi với danh từ số nhiều."
   },
@@ -3337,11 +3337,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "How _____ students are there in your school?",
     "options": [
       "much",
-      "many",
       "a lot",
+      "many",
       "little"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"students\" đếm được số nhiều.",
     "explanation": "\"How many\" đi với danh từ đếm được số nhiều."
   },
@@ -3470,11 +3470,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "I like cartoons _____ my sister prefers game shows.",
     "options": [
       "so",
-      "but",
+      "and",
       "because",
-      "and"
+      "but"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Hai ý trái ngược.",
     "explanation": "\"But\" nối hai ý đối lập."
   },
@@ -3546,11 +3546,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "_____ presents the programme \"Discovery\"? - Mr Nam.",
     "options": [
       "What",
-      "Who",
+      "Where",
       "Which",
-      "Where"
+      "Who"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Trả lời là một người.",
     "explanation": "\"Who\" dùng để hỏi về người."
   },
@@ -3564,12 +3564,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "A programme that shows real life and facts is a _____.",
     "options": [
-      "documentary",
+      "drama",
       "cartoon",
       "comedy",
-      "drama"
+      "documentary"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Chương trình về đời thực.",
     "explanation": "\"Documentary\" là phim tài liệu."
   },
@@ -3584,11 +3584,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "I don’t like that channel _____ it has too many advertisements.",
     "options": [
       "so",
-      "because",
+      "although",
       "but",
-      "although"
+      "because"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nêu lý do không thích.",
     "explanation": "\"Because\" nêu nguyên nhân: vì có quá nhiều quảng cáo."
   },
@@ -3698,11 +3698,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Chương trình nào giúp em học về động vật ở châu Phi?",
     "options": [
       "A comedy",
-      "A documentary",
+      "A talk show",
       "A game show",
-      "A talk show"
+      "A documentary"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chương trình cung cấp kiến thức thực tế.",
     "explanation": "\"Documentary\" cung cấp kiến thức thực tế về động vật."
   },
@@ -3961,16 +3961,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 8: Sports and Games - Past Simple",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "She _____ her homework last night because she was tired.",
     "options": [
-      "He didn’t went to the gym yesterday.",
-      "He didn’t go to the gym yesterday.",
-      "He didn’t goes to the gym yesterday.",
-      "He not went to the gym yesterday."
+      "didn't did",
+      "doesn't do",
+      "didn't do",
+      "not did"
     ],
-    "correctIndex": 1,
-    "hint": "Sau \"didn’t\" là V nguyên mẫu.",
-    "explanation": "\"Didn’t + V nguyên mẫu\" → \"didn’t go\"."
+    "correctIndex": 2,
+    "hint": "Có \"last night\" nên dùng thì quá khứ đơn; phủ định dùng didn't + V nguyên mẫu.",
+    "explanation": "Quá khứ đơn phủ định: S + didn't + V (nguyên mẫu) → didn't do."
   },
   {
     "id": "ENG6_21_10",
@@ -4021,11 +4021,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "_____ run in the corridor!",
     "options": [
       "Not",
-      "Don’t",
+      "Doesn’t",
       "No",
-      "Doesn’t"
+      "Don’t"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Mệnh lệnh phủ định.",
     "explanation": "Mệnh lệnh phủ định dùng \"Don’t + V\"."
   },
@@ -4116,11 +4116,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "_____ be late for the match!",
     "options": [
       "Not",
-      "Don’t",
       "No",
+      "Don’t",
       "Never to"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Mệnh lệnh phủ định với \"be\".",
     "explanation": "\"Don’t be late!\" là mệnh lệnh phủ định đúng."
   },
@@ -4191,12 +4191,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "I _____ never been to London.",
     "options": [
-      "have",
-      "has",
       "had",
+      "has",
+      "have",
       "am"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Chủ ngữ \"I\".",
     "explanation": "\"I/you/we/they + have\"; \"I have never been...\"."
   },
@@ -4211,11 +4211,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "She _____ visited three countries so far.",
     "options": [
       "have",
-      "has",
+      "is",
       "had",
-      "is"
+      "has"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chủ ngữ \"She\".",
     "explanation": "Ngôi thứ ba số ít dùng \"has\" trong hiện tại hoàn thành."
   },
@@ -4248,12 +4248,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "The Eiffel Tower is a famous _____ in Paris.",
     "options": [
-      "landmark",
-      "landscape",
       "land",
+      "landscape",
+      "landmark",
       "landing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Địa danh nổi tiếng.",
     "explanation": "\"Landmark\" là địa danh, thắng cảnh nổi tiếng."
   },
@@ -4324,12 +4324,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "Tokyo is the _____ of Japan.",
     "options": [
-      "capital",
+      "country",
       "capitol",
       "city hall",
-      "country"
+      "capital"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Thủ đô.",
     "explanation": "\"Capital\" nghĩa là thủ đô."
   },
@@ -4341,16 +4341,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 9: Cities of the World - Present Perfect",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "I _____ never been to Paris.",
     "options": [
-      "I have seen that film last week.",
-      "I saw that film last week.",
-      "I have saw that film last week.",
-      "I seen that film last week."
+      "has",
+      "did",
+      "am",
+      "have"
     ],
-    "correctIndex": 1,
-    "hint": "\"last week\" là thời gian xác định trong quá khứ.",
-    "explanation": "Thời gian xác định trong quá khứ dùng quá khứ đơn."
+    "correctIndex": 3,
+    "hint": "Present Perfect: have/has + V3; chủ ngữ \"I\" đi với \"have\".",
+    "explanation": "Với chủ ngữ I, ta dùng \"have\" trong thì hiện tại hoàn thành: I have never been..."
   },
   {
     "id": "ENG6_23_10",
@@ -4382,11 +4382,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "This book is _____. I bought it yesterday.",
     "options": [
       "my",
-      "mine",
       "me",
+      "mine",
       "I"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Đại từ sở hữu đứng một mình.",
     "explanation": "\"Mine\" là đại từ sở hữu, đứng độc lập không cần danh từ."
   },
@@ -4420,11 +4420,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Whose bags are these? - They are _____.",
     "options": [
       "our",
-      "ours",
       "us",
+      "ours",
       "we"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Đại từ sở hữu của \"we\".",
     "explanation": "Đại từ sở hữu của \"we\" là \"ours\"."
   },
@@ -4439,11 +4439,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Tokyo is one of the _____ cities in the world.",
     "options": [
       "busier",
-      "busiest",
+      "busy",
       "most busy",
-      "busy"
+      "busiest"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "So sánh nhất của \"busy\".",
     "explanation": "\"Busy\" kết thúc -y → \"the busiest\"."
   },
@@ -4477,11 +4477,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Sydney has the _____ opera house in the world.",
     "options": [
       "famousest",
-      "most famous",
+      "famous",
       "more famous",
-      "famous"
+      "most famous"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"famous\" là tính từ dài.",
     "explanation": "So sánh nhất tính từ dài: \"the most famous\"."
   },
@@ -4496,11 +4496,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "_____ is your address? - 25 Le Loi Street.",
     "options": [
       "Whose",
-      "What",
+      "Who",
       "Which",
-      "Who"
+      "What"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Hỏi thông tin địa chỉ.",
     "explanation": "\"What is your address?\" là cách hỏi địa chỉ."
   },
@@ -4515,11 +4515,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "This is the _____ building in the city.",
     "options": [
       "taller",
-      "tallest",
+      "tall",
       "most tall",
-      "tall"
+      "tallest"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "So sánh nhất tính từ ngắn.",
     "explanation": "\"Tall\" → \"the tallest\"."
   },
@@ -4531,16 +4531,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 9: Possessive Pronouns & Superlatives Review",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "That bike belongs to me. It is _____.",
     "options": [
-      "Its a beautiful city and its streets are clean.",
-      "It’s a beautiful city and it’s streets are clean.",
-      "Its a beautiful city and it’s streets are clean.",
-      "It’s a beautiful city and its streets are clean."
+      "my",
+      "me",
+      "mine",
+      "myself"
     ],
-    "correctIndex": 3,
-    "hint": "\"It’s\" = it is; \"its\" = của nó.",
-    "explanation": "\"It’s\" là viết tắt của \"it is\"; \"its\" là tính từ sở hữu."
+    "correctIndex": 2,
+    "hint": "Cần đại từ sở hữu đứng một mình, không đi kèm danh từ.",
+    "explanation": "Đại từ sở hữu của I là \"mine\" (my + danh từ → mine)."
   },
   {
     "id": "ENG6_24_10",
@@ -4591,11 +4591,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "_____ turn off your phone in the cinema!",
     "options": [
       "Not",
-      "Don’t forget to",
       "No",
+      "Don’t forget to",
       "Doesn’t"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Mệnh lệnh nhắc nhở.",
     "explanation": "\"Don’t forget to + V\" nghĩa là đừng quên làm gì."
   },
@@ -4628,12 +4628,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "My favourite programme is a _____ about wild animals.",
     "options": [
-      "documentary",
+      "comedy",
       "cartoon",
       "game show",
-      "comedy"
+      "documentary"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Chương trình về động vật hoang dã.",
     "explanation": "\"Documentary\" là phim tài liệu."
   },
@@ -4686,11 +4686,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "My sister _____ karate every Saturday.",
     "options": [
       "plays",
-      "does",
       "goes",
+      "does",
       "makes"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Võ thuật đi với \"do\".",
     "explanation": "\"Do karate\" là cụm đúng cho môn võ."
   },
@@ -4838,11 +4838,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Our future house _____ have solar panels on the roof.",
     "options": [
       "wills",
-      "will",
+      "is will",
       "will to",
-      "is will"
+      "will"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"will + V\" nguyên mẫu.",
     "explanation": "\"Will\" là modal verb, đi với V nguyên mẫu không \"to\"."
   },
@@ -4911,16 +4911,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 10: Our Houses in the Future - Will / Might",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Look at the dark clouds. It _____ rain later.",
     "options": [
-      "I think robots will helping us at home.",
-      "I think robots will help us at home.",
-      "I think robots will to help us at home.",
-      "I think robots wills help us at home."
+      "mights",
+      "might be to",
+      "might to",
+      "might"
     ],
-    "correctIndex": 1,
-    "hint": "Sau \"will\" là V nguyên mẫu.",
-    "explanation": "\"Will + V nguyên mẫu\" → \"will help\"."
+    "correctIndex": 3,
+    "hint": "Might là động từ khuyết thiếu, theo sau là động từ nguyên mẫu không \"to\".",
+    "explanation": "Might + V (nguyên mẫu) diễn tả khả năng có thể xảy ra: It might rain."
   },
   {
     "id": "ENG6_26_10",
@@ -5066,11 +5066,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Thiết bị nào làm mát phòng?",
     "options": [
       "Heater",
-      "Air conditioner",
+      "Oven",
       "Kettle",
-      "Oven"
+      "Air conditioner"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Làm mát phòng.",
     "explanation": "\"Air conditioner\" là máy điều hoà làm mát."
   },
@@ -5085,11 +5085,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Robots _____ able to cook dinner in the future.",
     "options": [
       "will",
-      "will be",
+      "will being",
       "are",
-      "will being"
+      "will be"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"be able to\" sau \"will\".",
     "explanation": "\"Will be able to + V\" diễn tả khả năng trong tương lai."
   },
@@ -5122,12 +5122,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Viết lại: \"It is possible that we will have flying cars.\"",
     "options": [
-      "We might have flying cars.",
-      "We will have flying cars for sure.",
       "We must have flying cars.",
+      "We will have flying cars for sure.",
+      "We might have flying cars.",
       "We can have flying cars."
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "\"It is possible that\" = might.",
     "explanation": "\"It is possible that + will\" tương đương \"might + V\"."
   },
@@ -5291,16 +5291,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 11: Our Greener World - Conditional Sentences Type 1",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "If we recycle more, we _____ the environment.",
     "options": [
-      "If we will save water, we will help the Earth.",
-      "If we save water, we will help the Earth.",
-      "If we save water, we help the Earth will.",
-      "If we saved water, we will help the Earth."
+      "will protect",
+      "would protected",
+      "protecting",
+      "protected"
     ],
-    "correctIndex": 1,
-    "hint": "Vế if: hiện tại đơn; vế chính: will + V.",
-    "explanation": "Câu điều kiện loại 1 đúng: \"If we save water, we will help the Earth.\""
+    "correctIndex": 0,
+    "hint": "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V.",
+    "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng will + V nguyên mẫu: will protect."
   },
   {
     "id": "ENG6_28_10",
@@ -5408,11 +5408,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Turning off the lights helps _____ electricity.",
     "options": [
       "waste",
-      "save",
+      "lose",
       "spend",
-      "lose"
+      "save"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tắt đèn giúp làm gì với điện?",
     "explanation": "\"Save electricity\" nghĩa là tiết kiệm điện."
   },
@@ -5465,11 +5465,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "We should use less plastic _____ protect the environment.",
     "options": [
       "for",
-      "to",
+      "because",
       "so",
-      "because"
+      "to"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chỉ mục đích.",
     "explanation": "\"To + V\" chỉ mục đích: \"to protect the environment\"."
   },
@@ -5521,12 +5521,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "A robot _____ lift very heavy things.",
     "options": [
-      "can",
-      "cans",
       "to can",
+      "cans",
+      "can",
       "canning"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Khả năng hiện tại.",
     "explanation": "\"Can + V\" diễn tả khả năng."
   },
@@ -5560,11 +5560,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "In the future, robots _____ able to teach children.",
     "options": [
       "will",
-      "will be",
+      "can",
       "are",
-      "can"
+      "will be"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"be able to\" sau \"will\".",
     "explanation": "\"Will be able to + V\" diễn tả khả năng tương lai."
   },
@@ -5579,11 +5579,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "A _____ robot works in a factory.",
     "options": [
       "home",
-      "worker",
       "teaching",
+      "worker",
       "doctor"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Robot làm việc trong nhà máy.",
     "explanation": "\"Worker robot\" là robot công nhân."
   },
@@ -5616,12 +5616,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "Robots _____ do everything humans can do.",
     "options": [
-      "can’t",
+      "don’t can",
       "can not to",
       "no can",
-      "don’t can"
+      "can’t"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Phủ định của \"can\".",
     "explanation": "\"Can’t\" (cannot) là dạng phủ định đúng."
   },
@@ -5655,11 +5655,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "When I was six, I _____ swim very well.",
     "options": [
       "can",
-      "could",
+      "am able",
       "will can",
-      "am able"
+      "could"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Khả năng trong quá khứ.",
     "explanation": "\"Could\" diễn tả khả năng trong quá khứ."
   },
@@ -5671,16 +5671,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Unit 12: Robots - Can / Could / Will Be Able To",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG:",
+    "question": "Robots _____ do dangerous jobs for us in the future.",
     "options": [
-      "Robots will can help us in the future.",
-      "Robots will be able to help us in the future.",
-      "Robots will able to help us in the future.",
-      "Robots can will help us in the future."
+      "will can",
+      "are able to will",
+      "will be able to",
+      "can to"
     ],
-    "correctIndex": 1,
-    "hint": "Không dùng hai modal liền nhau.",
-    "explanation": "Không dùng \"will can\"; phải dùng \"will be able to\"."
+    "correctIndex": 2,
+    "hint": "Nói về khả năng trong tương lai dùng will be able to.",
+    "explanation": "Can không đi sau will; thay bằng \"be able to\": will be able to + V."
   },
   {
     "id": "ENG6_30_10",
@@ -5711,12 +5711,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "easy",
     "question": "A home robot can do the _____ like washing and cleaning.",
     "options": [
-      "housework",
+      "paperwork",
       "homework",
       "schoolwork",
-      "paperwork"
+      "housework"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Việc nhà.",
     "explanation": "\"Housework\" là việc nhà."
   },
@@ -5750,11 +5750,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "A teaching robot can _____ students new words.",
     "options": [
       "learn",
-      "teach",
+      "read",
       "study",
-      "read"
+      "teach"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Robot dạy học sinh.",
     "explanation": "\"Teach somebody something\" nghĩa là dạy ai điều gì."
   },
@@ -5769,11 +5769,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Robots can help us, _____ they cannot think like humans.",
     "options": [
       "and",
-      "but",
       "so",
+      "but",
       "because"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Hai ý trái ngược.",
     "explanation": "\"But\" nối hai ý đối lập."
   },
@@ -5787,12 +5787,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "A robot that guards a building is a _____ robot.",
     "options": [
-      "security",
+      "doctor",
       "space",
       "worker",
-      "doctor"
+      "security"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Robot bảo vệ.",
     "explanation": "\"Security robot\" là robot an ninh, bảo vệ."
   },
@@ -5845,11 +5845,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Robots are useful _____ they never get tired.",
     "options": [
       "but",
-      "because",
+      "or",
       "although",
-      "or"
+      "because"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Nêu lý do hữu ích.",
     "explanation": "\"Because\" nêu nguyên nhân: vì chúng không bao giờ mệt."
   },
@@ -5902,11 +5902,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "If we recycle more, we _____ less rubbish.",
     "options": [
       "have",
-      "will have",
+      "having",
       "had",
-      "having"
+      "will have"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Điều kiện loại 1, mệnh đề chính.",
     "explanation": "Mệnh đề chính của điều kiện loại 1 dùng \"will + V\"."
   },
@@ -5940,11 +5940,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Robots _____ speak many languages in the future.",
     "options": [
       "will able to",
-      "will be able to",
+      "able to",
       "can will",
-      "able to"
+      "will be able to"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Khả năng tương lai.",
     "explanation": "\"Will be able to + V\" diễn tả khả năng tương lai."
   },
@@ -5996,12 +5996,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "If you _____ water, you will help the planet.",
     "options": [
-      "save",
+      "saving",
       "will save",
       "saved",
-      "saving"
+      "save"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Vế \"if\" dùng hiện tại đơn.",
     "explanation": "Vế \"if\" ở điều kiện loại 1 dùng hiện tại đơn."
   },
@@ -6015,12 +6015,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "medium",
     "question": "A house that floats on water is a _____.",
     "options": [
-      "houseboat",
+      "villa",
       "motorhome",
       "smart house",
-      "villa"
+      "houseboat"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "Nhà nổi trên nước.",
     "explanation": "\"Houseboat\" là nhà thuyền."
   },
@@ -6072,12 +6072,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Viết lại: \"Perhaps my family will buy a home robot.\"",
     "options": [
-      "My family might buy a home robot.",
+      "My family might buying a home robot.",
       "My family will might buy a home robot.",
       "My family might to buy a home robot.",
-      "My family might buying a home robot."
+      "My family might buy a home robot."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "\"Perhaps ... will\" = might.",
     "explanation": "\"Perhaps + will\" tương đương \"might + V\"."
   },
@@ -6092,11 +6092,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "She _____ her homework two hours ago.",
     "options": [
       "finishes",
-      "finished",
+      "will finish",
       "has finished",
-      "will finish"
+      "finished"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "\"two hours ago\" → quá khứ đơn.",
     "explanation": "\"Ago\" báo hiệu quá khứ đơn."
   },
@@ -6225,11 +6225,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "This exercise is _____ difficult than that one.",
     "options": [
       "much",
-      "more",
+      "many",
       "most",
-      "many"
+      "more"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Tính từ dài.",
     "explanation": "\"Difficult\" là tính từ dài → \"more difficult than\"."
   },
@@ -6241,16 +6241,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Ôn tập HK2: Tenses & Structures Mastery",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG hoàn toàn:",
+    "question": "My sister _____ in Da Nang since 2020.",
     "options": [
-      "If we don’t save water, we will have problems.",
-      "If we won’t save water, we will have problems.",
-      "If we don’t save water, we have problems will.",
-      "If we didn’t save water, we will have problems."
+      "lived",
+      "lives",
+      "is living",
+      "has lived"
     ],
-    "correctIndex": 0,
-    "hint": "Vế if: hiện tại đơn phủ định; vế chính: will.",
-    "explanation": "\"If we don’t save water, we will have problems.\" là điều kiện loại 1 đúng."
+    "correctIndex": 3,
+    "hint": "\"since 2020\" là dấu hiệu của thì hiện tại hoàn thành.",
+    "explanation": "Since + mốc thời gian → have/has + V3. Chủ ngữ số ít: has lived."
   },
   {
     "id": "ENG6_33_10",
@@ -6263,11 +6263,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Sắp xếp: has / never / She / to / been / Japan",
     "options": [
       "She never has been to Japan.",
-      "She has never been to Japan.",
       "She has been never to Japan.",
+      "She has never been to Japan.",
       "Never she has been to Japan."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "S + have/has + never + V3.",
     "explanation": "Trật tự đúng: \"She has never been to Japan.\""
   },
@@ -6279,16 +6279,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Ôn tập HK2: Reading, Writing & Phonetics",
     "category": "phonetics",
     "difficulty": "easy",
-    "question": "Chọn từ có đuôi -ed phát âm /ɪd/:",
+    "question": "Choose the word whose -ed ending is pronounced /ɪd/:",
     "options": [
-      "recycled",
-      "reduced",
-      "planted",
-      "cleaned"
+      "closed",
+      "helped",
+      "needed",
+      "watched"
     ],
     "correctIndex": 2,
-    "hint": "Sau âm /t/.",
-    "explanation": "\"planted\" phát âm /ɪd/ vì gốc kết thúc bằng âm /t/."
+    "hint": "Đuôi -ed đọc /ɪd/ sau các âm /t/ và /d/.",
+    "explanation": "Needed kết thúc bằng /d/ nên -ed đọc /ɪd/; closed đọc /d/, helped và watched đọc /t/."
   },
   {
     "id": "ENG6_34_02",
@@ -6301,11 +6301,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Điền liên từ: \"I want to help the environment, _____ I ride my bike to school.\"",
     "options": [
       "but",
-      "so",
+      "although",
       "because",
-      "although"
+      "so"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Chỉ kết quả.",
     "explanation": "\"So\" chỉ kết quả: vì muốn giúp môi trường nên đi xe đạp."
   },
@@ -6336,16 +6336,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Ôn tập HK2: Reading, Writing & Phonetics",
     "category": "phonetics",
     "difficulty": "easy",
-    "question": "Chọn từ có trọng âm ở âm tiết thứ HAI:",
+    "question": "Which word is stressed on the SECOND syllable?",
     "options": [
-      "robot",
-      "future",
-      "recycle",
-      "rubbish"
+      "garden",
+      "visit",
+      "water",
+      "invite"
     ],
-    "correctIndex": 2,
-    "hint": "Từ nào nhấn âm giữa?",
-    "explanation": "\"Recycle\" /riːˈsaɪkl/ nhấn âm thứ hai."
+    "correctIndex": 3,
+    "hint": "Động từ hai âm tiết thường nhấn âm tiết thứ hai.",
+    "explanation": "Invite /ɪnˈvaɪt/ nhấn âm thứ hai; garden, visit, water nhấn âm thứ nhất."
   },
   {
     "id": "ENG6_34_05",
@@ -6358,11 +6358,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Viết lại: \"We must not waste water.\"",
     "options": [
       "We should waste water.",
-      "We mustn’t waste water.",
       "We can waste water.",
+      "We mustn’t waste water.",
       "We needn’t waste water."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"must not\" viết tắt.",
     "explanation": "\"Must not\" viết tắt là \"mustn’t\", nghĩa không đổi."
   },
@@ -6491,11 +6491,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "If we plant trees, our school _____ more beautiful.",
     "options": [
       "is",
-      "will be",
       "was",
+      "will be",
       "being"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "Điều kiện loại 1.",
     "explanation": "Mệnh đề chính dùng \"will be\"."
   },
@@ -6548,11 +6548,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "This is the _____ interesting book I have ever read.",
     "options": [
       "more",
-      "most",
       "much",
+      "most",
       "very"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "hint": "\"ever\" + so sánh nhất tính từ dài.",
     "explanation": "\"The most interesting ... I have ever read\" là cấu trúc so sánh nhất."
   },
@@ -6567,11 +6567,11 @@ export const QUESTION_BANK_ENG6 = [
     "question": "Robots _____ be able to drive cars in the future.",
     "options": [
       "can",
-      "will",
+      "do",
       "are",
-      "do"
+      "will"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "hint": "Khả năng tương lai.",
     "explanation": "\"Will be able to + V\" diễn tả khả năng tương lai."
   },
@@ -6621,16 +6621,16 @@ export const QUESTION_BANK_ENG6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Tiếng Anh 6)",
     "category": "grammar",
     "difficulty": "hard",
-    "question": "Chọn câu ĐÚNG hoàn toàn:",
+    "question": "How many students _____ in your class?",
     "options": [
-      "She has went to Sa Pa twice.",
-      "She has gone to Sa Pa twice.",
-      "She has been to Sa Pa twice.",
-      "She have been to Sa Pa twice."
+      "there are",
+      "are there",
+      "is there",
+      "are they"
     ],
-    "correctIndex": 2,
-    "hint": "\"have/has been to\" diễn tả đã từng đến và đã về.",
-    "explanation": "\"Has been to + nơi\" diễn tả trải nghiệm; \"has gone to\" nghĩa là đã đi và còn ở đó."
+    "correctIndex": 1,
+    "hint": "Câu hỏi với \"How many + danh từ số nhiều\" dùng cấu trúc \"are there\".",
+    "explanation": "Câu hỏi số lượng: How many + N số nhiều + are there ...?"
   },
   {
     "id": "ENG6_35_10",
@@ -6642,12 +6642,12 @@ export const QUESTION_BANK_ENG6 = [
     "difficulty": "hard",
     "question": "Viết lại: \"No student in my class is more hard-working than Mai.\"",
     "options": [
-      "Mai is the most hard-working student in my class.",
+      "Mai is the hard-workingest student in my class.",
       "Mai is more hard-working student in my class.",
       "Mai is not hard-working in my class.",
-      "Mai is the hard-workingest student in my class."
+      "Mai is the most hard-working student in my class."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "hint": "\"No ... more ... than\" = so sánh nhất.",
     "explanation": "Không ai chăm hơn Mai → \"Mai is the most hard-working student in my class.\""
   }

@@ -1472,16 +1472,16 @@ export const STAGE_4_TV_QUESTIONS = [
     "topic": "Đề thi HK2",
     "category": "spelling",
     "difficulty": "hard",
-    "question": "Dãy từ nào dưới đây viết ĐÚNG CHÍNH TẢ toàn bộ?",
+    "question": "Chọn nhóm từ viết ĐÚNG chính tả với phụ âm đầu ch/tr và s/x:",
     "options": [
-      "Siêng lăng, xuất sắc, san sẻ, rực dỡ",
-      "Xiêng năng, suất sắc, san sẻ, dìn dữ",
-      "Siêng năng, xuất xắc, xan xẻ, gìn giữ",
-      "Siêng năng, xuất sắc, san sẻ, gìn giữ, rực rỡ"
+      "Chong sáng, sẻ chia, chung thành",
+      "Trong sáng, xẻ chia, trung thành",
+      "Trong sáng, sẻ chia, trung thành",
+      "Chong sáng, xẻ chia, chung thành"
     ],
-    "correctIndex": 3,
-    "hint": "Siêng năng (s - n), xuất sắc (x - s), san sẻ (s - s), gìn giữ (gi - gi), rực rỡ (r - r).",
-    "explanation": "Tất cả các từ trong dãy đầu tiên đều tuân thủ chính xác chuẩn chính tả tiếng Việt."
+    "correctIndex": 2,
+    "hint": "Chú ý: \"trong sáng\" (tr), \"sẻ chia\" (s), \"trung thành\" (tr).",
+    "explanation": "Cả ba từ \"trong sáng\" (tr), \"sẻ chia\" (s - chia sẻ, khác với \"xẻ\" gỗ) và \"trung thành\" (tr) đều viết đúng chính tả tiếng Việt."
   },
   {
     "id": "TV35_09",

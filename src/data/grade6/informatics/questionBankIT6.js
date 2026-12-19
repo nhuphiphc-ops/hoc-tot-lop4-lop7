@@ -3239,16 +3239,16 @@ export const QUESTION_BANK_IT6 = [
     "topic": "Đề thi thử Học kỳ 1 (Tổng hợp)",
     "category": "info_data",
     "difficulty": "easy",
-    "question": "1 byte bằng bao nhiêu bit?",
+    "question": "Thiết bị nào sau đây dùng để kết nối nhiều máy tính trong cùng một mạng cục bộ LAN?",
     "options": [
-      "16 bit",
-      "4 bit",
-      "8 bit",
-      "2 bit"
+      "Switch (bộ chuyển mạch)",
+      "Máy in laser",
+      "Màn hình LCD",
+      "Chuột không dây"
     ],
-    "correctIndex": 2,
-    "hint": "1 byte = 8 bit.",
-    "explanation": "1 byte = 8 bit."
+    "correctIndex": 0,
+    "hint": "Thiết bị mạng có nhiều cổng cáp để nối các máy tính với nhau.",
+    "explanation": "Switch (bộ chuyển mạch) là thiết bị trung tâm dùng để kết nối các máy tính và thiết bị trong cùng một mạng LAN."
   },
   {
     "id": "IT6_18_02",
@@ -6469,16 +6469,16 @@ export const QUESTION_BANK_IT6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Tin học 6)",
     "category": "algorithm",
     "difficulty": "easy",
-    "question": "Thuật toán là gì?",
+    "question": "Việc mô tả thuật toán bằng sơ đồ khối giúp ích gì?",
     "options": [
-      "Dãy các bước hữu hạn, rõ ràng để giải quyết một bài toán",
-      "Một loại máy tính",
-      "Một loại phần mềm",
-      "Một trang web"
+      "Làm máy tính chạy nhanh hơn",
+      "Tự động sửa lỗi cho chương trình",
+      "Tăng dung lượng bộ nhớ",
+      "Biểu diễn trực quan các bước và thứ tự thực hiện thuật toán"
     ],
-    "correctIndex": 0,
-    "hint": "Dãy các bước.",
-    "explanation": "Thuật toán là dãy các bước hữu hạn, rõ ràng, có trình tự để giải quyết một bài toán."
+    "correctIndex": 3,
+    "hint": "Sơ đồ khối dùng các hình và mũi tên để thể hiện thuật toán.",
+    "explanation": "Sơ đồ khối giúp người đọc nhìn thấy trực quan các bước và thứ tự thực hiện của thuật toán."
   },
   {
     "id": "IT6_35_02",
@@ -6488,16 +6488,16 @@ export const QUESTION_BANK_IT6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Tin học 6)",
     "category": "info_data",
     "difficulty": "easy",
-    "question": "1 MB bằng bao nhiêu KB?",
+    "question": "Trong các đơn vị đo lượng thông tin sau, đơn vị nào lớn nhất?",
     "options": [
-      "8 KB",
-      "512 KB",
-      "1024 KB",
-      "1000 KB"
+      "KB",
+      "MB",
+      "Byte",
+      "GB"
     ],
-    "correctIndex": 2,
-    "hint": "2 lũy thừa 10.",
-    "explanation": "1 MB = 1024 KB."
+    "correctIndex": 3,
+    "hint": "Thứ tự tăng dần: byte, KB, MB, GB.",
+    "explanation": "GB lớn hơn MB, KB và byte."
   },
   {
     "id": "IT6_35_03",
@@ -6507,16 +6507,16 @@ export const QUESTION_BANK_IT6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Tin học 6)",
     "category": "algorithm",
     "difficulty": "easy",
-    "question": "Hình thoi trong sơ đồ khối thể hiện điều gì?",
+    "question": "Trong sơ đồ khối, hình chữ nhật thường dùng để thể hiện điều gì?",
     "options": [
-      "Kiểm tra điều kiện",
-      "Nhập dữ liệu",
-      "Bắt đầu",
-      "Tính toán"
+      "Các bước xử lí, tính toán",
+      "Điều kiện cần kiểm tra",
+      "Điểm bắt đầu hoặc kết thúc",
+      "Hướng đi của thuật toán"
     ],
     "correctIndex": 0,
-    "hint": "Điều kiện đúng/sai.",
-    "explanation": "Hình thoi thể hiện bước kiểm tra điều kiện trong sơ đồ khối."
+    "hint": "Hình chữ nhật chứa các thao tác cần thực hiện.",
+    "explanation": "Hình chữ nhật thể hiện một bước xử lí/tính toán; hình thoi thể hiện điều kiện, mũi tên chỉ hướng đi."
   },
   {
     "id": "IT6_35_04",
@@ -6526,16 +6526,16 @@ export const QUESTION_BANK_IT6 = [
     "topic": "Đề thi thử Học kỳ 2 (Tổng ôn Tin học 6)",
     "category": "digital_ethics",
     "difficulty": "easy",
-    "question": "Hành vi nào là vi phạm bản quyền?",
+    "question": "Em nhận được tin nhắn lạ yêu cầu cung cấp mật khẩu tài khoản. Em nên làm gì?",
     "options": [
-      "Mua sách bản quyền",
-      "Tự viết bài của mình",
-      "Sao chép và phát hành tác phẩm của người khác khi chưa được phép",
-      "Trích dẫn có ghi rõ nguồn"
+      "Gửi ngay mật khẩu cho họ",
+      "Không cung cấp và báo cho người lớn",
+      "Chia sẻ tin nhắn cho tất cả bạn bè",
+      "Trả lời bằng thông tin cá nhân của mình"
     ],
-    "correctIndex": 2,
-    "hint": "Dùng khi chưa được phép.",
-    "explanation": "Sao chép và phát hành tác phẩm của người khác khi chưa được phép là vi phạm bản quyền."
+    "correctIndex": 1,
+    "hint": "Mật khẩu là thông tin riêng tư cần được bảo mật.",
+    "explanation": "Không được cung cấp mật khẩu cho người lạ và nên báo ngay cho bố mẹ, thầy cô để tránh bị lừa đảo."
   },
   {
     "id": "IT6_35_05",

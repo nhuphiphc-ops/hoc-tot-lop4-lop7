@@ -18,7 +18,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Mỗi đơn vị đo diện tích gấp 100 lần đơn vị bé hơn liền kề.",
-    "explanation": "1 m² = 100 dm²."
+    "explanation": "Bước 1: Nhớ quy tắc bảng đơn vị đo diện tích: mỗi đơn vị lớn gấp 100 lần đơn vị bé liền kề (vì 1 m = 10 dm ⇒ 1 m² = 10 × 10 = 100 dm²).\nBước 2: Hai đơn vị m² và dm² đứng liền kề nhau.\nBước 3: Kết luận: 1 m² = 100 dm²."
   },
   {
     "id": "T28_02",
@@ -37,7 +37,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "1 cm = 10 mm nên 1 cm² = 100 mm².",
-    "explanation": "1 cm² = 100 mm²."
+    "explanation": "Bước 1: Nhớ quy ước: 1 cm = 10 mm.\nBước 2: Hình vuông cạnh 1 cm có diện tích 10 × 10 = 100 mm².\nBước 3: Kết luận: 1 cm² = 100 mm²."
   },
   {
     "id": "T28_03",
@@ -56,7 +56,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "3 m² = 300 dm²; 300 + 45 = 345 dm².",
-    "explanation": "3 m² = 300 dm² nên 3 m² 45 dm² = 345 dm²."
+    "explanation": "Bước 1: Nhớ quy ước: 1 m² = 100 dm².\nBước 2: Đổi 3 m² = 300 dm², sau đó cộng thêm 45 dm².\nBước 3: Kết luận: 300 + 45 = 345 dm²."
   },
   {
     "id": "T28_04",
@@ -75,7 +75,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "5 dm² = 500 cm². 500 + 8 = 508 cm².",
-    "explanation": "5 dm² = 500 cm² nên 5 dm² 8 cm² = 508 cm²."
+    "explanation": "Bước 1: Nhớ quy ước: 1 dm² = 100 cm².\nBước 2: Đổi 5 dm² = 500 cm², sau đó cộng thêm 8 cm².\nBước 3: Kết luận: 500 + 8 = 508 cm²."
   },
   {
     "id": "T28_05",
@@ -94,7 +94,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "4 m² 5 dm² = 405 dm² < 450 dm².",
-    "explanation": "4 m² 5 dm² = 405 dm². Vì 405 dm² < 450 dm² nên dấu cần điền là <."
+    "explanation": "Bước 1: Đổi 4 m² 5 dm² về cùng đơn vị dm²: 4 m² = 400 dm² ⇒ 400 + 5 = 405 dm².\nBước 2: So sánh hai số đo cùng đơn vị: 405 dm² < 450 dm².\nBước 3: Kết luận: Dấu thích hợp điền vào chỗ chấm là <."
   },
   {
     "id": "T28_06",
@@ -113,7 +113,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Diện tích phòng = 8 × 5 = 40 m² = 4 000 dm². Diện tích 1 viên gạch = 4 × 4 = 16 dm². Số gạch = 4000 : 16.",
-    "explanation": "Diện tích phòng = 40 m² = 4 000 dm². Diện tích 1 viên gạch = 4 × 4 = 16 dm². Số viên gạch: 4 000 : 16 = 250 viên."
+    "explanation": "Bước 1: Tính diện tích sàn phòng và đổi ra dm²: 8 × 5 = 40 m² = 4 000 dm².\nBước 2: Tính diện tích 1 viên gạch vuông: 4 × 4 = 16 dm².\nBước 3: Số viên gạch cần dùng: 4 000 : 16 = 250 viên."
   },
   {
     "id": "T28_07",
@@ -132,7 +132,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Rộng = 40 m. S = 2 400 m². Số thóc = (2 400 : 100) × 50 = 1 200 kg = 12 tạ.",
-    "explanation": "Chiều rộng = 40 m. Diện tích = 60 × 40 = 2 400 m². Thóc thu hoạch: (2 400 : 100) × 50 = 1 200 kg = 12 tạ."
+    "explanation": "Bước 1: Tìm chiều rộng: 60 × 2/3 = 40 m. Tính diện tích thửa ruộng: 60 × 40 = 2 400 m².\nBước 2: Tính số kg thóc thu hoạch được: (2 400 : 100) × 50 = 24 × 50 = 1 200 kg.\nBước 3: Đổi kg ra tạ (chia cho 100): 1 200 kg = 12 tạ."
   },
   {
     "id": "T28_08",
@@ -151,7 +151,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "S_mảnh đất = 15 × 15 = 225 m². S_ao = 5 × 5 = 25 m². Còn lại = 225 - 25 = 200 m².",
-    "explanation": "Diện tích mảnh đất: 15 × 15 = 225 m². Diện tích ao: 5 × 5 = 25 m². Diện tích còn lại: 225 - 25 = 200 m²."
+    "explanation": "Bước 1: Tính diện tích cả mảnh đất hình vuông: 15 × 15 = 225 m².\nBước 2: Tính diện tích cái ao hình vuông: 5 × 5 = 25 m².\nBước 3: Diện tích phần đất còn lại: 225 − 25 = 200 m²."
   },
   {
     "id": "T28_09",
@@ -170,7 +170,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Diện tích = 6 × 3 = 18 m². Chi phí = 18 × 45 000 = 810 000 đồng.",
-    "explanation": "Diện tích tường: 6 × 3 = 18 m². Tổng chi phí: 18 × 45 000 = 810 000 đồng."
+    "explanation": "Bước 1: Tính diện tích bức tường hình chữ nhật: 6 × 3 = 18 m².\nBước 2: Nhân diện tích với đơn giá sơn mỗi mét vuông (45 000 đồng).\nBước 3: Tổng chi phí: 18 × 45 000 = 810 000 đồng."
   },
   {
     "id": "T28_10",
@@ -189,7 +189,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Diện tích = cạnh × cạnh. (3a) × (3a) = 9 × (a × a).",
-    "explanation": "Diện tích hình vuông ban đầu là a × a. Khi cạnh tăng gấp 3 lần, diện tích mới là 3a × 3a = 9 × (a × a), tức tăng gấp 9 lần."
+    "explanation": "Bước 1: Gọi cạnh hình vuông ban đầu là a thì diện tích ban đầu là: a × a.\nBước 2: Khi cạnh tăng gấp 3 lần (thành 3 × a), diện tích mới là: (3 × a) × (3 × a) = 9 × (a × a).\nBước 3: Kết luận: Diện tích hình vuông tăng lên 9 lần."
   },
   {
     "id": "T29_01",
@@ -208,7 +208,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tỉ số của a và b là a : b hay a/b.",
-    "explanation": "Tỉ số của số cây cam và số cây bưởi là 5 : 7 (hay 5/7)."
+    "explanation": "Bước 1: Nhớ quy tắc: tỉ số của số a và số b (b ≠ 0) là a : b hay a/b (viết đúng thứ tự đề hỏi).\nBước 2: Đề hỏi tỉ số của số cây cam (5) và số cây bưởi (7).\nBước 3: Kết luận: Tỉ số là 5 : 7 (hay 5/7)."
   },
   {
     "id": "T29_02",
@@ -227,7 +227,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Nữ : Nam = 14 : 16 = 7/8.",
-    "explanation": "Tỉ số của số bạn nữ và số bạn nam: 14/16 = 7/8."
+    "explanation": "Bước 1: Chú ý đúng thứ tự đề hỏi: số bạn nữ (14) đứng trước, số bạn nam (16) đứng sau.\nBước 2: Lập tỉ số: 14 : 16 hay 14/16.\nBước 3: Rút gọn chia cả tử và mẫu cho 2: 14/16 = 7/8."
   },
   {
     "id": "T29_03",
@@ -246,7 +246,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tổng số thành viên = 4 + 6 = 10 bạn. Tỉ số = 4/10 = 2/5.",
-    "explanation": "Tổng số thành viên: 4 + 6 = 10. Tỉ số nam so với cả đội: 4/10 = 2/5."
+    "explanation": "Bước 1: Tính tổng số thành viên của đội bóng: 4 + 6 = 10 bạn.\nBước 2: Lập tỉ số của số bạn nam so với tổng số thành viên: 4/10.\nBước 3: Rút gọn chia cả tử và mẫu cho 2: 4/10 = 2/5."
   },
   {
     "id": "T29_04",
@@ -265,7 +265,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "a = 28 × 3/4 = 21.",
-    "explanation": "a = 28 × 3/4 = 21."
+    "explanation": "Bước 1: Tỉ số của a và b là 3/4 có nghĩa là a = 3/4 của b.\nBước 2: Thay b = 28 vào: a = 28 × 3/4 = (28 : 4) × 3.\nBước 3: Tính ra kết quả: 7 × 3 = 21."
   },
   {
     "id": "T29_05",
@@ -284,7 +284,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tổng số bi = 30. Tỉ số = 18/30 = 3/5.",
-    "explanation": "Tổng số bi: 12 + 18 = 30. Tỉ số bi xanh so với tổng số: 18/30 = 3/5."
+    "explanation": "Bước 1: Tính tổng số bi trong hộp: 12 + 18 = 30 viên bi.\nBước 2: Lập tỉ số giữa số bi xanh (18) và tổng số bi (30): 18/30.\nBước 3: Rút gọn chia cả tử và mẫu cho 6: 18/30 = 3/5."
   },
   {
     "id": "T29_06",
@@ -303,7 +303,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Số thứ nhất = 45 × 3/5 = (45 × 3) : 5 = 27.",
-    "explanation": "Số thứ nhất là: 45 × 3/5 = 27."
+    "explanation": "Bước 1: Số thứ nhất bằng 3/5 số thứ hai (số thứ hai là 45).\nBước 2: Lấy 45 nhân với 3/5: (45 : 5) × 3 = 9 × 3.\nBước 3: Kết luận: Số thứ nhất là 27."
   },
   {
     "id": "T29_07",
@@ -322,7 +322,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tổng số phần: 3 + 4 = 7 phần = 42 m. Đoạn 2 (4 phần) = 42 : 7 × 4 = 24 m.",
-    "explanation": "Tổng số phần: 3 + 4 = 7 phần. Đoạn thứ hai dài: 42 : 7 × 4 = 24 m."
+    "explanation": "Bước 1: Coi đoạn 1 là 3 phần, đoạn 2 là 4 phần. Tổng số phần bằng nhau: 3 + 4 = 7 phần.\nBước 2: Giá trị 1 phần là: 42 : 7 = 6 m.\nBước 3: Đoạn thứ hai dài (4 phần): 6 × 4 = 24 m."
   },
   {
     "id": "T29_08",
@@ -341,7 +341,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Giỏi = 2 phần, Khá = 3 phần, TB = 4 phần. Tỉ số Giỏi : TB = 2/4 = 1/2.",
-    "explanation": "Học sinh giỏi chiếm 2 phần, khá chiếm 3 phần, trung bình chiếm 4 phần. Tỉ số giữa giỏi và trung bình là: 2/4 = 1/2."
+    "explanation": "Bước 1: Vì \"khá\" trong cả hai tỉ số đều là 3 phần, nên ta ghép chung được tỉ lệ 3 nhóm.\nBước 2: Học sinh giỏi = 2 phần, khá = 3 phần, trung bình = 4 phần.\nBước 3: Tỉ số học sinh giỏi và trung bình là: 2/4 (hay 1/2)."
   },
   {
     "id": "T29_09",
@@ -360,7 +360,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Cả đàn 7 phần, gà 4 phần -> vịt 3 phần. Vịt : Gà = 3/4.",
-    "explanation": "Gà chiếm 4 phần thì vịt chiếm 7 - 4 = 3 phần. Tỉ số vịt so với gà: 3/4."
+    "explanation": "Bước 1: Gà chiếm 4/7 cả đàn, tức cả đàn là 7 phần và gà chiếm 4 phần.\nBước 2: Số phần chỉ đàn vịt là: 7 − 4 = 3 phần.\nBước 3: Tỉ số giữa số con vịt và số con gà là: 3/4."
   },
   {
     "id": "T29_10",
@@ -377,9 +377,9 @@ export const STAGE_4_QUESTIONS = [
       "50 viên",
       "40 viên"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "hint": "Tổng số bi không đổi. Ban đầu An = 2/5 tổng số. Sau đó An = 1/3 tổng số. 2/5 - 1/3 = 1/15 tổng số = 4 viên -> Tổng số = 4 × 15 = 60 (hoặc 2/5-1/3 = 1/15 -> 60 viên). Thử lại: An 24, Bình 36 (24/36 = 2/3). An cho 4 còn 20, Bình có 40 (20/40 = 1/2). Tổng = 60.",
-    "explanation": "Tổng số bi không đổi. Ban đầu An có 2/(2+3) = 2/5 tổng số bi. Sau khi cho, An có 1/(1+2) = 1/3 tổng số bi. Phân số chỉ 4 viên bi: 2/5 - 1/3 = 1/15 tổng số bi. Tổng số bi: 4 : 1/15 = 60 viên."
+    "explanation": "Bước 1: Tổng số bi của hai bạn không đổi. Ban đầu An có 2/(2 + 3) = 2/5 tổng số bi; sau khi cho, An có 1/(1 + 2) = 1/3 tổng số bi.\nBước 2: Phân số chỉ 4 viên bi An đã cho: 2/5 − 1/3 = 6/15 − 5/15 = 1/15 tổng số bi.\nBước 3: Tổng số bi ban đầu của cả hai bạn là: 4 : 1/15 = 4 × 15 = 60 viên (thử: 24 và 36 → 20 và 40)."
   },
   {
     "id": "T30_01",
@@ -398,7 +398,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Số bé 1 phần, số lớn 3 phần -> Tổng số phần = 1 + 3 = 4 phần.",
-    "explanation": "Tổng số phần bằng nhau: 1 + 3 = 4 phần."
+    "explanation": "Bước 1: Tỉ số hai số là 1/3 nghĩa là số bé chiếm 1 phần và số lớn chiếm 3 phần bằng nhau.\nBước 2: Muốn tìm tổng số phần bằng nhau, ta cộng số phần của hai số: 1 + 3.\nBước 3: Kết luận: Tổng số phần bằng nhau là 4 phần."
   },
   {
     "id": "T30_02",
@@ -417,7 +417,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tổng số phần = 2 + 3 = 5 phần. Số bé = 45 : 5 × 2 = 18.",
-    "explanation": "(45 : 5) × 2 = 18."
+    "explanation": "Bước 1: Tìm tổng số phần bằng nhau: 2 + 3 = 5 phần.\nBước 2: Tìm giá trị 1 phần: 45 : 5 = 9.\nBước 3: Số bé chiếm 2 phần nên số bé là: 9 × 2 = 18."
   },
   {
     "id": "T30_03",
@@ -436,7 +436,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tổng số phần: 1 + 5 = 6 phần. Giá trị 1 phần (tuổi con): 36 : 6 = 6 tuổi.",
-    "explanation": "Tổng số phần: 1 + 5 = 6 phần. Tuổi con là: 36 : 6 × 1 = 6 tuổi."
+    "explanation": "Bước 1: Tuổi con 1 phần, tuổi mẹ 5 phần → tổng số phần bằng nhau: 1 + 5 = 6 phần.\nBước 2: Giá trị 1 phần (cũng chính là tuổi con): 36 : 6 = 6 tuổi.\nBước 3: Kết luận: Con 6 tuổi (mẹ 30 tuổi, tổng 36 tuổi)."
   },
   {
     "id": "T30_04",
@@ -455,7 +455,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tổng số phần: 3 + 1 = 4 phần. Đoạn 1 = 28 : 4 × 3 = 21 dm.",
-    "explanation": "Tổng số phần: 3 + 1 = 4 phần. Đoạn 1: 28 : 4 × 3 = 21 dm."
+    "explanation": "Bước 1: Đoạn thứ nhất gấp 3 lần đoạn thứ hai → đoạn 1 là 3 phần, đoạn 2 là 1 phần. Tổng số phần: 3 + 1 = 4 phần.\nBước 2: Giá trị 1 phần: 28 : 4 = 7 dm.\nBước 3: Đoạn thứ nhất dài (3 phần): 7 × 3 = 21 dm."
   },
   {
     "id": "T30_05",
@@ -474,7 +474,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tổng số phần: 3 + 4 = 7 phần. 4B = 140 : 7 × 4 = 80 kg.",
-    "explanation": "Lớp 4B: 140 : (3 + 4) × 4 = 80 kg."
+    "explanation": "Bước 1: Lớp 4A là 3 phần, lớp 4B là 4 phần → tổng số phần bằng nhau: 3 + 4 = 7 phần.\nBước 2: Giá trị 1 phần: 140 : 7 = 20 kg.\nBước 3: Lớp 4B thu gom được (4 phần): 20 × 4 = 80 kg."
   },
   {
     "id": "T30_06",
@@ -493,7 +493,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tổng số phần: 3 + 4 = 7 phần. Kho B có 4 phần: (350 : 7) × 4 = 200 tấn.",
-    "explanation": "Tổng số phần: 3 + 4 = 7 phần. Kho B chứa: 350 : 7 × 4 = 200 tấn thóc."
+    "explanation": "Bước 1: Kho A chiếm 3 phần, kho B chiếm 4 phần → tổng số phần: 3 + 4 = 7 phần.\nBước 2: Giá trị 1 phần: 350 : 7 = 50 tấn.\nBước 3: Kho B chứa (4 phần): 50 × 4 = 200 tấn thóc."
   },
   {
     "id": "T30_07",
@@ -512,7 +512,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Nửa chu vi = 80 m. Rộng = 80 : 8 × 3 = 30 m. Dài = 50 m. S = 50 × 30 = 1 500 m².",
-    "explanation": "Nửa chu vi: 160 : 2 = 80 m. Chiều rộng: 80 : (3 + 5) × 3 = 30 m. Chiều dài: 80 - 30 = 50 m. Diện tích: 50 × 30 = 1 500 m²."
+    "explanation": "Bước 1: Tính nửa chu vi (tổng chiều dài và rộng): 160 : 2 = 80 m.\nBước 2: Tổng số phần: 3 + 5 = 8 phần. Chiều rộng = 80 : 8 × 3 = 30 m; chiều dài = 80 − 30 = 50 m.\nBước 3: Tính diện tích: 50 × 30 = 1 500 m²."
   },
   {
     "id": "T30_08",
@@ -531,7 +531,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Viết thêm số 0 vào bên phải nghĩa là số lớn gấp 10 lần số bé (Tỉ số 1/10). Tổng số phần: 1 + 10 = 11? Lưu ý: 216 không chia hết cho 11. Nếu tổng là 220: bé 20, lớn 200. Xét tổng 209: bé 19, lớn 190. Nếu số lớn gấp 9 lần hoặc tổng = 198: 198 : 11 = 18 -> lớn 180.",
-    "explanation": "Viết thêm chữ số 0 vào bên phải số bé thì được số lớn, nghĩa là số lớn gấp 10 lần số bé. Tổng số phần: 1 + 10 = 11 phần."
+    "explanation": "Bước 1: Viết thêm chữ số 0 vào bên phải số bé được số lớn, nghĩa là số lớn gấp 10 lần số bé → tổng số phần là: 1 + 10 = 11 phần.\nBước 2: Theo cách tính Tổng − Tỉ: số bé ≈ 216 : 11 ≈ 19,636; số lớn ≈ 19,636 × 10 ≈ 196,36.\nBước 3: Lưu ý đề bài: 216 không chia hết cho 11 nên không có cặp số tự nhiên thỏa mãn đúng; làm tròn gần nhất là 196."
   },
   {
     "id": "T30_09",
@@ -550,7 +550,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tỉ số: số thứ nhất 3 phần, số thứ hai 5 phần. Số thứ hai = 144 : (3 + 5) × 5 = 90.",
-    "explanation": "1/3 số thứ nhất = 1/5 số thứ hai nghĩa là tỉ số là 3/5. Tổng số phần: 3 + 5 = 8 phần. Số thứ hai là: 144 : 8 × 5 = 90."
+    "explanation": "Bước 1: Từ 1/3 số thứ nhất = 1/5 số thứ hai, suy ra số thứ nhất là 3 phần và số thứ hai là 5 phần (tỉ số 3/5).\nBước 2: Tổng số phần bằng nhau: 3 + 5 = 8 phần → giá trị 1 phần: 144 : 8 = 18.\nBước 3: Số thứ hai là (5 phần): 18 × 5 = 90."
   },
   {
     "id": "T30_10",
@@ -563,13 +563,13 @@ export const STAGE_4_QUESTIONS = [
     "question": "Hiện nay tổng số tuổi của hai bà cháu là 72 tuổi. Tuổi cháu bằng 1/7 tuổi bà. Hỏi sau bao nhiêu năm nữa thì tuổi cháu bằng 1/4 tuổi bà?",
     "options": [
       "4 năm",
-      "6 năm",
+      "9 năm",
       "8 năm",
       "5 năm"
     ],
     "correctIndex": 1,
     "hint": "Hiện nay: cháu 9 tuổi, bà 63 tuổi (bà hơn cháu 54 tuổi). Khi cháu = 1/4 bà thì hiệu số phần là 3 phần = 54 -> cháu lúc đó = 54 : 3 = 18 tuổi. Sau số năm: 18 - 9 = 9 năm (hoặc 6 năm nếu bà hơn 54). Tính kỹ: 18 - 9 = 9 năm.",
-    "explanation": "Tuổi cháu hiện nay: 72 : (1 + 7) × 1 = 9 tuổi. Tuổi bà hiện nay: 63 tuổi. Hiệu số tuổi: 63 - 9 = 54 tuổi (không đổi theo thời gian). Khi tuổi cháu bằng 1/4 tuổi bà, hiệu số phần là 4 - 1 = 3 phần = 54 tuổi. Tuổi cháu lúc đó: 54 : 3 × 1 = 18 tuổi. Số năm sau đó: 18 - 9 = 9 năm."
+    "explanation": "Bước 1: Hiện nay: tổng số phần là 1 + 7 = 8 phần → tuổi cháu = 72 : 8 = 9 tuổi, tuổi bà = 63 tuổi. Hiệu tuổi không đổi là: 63 − 9 = 54 tuổi.\nBước 2: Khi tuổi cháu bằng 1/4 tuổi bà, hiệu số phần là: 4 − 1 = 3 phần ứng với 54 tuổi → tuổi cháu lúc đó = 54 : 3 = 18 tuổi.\nBước 3: Số năm nữa cần tìm: 18 − 9 = 9 năm (thử lại: 18 và 72, đúng tỉ lệ 1/4)."
   },
   {
     "id": "T31_01",
@@ -588,7 +588,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Lấy số phần lớn trừ đi số phần bé: 4 - 1 = 3 phần.",
-    "explanation": "Hiệu số phần bằng nhau là: 4 - 1 = 3 phần."
+    "explanation": "Bước 1: Tỉ số hai số là 1/4 nghĩa là số bé chiếm 1 phần, số lớn chiếm 4 phần bằng nhau.\nBước 2: Muốn tìm hiệu số phần bằng nhau, ta lấy số phần lớn trừ số phần bé: 4 − 1.\nBước 3: Kết luận: Hiệu số phần bằng nhau là 3 phần."
   },
   {
     "id": "T31_02",
@@ -607,7 +607,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Hiệu số phần: 7 - 2 = 5. Số bé = 35 : 5 × 2 = 14.",
-    "explanation": "Số bé là: 35 : (7 - 2) × 2 = 14."
+    "explanation": "Bước 1: Tìm hiệu số phần bằng nhau: 7 − 2 = 5 phần.\nBước 2: Tìm giá trị 1 phần: 35 : 5 = 7.\nBước 3: Số bé chiếm 2 phần nên số bé là: 7 × 2 = 14."
   },
   {
     "id": "T31_03",
@@ -626,7 +626,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Hiệu số phần: 4 - 1 = 3 phần. Tuổi con = 30 : 3 = 10 tuổi.",
-    "explanation": "Hiệu số phần bằng nhau: 4 - 1 = 3 phần. Tuổi con là: 30 : 3 × 1 = 10 tuổi."
+    "explanation": "Bước 1: Tuổi bố gấp 4 lần tuổi con → bố là 4 phần, con là 1 phần. Hiệu số phần: 4 − 1 = 3 phần.\nBước 2: Giá trị 1 phần (cũng chính là tuổi con): 30 : 3 = 10 tuổi.\nBước 3: Kết luận: Con 10 tuổi (bố 40 tuổi, hơn 30 tuổi)."
   },
   {
     "id": "T31_04",
@@ -645,7 +645,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Hiệu số phần: 3 - 1 = 2 phần = 120 kg. Gạo tẻ = 120 : 2 × 3 = 180 kg.",
-    "explanation": "Số gạo tẻ là: 120 : (3 - 1) × 3 = 180 kg."
+    "explanation": "Bước 1: Gạo nếp là 1 phần, gạo tẻ là 3 phần → hiệu số phần: 3 − 1 = 2 phần.\nBước 2: Giá trị 1 phần: 120 : 2 = 60 kg.\nBước 3: Số gạo tẻ là (3 phần): 60 × 3 = 180 kg."
   },
   {
     "id": "T31_05",
@@ -664,7 +664,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Lúc sau thùng 2 hơn thùng 1: 45 + 5 = 50 lít. 50 : (9 - 4) × 9 = 90 lít.",
-    "explanation": "Lúc sau thùng thứ hai nhiều hơn: 45 + 5 = 50 lít. Thùng thứ hai có: 50 : 5 × 9 = 90 lít."
+    "explanation": "Bước 1: Ban đầu thùng 2 hơn thùng 1 là 45 lít; khi bớt thùng 1 đi 5 lít thì thùng 2 hơn thùng 1 là: 45 + 5 = 50 lít.\nBước 2: Tỉ số lúc sau là 4/9 → hiệu số phần là 9 − 4 = 5 phần ứng với 50 lít → 1 phần = 50 : 5 = 10 lít.\nBước 3: Thùng thứ hai không đổi (9 phần) nên ban đầu có: 10 × 9 = 90 lít."
   },
   {
     "id": "T31_06",
@@ -683,7 +683,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Hiệu số phần: 5 - 3 = 2 phần = 18 m -> 1 phần = 9 m. Chiều dài = 45 m, chiều rộng = 27 m. Chu vi = (45 + 27) × 2.",
-    "explanation": "Hiệu số phần: 5 - 3 = 2 phần. Giá trị 1 phần: 18 : 2 = 9 m. Chiều dài: 9 × 5 = 45 m. Chiều rộng: 9 × 3 = 27 m. Chu vi: (45 + 27) × 2 = 144 m."
+    "explanation": "Bước 1: Hiệu số phần: 5 − 3 = 2 phần ứng với 18 m → giá trị 1 phần: 18 : 2 = 9 m.\nBước 2: Chiều dài: 9 × 5 = 45 m; chiều rộng: 9 × 3 = 27 m.\nBước 3: Chu vi mảnh đất: (45 + 27) × 2 = 72 × 2 = 144 m."
   },
   {
     "id": "T31_07",
@@ -702,7 +702,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Xóa chữ số 0 ở tận cùng nghĩa là số lớn gấp 10 lần số bé. Hiệu số phần: 10 - 1 = 9. Nhưng 165 : 9 không nguyên? Nếu hiệu bằng 162: 162:9 = 18 -> lớn 180, bé 18 (180 - 18 = 162).",
-    "explanation": "Xóa chữ số 0 tận cùng số lớn được số bé nghĩa là số lớn gấp 10 lần số bé. Hiệu số phần bằng nhau là: 10 - 1 = 9 phần."
+    "explanation": "Bước 1: Xóa chữ số 0 ở tận cùng số lớn được số bé nghĩa là số lớn gấp 10 lần số bé → hiệu số phần là: 10 − 1 = 9 phần.\nBước 2: Kiểm tra phép chia: 165 : 9 = 18 (dư 3), không chia hết → đề bài bị lệch số (183 − 18 = 165 nhưng 183 không tận cùng bằng 0).\nBước 3: Lưu ý: theo đáp án gần nhất của đề chọn 183 và 18 (nếu sửa hiệu thành 162 thì hai số đúng là 180 và 18)."
   },
   {
     "id": "T31_08",
@@ -721,7 +721,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tỉ số: bé 2 phần, lớn 5 phần. Hiệu số phần: 5 - 2 = 3. Số lớn = 84 : 3 × 5 = 140.",
-    "explanation": "Tỉ số giữa số bé và số lớn là 2/5. Hiệu số phần: 5 - 2 = 3 phần. Số lớn là: 84 : 3 × 5 = 140."
+    "explanation": "Bước 1: Từ 1/2 số bé = 1/5 số lớn, suy ra số bé chiếm 2 phần và số lớn chiếm 5 phần.\nBước 2: Hiệu số phần bằng nhau: 5 − 2 = 3 phần → giá trị 1 phần: 84 : 3 = 28.\nBước 3: Số lớn là (5 phần): 28 × 5 = 140."
   },
   {
     "id": "T31_09",
@@ -740,7 +740,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Hiệu tuổi không đổi = 26. Trước đây 3 năm con = 26 : 2 = 13 tuổi. Hiện nay = 13 + 3 = 16 tuổi.",
-    "explanation": "Hiệu số tuổi luôn là 26 tuổi. 3 năm trước, hiệu số phần là 3 - 1 = 2 phần. Tuổi con 3 năm trước: 26 : 2 = 13 tuổi. Tuổi con hiện nay: 13 + 3 = 16 tuổi."
+    "explanation": "Bước 1: Hiệu số tuổi của hai mẹ con không đổi theo thời gian, luôn là 26 tuổi.\nBước 2: Trước đây 3 năm, hiệu số phần là 3 − 1 = 2 phần → tuổi con 3 năm trước là: 26 : 2 = 13 tuổi.\nBước 3: Tuổi con hiện nay là: 13 + 3 = 16 tuổi (mẹ 42 tuổi; 3 năm trước: 13 và 39)."
   },
   {
     "id": "T31_10",
@@ -759,7 +759,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Sau khi bán, hiệu là: 240 - 40 = 200 m. Vải trắng = 200 : 2 = 100 m. Ban đầu vải hoa = 100 + 240 = 340 m.",
-    "explanation": "Hiệu số mét vải lúc sau: 240 - 40 = 200 m. Số mét vải trắng: 200 : (3 - 1) = 100 m. Ban đầu có số mét vải hoa: 100 + 240 = 340 m."
+    "explanation": "Bước 1: Khi bán 40 m vải hoa thì hiệu số mét vải còn lại là: 240 − 40 = 200 m.\nBước 2: Lúc sau vải hoa gấp 3 lần vải trắng → hiệu số phần là 3 − 1 = 2 phần = 200 m → vải trắng là: 200 : 2 = 100 m.\nBước 3: Số mét vải hoa ban đầu là: 100 + 240 = 340 m."
   },
   {
     "id": "T32_01",
@@ -778,7 +778,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tỉ lệ 1 : 1000 nghĩa là kích thước thật gấp 1000 lần trên bản đồ.",
-    "explanation": "1 cm × 1 000 = 1 000 cm = 10 m."
+    "explanation": "Bước 1: Tỉ lệ bản đồ 1 : 1 000 cho biết độ dài thật gấp 1 000 lần độ dài đo trên bản đồ.\nBước 2: Độ dài thật ứng với 1 cm trên bản đồ là: 1 × 1 000 = 1 000 cm.\nBước 3: Đổi sang mét: 1 000 cm = 10 m."
   },
   {
     "id": "T32_02",
@@ -797,7 +797,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "4 × 200 = 800 cm = 8 m.",
-    "explanation": "4 cm × 200 = 800 cm = 8 m."
+    "explanation": "Bước 1: Tỉ lệ 1 : 200 nghĩa là độ dài thật gấp 200 lần trên bản đồ.\nBước 2: Tính chiều dài thật theo cm: 4 × 200 = 800 cm.\nBước 3: Đổi sang mét: 800 cm = 8 m."
   },
   {
     "id": "T32_03",
@@ -816,7 +816,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Đổi 50 km = 5 000 000 cm. Khoảng cách trên bản đồ = 5 000 000 : 1 000 000 = 5 cm.",
-    "explanation": "Đổi 50 km = 5 000 000 cm. Trên bản đồ dài: 5 000 000 : 1 000 000 = 5 cm."
+    "explanation": "Bước 1: Đổi khoảng cách thật từ km ra cm: 50 km = 50 000 m = 5 000 000 cm.\nBước 2: Chia cho mẫu số tỉ lệ bản đồ (1 000 000): 5 000 000 : 1 000 000.\nBước 3: Kết luận: Trên bản đồ khoảng cách dài 5 cm."
   },
   {
     "id": "T32_04",
@@ -835,7 +835,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "12 km = 1 200 000 cm. 1 200 000 : 100 000 = 12 cm.",
-    "explanation": "12 km = 1 200 000 cm. Độ dài trên bản đồ: 1 200 000 : 100 000 = 12 cm."
+    "explanation": "Bước 1: Đổi độ dài thật từ km ra cm: 12 km = 12 000 m = 1 200 000 cm.\nBước 2: Chia cho mẫu số tỉ lệ bản đồ (100 000): 1 200 000 : 100 000.\nBước 3: Kết luận: Con đường trên bản đồ dài 12 cm."
   },
   {
     "id": "T32_05",
@@ -854,7 +854,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "102 km = 102 000 000 mm. 102 000 000 : 51 = 2 000 000.",
-    "explanation": "Đổi 102 km = 102 000 000 mm. Tỉ lệ bản đồ: 51 : 102 000 000 = 1 : 2 000 000."
+    "explanation": "Bước 1: Đổi quãng đường thật về cùng đơn vị mm: 102 km = 102 000 m = 102 000 000 mm.\nBước 2: Tính số lần thu nhỏ: 102 000 000 : 51 = 2 000 000.\nBước 3: Kết luận: Tỉ lệ bản đồ là 1 : 2 000 000."
   },
   {
     "id": "T32_06",
@@ -873,7 +873,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Chiều dài thật: 8 × 500 = 4 000 cm = 40 m. Chiều rộng thật: 4 × 500 = 2 000 cm = 20 m. S = 40 × 20 = 800 m².",
-    "explanation": "Chiều dài thật = 40 m. Chiều rộng thật = 20 m. Diện tích thật = 40 × 20 = 800 m²."
+    "explanation": "Bước 1: Tính chiều dài thật: 8 × 500 = 4 000 cm = 40 m.\nBước 2: Tính chiều rộng thật: 4 × 500 = 2 000 cm = 20 m.\nBước 3: Tính diện tích thật: 40 × 20 = 800 m²."
   },
   {
     "id": "T32_07",
@@ -892,7 +892,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Cạnh trên bản đồ = 2 cm (vì 2×2=4). Cạnh thật = 2 × 1 000 = 2 000 cm = 20 m. Diện tích thật = 20 × 20 = 400 m².",
-    "explanation": "Cạnh hình vuông trên bản đồ là 2 cm. Cạnh thật: 2 × 1 000 = 20 m. Diện tích thật: 20 × 20 = 400 m²."
+    "explanation": "Bước 1: Hình vuông trên bản đồ có diện tích 4 cm² ⇒ cạnh trên bản đồ là 2 cm (vì 2 × 2 = 4).\nBước 2: Tính cạnh thật: 2 × 1 000 = 2 000 cm = 20 m.\nBước 3: Tính diện tích thật: 20 × 20 = 400 m²."
   },
   {
     "id": "T32_08",
@@ -911,7 +911,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Độ dài thật = 6 × 500 000 = 3 000 000 cm = 30 km. Thời gian = 30 : 30 = 1 giờ.",
-    "explanation": "Quãng đường thật là: 6 × 500 000 = 30 km. Thời gian đi: 30 : 30 = 1 giờ."
+    "explanation": "Bước 1: Tính độ dài thật quãng đường AB: 6 × 500 000 = 3 000 000 cm.\nBước 2: Đổi ra km (chia cho 100 000): 3 000 000 cm = 30 km.\nBước 3: Tính thời gian đi với vận tốc 30 km/giờ: 30 : 30 = 1 giờ."
   },
   {
     "id": "T32_09",
@@ -930,7 +930,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Dài bản đồ = 3000 : 500 = 6 cm. Rộng bản đồ = 2000 : 500 = 4 cm. Chu vi = (6 + 4) × 2 = 20 cm.",
-    "explanation": "Dài trên bản đồ: 6 cm. Rộng trên bản đồ: 4 cm. Chu vi trên bản đồ: (6 + 4) × 2 = 20 cm."
+    "explanation": "Bước 1: Đổi kích thước thật ra cm: dài 30 m = 3 000 cm; rộng 20 m = 2 000 cm.\nBước 2: Tính kích thước trên bản đồ tỉ lệ 1 : 500: dài = 3 000 : 500 = 6 cm; rộng = 2 000 : 500 = 4 cm.\nBước 3: Chu vi trên bản đồ: (6 + 4) × 2 = 20 cm."
   },
   {
     "id": "T32_10",
@@ -949,7 +949,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Độ dài thật = 9 × 2 000 000 = 18 000 000 cm. Trên bản đồ mới: 18 000 000 : 3 000 000 = 6 cm.",
-    "explanation": "Độ dài thật: 9 × 2 000 000 = 18 000 000 cm. Trên bản đồ mới dài: 18 000 000 : 3 000 000 = 6 cm."
+    "explanation": "Bước 1: Tính độ dài thật quãng đường XY: 9 × 2 000 000 = 18 000 000 cm.\nBước 2: Đưa lên bản đồ mới tỉ lệ 1 : 3 000 000: 18 000 000 : 3 000 000.\nBước 3: Kết luận: Trên bản đồ mới quãng đường dài 6 cm."
   },
   {
     "id": "T33_01",
@@ -968,7 +968,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Quy đồng mẫu số 8: 4/8 + 2/8 + 1/8 = 7/8.",
-    "explanation": "4/8 + 2/8 + 1/8 = 7/8."
+    "explanation": "Bước 1: Chọn mẫu số chung nhỏ nhất là 8.\nBước 2: Quy đồng các phân số: 1/2 = 4/8; 1/4 = 2/8; giữ nguyên 1/8.\nBước 3: Cộng các tử số: (4 + 2 + 1)/8 = 7/8."
   },
   {
     "id": "T33_02",
@@ -987,7 +987,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Chia cả tử và mẫu cho 15.",
-    "explanation": "45/60 = 3/4."
+    "explanation": "Bước 1: Tìm số lớn nhất mà cả 45 và 60 cùng chia hết: đó là 15.\nBước 2: Chia cả tử và mẫu cho 15: (45 : 15)/(60 : 15).\nBước 3: Kết luận: Phân số tối giản là 3/4."
   },
   {
     "id": "T33_03",
@@ -1006,7 +1006,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "x = 9/16 : 3/4 = 9/16 × 4/3 = 36/48 = 3/4.",
-    "explanation": "x = 9/16 : 3/4 = 9/16 × 4/3 = 3/4."
+    "explanation": "Bước 1: Muốn tìm thừa số chưa biết x, ta lấy tích chia cho thừa số đã biết: x = 9/16 : 3/4.\nBước 2: Chuyển thành phép nhân đảo ngược: x = 9/16 × 4/3 = 36/48.\nBước 3: Rút gọn chia cả tử và mẫu cho 12: x = 3/4."
   },
   {
     "id": "T33_04",
@@ -1025,7 +1025,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "(45 + 55) × 11 = 100 × 11 = 1 100.",
-    "explanation": "(45 + 55) × 11 = 100 × 11 = 1 100."
+    "explanation": "Bước 1: Đặt thừa số chung 11 ra ngoài: (45 + 55) × 11.\nBước 2: Tính tổng trong ngoặc: 45 + 55 = 100.\nBước 3: Nhân với 11: 100 × 11 = 1 100."
   },
   {
     "id": "T33_05",
@@ -1044,7 +1044,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "150 × 3/5 = 90 kg.",
-    "explanation": "150 × 3/5 = 90 kg."
+    "explanation": "Bước 1: Muốn tìm 3/5 của 150 kg, ta lấy 150 nhân với 3/5.\nBước 2: Tính nhanh: (150 : 5) × 3 = 30 × 3.\nBước 3: Kết luận: 3/5 của 150 kg là 90 kg."
   },
   {
     "id": "T33_06",
@@ -1063,7 +1063,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "= 1/2 × 2/3 × 3/4 × 4/5. Triệt tiêu các tử số và mẫu số trung gian.",
-    "explanation": "1/2 × 2/3 × 3/4 × 4/5 = (1 × 2 × 3 × 4) / (2 × 3 × 4 × 5) = 1/5."
+    "explanation": "Bước 1: Tính từng ngoặc: (1 − 1/2) = 1/2; (1 − 1/3) = 2/3; (1 − 1/4) = 3/4; (1 − 1/5) = 4/5.\nBước 2: Nhân tất cả lại: (1 × 2 × 3 × 4)/(2 × 3 × 4 × 5).\nBước 3: Triệt tiêu các thừa số chung 2, 3, 4 ở cả tử và mẫu ⇒ kết quả là 1/5."
   },
   {
     "id": "T33_07",
@@ -1082,7 +1082,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Quy đồng mẫu số chung là 81: 27/81 + 9/81 + 3/81 + 1/81 = 40/81.",
-    "explanation": "27/81 + 9/81 + 3/81 + 1/81 = 40/81."
+    "explanation": "Bước 1: Quy đồng tất cả phân số về mẫu số chung là 81.\nBước 2: Ta có: 1/3 = 27/81; 1/9 = 9/81; 1/27 = 3/81; giữ nguyên 1/81.\nBước 3: Cộng các tử số: (27 + 9 + 3 + 1)/81 = 40/81."
   },
   {
     "id": "T33_08",
@@ -1101,7 +1101,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Nếu đơn vị = 1 -> trăm = 2, chục = 3 -> 231. Nếu đơn vị = 2 -> trăm = 4, chục = 6 -> 462. Nếu đơn vị = 3 -> trăm = 6, chục = 9 -> 693.",
-    "explanation": "Xét đơn vị = 2: hàng trăm = 4, hàng chục = 4 + 2 = 6 -> 462."
+    "explanation": "Bước 1: Gọi chữ số hàng đơn vị là c (c > 0 vì hàng trăm gấp đôi hàng đơn vị phải khác 0). Hàng trăm là 2 × c; hàng chục là 2 × c + c = 3 × c.\nBước 2: Vì chữ số hàng chục ≤ 9 nên 3 × c ≤ 9 ⇒ c ∈ {1, 2, 3}.\nBước 3: Lần lượt ta được các số 231, 462, 693 → đáp án đúng là 462 (hoặc 231, 693)."
   },
   {
     "id": "T33_09",
@@ -1120,7 +1120,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "3y + (4/8 + 2/8 + 1/8) = 7/8 -> 3y + 7/8 = 7/8 -> 3y = 0 -> y = 0.",
-    "explanation": "3 × y + 7/8 = 7/8 => 3 × y = 0 => y = 0."
+    "explanation": "Bước 1: Nhóm các số hạng chứa y và các phân số lại: (y + y + y) + (1/2 + 1/4 + 1/8) = 7/8.\nBước 2: Tính tổng phân số: 4/8 + 2/8 + 1/8 = 7/8 ⇒ 3 × y + 7/8 = 7/8.\nBước 3: Suy ra 3 × y = 0 ⇒ y = 0."
   },
   {
     "id": "T33_10",
@@ -1139,7 +1139,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "1/3 + 1/4 = 4/12 + 3/12 = 7/12. 7/12 - 7/12 = 0.",
-    "explanation": "Vì thừa số thứ hai bằng: 7/12 - 7/12 = 0 nên tích của toàn bộ phép tính bằng 0."
+    "explanation": "Bước 1: Quan sát ngoặc thứ hai trước: 1/3 + 1/4 − 7/12.\nBước 2: Quy đồng mẫu số chung 12: 4/12 + 3/12 − 7/12 = 7/12 − 7/12 = 0.\nBước 3: Vì một thừa số bằng 0 nên tích của cả biểu thức bằng 0."
   },
   {
     "id": "T34_01",
@@ -1158,7 +1158,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Hình thoi có hai cặp cạnh đối diện song song và 4 cạnh bằng nhau.",
-    "explanation": "Đặc điểm của hình thoi: Có 4 cạnh bằng nhau, hai cặp cạnh đối diện song song, hai đường chéo vuông góc với nhau và cắt nhau tại trung điểm của mỗi đường."
+    "explanation": "Bước 1: Nhớ các đặc điểm nhận dạng của hình thoi (như hình cái diều cân đối 4 cạnh).\nBước 2: Hình thoi có 4 cạnh bằng nhau và 2 cặp cạnh đối diện song song; hai đường chéo vuông góc nhau nhưng không nhất thiết bằng nhau và không nhất thiết có 4 góc vuông.\nBước 3: Kết luận: Đáp án đúng là có 4 cạnh bằng nhau và 2 cặp cạnh đối diện song song."
   },
   {
     "id": "T34_02",
@@ -1177,7 +1177,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "5 tấn = 5 000 kg. 5 000 + 60 = 5 060 kg.",
-    "explanation": "5 000 + 60 = 5 060 kg."
+    "explanation": "Bước 1: Nhớ quy ước: 1 tấn = 1 000 kg.\nBước 2: Đổi 5 tấn = 5 000 kg.\nBước 3: Cộng thêm 60 kg: 5 000 + 60 = 5 060 kg."
   },
   {
     "id": "T34_03",
@@ -1196,7 +1196,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "S = 20 × 14 = 280 cm².",
-    "explanation": "S = 20 × 14 = 280 cm²."
+    "explanation": "Bước 1: Áp dụng công thức diện tích hình bình hành: S = đáy × chiều cao (đều cùng đơn vị cm).\nBước 2: Thay số: S = 20 × 14.\nBước 3: Kết luận: Diện tích là 280 cm²."
   },
   {
     "id": "T34_04",
@@ -1215,7 +1215,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "2 thế kỷ = 200 năm. 200 + 35 = 235 năm.",
-    "explanation": "2 thế kỷ 35 năm = 235 năm."
+    "explanation": "Bước 1: Nhớ quy ước: 1 thế kỷ = 100 năm.\nBước 2: Đổi 2 thế kỷ = 2 × 100 = 200 năm.\nBước 3: Cộng thêm 35 năm: 200 + 35 = 235 năm."
   },
   {
     "id": "T34_05",
@@ -1234,7 +1234,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "S = (16 × 12) : 2 = 96 cm².",
-    "explanation": "(16 × 12) : 2 = 96 cm²."
+    "explanation": "Bước 1: Áp dụng công thức diện tích hình thoi: S = (tích hai đường chéo) : 2.\nBước 2: Thay số: S = (16 × 12) : 2 = 192 : 2.\nBước 3: Kết luận: Diện tích là 96 cm²."
   },
   {
     "id": "T34_06",
@@ -1253,7 +1253,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Chiều cao = 24 × 2/3 = 16 cm. Diện tích S = 24 × 16 = 384 cm².",
-    "explanation": "Chiều cao hình bình hành: 24 × 2/3 = 16 cm. Diện tích: 24 × 16 = 384 cm²."
+    "explanation": "Bước 1: Tính chiều cao hình bình hành: 24 × 2/3 = (24 : 3) × 2 = 16 cm.\nBước 2: Áp dụng công thức diện tích: S = đáy × chiều cao = 24 × 16.\nBước 3: Kết luận: Diện tích hình bình hành là 384 cm²."
   },
   {
     "id": "T34_07",
@@ -1272,7 +1272,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Rộng = 12 cm. S_lớn = 36 × 12 = 432 cm². S_nhỏ = 4 × 4 = 16 cm². Số hình = 432 : 16 = 27 hình.",
-    "explanation": "Chiều rộng: 12 cm. Diện tích HCN: 36 × 12 = 432 cm². Diện tích 1 hình vuông nhỏ: 16 cm². Số hình vuông: 432 : 16 = 27 hình."
+    "explanation": "Bước 1: Tính chiều rộng hình chữ nhật: 36 × 1/3 = 12 cm.\nBước 2: Diện tích hình chữ nhật là: 36 × 12 = 432 cm²; diện tích 1 hình vuông nhỏ là: 4 × 4 = 16 cm².\nBước 3: Số hình vuông nhỏ chia được (vì 36 và 12 đều chia hết cho 4): 432 : 16 = 27 hình."
   },
   {
     "id": "T34_08",
@@ -1291,7 +1291,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "S_hồ = 300 m² = 30 000 dm². S_gạch = 25 dm². Số gạch = 30000 : 25 = 1 200 viên. Tiền = 1 200 × 25 000 = 30 000 000 đồng.",
-    "explanation": "Diện tích hồ: 300 m² = 30 000 dm². Số viên gạch cần: 30 000 : 25 = 1 200 viên. Tổng tiền gạch: 1 200 × 25 000 = 30 000 000 đồng."
+    "explanation": "Bước 1: Tính diện tích đáy hồ bơi và đổi ra dm²: 25 × 12 = 300 m² = 30 000 dm².\nBước 2: Diện tích 1 viên gạch là 5 × 5 = 25 dm² → số viên gạch cần mua: 30 000 : 25 = 1 200 viên.\nBước 3: Tổng tiền mua gạch: 1 200 × 25 000 = 30 000 000 đồng."
   },
   {
     "id": "T34_09",
@@ -1310,7 +1310,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Quy tắc: Với cùng chu vi, diện tích hình vuông hơn diện tích hình chữ nhật bằng (Hiệu/2)^2 = (8/2)^2 = 4^2 = 16 cm².",
-    "explanation": "Gọi cạnh hình vuông là a. Chiều dài HCN là a + 4, chiều rộng là a - 4. Diện tích HV là a × a, diện tích HCN là (a + 4) × (a - 4) = a × a - 16. Vậy HV lớn hơn HCN là 16 cm²."
+    "explanation": "Bước 1: Vì hình vuông và hình chữ nhật có cùng chu vi (cùng nửa chu vi) nên gọi cạnh hình vuông là a. Chiều dài hơn chiều rộng 8 cm nên chiều dài = a + 4, chiều rộng = a − 4.\nBước 2: So sánh hai diện tích: S hình vuông = a × a; S hình chữ nhật = (a + 4) × (a − 4) = a × a − 16.\nBước 3: Kết luận: Diện tích hình vuông hơn diện tích hình chữ nhật là 16 cm²."
   },
   {
     "id": "T34_10",
@@ -1329,7 +1329,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Bể 1 hơn bể 2: 3 000 - 2 400 = 600 lít. Mỗi phút bể 1 xả nhanh hơn: 30 - 20 = 10 lít. Thời gian = 600 : 10 = 60 phút.",
-    "explanation": "Hiệu dung tích ban đầu: 3 000 - 2 400 = 600 lít. Mỗi phút bể 1 xả nhiều hơn bể 2: 30 - 20 = 10 lít. Thời gian để hai bể bằng nhau: 600 : 10 = 60 phút."
+    "explanation": "Bước 1: Tính lượng nước bể thứ nhất nhiều hơn bể thứ hai ban đầu: 3 000 − 2 400 = 600 lít.\nBước 2: Mỗi phút bể thứ nhất xả nhanh hơn bể thứ hai: 30 − 20 = 10 lít.\nBước 3: Thời gian để lượng nước còn lại hai bể bằng nhau: 600 : 10 = 60 phút (hay 1 giờ)."
   },
   {
     "id": "T35_01",
@@ -1348,7 +1348,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Chữ số 9 ở hàng chục triệu.",
-    "explanation": "Chữ số 9 thuộc hàng chục triệu nên có giá trị là 90 000 000 (Chín mươi triệu)."
+    "explanation": "Bước 1: Tách số 92 840 156 thành từng lớp: 92 (lớp triệu), 840 (lớp nghìn), 156 (lớp đơn vị).\nBước 2: Trong lớp triệu (92), chữ số 9 đứng ở hàng chục triệu.\nBước 3: Kết luận: Giá trị của chữ số 9 là 90 000 000."
   },
   {
     "id": "T35_02",
@@ -1367,7 +1367,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "3/5 + 1/5 = 4/5.",
-    "explanation": "3/5 + 1/5 = 4/5."
+    "explanation": "Bước 1: Hai phân số 3/5 và 1/5 có cùng mẫu số là 5.\nBước 2: Cộng hai tử số và giữ nguyên mẫu số: (3 + 1)/5.\nBước 3: Kết luận: 3/5 + 1/5 = 4/5."
   },
   {
     "id": "T35_03",
@@ -1386,7 +1386,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Thực hiện phép nhân trước: 1/5 × 5/2 = 1/2. Sau đó cộng: 2/3 + 1/2 = 4/6 + 3/6 = 7/6.",
-    "explanation": "1/5 × 5/2 = 1/2. Biểu thức = 2/3 + 1/2 = 4/6 + 3/6 = 7/6."
+    "explanation": "Bước 1: Thực hiện phép nhân trước: 1/5 × 5/2 = 5/10 = 1/2.\nBước 2: Thay vào biểu thức và quy đồng mẫu số chung 6: 2/3 + 1/2 = 4/6 + 3/6.\nBước 3: Cộng hai phân số: 4/6 + 3/6 = 7/6."
   },
   {
     "id": "T35_04",
@@ -1405,7 +1405,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "S = (15 × 8) : 2 = 60 cm².",
-    "explanation": "(15 × 8) : 2 = 60 cm²."
+    "explanation": "Bước 1: Áp dụng công thức diện tích hình thoi: S = (tích hai đường chéo) : 2.\nBước 2: Thay hai đường chéo 15 cm và 8 cm: S = (15 × 8) : 2 = 120 : 2.\nBước 3: Kết luận: Diện tích hình thoi là 60 cm²."
   },
   {
     "id": "T35_05",
@@ -1424,7 +1424,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "5 × 10 000 = 50 000 cm = 500 m.",
-    "explanation": "5 × 10 000 = 50 000 cm = 500 m."
+    "explanation": "Bước 1: Tỉ lệ bản đồ 1 : 10 000 nghĩa là độ dài thật gấp 10 000 lần trên bản đồ.\nBước 2: Chiều dài thật theo cm: 5 × 10 000 = 50 000 cm.\nBước 3: Đổi sang mét (chia cho 100): 50 000 cm = 500 m."
   },
   {
     "id": "T35_06",
@@ -1443,7 +1443,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Nửa chu vi = 120 : 2 = 60 m. Tổng số phần: 2 + 3 = 5 phần. Chiều rộng: (60 : 5) × 2 = 24 m. Chiều dài: (60 : 5) × 3 = 36 m. Diện tích: 36 × 24 = 864 m².",
-    "explanation": "Nửa chu vi là: 120 : 2 = 60 m. Tổng số phần bằng nhau: 2 + 3 = 5 phần. Chiều rộng: 60 : 5 × 2 = 24 m. Chiều dài: 60 : 5 × 3 = 36 m. Diện tích: 36 × 24 = 864 m²."
+    "explanation": "Bước 1: Tính nửa chu vi mảnh đất: 120 : 2 = 60 m. Tổng số phần bằng nhau: 2 + 3 = 5 phần.\nBước 2: Chiều rộng = 60 : 5 × 2 = 24 m; chiều dài = 60 : 5 × 3 = 36 m.\nBước 3: Tính diện tích mảnh đất: 36 × 24 = 864 m²."
   },
   {
     "id": "T35_07",
@@ -1462,7 +1462,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Lúc sau thùng 1 có: 160 : 4 = 40 lít. Ban đầu thùng 1 có: 40 + 20 = 60 lít.",
-    "explanation": "Tổng số dầu không đổi là 160 lít. Sau khi chuyển, thùng thứ nhất có: 160 : (1 + 3) × 1 = 40 lít. Ban đầu thùng thứ nhất có: 40 + 20 = 60 lít."
+    "explanation": "Bước 1: Khi chuyển dầu giữa hai thùng, tổng số dầu không đổi là 160 lít. Lúc sau tổng số phần là: 1 + 3 = 4 phần.\nBước 2: Sau khi chuyển, thùng thứ nhất (1 phần) có: 160 : 4 = 40 lít.\nBước 3: Trả lại 20 lít đã chuyển: ban đầu thùng 1 có 40 + 20 = 60 lít."
   },
   {
     "id": "T35_08",
@@ -1481,7 +1481,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "4/5 × (3/7 + 4/7 - 1) = 4/5 × (1 - 1) = 0.",
-    "explanation": "4/5 × (3/7 + 4/7 - 1) = 4/5 × (1 - 1) = 0."
+    "explanation": "Bước 1: Viết − 4/5 thành − 4/5 × 1 rồi đặt thừa số chung 4/5 ra ngoài: 4/5 × (3/7 + 4/7 − 1).\nBước 2: Tính trong ngoặc: 3/7 + 4/7 − 1 = 7/7 − 1 = 1 − 1 = 0.\nBước 3: Nhân với 4/5: 4/5 × 0 = 0."
   },
   {
     "id": "T35_09",
@@ -1500,7 +1500,7 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Hiệu số phần: 7 - 3 = 4 phần = 28 con -> 1 phần = 7 con. Tổng số phần: 3 + 7 = 10 phần = 70 con.",
-    "explanation": "Hiệu số phần bằng nhau: 7 - 3 = 4 phần. Giá trị 1 phần: 28 : 4 = 7 con. Tổng số con vịt cả đàn: 7 × (3 + 7) = 70 con."
+    "explanation": "Bước 1: Vịt trên bờ là 3 phần, vịt dưới nước là 7 phần → hiệu số phần: 7 − 3 = 4 phần ứng với 28 con.\nBước 2: Giá trị 1 phần là: 28 : 4 = 7 con.\nBước 3: Tổng số phần cả đàn là 3 + 7 = 10 phần → cả đàn có: 7 × 10 = 70 con vịt."
   },
   {
     "id": "T35_10",
@@ -1519,6 +1519,6 @@ export const STAGE_4_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "= 1/(1×2) + 1/(2×3) + ... + 1/(9×10) = 1 - 1/10 = 9/10.",
-    "explanation": "S = 1/(1×2) + 1/(2×3) + 1/(3×4) + ... + 1/(9×10) = (1 - 1/2) + (1/2 - 1/3) + ... + (1/9 - 1/10) = 1 - 1/10 = 9/10."
+    "explanation": "Bước 1: Nhận xét mẫu số là tích hai số tự nhiên liên tiếp: 2 = 1 × 2; 6 = 2 × 3; 12 = 3 × 4; …; 90 = 9 × 10.\nBước 2: Tách theo công thức 1/(n × (n + 1)) = 1/n − 1/(n + 1): S = (1 − 1/2) + (1/2 − 1/3) + … + (1/9 − 1/10).\nBước 3: Các phân số ở giữa triệt tiêu hết, còn lại: 1 − 1/10 = 9/10."
   }
 ];

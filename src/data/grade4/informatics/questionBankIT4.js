@@ -1946,17 +1946,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ phận nào dùng để nhập chữ vào máy tính?",
+    "question": "Khi muốn tạo một bản sao tệp tin văn bản để chỉnh sửa mà không làm mất bản gốc, em nên dùng thao tác nào?",
     "options": [
-      "Máy in",
-      "Màn hình",
-      "Bàn phím",
-      "Loa"
+      "Tắt màn hình máy tính rồi bật lại ngay",
+      "Xoá tệp gốc đi rồi gõ lại toàn bộ từ đầu",
+      "Đổi phông chữ của tệp gốc sang màu trắng",
+      "Sao chép và dán ra một tệp mới rồi đổi tên"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Bàn phím",
-    "hint": "Gõ phím để tạo ra chữ.",
-    "explanation": "Bàn phím dùng để nhập chữ, số vào máy tính."
+    "correctIndex": 3,
+    "correctAnswer": "Sao chép và dán ra một tệp mới rồi đổi tên",
+    "hint": "Làm sao để có thêm một tệp giống hệt tệp cũ?",
+    "explanation": "Sao chép (Copy) rồi dán (Paste) tạo ra một tệp bản sao độc lập, giúp em chỉnh sửa thoải mái mà vẫn giữ nguyên bản gốc."
   },
   {
     "id": "IT4_W9_Q2",
@@ -1967,17 +1967,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phần mềm máy tính là gì?",
+    "question": "Phím nào trên bàn phím dùng để xoá một kí tự nằm ngay bên PHẢI con trỏ soạn thảo?",
     "options": [
-      "Chỉ là màn hình",
-      "Các chương trình giúp máy tính hoạt động",
-      "Chỉ là bàn phím",
-      "Các bộ phận vật lí của máy tính"
+      "Phím Space",
+      "Phím Backspace",
+      "Phím Delete",
+      "Phím Enter"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Các chương trình giúp máy tính hoạt động",
-    "hint": "Phần mềm em không sờ được.",
-    "explanation": "Phần mềm là các chương trình được cài đặt để máy tính thực hiện công việc."
+    "correctIndex": 2,
+    "correctAnswer": "Phím Delete",
+    "hint": "Khác với Backspace xoá bên trái, phím nào xoá bên phải?",
+    "explanation": "Phím Delete xoá kí tự ở phía bên phải (phía sau) con trỏ soạn thảo, còn Backspace xoá bên trái."
   },
   {
     "id": "IT4_W9_Q3",
@@ -3206,17 +3206,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Internet là gì?",
+    "question": "Khi tạo bài trình chiếu bằng PowerPoint, chế độ nào giúp chiếu toàn màn hình để cả lớp cùng xem?",
     "options": [
-      "Một phần mềm soạn thảo văn bản",
-      "Mạng lưới kết nối máy tính trên toàn thế giới để trao đổi thông tin",
-      "Một loại bàn phím đặc biệt",
-      "Một loại virus máy tính"
+      "Chế độ trình chiếu (Slide Show)",
+      "Chế độ xoá trang chiếu",
+      "Chế độ đổi tên tệp",
+      "Chế độ vẽ tự do"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Mạng lưới kết nối máy tính trên toàn thế giới để trao đổi thông tin",
-    "hint": "Mạng kết nối toàn cầu.",
-    "explanation": "Internet là mạng lưới kết nối hàng triệu máy tính trên khắp thế giới."
+    "correctIndex": 0,
+    "correctAnswer": "Chế độ trình chiếu (Slide Show)",
+    "hint": "Nhấn phím F5 thường mở chế độ nào?",
+    "explanation": "Chế độ Slide Show hiển thị từng trang chiếu phóng to toàn màn hình để thuyết trình cho mọi người dễ quan sát."
   },
   {
     "id": "IT4_W15_Q2",
@@ -3227,17 +3227,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mỗi trang trong bài trình chiếu được gọi là gì?",
+    "question": "Để tạo một đường thẳng hoặc mũi tên chỉ dẫn ngay ngắn trên trang chiếu, em dùng công cụ nào?",
     "options": [
-      "Slide (trang chiếu)",
-      "Thư mục",
-      "Ổ đĩa",
-      "Tệp tin"
+      "Công cụ xoá phông chữ",
+      "Công cụ chèn hình khối (Shapes)",
+      "Công cụ lưu trữ tự động",
+      "Công cụ căn lề đoạn văn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Slide (trang chiếu)",
-    "hint": "Từ tiếng Anh quen thuộc.",
-    "explanation": "Mỗi trang trong bài trình chiếu được gọi là một \"slide\"."
+    "correctIndex": 1,
+    "correctAnswer": "Công cụ chèn hình khối (Shapes)",
+    "hint": "Mục Shapes chứa sẵn các hình gì?",
+    "explanation": "Trong phần mềm trình chiếu, công cụ Shapes cung cấp sẵn hình mũi tên, hình chữ nhật, hình tròn thẳng đẹp và dễ căn chỉnh."
   },
   {
     "id": "IT4_W15_Q3",
@@ -3248,17 +3248,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán là gì?",
+    "question": "Trong Scratch, nhóm lệnh nào thường dùng để cho nhân vật đi tiến lên hoặc xoay hướng?",
     "options": [
-      "Một loại virus máy tính",
-      "Dãy các bước cần thực hiện theo thứ tự để giải quyết một công việc",
-      "Một loại trò chơi điện tử",
-      "Một loại phần cứng"
+      "Nhóm lệnh Hiển thị (Looks)",
+      "Nhóm lệnh Biến số (Variables)",
+      "Nhóm lệnh Âm thanh (Sound)",
+      "Nhóm lệnh Chuyển động (Motion)"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Dãy các bước cần thực hiện theo thứ tự để giải quyết một công việc",
-    "hint": "Giống công thức nấu ăn theo từng bước.",
-    "explanation": "Thuật toán là dãy các bước rõ ràng được sắp xếp theo thứ tự để giải quyết một công việc."
+    "correctIndex": 3,
+    "correctAnswer": "Nhóm lệnh Chuyển động (Motion)",
+    "hint": "Các lệnh di chuyển và xoay nằm trong nhóm màu xanh dương nào?",
+    "explanation": "Nhóm lệnh Motion (Chuyển động) chứa các khối lệnh giúp nhân vật di chuyển, quay trái, quay phải hoặc đi tới vị trí xác định."
   },
   {
     "id": "IT4_W15_Q4",
@@ -3269,17 +3269,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vòng lặp trong lập trình dùng để làm gì?",
+    "question": "Khi làm bài trình chiếu giới thiệu một loài động vật, em nên dùng cỡ chữ tiêu đề như thế nào so với nội dung?",
     "options": [
-      "Xoá lệnh đã thực hiện",
-      "Chỉ thực hiện lệnh đúng một lần",
-      "Thực hiện lại một hoặc nhiều lệnh nhiều lần",
-      "Dừng hẳn chương trình"
+      "Trùng màu với nền trang chiếu cho đỡ bị chói mắt",
+      "Nhỏ hơn thật nhiều để tiết kiệm khoảng trống trên trang",
+      "Lớn hơn và nổi bật hơn để người xem dễ nhận ra chủ đề",
+      "Ghi dày đặc thành một đoạn văn dài không ngắt dòng"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Thực hiện lại một hoặc nhiều lệnh nhiều lần",
-    "hint": "Lặp lại một hành động nhiều lần.",
-    "explanation": "Vòng lặp giúp thực hiện lại các lệnh nhiều lần mà không cần viết lại."
+    "correctAnswer": "Lớn hơn và nổi bật hơn để người xem dễ nhận ra chủ đề",
+    "hint": "Tiêu đề cần dễ nhìn nhất trên mỗi trang chiếu.",
+    "explanation": "Tiêu đề cần cỡ chữ lớn và rõ ràng hơn phần nội dung để người xem nhanh chóng nắm bắt ý chính của trang chiếu."
   },
   {
     "id": "IT4_W15_Q5",
@@ -3311,17 +3311,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao mỗi slide không nên chứa quá nhiều chữ?",
+    "question": "Trong phần mềm soạn thảo, tổ hợp phím Ctrl + Z thường giúp ích nhất trong tình huống nào?",
     "options": [
-      "Để phần mềm chạy nhanh hơn",
-      "Vì phần mềm giới hạn số chữ",
-      "Để slide chiếm ít dung lượng hơn",
-      "Để người xem dễ nắm bắt ý chính, tránh rối mắt"
+      "Khi em muốn in toàn bộ tài liệu ra giấy màu thật nhanh",
+      "Khi em lỡ xoá nhầm một đoạn văn bản và muốn khôi phục lại ngay",
+      "Khi em muốn tăng âm lượng loa máy tính lên mức tối đa",
+      "Khi em muốn tắt nguồn máy tính sau giờ học"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Để người xem dễ nắm bắt ý chính, tránh rối mắt",
-    "hint": "Người xem có đủ thời gian đọc hết đoạn dài không?",
-    "explanation": "Mỗi slide chỉ nên chứa ý chính ngắn gọn để người xem dễ nắm bắt."
+    "correctIndex": 1,
+    "correctAnswer": "Khi em lỡ xoá nhầm một đoạn văn bản và muốn khôi phục lại ngay",
+    "hint": "Thao tác hoàn tác (Undo) giúp sửa lại lỗi gì vừa xảy ra?",
+    "explanation": "Ctrl + Z thực hiện lệnh hoàn tác (Undo), giúp đưa văn bản trở về trạng thái ngay trước thao tác nhầm vừa rồi."
   },
   {
     "id": "IT4_W15_Q7",
@@ -3437,17 +3437,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tệp tin (file) là gì?",
+    "question": "Phần mềm nào dưới đây thường dùng để bảo vệ máy tính khỏi vi-rút và mã độc?",
     "options": [
-      "Là tên gọi khác của máy tính",
-      "Là một loại virus",
-      "Đơn vị lưu trữ dữ liệu như văn bản, hình ảnh",
-      "Là một bộ phận phần cứng"
+      "Phần mềm đồng hồ báo thức",
+      "Phần mềm nghe nhạc MP3",
+      "Phần mềm diệt vi-rút",
+      "Phần mềm vẽ tranh Paint"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Đơn vị lưu trữ dữ liệu như văn bản, hình ảnh",
-    "hint": "Ví dụ: bài văn được lưu thành gì?",
-    "explanation": "Tệp tin là đơn vị lưu trữ thông tin trên máy tính."
+    "correctAnswer": "Phần mềm diệt vi-rút",
+    "hint": "Chương trình nào giúp quét và ngăn chặn tệp độc hại?",
+    "explanation": "Phần mềm diệt vi-rút có nhiệm vụ phát hiện, cảnh báo và loại bỏ các chương trình độc hại gây ảnh hưởng tới dữ liệu và máy tính."
   },
   {
     "id": "IT4_W16_Q3",
@@ -3521,17 +3521,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên tin ngay thông tin \"trúng thưởng miễn phí\" trên mạng?",
+    "question": "Vì sao khi gõ từ khoá tìm kiếm trên Internet, em không nên gõ cả một câu chuyện quá dài?",
     "options": [
-      "Vì mọi lời mời đều là sự thật",
-      "Vì đây thường là chiêu trò lừa đảo",
-      "Vì không gây hại gì",
-      "Vì đây là quy định bắt buộc"
+      "Vì gõ nhiều chữ sẽ làm màn hình máy tính bị tắt đột ngột",
+      "Vì từ khoá ngắn gọn, đúng trọng tâm giúp máy tìm kiếm trả về kết quả chính xác hơn",
+      "Vì Internet không thể đọc được chữ tiếng Việt có dấu",
+      "Vì máy tìm kiếm chỉ cho phép gõ tối đa ba chữ cái mỗi lần"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Vì đây thường là chiêu trò lừa đảo",
-    "hint": "Ai cho không quà dễ dàng vậy?",
-    "explanation": "Đây thường là chiêu trò lừa đảo nhằm lấy thông tin cá nhân."
+    "correctAnswer": "Vì từ khoá ngắn gọn, đúng trọng tâm giúp máy tìm kiếm trả về kết quả chính xác hơn",
+    "hint": "Từ khoá càng cô đọng thì kết quả càng sát ý em muốn tìm.",
+    "explanation": "Chọn lọc vài từ khoá chính, cụ thể và ngắn gọn giúp công cụ tìm kiếm nhanh chóng tìm đúng các trang liên quan nhất."
   },
   {
     "id": "IT4_W16_Q7",
@@ -3542,17 +3542,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao mỗi slide không nên chứa quá nhiều chữ?",
+    "question": "Vì sao khi đánh số thứ tự cho các bước làm bánh, mỗi bước cần ngắn gọn và dễ hiểu?",
     "options": [
-      "Vì phần mềm giới hạn số chữ",
-      "Để người xem dễ nắm bắt ý chính, tránh rối mắt",
-      "Để slide chiếm ít dung lượng hơn",
-      "Để phần mềm chạy nhanh hơn"
+      "Để người làm theo thực hiện chính xác, không bị nhầm lẫn giữa các thao tác",
+      "Để tờ giấy hướng dẫn trở nên trống trải hơn bình thường",
+      "Để không cần phải chuẩn bị nguyên liệu trước khi làm",
+      "Để người đọc có thể bỏ qua toàn bộ các bước ở giữa"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Để người xem dễ nắm bắt ý chính, tránh rối mắt",
-    "hint": "Người xem có đủ thời gian đọc hết đoạn dài không?",
-    "explanation": "Mỗi slide chỉ nên chứa ý chính ngắn gọn để dễ nắm bắt."
+    "correctIndex": 0,
+    "correctAnswer": "Để người làm theo thực hiện chính xác, không bị nhầm lẫn giữa các thao tác",
+    "hint": "Thuật toán rõ ràng mang lại lợi ích gì cho người thực hiện?",
+    "explanation": "Mỗi bước trong thuật toán cần rõ ràng, ngắn gọn và xác định để bất kì ai làm theo cũng đạt được đúng kết quả mong muốn."
   },
   {
     "id": "IT4_W16_Q8",
@@ -3584,17 +3584,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Nếu xoá một thư mục đang chứa nhiều tệp tin, điều gì xảy ra?",
+    "question": "Trong Scratch, nếu nhân vật đang quay mặt sang phải và em chạy lệnh \"di chuyển 50 bước\" rồi \"xoay phải 90 độ\" hai lần, nhân vật đã xoay tổng cộng bao nhiêu độ?",
     "options": [
-      "Tất cả tệp tin bên trong cũng bị xoá theo",
-      "Chỉ thư mục bị xoá, tệp tin vẫn còn",
-      "Máy tính báo lỗi không xoá được",
-      "Chỉ một nửa tệp tin bị xoá"
+      "360 độ",
+      "180 độ",
+      "90 độ",
+      "270 độ"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Tất cả tệp tin bên trong cũng bị xoá theo",
-    "hint": "Xoá \"cái tủ\" thì đồ trong tủ ra sao?",
-    "explanation": "Xoá thư mục sẽ xoá luôn toàn bộ tệp tin và thư mục con bên trong nó."
+    "correctIndex": 1,
+    "correctAnswer": "180 độ",
+    "hint": "Mỗi lần xoay 90 độ, nhân vật thực hiện đúng 2 lần.",
+    "explanation": "Hai lần xoay phải 90 độ tạo thành góc xoay tổng cộng là 90 + 90 = 180 độ, tức là quay ngược lại hướng ban đầu."
   },
   {
     "id": "IT4_W16_Q10",
@@ -3626,17 +3626,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thư mục dùng để làm gì?",
+    "question": "Phím Caps Lock trên bàn phím máy tính có công dụng chính là gì?",
     "options": [
-      "Để kết nối internet",
-      "Chứa và sắp xếp các tệp tin cho gọn gàng",
-      "Chỉ để trang trí màn hình",
-      "Để tăng tốc độ máy tính"
+      "Di chuyển con trỏ chuột về góc trên bên trái",
+      "Bật hoặc tắt chế độ gõ chữ in hoa liên tục",
+      "Khoá màn hình để không ai xem được bài",
+      "Mở ngay phần mềm trình chiếu PowerPoint"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Chứa và sắp xếp các tệp tin cho gọn gàng",
-    "hint": "Giống ngăn tủ đựng đồ.",
-    "explanation": "Thư mục giúp sắp xếp các tệp tin liên quan cho gọn gàng."
+    "correctAnswer": "Bật hoặc tắt chế độ gõ chữ in hoa liên tục",
+    "hint": "Đèn báo Caps Lock sáng lên khi em gõ chữ gì?",
+    "explanation": "Phím Caps Lock dùng để bật hoặc tắt chế độ viết chữ IN HOA liên tục mà không cần giữ phím Shift."
   },
   {
     "id": "IT4_W17_Q2",
@@ -3647,17 +3647,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Trình duyệt web là gì?",
+    "question": "Biểu tượng thùng rác (Recycle Bin) trên màn hình nền của Windows dùng để chứa gì?",
     "options": [
-      "Phần mềm giúp truy cập và xem trang web",
-      "Một loại virus máy tính",
-      "Một thiết bị phần cứng",
-      "Một loại bàn phím đặc biệt"
+      "Các hình ảnh chụp từ máy ảnh kĩ thuật số",
+      "Các tệp và thư mục vừa bị xoá tạm thời",
+      "Các bài hát yêu thích mới tải về máy",
+      "Các phông chữ tiếng Việt của hệ thống"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Phần mềm giúp truy cập và xem trang web",
-    "hint": "Ví dụ Google Chrome.",
-    "explanation": "Trình duyệt web giúp truy cập và xem nội dung các trang web trên Internet."
+    "correctIndex": 1,
+    "correctAnswer": "Các tệp và thư mục vừa bị xoá tạm thời",
+    "hint": "Nếu lỡ xoá một tệp, em có thể vào đâu để khôi phục?",
+    "explanation": "Thùng rác (Recycle Bin) lưu tạm các tệp và thư mục đã xoá thông thường, giúp người dùng khôi phục lại khi xoá nhầm."
   },
   {
     "id": "IT4_W17_Q3",
@@ -3857,17 +3857,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phần cứng máy tính là gì?",
+    "question": "Tổ hợp phím Ctrl + X trong soạn thảo văn bản thực hiện chức năng nào?",
     "options": [
-      "Các bộ phận vật lí có thể nhìn thấy, sờ được",
-      "Chỉ có dây điện",
-      "Các chương trình chạy trong máy tính",
-      "Chỉ có màn hình"
+      "Lưu văn bản thành một tệp hình ảnh mới",
+      "Cắt đoạn văn bản đang chọn để di chuyển sang chỗ khác",
+      "Phóng to cỡ chữ lên gấp đôi ngay lập tức",
+      "Căn giữa toàn bộ các dòng trên trang giấy"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Các bộ phận vật lí có thể nhìn thấy, sờ được",
-    "hint": "Phần cứng em sờ được.",
-    "explanation": "Phần cứng là các bộ phận vật lí của máy tính như màn hình, bàn phím."
+    "correctIndex": 1,
+    "correctAnswer": "Cắt đoạn văn bản đang chọn để di chuyển sang chỗ khác",
+    "hint": "Muốn di chuyển chữ từ chỗ này sang chỗ khác, ta dùng Cut rồi Paste.",
+    "explanation": "Ctrl + X là phím tắt của lệnh Cut (Cắt), lấy phần văn bản được chọn đi để dán (Ctrl + V) vào vị trí mới."
   },
   {
     "id": "IT4_W18_Q3",
@@ -3899,17 +3899,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán là gì?",
+    "question": "Khu vực dùng để đặt hình nền và chạy các nhân vật trong phần mềm Scratch gọi là gì?",
     "options": [
-      "Một loại trò chơi điện tử",
-      "Một loại phần cứng",
-      "Một loại virus máy tính",
-      "Dãy các bước cần thực hiện theo thứ tự để giải quyết một công việc"
+      "Thư mục hệ thống",
+      "Bảng chọn phông chữ",
+      "Sân khấu (Stage)",
+      "Thanh công cụ in ấn"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Dãy các bước cần thực hiện theo thứ tự để giải quyết một công việc",
-    "hint": "Giống công thức nấu ăn theo từng bước.",
-    "explanation": "Thuật toán là dãy các bước rõ ràng được sắp xếp theo thứ tự."
+    "correctIndex": 2,
+    "correctAnswer": "Sân khấu (Stage)",
+    "hint": "Nhân vật biểu diễn chuyển động và lời thoại ở nơi nào?",
+    "explanation": "Trong Scratch, Sân khấu (Stage) là không gian hiển thị phông nền và nơi các nhân vật hoạt động khi chạy chương trình."
   },
   {
     "id": "IT4_W18_Q5",
@@ -4004,17 +4004,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao mật khẩu mạnh quan trọng hơn mật khẩu đơn giản như ngày sinh?",
+    "question": "Một bạn tạo cây thư mục `Lop4A` chứa các thư mục con `Toan`, `TiengViet`, `TinHoc`. Khi cần tìm bài trình chiếu môn Tin học đã lưu gọn gàng, bạn ấy sẽ mở theo đường dẫn nào?",
     "options": [
-      "Vì mật khẩu đơn giản dễ bị đoán ra, gây mất an toàn tài khoản",
-      "Vì không có khác biệt gì",
-      "Vì mật khẩu đơn giản sẽ tự khoá tài khoản",
-      "Vì mật khẩu mạnh giúp máy chạy nhanh hơn"
+      "Mở thùng rác để tìm lại bài mới lưu",
+      "Mở `Lop4A` rồi mở thư mục `Toan`",
+      "Mở `Lop4A` rồi mở thư mục `TinHoc`",
+      "Mở `TiengViet` rồi mở thư mục `Lop4A`"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì mật khẩu đơn giản dễ bị đoán ra, gây mất an toàn tài khoản",
-    "hint": "Ngày sinh có dễ đoán không?",
-    "explanation": "Mật khẩu đơn giản dễ bị đoán qua thông tin công khai, mật khẩu mạnh khó bị đoán hơn."
+    "correctIndex": 2,
+    "correctAnswer": "Mở `Lop4A` rồi mở thư mục `TinHoc`",
+    "hint": "Bài môn Tin học nên nằm trong thư mục con mang tên môn nào?",
+    "explanation": "Tổ chức cây thư mục theo môn học giúp em lần theo đúng nhánh `Lop4A` → `TinHoc` để tìm thấy bài cực nhanh."
   },
   {
     "id": "IT4_W18_Q10",
@@ -5726,17 +5726,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Câu lệnh điều kiện \"nếu... thì...\" dùng để làm gì?",
+    "question": "Trong Scratch, khối lệnh \"Nếu <điều kiện> thì ...\" thường có màu sắc đặc trưng nào thuộc nhóm Điều khiển (Control)?",
     "options": [
-      "Luôn thực hiện hành động dù điều kiện đúng hay sai",
-      "Xoá toàn bộ chương trình",
-      "Dừng hẳn chương trình",
-      "Giúp chương trình chỉ thực hiện hành động khi điều kiện đúng"
+      "Màu xanh dương nhạt",
+      "Màu cam",
+      "Màu xanh lá cây đậm",
+      "Màu tím hồng"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Giúp chương trình chỉ thực hiện hành động khi điều kiện đúng",
-    "hint": "Ví dụ nếu trời mưa thì mang ô.",
-    "explanation": "Câu lệnh điều kiện giúp chương trình chỉ thực hiện hành động khi điều kiện đúng."
+    "correctIndex": 1,
+    "correctAnswer": "Màu cam",
+    "hint": "Nhóm lệnh Control chứa lặp lại, chờ đợi và câu lệnh điều kiện.",
+    "explanation": "Trong Scratch, nhóm lệnh Điều khiển (Control) gồm các khối như \"lặp lại\", \"đợi\", \"nếu... thì...\" đều có màu cam để dễ nhận biết."
   },
   {
     "id": "IT4_W27_Q2",
@@ -5747,17 +5747,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Biến trong lập trình dùng để làm gì?",
+    "question": "Đuôi mở rộng `.png` hoặc `.jpg` thường xuất hiện ở loại tệp tin nào?",
     "options": [
-      "Chỉ để trang trí giao diện",
-      "Lưu trữ một giá trị có thể thay đổi",
-      "Kết nối Internet",
-      "Xoá dữ liệu trong chương trình"
+      "Tệp tin hình ảnh",
+      "Tệp tin âm thanh",
+      "Tệp tin phần mềm cài đặt",
+      "Tệp tin bảng tính"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Lưu trữ một giá trị có thể thay đổi",
-    "hint": "Giống một cái hộp đựng giá trị.",
-    "explanation": "Biến lưu trữ giá trị có thể thay đổi trong quá trình chương trình chạy."
+    "correctIndex": 0,
+    "correctAnswer": "Tệp tin hình ảnh",
+    "hint": "Khi lưu ảnh chụp hoặc bức tranh vẽ trên máy tính, em hay thấy đuôi nào?",
+    "explanation": "Các phần mở rộng như `.jpg` và `.png` dùng để nhận biết tệp tin hình ảnh trên máy tính."
   },
   {
     "id": "IT4_W27_Q3",
@@ -5768,17 +5768,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản quyền là gì?",
+    "question": "Thiết bị số nào sau đây thường được đeo trên cổ tay để xem giờ và đếm số bước chân mỗi ngày?",
     "options": [
-      "Chỉ áp dụng cho người lớn",
-      "Không có ý nghĩa gì",
-      "Quyền của người tạo ra sản phẩm được pháp luật bảo vệ",
-      "Chỉ là một loại phần mềm"
+      "Đồng hồ thông minh",
+      "Loa máy tính để bàn",
+      "Máy in văn phòng",
+      "Bàn phím cơ có dây"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Quyền của người tạo ra sản phẩm được pháp luật bảo vệ",
-    "hint": "Ai sở hữu quyền với sản phẩm mình tạo ra?",
-    "explanation": "Bản quyền là quyền của người sáng tạo được pháp luật bảo vệ."
+    "correctIndex": 0,
+    "correctAnswer": "Đồng hồ thông minh",
+    "hint": "Thiết bị nhỏ gọn đeo trên tay có kết nối thông minh là gì?",
+    "explanation": "Đồng hồ thông minh đeo trên cổ tay giúp xem giờ, nhận thông báo cơ bản và theo dõi sức khoẻ như đếm bước chân."
   },
   {
     "id": "IT4_W27_Q4",
@@ -5789,17 +5789,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Một bài hát được lưu trên máy tính dưới dạng tệp tin gì?",
+    "question": "Khi muốn dùng lại ý tưởng trong một bài viết trên mạng cho bài thuyết trình, hành động nào thể hiện sự trung thực?",
     "options": [
-      "Tệp tin văn bản",
-      "Thư mục",
-      "Tệp tin hình ảnh",
-      "Tệp tin âm thanh"
+      "Sao chép y hệt cả bài rồi nói do mình tự nghĩ ra",
+      "Chụp màn hình bài viết rồi che kín dòng nguồn gốc",
+      "Tóm tắt bằng lời của mình và ghi rõ nguồn tham khảo",
+      "Xoá tên tác giả gốc rồi điền tên mình vào thay thế"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Tệp tin âm thanh",
-    "hint": "Ví dụ tệp có đuôi .mp3.",
-    "explanation": "Bài hát được lưu dưới dạng tệp tin âm thanh."
+    "correctIndex": 2,
+    "correctAnswer": "Tóm tắt bằng lời của mình và ghi rõ nguồn tham khảo",
+    "hint": "Tôn trọng công sức của người viết bằng cách nào?",
+    "explanation": "Tự diễn đạt lại theo hiểu biết của mình và ghi rõ nguồn trích dẫn là cách làm trung thực, tôn trọng bản quyền."
   },
   {
     "id": "IT4_W27_Q5",
@@ -5810,17 +5810,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao câu lệnh điều kiện giúp chương trình trở nên \"thông minh\" hơn?",
+    "question": "Trong trò chơi, nếu muốn bộ đếm thời gian chạy ngược từ 30 giây về 0 giây, chương trình cần thay đổi giá trị biến \"thoi_gian\" như thế nào sau mỗi giây?",
     "options": [
-      "Vì chương trình có thể phản ứng khác nhau tuỳ tình huống",
-      "Vì chương trình luôn làm đúng một việc bất kể tình huống",
-      "Vì chỉ là yêu cầu bắt buộc",
-      "Vì làm chương trình chạy nhanh hơn"
+      "Tăng giá trị của biến thêm 1",
+      "Xoá hẳn tên biến khỏi chương trình",
+      "Giảm giá trị của biến đi 1",
+      "Giữ nguyên giá trị bằng 30 mãi mãi"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì chương trình có thể phản ứng khác nhau tuỳ tình huống",
-    "hint": "So sánh chương trình luôn làm một việc và biết tuỳ tình huống.",
-    "explanation": "Câu lệnh điều kiện giúp chương trình kiểm tra và phản ứng khác nhau tuỳ tình huống."
+    "correctIndex": 2,
+    "correctAnswer": "Giảm giá trị của biến đi 1",
+    "hint": "Đếm ngược từ số lớn về số nhỏ thì mỗi bước trừ mấy?",
+    "explanation": "Để đếm ngược từ 30 về 0, cứ sau 1 giây chương trình phải thay đổi biến \"thoi_gian\" một lượng là -1 (giảm đi 1)."
   },
   {
     "id": "IT4_W27_Q6",
@@ -6776,17 +6776,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phần mềm nào thường dùng để vẽ tranh đơn giản trên máy tính?",
+    "question": "Trong phần mềm bảng tính, công thức \"=12-4\" sẽ hiển thị kết quả nào trong ô tính?",
     "options": [
-      "Paint",
-      "Microsoft Word",
-      "Trình duyệt web",
-      "Máy tính bỏ túi"
+      "16",
+      "48",
+      "3",
+      "8"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Paint",
-    "hint": "Phần mềm vẽ cơ bản có sẵn.",
-    "explanation": "Paint là phần mềm đơn giản dùng để vẽ tranh trên máy tính."
+    "correctIndex": 3,
+    "correctAnswer": "8",
+    "hint": "Tính phép trừ đơn giản ở sau dấu bằng.",
+    "explanation": "Dấu bằng báo hiệu bảng tính thực hiện phép tính, và 12 trừ 4 cho kết quả bằng 8."
   },
   {
     "id": "IT4_W32_Q2",
@@ -6818,17 +6818,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Câu lệnh điều kiện \"nếu... thì...\" dùng để làm gì?",
+    "question": "Trong phần mềm vẽ tranh trên máy tính, nếu em tô nhầm màu cả mảng lớn, thao tác nhanh nhất để quay lại là gì?",
     "options": [
-      "Dừng hẳn chương trình",
-      "Xoá toàn bộ chương trình",
-      "Giúp chương trình chỉ thực hiện hành động khi điều kiện đúng",
-      "Luôn thực hiện hành động dù đúng hay sai"
+      "Tắt máy tính rồi mở lại bức tranh mới tinh",
+      "Dùng nút Hoàn tác (Undo) hoặc nhấn Ctrl + Z",
+      "Xoá hết cả màn hình để vẽ lại từ đầu",
+      "Dùng bút chì tô đè từng chấm thật chậm"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Giúp chương trình chỉ thực hiện hành động khi điều kiện đúng",
-    "hint": "Ví dụ nếu trời mưa thì mang ô.",
-    "explanation": "Câu lệnh điều kiện giúp chương trình chỉ thực hiện hành động khi điều kiện đúng."
+    "correctIndex": 1,
+    "correctAnswer": "Dùng nút Hoàn tác (Undo) hoặc nhấn Ctrl + Z",
+    "hint": "Làm sao để bỏ qua thao tác tô màu vừa thực hiện?",
+    "explanation": "Lệnh Hoàn tác (Undo / Ctrl + Z) huỷ ngay thao tác tô màu nhầm vừa rồi mà không ảnh hưởng các nét đã vẽ trước đó."
   },
   {
     "id": "IT4_W32_Q4",
@@ -6839,17 +6839,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bản quyền là gì?",
+    "question": "Trong phần mềm bảng tính, tên cột thường được đánh dấu bằng kí hiệu gì?",
     "options": [
-      "Chỉ là một loại phần mềm",
-      "Quyền của người tạo ra sản phẩm được pháp luật bảo vệ",
-      "Không có ý nghĩa gì",
-      "Chỉ áp dụng cho người lớn"
+      "Các kí hiệu dấu câu (?, !, @...)",
+      "Các số thứ tự tự nhiên (1, 2, 3...)",
+      "Các tên tháng trong năm",
+      "Các chữ cái in hoa (A, B, C...)"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Quyền của người tạo ra sản phẩm được pháp luật bảo vệ",
-    "hint": "Ai sở hữu quyền với sản phẩm mình tạo ra?",
-    "explanation": "Bản quyền là quyền của người sáng tạo được pháp luật bảo vệ."
+    "correctIndex": 3,
+    "correctAnswer": "Các chữ cái in hoa (A, B, C...)",
+    "hint": "Trong địa chỉ ô B5 thì kí tự nào chỉ cột?",
+    "explanation": "Trong bảng tính, các cột dọc được đánh tên bằng chữ cái in hoa A, B, C..., còn các hàng ngang được đánh số 1, 2, 3..."
   },
   {
     "id": "IT4_W32_Q5",
@@ -6902,17 +6902,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao câu lệnh điều kiện giúp chương trình trở nên \"thông minh\" hơn?",
+    "question": "Khi thiết kế một dự án giới thiệu quê hương bằng bài trình chiếu, vì sao nên kiểm tra lại chính tả và hình ảnh trước khi nộp bài?",
     "options": [
-      "Vì chương trình có thể phản ứng khác nhau tuỳ tình huống",
-      "Vì chương trình luôn làm đúng một việc",
-      "Vì chỉ là yêu cầu bắt buộc",
-      "Vì làm chương trình chạy nhanh hơn"
+      "Để dung lượng tệp tin tự động giảm xuống bằng không",
+      "Để không cần phải đứng thuyết trình trước cả lớp nữa",
+      "Để phần mềm trình chiếu tự thêm hiệu ứng ngẫu nhiên",
+      "Để sản phẩm chỉn chu, chính xác và giúp người xem hiểu đúng thông tin"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì chương trình có thể phản ứng khác nhau tuỳ tình huống",
-    "hint": "So sánh chương trình luôn làm một việc và biết tuỳ tình huống.",
-    "explanation": "Câu lệnh điều kiện giúp chương trình phản ứng khác nhau tuỳ tình huống cụ thể."
+    "correctIndex": 3,
+    "correctAnswer": "Để sản phẩm chỉn chu, chính xác và giúp người xem hiểu đúng thông tin",
+    "hint": "Rà soát lại bài giúp tránh những lỗi nhỏ nào?",
+    "explanation": "Kiểm tra lại chữ viết, lỗi chính tả và chất lượng ảnh trước khi trình bày giúp sản phẩm đẹp mắt, đáng tin cậy và chuyên nghiệp hơn."
   },
   {
     "id": "IT4_W32_Q8",
@@ -7007,17 +7007,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thư mục dùng để làm gì?",
+    "question": "Khi muốn xoay một hình chữ nhật đã vẽ trong Paint sang hướng khác, em nên dùng công cụ nào?",
     "options": [
-      "Để kết nối internet",
-      "Để tăng tốc độ máy tính",
-      "Chỉ để trang trí màn hình",
-      "Chứa và sắp xếp các tệp tin cho gọn gàng"
+      "Công cụ Xoay (Rotate)",
+      "Công cụ Tẩy (Eraser)",
+      "Công cụ Kính lúp (Magnifier)",
+      "Công cụ Tô màu (Fill)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Chứa và sắp xếp các tệp tin cho gọn gàng",
-    "hint": "Giống ngăn tủ đựng đồ.",
-    "explanation": "Thư mục giúp sắp xếp các tệp tin liên quan cho gọn gàng."
+    "correctIndex": 0,
+    "correctAnswer": "Công cụ Xoay (Rotate)",
+    "hint": "Nút nào giúp quay hình 90 độ hoặc lật ngang, lật dọc?",
+    "explanation": "Công cụ Xoay (Rotate) cho phép xoay đối tượng đang chọn theo các góc như 90 độ, 180 độ hoặc lật hình."
   },
   {
     "id": "IT4_W33_Q3",
@@ -7028,17 +7028,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Mỗi trang trong bài trình chiếu được gọi là gì?",
+    "question": "Tệp tin có phần mở rộng `.mp3` thường thuộc dạng thông tin nào?",
     "options": [
-      "Thư mục",
-      "Ổ đĩa",
-      "Slide (trang chiếu)",
-      "Tệp tin"
+      "Hình vẽ đồ hoạ",
+      "Bảng tính số liệu",
+      "Văn bản thuần",
+      "Âm thanh"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Slide (trang chiếu)",
-    "hint": "Từ tiếng Anh quen thuộc.",
-    "explanation": "Mỗi trang trong bài trình chiếu gọi là một \"slide\"."
+    "correctIndex": 3,
+    "correctAnswer": "Âm thanh",
+    "hint": "Các bài hát tải về máy tính thường có đuôi này.",
+    "explanation": "Đuôi mở rộng `.mp3` là định dạng phổ biến dành cho tệp tin âm thanh như bài hát hoặc bản ghi âm."
   },
   {
     "id": "IT4_W33_Q4",
@@ -7049,17 +7049,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Thuật toán là gì?",
+    "question": "Trong bảng tính, ô nằm ở giao điểm giữa cột C và hàng 4 có địa chỉ là gì?",
     "options": [
-      "Dãy các bước cần thực hiện theo thứ tự để giải quyết một công việc",
-      "Một loại trò chơi điện tử",
-      "Một loại phần cứng",
-      "Một loại virus máy tính"
+      "C4",
+      "C+4",
+      "CD4",
+      "4C"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Dãy các bước cần thực hiện theo thứ tự để giải quyết một công việc",
-    "hint": "Giống công thức nấu ăn.",
-    "explanation": "Thuật toán là dãy các bước rõ ràng theo thứ tự để giải quyết một công việc."
+    "correctAnswer": "C4",
+    "hint": "Địa chỉ ô luôn viết tên cột trước rồi đến số hàng.",
+    "explanation": "Địa chỉ của mỗi ô trong bảng tính được ghép từ tên cột đứng trước và số hàng đứng sau, nên là C4."
   },
   {
     "id": "IT4_W33_Q5",
@@ -7091,17 +7091,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cần dùng biến thay vì ghi cố định một con số?",
+    "question": "Vì sao các phần mềm học tập ngày nay thường dùng biểu tượng (icon) kèm theo chữ ngắn gọn?",
     "options": [
-      "Vì giá trị cần thay đổi được, ví dụ điểm số tăng dần",
-      "Vì biến chỉ để trang trí",
-      "Vì số cố định không hiển thị được",
-      "Vì biến làm chương trình chạy chậm hơn"
+      "Giúp giấu kín toàn bộ các nút lệnh quan trọng trên màn hình",
+      "Giúp làm chậm tốc độ xử lí của bàn phím máy tính",
+      "Giúp phần mềm không cần dùng chuột máy tính nữa",
+      "Giúp người dùng, nhất là học sinh, nhận biết và chọn chức năng nhanh hơn"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì giá trị cần thay đổi được, ví dụ điểm số tăng dần",
-    "hint": "Điểm số có luôn giữ nguyên không?",
-    "explanation": "Biến cho phép lưu trữ và cập nhật giá trị liên tục."
+    "correctIndex": 3,
+    "correctAnswer": "Giúp người dùng, nhất là học sinh, nhận biết và chọn chức năng nhanh hơn",
+    "hint": "Hình ảnh trực quan kết hợp chữ giúp mắt dễ nhớ thế nào?",
+    "explanation": "Biểu tượng minh hoạ dễ hiểu đi kèm nhãn ngắn giúp người dùng nhanh chóng nhận ra chức năng và thao tác chính xác hơn."
   },
   {
     "id": "IT4_W33_Q7",
@@ -7133,17 +7133,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao pháp luật cần bảo vệ bản quyền cho người sáng tạo?",
+    "question": "Trong bảng tính, nếu ô A2 có giá trị là 4 và ô B2 có giá trị là 6, công thức nào dưới đây tính đúng tích của hai ô đó?",
     "options": [
-      "Vì bản quyền không có tác dụng gì",
-      "Để bảo vệ công sức và khuyến khích họ tiếp tục sáng tạo",
-      "Vì chỉ cần bảo vệ người nổi tiếng",
-      "Vì muốn gây khó khăn cho người dùng"
+      "=A2+B2",
+      "=A2/B2",
+      "=A2*B2",
+      "=A2-B2"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Để bảo vệ công sức và khuyến khích họ tiếp tục sáng tạo",
-    "hint": "Ai có động lực sáng tạo nếu bị sao chép tự do?",
-    "explanation": "Bảo vệ bản quyền khuyến khích người sáng tạo tiếp tục làm ra sản phẩm mới."
+    "correctIndex": 2,
+    "correctAnswer": "=A2*B2",
+    "hint": "Phép nhân trong bảng tính dùng kí hiệu dấu sao (*).",
+    "explanation": "Trong phần mềm bảng tính, kí hiệu `*` biểu thị phép nhân, vì vậy `=A2*B2` cho kết quả là 4 × 6 = 24."
   },
   {
     "id": "IT4_W33_Q9",
@@ -7154,17 +7154,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vẽ hình vuông cần lặp lại mấy lần khối \"di chuyển rồi rẽ 90 độ\"?",
+    "question": "Một chương trình Scratch có lệnh: \"Đặt diem thành 0\", sau đó lặp lại 3 lần lệnh \"thay đổi diem thêm 2\". Khi chạy xong, biến `diem` có giá trị là bao nhiêu?",
     "options": [
-      "Tám lần",
-      "Một lần",
-      "Hai lần",
-      "Bốn lần"
+      "6",
+      "3",
+      "2",
+      "5"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Bốn lần",
-    "hint": "Hình vuông có mấy góc?",
-    "explanation": "Hình vuông có 4 cạnh, 4 góc vuông nên cần lặp 4 lần."
+    "correctIndex": 0,
+    "correctAnswer": "6",
+    "hint": "Bắt đầu từ 0, cộng thêm 2 đúng 3 lần.",
+    "explanation": "Mỗi lần lặp biến `diem` tăng thêm 2. Thực hiện 3 lần từ giá trị ban đầu 0 cho kết quả 0 + 2 + 2 + 2 = 6."
   },
   {
     "id": "IT4_W33_Q10",
@@ -7175,17 +7175,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Nếu chỉ lưu văn bản một lần khi hoàn thành mà giữa chừng mất điện, điều gì xảy ra?",
+    "question": "Khi thiết kế bài trình chiếu theo nhóm, hai bạn cùng chỉnh sửa một tệp nhưng lưu ở hai máy khác nhau rồi không báo cho nhau. Khó khăn lớn nhất có thể gặp là gì?",
     "options": [
-      "Máy tính tự sửa lỗi",
-      "Văn bản tự động được khôi phục",
-      "Không có ảnh hưởng gì",
-      "Có thể mất toàn bộ nội dung đã soạn thảo"
+      "Bài trình chiếu không thể mở bằng chuột máy tính được nữa",
+      "Các chữ trong bài tự động biến thành kí hiệu toán học",
+      "Xuất hiện hai phiên bản khác nhau, khó gộp lại và dễ bị mất phần chỉnh sửa",
+      "Máy tính sẽ tự động xoá sạch hình nền của cả hai tệp"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Có thể mất toàn bộ nội dung đã soạn thảo",
-    "hint": "Dữ liệu chưa lưu có được giữ lại không?",
-    "explanation": "Nếu chỉ lưu một lần mà mất điện giữa chừng, nội dung chưa lưu có thể mất hoàn toàn."
+    "correctIndex": 2,
+    "correctAnswer": "Xuất hiện hai phiên bản khác nhau, khó gộp lại và dễ bị mất phần chỉnh sửa",
+    "hint": "Không thống nhất bản mới nhất sẽ gây nhầm lẫn gì?",
+    "explanation": "Làm việc rời rạc trên các bản sao khác nhau khiến nhóm khó biết bản nào đầy đủ nhất và rất dễ làm mất công sức sửa bài của nhau."
   },
   {
     "id": "IT4_W34_Q1",
@@ -7196,17 +7196,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Phần mềm máy tính là gì?",
+    "question": "Phím Shift thường được kết hợp với các phím số ở hàng trên cùng để làm gì?",
     "options": [
-      "Chỉ là màn hình",
-      "Các bộ phận vật lí của máy tính",
-      "Các chương trình giúp máy tính hoạt động",
-      "Chỉ là bàn phím"
+      "Đóng ngay cửa sổ phần mềm đang mở trên màn hình",
+      "Xoá toàn bộ văn bản ở phía trên con trỏ chuột",
+      "Gõ các kí tự đặc biệt phía trên mỗi phím số như !, @, #, ?",
+      "Tăng độ sáng của đèn bàn phím máy tính"
     ],
     "correctIndex": 2,
-    "correctAnswer": "Các chương trình giúp máy tính hoạt động",
-    "hint": "Phần mềm em không sờ được.",
-    "explanation": "Phần mềm là các chương trình được cài đặt để máy tính thực hiện công việc."
+    "correctAnswer": "Gõ các kí tự đặc biệt phía trên mỗi phím số như !, @, #, ?",
+    "hint": "Trên các phím số 1, 2, 3... có in thêm kí hiệu nhỏ nào ở phía trên?",
+    "explanation": "Giữ phím Shift rồi nhấn phím số hoặc phím có hai kí tự sẽ gõ ra kí tự nằm ở phía trên (như `!`, `@`, `#`, `?`)."
   },
   {
     "id": "IT4_W34_Q2",
@@ -7217,17 +7217,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Ctrl + C dùng để làm gì?",
+    "question": "Trong phần mềm soạn thảo, thao tác nào giúp di chuyển một dòng chữ sang sát lề bên phải trang giấy?",
     "options": [
-      "Lưu văn bản",
-      "Sao chép phần đã chọn",
-      "Xoá phần đã chọn",
-      "Dán nội dung đã sao chép"
+      "In đậm chữ (Bold)",
+      "Căn lề phải (Align Right)",
+      "Chọn cỡ chữ nhỏ",
+      "Chèn bảng biểu (Table)"
     ],
     "correctIndex": 1,
-    "correctAnswer": "Sao chép phần đã chọn",
-    "hint": "\"C\" là chữ đầu của Copy.",
-    "explanation": "Ctrl + C dùng để sao chép nội dung đã chọn."
+    "correctAnswer": "Căn lề phải (Align Right)",
+    "hint": "Ngày tháng năm ở góc thư thường được căn về phía nào?",
+    "explanation": "Lệnh Căn lề phải (Align Right) đẩy toàn bộ dòng hoặc đoạn văn bản sát về phía lề phải của trang."
   },
   {
     "id": "IT4_W34_Q3",
@@ -7259,17 +7259,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Robot là gì?",
+    "question": "Trong Scratch, muốn nhân vật đợi 1 giây trước khi nói câu tiếp theo, em dùng khối lệnh nào?",
     "options": [
-      "Máy móc được lập trình để tự động thực hiện công việc",
-      "Chỉ tồn tại trong phim",
-      "Chỉ là đồ chơi trẻ em",
-      "Là tên gọi khác của máy tính để bàn"
+      "Khối lệnh đợi 1 giây (wait 1 seconds)",
+      "Khối lệnh dừng tất cả (stop all)",
+      "Khối lệnh ẩn nhân vật ngay lập tức",
+      "Khối lệnh đi tới vị trí ngẫu nhiên"
     ],
     "correctIndex": 0,
-    "correctAnswer": "Máy móc được lập trình để tự động thực hiện công việc",
-    "hint": "Robot có thể tự làm việc theo chương trình.",
-    "explanation": "Robot là máy móc được lập trình để tự động thực hiện công việc cụ thể."
+    "correctAnswer": "Khối lệnh đợi 1 giây (wait 1 seconds)",
+    "hint": "Lệnh tạm nghỉ giữa hai hành động trong nhóm Control là gì?",
+    "explanation": "Khối lệnh `wait 1 seconds` giúp chương trình tạm dừng đúng 1 giây để người xem kịp đọc hoặc quan sát trước bước tiếp theo."
   },
   {
     "id": "IT4_W34_Q5",
@@ -7280,17 +7280,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao nên đặt tên tệp tin rõ ràng, có ý nghĩa?",
+    "question": "Vì sao khi vẽ tranh trên máy tính, công cụ Kính lúp (Magnifier) lại rất hữu ích?",
     "options": [
-      "Để tệp tin chiếm ít dung lượng hơn",
-      "Để dễ nhận biết nội dung mà không cần mở tệp",
-      "Để máy tính chạy nhanh hơn",
-      "Để không ai tìm thấy tệp"
+      "Giúp phóng to một vùng nhỏ để sửa chi tiết hoặc tìm khe hở trên đường viền",
+      "Giúp tự động tô kín màu cho toàn bộ bầu trời trong tranh",
+      "Giúp chuyển bức tranh tĩnh thành một đoạn video hoạt hình",
+      "Giúp gửi bức tranh qua thư điện tử cho bạn bè nhanh hơn"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Để dễ nhận biết nội dung mà không cần mở tệp",
-    "hint": "So sánh hai tên tệp khác nhau.",
-    "explanation": "Tên rõ ràng giúp nhận biết ngay nội dung tệp."
+    "correctIndex": 0,
+    "correctAnswer": "Giúp phóng to một vùng nhỏ để sửa chi tiết hoặc tìm khe hở trên đường viền",
+    "hint": "Khi có chỗ hở li ti không nhìn rõ, em cần làm gì với hình ảnh?",
+    "explanation": "Phóng to bằng Kính lúp giúp quan sát rõ từng điểm ảnh để chỉnh nét vẽ chính xác hoặc phát hiện chỗ hở làm tràn màu."
   },
   {
     "id": "IT4_W34_Q6",
@@ -7301,17 +7301,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao câu lệnh điều kiện giúp chương trình trở nên \"thông minh\" hơn?",
+    "question": "Khi muốn dùng lại một hình nền đẹp đã tìm thấy trên mạng cho bài thuyết trình, bước nào sau đây là phù hợp nhất?",
     "options": [
-      "Vì chương trình luôn làm đúng một việc",
-      "Vì chỉ là yêu cầu bắt buộc",
-      "Vì làm chương trình chạy nhanh hơn",
-      "Vì chương trình có thể phản ứng khác nhau tuỳ tình huống"
+      "Phóng to ảnh thật mờ để người xem không nhận ra ảnh gốc",
+      "Chọn hình không gắn dấu bản quyền cấm sao chép và ghi nguồn rõ ràng",
+      "Gắn vào bài rồi khẳng định đó là ảnh do em tự chụp",
+      "Lấy bất kì ảnh nào rồi tự xoá chữ kí tên tác giả trên ảnh"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Vì chương trình có thể phản ứng khác nhau tuỳ tình huống",
-    "hint": "So sánh chương trình luôn làm một việc và biết tuỳ tình huống.",
-    "explanation": "Câu lệnh điều kiện giúp chương trình phản ứng khác nhau tuỳ tình huống."
+    "correctIndex": 1,
+    "correctAnswer": "Chọn hình không gắn dấu bản quyền cấm sao chép và ghi nguồn rõ ràng",
+    "hint": "Nguyên tắc đạo đức số khi dùng tài nguyên của người khác là gì?",
+    "explanation": "Tôn trọng bản quyền đòi hỏi ta chọn nguồn ảnh được phép sử dụng cho học tập và luôn ghi rõ nguồn gốc."
   },
   {
     "id": "IT4_W34_Q7",
@@ -7322,17 +7322,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao muốn tô màu bên trong hình, đường viền cần khép kín?",
+    "question": "Vì sao khi lưu tệp tin quan trọng trong phòng máy dùng chung, học sinh nên lưu vào đúng thư mục lớp và tên của mình?",
     "options": [
-      "Vì nếu có khe hở, màu sẽ tràn ra ngoài",
-      "Vì đây là yêu cầu không có lí do",
-      "Vì đường viền khép kín làm màu đẹp hơn",
-      "Vì đường viền hở khiến phần mềm treo"
+      "Để máy tính tự chấm điểm tuyệt đối cho bài làm đó",
+      "Để màn hình không cần hiển thị biểu tượng thư mục nữa",
+      "Để không cần phải gõ tên tệp tin trước khi bấm lưu",
+      "Để dễ tìm lại bài làm của mình và tránh làm lẫn hoặc ghi đè bài bạn khác"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "Vì nếu có khe hở, màu sẽ tràn ra ngoài",
-    "hint": "Khe hở thì màu chảy đi đâu?",
-    "explanation": "Nếu đường viền có khe hở, màu sẽ tràn ra ngoài lan sang vùng khác."
+    "correctIndex": 3,
+    "correctAnswer": "Để dễ tìm lại bài làm của mình và tránh làm lẫn hoặc ghi đè bài bạn khác",
+    "hint": "Nhiều lớp dùng chung một máy tính thì dễ xảy ra nhầm lẫn gì?",
+    "explanation": "Sắp xếp bài vào đúng thư mục lớp, đặt rõ tên mình giúp bảo quản bài gọn gàng, dễ tìm và không nhầm lẫn với người khác."
   },
   {
     "id": "IT4_W34_Q8",
@@ -7364,17 +7364,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Với biến \"so_mang\" bắt đầu bằng 5, mỗi lần chạm giảm 1, \"nếu bằng 0 thì kết thúc\". Sau mấy lần chạm thì kết thúc?",
+    "question": "Một ô tính chứa công thức \"=A1+B1\". Ban đầu A1=5 và B1=7 nên ô hiển thị 12. Nếu em sửa số ở ô A1 thành 10, ô chứa công thức sẽ tự động hiện số nào?",
     "options": [
-      "5 lần",
-      "1 lần",
-      "6 lần",
-      "4 lần"
+      "12",
+      "10",
+      "15",
+      "17"
     ],
-    "correctIndex": 0,
-    "correctAnswer": "5 lần",
-    "hint": "Từ 5 giảm dần về 0.",
-    "explanation": "Sau 5 lần chạm, biến giảm còn 0, thoả điều kiện kết thúc."
+    "correctIndex": 3,
+    "correctAnswer": "17",
+    "hint": "Công thức dùng địa chỉ ô sẽ tự cập nhật khi giá trị trong ô thay đổi.",
+    "explanation": "Nhờ dùng tham chiếu ô `=A1+B1`, khi A1 đổi từ 5 sang 10 còn B1 vẫn là 7 thì kết quả tự động cập nhật thành 10 + 7 = 17."
   },
   {
     "id": "IT4_W34_Q10",
@@ -7406,17 +7406,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Bộ phận nào dùng để nhập chữ vào máy tính?",
+    "question": "Thiết bị nào sau đây dùng để thu âm giọng nói của em đưa vào máy tính?",
     "options": [
-      "Máy in",
-      "Màn hình",
-      "Loa",
-      "Bàn phím"
+      "Loa (Speaker)",
+      "Micrô (Microphone)",
+      "Màn hình (Monitor)",
+      "Máy in (Printer)"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Bàn phím",
-    "hint": "Gõ phím để tạo ra chữ.",
-    "explanation": "Bàn phím dùng để nhập chữ, số vào máy tính."
+    "correctIndex": 1,
+    "correctAnswer": "Micrô (Microphone)",
+    "hint": "Khi gọi điện học trực tuyến, bộ phận nào nhận tiếng nói của em?",
+    "explanation": "Micrô là thiết bị vào có chức năng thu nhận âm thanh giọng nói và chuyển thành tín hiệu cho máy tính."
   },
   {
     "id": "IT4_W35_Q2",
@@ -7427,17 +7427,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Tệp tin (file) là gì?",
+    "question": "Trong phần mềm soạn thảo văn bản, thanh thước kẻ hoặc nút Căn giữa giúp trình bày phần nào đẹp nhất?",
     "options": [
-      "Là một loại virus",
-      "Là một bộ phận phần cứng",
-      "Là tên gọi khác của máy tính",
-      "Đơn vị lưu trữ dữ liệu như văn bản, hình ảnh"
+      "Biểu tượng thư mục lưu ngoài màn hình nền",
+      "Số thứ tự trang nằm lẫn vào giữa đoạn văn",
+      "Tên tiêu đề bài viết nằm cân đối ở giữa dòng",
+      "Mật khẩu mở tệp tin văn bản cá nhân"
     ],
-    "correctIndex": 3,
-    "correctAnswer": "Đơn vị lưu trữ dữ liệu như văn bản, hình ảnh",
-    "hint": "Ví dụ bài văn được lưu thành gì?",
-    "explanation": "Tệp tin là đơn vị lưu trữ thông tin trên máy tính."
+    "correctIndex": 2,
+    "correctAnswer": "Tên tiêu đề bài viết nằm cân đối ở giữa dòng",
+    "hint": "Tiêu đề bài thơ hoặc bài báo cáo thường đặt ở vị trí nào?",
+    "explanation": "Căn giữa (Center) thường dùng cho tiêu đề, tên tác giả hoặc đề mục chính để trang văn bản trông hài hoà, cân đối."
   },
   {
     "id": "IT4_W35_Q3",
@@ -7448,17 +7448,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "easy",
     "type": "multiple-choice",
-    "question": "Vòng lặp trong lập trình dùng để làm gì?",
+    "question": "Khi gõ tiếng Việt theo kiểu Telex, để gõ được chữ \"ă\", em nhấn phím nào?",
     "options": [
-      "Xoá lệnh đã thực hiện",
-      "Chỉ thực hiện lệnh đúng một lần",
-      "Thực hiện lại một hoặc nhiều lệnh nhiều lần",
-      "Dừng hẳn chương trình"
+      "aw",
+      "as",
+      "ae",
+      "aa"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Thực hiện lại một hoặc nhiều lệnh nhiều lần",
-    "hint": "Lặp lại một hành động nhiều lần.",
-    "explanation": "Vòng lặp giúp thực hiện lại các lệnh nhiều lần."
+    "correctIndex": 0,
+    "correctAnswer": "aw",
+    "hint": "Chữ a đi kèm chữ cái nào để tạo dấu trăng (ă)?",
+    "explanation": "Trong kiểu gõ Telex phổ biến, gõ `aw` sẽ tạo ra chữ `ă` (còn `aa` tạo ra `â`)."
   },
   {
     "id": "IT4_W35_Q4",
@@ -7490,17 +7490,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao cần tắt máy tính đúng cách thay vì rút điện đột ngột?",
+    "question": "Vì sao việc tạo nhiều thư mục con lồng nhau quá sâu và đặt tên khó hiểu (như \"abc\", \"moi1\") lại không tốt?",
     "options": [
-      "Vì rút điện đột ngột giúp máy bền hơn",
-      "Vì tắt đúng cách tốn nhiều điện hơn",
-      "Vì tắt đột ngột có thể làm mất dữ liệu chưa lưu",
-      "Vì không có sự khác biệt"
+      "Vì bàn phím không thể gõ được các chữ cái viết thường",
+      "Vì làm mất nhiều thời gian lục tìm khi cần mở lại tệp tin",
+      "Vì máy tính sẽ từ chối lưu các tệp hình ảnh có màu sắc",
+      "Vì tất cả các tệp tin sẽ tự động biến thành tệp âm thanh"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì tắt đột ngột có thể làm mất dữ liệu chưa lưu",
-    "hint": "Dữ liệu chưa lưu mà mất điện thì sao?",
-    "explanation": "Tắt đúng cách cho phép lưu dữ liệu an toàn."
+    "correctIndex": 1,
+    "correctAnswer": "Vì làm mất nhiều thời gian lục tìm khi cần mở lại tệp tin",
+    "hint": "Đặt tên mơ hồ và chia quá rắc rối ảnh hưởng gì khi tìm bài?",
+    "explanation": "Cấu trúc thư mục hợp lí và tên gọi gợi nhớ giúp tìm tệp nhanh chóng; đặt tên vô nghĩa và lồng quá sâu dễ gây rối mắt."
   },
   {
     "id": "IT4_W35_Q6",
@@ -7511,17 +7511,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "medium",
     "type": "multiple-choice",
-    "question": "Vì sao không nên cung cấp thông tin cá nhân cho người lạ quen qua mạng?",
+    "question": "Khi dùng robot hút bụi ở nhà, vì sao máy có thể tự đổi hướng khi gặp chân bàn hoặc bức tường?",
     "options": [
-      "Vì mạng luôn an toàn tuyệt đối",
-      "Vì có thể gây nguy hiểm hoặc bị lợi dụng lừa đảo",
-      "Vì thông tin cá nhân không quan trọng",
-      "Vì đây không phải vấn đề đáng lo"
+      "Vì bên trong có cảm biến phát hiện vật cản và chương trình xử lí tình huống",
+      "Vì robot tự nhìn bằng hai mắt như con người bình thường",
+      "Vì máy không bao giờ di chuyển tới gần các đồ vật lớn",
+      "Vì sàn nhà luôn tự nghiêng sang hướng không có vật cản"
     ],
-    "correctIndex": 1,
-    "correctAnswer": "Vì có thể gây nguy hiểm hoặc bị lợi dụng lừa đảo",
-    "hint": "Người lạ có thể lợi dụng thông tin đó không?",
-    "explanation": "Người lạ có thể lợi dụng thông tin cá nhân để gây nguy hiểm."
+    "correctIndex": 0,
+    "correctAnswer": "Vì bên trong có cảm biến phát hiện vật cản và chương trình xử lí tình huống",
+    "hint": "Thiết bị thông minh nhận biết vật cản xung quanh nhờ bộ phận nào?",
+    "explanation": "Robot hút bụi sử dụng các cảm biến để phát hiện vật cản, sau đó chương trình điều khiển (kiểu \"nếu gặp vật cản thì rẽ\") giúp nó đổi hướng."
   },
   {
     "id": "IT4_W35_Q7",
@@ -7574,17 +7574,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vẽ hình lục giác đều cần lặp lại mấy lần và rẽ bao nhiêu độ?",
+    "question": "Em muốn lập trình nhân vật Scratch đếm số lần bấm phím Cách (Space). Em cần một biến `so_lan` đặt ban đầu bằng 0 và mỗi khi bấm phím Cách sẽ thực hiện lệnh nào?",
     "options": [
-      "Lặp lại 6 lần, mỗi lần rẽ 90 độ",
-      "Lặp lại 8 lần, mỗi lần rẽ 45 độ",
-      "Lặp lại 4 lần, mỗi lần rẽ 60 độ",
-      "Lặp lại 6 lần, mỗi lần rẽ 60 độ"
+      "Đặt `so_lan` thành 0",
+      "Thay đổi `so_lan` thêm -1",
+      "Ẩn biến `so_lan` khỏi sân khấu",
+      "Thay đổi `so_lan` thêm 1"
     ],
     "correctIndex": 3,
-    "correctAnswer": "Lặp lại 6 lần, mỗi lần rẽ 60 độ",
-    "hint": "Tổng góc quay hết vòng chia cho 6 cạnh.",
-    "explanation": "Với 6 cạnh, mỗi lần rẽ 360 : 6 = 60 độ, lặp lại đúng 6 lần."
+    "correctAnswer": "Thay đổi `so_lan` thêm 1",
+    "hint": "Đếm số lần bấm tăng dần thì mỗi lần cộng thêm bao nhiêu?",
+    "explanation": "Để đếm số lần sự kiện xảy ra, ta khởi tạo biến bằng 0 và dùng lệnh tăng biến thêm 1 mỗi khi phím Cách được nhấn."
   },
   {
     "id": "IT4_W35_Q10",
@@ -7595,17 +7595,17 @@ export const QUESTION_BANK_IT4 = [
     "category": "review",
     "difficulty": "hard",
     "type": "multiple-choice",
-    "question": "Vì sao dự án nhỏ tổng hợp giúp hiểu rõ giá trị thực tế của các kĩ năng Tin học đã học?",
+    "question": "Khi hoàn thành bài trình chiếu cuối năm bằng nhóm 4 bạn, cách làm nào giúp buổi báo cáo diễn ra suôn sẻ nhất?",
     "options": [
-      "Vì dự án không liên quan tới kĩ năng đã học",
-      "Vì kĩ năng riêng lẻ không có giá trị nếu không làm dự án",
-      "Vì thấy được cách các kĩ năng bổ trợ lẫn nhau để giải quyết vấn đề thực tế",
-      "Vì dự án giúp học nhanh hơn từng kĩ năng riêng lẻ"
+      "Phân công rõ phần nói cho từng bạn, chạy thử toàn bộ slide và lắng nghe góp ý",
+      "Chỉ để một bạn làm hết rồi tới lớp mới đọc nguyên văn chữ trên màn hình",
+      "Chèn thật nhiều hiệu ứng quay tròn liên tục để người xem thấy rối mắt",
+      "Bỏ qua bước kiểm tra vì tin rằng máy tính không bao giờ xảy ra lỗi"
     ],
-    "correctIndex": 2,
-    "correctAnswer": "Vì thấy được cách các kĩ năng bổ trợ lẫn nhau để giải quyết vấn đề thực tế",
-    "hint": "Học riêng và áp dụng chung có khác nhau thế nào?",
-    "explanation": "Kết hợp các kĩ năng vào một dự án hoàn chỉnh giúp thấy rõ cách chúng bổ trợ nhau trong thực tế."
+    "correctIndex": 0,
+    "correctAnswer": "Phân công rõ phần nói cho từng bạn, chạy thử toàn bộ slide và lắng nghe góp ý",
+    "hint": "Chuẩn bị kĩ trước khi trình bày cần chú ý những việc nào?",
+    "explanation": "Phối hợp phân công đều, tập duyệt chạy thử để kiểm tra hình ảnh – nội dung và tiếp thu góp ý giúp buổi thuyết trình rõ ràng, tự tin."
   }
 ];
 

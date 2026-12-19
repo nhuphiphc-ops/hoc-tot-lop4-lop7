@@ -18,7 +18,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tử số ở trên gạch ngang, mẫu số ở dưới gạch ngang và khác 0.",
-    "explanation": "Trong phân số 3/4: số 3 ở trên là tử số, số 4 ở dưới là mẫu số."
+    "explanation": "Bước 1: Nhớ cấu tạo phân số: số viết trên dấu gạch ngang là tử số, số viết dưới dấu gạch ngang là mẫu số (khác 0).\nBước 2: Quan sát phân số 3/4: số ở trên là 3, số ở dưới là 4.\nBước 3: Kết luận: Tử số là 3, mẫu số là 4."
   },
   {
     "id": "T19_02",
@@ -37,7 +37,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Thương của phép chia số tự nhiên a cho số tự nhiên b (b khác 0) là phân số a/b.",
-    "explanation": "5 chia cho 8 viết thành phân số 5/8 (tử số là 5, mẫu số là 8)."
+    "explanation": "Bước 1: Nhớ quy tắc: thương của phép chia hai số tự nhiên a : b (b ≠ 0) được viết thành phân số a/b.\nBước 2: Trong phép chia 5 : 8, số bị chia 5 là tử số và số chia 8 là mẫu số.\nBước 3: Kết luận: Thương được viết dưới dạng phân số là 5/8."
   },
   {
     "id": "T19_03",
@@ -56,7 +56,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Phân số có tử số lớn hơn mẫu số thì lớn hơn 1.",
-    "explanation": "Phân số 7/6 có tử số (7) > mẫu số (6) nên 7/6 > 1. (4/5 < 1, 9/9 = 1, 3/8 < 1)."
+    "explanation": "Bước 1: Nhớ quy tắc so sánh phân số với 1: tử số > mẫu số thì lớn hơn 1; tử số = mẫu số thì bằng 1; tử số < mẫu số thì bé hơn 1.\nBước 2: Xét từng phân số: 4/5 < 1; 7/6 > 1 (vì 7 > 6); 9/9 = 1; 3/8 < 1.\nBước 3: Kết luận: Phân số lớn hơn 1 là 7/6."
   },
   {
     "id": "T19_04",
@@ -75,7 +75,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Mọi số tự nhiên đều có thể viết thành phân số có mẫu số là 1.",
-    "explanation": "7 = 7/1."
+    "explanation": "Bước 1: Nhớ quy tắc: mọi số tự nhiên đều viết được thành phân số có mẫu số là 1 (a = a/1).\nBước 2: Áp dụng với số 7: tử số là 7, mẫu số là 1.\nBước 3: Kết luận: Số 7 viết thành phân số là 7/1."
   },
   {
     "id": "T19_05",
@@ -94,7 +94,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Phân số có tử số bằng mẫu số (khác 0) thì bằng 1.",
-    "explanation": "Phân số 12/12 có tử số bằng mẫu số nên có giá trị bằng 1."
+    "explanation": "Bước 1: Nhớ quy tắc: phân số có tử số bằng mẫu số (và khác 0) thì có giá trị bằng 1.\nBước 2: Xét các đáp án: 1/12 < 1; 10/12 < 1; 12/10 > 1; chỉ có 12/12 có tử số bằng mẫu số (12 = 12).\nBước 3: Kết luận: Phân số bằng 1 là 12/12."
   },
   {
     "id": "T19_06",
@@ -111,9 +111,9 @@ export const STAGE_3_QUESTIONS = [
       "5 phân số",
       "8 phân số"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "hint": "Tử số nhận từ 0 đến 9, tương ứng mẫu số từ 10 xuống 1 (gồm 10 phân số: 0/10, 1/9, ..., 9/1). Nhưng thường xét mẫu khác 0: có 10 cặp (0+10, 1+9, 2+8, 3+7, 4+6, 5+5, 6+4, 7+3, 8+2, 9+1). Có 10 phân số.",
-    "explanation": "Các phân số thỏa mãn (mẫu số khác 0): 0/10, 1/9, 2/8, 3/7, 4/6, 5/5, 6/4, 7/3, 8/2, 9/1 (gồm 10 phân số, nếu tử số khác 0 thì có 9)."
+    "explanation": "Bước 1: Tìm các cặp số tự nhiên (tử số, mẫu số) có tổng bằng 10 và mẫu số khác 0.\nBước 2: Liệt kê lần lượt theo tử số từ 0 đến 9: 0/10, 1/9, 2/8, 3/7, 4/6, 5/5, 6/4, 7/3, 8/2, 9/1.\nBước 3: Đếm được tất cả 10 phân số thỏa mãn."
   },
   {
     "id": "T19_07",
@@ -132,7 +132,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Ví dụ: 1/2 < 1. Cộng thêm 1 vào cả tử và mẫu: (1+1)/(2+1) = 2/3. Ta có 2/3 > 1/2.",
-    "explanation": "Quy tắc: Với phân số bé hơn 1 (a/b < 1), khi cộng cùng một số tự nhiên m khác 0 vào cả tử và mẫu thì phân số mới sẽ lớn hơn phân số ban đầu: (a + m)/(b + m) > a/b."
+    "explanation": "Bước 1: Nhớ tính chất: với phân số a/b < 1 (tử bé hơn mẫu), phần bù đến 1 là (b − a)/b.\nBước 2: Khi cộng cùng m > 0 vào cả tử và mẫu, hiệu (b − a) không đổi nhưng mẫu mới (b + m) lớn hơn b → phần bù mới bé hơn phần bù cũ.\nBước 3: Phần bù bé hơn nghĩa là phân số mới gần 1 hơn, tức là lớn hơn phân số ban đầu (ví dụ: 1/2 < 2/3)."
   },
   {
     "id": "T19_08",
@@ -151,7 +151,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Tử số có thể nhận từ 1 đến 7: 1/8, 2/8, 3/8, 4/8, 5/8, 6/8, 7/8.",
-    "explanation": "Các phân số bé hơn 1 có mẫu số là 8 và tử số > 0 là: 1/8, 2/8, 3/8, 4/8, 5/8, 6/8, 7/8 (tổng cộng 7 phân số)."
+    "explanation": "Bước 1: Phân số bé hơn 1 phải có tử số bé hơn mẫu số.\nBước 2: Với mẫu số là 8 và tử số > 0, các tử số thích hợp là: 1, 2, 3, 4, 5, 6, 7.\nBước 3: Đếm được tất cả 7 phân số (từ 1/8 đến 7/8)."
   },
   {
     "id": "T19_09",
@@ -168,9 +168,9 @@ export const STAGE_3_QUESTIONS = [
       "x = 4",
       "x = 5"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "hint": "Để phân số > 1 thì tử số > 10. 3x + 1 > 10 -> 3x > 9 -> x > 3.",
-    "explanation": "Để phân số lớn hơn 1 thì tử số lớn hơn mẫu số: 3x + 1 > 10 => 3x > 9 => x > 3. Vì x nhỏ nhất nên x = 4 (nếu 3x+1=13 > 10). Với x = 3 thì 3*3+1=10 = 10 (bằng 1). Do đó x = 4 là số nhỏ nhất để lớn hơn 1."
+    "explanation": "Bước 1: Để phân số (3 × x + 1)/10 lớn hơn 1 thì tử số phải lớn hơn mẫu số: 3 × x + 1 > 10.\nBước 2: Trừ hai vế cho 1: 3 × x > 9 ⇒ x > 3 (thử x = 3 thì (3 × 3 + 1)/10 = 10/10 = 1, chưa lớn hơn 1).\nBước 3: Số tự nhiên x nhỏ nhất lớn hơn 3 là x = 4 (khi đó 13/10 > 1)."
   },
   {
     "id": "T19_10",
@@ -189,7 +189,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Số nam = 35 - 20 = 15 bạn. Phân số = 15/35 = 3/7.",
-    "explanation": "Số học sinh nam là: 35 - 20 = 15 học sinh. Phân số chỉ số học sinh nam so với cả lớp: 15/35 = 3/7."
+    "explanation": "Bước 1: Tìm số học sinh nam của lớp: 35 − 20 = 15 học sinh.\nBước 2: Lập phân số chỉ số học sinh nam so với cả lớp: 15/35.\nBước 3: Rút gọn chia cả tử và mẫu cho 5: (15 : 5)/(35 : 5) = 3/7."
   },
   {
     "id": "T20_01",
@@ -208,7 +208,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Nhân cả tử số và mẫu số của 2/3 với 2.",
-    "explanation": "Nhân cả tử và mẫu của 2/3 với 2 ta được: (2 × 2) / (3 × 2) = 4/6."
+    "explanation": "Bước 1: Áp dụng tính chất cơ bản của phân số: nhân cả tử và mẫu với cùng một số tự nhiên khác 0 thì được phân số bằng phân số đã cho.\nBước 2: Nhân cả tử số và mẫu số của 2/3 với 2: (2 × 2)/(3 × 2) = 4/6.\nBước 3: Kết luận: Phân số bằng 2/3 là 4/6."
   },
   {
     "id": "T20_02",
@@ -227,7 +227,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tính chất cơ bản của phân số.",
-    "explanation": "Tính chất cơ bản: Khi nhân hoặc chia cả tử số và mẫu số của một phân số cho cùng một số tự nhiên khác 0, ta được một phân số bằng phân số đã cho."
+    "explanation": "Bước 1: Nhớ tính chất cơ bản của phân số.\nBước 2: Khi cùng nhân hoặc cùng chia cả tử số và mẫu số cho một số tự nhiên khác 0 thì giá trị của phân số không thay đổi.\nBước 3: Kết luận: Ta được một phân số bằng phân số đã cho."
   },
   {
     "id": "T20_03",
@@ -246,7 +246,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Mẫu số 5 × 4 = 20 nên tử số x = 3 × 4 = 12.",
-    "explanation": "Vì 20 : 5 = 4 nên nhân cả tử và mẫu với 4: (3 × 4) / (5 × 4) = 12/20. Vậy x = 12."
+    "explanation": "Bước 1: So sánh hai mẫu số: 20 gấp 5 số lần là 20 : 5 = 4 lần.\nBước 2: Để hai phân số bằng nhau, ta cũng nhân tử số 3 với 4: x = 3 × 4 = 12.\nBước 3: Kiểm tra lại: 12/20 = 3/5 (đúng!). Vậy x = 12."
   },
   {
     "id": "T20_04",
@@ -265,7 +265,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Tử số 18 : 6 = 3 nên mẫu số y = 24 : 6 = 4.",
-    "explanation": "Chia cả tử và mẫu cho 6: 18:6 / 24:6 = 3/4. Vậy y = 4."
+    "explanation": "Bước 1: So sánh hai tử số: 18 chia cho 6 thì được 3 (18 : 6 = 3).\nBước 2: Để hai phân số bằng nhau, ta cũng chia mẫu số 24 cho 6: y = 24 : 6 = 4.\nBước 3: Kiểm tra lại: 18/24 = 3/4 (đúng!). Vậy y = 4."
   },
   {
     "id": "T20_05",
@@ -284,7 +284,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "9/16 không rút gọn thành 3/4 (vì tử chia 3 được 3 nhưng 16 không chia hết cho 3).",
-    "explanation": "6/8 = 3/4, 9/12 = 3/4, 15/20 = 3/4. Riêng 9/16 không bằng 3/4."
+    "explanation": "Bước 1: Kiểm tra lần lượt từng phân số bằng cách rút gọn.\nBước 2: 9/12 = 3/4 (chia 3); 15/20 = 3/4 (chia 5); 6/8 = 3/4 (chia 2).\nBước 3: Riêng 9/16 là phân số tối giản và khác 3/4 nên đáp án là 9/16."
   },
   {
     "id": "T20_06",
@@ -303,7 +303,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Quy đồng mẫu 3/4 = 9/12. Khi đó a + 3 = 9.",
-    "explanation": "3/4 = (3 × 3) / (4 × 3) = 9/12. Ta có a + 3 = 9 suy ra a = 9 - 3 = 6."
+    "explanation": "Bước 1: Quy đồng phân số 3/4 về mẫu số 12: 3/4 = (3 × 3)/(4 × 3) = 9/12.\nBước 2: So sánh hai tử số: (a + 3)/12 = 9/12 ⇒ a + 3 = 9.\nBước 3: Tìm a: a = 9 − 3 = 6."
   },
   {
     "id": "T20_07",
@@ -322,7 +322,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "(13 + k)/(27 + k) = 1/2 -> 2 × (13 + k) = 27 + k -> 26 + 2k = 27 + k -> k = 1.",
-    "explanation": "Hiệu giữa mẫu số và tử số không đổi: 27 - 13 = 14. Phân số mới bằng 1/2 có hiệu số phần là 2 - 1 = 1 phần = 14. Tử số mới là 14 × 1 = 14. Vậy k = 14 - 13 = 1."
+    "explanation": "Bước 1: Khi cùng thêm k vào cả tử và mẫu, hiệu giữa mẫu và tử không đổi: 27 − 13 = 14.\nBước 2: Phân số mới bằng 1/2 nên hiệu số phần là 2 − 1 = 1 phần ứng với 14 → tử số mới là 14 × 1 = 14.\nBước 3: Số k cần thêm là: 14 − 13 = 1 (kiểm tra: 14/28 = 1/2)."
   },
   {
     "id": "T20_08",
@@ -339,9 +339,9 @@ export const STAGE_3_QUESTIONS = [
       "20 phân số",
       "17 phân số"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "hint": "Phân số dạng 2k/5k. Tử số 2k ≥ 10 -> k ≥ 5. Mẫu số 5k ≤ 99 -> k ≤ 19. Số giá trị của k: 19 - 5 + 1 = 15 phân số (hoặc 18 nếu xét kỹ).",
-    "explanation": "Để cả tử 2k và mẫu 5k có 2 chữ số thì 2k ≥ 10 (k ≥ 5) và 5k ≤ 95 (k ≤ 19). Số giá trị của k là: (19 - 5) + 1 = 15 phân số."
+    "explanation": "Bước 1: Các phân số bằng 2/5 có dạng (2 × k)/(5 × k) với k là số tự nhiên.\nBước 2: Để cả tử và mẫu đều có 2 chữ số: 2 × k ≥ 10 ⇒ k ≥ 5; và 5 × k ≤ 99 ⇒ k ≤ 19.\nBước 3: Số giá trị nguyên của k từ 5 đến 19 là: 19 − 5 + 1 = 15 phân số."
   },
   {
     "id": "T20_09",
@@ -360,7 +360,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Tổng số phần = 3 + 7 = 10 phần = 60. Tử số = 60 : 10 × 3 = 18. Mẫu số = 42.",
-    "explanation": "Tổng số phần bằng nhau: 3 + 7 = 10 phần. Tử số là: 60 : 10 × 3 = 18. Mẫu số là: 60 - 18 = 42. Phân số đó là 18/42."
+    "explanation": "Bước 1: Vì phân số bằng 3/7 nên coi tử số là 3 phần, mẫu số là 7 phần. Tổng số phần: 3 + 7 = 10 phần.\nBước 2: Giá trị 1 phần là: 60 : 10 = 6.\nBước 3: Tử số = 6 × 3 = 18; mẫu số = 6 × 7 = 42 → phân số cần tìm là 18/42."
   },
   {
     "id": "T20_10",
@@ -379,7 +379,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Quy đồng mẫu: 4/5 = 12/15, 2/3 = 10/15. Tử số giảm: 12 - 10 = 2 phần = 6 đơn vị -> 1 phần = 3. Phân số ban đầu = (12×3)/(15×3) = 36/45.",
-    "explanation": "Quy đồng mẫu số chung là 15: 4/5 = 12/15 và 2/3 = 10/15. Tử số giảm 12 - 10 = 2 phần ứng với 6 đơn vị. Giá trị 1 phần là: 6 : 2 = 3. Phân số cần tìm: (12 × 3) / (15 × 3) = 36/45."
+    "explanation": "Bước 1: Quy đồng hai phân số để có chung mẫu số 15: 4/5 = 12/15 và 2/3 = 10/15.\nBước 2: Giữ nguyên mẫu, tử số giảm đi: 12 − 10 = 2 phần, đúng bằng 6 đơn vị → 1 phần = 6 : 2 = 3.\nBước 3: Phân số ban đầu là: (12 × 3)/(15 × 3) = 36/45 (kiểm tra: (36 − 6)/45 = 30/45 = 2/3)."
   },
   {
     "id": "T21_01",
@@ -398,7 +398,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Chia cả tử và mẫu cho 5.",
-    "explanation": "(15 : 5) / (25 : 5) = 3/5."
+    "explanation": "Bước 1: Tìm số tự nhiên lớn hơn 1 mà cả 15 và 25 cùng chia hết: đó là 5.\nBước 2: Chia cả tử và mẫu cho 5: (15 : 5)/(25 : 5) = 3/5.\nBước 3: Vì 3 và 5 không cùng chia hết cho số nào lớn hơn 1 nên phân số tối giản là 3/5."
   },
   {
     "id": "T21_02",
@@ -417,7 +417,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Phân số tối giản là phân số mà tử số và mẫu số không cùng chia hết cho số tự nhiên nào lớn hơn 1.",
-    "explanation": "7 và 11 không cùng chia hết cho số nào khác 1 ngoài chính nó, nên 7/11 là phân số tối giản."
+    "explanation": "Bước 1: Nhớ khái niệm: phân số tối giản là phân số mà tử và mẫu không cùng chia hết cho số tự nhiên nào lớn hơn 1.\nBước 2: Kiểm tra: 18/24 chia hết cho 6; 9/12 chia hết cho 3; 15/35 chia hết cho 5.\nBước 3: Riêng 7/11 không thể rút gọn thêm được nên 7/11 là phân số tối giản."
   },
   {
     "id": "T21_03",
@@ -436,7 +436,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "2/3 = (2×4)/(3×4) = 8/12; 3/4 = (3×3)/(4×3) = 9/12.",
-    "explanation": "2/3 = 8/12 và 3/4 = 9/12."
+    "explanation": "Bước 1: Với mẫu số chung 12, quy đồng 2/3: vì 12 : 3 = 4 nên nhân tử và mẫu với 4 → 8/12.\nBước 2: Quy đồng 3/4: vì 12 : 4 = 3 nên nhân tử và mẫu với 3 → 9/12.\nBước 3: Kết luận: Theo đúng thứ tự, ta được 8/12 và 9/12."
   },
   {
     "id": "T21_04",
@@ -455,7 +455,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Chia cả tử và mẫu cho 12.",
-    "explanation": "(36 : 12) / (48 : 12) = 3/4."
+    "explanation": "Bước 1: Tìm số lớn nhất mà cả 36 và 48 cùng chia hết: đó là 12.\nBước 2: Chia cả tử và mẫu cho 12: (36 : 12)/(48 : 12) = 3/4.\nBước 3: Kết luận: Phân số tối giản là 3/4."
   },
   {
     "id": "T21_05",
@@ -474,7 +474,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "18 chia hết cho cả 6 và 9.",
-    "explanation": "Số nhỏ nhất chia hết cho cả 6 và 9 là 18. Vậy mẫu số chung nhỏ nhất là 18."
+    "explanation": "Bước 1: Liệt kê các bội khác 0 của 6: 6, 12, 18, 24, …\nBước 2: Liệt kê các bội khác 0 của 9: 9, 18, 27, 36, …\nBước 3: Số nhỏ nhất chung của hai dãy là 18 → mẫu số chung nhỏ nhất là 18."
   },
   {
     "id": "T21_06",
@@ -493,7 +493,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Triệt tiêu các thừa số chung 3, 5, 7 ở cả tử và mẫu.",
-    "explanation": "Cùng chia tử và mẫu cho tích (3 × 5 × 7), ta được phân số tối giản là 2/11."
+    "explanation": "Bước 1: Quan sát các thừa số giống nhau trên tử số và dưới mẫu số: có 3, 5 và 7.\nBước 2: Cùng chia cả tử và mẫu cho tích (3 × 5 × 7) để rút gọn.\nBước 3: Tử số còn lại 2, mẫu số còn lại 11 → phân số tối giản là 2/11."
   },
   {
     "id": "T21_07",
@@ -512,7 +512,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Mẫu số chung nhỏ nhất của 2, 3, 4 là 12.",
-    "explanation": "MSC là 12: 1/2 = 6/12; 2/3 = 8/12; 3/4 = 9/12."
+    "explanation": "Bước 1: Tìm mẫu số chung nhỏ nhất chia hết cho 2, 3 và 4: đó là 12.\nBước 2: Quy đồng từng phân số: 1/2 = 6/12; 2/3 = 8/12; 3/4 = 9/12.\nBước 3: Kết luận: Ta được 6/12, 8/12, 9/12 (MSC = 12)."
   },
   {
     "id": "T21_08",
@@ -531,7 +531,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Tử số = 15 × (7 - 2) = 15 × 5 = 75. 75 / 75 = 1.",
-    "explanation": "Tử số: 15 × (7 - 2) = 15 × 5 = 75. Ta có 75/75 = 1."
+    "explanation": "Bước 1: Tính nhanh tử số bằng cách đặt thừa số chung 15: 15 × (7 − 2) = 15 × 5 = 75.\nBước 2: Thay vào phân số: 75/75.\nBước 3: Rút gọn: 75/75 = 1."
   },
   {
     "id": "T21_09",
@@ -546,11 +546,11 @@ export const STAGE_3_QUESTIONS = [
       "3/7",
       "7/11",
       "4/8",
-      "5/9"
+      "9/13"
     ],
     "correctIndex": 3,
     "hint": "a + 4 = b -> b - a = 4. a/(b + 5) = 1/2 -> 2a = b + 5 -> 2a = (a + 4) + 5 -> a = 9, b = 13 (hoặc thử 5/9: 5+4/9 = 1; 5/(9+5) = 5/14). Nếu a=5, b=9 -> a+4=9=b.",
-    "explanation": "Từ đề bài: a + 4 = b. Và 2 × a = b + 5 => 2 × a = a + 4 + 5 => a = 9, b = 13. Phân số là 9/13."
+    "explanation": "Bước 1: Cộng 4 vào tử được phân số bằng 1 nên (a + 4)/b = 1 ⇒ b = a + 4.\nBước 2: Cộng 5 vào mẫu được 1/2 nên a/(b + 5) = 1/2 ⇒ 2 × a = b + 5. Thay b = a + 4 vào: 2 × a = a + 9 ⇒ a = 9.\nBước 3: Suy ra b = 9 + 4 = 13. Phân số tối giản cần tìm là 9/13 (kiểm tra: 13/13 = 1; 9/18 = 1/2)."
   },
   {
     "id": "T21_10",
@@ -569,7 +569,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Hiệu không đổi: 37 - 23 = 14. Hiệu số phần: 3 - 1 = 2 phần = 14 -> 1 phần = 7. Tử mới = 7. n = 23 - 7 = 16.",
-    "explanation": "Hiệu giữa mẫu số và tử số: 37 - 23 = 14. Phân số mới bằng 1/3 có hiệu số phần: 3 - 1 = 2 phần. Giá trị 1 phần (tử số mới): 14 : 2 = 7. Số n cần trừ: 23 - 7 = 16."
+    "explanation": "Bước 1: Khi cùng trừ n ở cả tử và mẫu, hiệu giữa mẫu và tử không đổi: 37 − 23 = 14.\nBước 2: Phân số mới bằng 1/3 có hiệu số phần là: 3 − 1 = 2 phần = 14 → tử số mới (1 phần) là: 14 : 2 = 7.\nBước 3: Số n cần trừ là: 23 − 7 = 16 (kiểm tra: 7/21 = 1/3)."
   },
   {
     "id": "T22_01",
@@ -588,7 +588,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Hai phân số cùng mẫu số, phân số nào có tử số bé hơn thì bé hơn.",
-    "explanation": "Vì 5 < 7 nên 5/9 < 7/9."
+    "explanation": "Bước 1: Nhớ quy tắc: hai phân số cùng mẫu số, phân số nào có tử số bé hơn thì bé hơn.\nBước 2: Hai phân số 5/9 và 7/9 cùng mẫu số là 9; so sánh tử số: 5 < 7.\nBước 3: Kết luận: 5/9 < 7/9."
   },
   {
     "id": "T22_02",
@@ -607,7 +607,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Hai phân số cùng tử số dương, phân số nào có mẫu số bé hơn thì lớn hơn.",
-    "explanation": "Cùng tử số là 3, vì mẫu số 5 < 7 nên 3/5 > 3/7."
+    "explanation": "Bước 1: Nhớ quy tắc: hai phân số cùng tử số dương, phân số nào có mẫu số bé hơn thì lớn hơn (chia thành ít phần hơn thì mỗi phần to hơn).\nBước 2: Hai phân số 3/5 và 3/7 cùng tử số là 3; so sánh mẫu số: 5 < 7.\nBước 3: Kết luận: 3/5 > 3/7."
   },
   {
     "id": "T22_03",
@@ -626,7 +626,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Quy đồng mẫu: 3/4 = 6/8. So sánh 6/8 và 5/8.",
-    "explanation": "3/4 = 6/8. Vì 6/8 > 5/8 nên 3/4 > 5/8."
+    "explanation": "Bước 1: Quy đồng 3/4 về cùng mẫu số 8 với 5/8: 3/4 = (3 × 2)/(4 × 2) = 6/8.\nBước 2: So sánh hai phân số cùng mẫu: 6/8 > 5/8 (vì 6 > 5).\nBước 3: Kết luận: 3/4 > 5/8."
   },
   {
     "id": "T22_04",
@@ -645,7 +645,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Quy đồng mẫu số chung là 20: 1/2 = 10/20, 3/4 = 15/20, 2/5 = 8/20.",
-    "explanation": "Quy đồng mẫu số 20: 2/5 = 8/20 < 1/2 = 10/20 < 3/4 = 15/20."
+    "explanation": "Bước 1: Tìm mẫu số chung của 2, 4, 5: đó là 20.\nBước 2: Quy đồng cả 3 phân số: 1/2 = 10/20; 3/4 = 15/20; 2/5 = 8/20.\nBước 3: Xếp từ bé đến lớn: 8/20 < 10/20 < 15/20 ⇒ 2/5, 1/2, 3/4."
   },
   {
     "id": "T22_05",
@@ -664,7 +664,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "9/8 > 1, trong khi 7/7 = 1 và 5/6, 3/4 < 1.",
-    "explanation": "9/8 có tử lớn hơn mẫu nên 9/8 > 1, là phân số lớn nhất trong các phân số đã cho."
+    "explanation": "Bước 1: Dùng số 1 làm trung gian để so sánh nhanh.\nBước 2: Ta có 3/4 < 1; 5/6 < 1; 7/7 = 1; riêng 9/8 > 1 (vì tử 9 > mẫu 8).\nBước 3: Kết luận: Phân số lớn nhất là 9/8."
   },
   {
     "id": "T22_06",
@@ -683,7 +683,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "1 - 98/99 = 1/99. 1 - 99/100 = 1/100. Vì 1/99 > 1/100 nên 98/99 < 99/100.",
-    "explanation": "Phần bù tới 1 của 98/99 là 1/99; của 99/100 là 1/100. Vì 1/99 > 1/100 nên 98/99 < 99/100 (phần bù càng lớn thì phân số càng bé)."
+    "explanation": "Bước 1: Tìm phần bù đến 1 của mỗi phân số: 1 − 98/99 = 1/99 và 1 − 99/100 = 1/100.\nBước 2: So sánh hai phần bù cùng tử số: vì 99 < 100 nên 1/99 > 1/100.\nBước 3: Phân số nào có phần bù lớn hơn thì bé hơn → 98/99 < 99/100."
   },
   {
     "id": "T22_07",
@@ -702,7 +702,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "2025/2024 = 1 + 1/2024. 2026/2025 = 1 + 1/2025. Vì 1/2024 > 1/2025 nên 2025/2024 > 2026/2025.",
-    "explanation": "Phần hơn 1 của 2025/2024 là 1/2024; của 2026/2025 là 1/2025. Vì 1/2024 > 1/2025 nên 2025/2024 > 2026/2025."
+    "explanation": "Bước 1: Tìm phần hơn 1 của mỗi phân số: 2025/2024 = 1 + 1/2024 và 2026/2025 = 1 + 1/2025.\nBước 2: So sánh hai phần hơn cùng tử số: vì 2024 < 2025 nên 1/2024 > 1/2025.\nBước 3: Phân số nào có phần hơn lớn hơn thì lớn hơn → 2025/2024 > 2026/2025."
   },
   {
     "id": "T22_08",
@@ -721,7 +721,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Quy đồng mẫu 12: 4/12 < x/12 < 9/12 -> 4 < x < 9.",
-    "explanation": "Quy đồng mẫu số 12: 4/12 < x/12 < 9/12. Suy ra 4 < x < 9. Vì x là số tự nhiên nên x ∈ {5, 6, 7, 8}."
+    "explanation": "Bước 1: Quy đồng hai phân số ở hai đầu về mẫu số 12: 1/3 = 4/12 và 3/4 = 9/12.\nBước 2: Viết lại bất đẳng thức: 4/12 < x/12 < 9/12 ⇒ 4 < x < 9.\nBước 3: Vì x là số tự nhiên nên x có thể là: 5, 6, 7, 8."
   },
   {
     "id": "T22_09",
@@ -740,7 +740,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "1/5 = 3/15 và 2/3 = 10/15. Các tử số thỏa mãn: 4, 5, 6, 7, 8, 9 (gồm 6 phân số).",
-    "explanation": "1/5 = 3/15 và 2/3 = 10/15. Các phân số thỏa mãn có tử số từ 4 đến 9: 4/15, 5/15, 6/15, 7/15, 8/15, 9/15 (có 6 phân số)."
+    "explanation": "Bước 1: Quy đồng 1/5 và 2/3 về mẫu số 15: 1/5 = 3/15 và 2/3 = 10/15.\nBước 2: Các phân số mẫu số 15 nằm giữa 3/15 và 10/15 có tử số lớn hơn 3 và bé hơn 10: 4, 5, 6, 7, 8, 9.\nBước 3: Đếm được tất cả 6 phân số (4/15, 5/15, 6/15, 7/15, 8/15, 9/15)."
   },
   {
     "id": "T22_10",
@@ -759,7 +759,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Xét 10A và 10B rồi so sánh phần hơn.",
-    "explanation": "10A = (10^9 + 10)/(10^9 + 1) = 1 + 9/(10^9 + 1). 10B = (10^8 + 10)/(10^8 + 1) = 1 + 9/(10^8 + 1). Vì 10^9 + 1 > 10^8 + 1 nên 9/(10^9 + 1) < 9/(10^8 + 1) => 10A < 10B => A < B."
+    "explanation": "Bước 1: Nhân cả A và B với 10 để tách phần hơn 1: 10 × A = (10⁹ + 10)/(10⁹ + 1) = 1 + 9/(10⁹ + 1); 10 × B = (10⁸ + 10)/(10⁸ + 1) = 1 + 9/(10⁸ + 1).\nBước 2: So sánh hai phần hơn cùng tử số 9: vì 10⁹ + 1 > 10⁸ + 1 nên 9/(10⁹ + 1) < 9/(10⁸ + 1).\nBước 3: Suy ra 10 × A < 10 × B ⇒ A < B."
   },
   {
     "id": "T23_01",
@@ -778,7 +778,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Cộng hai tử số với nhau và giữ nguyên mẫu số.",
-    "explanation": "(2 + 3) / 7 = 5/7."
+    "explanation": "Bước 1: Hai phân số 2/7 và 3/7 cùng mẫu số là 7.\nBước 2: Cộng hai tử số và giữ nguyên mẫu số: (2 + 3)/7.\nBước 3: Kết luận: 2/7 + 3/7 = 5/7."
   },
   {
     "id": "T23_02",
@@ -797,7 +797,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "(1 + 2) / 4 = 3/4.",
-    "explanation": "1/4 + 2/4 = 3/4."
+    "explanation": "Bước 1: Hai phân số 1/4 và 2/4 cùng mẫu số là 4.\nBước 2: Cộng hai tử số và giữ nguyên mẫu số: (1 + 2)/4.\nBước 3: Kết luận: 1/4 + 2/4 = 3/4."
   },
   {
     "id": "T23_03",
@@ -816,7 +816,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Quy đồng mẫu chung 15: 5/15 + 6/15.",
-    "explanation": "1/3 = 5/15, 2/5 = 6/15 -> 5/15 + 6/15 = 11/15."
+    "explanation": "Bước 1: Tìm mẫu số chung nhỏ nhất của 3 và 5: đó là 15.\nBước 2: Quy đồng hai phân số: 1/3 = 5/15 và 2/5 = 6/15.\nBước 3: Cộng hai phân số cùng mẫu: 5/15 + 6/15 = 11/15."
   },
   {
     "id": "T23_04",
@@ -835,7 +835,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "1/4 = 2/8. 3/8 + 2/8 = 5/8.",
-    "explanation": "3/8 + 2/8 = 5/8."
+    "explanation": "Bước 1: Nhận thấy 8 chia hết cho 4 nên chọn mẫu số chung là 8.\nBước 2: Quy đồng 1/4 = 2/8, giữ nguyên 3/8.\nBước 3: Cộng hai phân số: 3/8 + 2/8 = 5/8."
   },
   {
     "id": "T23_05",
@@ -854,7 +854,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "2 = 10/5. 10/5 + 3/5 = 13/5.",
-    "explanation": "2 + 3/5 = 10/5 + 3/5 = 13/5."
+    "explanation": "Bước 1: Viết số tự nhiên 2 thành phân số có mẫu số 5: 2 = 10/5.\nBước 2: Cộng hai phân số cùng mẫu: 10/5 + 3/5 = (10 + 3)/5.\nBước 3: Kết luận: 2 + 3/5 = 13/5."
   },
   {
     "id": "T23_06",
@@ -873,7 +873,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Tính tổng 2/9 + 1/3 = 2/9 + 3/9 = 5/9.",
-    "explanation": "2/9 + 1/3 = 2/9 + 3/9 = 5/9 bể nước."
+    "explanation": "Bước 1: Quy đồng hai phần bể chảy được về mẫu số chung 9: 1/3 = 3/9.\nBước 2: Cộng lượng nước hai giờ: 2/9 + 3/9 = 5/9.\nBước 3: Kết luận: Sau hai giờ vòi nước chảy được 5/9 bể."
   },
   {
     "id": "T23_07",
@@ -887,12 +887,12 @@ export const STAGE_3_QUESTIONS = [
     "options": [
       "3",
       "7/3",
-      "2 và 2/3 (hay 8/3)",
+      "2 và 1/2 (hay 5/2)",
       "2"
     ],
     "correctIndex": 2,
     "hint": "Nhóm: (1/2 + 1/2) + (1/4 + 3/4) + (1/3 + 1/6) = 1 + 1 + (2/6 + 1/6) = 2 + 3/6 = 2 + 1/2 = 5/2. Tính kỹ: 1 + 1 + 1/2 = 2.5 = 5/2.",
-    "explanation": "(1/2 + 1/2) + (1/4 + 3/4) + (1/3 + 1/6) = 1 + 1 + 3/6 = 2 + 1/2 = 5/2 (hay 2 và 1/2)."
+    "explanation": "Bước 1: Nhóm các cặp phân số cùng mẫu có tổng bằng 1: (1/2 + 1/2) + (1/4 + 3/4) + (1/3 + 1/6).\nBước 2: Tính từng nhóm: 1 + 1 + (2/6 + 1/6) = 2 + 3/6 = 2 + 1/2.\nBước 3: Cộng lại: 2 + 1/2 = 5/2 (hay 2 và 1/2)."
   },
   {
     "id": "T23_08",
@@ -911,7 +911,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Quy đồng mẫu 32: 16/32 + 8/32 + 4/32 + 2/32 + 1/32 = 31/32.",
-    "explanation": "16/32 + 8/32 + 4/32 + 2/32 + 1/32 = 31/32."
+    "explanation": "Bước 1: Quy đồng tất cả phân số về mẫu số chung 32.\nBước 2: S = 16/32 + 8/32 + 4/32 + 2/32 + 1/32.\nBước 3: Cộng tử số: (16 + 8 + 4 + 2 + 1)/32 = 31/32."
   },
   {
     "id": "T23_09",
@@ -930,7 +930,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "1/(n × (n+1)) = 1/n - 1/(n+1). Tổng = 1 - 1/10 = 9/10.",
-    "explanation": "A = (1 - 1/2) + (1/2 - 1/3) + ... + (1/9 - 1/10) = 1 - 1/10 = 9/10."
+    "explanation": "Bước 1: Dùng quy tắc tách: 1/(n × (n + 1)) = 1/n − 1/(n + 1).\nBước 2: Viết lại tổng: A = (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) + … + (1/9 − 1/10).\nBước 3: Các phân số ở giữa triệt tiêu hết, chỉ còn: 1 − 1/10 = 9/10."
   },
   {
     "id": "T23_10",
@@ -949,7 +949,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "2/3 + 1/6 = 4/6 + 1/6 = 5/6. x = 5/6 + 1/4 = 10/12 + 3/12 = 13/12.",
-    "explanation": "2/3 + 1/6 = 5/6. x = 5/6 + 1/4 = 10/12 + 3/12 = 13/12."
+    "explanation": "Bước 1: Tính vế phải trước: 2/3 + 1/6 = 4/6 + 1/6 = 5/6.\nBước 2: Ta có x − 1/4 = 5/6 ⇒ x = 5/6 + 1/4.\nBước 3: Quy đồng mẫu số chung 12: x = 10/12 + 3/12 = 13/12 (hay 1 và 1/12)."
   },
   {
     "id": "T24_01",
@@ -968,7 +968,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Trừ hai tử số và giữ nguyên mẫu số: (5 - 2)/6 = 3/6 = 1/2.",
-    "explanation": "5/6 - 2/6 = 3/6. Rút gọn chia cả tử và mẫu cho 3 được 1/2."
+    "explanation": "Bước 1: Hai phân số 5/6 và 2/6 cùng mẫu số là 6.\nBước 2: Trừ tử số, giữ nguyên mẫu số: (5 − 2)/6 = 3/6.\nBước 3: Rút gọn chia cả tử và mẫu cho 3: 3/6 = 1/2."
   },
   {
     "id": "T24_02",
@@ -987,7 +987,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "1 = 4/4. 4/4 - 3/4 = 1/4.",
-    "explanation": "1 - 3/4 = 4/4 - 3/4 = 1/4."
+    "explanation": "Bước 1: Viết số tự nhiên 1 thành phân số có mẫu số 4: 1 = 4/4.\nBước 2: Trừ hai phân số cùng mẫu: 4/4 − 3/4 = (4 − 3)/4.\nBước 3: Kết luận: 1 − 3/4 = 1/4."
   },
   {
     "id": "T24_03",
@@ -1006,7 +1006,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Quy đồng 1/2 = 2/4. Lấy 3/4 - 2/4 = 1/4.",
-    "explanation": "3/4 - 2/4 = 1/4."
+    "explanation": "Bước 1: Chọn mẫu số chung là 4; quy đồng 1/2 = 2/4.\nBước 2: Thực hiện phép trừ: 3/4 − 2/4 = (3 − 2)/4.\nBước 3: Kết luận: 3/4 − 1/2 = 1/4."
   },
   {
     "id": "T24_04",
@@ -1025,7 +1025,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "15/21 - 7/21 = 8/21.",
-    "explanation": "5/7 - 1/3 = 15/21 - 7/21 = 8/21."
+    "explanation": "Bước 1: Chọn mẫu số chung là 21 (vì 7 × 3 = 21).\nBước 2: Quy đồng hai phân số: 5/7 = 15/21 và 1/3 = 7/21.\nBước 3: Trừ hai tử số: 15/21 − 7/21 = 8/21."
   },
   {
     "id": "T24_05",
@@ -1044,7 +1044,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "x = 7/10 - 2/5 = 7/10 - 4/10 = 3/10.",
-    "explanation": "x = 7/10 - 4/10 = 3/10."
+    "explanation": "Bước 1: Muốn tìm số hạng chưa biết x, ta lấy tổng trừ đi số hạng đã biết: x = 7/10 − 2/5.\nBước 2: Quy đồng 2/5 = 4/10.\nBước 3: Trừ ra kết quả: x = 7/10 − 4/10 = 3/10."
   },
   {
     "id": "T24_06",
@@ -1063,7 +1063,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Đổi 2 = 8/4. Lấy 8/4 - 3/4 = 5/4 m.",
-    "explanation": "2 - 3/4 = 8/4 - 3/4 = 5/4 m."
+    "explanation": "Bước 1: Đổi chiều dài tấm vải ban đầu về mẫu số 4: 2 = 8/4 m.\nBước 2: Lấy chiều dài ban đầu trừ đi phần đã cắt: 8/4 − 3/4.\nBước 3: Kết luận: Tấm vải còn lại 5/4 m (hay 1 và 1/4 m)."
   },
   {
     "id": "T24_07",
@@ -1082,7 +1082,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Đã bán: 2/5 + 3/8 = 16/40 + 15/40 = 31/40 tấn. Còn lại: 1 - 31/40 = 9/40 tấn.",
-    "explanation": "Tổng số gạo bán trong ngày: 2/5 + 3/8 = 31/40 tấn. Số gạo còn lại: 1 - 31/40 = 9/40 tấn gạo."
+    "explanation": "Bước 1: Tìm tổng số gạo đã bán trong ngày: 2/5 + 3/8 = 16/40 + 15/40 = 31/40 tấn.\nBước 2: Lấy 1 tấn (tức 40/40 tấn) trừ đi số gạo đã bán.\nBước 3: Số gạo còn lại: 40/40 − 31/40 = 9/40 tấn."
   },
   {
     "id": "T24_08",
@@ -1101,7 +1101,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "= 15/11 - 4/11 - 3/7 = 11/11 - 3/7 = 1 - 3/7 = 4/7.",
-    "explanation": "15/11 - 4/11 - 3/7 = 1 - 3/7 = 4/7."
+    "explanation": "Bước 1: Phá ngoặc (đổi dấu cộng thành trừ): 15/11 − 4/11 − 3/7.\nBước 2: Nhóm hai phân số cùng mẫu 11 trước: 15/11 − 4/11 = 11/11 = 1.\nBước 3: Trừ tiếp cho 3/7: 1 − 3/7 = 7/7 − 3/7 = 4/7."
   },
   {
     "id": "T24_09",
@@ -1120,7 +1120,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "5/6 - 1/4 = 10/12 - 3/12 = 7/12. x = 7/12 - 1/3 = 7/12 - 4/12 = 3/12 = 1/4.",
-    "explanation": "x = 5/6 - 1/4 - 1/3 = 10/12 - 3/12 - 4/12 = 3/12 = 1/4."
+    "explanation": "Bước 1: Viết lại biểu thức để tìm x: x = 5/6 − 1/4 − 1/3.\nBước 2: Quy đồng cả ba phân số về mẫu số chung 12: x = 10/12 − 3/12 − 4/12.\nBước 3: Tính và rút gọn: x = 3/12 = 1/4."
   },
   {
     "id": "T24_10",
@@ -1139,7 +1139,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Hiệu mới = 1/3 + 1/4 + 1/6 = 4/12 + 3/12 + 2/12 = 9/12 = 3/4.",
-    "explanation": "Hiệu mới = 1/3 + 1/4 + 1/6 = 9/12 = 3/4."
+    "explanation": "Bước 1: Thêm 1/4 vào phân số bị trừ làm hiệu tăng 1/4; bớt 1/6 ở phân số trừ cũng làm hiệu tăng 1/6.\nBước 2: Hiệu mới là: 1/3 + 1/4 + 1/6. Quy đồng mẫu số chung 12: 4/12 + 3/12 + 2/12.\nBước 3: Cộng và rút gọn: 9/12 = 3/4."
   },
   {
     "id": "T25_01",
@@ -1158,7 +1158,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Lấy tử nhân tử, mẫu nhân mẫu: (2 × 4) / (3 × 5).",
-    "explanation": "(2 × 4) / (3 × 5) = 8/15."
+    "explanation": "Bước 1: Nhớ quy tắc nhân phân số: tử nhân tử, mẫu nhân mẫu.\nBước 2: Tính tử số: 2 × 4 = 8; tính mẫu số: 3 × 5 = 15.\nBước 3: Kết luận: 2/3 × 4/5 = 8/15."
   },
   {
     "id": "T25_02",
@@ -1177,7 +1177,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Lấy 18 nhân với 2/3: (18 × 2) : 3 = 36 : 3 = 12.",
-    "explanation": "18 × 2/3 = 12."
+    "explanation": "Bước 1: Nhớ quy tắc: muốn tìm phân số của một số, ta lấy số đó nhân với phân số.\nBước 2: Tính: 18 × 2/3 = (18 × 2) : 3 = 36 : 3.\nBước 3: Kết luận: 2/3 của 18 là 12."
   },
   {
     "id": "T25_03",
@@ -1196,7 +1196,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Diện tích hình vuông = cạnh × cạnh = 3/5 × 3/5.",
-    "explanation": "3/5 × 3/5 = 9/25 m²."
+    "explanation": "Bước 1: Áp dụng công thức diện tích hình vuông: S = cạnh × cạnh.\nBước 2: Thay cạnh = 3/5 m vào công thức: S = 3/5 × 3/5 = (3 × 3)/(5 × 5).\nBước 3: Kết luận: Diện tích hình vuông là 9/25 m²."
   },
   {
     "id": "T25_04",
@@ -1215,7 +1215,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "(5 × 3) / (9 × 10) = 15/90 = 1/6.",
-    "explanation": "(5 × 3) / (9 × 10) = 1/6."
+    "explanation": "Bước 1: Nhân tử với tử, mẫu với mẫu: (5 × 3)/(9 × 10) = 15/90.\nBước 2: Rút gọn bằng cách chia cả tử và mẫu cho 15.\nBước 3: Kết luận: (15 : 15)/(90 : 15) = 1/6."
   },
   {
     "id": "T25_05",
@@ -1234,7 +1234,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "32 × 3/4 = 24.",
-    "explanation": "32 × 3/4 = 24 học sinh."
+    "explanation": "Bước 1: Số học sinh thích học Toán chính là 3/4 của 32 học sinh.\nBước 2: Thực hiện phép nhân: 32 × 3/4 = (32 : 4) × 3 = 8 × 3.\nBước 3: Kết luận: Có 24 học sinh thích học môn Toán."
   },
   {
     "id": "T25_06",
@@ -1253,7 +1253,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "3/5 × (7/9 + 2/9) = 3/5 × 1 = 3/5.",
-    "explanation": "3/5 × (7/9 + 2/9) = 3/5 × 1 = 3/5."
+    "explanation": "Bước 1: Đặt thừa số chung 3/5 ra ngoài: 3/5 × (7/9 + 2/9).\nBước 2: Tính trong ngoặc: 7/9 + 2/9 = 9/9 = 1.\nBước 3: Nhân với 3/5: 3/5 × 1 = 3/5."
   },
   {
     "id": "T25_07",
@@ -1272,7 +1272,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Chiều rộng = 4/5 × 3/4 = 3/5 m. Diện tích = 4/5 × 3/5 = 12/25 m².",
-    "explanation": "Chiều rộng là: 4/5 × 3/4 = 3/5 m. Diện tích: 4/5 × 3/5 = 12/25 m²."
+    "explanation": "Bước 1: Tính chiều rộng hình chữ nhật: 4/5 × 3/4 = 12/20 = 3/5 m.\nBước 2: Áp dụng công thức diện tích: S = dài × rộng = 4/5 × 3/5.\nBước 3: Kết luận: Diện tích là 12/25 m²."
   },
   {
     "id": "T25_08",
@@ -1291,7 +1291,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "= 1/2 × 2/3 × 3/4 × ... × 9/10 = 1/10.",
-    "explanation": "1/2 × 2/3 × 3/4 × ... × 9/10 = 1/10 (các tử số và mẫu số ở giữa triệt tiêu hết)."
+    "explanation": "Bước 1: Tính từng ngoặc: (1 − 1/2) = 1/2; (1 − 1/3) = 2/3; (1 − 1/4) = 3/4; …; (1 − 1/10) = 9/10.\nBước 2: Nhân tất cả lại: A = 1/2 × 2/3 × 3/4 × … × 9/10.\nBước 3: Triệt tiêu chéo các số giống nhau (2, 3, 4, …, 9), chỉ còn tử 1 và mẫu 10 ⇒ A = 1/10."
   },
   {
     "id": "T25_09",
@@ -1310,7 +1310,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Lần 1 bán: 60 × 1/3 = 20 kg -> Còn 40 kg. Lần 2 bán: 40 × 3/4 = 30 kg -> Còn lại: 40 - 30 = 10 kg.",
-    "explanation": "Lần 1 bán 20 kg, còn lại 40 kg. Lần 2 bán: 40 × 3/4 = 30 kg. Số gạo còn lại cuối cùng: 40 - 30 = 10 kg."
+    "explanation": "Bước 1: Lần thứ nhất bán: 60 × 1/3 = 20 kg → số gạo còn lại là: 60 − 20 = 40 kg.\nBước 2: Lần thứ hai bán 3/4 số gạo CÒN LẠI: 40 × 3/4 = 30 kg.\nBước 3: Số gạo còn lại cuối cùng: 40 − 30 = 10 kg."
   },
   {
     "id": "T25_10",
@@ -1329,7 +1329,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "a/b × (5/7 + 2/7) = a/b × 1 = a/b. Vậy a/b = 4/9.",
-    "explanation": "a/b × (5/7 + 2/7) = a/b × 1 = a/b = 4/9."
+    "explanation": "Bước 1: Đặt thừa số chung a/b ra ngoài: a/b × (5/7 + 2/7) = 4/9.\nBước 2: Tính tổng trong ngoặc: 5/7 + 2/7 = 7/7 = 1.\nBước 3: Ta có a/b × 1 = 4/9 ⇒ a/b = 4/9."
   },
   {
     "id": "T26_01",
@@ -1348,7 +1348,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Quy tắc: a/b : c/d = a/b × d/c.",
-    "explanation": "Để chia hai phân số, ta lấy phân số thứ nhất nhân với phân số thứ hai đảo ngược."
+    "explanation": "Bước 1: Nhớ quy tắc chia hai phân số: a/b : c/d = a/b × d/c.\nBước 2: Phân số d/c gọi là phân số đảo ngược của c/d (đổi chỗ tử số và mẫu số).\nBước 3: Kết luận: Ta lấy phân số thứ nhất nhân với phân số thứ hai đảo ngược."
   },
   {
     "id": "T26_02",
@@ -1367,7 +1367,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Đổi chỗ tử số và mẫu số.",
-    "explanation": "Phân số đảo ngược của 4/7 là 7/4."
+    "explanation": "Bước 1: Nhớ cách tìm phân số đảo ngược: đổi vị trí tử số và mẫu số cho nhau.\nBước 2: Phân số 4/7 có tử số là 4, mẫu số là 7 → đổi chỗ thành tử 7, mẫu 4.\nBước 3: Kết luận: Phân số đảo ngược của 4/7 là 7/4."
   },
   {
     "id": "T26_03",
@@ -1386,7 +1386,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "3/7 × 5/2 = (3 × 5) / (7 × 2) = 15/14.",
-    "explanation": "3/7 : 2/5 = 3/7 × 5/2 = 15/14."
+    "explanation": "Bước 1: Chuyển phép chia thành nhân với phân số đảo ngược: 3/7 : 2/5 = 3/7 × 5/2.\nBước 2: Nhân tử với tử, mẫu với mẫu: (3 × 5)/(7 × 2).\nBước 3: Kết luận: Kết quả là 15/14."
   },
   {
     "id": "T26_04",
@@ -1405,7 +1405,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "4/9 : 2/1 = 4/9 × 1/2 = 4/18 = 2/9.",
-    "explanation": "4/9 : 2 = (4 : 2) / 9 = 2/9."
+    "explanation": "Bước 1: Viết 2 thành phân số 2/1 rồi đổi phép chia thành nhân đảo ngược: 4/9 : 2/1 = 4/9 × 1/2.\nBước 2: Tính tích: (4 × 1)/(9 × 2) = 4/18.\nBước 3: Rút gọn chia cả tử và mẫu cho 2: 4/18 = 2/9."
   },
   {
     "id": "T26_05",
@@ -1424,7 +1424,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "x = 9/10 : 3/5 = 9/10 × 5/3 = 45/30 = 3/2.",
-    "explanation": "x = 9/10 : 3/5 = 9/10 × 5/3 = 3/2."
+    "explanation": "Bước 1: Muốn tìm thừa số chưa biết x, ta lấy tích chia cho thừa số đã biết: x = 9/10 : 3/5.\nBước 2: Nhân với phân số đảo ngược: x = 9/10 × 5/3 = 45/30.\nBước 3: Rút gọn chia cả tử và mẫu cho 15: x = 3/2 (hay 1 và 1/2)."
   },
   {
     "id": "T26_06",
@@ -1443,7 +1443,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Chiều rộng = Diện tích : Chiều dài = 4/5 : 8/5 = 4/5 × 5/8.",
-    "explanation": "4/5 : 8/5 = 4/5 × 5/8 = 20/40 = 1/2 m."
+    "explanation": "Bước 1: Áp dụng công thức: Chiều rộng = Diện tích : Chiều dài = 4/5 : 8/5.\nBước 2: Nhân với phân số đảo ngược: 4/5 × 5/8 = 20/40.\nBước 3: Rút gọn chia cả tử và mẫu cho 20: chiều rộng là 1/2 m."
   },
   {
     "id": "T26_07",
@@ -1462,7 +1462,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "4/5 : 1/10 = 4/5 × 10 = 40/5 = 8 chai.",
-    "explanation": "Số chai mật ong: 4/5 : 1/10 = 4/5 × 10 = 8 chai."
+    "explanation": "Bước 1: Để tìm số chai mật ong, ta lấy tổng số lít chia cho dung tích mỗi chai: 4/5 : 1/10.\nBước 2: Nhân với phân số đảo ngược: 4/5 × 10/1 = 40/5.\nBước 3: Rút gọn: 40 : 5 = 8 chai."
   },
   {
     "id": "T26_08",
@@ -1481,7 +1481,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Số đó = 24 : 3/4 = 24 × 4/3 = 32.",
-    "explanation": "Số đó là: 24 : 3/4 = 24 × 4/3 = 32."
+    "explanation": "Bước 1: Biết 3/4 của số cần tìm bằng 24, nên muốn tìm số đó ta lấy 24 chia cho 3/4.\nBước 2: Chuyển thành phép nhân đảo ngược: 24 × 4/3 = (24 : 3) × 4.\nBước 3: Tính ra kết quả: 8 × 4 = 32."
   },
   {
     "id": "T26_09",
@@ -1500,7 +1500,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Tử = 5/4. Mẫu = 1/2. 5/4 : 1/2 = 5/4 × 2 = 5/2.",
-    "explanation": "(3/4 + 2/4) : (5/6 - 2/6) = 5/4 : 3/6 = 5/4 : 1/2 = 5/4 × 2 = 5/2."
+    "explanation": "Bước 1: Tính ngoặc thứ nhất: 3/4 + 1/2 = 3/4 + 2/4 = 5/4.\nBước 2: Tính ngoặc thứ hai: 5/6 − 1/3 = 5/6 − 2/6 = 3/6 = 1/2.\nBước 3: Chia hai kết quả: 5/4 : 1/2 = 5/4 × 2 = 10/4 = 5/2 (hay 2 và 1/2)."
   },
   {
     "id": "T26_10",
@@ -1519,7 +1519,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "y = 4 : 8/9 = 4 × 9/8 = 36/8 = 9/2.",
-    "explanation": "y = 4 : 8/9 = 4 × 9/8 = 9/2."
+    "explanation": "Bước 1: Trong phép chia 4 : y = 8/9, y là số chia. Muốn tìm số chia ta lấy số bị chia chia cho thương: y = 4 : 8/9.\nBước 2: Nhân với phân số đảo ngược: y = 4 × 9/8 = 36/8.\nBước 3: Rút gọn chia cả tử và mẫu cho 4: y = 9/2 (hay 4 và 1/2)."
   },
   {
     "id": "T27_01",
@@ -1538,7 +1538,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Diện tích hình bình hành bằng độ dài đáy nhân với chiều cao (cùng đơn vị đo).",
-    "explanation": "S = a × h (a là cạnh đáy, h là chiều cao tương ứng)."
+    "explanation": "Bước 1: Nhớ quy tắc: diện tích hình bình hành bằng độ dài đáy nhân với chiều cao tương ứng (cùng đơn vị đo).\nBước 2: Khác với hình tam giác hay hình thoi, diện tích hình bình hành KHÔNG chia cho 2.\nBước 3: Kết luận: Công thức là S = a × h."
   },
   {
     "id": "T27_02",
@@ -1557,7 +1557,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 2,
     "hint": "Diện tích hình thoi bằng tích độ dài hai đường chéo chia cho 2.",
-    "explanation": "S = (m × n) : 2 (m, n là độ dài hai đường chéo cùng một đơn vị đo)."
+    "explanation": "Bước 1: Nhớ quy tắc: diện tích hình thoi bằng tích độ dài hai đường chéo chia cho 2 (cùng đơn vị đo).\nBước 2: Với hai đường chéo là m và n, tích hai đường chéo là m × n.\nBước 3: Kết luận: Công thức là S = (m × n) : 2."
   },
   {
     "id": "T27_03",
@@ -1576,7 +1576,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "S = 15 × 8 = 120 cm².",
-    "explanation": "S = 15 × 8 = 120 cm²."
+    "explanation": "Bước 1: Đáy và chiều cao đều cùng đơn vị cm: a = 15 cm, h = 8 cm.\nBước 2: Áp dụng công thức diện tích hình bình hành: S = a × h = 15 × 8.\nBước 3: Kết luận: Diện tích là 120 cm²."
   },
   {
     "id": "T27_04",
@@ -1595,7 +1595,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "S = (12 × 10) : 2 = 60 cm².",
-    "explanation": "S = (12 × 10) : 2 = 60 cm²."
+    "explanation": "Bước 1: Hai đường chéo đều cùng đơn vị cm: m = 12 cm, n = 10 cm.\nBước 2: Áp dụng công thức diện tích hình thoi: S = (12 × 10) : 2 = 120 : 2.\nBước 3: Kết luận: Diện tích là 60 cm²."
   },
   {
     "id": "T27_05",
@@ -1614,7 +1614,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 0,
     "hint": "Hình thoi có 4 cạnh bằng nhau. Cạnh = 36 : 4 = 9 cm.",
-    "explanation": "Cạnh của hình thoi: 36 : 4 = 9 cm."
+    "explanation": "Bước 1: Nhớ đặc điểm của hình thoi: có 4 cạnh có độ dài bằng nhau.\nBước 2: Chu vi là tổng 4 cạnh nên độ dài 1 cạnh = Chu vi : 4.\nBước 3: Tính ra: 36 : 4 = 9 cm."
   },
   {
     "id": "T27_06",
@@ -1633,7 +1633,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Đổi 4 dm = 40 cm. S = (40 × 25) : 2 = 1 000 : 2 = 500 cm².",
-    "explanation": "Đổi 4 dm = 40 cm. Diện tích hình thoi: (40 × 25) : 2 = 500 cm² (tương đương 5 dm²)."
+    "explanation": "Bước 1: Đổi hai đường chéo về cùng đơn vị cm: 4 dm = 40 cm (đường chéo kia là 25 cm).\nBước 2: Áp dụng công thức diện tích hình thoi: S = (40 × 25) : 2 = 1 000 : 2.\nBước 3: Kết luận: Diện tích là 500 cm² (tương đương 5 dm²)."
   },
   {
     "id": "T27_07",
@@ -1652,7 +1652,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Chiều cao = 28 × 3/4 = 21 m. Diện tích = 28 × 21 = 588 m².",
-    "explanation": "Chiều cao là: 28 × 3/4 = 21 m. Diện tích: 28 × 21 = 588 m²."
+    "explanation": "Bước 1: Tìm chiều cao mảnh đất: 28 × 3/4 = (28 : 4) × 3 = 21 m.\nBước 2: Áp dụng công thức diện tích hình bình hành: S = 28 × 21.\nBước 3: Tính ra kết quả: 28 × 21 = 588 m²."
   },
   {
     "id": "T27_08",
@@ -1671,7 +1671,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Đường chéo 2 = (240 × 2) : 20 = 480 : 20 = 24 cm.",
-    "explanation": "Độ dài đường chéo thứ hai: (240 × 2) : 20 = 24 cm."
+    "explanation": "Bước 1: Từ công thức S = (m × n) : 2 ⇒ tích hai đường chéo: m × n = S × 2 = 240 × 2 = 480.\nBước 2: Chia tích hai đường chéo cho đường chéo thứ nhất (20 cm).\nBước 3: Đường chéo thứ hai dài: 480 : 20 = 24 cm."
   },
   {
     "id": "T27_09",
@@ -1690,7 +1690,7 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 3,
     "hint": "Diện tích hình vuông = 12 × 12 = 144 cm². Đáy = 144 : 9 = 16 cm.",
-    "explanation": "Diện tích = 12 × 12 = 144 cm². Đáy hình bình hành: 144 : 9 = 16 cm."
+    "explanation": "Bước 1: Tính diện tích hình vuông (cũng là diện tích hình bình hành): 12 × 12 = 144 cm².\nBước 2: Từ công thức S = a × h ⇒ độ dài đáy a = S : h.\nBước 3: Đáy hình bình hành là: 144 : 9 = 16 cm."
   },
   {
     "id": "T27_10",
@@ -1709,6 +1709,6 @@ export const STAGE_3_QUESTIONS = [
     ],
     "correctIndex": 1,
     "hint": "Đường chéo 1: (14+2):2 = 8 m. Đường chéo 2: 6 m. Diện tích = (8 × 6) : 2 = 24 m².",
-    "explanation": "Đường chéo lớn: (14 + 2) : 2 = 8 m. Đường chéo bé: 8 - 2 = 6 m. Diện tích: (8 × 6) : 2 = 24 m²."
+    "explanation": "Bước 1: Giải bài toán Tổng − Hiệu để tìm hai đường chéo (Tổng = 14 m, Hiệu = 2 m): đường chéo lớn = (14 + 2) : 2 = 8 m; đường chéo bé = 8 − 2 = 6 m.\nBước 2: Áp dụng công thức diện tích hình thoi: S = (8 × 6) : 2 = 48 : 2.\nBước 3: Kết luận: Diện tích bảng quảng cáo là 24 m²."
   }
 ];

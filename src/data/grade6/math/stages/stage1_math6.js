@@ -1,4 +1,4 @@
-// TOÁN LỚP 6 - CHẶNG 1: CHUẨN CHƯƠNG TRÌNH GDPT 2026
+// TOÁN LỚP 6 - CHẶNG 1: CHUẨN CHƯƠNG TRÌNH GDPT 2018
 export const STAGE_1_MATH6_QUESTIONS = [
   {
     "id": "M6_01_01",
@@ -8,16 +8,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tập hợp N",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Tập hợp các số tự nhiên N* là tập hợp gồm:",
+    "question": "Tập hợp các số tự nhiên khác 0 được kí hiệu là gì?",
     "options": [
-      "Các số tự nhiên khác 0 (1, 2, 3, ...)",
-      "Tất cả các số tự nhiên kể cả 0",
-      "Các số nguyên âm",
-      "Các phân số"
+      "∅",
+      "ℕ",
+      "ℤ",
+      "ℕ*"
     ],
-    "correctIndex": 0,
-    "hint": "N* là tập hợp số tự nhiên khác 0.",
-    "explanation": "Tập hợp ℕ* = {1; 2; 3; ...} gồm các số tự nhiên khác 0."
+    "correctIndex": 3,
+    "hint": "Tập hợp các số tự nhiên khác 0 có thêm dấu sao ở góc trên bên phải.",
+    "explanation": "Bước 1: Nhớ lại kí hiệu các tập hợp số trong Toán 6.\nBước 2: Tập hợp các số tự nhiên gồm cả số 0 là ℕ = {0; 1; 2; 3; ...}, còn tập hợp các số tự nhiên khác 0 là ℕ* = {1; 2; 3; ...}.\nBước 3: Vậy kí hiệu đúng là ℕ*."
   },
   {
     "id": "M6_01_02",
@@ -27,16 +27,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tập hợp N",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Công thức nhân hai lũy thừa cùng cơ số: a^m . a^n =",
+    "question": "Cho tập hợp A = {2; 5; 8; 11}. Khẳng định nào sau đây là đúng?",
     "options": [
-      "a^(m + n)",
-      "a^(m - n)",
-      "a^(m . n)",
-      "(a . a)^(m + n)"
+      "8 ∉ A",
+      "3 ∈ A",
+      "11 ∉ A",
+      "5 ∈ A"
     ],
-    "correctIndex": 0,
-    "hint": "Giữ nguyên cơ số, cộng các số mũ.",
-    "explanation": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: a^m . a^n = a^(m+n)."
+    "correctIndex": 3,
+    "hint": "Kí hiệu ∈ đọc là \"thuộc\", ∉ đọc là \"không thuộc\".",
+    "explanation": "Bước 1: Liệt kê các phần tử của tập hợp A: gồm 2, 5, 8 và 11.\nBước 2: Kiểm tra từng khẳng định: số 5 có mặt trong tập A nên 5 ∈ A là đúng; 3 không có trong A; 8 và 11 đều thuộc A.\nBước 3: Vậy khẳng định đúng là 5 ∈ A."
   },
   {
     "id": "M6_01_03",
@@ -45,17 +45,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tập hợp N",
     "category": "natural_numbers",
-    "difficulty": "medium",
-    "question": "Tính giá trị của 2^5 = (Câu 3)",
+    "difficulty": "easy",
+    "question": "Số La Mã XIV tương ứng với số tự nhiên nào trong hệ thập phân?",
     "options": [
-      "32",
-      "64",
-      "34",
-      "10"
+      "16",
+      "15",
+      "14",
+      "19"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^5 = 32."
+    "correctIndex": 2,
+    "hint": "Trong số La Mã: X = 10, IV = 5 − 1 = 4.",
+    "explanation": "Bước 1: Tách số La Mã XIV thành các cụm giá trị: X và IV.\nBước 2: Ta có X = 10 và IV = 5 − 1 = 4.\nBước 3: Cộng lại: 10 + 4 = 14. Vậy XIV = 14."
   },
   {
     "id": "M6_01_04",
@@ -65,16 +65,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tập hợp N",
     "category": "natural_numbers",
     "difficulty": "medium",
-    "question": "Tính giá trị của 2^6 = (Câu 4)",
+    "question": "Viết tập hợp B = {x ∈ ℕ | 3 < x ≤ 7} bằng cách liệt kê các phần tử.",
     "options": [
-      "64",
-      "128",
-      "66",
-      "12"
+      "{3; 4; 5; 6}",
+      "{4; 5; 6; 7}",
+      "{3; 4; 5; 6; 7}",
+      "{4; 5; 6}"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^6 = 64."
+    "correctIndex": 1,
+    "hint": "Dấu < không lấy đầu mút 3, dấu ≤ lấy cả đầu mút 7.",
+    "explanation": "Bước 1: Xác định điều kiện của số tự nhiên x: lớn hơn 3 và nhỏ hơn hoặc bằng 7.\nBước 2: Các số tự nhiên thỏa mãn 3 < x ≤ 7 lần lượt là 4, 5, 6, 7.\nBước 3: Vậy B = {4; 5; 6; 7}."
   },
   {
     "id": "M6_01_05",
@@ -83,17 +83,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tập hợp N",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 96. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tập hợp C các chữ cái khác nhau trong từ \"MATHEMATICS\" có bao nhiêu phần tử?",
     "options": [
-      "5",
-      "6",
-      "4",
-      "10"
+      "9 phần tử",
+      "7 phần tử",
+      "11 phần tử",
+      "8 phần tử"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^5 => 2^x . 3 = 3 . 2^5 => x = 5."
+    "correctIndex": 3,
+    "hint": "Mỗi phần tử trong một tập hợp chỉ được liệt kê đúng một lần.",
+    "explanation": "Bước 1: Tách từng chữ cái trong từ \"MATHEMATICS\": M, A, T, H, E, M, A, T, I, C, S.\nBước 2: Loại bỏ các chữ cái lặp lại (M, A, T), ta được C = {M; A; T; H; E; I; C; S}.\nBước 3: Đếm số phần tử trong tập C: có tất cả 8 phần tử."
   },
   {
     "id": "M6_01_06",
@@ -102,17 +102,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tập hợp N",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 192. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Số liền trước của số tự nhiên 1 000 là số nào?",
     "options": [
-      "6",
-      "7",
-      "5",
-      "12"
+      "990",
+      "999",
+      "998",
+      "1 001"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^6 => 2^x . 3 = 3 . 2^6 => x = 6."
+    "correctIndex": 1,
+    "hint": "Số liền trước của số tự nhiên a (a > 0) là a − 1.",
+    "explanation": "Bước 1: Muốn tìm số liền trước của một số tự nhiên lớn hơn 0, ta lấy số đó trừ đi 1.\nBước 2: Thực hiện phép tính: 1 000 − 1 = 999.\nBước 3: Vậy số liền trước của 1 000 là 999."
   },
   {
     "id": "M6_01_07",
@@ -121,17 +121,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tập hợp N",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 384. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Trong số tự nhiên 45 208, giá trị của chữ số 5 là bao nhiêu?",
     "options": [
-      "7",
-      "8",
-      "6",
-      "14"
+      "500",
+      "5 000",
+      "5",
+      "50 000"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^7 => 2^x . 3 = 3 . 2^7 => x = 7."
+    "correctIndex": 1,
+    "hint": "Xác định xem chữ số 5 nằm ở hàng nào trong hệ thập phân.",
+    "explanation": "Bước 1: Phân tích vị trí từng chữ số của 45 208: 4 (chục nghìn), 5 (nghìn), 2 (trăm), 0 (chục), 8 (đơn vị).\nBước 2: Vì chữ số 5 ở hàng nghìn nên giá trị của nó là 5 × 1 000 = 5 000.\nBước 3: Vậy giá trị của chữ số 5 là 5 000."
   },
   {
     "id": "M6_01_08",
@@ -141,16 +141,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tập hợp N",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 768. Giá trị của x là:",
+    "question": "Tập hợp D = {10; 12; 14; ...; 98} gồm các số tự nhiên chẵn có hai chữ số. Hỏi tập hợp D có bao nhiêu phần tử?",
     "options": [
-      "8",
-      "9",
-      "7",
-      "16"
+      "45 phần tử",
+      "46 phần tử",
+      "89 phần tử",
+      "44 phần tử"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^8 => 2^x . 3 = 3 . 2^8 => x = 8."
+    "hint": "Số phần tử = (số cuối − số đầu) : khoảng cách + 1.",
+    "explanation": "Bước 1: Nhận xét D là dãy số cách đều với số đầu 10, số cuối 98 và khoảng cách giữa hai số liên tiếp là 2.\nBước 2: Áp dụng công thức đếm số phần tử: (98 − 10) : 2 + 1 = 88 : 2 + 1 = 44 + 1 = 45.\nBước 3: Vậy tập hợp D có 45 phần tử."
   },
   {
     "id": "M6_01_09",
@@ -160,16 +160,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tập hợp N",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 1536. Giá trị của x là:",
+    "question": "Có bao nhiêu số tự nhiên x thỏa mãn 2x + 1 ∈ {5; 9; 13; 17; 20}?",
     "options": [
-      "9",
-      "10",
-      "8",
-      "18"
+      "5 số",
+      "3 số",
+      "2 số",
+      "4 số"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^9 => 2^x . 3 = 3 . 2^9 => x = 9."
+    "correctIndex": 3,
+    "hint": "Với số tự nhiên x, biểu thức 2x + 1 luôn là số lẻ.",
+    "explanation": "Bước 1: Nhận xét với mọi x ∈ ℕ thì 2x + 1 luôn là số tự nhiên lẻ và ≥ 1.\nBước 2: Xét từng giá trị trong tập hợp: 2x + 1 = 5 ⇒ x = 2; 2x + 1 = 9 ⇒ x = 4; 2x + 1 = 13 ⇒ x = 6; 2x + 1 = 17 ⇒ x = 8. Còn 2x + 1 = 20 ⇒ 2x = 19 (không có x ∈ ℕ).\nBước 3: Vậy có 4 giá trị của x thỏa mãn (là 2; 4; 6; 8)."
   },
   {
     "id": "M6_01_10",
@@ -179,16 +179,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tập hợp N",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 3072. Giá trị của x là:",
+    "question": "Để đánh số trang của một cuốn sách từ trang 1 đến trang 120, người ta cần dùng tất cả bao nhiêu chữ số?",
     "options": [
-      "10",
-      "11",
-      "9",
-      "20"
+      "240 chữ số",
+      "252 chữ số",
+      "249 chữ số",
+      "255 chữ số"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^10 => 2^x . 3 = 3 . 2^10 => x = 10."
+    "correctIndex": 1,
+    "hint": "Chia các trang thành 3 nhóm: có 1 chữ số (1–9), 2 chữ số (10–99), và 3 chữ số (100–120).",
+    "explanation": "Bước 1: Trang 1 đến 9 có 9 trang (1 chữ số/trang): 9 × 1 = 9 chữ số.\nBước 2: Trang 10 đến 99 có (99 − 10) + 1 = 90 trang (2 chữ số/trang): 90 × 2 = 180 chữ số. Trang 100 đến 120 có (120 − 100) + 1 = 21 trang (3 chữ số/trang): 21 × 3 = 63 chữ số.\nBước 3: Tổng số chữ số cần dùng là 9 + 180 + 63 = 252 chữ số."
   },
   {
     "id": "M6_02_01",
@@ -198,16 +198,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Tập hợp các số tự nhiên N* là tập hợp gồm:",
+    "question": "Tính nhanh giá trị của tổng: 137 + 48 + 63 + 52.",
     "options": [
-      "Các số tự nhiên khác 0 (1, 2, 3, ...)",
-      "Tất cả các số tự nhiên kể cả 0",
-      "Các số nguyên âm",
-      "Các phân số"
+      "280",
+      "290",
+      "310",
+      "300"
     ],
-    "correctIndex": 0,
-    "hint": "N* là tập hợp số tự nhiên khác 0.",
-    "explanation": "Tập hợp ℕ* = {1; 2; 3; ...} gồm các số tự nhiên khác 0."
+    "correctIndex": 3,
+    "hint": "Nhóm các cặp số có tổng là số tròn trăm.",
+    "explanation": "Bước 1: Áp dụng tính chất giao hoán và kết hợp của phép cộng: (137 + 63) + (48 + 52).\nBước 2: Tính từng nhóm: 137 + 63 = 200 và 48 + 52 = 100.\nBước 3: Cộng hai kết quả: 200 + 100 = 300."
   },
   {
     "id": "M6_02_02",
@@ -217,16 +217,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Công thức nhân hai lũy thừa cùng cơ số: a^m . a^n =",
+    "question": "Trong phép chia có dư 75 : 8, thương và số dư lần lượt là bao nhiêu?",
     "options": [
-      "a^(m + n)",
-      "a^(m - n)",
-      "a^(m . n)",
-      "(a . a)^(m + n)"
+      "Thương 9, dư 3",
+      "Thương 9, dư 4",
+      "Thương 10, dư 5",
+      "Thương 8, dư 11"
     ],
     "correctIndex": 0,
-    "hint": "Giữ nguyên cơ số, cộng các số mũ.",
-    "explanation": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: a^m . a^n = a^(m+n)."
+    "hint": "Số dư r luôn phải thỏa mãn 0 ≤ r < 8.",
+    "explanation": "Bước 1: Tìm số tự nhiên lớn nhất nhân với 8 không vượt quá 75: 8 × 9 = 72 ≤ 75.\nBước 2: Tìm số dư: r = 75 − 72 = 3 (thỏa mãn 0 ≤ 3 < 8).\nBước 3: Vậy thương là 9 và số dư là 3."
   },
   {
     "id": "M6_02_03",
@@ -235,17 +235,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
-    "difficulty": "medium",
-    "question": "Tính giá trị của 2^5 = (Câu 3)",
+    "difficulty": "easy",
+    "question": "Tìm số tự nhiên x biết x − 24 = 76.",
     "options": [
-      "32",
-      "64",
-      "34",
-      "10"
+      "90",
+      "100",
+      "110",
+      "52"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^5 = 32."
+    "correctIndex": 1,
+    "hint": "Số bị trừ bằng hiệu cộng với số trừ.",
+    "explanation": "Bước 1: Từ x − 24 = 76, ta tìm số bị trừ x bằng cách lấy hiệu cộng với số trừ.\nBước 2: x = 76 + 24 = 100.\nBước 3: Thử lại: 100 − 24 = 76 (đúng). Vậy x = 100."
   },
   {
     "id": "M6_02_04",
@@ -255,16 +255,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
     "difficulty": "medium",
-    "question": "Tính giá trị của 2^6 = (Câu 4)",
+    "question": "Tính nhanh tích sau: 25 × 37 × 4.",
     "options": [
-      "64",
-      "128",
-      "66",
-      "12"
+      "3 700",
+      "3 500",
+      "370",
+      "4 700"
     ],
     "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^6 = 64."
+    "hint": "Nhóm 25 × 4 = 100 rồi nhân với 37.",
+    "explanation": "Bước 1: Áp dụng tính chất giao hoán và kết hợp của phép nhân: (25 × 4) × 37.\nBước 2: Tính 25 × 4 = 100.\nBước 3: Nhân với 37: 100 × 37 = 3 700."
   },
   {
     "id": "M6_02_05",
@@ -273,17 +273,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 96. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tính nhanh giá trị biểu thức: 64 × 38 + 64 × 62.",
     "options": [
-      "5",
-      "6",
-      "4",
-      "10"
+      "6 800",
+      "6 400",
+      "6 200",
+      "640"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^5 => 2^x . 3 = 3 . 2^5 => x = 5."
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất phân phối của phép nhân đối với phép cộng.",
+    "explanation": "Bước 1: Đưa thừa số chung 64 ra ngoài: 64 × (38 + 62).\nBước 2: Tính trong ngoặc: 38 + 62 = 100.\nBước 3: Nhân lại: 64 × 100 = 6 400."
   },
   {
     "id": "M6_02_06",
@@ -292,17 +292,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 192. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tìm số tự nhiên x thỏa mãn: 12 × (x − 5) = 144.",
     "options": [
-      "6",
+      "17",
+      "19",
       "7",
-      "5",
       "12"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^6 => 2^x . 3 = 3 . 2^6 => x = 6."
+    "hint": "Tính x − 5 trước bằng cách lấy 144 : 12.",
+    "explanation": "Bước 1: Chia cả hai vế cho 12: x − 5 = 144 : 12 = 12.\nBước 2: Tìm x bằng cách cộng thêm 5: x = 12 + 5 = 17.\nBước 3: Kiểm tra lại: 12 × (17 − 5) = 12 × 12 = 144 (đúng). Vậy x = 17."
   },
   {
     "id": "M6_02_07",
@@ -311,17 +311,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 384. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Mẹ đi chợ mua 3 kg táo giá 45 000 đồng/kg và 2 kg cam giá 30 000 đồng/kg. Mẹ đưa cô bán hàng 200 000 đồng thì được trả lại bao nhiêu tiền?",
     "options": [
-      "7",
-      "8",
-      "6",
-      "14"
+      "25 000 đồng",
+      "15 000 đồng",
+      "10 000 đồng",
+      "5 000 đồng"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^7 => 2^x . 3 = 3 . 2^7 => x = 7."
+    "correctIndex": 3,
+    "hint": "Tính tổng tiền táo và cam rồi lấy 200 000 trừ đi tổng đó.",
+    "explanation": "Bước 1: Tiền mua táo: 3 × 45 000 = 135 000 (đồng). Tiền mua cam: 2 × 30 000 = 60 000 (đồng).\nBước 2: Tổng số tiền mẹ phải trả: 135 000 + 60 000 = 195 000 (đồng).\nBước 3: Số tiền mẹ được trả lại: 200 000 − 195 000 = 5 000 (đồng)."
   },
   {
     "id": "M6_02_08",
@@ -331,16 +331,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 768. Giá trị của x là:",
+    "question": "Một đoàn khách gồm 138 người cần đi đò qua sông. Biết mỗi chuyến đò chỉ chở được tối đa 16 người (không kể người lái đò). Cần ít nhất bao nhiêu chuyến đò để chở hết đoàn khách?",
     "options": [
-      "8",
-      "9",
-      "7",
-      "16"
+      "8 chuyến",
+      "10 chuyến",
+      "9 chuyến",
+      "7 chuyến"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^8 => 2^x . 3 = 3 . 2^8 => x = 8."
+    "correctIndex": 2,
+    "hint": "Thực hiện phép chia có dư 138 : 16; nếu còn dư phải thêm 1 chuyến nữa.",
+    "explanation": "Bước 1: Thực hiện phép chia: 138 : 16 = 8 dư 10 (vì 16 × 8 = 128 và 138 − 128 = 10).\nBước 2: Sau 8 chuyến đò chở được 128 người, còn dư 10 người nên cần thêm 1 chuyến đò nữa.\nBước 3: Số chuyến đò ít nhất cần dùng là 8 + 1 = 9 chuyến."
   },
   {
     "id": "M6_02_09",
@@ -350,16 +350,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 1536. Giá trị của x là:",
+    "question": "Tính tổng S = 2 + 4 + 6 + ... + 100.",
     "options": [
-      "9",
-      "10",
-      "8",
-      "18"
+      "2 450",
+      "2 550",
+      "5 050",
+      "2 500"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^9 => 2^x . 3 = 3 . 2^9 => x = 9."
+    "correctIndex": 1,
+    "hint": "Tìm số số hạng trước, sau đó dùng công thức (số đầu + số cuối) × số số hạng : 2.",
+    "explanation": "Bước 1: Số số hạng của tổng S là: (100 − 2) : 2 + 1 = 98 : 2 + 1 = 50 (số hạng).\nBước 2: Áp dụng công thức tính tổng dãy số cách đều: S = (2 + 100) × 50 : 2.\nBước 3: Tính toán: S = 102 × 25 = 2 550."
   },
   {
     "id": "M6_02_10",
@@ -369,16 +369,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Phép tính số tự nhiên",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 3072. Giá trị của x là:",
+    "question": "Một số tự nhiên khi chia cho 12 được thương là 15 và dư 7. Khi chia số đó cho 9 thì được số dư là bao nhiêu?",
     "options": [
-      "10",
-      "11",
-      "9",
-      "20"
+      "4",
+      "8",
+      "7",
+      "5"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^10 => 2^x . 3 = 3 . 2^10 => x = 10."
+    "correctIndex": 2,
+    "hint": "Tìm số bị chia trước theo công thức a = b · q + r.",
+    "explanation": "Bước 1: Tìm số tự nhiên đó: a = 12 × 15 + 7 = 180 + 7 = 187.\nBước 2: Chia 187 cho 9: 9 × 20 = 180, suy ra 187 = 9 × 20 + 7.\nBước 3: Vậy khi chia 187 cho 9 ta được số dư là 7."
   },
   {
     "id": "M6_03_01",
@@ -388,16 +388,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Lũy thừa",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Tập hợp các số tự nhiên N* là tập hợp gồm:",
+    "question": "Tính giá trị của lũy thừa 2⁵.",
     "options": [
-      "Các số tự nhiên khác 0 (1, 2, 3, ...)",
-      "Tất cả các số tự nhiên kể cả 0",
-      "Các số nguyên âm",
-      "Các phân số"
+      "64",
+      "32",
+      "16",
+      "10"
     ],
-    "correctIndex": 0,
-    "hint": "N* là tập hợp số tự nhiên khác 0.",
-    "explanation": "Tập hợp ℕ* = {1; 2; 3; ...} gồm các số tự nhiên khác 0."
+    "correctIndex": 1,
+    "hint": "2⁵ là tích của 5 thừa số 2 nhân với nhau.",
+    "explanation": "Bước 1: Viết 2⁵ dưới dạng tích các thừa số bằng nhau: 2⁵ = 2 · 2 · 2 · 2 · 2.\nBước 2: Tính lần lượt: 2 · 2 = 4; 4 · 2 = 8; 8 · 2 = 16; 16 · 2 = 32.\nBước 3: Vậy 2⁵ = 32."
   },
   {
     "id": "M6_03_02",
@@ -407,16 +407,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Lũy thừa",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Công thức nhân hai lũy thừa cùng cơ số: a^m . a^n =",
+    "question": "Viết tích 7 · 7 · 7 · 7 dưới dạng một lũy thừa.",
     "options": [
-      "a^(m + n)",
-      "a^(m - n)",
-      "a^(m . n)",
-      "(a . a)^(m + n)"
+      "4⁷",
+      "28¹",
+      "7 · 4",
+      "7⁴"
     ],
-    "correctIndex": 0,
-    "hint": "Giữ nguyên cơ số, cộng các số mũ.",
-    "explanation": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: a^m . a^n = a^(m+n)."
+    "correctIndex": 3,
+    "hint": "Cơ số là 7, số mũ là số lần lặp lại của thừa số 7.",
+    "explanation": "Bước 1: Đếm số thừa số 7 trong tích 7 · 7 · 7 · 7: có 4 thừa số 7.\nBước 2: Theo định nghĩa lũy thừa với số mũ tự nhiên, tích của n thừa số a là aⁿ.\nBước 3: Vậy 7 · 7 · 7 · 7 = 7⁴."
   },
   {
     "id": "M6_03_03",
@@ -425,17 +425,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Lũy thừa",
     "category": "natural_numbers",
-    "difficulty": "medium",
-    "question": "Tính giá trị của 2^5 = (Câu 3)",
+    "difficulty": "easy",
+    "question": "Viết kết quả của phép tính 3⁴ · 3⁵ dưới dạng một lũy thừa.",
     "options": [
-      "32",
-      "64",
-      "34",
-      "10"
+      "3²⁰",
+      "9⁹",
+      "3¹",
+      "3⁹"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^5 = 32."
+    "correctIndex": 3,
+    "hint": "Nhân hai lũy thừa cùng cơ số: giữ nguyên cơ số, cộng hai số mũ.",
+    "explanation": "Bước 1: Áp dụng quy tắc aᵐ · aⁿ = aᵐ⁺ⁿ.\nBước 2: Giữ nguyên cơ số 3 và cộng hai số mũ: 4 + 5 = 9.\nBước 3: Vậy 3⁴ · 3⁵ = 3⁹."
   },
   {
     "id": "M6_03_04",
@@ -445,16 +445,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Lũy thừa",
     "category": "natural_numbers",
     "difficulty": "medium",
-    "question": "Tính giá trị của 2^6 = (Câu 4)",
+    "question": "Viết kết quả của phép chia 5⁷ : 5³ dưới dạng một lũy thừa.",
     "options": [
-      "64",
-      "128",
-      "66",
-      "12"
+      "5¹⁰",
+      "5⁴",
+      "5³",
+      "1⁴"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^6 = 64."
+    "correctIndex": 1,
+    "hint": "Chia hai lũy thừa cùng cơ số khác 0: giữ nguyên cơ số, trừ hai số mũ.",
+    "explanation": "Bước 1: Áp dụng quy tắc aᵐ : aⁿ = aᵐ⁻ⁿ (a ≠ 0, m ≥ n).\nBước 2: Giữ nguyên cơ số 5 và lấy số mũ 7 − 3 = 4.\nBước 3: Vậy 5⁷ : 5³ = 5⁴."
   },
   {
     "id": "M6_03_05",
@@ -463,17 +463,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Lũy thừa",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 96. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Với mọi số tự nhiên a ≠ 0, giá trị của lũy thừa a⁰ bằng bao nhiêu?",
     "options": [
-      "5",
-      "6",
-      "4",
-      "10"
+      "a",
+      "1",
+      "10",
+      "0"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^5 => 2^x . 3 = 3 . 2^5 => x = 5."
+    "correctIndex": 1,
+    "hint": "Theo quy ước trong Toán 6, mọi số khác 0 mũ 0 đều bằng 1.",
+    "explanation": "Bước 1: Nhớ lại quy ước lũy thừa bậc 0: với mọi a ≠ 0, a⁰ = 1.\nBước 2: Minh họa: aⁿ : aⁿ = 1, mặt khác aⁿ : aⁿ = aⁿ⁻ⁿ = a⁰, nên a⁰ = 1.\nBước 3: Vậy giá trị của a⁰ là 1."
   },
   {
     "id": "M6_03_06",
@@ -482,17 +482,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Lũy thừa",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 192. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tính giá trị của biểu thức: 4³ − 3² · 2.",
     "options": [
-      "6",
-      "7",
-      "5",
-      "12"
+      "46",
+      "48",
+      "110",
+      "55"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^6 => 2^x . 3 = 3 . 2^6 => x = 6."
+    "hint": "Tính các lũy thừa trước, rồi nhân, cuối cùng trừ.",
+    "explanation": "Bước 1: Tính các lũy thừa: 4³ = 64 và 3² = 9.\nBước 2: Thực hiện phép nhân: 9 · 2 = 18.\nBước 3: Thực hiện phép trừ: 64 − 18 = 46."
   },
   {
     "id": "M6_03_07",
@@ -501,17 +501,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Lũy thừa",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 384. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tìm số tự nhiên n biết: 2ⁿ = 128.",
     "options": [
-      "7",
-      "8",
-      "6",
-      "14"
+      "n = 5",
+      "n = 6",
+      "n = 8",
+      "n = 7"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^7 => 2^x . 3 = 3 . 2^7 => x = 7."
+    "correctIndex": 3,
+    "hint": "Phân tích 128 thành tích các thừa số 2.",
+    "explanation": "Bước 1: Liệt kê các lũy thừa của 2: 2⁵ = 32, 2⁶ = 64, 2⁷ = 128.\nBước 2: Do đó phương trình trở thành 2ⁿ = 2⁷.\nBước 3: Vì hai lũy thừa bằng nhau có cùng cơ số 2 (> 1) nên n = 7."
   },
   {
     "id": "M6_03_08",
@@ -521,16 +521,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Lũy thừa",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 768. Giá trị của x là:",
+    "question": "So sánh hai lũy thừa sau: 2³⁰ và 3²⁰.",
     "options": [
-      "8",
-      "9",
-      "7",
-      "16"
+      "2³⁰ > 3²⁰",
+      "2³⁰ = 3²⁰",
+      "Không so sánh được",
+      "2³⁰ < 3²⁰"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^8 => 2^x . 3 = 3 . 2^8 => x = 8."
+    "correctIndex": 3,
+    "hint": "Đưa hai lũy thừa về cùng số mũ là 10.",
+    "explanation": "Bước 1: Biến đổi về cùng số mũ 10: 2³⁰ = (2³)¹⁰ = 8¹⁰.\nBước 2: Tương tự: 3²⁰ = (3²)¹⁰ = 9¹⁰.\nBước 3: Vì 8 < 9 nên 8¹⁰ < 9¹⁰, suy ra 2³⁰ < 3²⁰."
   },
   {
     "id": "M6_03_09",
@@ -540,16 +540,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Lũy thừa",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 1536. Giá trị của x là:",
+    "question": "Tìm số tự nhiên x biết: 3ˣ⁺¹ − 3ˣ = 54.",
     "options": [
-      "9",
-      "10",
-      "8",
-      "18"
+      "x = 3",
+      "x = 4",
+      "x = 2",
+      "x = 5"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^9 => 2^x . 3 = 3 . 2^9 => x = 9."
+    "hint": "Viết 3ˣ⁺¹ = 3ˣ · 3 rồi đặt thừa số chung 3ˣ.",
+    "explanation": "Bước 1: Viết 3ˣ⁺¹ − 3ˣ = 3ˣ · 3 − 3ˣ · 1 = 3ˣ · (3 − 1) = 3ˣ · 2.\nBước 2: Theo đề bài: 3ˣ · 2 = 54 ⇒ 3ˣ = 54 : 2 = 27.\nBước 3: Vì 27 = 3³ nên 3ˣ = 3³, suy ra x = 3."
   },
   {
     "id": "M6_03_10",
@@ -559,16 +559,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Lũy thừa",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 3072. Giá trị của x là:",
+    "question": "Chữ số tận cùng của lũy thừa 7²⁰²⁵ là chữ số nào?",
     "options": [
-      "10",
-      "11",
+      "1",
+      "3",
       "9",
-      "20"
+      "7"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^10 => 2^x . 3 = 3 . 2^10 => x = 10."
+    "correctIndex": 3,
+    "hint": "Quy luật chữ số tận cùng của 7ⁿ lặp lại theo chu kì 4: 7, 9, 3, 1.",
+    "explanation": "Bước 1: Xét chữ số tận cùng của các lũy thừa của 7: 7¹ (tận cùng 7), 7² (tận cùng 9), 7³ (tận cùng 3), 7⁴ (tận cùng 1), 7⁵ (tận cùng 7)... Chu kì lặp lại là 4.\nBước 2: Chia số mũ cho 4: 2025 = 4 · 506 + 1 (dư 1).\nBước 3: Vì số dư là 1 nên 7²⁰²⁵ có cùng chữ số tận cùng với 7¹, tức là chữ số 7."
   },
   {
     "id": "M6_04_01",
@@ -578,16 +578,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Tập hợp các số tự nhiên N* là tập hợp gồm:",
+    "question": "Đối với biểu thức KHÔNG có dấu ngoặc, thứ tự thực hiện các phép tính đúng là gì?",
     "options": [
-      "Các số tự nhiên khác 0 (1, 2, 3, ...)",
-      "Tất cả các số tự nhiên kể cả 0",
-      "Các số nguyên âm",
-      "Các phân số"
+      "Từ phải sang trái",
+      "Nhân và chia → Lũy thừa → Cộng và trừ",
+      "Lũy thừa → Nhân và chia → Cộng và trừ",
+      "Cộng và trừ → Nhân và chia → Lũy thừa"
     ],
-    "correctIndex": 0,
-    "hint": "N* là tập hợp số tự nhiên khác 0.",
-    "explanation": "Tập hợp ℕ* = {1; 2; 3; ...} gồm các số tự nhiên khác 0."
+    "correctIndex": 2,
+    "hint": "Lũy thừa luôn được ưu tiên tính đầu tiên trong biểu thức không có ngoặc.",
+    "explanation": "Bước 1: Nhớ lại quy tắc thứ tự thực hiện phép tính đối với biểu thức không có ngoặc.\nBước 2: Thứ tự chuẩn là: Lũy thừa trước, rồi đến Nhân và chia (từ trái sang phải), cuối cùng là Cộng và trừ (từ trái sang phải).\nBước 3: Vậy đáp án đúng là Lũy thừa → Nhân và chia → Cộng và trừ."
   },
   {
     "id": "M6_04_02",
@@ -597,16 +597,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "Công thức nhân hai lũy thừa cùng cơ số: a^m . a^n =",
+    "question": "Đối với biểu thức có các dấu ngoặc tròn, ngoặc vuông, ngoặc nhọn thì thứ tự thực hiện đúng là gì?",
     "options": [
-      "a^(m + n)",
-      "a^(m - n)",
-      "a^(m . n)",
-      "(a . a)^(m + n)"
+      "Tính từ ngoài vào trong",
+      "Ngoặc nhọn → Ngoặc vuông → Ngoặc tròn",
+      "Ngoặc vuông → Ngoặc tròn → Ngoặc nhọn",
+      "Ngoặc tròn → Ngoặc vuông → Ngoặc nhọn"
     ],
-    "correctIndex": 0,
-    "hint": "Giữ nguyên cơ số, cộng các số mũ.",
-    "explanation": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: a^m . a^n = a^(m+n)."
+    "correctIndex": 3,
+    "hint": "Nguyên tắc chung là tính từ ngoặc trong cùng ra ngoài cùng.",
+    "explanation": "Bước 1: Trong biểu thức chứa nhiều tầng ngoặc, ta ưu tiên thực hiện phép tính từ trong ra ngoài.\nBước 2: Thứ tự chuẩn là: tính trong ngoặc tròn trước, rồi đến ngoặc vuông, cuối cùng là ngoặc nhọn.\nBước 3: Vậy thứ tự đúng là Ngoặc tròn → Ngoặc vuông → Ngoặc nhọn."
   },
   {
     "id": "M6_04_03",
@@ -615,17 +615,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
-    "difficulty": "medium",
-    "question": "Tính giá trị của 2^5 = (Câu 3)",
+    "difficulty": "easy",
+    "question": "Tính giá trị của biểu thức: 18 + 12 : 4 × 3.",
     "options": [
-      "32",
-      "64",
-      "34",
-      "10"
+      "19",
+      "9",
+      "27",
+      "22"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^5 = 32."
+    "correctIndex": 2,
+    "hint": "Thực hiện phép chia và nhân từ trái sang phải trước khi cộng.",
+    "explanation": "Bước 1: Thực hiện chia trước, nhân sau từ trái sang phải: 12 : 4 = 3.\nBước 2: Tiếp tục phép nhân: 3 × 3 = 9.\nBước 3: Cuối cùng cộng thêm 18: 18 + 9 = 27."
   },
   {
     "id": "M6_04_04",
@@ -635,16 +635,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
     "difficulty": "medium",
-    "question": "Tính giá trị của 2^6 = (Câu 4)",
+    "question": "Tính giá trị biểu thức: 50 − (15 − 3²) × 4.",
     "options": [
-      "64",
-      "128",
-      "66",
-      "12"
+      "36",
+      "26",
+      "24",
+      "14"
     ],
-    "correctIndex": 0,
-    "hint": "Nhân liên tiếp các thừa số 2.",
-    "explanation": "2^6 = 64."
+    "correctIndex": 1,
+    "hint": "Tính lũy thừa 3² trong ngoặc trước.",
+    "explanation": "Bước 1: Tính lũy thừa trong ngoặc: 3² = 9, do đó 15 − 9 = 6.\nBước 2: Thực hiện phép nhân: 6 × 4 = 24.\nBước 3: Thực hiện phép trừ: 50 − 24 = 26."
   },
   {
     "id": "M6_04_05",
@@ -653,17 +653,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 96. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tính giá trị biểu thức: 120 : {34 − (20 − 2³ × 2)}.",
     "options": [
-      "5",
       "6",
       "4",
-      "10"
+      "8",
+      "5"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^5 => 2^x . 3 = 3 . 2^5 => x = 5."
+    "correctIndex": 1,
+    "hint": "Tính lũy thừa và phép nhân trong ngoặc tròn trước.",
+    "explanation": "Bước 1: Tính trong ngoặc tròn: 2³ × 2 = 8 × 2 = 16, suy ra 20 − 16 = 4.\nBước 2: Tính trong ngoặc nhọn: 34 − 4 = 30.\nBước 3: Thực hiện phép chia: 120 : 30 = 4."
   },
   {
     "id": "M6_04_06",
@@ -672,17 +672,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 192. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tính giá trị biểu thức: 2³ × 17 − 2³ × 7.",
     "options": [
-      "6",
-      "7",
-      "5",
-      "12"
+      "80",
+      "70",
+      "96",
+      "160"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^6 => 2^x . 3 = 3 . 2^6 => x = 6."
+    "hint": "Đặt thừa số chung 2³ ra ngoài ngoặc.",
+    "explanation": "Bước 1: Áp dụng tính chất phân phối: 2³ × (17 − 7).\nBước 2: Tính lũy thừa và hiệu trong ngoặc: 2³ = 8 và 17 − 7 = 10.\nBước 3: Nhân hai kết quả: 8 × 10 = 80."
   },
   {
     "id": "M6_04_07",
@@ -691,17 +691,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 384. Giá trị của x là:",
+    "difficulty": "medium",
+    "question": "Tính giá trị biểu thức: 150 − (18 + 2 × (15 − 9)).",
     "options": [
-      "7",
-      "8",
-      "6",
-      "14"
+      "120",
+      "132",
+      "114",
+      "126"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^7 => 2^x . 3 = 3 . 2^7 => x = 7."
+    "hint": "Tính trong ngoặc trong cùng (15 − 9) trước.",
+    "explanation": "Bước 1: Tính ngoặc trong cùng: 15 − 9 = 6.\nBước 2: Tính ngoặc bên ngoài: 18 + 2 × 6 = 18 + 12 = 30.\nBước 3: Thực hiện phép trừ: 150 − 30 = 120."
   },
   {
     "id": "M6_04_08",
@@ -711,16 +711,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 768. Giá trị của x là:",
+    "question": "Tìm số tự nhiên x biết: 3 × x − 2⁴ = 20.",
     "options": [
-      "8",
-      "9",
-      "7",
-      "16"
+      "x = 12",
+      "x = 10",
+      "x = 8",
+      "x = 14"
     ],
     "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^8 => 2^x . 3 = 3 . 2^8 => x = 8."
+    "hint": "Tính 2⁴ = 16 rồi chuyển sang tìm 3 × x.",
+    "explanation": "Bước 1: Tính lũy thừa 2⁴ = 16, ta có 3 × x − 16 = 20.\nBước 2: Tìm 3 × x: 3 × x = 20 + 16 = 36.\nBước 3: Chia hai vế cho 3: x = 36 : 3 = 12."
   },
   {
     "id": "M6_04_09",
@@ -730,16 +730,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 1536. Giá trị của x là:",
+    "question": "Tính giá trị biểu thức: 100 − (5² × 3 − (10 − 5)²).",
     "options": [
-      "9",
-      "10",
-      "8",
-      "18"
+      "55",
+      "50",
+      "45",
+      "25"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^9 => 2^x . 3 = 3 . 2^9 => x = 9."
+    "correctIndex": 1,
+    "hint": "Tính lần lượt (10 − 5)² = 25 và 5² × 3 = 75.",
+    "explanation": "Bước 1: Tính các lũy thừa: 5² = 25 và (10 − 5)² = 5² = 25.\nBước 2: Tính trong ngoặc lớn: 25 × 3 − 25 = 75 − 25 = 50.\nBước 3: Lấy 100 trừ kết quả vừa tìm: 100 − 50 = 50."
   },
   {
     "id": "M6_04_10",
@@ -749,776 +749,776 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Thứ tự phép tính",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[Nâng cao] Tìm x thuộc N biết: 2^x + 2^(x+1) = 3072. Giá trị của x là:",
+    "question": "Tính giá trị biểu thức: 200 : (2 × (18 − (5 − 2)² + 1)).",
     "options": [
-      "10",
-      "11",
-      "9",
-      "20"
+      "20",
+      "25",
+      "5",
+      "10"
     ],
-    "correctIndex": 0,
-    "hint": "Đặt 2^x làm nhân tử chung: 2^x . (1 + 2) = 2^x . 3.",
-    "explanation": "2^x . (1 + 2) = 3 . 2^10 => 2^x . 3 = 3 . 2^10 => x = 10."
+    "correctIndex": 3,
+    "hint": "Tính (5 − 2)² trước, sau đó tính từ trong ra ngoài.",
+    "explanation": "Bước 1: Tính lũy thừa trong ngoặc: (5 − 2)² = 3² = 9.\nBước 2: Tính ngoặc giữa: 18 − 9 + 1 = 10, rồi nhân với 2 được 2 × 10 = 20.\nBước 3: Thực hiện phép chia ngoài cùng: 200 : 20 = 10."
   },
   {
     "id": "M6_05_01",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Khi nào ta nói số tự nhiên a chia hết cho số tự nhiên b (b ≠ 0)?",
+    "question": "Kí hiệu nào biểu thị \"a chia hết cho b\"?",
     "options": [
-      "Khi có số tự nhiên q sao cho a = b · q",
-      "Khi a lớn hơn b",
-      "Khi a và b cùng chẵn",
-      "Khi a chia b được số thập phân"
+      "b ⋮ a",
+      "a ∶ b",
+      "a ⋮ b",
+      "a ∤ b"
     ],
-    "correctIndex": 0,
-    "hint": "Phép chia phải hết, không có dư.",
-    "explanation": "a chia hết cho b khi tồn tại số tự nhiên q sao cho a = b · q, tức phép chia a : b có số dư bằng 0."
+    "correctIndex": 2,
+    "hint": "Dấu ba chấm thẳng đứng được dùng cho quan hệ chia hết.",
+    "explanation": "Bước 1: Nhớ lại kí hiệu quan hệ chia hết trong Toán 6.\nBước 2: Khi a chia hết cho b (b ≠ 0), ta viết a ⋮ b; khi a không chia hết cho b, ta viết a ∤ b (hoặc dấu chia hết gạch chéo).\nBước 3: Vậy kí hiệu đúng là a ⋮ b."
   },
   {
     "id": "M6_05_02",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Trong các số sau, số nào chia hết cho 7?",
+    "question": "Tập hợp các ước tự nhiên của 12 là:",
     "options": [
-      "56",
-      "58",
-      "60",
-      "64"
+      "{1; 2; 3; 6; 12}",
+      "{1; 2; 3; 4; 6; 12}",
+      "{0; 1; 2; 3; 4; 6; 12}",
+      "{12; 24; 36; ...}"
     ],
-    "correctIndex": 0,
-    "hint": "Thử chia từng số cho 7.",
-    "explanation": "56 : 7 = 8 nên 56 chia hết cho 7; 58, 60, 64 chia cho 7 đều có dư."
+    "correctIndex": 1,
+    "hint": "Liệt kê tất cả các số tự nhiên từ 1 đến 12 mà 12 chia hết cho số đó.",
+    "explanation": "Bước 1: Lần lượt chia 12 cho các số tự nhiên từ 1 đến 12.\nBước 2: 12 chia hết cho 1, 2, 3, 4, 6 và 12 (lưu ý 0 không là ước của bất kì số nào).\nBước 3: Vậy Ư(12) = {1; 2; 3; 4; 6; 12}."
   },
   {
     "id": "M6_05_03",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số 0 chia hết cho mọi số tự nhiên khác 0. Phát biểu này đúng hay sai?",
+    "question": "Số nào sau đây là bội của 7?",
     "options": [
-      "Đúng, vì 0 = b · 0 với mọi b khác 0",
-      "Sai, vì không chia được cho 0",
-      "Sai, vì 0 không phải số tự nhiên",
-      "Chỉ đúng khi b là số chẵn"
+      "64",
+      "54",
+      "48",
+      "56"
     ],
-    "correctIndex": 0,
-    "hint": "Viết 0 dưới dạng b nhân với một số.",
-    "explanation": "Với mọi b ≠ 0 ta có 0 = b · 0, nên 0 chia hết cho mọi số tự nhiên khác 0."
+    "correctIndex": 3,
+    "hint": "Bội của 7 là số chia hết cho 7.",
+    "explanation": "Bước 1: Kiểm tra phép chia từng đáp án cho 7.\nBước 2: 56 : 7 = 8 (dư 0), còn 54, 48 và 64 đều không chia hết cho 7.\nBước 3: Vậy 56 là bội của 7."
   },
   {
     "id": "M6_05_04",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
-    "difficulty": "easy",
-    "question": "Nếu a chia hết cho b thì b được gọi là gì của a?",
+    "difficulty": "medium",
+    "question": "Không thực hiện phép tính, hãy cho biết tổng 24 + 36 + 48 có chia hết cho 6 không?",
     "options": [
-      "Ước của a",
-      "Bội của a",
-      "Số nguyên tố",
-      "Hợp số"
+      "Không, vì 48 không chia hết cho 6",
+      "Có, vì cả ba số hạng đều chia hết cho 6",
+      "Có, vì chỉ cần một số hạng chia hết cho 6",
+      "Không, vì tổng có ba số hạng"
     ],
-    "correctIndex": 0,
-    "hint": "a là bội, còn b là gì?",
-    "explanation": "Nếu a chia hết cho b thì b là ước của a và a là bội của b."
+    "correctIndex": 1,
+    "hint": "Áp dụng tính chất chia hết của một tổng: nếu mọi số hạng đều chia hết cho m thì tổng chia hết cho m.",
+    "explanation": "Bước 1: Kiểm tra tính chia hết cho 6 của từng số hạng: 24 ⋮ 6 (vì 24 = 6·4), 36 ⋮ 6 (vì 36 = 6·6), 48 ⋮ 6 (vì 48 = 6·8).\nBước 2: Theo tính chất chia hết của một tổng, vì tất cả các số hạng đều chia hết cho 6 nên tổng chia hết cho 6.\nBước 3: Vậy tổng 24 + 36 + 48 chia hết cho 6."
   },
   {
     "id": "M6_05_05",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Tính chất chia hết của một tổng: nếu a chia hết cho m và b chia hết cho m thì:",
+    "question": "Tổng nào sau đây KHÔNG chia hết cho 5?",
     "options": [
-      "(a + b) chia hết cho m",
-      "(a + b) không chia hết cho m",
-      "(a + b) chia hết cho 2m",
-      "Không kết luận được"
+      "35 + 15 + 12",
+      "50 + 30 + 75",
+      "10 + 25 + 65",
+      "20 + 45 + 100"
     ],
     "correctIndex": 0,
-    "hint": "Đặt a = m·k, b = m·l rồi cộng lại.",
-    "explanation": "Nếu a = m·k và b = m·l thì a + b = m·(k + l) nên (a + b) chia hết cho m."
+    "hint": "Nếu chỉ có đúng một số hạng không chia hết cho 5 thì cả tổng không chia hết cho 5.",
+    "explanation": "Bước 1: Xét từng số hạng trong tổng 35 + 15 + 12: 35 ⋮ 5 và 15 ⋮ 5, nhưng 12 không chia hết cho 5.\nBước 2: Theo tính chất chia hết của một tổng, vì có duy nhất một số hạng không chia hết cho 5 nên tổng 35 + 15 + 12 không chia hết cho 5.\nBước 3: Ba tổng còn lại có mọi số hạng đều chia hết cho 5 nên đều chia hết cho 5."
   },
   {
     "id": "M6_05_06",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Cho a chia hết cho 5 và b KHÔNG chia hết cho 5. Kết luận nào đúng về a + b?",
+    "question": "Tất cả các bội của 8 nhỏ hơn 40 là:",
     "options": [
-      "(a + b) không chia hết cho 5",
-      "(a + b) chia hết cho 5",
-      "(a + b) chia hết cho 10",
-      "Không kết luận được"
+      "1; 8; 16; 24; 32",
+      "8; 16; 24; 32; 40",
+      "0; 8; 16; 24; 32",
+      "0; 8; 16; 24; 32; 40"
     ],
-    "correctIndex": 0,
-    "hint": "Số dư của tổng bằng số dư của b.",
-    "explanation": "Vì a chia hết cho 5 nên số dư của (a + b) khi chia 5 bằng số dư của b, mà b không chia hết cho 5 nên (a + b) không chia hết cho 5."
+    "correctIndex": 2,
+    "hint": "Nhân 8 lần lượt với 0; 1; 2; 3; 4 và chú ý điều kiện nhỏ hơn 40.",
+    "explanation": "Bước 1: Tìm các bội của 8 trong ℕ bằng cách tính 8 · k với k ∈ {0; 1; 2; 3; 4; 5; ...}.\nBước 2: Ta được 0; 8; 16; 24; 32; 40; ...\nBước 3: Lấy các số nhỏ hơn 40 (không lấy 40), kết quả là 0; 8; 16; 24; 32."
   },
   {
     "id": "M6_05_07",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Tổng 24 + 36 + 48 có chia hết cho 12 không? Vì sao?",
+    "question": "Cho biểu thức M = 18 + x (với x ∈ ℕ). Điều kiện của x để M chia hết cho 9 là:",
     "options": [
-      "Có, vì mỗi số hạng đều chia hết cho 12",
-      "Không, vì tổng quá lớn",
-      "Có, vì tổng là số chẵn",
-      "Không, vì 48 không chia hết cho 12"
+      "x là số lẻ",
+      "x chia hết cho 3",
+      "x chia hết cho 9",
+      "x chia hết cho 6"
     ],
-    "correctIndex": 0,
-    "hint": "Kiểm tra từng số hạng.",
-    "explanation": "24 = 12·2, 36 = 12·3, 48 = 12·4 nên cả ba số hạng đều chia hết cho 12; theo tính chất chia hết của một tổng, tổng cũng chia hết cho 12 (tổng bằng 108 = 12·9)."
+    "correctIndex": 2,
+    "hint": "Vì 18 ⋮ 9 nên 18 + x ⋮ 9 khi và chỉ khi x ⋮ 9.",
+    "explanation": "Bước 1: Nhận thấy số hạng đầu là 18, mà 18 ⋮ 9.\nBước 2: Theo tính chất chia hết của một tổng, để (18 + x) ⋮ 9 thì số hạng còn lại x cũng phải chia hết cho 9.\nBước 3: Vậy điều kiện cần và đủ là x ⋮ 9."
   },
   {
     "id": "M6_05_08",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
-    "difficulty": "medium",
-    "question": "Tìm x thuộc tập hợp {12; 15; 18; 21} sao cho x chia hết cho 3 và x KHÔNG chia hết cho 2.",
+    "difficulty": "hard",
+    "question": "Tìm số tự nhiên x biết x ∈ B(6) và 15 < x ≤ 36.",
     "options": [
-      "x = 15 và x = 21",
-      "x = 12 và x = 18",
-      "Chỉ x = 15",
-      "Chỉ x = 21"
+      "{16; 24; 32}",
+      "{18; 24; 30; 36}",
+      "{12; 18; 24; 30; 36}",
+      "{18; 24; 30}"
     ],
-    "correctIndex": 0,
-    "hint": "Chia hết cho 3 nhưng phải là số lẻ.",
-    "explanation": "Cả 4 số đều chia hết cho 3; trong đó 15 và 21 là số lẻ nên không chia hết cho 2. Vậy x = 15 hoặc x = 21."
+    "correctIndex": 1,
+    "hint": "Liệt kê các bội của 6 rồi lọc theo khoảng 15 < x ≤ 36.",
+    "explanation": "Bước 1: Các bội tự nhiên của 6 là B(6) = {0; 6; 12; 18; 24; 30; 36; 42; ...}.\nBước 2: Lọc các số thỏa mãn lớn hơn 15 và nhỏ hơn hoặc bằng 36.\nBước 3: Ta được các giá trị là 18; 24; 30; 36."
   },
   {
     "id": "M6_05_09",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Cho tổng A = 12 + 24 + 36 + n. Với giá trị nào của n thì A chia hết cho 12?",
+    "question": "Biết a chia cho 12 dư 4 và b chia cho 12 dư 8. Khi chia tổng a + b cho 12 thì số dư bằng bao nhiêu?",
     "options": [
-      "n phải chia hết cho 12",
-      "n phải là số chẵn",
-      "n phải chia hết cho 6",
-      "Với mọi n"
+      "0 (chia hết cho 12)",
+      "4",
+      "8",
+      "2"
     ],
     "correctIndex": 0,
-    "hint": "Ba số hạng đầu đã chia hết cho 12.",
-    "explanation": "12, 24, 36 đều chia hết cho 12 nên tổng của chúng chia hết cho 12; do đó A chia hết cho 12 khi và chỉ khi n chia hết cho 12."
+    "hint": "Viết a = 12q + 4 và b = 12k + 8 rồi cộng lại.",
+    "explanation": "Bước 1: Biểu diễn a = 12q + 4 và b = 12k + 8 (q, k ∈ ℕ).\nBước 2: Cộng hai số: a + b = 12q + 12k + (4 + 8) = 12(q + k) + 12 = 12(q + k + 1).\nBước 3: Vì a + b = 12(q + k + 1) nên (a + b) chia hết cho 12, tức số dư là 0."
   },
   {
     "id": "M6_05_10",
     "week": 5,
     "semester": 1,
     "stage": 1,
-    "topic": "Quan hệ chia hết & Tính chất chia hết của một tổng",
+    "topic": "Tính chất chia hết",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Chứng tỏ tổng của ba số tự nhiên liên tiếp luôn chia hết cho 3.",
+    "question": "Có bao nhiêu số tự nhiên n sao cho (n + 5) chia hết cho (n + 1)?",
     "options": [
-      "Vì tổng bằng n + (n+1) + (n+2) = 3n + 3 = 3(n+1), luôn chia hết cho 3",
-      "Vì ba số liên tiếp luôn có một số chia hết cho 3",
-      "Vì tổng luôn là số chẵn",
-      "Phát biểu này sai"
+      "4 số",
+      "2 số",
+      "1 số",
+      "3 số"
     ],
-    "correctIndex": 0,
-    "hint": "Gọi số nhỏ nhất là n rồi cộng lại.",
-    "explanation": "Gọi ba số là n, n+1, n+2. Tổng = 3n + 3 = 3(n + 1) nên luôn chia hết cho 3 với mọi số tự nhiên n."
+    "correctIndex": 3,
+    "hint": "Tách n + 5 = (n + 1) + 4, suy ra 4 phải chia hết cho (n + 1).",
+    "explanation": "Bước 1: Biến đổi n + 5 = (n + 1) + 4. Vì (n + 1) ⋮ (n + 1) nên để (n + 5) ⋮ (n + 1) thì 4 ⋮ (n + 1).\nBước 2: Do đó n + 1 ∈ Ư(4) = {1; 2; 4}.\nBước 3: Giải từng trường hợp: n + 1 = 1 ⇒ n = 0; n + 1 = 2 ⇒ n = 1; n + 1 = 4 ⇒ n = 3. Vậy có 3 số tự nhiên n thỏa mãn."
   },
   {
     "id": "M6_06_01",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số nào sau đây chia hết cho 2?",
+    "question": "Trong các số 124; 315; 270; 489, số nào chia hết cho cả 2 và 5?",
     "options": [
-      "134",
-      "135",
-      "137",
-      "139"
+      "124",
+      "270",
+      "489",
+      "315"
     ],
-    "correctIndex": 0,
-    "hint": "Xét chữ số tận cùng.",
-    "explanation": "Số chia hết cho 2 có chữ số tận cùng là 0, 2, 4, 6, 8. Số 134 có tận cùng là 4 nên chia hết cho 2."
+    "correctIndex": 1,
+    "hint": "Số chia hết cho cả 2 và 5 có chữ số tận cùng là 0.",
+    "explanation": "Bước 1: Dấu hiệu chia hết cho cả 2 và 5 là chữ số tận cùng phải bằng 0.\nBước 2: Kiểm tra chữ số tận cùng của từng số: 124 (4), 315 (5), 270 (0), 489 (9).\nBước 3: Chỉ có 270 tận cùng là 0 nên 270 chia hết cho cả 2 và 5."
   },
   {
     "id": "M6_06_02",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số chia hết cho 5 có chữ số tận cùng là gì?",
+    "question": "Số nào dưới đây chia hết cho 3?",
     "options": [
-      "0 hoặc 5",
-      "Chỉ 5",
-      "Chỉ 0",
-      "Số chẵn bất kì"
+      "2 346",
+      "1 234",
+      "2 021",
+      "1 523"
     ],
     "correctIndex": 0,
-    "hint": "Nhớ lại dấu hiệu chia hết cho 5.",
-    "explanation": "Số chia hết cho 5 có chữ số tận cùng là 0 hoặc 5."
+    "hint": "Một số chia hết cho 3 khi và chỉ khi tổng các chữ số của nó chia hết cho 3.",
+    "explanation": "Bước 1: Tính tổng các chữ số của từng số.\nBước 2: 2 + 3 + 4 + 6 = 15 (⋮ 3); 1 + 2 + 3 + 4 = 10 (không ⋮ 3); 2 + 0 + 2 + 1 = 5 (không ⋮ 3); 1 + 5 + 2 + 3 = 11 (không ⋮ 3).\nBước 3: Vậy số chia hết cho 3 là 2 346."
   },
   {
     "id": "M6_06_03",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số 342 có chia hết cho 9 không?",
+    "question": "Số nào dưới đây chia hết cho 9?",
     "options": [
-      "Có, vì 3 + 4 + 2 = 9 chia hết cho 9",
-      "Không, vì 342 là số chẵn",
-      "Có, vì 342 chia hết cho 2",
-      "Không, vì chữ số tận cùng là 2"
+      "5 631",
+      "4 123",
+      "5 634",
+      "3 331"
     ],
-    "correctIndex": 0,
-    "hint": "Cộng các chữ số lại.",
-    "explanation": "Tổng các chữ số: 3 + 4 + 2 = 9, chia hết cho 9 nên 342 chia hết cho 9 (342 : 9 = 38)."
+    "correctIndex": 2,
+    "hint": "Một số chia hết cho 9 khi tổng các chữ số của nó chia hết cho 9.",
+    "explanation": "Bước 1: Tính tổng các chữ số của từng đáp án.\nBước 2: 5 + 6 + 3 + 4 = 18 (⋮ 9). Các số còn lại có tổng chữ số lần lượt là 15, 10, 10 (đều không chia hết cho 9).\nBước 3: Vậy số chia hết cho 9 là 5 634."
   },
   {
     "id": "M6_06_04",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
-    "difficulty": "easy",
-    "question": "Số 471 có chia hết cho 3 không?",
+    "difficulty": "medium",
+    "question": "Tìm chữ số x để số có ba chữ số 34x chia hết cho cả 3 và 5.",
     "options": [
-      "Có, vì 4 + 7 + 1 = 12 chia hết cho 3",
-      "Không, vì 471 là số lẻ",
-      "Không, vì tận cùng là 1",
-      "Có, vì 471 chia hết cho 9"
+      "x = 8",
+      "x = 0",
+      "x = 2",
+      "x = 5"
     ],
-    "correctIndex": 0,
-    "hint": "Cộng các chữ số rồi xét chia hết cho 3.",
-    "explanation": "Tổng các chữ số: 4 + 7 + 1 = 12, chia hết cho 3 nên 471 chia hết cho 3 (471 : 3 = 157). Lưu ý 12 không chia hết cho 9 nên 471 không chia hết cho 9."
+    "correctIndex": 3,
+    "hint": "Vì chia hết cho 5 nên x ∈ {0; 5}; sau đó kiểm tra tổng chữ số chia hết cho 3.",
+    "explanation": "Bước 1: Để 34x chia hết cho 5 thì chữ số tận cùng x phải là 0 hoặc 5.\nBước 2: Xét x = 0: tổng chữ số 3 + 4 + 0 = 7 (không chia hết cho 3, loại). Xét x = 5: tổng chữ số 3 + 4 + 5 = 12 (chia hết cho 3, nhận).\nBước 3: Vậy x = 5 (số đó là 345)."
   },
   {
     "id": "M6_06_05",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Số nào sau đây chia hết cho CẢ 2 VÀ 5?",
+    "question": "Không làm phép tính, khẳng định nào sau đây đúng về tổng 1 260 + 540?",
     "options": [
-      "270",
-      "275",
-      "272",
-      "278"
+      "Chỉ chia hết cho 2 và 5, không chia hết cho 9",
+      "Chia hết cho cả 2, 3, 5 và 9",
+      "Chia hết cho 3 nhưng không chia hết cho 9",
+      "Không chia hết cho 5"
     ],
-    "correctIndex": 0,
-    "hint": "Chia hết cho cả 2 và 5 thì tận cùng là gì?",
-    "explanation": "Số chia hết cho cả 2 và 5 phải có chữ số tận cùng là 0. Chỉ 270 thoả mãn."
+    "correctIndex": 1,
+    "hint": "Kiểm tra dấu hiệu chia hết cho 2, 5 và 9 của cả hai số hạng 1 260 và 540.",
+    "explanation": "Bước 1: Xét số 1 260: tận cùng là 0 (⋮ 2 và ⋮ 5); tổng chữ số 1 + 2 + 6 + 0 = 9 (⋮ 9 và ⋮ 3).\nBước 2: Xét số 540: tận cùng là 0 (⋮ 2 và ⋮ 5); tổng chữ số 5 + 4 + 0 = 9 (⋮ 9 và ⋮ 3).\nBước 3: Vậy tổng 1 260 + 540 chia hết cho cả 2, 3, 5 và 9."
   },
   {
     "id": "M6_06_06",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Thay dấu * bằng chữ số nào để số 12* chia hết cho 3?",
+    "question": "Tìm chữ số a để số 47a chia hết cho 3 nhưng KHÔNG chia hết cho 9.",
     "options": [
-      "* thuộc {0; 3; 6; 9}",
-      "* thuộc {1; 4; 7}",
-      "* thuộc {2; 5; 8}",
-      "Chỉ * = 0"
+      "a ∈ {1; 4; 7}",
+      "a ∈ {1; 4}",
+      "a = 7",
+      "a ∈ {0; 3; 6; 9}"
     ],
-    "correctIndex": 0,
-    "hint": "1 + 2 + * phải chia hết cho 3.",
-    "explanation": "Tổng chữ số là 1 + 2 + * = 3 + *, chia hết cho 3 khi * chia hết cho 3, tức * thuộc {0; 3; 6; 9}."
+    "correctIndex": 1,
+    "hint": "Tổng chữ số 4 + 7 + a = 11 + a phải chia hết cho 3 nhưng không chia hết cho 9.",
+    "explanation": "Bước 1: Tính tổng chữ số: 4 + 7 + a = 11 + a (với 0 ≤ a ≤ 9).\nBước 2: Để 11 + a chia hết cho 3 thì a ∈ {1; 4; 7}, cho các tổng lần lượt là 12, 15, 18.\nBước 3: Loại a = 7 vì 18 ⋮ 9. Vậy a ∈ {1; 4}."
   },
   {
     "id": "M6_06_07",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Số nào sau đây chia hết cho 3 nhưng KHÔNG chia hết cho 9?",
+    "question": "Trong các số 1 008; 2 340; 5 005; 3 726, có bao nhiêu số chia hết cho 9?",
     "options": [
-      "123",
-      "126",
-      "135",
-      "144"
+      "1 số",
+      "4 số",
+      "3 số",
+      "2 số"
     ],
-    "correctIndex": 0,
-    "hint": "Tổng chữ số chia hết cho 3 mà không chia hết cho 9.",
-    "explanation": "1 + 2 + 3 = 6 chia hết cho 3 nhưng không chia hết cho 9 nên 123 chia hết cho 3 mà không chia hết cho 9."
+    "correctIndex": 2,
+    "hint": "Tính tổng chữ số của từng số rồi kiểm tra tính chia hết cho 9.",
+    "explanation": "Bước 1: Tính tổng các chữ số: 1 008 → 1+0+0+8 = 9 (⋮ 9); 2 340 → 2+3+4+0 = 9 (⋮ 9).\nBước 2: 5 005 → 5+0+0+5 = 10 (không ⋮ 9); 3 726 → 3+7+2+6 = 18 (⋮ 9).\nBước 3: Vậy có 3 số chia hết cho 9 (1 008; 2 340; 3 726)."
   },
   {
     "id": "M6_06_08",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
-    "difficulty": "medium",
-    "question": "Vì sao mọi số chia hết cho 9 thì cũng chia hết cho 3?",
+    "difficulty": "hard",
+    "question": "Tìm chữ số a và b sao cho số có bốn chữ số 2a5b chia hết cho 2, 5 và 9.",
     "options": [
-      "Vì tổng chữ số chia hết cho 9 thì cũng chia hết cho 3 (9 là bội của 3)",
-      "Vì 9 lớn hơn 3",
-      "Vì số chia hết cho 9 luôn là số chẵn",
-      "Phát biểu này sai"
+      "a = 0, b = 2",
+      "a = 2, b = 0",
+      "a = 7, b = 5",
+      "a = 1, b = 0"
     ],
-    "correctIndex": 0,
-    "hint": "Quan hệ giữa 9 và 3 là gì?",
-    "explanation": "Vì 9 là bội của 3, nên tổng chữ số chia hết cho 9 thì đương nhiên chia hết cho 3; do đó số chia hết cho 9 luôn chia hết cho 3 (điều ngược lại không đúng)."
+    "correctIndex": 1,
+    "hint": "Chia hết cho cả 2 và 5 suy ra b = 0 trước, rồi tìm a để tổng chữ số chia hết cho 9.",
+    "explanation": "Bước 1: Vì 2a5b chia hết cho cả 2 và 5 nên chữ số tận cùng b = 0.\nBước 2: Khi b = 0, tổng các chữ số là 2 + a + 5 + 0 = 7 + a.\nBước 3: Để 7 + a chia hết cho 9 (với 0 ≤ a ≤ 9) thì a = 2. Vậy a = 2, b = 0 (số 2 250)."
   },
   {
     "id": "M6_06_09",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Thay các dấu * bằng chữ số để số có dạng 2*5* chia hết cho cả 2, 5 và 9. Số đó là bao nhiêu?",
+    "question": "Có bao nhiêu số có bốn chữ số dạng 1x8y chia hết cho cả 2, 5 và 9?",
     "options": [
-      "2250",
-      "2205",
-      "2055",
-      "2955"
+      "2 số",
+      "1 số",
+      "3 số",
+      "4 số"
     ],
     "correctIndex": 0,
-    "hint": "Chia hết cho cả 2 và 5 nên chữ số tận cùng là 0; sau đó xét tổng các chữ số.",
-    "explanation": "Chia hết cho cả 2 và 5 nên chữ số tận cùng là 0, số có dạng 2a50. Tổng các chữ số là 2 + a + 5 + 0 = 7 + a, chia hết cho 9 khi a = 2. Vậy số đó là 2250 (2250 : 9 = 250)."
+    "hint": "Xác định y = 0, rồi tìm tất cả chữ số x từ 0 đến 9 sao cho 9 + x chia hết cho 9.",
+    "explanation": "Bước 1: Chia hết cho cả 2 và 5 nên y = 0.\nBước 2: Tổng các chữ số là 1 + x + 8 + 0 = 9 + x. Để chia hết cho 9 thì x ⋮ 9.\nBước 3: Với 0 ≤ x ≤ 9, ta có x = 0 hoặc x = 9 (tức là các số 1 080 và 1 980). Vậy có 2 số."
   },
   {
     "id": "M6_06_10",
     "week": 6,
     "semester": 1,
     "stage": 1,
-    "topic": "Dấu hiệu chia hết cho 2, cho 5, cho 3, cho 9",
+    "topic": "Dấu hiệu chia hết",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Có bao nhiêu số tự nhiên có hai chữ số chia hết cho cả 2 và 3?",
+    "question": "Số dư của số 10²⁰²⁵ + 8 khi chia cho 9 là bao nhiêu?",
     "options": [
-      "15 số",
-      "10 số",
-      "20 số",
-      "30 số"
+      "0 (chia hết cho 9)",
+      "1",
+      "2",
+      "8"
     ],
     "correctIndex": 0,
-    "hint": "Chia hết cho cả 2 và 3 nghĩa là chia hết cho 6.",
-    "explanation": "Chia hết cho cả 2 và 3 nghĩa là chia hết cho 6. Các số hai chữ số chia hết cho 6 là 12; 18; ...; 96, gồm (96 - 12) : 6 + 1 = 15 số."
+    "hint": "Số 10²⁰²⁵ + 8 có chữ số đầu là 1, tận cùng là 8 và ở giữa toàn chữ số 0.",
+    "explanation": "Bước 1: Biểu diễn 10²⁰²⁵ + 8 = 100...08 (gồm 1 chữ số 1, 2024 chữ số 0 và 1 chữ số 8).\nBước 2: Tổng các chữ số của 10²⁰²⁵ + 8 là 1 + 0 + ... + 0 + 8 = 9.\nBước 3: Vì tổng các chữ số bằng 9 chia hết cho 9 nên số dư là 0."
   },
   {
     "id": "M6_07_01",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số nguyên tố là số tự nhiên như thế nào?",
+    "question": "Số nào sau đây là số nguyên tố?",
     "options": [
-      "Lớn hơn 1 và chỉ có hai ước là 1 và chính nó",
-      "Lớn hơn 1 và có nhiều hơn hai ước",
-      "Là mọi số lẻ",
-      "Là mọi số chẵn"
+      "21",
+      "17",
+      "1",
+      "15"
     ],
-    "correctIndex": 0,
-    "hint": "Đếm số ước của nó.",
-    "explanation": "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có đúng hai ước là 1 và chính nó."
+    "correctIndex": 1,
+    "hint": "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+    "explanation": "Bước 1: Loại số 1 vì số nguyên tố phải lớn hơn 1.\nBước 2: 15 = 3 · 5 và 21 = 3 · 7 đều là hợp số vì có nhiều hơn hai ước.\nBước 3: Số 17 chỉ chia hết cho 1 và 17 nên 17 là số nguyên tố."
   },
   {
     "id": "M6_07_02",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số nguyên tố chẵn DUY NHẤT là số nào?",
+    "question": "Số nguyên tố chẵn duy nhất là số nào?",
     "options": [
-      "2",
-      "0",
       "4",
-      "Không có số nào"
+      "2",
+      "6",
+      "0"
     ],
-    "correctIndex": 0,
-    "hint": "Mọi số chẵn khác đều chia hết cho 2.",
-    "explanation": "2 là số nguyên tố chẵn duy nhất; mọi số chẵn lớn hơn 2 đều chia hết cho 2 nên có nhiều hơn hai ước."
+    "correctIndex": 1,
+    "hint": "Mọi số chẵn lớn hơn 2 đều chia hết cho 2 nên có ít nhất 3 ước.",
+    "explanation": "Bước 1: Số 0 không phải số nguyên tố vì không lớn hơn 1.\nBước 2: Mọi số tự nhiên chẵn lớn hơn 2 (như 4, 6, 8, ...) đều chia hết cho 1, 2 và chính nó nên là hợp số.\nBước 3: Chỉ có số 2 là vừa chẵn vừa có đúng hai ước (1 và 2). Vậy số cần tìm là 2."
   },
   {
     "id": "M6_07_03",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "Số nào sau đây là hợp số?",
+    "question": "Phân tích số 60 ra thừa số nguyên tố ta được kết quả đúng là:",
     "options": [
-      "15",
-      "13",
-      "17",
-      "19"
+      "2 · 3 · 10",
+      "4 · 3 · 5",
+      "2² · 3 · 5",
+      "2³ · 3 · 5"
     ],
-    "correctIndex": 0,
-    "hint": "Hợp số có nhiều hơn hai ước.",
-    "explanation": "15 = 3 · 5 nên có các ước 1; 3; 5; 15 - nhiều hơn hai ước nên là hợp số; 13, 17, 19 đều là số nguyên tố."
+    "correctIndex": 2,
+    "hint": "Tất cả các cơ số trong dạng phân tích ra thừa số nguyên tố phải là số nguyên tố.",
+    "explanation": "Bước 1: Chia dần 60 cho các số nguyên tố từ nhỏ đến lớn: 60 : 2 = 30; 30 : 2 = 15; 15 : 3 = 5; 5 : 5 = 1.\nBước 2: Viết dưới dạng tích các lũy thừa của thừa số nguyên tố: 60 = 2 · 2 · 3 · 5 = 2² · 3 · 5.\nBước 3: Lưu ý 4 và 10 không phải số nguyên tố. Vậy đáp án đúng là 2² · 3 · 5."
   },
   {
     "id": "M6_07_04",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
-    "difficulty": "easy",
-    "question": "Số 1 là số nguyên tố hay hợp số?",
+    "difficulty": "medium",
+    "question": "Có bao nhiêu số nguyên tố nhỏ hơn 20?",
     "options": [
-      "Không phải số nguyên tố cũng không phải hợp số",
-      "Là số nguyên tố",
-      "Là hợp số",
-      "Là số nguyên tố chẵn"
+      "6 số",
+      "9 số",
+      "8 số",
+      "7 số"
     ],
-    "correctIndex": 0,
-    "hint": "Số 1 có mấy ước?",
-    "explanation": "Số 1 chỉ có một ước là chính nó nên không phải số nguyên tố (cần đúng hai ước) và cũng không phải hợp số."
+    "correctIndex": 2,
+    "hint": "Liệt kê cẩn thận từ 2 đến 19 và không tính số 1 hay số 9, 15.",
+    "explanation": "Bước 1: Kiểm tra các số tự nhiên từ 2 đến 19.\nBước 2: Các số nguyên tố nhỏ hơn 20 gồm: 2; 3; 5; 7; 11; 13; 17; 19.\nBước 3: Đếm được tất cả 8 số nguyên tố."
   },
   {
     "id": "M6_07_05",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Phân tích số 60 ra thừa số nguyên tố ta được:",
+    "question": "Phân tích số 84 ra thừa số nguyên tố ta được:",
     "options": [
-      "2² · 3 · 5",
-      "2 · 3 · 5",
-      "2³ · 3 · 5",
-      "2² · 3² · 5"
+      "2² · 3 · 7",
+      "2 · 6 · 7",
+      "2³ · 3 · 7",
+      "4 · 21"
     ],
     "correctIndex": 0,
-    "hint": "Chia liên tiếp cho các số nguyên tố nhỏ nhất.",
-    "explanation": "60 = 2 · 30 = 2 · 2 · 15 = 2 · 2 · 3 · 5 = 2² · 3 · 5."
+    "hint": "Chia 84 liên tiếp cho 2, 2, 3 rồi 7.",
+    "explanation": "Bước 1: Thực hiện chia theo cột dọc: 84 : 2 = 42; 42 : 2 = 21; 21 : 3 = 7; 7 : 7 = 1.\nBước 2: Gom các thừa số nguyên tố thành lũy thừa: 84 = 2² · 3 · 7.\nBước 3: Kiểm tra lại: 4 · 3 · 7 = 84 (đúng). Vậy đáp án là 2² · 3 · 7."
   },
   {
     "id": "M6_07_06",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Phân tích số 84 ra thừa số nguyên tố ta được:",
+    "question": "Khẳng định nào sau đây là ĐÚNG về hai số 0 và 1?",
     "options": [
-      "2² · 3 · 7",
-      "2 · 3 · 7",
-      "2³ · 3 · 7",
-      "2² · 3² · 7"
+      "Cả 0 và 1 đều không phải số nguyên tố, cũng không phải hợp số",
+      "Cả 0 và 1 đều là hợp số",
+      "0 là số nguyên tố, 1 là hợp số",
+      "1 là số nguyên tố, 0 là hợp số"
     ],
     "correctIndex": 0,
-    "hint": "Chia liên tiếp cho 2, rồi cho 3, rồi cho 7.",
-    "explanation": "84 = 2 · 42 = 2 · 2 · 21 = 2 · 2 · 3 · 7 = 2² · 3 · 7."
+    "hint": "Số nguyên tố và hợp số đều xét cho các số tự nhiên lớn hơn 1.",
+    "explanation": "Bước 1: Nhớ lại định nghĩa: số nguyên tố và hợp số chỉ định nghĩa cho các số tự nhiên lớn hơn 1.\nBước 2: Số 0 và số 1 không lớn hơn 1 nên không thuộc nhóm nào trong hai loại trên.\nBước 3: Vậy cả 0 và 1 đều không phải số nguyên tố, cũng không phải hợp số."
   },
   {
     "id": "M6_07_07",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Số 91 là số nguyên tố hay hợp số?",
+    "question": "Phân tích số 120 ra thừa số nguyên tố ta được kết quả là:",
     "options": [
-      "Hợp số, vì 91 = 7 · 13",
-      "Số nguyên tố",
-      "Hợp số, vì 91 chia hết cho 3",
-      "Không xác định được"
+      "2³ · 3 · 5",
+      "2³ · 15",
+      "2² · 3² · 5",
+      "2⁴ · 3 · 5"
     ],
     "correctIndex": 0,
-    "hint": "Thử chia cho 7.",
-    "explanation": "91 = 7 · 13 nên 91 có nhiều hơn hai ước, là hợp số. (Nhiều người nhầm 91 là số nguyên tố vì nó không chia hết cho 2, 3, 5.)"
+    "hint": "120 = 2 × 60, mà 60 = 2² · 3 · 5.",
+    "explanation": "Bước 1: Tách 120 = 2 · 60 = 2 · 2 · 30 = 2 · 2 · 2 · 15.\nBước 2: Phân tích 15 = 3 · 5.\nBước 3: Gom lại được 120 = 2³ · 3 · 5 (kiểm tra: 8 · 3 · 5 = 120)."
   },
   {
     "id": "M6_07_08",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
-    "difficulty": "medium",
-    "question": "Để kiểm tra một số a có phải số nguyên tố hay không, ta chỉ cần thử chia a cho các số nguyên tố nào?",
+    "difficulty": "hard",
+    "question": "Số 72 có tất cả bao nhiêu ước tự nhiên?",
     "options": [
-      "Các số nguyên tố p thoả mãn p² ≤ a",
-      "Tất cả các số nhỏ hơn a",
-      "Chỉ số 2 và 3",
-      "Chỉ các số lẻ nhỏ hơn a"
+      "6 ước",
+      "10 ước",
+      "9 ước",
+      "12 ước"
     ],
-    "correctIndex": 0,
-    "hint": "Không cần thử quá căn bậc hai của a.",
-    "explanation": "Chỉ cần thử chia a cho các số nguyên tố p mà p² ≤ a (tức p ≤ căn bậc hai của a); nếu không có phép chia nào hết thì a là số nguyên tố."
+    "correctIndex": 3,
+    "hint": "Nếu a = pᵐ · qⁿ thì số ước tự nhiên của a là (m + 1)(n + 1).",
+    "explanation": "Bước 1: Phân tích 72 ra thừa số nguyên tố: 72 = 8 · 9 = 2³ · 3².\nBước 2: Áp dụng công thức đếm số ước: (3 + 1) · (2 + 1) = 4 · 3 = 12.\nBước 3: Vậy số 72 có tất cả 12 ước tự nhiên."
   },
   {
     "id": "M6_07_09",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Số 2 · 3 · 5 · 7 + 1 = 211 là số nguyên tố hay hợp số? Giải thích.",
+    "question": "Tìm tất cả các chữ số x để số có hai chữ số 3x là số nguyên tố.",
     "options": [
-      "Số nguyên tố, vì 211 không chia hết cho bất kì số nguyên tố nào nhỏ hơn hoặc bằng 13",
-      "Hợp số, vì 211 chia hết cho 2",
-      "Hợp số, vì 211 chia hết cho 3",
-      "Không xác định được"
+      "x ∈ {1; 7}",
+      "x ∈ {1; 3; 7}",
+      "x ∈ {3; 7; 9}",
+      "x ∈ {1; 7; 9}"
     ],
     "correctIndex": 0,
-    "hint": "Thử chia 211 cho 2, 3, 5, 7, 11, 13.",
-    "explanation": "211 không chia hết cho 2, 3, 5, 7, 11, 13; mà 17² = 289 > 211 nên không cần thử tiếp. Vậy 211 là số nguyên tố."
+    "hint": "Loại các chữ số chẵn và 5 trước, sau đó kiểm tra chia hết cho 3.",
+    "explanation": "Bước 1: Để 3x là số nguyên tố (lớn hơn 2), chữ số tận cùng x phải lẻ và khác 5, nên x ∈ {1; 3; 7; 9}.\nBước 2: Xét 33 ⋮ 3 (hợp số) và 39 ⋮ 3 (hợp số), nên loại x = 3 và x = 9.\nBước 3: Hai số 31 và 37 đều chỉ có hai ước là 1 và chính nó (nguyên tố). Vậy x ∈ {1; 7}."
   },
   {
     "id": "M6_07_10",
     "week": 7,
     "semester": 1,
     "stage": 1,
-    "topic": "Số nguyên tố, Hợp số & Phân tích ra thừa số nguyên tố",
+    "topic": "Số nguyên tố",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Số 2ⁿ (với n là số tự nhiên, n ≥ 2) có bao nhiêu ước số?",
+    "question": "Tổng của hai số nguyên tố bằng 43. Tích của hai số nguyên tố đó bằng bao nhiêu?",
     "options": [
-      "n + 1 ước",
-      "n ước",
-      "2n ước",
-      "Chỉ 2 ước"
+      "86",
+      "123",
+      "82",
+      "62"
     ],
-    "correctIndex": 0,
-    "hint": "Các ước là 1, 2, 2², ..., 2ⁿ.",
-    "explanation": "Các ước của 2ⁿ là 1; 2; 2²; ...; 2ⁿ, tức n + 1 ước. Ví dụ 2³ = 8 có 4 ước: 1; 2; 4; 8."
+    "correctIndex": 2,
+    "hint": "Tổng hai số là số lẻ (43) nên phải có đúng một số chẵn, mà số nguyên tố chẵn duy nhất là 2.",
+    "explanation": "Bước 1: Vì tổng hai số nguyên tố bằng 43 (một số lẻ) nên một số phải chẵn và một số phải lẻ.\nBước 2: Số nguyên tố chẵn duy nhất là 2. Do đó số nguyên tố còn lại là 43 − 2 = 41 (kiểm tra: 41 là số nguyên tố).\nBước 3: Tích hai số là 2 × 41 = 82."
   },
   {
     "id": "M6_08_01",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "ƯCLN của hai số là gì?",
+    "question": "Tìm ƯCLN(18, 24).",
     "options": [
-      "Số lớn nhất trong các ước chung của hai số đó",
-      "Số nhỏ nhất trong các ước chung",
-      "Tích của hai số",
-      "Tổng của hai số"
+      "3",
+      "6",
+      "12",
+      "72"
     ],
-    "correctIndex": 0,
-    "hint": "Chú ý chữ \"lớn nhất\".",
-    "explanation": "ƯCLN (ước chung lớn nhất) của hai số là số lớn nhất trong tập các ước chung của hai số đó."
+    "correctIndex": 1,
+    "hint": "Phân tích 18 và 24 ra thừa số nguyên tố rồi chọn các thừa số chung với số mũ nhỏ nhất.",
+    "explanation": "Bước 1: Phân tích ra thừa số nguyên tố: 18 = 2 · 3² và 24 = 2³ · 3.\nBước 2: Các thừa số nguyên tố chung là 2 và 3; lấy số mũ nhỏ nhất của mỗi thừa số: 2¹ và 3¹.\nBước 3: Vậy ƯCLN(18, 24) = 2 · 3 = 6."
   },
   {
     "id": "M6_08_02",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "ƯCLN(18, 27) bằng bao nhiêu?",
+    "question": "Tìm BCNN(12, 18).",
     "options": [
-      "9",
-      "3",
+      "72",
       "6",
-      "54"
+      "36",
+      "24"
     ],
-    "correctIndex": 0,
-    "hint": "Tìm ước chung lớn nhất của 18 và 27.",
-    "explanation": "Ước của 18: 1, 2, 3, 6, 9, 18. Ước của 27: 1, 3, 9, 27. Ước chung lớn nhất là 9."
+    "correctIndex": 2,
+    "hint": "Chọn tất cả các thừa số nguyên tố chung và riêng, mỗi thừa số lấy số mũ lớn nhất.",
+    "explanation": "Bước 1: Phân tích ra thừa số nguyên tố: 12 = 2² · 3 và 18 = 2 · 3².\nBước 2: Các thừa số nguyên tố chung và riêng là 2 và 3; lấy số mũ lớn nhất: 2² và 3².\nBước 3: Vậy BCNN(12, 18) = 2² · 3² = 4 · 9 = 36."
   },
   {
     "id": "M6_08_03",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "easy",
-    "question": "BCNN của hai số là gì?",
+    "question": "Cặp số nào sau đây là hai số nguyên tố cùng nhau?",
     "options": [
-      "Số nhỏ nhất khác 0 trong các bội chung của hai số đó",
-      "Số lớn nhất trong các bội chung",
-      "Tổng của hai số",
-      "Hiệu của hai số"
+      "12 và 18",
+      "10 và 15",
+      "8 và 9",
+      "6 và 9"
     ],
-    "correctIndex": 0,
-    "hint": "Chú ý chữ \"nhỏ nhất\".",
-    "explanation": "BCNN (bội chung nhỏ nhất) là số nhỏ nhất khác 0 trong tập các bội chung của hai số đó."
+    "correctIndex": 2,
+    "hint": "Hai số nguyên tố cùng nhau có ƯCLN bằng 1.",
+    "explanation": "Bước 1: Hai số nguyên tố cùng nhau nếu ước chung lớn nhất của chúng bằng 1.\nBước 2: ƯCLN(6, 9) = 3; ƯCLN(10, 15) = 5; ƯCLN(12, 18) = 6.\nBước 3: Với 8 = 2³ và 9 = 3², không có thừa số nguyên tố chung nên ƯCLN(8, 9) = 1. Vậy 8 và 9 nguyên tố cùng nhau."
   },
   {
     "id": "M6_08_04",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
-    "difficulty": "easy",
-    "question": "BCNN(4, 6) bằng bao nhiêu?",
+    "difficulty": "medium",
+    "question": "Tìm ƯCLN(36, 48, 60).",
     "options": [
       "12",
-      "24",
-      "2",
-      "10"
+      "6",
+      "4",
+      "24"
     ],
     "correctIndex": 0,
-    "hint": "Liệt kê bội của 4 và của 6.",
-    "explanation": "Bội của 4: 4, 8, 12, 16... Bội của 6: 6, 12, 18... Bội chung nhỏ nhất là 12."
+    "hint": "Phân tích cả ba số ra thừa số nguyên tố.",
+    "explanation": "Bước 1: Phân tích: 36 = 2² · 3²; 48 = 2⁴ · 3; 60 = 2² · 3 · 5.\nBước 2: Thừa số nguyên tố chung của cả ba số là 2 và 3; số mũ nhỏ nhất lần lượt là 2² và 3¹.\nBước 3: Vậy ƯCLN(36, 48, 60) = 2² · 3 = 12."
   },
   {
     "id": "M6_08_05",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Tìm ƯCLN(24, 36) bằng cách phân tích ra thừa số nguyên tố.",
+    "question": "Tìm BCNN(8, 12, 15).",
     "options": [
-      "12",
-      "6",
-      "18",
-      "72"
+      "60",
+      "120",
+      "240",
+      "96"
     ],
-    "correctIndex": 0,
-    "hint": "Lấy các thừa số chung với số mũ nhỏ nhất.",
-    "explanation": "24 = 2³ · 3; 36 = 2² · 3². Thừa số chung với số mũ nhỏ nhất: 2² · 3 = 12. Vậy ƯCLN(24, 36) = 12."
+    "correctIndex": 1,
+    "hint": "Phân tích 8, 12, 15 ra thừa số nguyên tố rồi lấy số mũ lớn nhất.",
+    "explanation": "Bước 1: Phân tích: 8 = 2³; 12 = 2² · 3; 15 = 3 · 5.\nBước 2: Thừa số chung và riêng là 2, 3, 5 với số mũ lớn nhất: 2³, 3¹, 5¹.\nBước 3: Vậy BCNN(8, 12, 15) = 2³ · 3 · 5 = 8 · 15 = 120."
   },
   {
     "id": "M6_08_06",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Tìm BCNN(24, 36) bằng cách phân tích ra thừa số nguyên tố.",
+    "question": "Dùng ƯCLN để rút gọn phân số 42/56 về phân số tối giản.",
     "options": [
-      "72",
-      "12",
-      "144",
-      "216"
+      "7/8",
+      "3/4",
+      "6/8",
+      "21/28"
     ],
-    "correctIndex": 0,
-    "hint": "Lấy mọi thừa số với số mũ lớn nhất.",
-    "explanation": "24 = 2³ · 3; 36 = 2² · 3². Lấy mọi thừa số với số mũ lớn nhất: 2³ · 3² = 8 · 9 = 72."
+    "correctIndex": 1,
+    "hint": "Tìm ƯCLN(42, 56) rồi chia cả tử và mẫu cho ước đó.",
+    "explanation": "Bước 1: Phân tích: 42 = 2 · 3 · 7 và 56 = 2³ · 7 ⇒ ƯCLN(42, 56) = 2 · 7 = 14.\nBước 2: Chia cả tử và mẫu cho 14: 42 : 14 = 3 và 56 : 14 = 4.\nBước 3: Phân số tối giản là 3/4."
   },
   {
     "id": "M6_08_07",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "medium",
-    "question": "Hai số 8 và 15 được gọi là hai số nguyên tố cùng nhau vì sao?",
+    "question": "Cô giáo có 24 chiếc bút và 36 quyển vở, muốn chia đều thành nhiều phần thưởng nhất. Hỏi chia được nhiều nhất bao nhiêu phần thưởng?",
     "options": [
-      "Vì ƯCLN(8, 15) = 1",
-      "Vì cả hai đều là số nguyên tố",
-      "Vì cả hai đều là hợp số",
-      "Vì tổng của chúng là số nguyên tố"
+      "12 phần thưởng",
+      "24 phần thưởng",
+      "6 phần thưởng",
+      "8 phần thưởng"
     ],
     "correctIndex": 0,
-    "hint": "Xét ước chung lớn nhất của hai số.",
-    "explanation": "ƯCLN(8, 15) = 1 nên 8 và 15 là hai số nguyên tố cùng nhau, dù bản thân mỗi số đều là hợp số."
+    "hint": "Số phần thưởng nhiều nhất chính là ƯCLN(24, 36).",
+    "explanation": "Bước 1: Gọi số phần thưởng là x (x ∈ ℕ*). Vì chia đều bút và vở nên 24 ⋮ x và 36 ⋮ x, lại lớn nhất nên x = ƯCLN(24, 36).\nBước 2: Phân tích: 24 = 2³ · 3 và 36 = 2² · 3² ⇒ ƯCLN(24, 36) = 2² · 3 = 12.\nBước 3: Vậy chia được nhiều nhất 12 phần thưởng (mỗi phần 2 bút và 3 vở)."
   },
   {
     "id": "M6_08_08",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
-    "difficulty": "medium",
-    "question": "Với hai số a và b, ta luôn có ƯCLN(a, b) · BCNN(a, b) bằng bao nhiêu?",
+    "difficulty": "hard",
+    "question": "Ba tuyến xe buýt cùng khởi hành lúc 6 giờ 00 phút. Cứ 10 phút có một chuyến tuyến A, 12 phút tuyến B và 15 phút tuyến C. Hỏi sớm nhất đến mấy giờ cả ba tuyến lại cùng khởi hành một lúc?",
     "options": [
-      "a · b",
-      "a + b",
-      "a - b",
-      "a : b"
+      "7 giờ 00 phút",
+      "6 giờ 30 phút",
+      "6 giờ 45 phút",
+      "7 giờ 30 phút"
     ],
     "correctIndex": 0,
-    "hint": "Kiểm tra với a = 4, b = 6.",
-    "explanation": "Luôn có ƯCLN(a, b) · BCNN(a, b) = a · b. Kiểm tra: ƯCLN(4,6) · BCNN(4,6) = 2 · 12 = 24 = 4 · 6."
+    "hint": "Khoảng thời gian đến lần gặp lại tiếp theo là BCNN(10, 12, 15).",
+    "explanation": "Bước 1: Gọi t (phút) là thời gian ngắn nhất để ba tuyến cùng xuất phát lại: t = BCNN(10, 12, 15).\nBước 2: Phân tích: 10 = 2 · 5; 12 = 2² · 3; 15 = 3 · 5 ⇒ BCNN(10, 12, 15) = 2² · 3 · 5 = 60 phút = 1 giờ.\nBước 3: Cộng thêm 1 giờ vào 6 giờ 00 phút, được 7 giờ 00 phút."
   },
   {
     "id": "M6_08_09",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Cô giáo có 24 quyển vở và 36 chiếc bút, muốn chia thành các phần thưởng giống nhau sao cho không còn dư. Số phần thưởng nhiều nhất có thể chia là bao nhiêu?",
+    "question": "Số học sinh khối 6 của một trường nằm trong khoảng từ 100 đến 150 em. Khi xếp hàng 4, hàng 5 hay hàng 6 đều thừa 2 em. Tính số học sinh khối 6.",
     "options": [
-      "12 phần",
-      "6 phần",
-      "72 phần",
-      "4 phần"
+      "142 học sinh",
+      "118 học sinh",
+      "122 học sinh",
+      "120 học sinh"
     ],
-    "correctIndex": 0,
-    "hint": "Đây là bài toán tìm ƯCLN.",
-    "explanation": "Số phần thưởng nhiều nhất là ƯCLN(24, 36) = 12; mỗi phần có 24 : 12 = 2 quyển vở và 36 : 12 = 3 chiếc bút."
+    "correctIndex": 2,
+    "hint": "Gọi số học sinh là a thì (a − 2) là bội chung của 4, 5 và 6.",
+    "explanation": "Bước 1: Gọi số học sinh là a (100 ≤ a ≤ 150). Theo đề bài, (a − 2) chia hết cho 4, 5 và 6 nên (a − 2) ∈ BC(4, 5, 6).\nBước 2: BCNN(4, 5, 6) = 60 ⇒ BC(4, 5, 6) = {0; 60; 120; 180; ...}. Do 98 ≤ a − 2 ≤ 148 nên a − 2 = 120.\nBước 3: Suy ra a = 120 + 2 = 122 học sinh."
   },
   {
     "id": "M6_08_10",
     "week": 8,
     "semester": 1,
     "stage": 1,
-    "topic": "Ước chung, ƯCLN & Bội chung, BCNN",
+    "topic": "ƯCLN và BCNN",
     "category": "divisibility",
     "difficulty": "hard",
-    "question": "Hai xe buýt cùng khởi hành từ bến lúc 6 giờ. Xe thứ nhất cứ 15 phút lại chạy một chuyến, xe thứ hai cứ 20 phút một chuyến. Hỏi lúc mấy giờ hai xe lại cùng khởi hành ở bến?",
+    "question": "Biết tích của hai số tự nhiên a và b bằng 360 và BCNN(a, b) = 60. Tìm ƯCLN(a, b).",
     "options": [
-      "7 giờ",
-      "6 giờ 35 phút",
-      "6 giờ 30 phút",
-      "8 giờ"
+      "3",
+      "10",
+      "6",
+      "12"
     ],
-    "correctIndex": 0,
-    "hint": "Đây là bài toán tìm BCNN.",
-    "explanation": "Thời gian hai xe cùng khởi hành lại là BCNN(15, 20) = 60 phút = 1 giờ. Vậy lúc 6 giờ + 1 giờ = 7 giờ hai xe lại cùng khởi hành."
+    "correctIndex": 2,
+    "hint": "Sử dụng hệ thức liên hệ: a · b = ƯCLN(a, b) · BCNN(a, b).",
+    "explanation": "Bước 1: Nhớ lại tính chất với hai số tự nhiên dương: a · b = ƯCLN(a, b) · BCNN(a, b).\nBước 2: Thay số vào công thức: 360 = ƯCLN(a, b) · 60.\nBước 3: Suy ra ƯCLN(a, b) = 360 : 60 = 6."
   },
   {
     "id": "M6_09_01",
@@ -1528,16 +1528,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "[EASY] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 1): Tính giá trị của biểu thức (-1/2) + 1/2 là:",
+    "question": "Cho tập hợp M = {x ∈ ℕ* | x ≤ 4}. Viết M bằng cách liệt kê các phần tử.",
     "options": [
-      "0.0",
-      "-0.0",
-      "1.0",
-      "-1.0"
+      "{0; 1; 2; 3; 4}",
+      "{1; 2; 3; 4}",
+      "{1; 2; 3}",
+      "{0; 1; 2; 3}"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (1/2) = (1 - 1) / 2 = 0.0."
+    "correctIndex": 1,
+    "hint": "ℕ* là tập các số tự nhiên khác 0.",
+    "explanation": "Bước 1: Chú ý kí hiệu ℕ* nghĩa là không bao gồm số 0.\nBước 2: Các số tự nhiên khác 0 và nhỏ hơn hoặc bằng 4 là 1, 2, 3, 4.\nBước 3: Vậy M = {1; 2; 3; 4}."
   },
   {
     "id": "M6_09_02",
@@ -1547,16 +1547,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
     "difficulty": "easy",
-    "question": "[EASY] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 2): Tính giá trị của biểu thức (-1/2) + 2/2 là:",
+    "question": "Kết quả của phép tính 2⁶ : 2² viết dưới dạng lũy thừa là:",
     "options": [
-      "0.5",
-      "-0.5",
-      "1.5",
-      "2.5"
+      "2⁸",
+      "2³",
+      "2⁴",
+      "1⁴"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (2/2) = (2 - 1) / 2 = 0.5."
+    "correctIndex": 2,
+    "hint": "Chia hai lũy thừa cùng cơ số: giữ nguyên cơ số, trừ số mũ.",
+    "explanation": "Bước 1: Áp dụng công thức aᵐ : aⁿ = aᵐ⁻ⁿ.\nBước 2: Giữ nguyên cơ số 2 và lấy 6 − 2 = 4.\nBước 3: Vậy 2⁶ : 2² = 2⁴."
   },
   {
     "id": "M6_09_03",
@@ -1565,17 +1565,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
-    "difficulty": "medium",
-    "question": "[MEDIUM] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 3): Tính giá trị của biểu thức (-1/2) + 3/2 là:",
+    "difficulty": "easy",
+    "question": "Trong các số 19; 21; 25; 27, số nào là số nguyên tố?",
     "options": [
-      "1.0",
-      "-1.0",
-      "2.0",
-      "0.0"
+      "21",
+      "27",
+      "25",
+      "19"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (3/2) = (3 - 1) / 2 = 1.0."
+    "correctIndex": 3,
+    "hint": "Kiểm tra ước khác 1 và chính nó của từng số.",
+    "explanation": "Bước 1: Phân tích: 21 = 3 · 7; 25 = 5 · 5; 27 = 3 · 9 nên đều là hợp số.\nBước 2: Số 19 lớn hơn 1 và chỉ chia hết cho 1 và 19.\nBước 3: Vậy 19 là số nguyên tố."
   },
   {
     "id": "M6_09_04",
@@ -1585,16 +1585,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
     "difficulty": "medium",
-    "question": "[MEDIUM] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 4): Tính giá trị của biểu thức (-1/2) + 4/2 là:",
+    "question": "Tính giá trị biểu thức: 45 × 73 + 45 × 27 − 500.",
     "options": [
-      "1.5",
-      "-1.5",
-      "2.5",
-      "0.5"
+      "3 500",
+      "4 500",
+      "4 000",
+      "5 000"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (4/2) = (4 - 1) / 2 = 1.5."
+    "correctIndex": 2,
+    "hint": "Đặt thừa số chung 45 cho hai tích đầu tiên.",
+    "explanation": "Bước 1: Nhóm hai số hạng đầu: 45 × (73 + 27) − 500.\nBước 2: Tính trong ngoặc và nhân: 45 × 100 = 4 500.\nBước 3: Trừ đi 500: 4 500 − 500 = 4 000."
   },
   {
     "id": "M6_09_05",
@@ -1603,17 +1603,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[HARD] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 5): Tính giá trị của biểu thức (-1/2) + 5/2 là:",
+    "difficulty": "medium",
+    "question": "Tính giá trị biểu thức: 80 − (4 × 5² − 3 × 2³).",
     "options": [
-      "2.0",
-      "-2.0",
-      "3.0",
-      "1.0"
+      "6",
+      "14",
+      "4",
+      "24"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (5/2) = (5 - 1) / 2 = 2.0."
+    "correctIndex": 2,
+    "hint": "Tính lũy thừa 5² = 25 và 2³ = 8 trước.",
+    "explanation": "Bước 1: Tính các lũy thừa: 5² = 25 và 2³ = 8.\nBước 2: Tính trong ngoặc: 4 × 25 − 3 × 8 = 100 − 24 = 76.\nBước 3: Tính phép trừ ngoài ngoặc: 80 − 76 = 4."
   },
   {
     "id": "M6_09_06",
@@ -1622,17 +1622,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[HARD] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 6): Tính giá trị của biểu thức (-1/2) + 6/2 là:",
+    "difficulty": "medium",
+    "question": "Tìm chữ số a để số 5a2 chia hết cho 9.",
     "options": [
-      "2.5",
-      "-2.5",
-      "3.5",
-      "1.5"
+      "a = 3",
+      "a = 1",
+      "a = 2",
+      "a = 7"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (6/2) = (6 - 1) / 2 = 2.5."
+    "correctIndex": 2,
+    "hint": "Tính tổng 5 + a + 2 = 7 + a sao cho chia hết cho 9.",
+    "explanation": "Bước 1: Tổng các chữ số của 5a2 là 5 + a + 2 = 7 + a.\nBước 2: Để 5a2 ⋮ 9 thì (7 + a) ⋮ 9.\nBước 3: Với 0 ≤ a ≤ 9, chỉ có a = 2 cho tổng bằng 9. Vậy a = 2 (số 522)."
   },
   {
     "id": "M6_09_07",
@@ -1641,17 +1641,17 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "stage": 1,
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
-    "difficulty": "hard",
-    "question": "[HARD] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 7): Tính giá trị của biểu thức (-1/2) + 7/2 là:",
+    "difficulty": "medium",
+    "question": "Tìm số tự nhiên x biết: 2 × (x + 7) − 12 = 18.",
     "options": [
-      "3.0",
-      "-3.0",
-      "4.0",
-      "2.0"
+      "x = 22",
+      "x = 8",
+      "x = 9",
+      "x = 15"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (7/2) = (7 - 1) / 2 = 3.0."
+    "correctIndex": 1,
+    "hint": "Chuyển −12 sang phải để tính 2 × (x + 7) trước.",
+    "explanation": "Bước 1: Tính 2 × (x + 7) = 18 + 12 = 30.\nBước 2: Chia cả hai vế cho 2: x + 7 = 30 : 2 = 15.\nBước 3: Tìm x: x = 15 − 7 = 8."
   },
   {
     "id": "M6_09_08",
@@ -1661,16 +1661,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[HARD] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 8): Tính giá trị của biểu thức (-1/2) + 8/2 là:",
+    "question": "Tính tổng các lũy thừa sau: A = 1 + 2 + 2² + 2³ + 2⁴.",
     "options": [
-      "3.5",
-      "-3.5",
-      "4.5",
-      "2.5"
+      "63",
+      "30",
+      "31",
+      "32"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (8/2) = (8 - 1) / 2 = 3.5."
+    "correctIndex": 2,
+    "hint": "Tính từng lũy thừa rồi cộng lại, hoặc nhận xét 2A − A = 2⁵ − 1.",
+    "explanation": "Bước 1: Tính giá trị từng số hạng: 1, 2, 4, 8, 16.\nBước 2: Cộng lần lượt: 1 + 2 + 4 + 8 + 16 = 31.\nBước 3: (Cách nhanh: 2A − A = 2⁵ − 1 = 32 − 1 = 31). Vậy A = 31."
   },
   {
     "id": "M6_09_09",
@@ -1680,16 +1680,16 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[HARD] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 9): Tính giá trị của biểu thức (-1/2) + 9/2 là:",
+    "question": "Có bao nhiêu số tự nhiên x thỏa mãn 120 ⋮ x, 160 ⋮ x và x > 10?",
     "options": [
-      "4.0",
-      "-4.0",
-      "5.0",
-      "3.0"
+      "4 số",
+      "3 số",
+      "1 số",
+      "2 số"
     ],
-    "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (9/2) = (9 - 1) / 2 = 4.0."
+    "correctIndex": 3,
+    "hint": "x là ước chung của 120 và 160, tức x là ước của ƯCLN(120, 160).",
+    "explanation": "Bước 1: Vì 120 ⋮ x và 160 ⋮ x nên x ∈ ƯC(120, 160). Phân tích: 120 = 2³ · 3 · 5; 160 = 2⁵ · 5 ⇒ ƯCLN(120, 160) = 2³ · 5 = 40.\nBước 2: Tập các ước của 40 là Ư(40) = {1; 2; 4; 5; 8; 10; 20; 40}.\nBước 3: Vì điều kiện x > 10 nên x ∈ {20; 40}. Vậy có 2 số tự nhiên thỏa mãn."
   },
   {
     "id": "M6_09_10",
@@ -1699,15 +1699,15 @@ export const STAGE_1_MATH6_QUESTIONS = [
     "topic": "Tổng hợp Chặng 1",
     "category": "natural_numbers",
     "difficulty": "hard",
-    "question": "[HARD] Câu hỏi ôn luyện Toán Lớp 6 Tuần 9 (Bài số 10): Tính giá trị của biểu thức (-1/2) + 10/2 là:",
+    "question": "Một lớp có 24 nam và 18 nữ. Cô giáo muốn chia đều thành các tổ sao cho số nam và số nữ mỗi tổ đều bằng nhau. Hỏi khi chia thành nhiều tổ nhất thì mỗi tổ có tất cả bao nhiêu học sinh?",
     "options": [
-      "4.5",
-      "-4.5",
-      "5.5",
-      "3.5"
+      "7 học sinh",
+      "12 học sinh",
+      "6 học sinh",
+      "14 học sinh"
     ],
     "correctIndex": 0,
-    "hint": "Cùng mẫu số 2, ta lấy tử số cộng lại: (-1 + q_idx) / 2.",
-    "explanation": "(-1/2) + (10/2) = (10 - 1) / 2 = 4.5."
+    "hint": "Số tổ nhiều nhất là ƯCLN(24, 18), rồi tính số học sinh trong mỗi tổ.",
+    "explanation": "Bước 1: Số tổ nhiều nhất là ƯCLN(24, 18). Ta có 24 = 2³ · 3 và 18 = 2 · 3² ⇒ ƯCLN(24, 18) = 2 · 3 = 6 (tổ).\nBước 2: Mỗi tổ có số nam là 24 : 6 = 4 (nam) và số nữ là 18 : 6 = 3 (nữ).\nBước 3: Tổng số học sinh mỗi tổ là 4 + 3 = 7 học sinh."
   }
 ];
